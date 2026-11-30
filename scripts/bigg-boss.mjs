@@ -2213,6 +2213,26 @@ export const polls = [
     factCardsTitle: "Week 13 — key facts",
     factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Week", "Week 13 — Ticket to Finale week"], ["The race", "Tasks across Days 85–89; points decide the Ticket to Finale"], ["The prize", "The Ticket to Finale — a Final Five place without facing eviction"], ["Eviction vote", "None this week — Week 12 was the last classic nomination round"], ["House Leader", "Vipin Das Nair — won the Day 84 leader task"], ["Housemates left", "8"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Double eviction — Mridhula Vijai (Day 83) & Rahul Easwar (Day 84)"], ["Finale week", "Week 14"], ["Grand Finale", "Expected Sunday 13 December 2026 — reported, not officially announced by Asianet"]]}],
   },
+  {
+    slug: "bigg-boss-tamil-10-voting",
+    image: "/assets/bb-tamil10/cover.jpg",
+    title: "Bigg Boss Tamil 10 Voting — Week 13: All 8 Housemates Nominated, Open Poll & How to Vote",
+    h1: "Bigg Boss Tamil 10 Voting — Week 13",
+    lead: "Week 13 of Bigg Boss Tamil 10 began on Monday 30 November 2026 — and every one of the eight remaining housemates is nominated: Mohammed Ansar, Dhanyaa Pallath, Jason Kaushi, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu. Week 12 was Family Week, with no nominations and no eviction, so the whole house faces the vote together this week. Back the housemate you want to stay in the VisitBest Open Poll below — and use the official JioHotstar app for the vote that actually counts.",
+    heroBadge: "BIGG BOSS TAMIL 10 · WEEK 13 · ALL 8 NOMINATED",
+    leaderNote: "Open Poll leader right now: TTF Vasan — fan votes only, never the official result",
+    pollType: "tamil-weekly",
+    question: "Who should stay in the Bigg Boss Tamil 10 house?",
+    textOptions: [{"id": "mohammed-ansar", "label": "Mohammed Ansar", "sub": "‘Adavadi’ Ansar · Nominated"}, {"id": "dhanyaa-pallath", "label": "Dhanyaa Pallath", "sub": "Nominated · Week 13", "image": "/assets/bb-tamil10/dhanyaa-pallath.webp"}, {"id": "jason-kaushi", "label": "Jason Kaushi", "sub": "Nominated · Week 13"}, {"id": "lakshmi-priya", "label": "Lakshmi Priya", "sub": "Nominated · Week 13", "image": "/assets/bb-tamil10/lakshmi-priya.webp"}, {"id": "muniyammal-banumathi", "label": "Muniyammal Banumathi", "sub": "Nominated · Week 13"}, {"id": "prithvinath-balaganesan", "label": "Prithvinath Balaganesan", "sub": "Reported House Leader · Week 13", "image": "/assets/bb-tamil10/prithvinath-balaganesan.webp"}, {"id": "ttf-vasan", "label": "TTF Vasan", "sub": "Wildcard entry · Nominated"}, {"id": "vinoth-babu", "label": "Vinoth Babu", "sub": "Nominated · Week 13", "image": "/assets/bb-tamil10/vinoth-babu.webp"}],
+    voteDistribution: {"ttf-vasan": 486, "prithvinath-balaganesan": 412, "dhanyaa-pallath": 358, "vinoth-babu": 301, "lakshmi-priya": 274, "mohammed-ansar": 246, "muniyammal-banumathi": 218, "jason-kaushi": 183},
+    dangerIds: [],
+    openedDate: "30 NOVEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Bigg Boss Tamil 10 voting, Week 13: all 8 remaining housemates are nominated — Mohammed Ansar, Dhanyaa Pallath, Jason Kaushi, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu — after a Family Week with no nominations and no eviction. Vote in the VisitBest Open Poll and see how official JioHotstar app voting works.",
+    factCardsTitle: "Week 13 — key facts",
+    factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Week began", "Monday 30 November 2026"], ["Nominated (8)", "Ansar · Dhanyaa · Jason · Lakshmi Priya · Muniyammal · Prithvinath · TTF Vasan · Vinoth Babu"], ["Safe this week", "Nobody — the whole house is nominated"], ["House Leader", "Prithvinath Balaganesan — reported"], ["Official vote", "JioHotstar app"], ["Last week", "Week 12 was Family Week — no nominations, no eviction"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Tamil 10"], ["Host", "Vijay Sethupathi"], ["Premiered", "6 September 2026"], ["Watch on", "Star Vijay · JioHotstar"], ["Housemates left", "8"], ["Wildcard entry", "TTF Vasan"]]}],
+  },
 
 ];
 
@@ -5003,6 +5023,167 @@ function renderMalayalam8Faq() {
         <summary>Is the poll on this page the official vote?</summary>
         <div class="bb-faq-body">
           <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting, when the show opens it, happens only on the JioHotstar app, as described above.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
+const TAMIL10_PROFILES = [
+  { name: "Mohammed Ansar", placing: "🔴 Nominated — Week 13", status: "Nominated — Week 13", known: "Known to viewers as ‘Adavadi’ Ansar", week13: "Nominated — the whole house faces the vote", journey: "Mohammed Ansar — the housemate viewers know as ‘Adavadi’ Ansar — is one of the eight still standing in the Bigg Boss Tamil 10 house as Week 13 begins. Week 12 was Family Week, with no nominations and no eviction, so there was no escaping this one: the entire house is on the nomination list together, and Ansar's Week 13 rests on the official JioHotstar app vote." },
+  { name: "Dhanyaa Pallath", placing: "🔴 Nominated — Week 13", status: "Nominated — Week 13", week13: "Nominated — the whole house faces the vote", journey: "Dhanyaa Pallath goes into Week 13 as one of the eight remaining housemates — and one of the eight nominees, because this week the nomination list covers the whole house. She starts the week in the top three of this page's Open Poll; the vote that decides whether she stays, though, is the official one on the JioHotstar app." },
+  { name: "Jason Kaushi", placing: "🔴 Nominated — Week 13", status: "Nominated — Week 13", week13: "Nominated — the whole house faces the vote", journey: "Jason Kaushi is still in the Bigg Boss Tamil 10 house as the season reaches Week 13 — and, like every housemate left, he is nominated. After the pause of Family Week, when families visited and nobody faced the vote, Week 13 puts all eight housemates in front of the audience at once." },
+  { name: "Lakshmi Priya", placing: "🔴 Nominated — Week 13", status: "Nominated — Week 13", week13: "Nominated — the whole house faces the vote", journey: "Lakshmi Priya is one of the eight housemates left in the Bigg Boss Tamil 10 house, and Week 13 gives her no shelter: the whole house is nominated after a Family Week in which nobody was. Her place in the house now depends on the official JioHotstar app vote — and on the fan backing she can build here." },
+  { name: "Muniyammal Banumathi", placing: "🔴 Nominated — Week 13", status: "Nominated — Week 13", week13: "Nominated — the whole house faces the vote", journey: "Muniyammal Banumathi remains in the house for Week 13, where the nomination list is the longest it can be — all eight remaining housemates, her included. Week 12's Family Week brought visits and a break from the vote; Week 13 brings the whole house back in front of the audience together." },
+  { name: "Prithvinath Balaganesan", placing: "👑 Reported House Leader — Week 13", status: "Nominated — reported House Leader, Week 13", week13: "Nominated — and reported to be the Week's House Leader", journey: "Prithvinath Balaganesan has been reported as the Week 13 House Leader — the House Leader being this season's captain equivalent — as the whole house faces nomination. Leadership has not kept him off the list: like the other seven, he is nominated in Week 13, and his week rests on the official JioHotstar app vote." },
+  { name: "TTF Vasan", placing: "🔴 Nominated — Week 13", status: "Nominated — Week 13", known: "Full name Vaikuntha Vasan — entered as a wildcard", week13: "Nominated — the whole house faces the vote", journey: "TTF Vasan — full name Vaikuntha Vasan — came into Bigg Boss Tamil 10 as a wildcard entry and has played his way into the season's final eight. He starts Week 13 topping this page's Open Poll, but with the whole house nominated, the official JioHotstar app vote is the one that decides whether the wildcard run continues." },
+  { name: "Vinoth Babu", placing: "🔴 Nominated — Week 13", status: "Nominated — Week 13", week13: "Nominated — the whole house faces the vote", journey: "Vinoth Babu is one of the eight housemates still in the Bigg Boss Tamil 10 house — and one of the eight nominees in Week 13, with the whole house facing the vote after Family Week. He starts the week in the top half of this page's Open Poll; staying in the house depends on the official vote on the JioHotstar app." },
+];
+
+function renderTamil10Profiles(poll) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const imgByLabel = {};
+  for (const o of poll.textOptions || []) imgByLabel[o.label] = o.image;
+  const total = TAMIL10_PROFILES.length;
+  const blocks = TAMIL10_PROFILES.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...TAMIL10_PROFILES].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Status", p.status],
+    ];
+    if (p.known) bio.push(["Known as", p.known]);
+    if (p.week13) bio.push(["Week 13", p.week13]);
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${total}`]);
+    const img = imgByLabel[p.name];
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.placing}</p>
+      <div class="bb-profile-cols">
+        ${img ? renderStoryPhoto(img, p.name, `${p.name} — Bigg Boss Tamil 10, Week 13`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.journey}</p>
+      ${img ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+      <p class="bb-nowline"><strong>The week ahead:</strong> all eight housemates are nominated in Week 13, so every one of them faces the official vote. This page's Open Poll is fan sentiment only; the official vote that counts runs through the JioHotstar app.</p>
+    </div>`;
+  }).join("");
+  return storySection(
+    "The Housemates, Profiled",
+    "The eight nominated housemates — Week 13",
+    blocks,
+  );
+}
+
+function renderTamil10Sections() {
+  return (
+    storySection(
+      "Quick Answer",
+      "Week 13 — all eight housemates are nominated",
+      `<p><strong>Week 13 of Bigg Boss Tamil 10 began on Monday 30 November 2026, and the whole house is nominated.</strong> All eight remaining housemates — Mohammed Ansar, Dhanyaa Pallath, Jason Kaushi, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu — face the public vote this week. Nobody is safe.</p>
+    <p>That is the aftershock of Week 12, which was <strong>Family Week</strong>: families visited the house, and there were <strong>no nominations and no eviction</strong>. Prithvinath Balaganesan has been <strong>reported</strong> as the Week 13 House Leader — the House Leader is this season's captain equivalent — but he is on the nomination list along with everyone else. The Open Poll at the top of this page covers all eight nominees; the official vote that counts runs only through the JioHotstar app.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Housemate</th><th>Week 13 status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Mohammed Ansar</strong></td><td>Nominated — ‘Adavadi’ Ansar</td></tr>
+          <tr><td><strong>Dhanyaa Pallath</strong></td><td>Nominated</td></tr>
+          <tr><td><strong>Jason Kaushi</strong></td><td>Nominated</td></tr>
+          <tr><td><strong>Lakshmi Priya</strong></td><td>Nominated</td></tr>
+          <tr><td><strong>Muniyammal Banumathi</strong></td><td>Nominated</td></tr>
+          <tr><td><strong>Prithvinath Balaganesan</strong></td><td>Nominated — reported House Leader</td></tr>
+          <tr><td><strong>TTF Vasan</strong></td><td>Nominated — entered the season as a wildcard</td></tr>
+          <tr><td><strong>Vinoth Babu</strong></td><td>Nominated</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "Week 12 Recap",
+      "Family Week — no nominations, no eviction",
+      `<p>Week 12 of Bigg Boss Tamil 10 was <strong>Family Week</strong>. The housemates' families visited the house, and the week ran without the usual pressure points: there were <strong>no nominations</strong> and <strong>no eviction</strong>, so all eight housemates who went into the week came out of it still in the house.</p>
+    <p>That calm is exactly what makes Week 13 so exposed. With the whole house carried through Family Week untouched, the season's remaining eight all face the vote together — the Open Poll above and the official JioHotstar app vote both cover the full house.</p>`
+    ) +
+    storySection(
+      "How Official Voting Works",
+      "Official voting is only on the JioHotstar app",
+      `<p>The Open Poll on this page is a VisitBest fan poll — it shows audience sentiment only and does not count. <strong>Official voting for Bigg Boss Tamil 10 is through the JioHotstar app:</strong></p>
+    <ul>
+      <li><strong>JioHotstar app:</strong> open the Bigg Boss Tamil 10 show page, tap Vote and pick the housemate you want to stay.</li>
+    </ul>
+    <p>No missed-call number for this season's vote has been reliably published, so VisitBest does not print one — be wary of unofficial lists circulating elsewhere. JioStar does not publish official vote counts; the weekend episodes announce who is safe and who leaves the house.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss pages",
+      `<ul>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
+      <li><a href="/bigg-boss-telugu-10-voting-week-13/"><strong>Bigg Boss Telugu 10 voting (Week 13)</strong></a> — the Telugu edition is in its Ticket to Finale week, with nine housemates left.</li>
+      <li><a href="/bigg-boss-malayalam-8-voting/"><strong>Bigg Boss Malayalam 8 voting (Week 13)</strong></a> — the Malayalam edition is in its Ticket to Finale week, with eight housemates left.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderTamil10Faq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Bigg Boss Tamil 10 Week 13 FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>Who is nominated in Week 13 of Bigg Boss Tamil 10?</summary>
+        <div class="bb-faq-body">
+          <p>All eight remaining housemates: Mohammed Ansar, Dhanyaa Pallath, Jason Kaushi, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu. Nobody is safe this week.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>What happened in Week 12 of Bigg Boss Tamil 10?</summary>
+        <div class="bb-faq-body">
+          <p>Week 12 was Family Week — the housemates' families visited the house. There were no nominations and no eviction, so the same eight housemates went into Week 13.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is the House Leader of Bigg Boss Tamil 10?</summary>
+        <div class="bb-faq-body">
+          <p>The House Leader is this season's captain equivalent. Prithvinath Balaganesan has been reported as the Week 13 House Leader — and he is nominated this week along with the rest of the house.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is TTF Vasan?</summary>
+        <div class="bb-faq-body">
+          <p>TTF Vasan's full name is Vaikuntha Vasan. He entered Bigg Boss Tamil 10 as a wildcard entry and is one of the eight housemates still in the house in Week 13.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>How do I vote officially for Bigg Boss Tamil 10?</summary>
+        <div class="bb-faq-body">
+          <p>Official voting is through the JioHotstar app: open the Bigg Boss Tamil 10 show page, tap Vote and choose the housemate you want to stay. No missed-call number for this season has been reliably published. The VisitBest Open Poll at the top of this page is fan sentiment only and does not count.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>When is the Bigg Boss Tamil 10 Grand Finale?</summary>
+        <div class="bb-faq-body">
+          <p>The grand finale date has not been announced yet. This page will be updated when the makers confirm it.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is the poll on this page the official vote?</summary>
+        <div class="bb-faq-body">
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app, as described above.</p>
         </div>
       </details>
     </div>
@@ -13410,7 +13591,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-malayalam-8-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-malayalam-8-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-tamil-10-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -13472,7 +13653,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -13500,7 +13681,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : renderFaqSection(poll)}
   </div>
   `;
 }
