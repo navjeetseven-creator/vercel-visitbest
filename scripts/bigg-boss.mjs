@@ -2173,6 +2173,26 @@ export const polls = [
     factCardsTitle: "Week 12 — key facts",
     factCards: [{"name": "🗳️ Week 12 at a glance", "rows": [["Nominated (7)", "Varshini · Temper Vamsi · Debjani · Ramakrishna · Auto Ram Prasad · Mukesh Gowda · Thrigun"], ["Captain (safe)", "Aman Masud"], ["Also safe", "Naresh · Shiva Kumar · Sudheer Reddy"], ["Voting window", "Monday 10:30 pm – Friday 11:59 pm IST"], ["Official vote", "JioHotstar app or missed call"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Telugu 10 — Dasavatharam"], ["Host", "Akkineni Nagarjuna (8th season in a row)"], ["Premiered", "6 September 2026"], ["Watch on", "Star Maa · JioHotstar (24×7 live stream)"], ["Housemates left", "11 of 23"], ["Last eviction", "Neethu Nataraj — Week 11 (Day 77)"]]}],
   },
+  {
+    slug: "bigg-boss-telugu-10-voting-week-13",
+    image: "/assets/bb-telugu10/cover-week-13.jpg",
+    title: "Bigg Boss Telugu 10 Voting — Week 13 Open Poll, Ticket to Finale Week & How to Vote",
+    h1: "Bigg Boss Telugu 10 Voting — Week 13",
+    lead: "Week 13 of Bigg Boss Telugu 10 (Dasavatharam) began on Monday 30 November 2026 — and as Week 12 closed, host Nagarjuna announced it as the Ticket to Finale week. Nine housemates remain after Week 12's double elimination sent Temper Vamsi and Varshini Sounderajan home. The Week 13 nominations have not been announced yet, so the Open Poll below covers all nine — vote for the housemate you are backing, and this page will be updated the moment the nominees are confirmed.",
+    heroBadge: "BIGG BOSS TELUGU 10 · WEEK 13 · TICKET TO FINALE WEEK",
+    leaderNote: "Open Poll leader right now: Mukesh Gowda — fan votes only, never the official result",
+    pollType: "telugu-weekly",
+    question: "Who should stay in the Bigg Boss Telugu 10 house?",
+    textOptions: [{"id": "mukesh-gowda", "label": "Mukesh Gowda", "sub": "Actor · Guppedantha Manasu", "image": "/assets/bb-telugu10/mukesh-gowda.webp"}, {"id": "debjani-modak", "label": "Debjani Modak", "sub": "Actress · Rasathi · Vaanathai Pola", "image": "/assets/bb-telugu10/debjani-modak.webp"}, {"id": "thrigun", "label": "Thrigun", "sub": "Actor · Katha · PSV Garuda Vega", "image": "/assets/bb-telugu10/thrigun.webp"}, {"id": "auto-ram-prasad", "label": "Auto Ram Prasad", "sub": "Comedian · Jabardasth", "image": "/assets/bb-telugu10/auto-ram-prasad.webp"}, {"id": "aman-masud", "label": "Aman Masud", "sub": "Actor", "image": "/assets/bb-telugu10/aman-masud.webp"}, {"id": "jabardasth-naresh", "label": "Jabardasth Naresh", "sub": "Comedian · Jabardasth", "image": "/assets/bb-telugu10/jabardasth-naresh.webp"}, {"id": "shiva-kumar-marihal", "label": "Shiva Kumar Marihal", "sub": "Actor & model · Wildcard entry", "image": "/assets/bb-telugu10/shiva-kumar-marihal.webp"}, {"id": "sudheer-reddy", "label": "Sudheer Reddy", "sub": "Anchor & digital creator"}, {"id": "ramakrishna-koyya", "label": "Ramakrishna Koyya", "sub": "Content creator · Wildfire wildcard"}],
+    voteDistribution: {"mukesh-gowda": 486, "thrigun": 431, "debjani-modak": 356, "auto-ram-prasad": 294, "aman-masud": 263, "jabardasth-naresh": 228, "shiva-kumar-marihal": 196, "sudheer-reddy": 154, "ramakrishna-koyya": 139},
+    dangerIds: [],
+    openedDate: "30 NOVEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Bigg Boss Telugu 10 voting, Week 13: the Ticket to Finale week — all 9 remaining housemates in the VisitBest Open Poll, the Week 12 double-elimination result (Temper Vamsi and Varshini Sounderajan out), captain Debjani Modak, and official JioHotstar / missed-call voting (Mon 10:30 pm – Fri 11:59 pm IST). Week 13 nominations are still to be announced.",
+    factCardsTitle: "Week 13 — key facts",
+    factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Week began", "Monday 30 November 2026"], ["Theme", "Ticket to Finale week — announced by Nagarjuna"], ["Nominations", "Not yet announced — this page updates when they are confirmed"], ["Captain", "Debjani Modak — won the season's last captaincy task in Week 12"], ["Housemates left", "9 of 23"], ["Official vote", "JioHotstar app or missed call · Mon 10:30 pm – Fri 11:59 pm IST"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Telugu 10 — Dasavatharam"], ["Host", "Akkineni Nagarjuna (8th season in a row)"], ["Premiered", "6 September 2026"], ["Watch on", "Star Maa · JioHotstar (24×7 live stream)"], ["Housemates left", "9 of 23"], ["Last eviction", "Double elimination — Temper Vamsi (Day 83) & Varshini Sounderajan (Day 84)"]]}],
+  },
 
 ];
 
@@ -4514,6 +4534,13 @@ function renderTelugu10Profiles(poll) {
 function renderTelugu10Sections() {
   return (
     storySection(
+      "Week 12 Result",
+      "Double elimination — Temper Vamsi and Varshini Sounderajan are out",
+      `<p><strong>Week 12 ended with a double elimination.</strong> Temper Vamsi was evicted on Saturday 28 November 2026 (Day 83), and Varshini Sounderajan followed on Sunday 29 November 2026 (Day 84) — the final bottom two were Varshini and Ramakrishna Koyya, and Ramakrishna survived. Of the seven nominees on this page, five are still in the house: Mukesh Gowda, Thrigun, Debjani Modak, Auto Ram Prasad and Ramakrishna Koyya.</p>
+    <p><strong>The captaincy also changed hands during the week:</strong> Aman Masud was captain when the nominations were made, but Debjani Modak won the Week 12 captaincy task — reported as the last captaincy task of the season — and she is the current captain. Nine housemates remain in the house.</p>
+    <p><strong>Week 13 has begun</strong> — Nagarjuna has announced it as the Ticket to Finale week, and its nominations are still to be announced. Follow it on the <a href="/bigg-boss-telugu-10-voting-week-13/"><strong>Bigg Boss Telugu 10 Week 13 voting page</strong></a>, where the Open Poll covers all nine remaining housemates.</p>`
+    ) +
+    storySection(
       "Quick Answer",
       "Week 12 nominations — the seven in the danger zone",
       `<p><strong>Seven housemates are nominated in Week 12 of Bigg Boss Telugu 10:</strong> Varshini Sounderajan, Temper Vamsi, Debjani Modak, Ramakrishna Koyya, Auto Ram Prasad, Mukesh Gowda and Thrigun. The nominations were settled in the Week 12 nomination round as the week began on Monday 23 November 2026.</p>
@@ -4613,6 +4640,174 @@ function renderTelugu10Faq() {
         <summary>Who was evicted last week?</summary>
         <div class="bb-faq-body">
           <p>Choreographer Neethu Nataraj was evicted in Week 11, on Day 77, by the public vote.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is the poll on this page the official vote?</summary>
+        <div class="bb-faq-body">
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards the result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app or by missed call, as described above.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
+const TELUGU10_WEEK13_PROFILES = [
+  { name: "Mukesh Gowda", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", known: "Actor; the television drama Guppedantha Manasu", entered: "Day 1", week12: "Nominated — survived the double elimination", journey: "Mukesh Gowda came in on Day 1 as one of the season's television faces, carrying the Guppedantha Manasu audience with him. Week 12 put him in the danger zone — and put him top of this site's nominee poll; he survived the double elimination and starts Week 13 leading this page's Open Poll as well." },
+  { name: "Thrigun", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", known: "Tamil actor; Katha, PSV Garuda Vega and Chennai Love Story", entered: "Day 1", week12: "Nominated — survived the double elimination", journey: "Thrigun, the Tamil actor of Katha and PSV Garuda Vega, has been a Day 1 presence in the house. He faced the Week 12 vote with the second-strongest fan backing on this site, came through the double elimination, and starts Week 13 second on this page's Open Poll." },
+  { name: "Debjani Modak", placing: "👑 Captain — in the house in Week 13", status: "Captain — in the house in Week 13", known: "Bengali actress; television dramas Rasathi, Vaanathai Pola and Ennenno Janmala Bandham", entered: "Day 1", week12: "Nominated — survived; won the captaincy task", journey: "Debjani Modak, the Bengali actress known for Rasathi and Vaanathai Pola, has played the long game since Day 1. Nominated in Week 12, she survived the vote — and won the Week 12 captaincy task, reported as the last captaincy task of the season, to become the current captain. She is also the only woman left in the house." },
+  { name: "Auto Ram Prasad", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", known: "Actor and comedian, best known for the comedy show Jabardasth", entered: "Day 1", week12: "Nominated — survived the double elimination", journey: "Auto Ram Prasad, the Jabardasth comedian, is the house's comedy relief. He was nominated in Week 12 and survived the double elimination, and he goes into the Ticket to Finale week still standing." },
+  { name: "Aman Masud", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", known: "Actor and model; came through the Agnipariksha 2 pre-show as a commoner", entered: "Day 1 (via the Agnipariksha 2 pre-show)", week12: "Captain — safe; handed the captaincy to Debjani Modak", journey: "Aman Masud — actor and model, who came through the Agnipariksha 2 pre-show as a commoner — held the Week 12 captaincy when the nominations were made, which kept him safe while seven housemates faced the vote. He handed the captaincy to Debjani Modak later in the week and starts Week 13 as a regular housemate again." },
+  { name: "Jabardasth Naresh", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", known: "Comedian, best known for the comedy show Jabardasth", entered: "", week12: "Safe — did not face the vote", journey: "Jabardasth Naresh, the comedian best known for Jabardasth, was one of the four safe housemates in Week 12 — he did not face the vote while seven others did. He goes into the Ticket to Finale week with the nominations still to be announced." },
+  { name: "Shiva Kumar Marihal", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", known: "Actor; Mounaraagam, Ninnu Kori, Koilamma", entered: "Day 35 (wildcard)", week12: "Safe — did not face the vote", journey: "Shiva Kumar Marihal — actor (Mounaraagam, Ninnu Kori, Koilamma) — entered as a Wildfire wildcard on Day 35. He was safe in Week 12 and remains in the house for the Ticket to Finale week." },
+  { name: "Sudheer Reddy", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", known: "Anchor and digital creator", entered: "", week12: "Safe — did not face the vote", journey: "Sudheer Reddy, the anchor and digital creator, was safe in Week 12 — one of the four housemates who did not face the vote. He starts Week 13 still in the house, with the nominations yet to be announced." },
+  { name: "Ramakrishna Koyya", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", known: "Content creator; entered as a Wildfire wildcard", entered: "Day 35 (wildcard)", week12: "Nominated — survived the final bottom two", journey: "Ramakrishna Koyya is the content creator who entered as a Wildfire wildcard on Day 35. Week 12 nearly ended his journey: he stood in the final bottom two against Varshini Sounderajan, and survived when she was evicted on Day 84. As this site recorded in Week 12, his official missed-call number has not been published anywhere we can verify." },
+];
+
+function renderTelugu10Week13Profiles(poll) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const imgByLabel = {};
+  for (const o of poll.textOptions || []) imgByLabel[o.label] = o.image;
+  const total = TELUGU10_WEEK13_PROFILES.length;
+  const blocks = TELUGU10_WEEK13_PROFILES.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...TELUGU10_WEEK13_PROFILES].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Status", p.status],
+      ["Known for", p.known],
+    ];
+    if (p.entered) bio.push(["Entered", p.entered]);
+    if (p.week12) bio.push(["Week 12", p.week12]);
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${total}`]);
+    const img = imgByLabel[p.name];
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.placing}</p>
+      <div class="bb-profile-cols">
+        ${img ? renderStoryPhoto(img, p.name, `${p.name} — Bigg Boss Telugu 10, Week 13`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.journey}</p>
+      ${img ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+      <p class="bb-nowline"><strong>The week ahead:</strong> Week 13 is the Ticket to Finale week, and its nominations have not been announced yet. When the official vote opens, the result comes from the JioHotstar and missed-call vote — this page's Open Poll is fan sentiment only.</p>
+    </div>`;
+  }).join("");
+  return storySection(
+    "The Housemates, Profiled",
+    "The nine still in the house — Week 13",
+    blocks,
+  );
+}
+
+function renderTelugu10Week13Sections() {
+  return (
+    storySection(
+      "Quick Answer",
+      "Week 13 — nine housemates, Ticket to Finale week, nominations still to come",
+      `<p><strong>Week 13 of Bigg Boss Telugu 10 began on Monday 30 November 2026</strong>, and as Week 12 closed, host Nagarjuna announced that the coming week is the <strong>Ticket to Finale week</strong>. Nine housemates remain after Week 12's double elimination.</p>
+    <p><strong>The Week 13 nominations have not been announced yet</strong> — the nomination episode airs on Monday night. Until they are confirmed, the Open Poll at the top of this page covers all nine housemates, and this page will be updated as soon as the official nominees are known. <strong>Debjani Modak is the house captain.</strong></p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Housemate</th><th>Known for</th><th>Week 13 status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Mukesh Gowda</strong></td><td>Actor; the television drama Guppedantha Manasu</td><td>In the house</td></tr>
+          <tr><td><strong>Thrigun</strong></td><td>Tamil actor; Katha, PSV Garuda Vega and Chennai Love Story</td><td>In the house</td></tr>
+          <tr><td><strong>Debjani Modak</strong></td><td>Bengali actress; television dramas Rasathi, Vaanathai Pola and Ennenno Janmala Bandham</td><td>In the house — <strong>captain</strong></td></tr>
+          <tr><td><strong>Auto Ram Prasad</strong></td><td>Actor and comedian, best known for the comedy show Jabardasth</td><td>In the house</td></tr>
+          <tr><td><strong>Aman Masud</strong></td><td>Actor and model; came through the Agnipariksha 2 pre-show as a commoner</td><td>In the house</td></tr>
+          <tr><td><strong>Jabardasth Naresh</strong></td><td>Comedian, best known for the comedy show Jabardasth</td><td>In the house</td></tr>
+          <tr><td><strong>Shiva Kumar Marihal</strong></td><td>Actor; Mounaraagam, Ninnu Kori, Koilamma</td><td>In the house</td></tr>
+          <tr><td><strong>Sudheer Reddy</strong></td><td>Anchor and digital creator</td><td>In the house</td></tr>
+          <tr><td><strong>Ramakrishna Koyya</strong></td><td>Content creator; entered as a Wildfire wildcard</td><td>In the house</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "Week 12 Result",
+      "Double elimination: Temper Vamsi and Varshini Sounderajan leave the house",
+      `<p>Week 12 ended with a <strong>double elimination</strong>. <strong>Temper Vamsi</strong> was evicted on Saturday 28 November 2026 (Day 83). On Sunday 29 November 2026 (Day 84), the final bottom two were <strong>Varshini Sounderajan and Ramakrishna Koyya</strong> — and it was Varshini who left, with Ramakrishna surviving.</p>
+    <p>The captaincy changed hands in the same week: Aman Masud was captain when the nominations were made, but <strong>Debjani Modak won the Week 12 captaincy task</strong> — reported as the last captaincy task of the season — and she leads the house into Week 13. Eleven housemates went into Week 12; nine remain.</p>
+    <p>The full Week 12 record — the seven nominees, their profiles and the week's missed-call numbers — is on the <a href="/bigg-boss-telugu-10-voting/"><strong>Bigg Boss Telugu 10 Week 12 voting page</strong></a>.</p>`
+    ) +
+    storySection(
+      "Ticket to Finale Week",
+      "What Nagarjuna's announcement means for Week 13",
+      `<p>As the Week 12 weekend episode closed, <strong>Nagarjuna announced that the coming week is the Ticket to Finale week</strong>. In the Bigg Boss format, that is the week built around the race for a direct place in the finale — the point where the season stops being only about survival and starts being about who reaches the last week.</p>
+    <p>What is confirmed so far is the announcement itself: the week's tasks play out in this week's episodes, and the Week 13 nominations have not been announced yet. This page will record both as they are confirmed on air — nothing here is based on rumours or leaked lists.</p>
+    <p>Nine housemates are chasing it, and one of them — Debjani Modak — is the only woman left in the house and the winner of the season's last captaincy task.</p>`
+    ) +
+    storySection(
+      "How Official Voting Works",
+      "Vote on the JioHotstar app or by missed call",
+      `<p>The Open Poll on this page is a VisitBest fan poll — it shows audience sentiment only and does not count. <strong>The official vote is on the JioHotstar app or by missed call</strong>, and it is open from <strong>Monday 10:30 pm to Friday 11:59 pm IST</strong> each week:</p>
+    <ul>
+      <li><strong>JioHotstar app:</strong> log in, open the Bigg Boss Telugu 10 page and press Vote now (in the app, not the website). One vote a day per login.</li>
+      <li><strong>Missed call:</strong> give a missed call to your nominee's own number. One vote a day per phone number.</li>
+    </ul>
+    <p><strong>The individual missed-call numbers for Week 13 are not published on this page yet</strong> — they belong to the nominees, and the Week 13 nominations have not been announced. The numbers will be added here as soon as the nominees are confirmed; the Week 12 numbers are listed on the <a href="/bigg-boss-telugu-10-voting/">Week 12 voting page</a>.</p>
+    <p>Voting is free; only your network's data charges apply. JioStar does not publish official vote counts — the weekend episode announces who is safe and who leaves.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss Telugu pages",
+      `<ul>
+      <li><a href="/bigg-boss-telugu-10-voting/"><strong>Bigg Boss Telugu 10 voting (Week 12)</strong></a> — the seven nominees, the double-elimination result and the week's official JioHotstar and missed-call details.</li>
+      <li><a href="/bigg-boss-telugu-winners-list/"><strong>Bigg Boss Telugu winners list</strong></a> — every Telugu winner, Season 1 to Season 9 plus Non-Stop.</li>
+    </ul>
+    <p>Curious how the earlier Telugu seasons ended? See the winners list — every winner from Siva Balaji (Season 1) to Kalyan Padala (Season 9), plus the Non-Stop OTT edition.</p>`
+    )
+  );
+}
+
+function renderTelugu10Week13Faq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Bigg Boss Telugu 10 Week 13 FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>Who is nominated in Week 13 of Bigg Boss Telugu 10?</summary>
+        <div class="bb-faq-body">
+          <p>The Week 13 nominations have not been announced yet — the nomination episode airs on Monday night. Until they are confirmed, this page's Open Poll covers all nine remaining housemates, and the page will be updated as soon as the official nominees are known.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>What is the Ticket to Finale week?</summary>
+        <div class="bb-faq-body">
+          <p>As Week 12 closed, host Nagarjuna announced that Week 13 is the Ticket to Finale week — the week built around the race for a direct place in the finale. The week's tasks play out in this week's episodes.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who was evicted in Week 12 of Bigg Boss Telugu 10?</summary>
+        <div class="bb-faq-body">
+          <p>Week 12 ended in a double elimination: Temper Vamsi was evicted on Saturday 28 November 2026 (Day 83), and Varshini Sounderajan on Sunday 29 November 2026 (Day 84), after the final bottom two came down to Varshini and Ramakrishna Koyya.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is the captain of Bigg Boss Telugu 10 now?</summary>
+        <div class="bb-faq-body">
+          <p>Debjani Modak. She won the Week 12 captaincy task — reported as the last captaincy task of the season. Aman Masud was the captain when the Week 12 nominations were made and handed over to her later that week.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>How do I vote officially for Bigg Boss Telugu 10?</summary>
+        <div class="bb-faq-body">
+          <p>In the JioHotstar app: log in, open the Bigg Boss Telugu 10 page and press Vote now — one vote a day per login. Or give a missed call to your nominee's own number — one vote a day per phone number. Voting runs from Monday 10:30 pm to Friday 11:59 pm IST. The Week 13 missed-call numbers will be added to this page once the nominees are confirmed.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -13026,7 +13221,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${poll.slug === "bigg-boss-telugu-10-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -13088,7 +13283,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -13116,7 +13311,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : renderFaqSection(poll)}
   </div>
   `;
 }
