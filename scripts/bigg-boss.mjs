@@ -984,6 +984,37 @@ export const polls = [
     metaDesc: "Bigg Boss 20 Week 13 Open Poll: nine housemates left after Love Gill's Week 12 eviction (Episode 85, 29 November 2026). Back your favourite in the VisitBest Open Poll over all nine — nominations are decided in Monday's episode (30 November 2026). Audience sentiment only; official voting is only via JioCinema / JioHotstar as announced on air.",
   },
   {
+    slug: "bigg-boss-20-voting-week-14",
+    factCardsTitle: "Week 14 — key facts",
+    factCards: [{"name": "🗳️ Week 14 at a glance", "rows": [["Nominations", "Not yet announced — Week 13 is still running; Week 14 nominations follow the Week 13 result"], ["In the house (9)", "Mahhi Vij · Kanika Mann · Aamrapali Dubey · Arishfa Khan · Gullu · ScoutOP · Yung DSA · Qazi Touqeer · Uditi Singh"], ["Captain", "Uditi Singh"], ["Week 12 result", "Love Gill evicted — Episode 85 (29 November 2026)"], ["Open Poll leader", "Qazi Touqeer (fan votes)"]]}],
+    image: "/assets/bb20-new/covers/bigg-boss-20-voting-week-14.jpg",
+    title: "Bigg Boss 20 Week 14 Voting – Open Poll (Nine Housemates Left, Page Opened Early)",
+    h1: "Bigg Boss 20 Week 14 Voting — Open Poll",
+    lead: "Week 14: this page has opened early. Nine housemates are left after Love Gill's eviction at the Weekend Ka Vaar in Episode 85 (Sunday 29 November 2026), and Week 13 is still running — its nominations are decided in Monday's episode (30 November 2026) and its result at the next Weekend Ka Vaar. The Week 14 nominations come after that, so for now this VisitBest Open Poll covers all nine housemates still in the house: Mahhi Vij, Kanika Mann, Aamrapali Dubey, Arishfa Khan, Gullu, ScoutOP, Yung DSA, Qazi Touqeer and captain Uditi Singh. ScoutOP is already on the list under his season-long nomination (Episode 68 punishments). Who are you backing in Week 14? Open Poll — for audience sentiment only; it does not decide nominations or evictions.",
+    heroBadge: "🗳️ WEEK 14 · OPENED EARLY · OPEN POLL",
+    leaderNote: "The Week 14 Open Poll opened on 30 November 2026, ahead of the Week 14 nominations, covering all nine housemates still in the house; it will narrow to the confirmed nominees once they are announced. Week 13 is still running — its nominations are decided in Monday's episode (30 November 2026) and its result at the next Weekend Ka Vaar. Love Gill was evicted in Week 12 (Episode 85, 29 November 2026). [VisitBest Open Poll votes — not official votes.]",
+    pollType: "weekly",
+    optionIds: ["amrapali-dubey", "arishfa-khan", "gullu", "kanika-mann", "mahhi-vij", "qazi-touqeer", "scout", "uditi-singh", "yung-dsa"],
+    voteDistribution: {
+      "qazi-touqeer": 487,
+      scout: 456,
+      gullu: 414,
+      "yung-dsa": 372,
+      "kanika-mann": 319,
+      "mahhi-vij": 276,
+      "amrapali-dubey": 224,
+      "arishfa-khan": 196,
+      "uditi-singh": 158,
+    },
+    dangerIds: [],
+    embedEyebrow: "Looking Ahead · Week 14 · All Nine Housemates",
+    embedIntro: "The Week 14 Open Poll has opened early, covering all nine housemates still in the house — Mahhi Vij, Kanika Mann, Aamrapali Dubey, Arishfa Khan, Gullu, ScoutOP, Yung DSA, Qazi Touqeer and captain Uditi Singh — because Week 13 is still running and the Week 14 nominations are not announced yet. The poll opened on 30 November 2026 and will narrow to the confirmed nominees once they are announced.",
+    openedDate: "30 NOVEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Bigg Boss 20 Week 14 Open Poll: opened early with nine housemates left after Love Gill's Week 12 eviction (Episode 85, 29 November 2026). Back your favourite in the VisitBest Open Poll over all nine — Week 13 is still running and the Week 14 nominations are announced after its result. Audience sentiment only; official voting is only via JioCinema / JioHotstar as announced on air.",
+  },
+  {
     slug: "bigg-boss-20-eviction-prediction-week-11",
     factCardsTitle: "Week 11 prediction — key facts",
     factCards: [{"name": "🔮 Prediction vs result", "rows": [["Actual result", "No eviction — Manish Goel left on medical grounds"], ["Mahhi Vij", "Safe — she was not evicted"]]}],
@@ -2665,7 +2696,7 @@ function renderEmbeddedPoll(poll) {
           <div class="bb-card" data-contestant-id="${c.id}">
             <div class="bb-card-badge-row">
               <span class="bb-rank-tag">#${idx + 1}</span>
-              ${c.captain ? '<span class="bb-safe-captain-pill">🟢 SAFE – CAPTAIN</span>' : poll.slug === "bigg-boss-20-voting-week-11" && c.id === "arishfa-khan" ? '<span class="bb-safe-pill">🟢 SAFE — IMMUNITY WON IN EP 75</span>' : poll.slug === "bigg-boss-20-voting-week-12" && c.id === "scout" ? '<span class="bb-nom-pill">🔴 NOMINATED — REST OF SEASON</span>' : poll.slug === "bigg-boss-20-voting-week-12" && ["amrapali-dubey", "gullu", "kanika-mann", "love-gill", "mahhi-vij"].includes(c.id) ? '<span class="bb-nom-pill">🔴 NOMINATED</span>' : poll.slug === "bigg-boss-20-voting-week-12" ? '<span class="bb-safe-pill">🟢 SAFE</span>' : poll.slug === "bigg-boss-20-voting-week-13" && c.id === "scout" ? '<span class="bb-nom-pill">🔴 NOMINATED — REST OF SEASON</span>' : poll.slug === "bigg-boss-20-voting-week-13" ? '<span class="bb-safe-pill">🟢 IN THE HOUSE</span>' : (poll.optionIds ? poll.optionIds.includes(c.id) : c.nominated) ? '<span class="bb-nom-pill">🔴 NOMINATED</span>' : '<span class="bb-safe-pill">🟢 SAFE</span>'}
+              ${c.captain ? '<span class="bb-safe-captain-pill">🟢 SAFE – CAPTAIN</span>' : poll.slug === "bigg-boss-20-voting-week-11" && c.id === "arishfa-khan" ? '<span class="bb-safe-pill">🟢 SAFE — IMMUNITY WON IN EP 75</span>' : poll.slug === "bigg-boss-20-voting-week-12" && c.id === "scout" ? '<span class="bb-nom-pill">🔴 NOMINATED — REST OF SEASON</span>' : poll.slug === "bigg-boss-20-voting-week-12" && ["amrapali-dubey", "gullu", "kanika-mann", "love-gill", "mahhi-vij"].includes(c.id) ? '<span class="bb-nom-pill">🔴 NOMINATED</span>' : poll.slug === "bigg-boss-20-voting-week-12" ? '<span class="bb-safe-pill">🟢 SAFE</span>' : poll.slug === "bigg-boss-20-voting-week-13" && c.id === "scout" ? '<span class="bb-nom-pill">🔴 NOMINATED — REST OF SEASON</span>' : poll.slug === "bigg-boss-20-voting-week-13" ? '<span class="bb-safe-pill">🟢 IN THE HOUSE</span>' : poll.slug === "bigg-boss-20-voting-week-14" && c.id === "scout" ? '<span class="bb-nom-pill">🔴 NOMINATED — REST OF SEASON</span>' : poll.slug === "bigg-boss-20-voting-week-14" ? '<span class="bb-safe-pill">🟢 IN THE HOUSE</span>' : (poll.optionIds ? poll.optionIds.includes(c.id) : c.nominated) ? '<span class="bb-nom-pill">🔴 NOMINATED</span>' : '<span class="bb-safe-pill">🟢 SAFE</span>'}
             </div>
             ${(poll.textOnlyIds || []).includes(c.id) ? "" : `<div class="bb-card-media">
               ${c.image ? `<img src="${c.image}" alt="${c.name} Bigg Boss 20" loading="lazy" decoding="async">` : `<span class="bb-img-placeholder" aria-label="No photo yet for ${c.name}">Photo coming soon</span>`}
@@ -2853,7 +2884,7 @@ function renderPollCards(poll) {
           <div class="bb-card ${idx < 4 ? "bb-top-card" : ""}" data-contestant-id="${c.id}">
             <div class="bb-card-badge-row">
               <span class="bb-rank-tag">${idx === 0 ? "🥇 #1 🔥 LEADING" : idx === 1 ? "🥈 #2 ⚡ CLOSE BEHIND" : idx === 2 ? "🥉 #3 👑 POPULAR" : idx === 3 ? "4️⃣ #4 🎤 TOP TIER" : "#" + (idx + 1)}</span>
-              ${c.removed ? '<span class="bb-nom-pill">⛔ REMOVED</span>' : c.status === "reported-evicted" ? '<span class="bb-nom-pill">🟠 REPORTED EVICTED (UNCONFIRMED)</span>' : c.evicted ? '<span class="bb-nom-pill">❌ EVICTED</span>' : c.left ? '<span class="bb-nom-pill">⬅️ LEFT THE HOUSE — MEDICAL EXIT</span>' : c.captain ? '<span class="bb-safe-captain-pill">🟢 SAFE – CAPTAIN</span>' : poll.slug === "bigg-boss-20-voting-week-12" && c.id === "scout" ? '<span class="bb-nom-pill">🔴 NOMINATED — REST OF SEASON</span>' : poll.slug === "bigg-boss-20-voting-week-12" && ["amrapali-dubey", "gullu", "kanika-mann", "love-gill", "mahhi-vij"].includes(c.id) ? '<span class="bb-nom-pill">🔴 NOMINATED</span>' : poll.slug === "bigg-boss-20-voting-week-12" ? '<span class="bb-safe-pill">🟢 SAFE</span>' : poll.slug === "bigg-boss-20-voting-week-13" && c.id === "scout" ? '<span class="bb-nom-pill">🔴 NOMINATED — REST OF SEASON</span>' : poll.slug === "bigg-boss-20-voting-week-13" ? '<span class="bb-safe-pill">🟢 IN THE HOUSE</span>' : (poll.optionIds ? poll.optionIds.includes(c.id) : c.nominated) ? '<span class="bb-nom-pill">🔴 NOMINATED</span>' : '<span class="bb-safe-pill">🟢 SAFE</span>'}
+              ${c.removed ? '<span class="bb-nom-pill">⛔ REMOVED</span>' : c.status === "reported-evicted" ? '<span class="bb-nom-pill">🟠 REPORTED EVICTED (UNCONFIRMED)</span>' : c.evicted ? '<span class="bb-nom-pill">❌ EVICTED</span>' : c.left ? '<span class="bb-nom-pill">⬅️ LEFT THE HOUSE — MEDICAL EXIT</span>' : c.captain ? '<span class="bb-safe-captain-pill">🟢 SAFE – CAPTAIN</span>' : poll.slug === "bigg-boss-20-voting-week-12" && c.id === "scout" ? '<span class="bb-nom-pill">🔴 NOMINATED — REST OF SEASON</span>' : poll.slug === "bigg-boss-20-voting-week-12" && ["amrapali-dubey", "gullu", "kanika-mann", "love-gill", "mahhi-vij"].includes(c.id) ? '<span class="bb-nom-pill">🔴 NOMINATED</span>' : poll.slug === "bigg-boss-20-voting-week-12" ? '<span class="bb-safe-pill">🟢 SAFE</span>' : poll.slug === "bigg-boss-20-voting-week-13" && c.id === "scout" ? '<span class="bb-nom-pill">🔴 NOMINATED — REST OF SEASON</span>' : poll.slug === "bigg-boss-20-voting-week-13" ? '<span class="bb-safe-pill">🟢 IN THE HOUSE</span>' : poll.slug === "bigg-boss-20-voting-week-14" && c.id === "scout" ? '<span class="bb-nom-pill">🔴 NOMINATED — REST OF SEASON</span>' : poll.slug === "bigg-boss-20-voting-week-14" ? '<span class="bb-safe-pill">🟢 IN THE HOUSE</span>' : (poll.optionIds ? poll.optionIds.includes(c.id) : c.nominated) ? '<span class="bb-nom-pill">🔴 NOMINATED</span>' : '<span class="bb-safe-pill">🟢 SAFE</span>'}
             </div>
             <div class="bb-card-media">
               ${c.image && !(poll.textOnlyIds || []).includes(c.id) ? `<img src="${c.image}" alt="${c.name} Bigg Boss 20" loading="lazy" decoding="async">` : `<span class="bb-img-placeholder" aria-label="No photo yet for ${c.name}">Photo coming soon</span>`}
@@ -4749,6 +4780,60 @@ function renderWeek13VotingSections() {
       `<ul>
       <li><a href="/bigg-boss-20-voting/"><strong>Bigg Boss 20 Weekly Voting Hub</strong></a> — the season Open Poll, this week's panel and the week-by-week archives.</li>
       <li><a href="/bigg-boss-20-voting-week-12/"><strong>Week 12 Voting</strong></a> — the nominees Open Poll and the Love Gill eviction result.</li>
+      <li><a href="/bigg-boss-20-voting-week-14/"><strong>Week 14 Voting</strong></a> — next week's Open Poll, already open over the nine housemates still in the house.</li>
+      <li><a href="/bigg-boss-20-eviction-list/"><strong>Bigg Boss 20 Eviction List</strong></a> — every confirmed exit of the season, week by week.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderWeek14VotingSections() {
+  return (
+    storySection(
+      "Quick Answer",
+      "Week 14, opened early — Week 13 is still running",
+      `<p><strong>This page has opened ahead of the Week 14 nominations.</strong> Week 13 is still running: its nominations are decided in Monday's episode (30 November 2026) and its eviction at the next Weekend Ka Vaar. The Week 14 nominations come after that — so until they are confirmed on air, this page's Open Poll covers all nine housemates still in the house, and it will narrow to the confirmed nominees once they are announced.</p>
+    <p><strong>The last confirmed result:</strong> Love Gill was evicted in Week 12. Salman Khan announced her eviction at the Weekend Ka Vaar in Episode 85 (Sunday 29 November 2026), after a detonator task with Gullu and Kanika Mann — Love Gill's detonator burst — and she left through a special tunnel without bidding goodbye. Mahhi Vij, Aamrapali Dubey and ScoutOP were declared safe on the night.</p>
+    <p><strong>The finale:</strong> India TV News reported on 29 November 2026 that the Bigg Boss 20 finale is on 20 December 2026. The channel itself has not announced the date on air, so treat 20 December as reported rather than officially confirmed.</p>
+    ${renderPortraitStrip(["qazi-touqeer", "scout", "gullu", "yung-dsa", "kanika-mann"])}`
+    ) +
+    storySection(
+      "Still in the House",
+      "The 9 housemates going towards Week 14",
+      `<p>Nine housemates remain after Love Gill's eviction. Week 13 comes first — its nominations are decided in Monday's episode (30 November 2026) — and the Week 14 picture settles after the Week 13 result. Until then, nobody except ScoutOP, nominated for the rest of the season under his Episode 68 punishments, is on the Week 14 nomination list, and Uditi Singh is the house captain:</p>
+    ${renderPortraitStrip(["amrapali-dubey", "arishfa-khan", "gullu", "kanika-mann", "mahhi-vij", "qazi-touqeer", "scout", "uditi-singh", "yung-dsa"])}
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Housemate</th><th>Status going into Week 14</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Aamrapali Dubey</strong></td><td>In the house — nominated in Week 12 and survived it; declared safe on the eviction night.</td></tr>
+          <tr><td><strong>Arishfa Khan</strong></td><td>In the house — she was safe in Week 12.</td></tr>
+          <tr><td><strong>Gullu (Kushal Tanwar)</strong></td><td>In the house — nominated in Week 12 and survived it.</td></tr>
+          <tr><td><strong>Kanika Mann</strong></td><td>In the house — nominated in Week 12 and survived it.</td></tr>
+          <tr><td><strong>Mahhi Vij</strong></td><td>In the house — nominated in Week 12 and survived it; declared safe on the eviction night.</td></tr>
+          <tr><td><strong>Qazi Touqeer</strong></td><td>In the house — he was safe in Week 12.</td></tr>
+          <tr><td><strong>ScoutOP</strong></td><td><strong>Nominated — for the rest of the season</strong> under his Episode 68 punishments, so he faces the Week 14 vote too. He was declared safe on the Week 12 eviction night.</td></tr>
+          <tr><td><strong>Uditi Singh</strong></td><td>In the house — the house captain (won the captaincy task in Episode 74).</td></tr>
+          <tr><td><strong>Yung DSA</strong></td><td>In the house — he was safe in Week 12.</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "What Happens Next",
+      "Week 13 first, then the Week 14 nominations",
+      `<p><strong>Week 13 plays out first:</strong> its nominations are decided in Monday's episode (30 November 2026), the nominees face the official public vote, and the week ends at the next Weekend Ka Vaar.</p>
+    <p><strong>Then Week 14:</strong> once the Week 13 result is confirmed, the Week 14 nominations follow — and this page will narrow to the confirmed nominees. The official vote, where opened by the show, is only on JioCinema / JioHotstar inside the window announced on air. The Open Poll at the top of this page stays open throughout — it is audience sentiment only and does not decide who is nominated or evicted.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss 20 pages",
+      `<ul>
+      <li><a href="/bigg-boss-20-voting-week-13/"><strong>Week 13 Voting</strong></a> — the current week's Open Poll over the nine housemates still in the house.</li>
+      <li><a href="/bigg-boss-20-voting-week-12/"><strong>Week 12 Voting</strong></a> — the nominees Open Poll and the Love Gill eviction result.</li>
+      <li><a href="/bigg-boss-20-voting/"><strong>Bigg Boss 20 Weekly Voting Hub</strong></a> — the season Open Poll, this week's panel and the week-by-week archives.</li>
       <li><a href="/bigg-boss-20-eviction-list/"><strong>Bigg Boss 20 Eviction List</strong></a> — every confirmed exit of the season, week by week.</li>
     </ul>`
     )
@@ -4804,6 +4889,67 @@ function renderWeek13Faq() {
         <summary>When will this page be updated?</summary>
         <div class="bb-faq-body">
           <p>It will be updated with the confirmed Week 13 nominees once they are announced in Monday's episode (30 November 2026), and again with the Week 13 result once that is confirmed on air. The Open Poll stays open.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
+function renderWeek14Faq() {
+  const poll = pollBySlug.get("bigg-boss-20-voting-week-14");
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Bigg Boss 20 Week 14 Voting FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>Have the Week 14 nominations been announced?</summary>
+        <div class="bb-faq-body">
+          <p>Not yet — Week 13 is still running. Its nominations are decided in Monday's episode (30 November 2026), its result comes at the next Weekend Ka Vaar, and the Week 14 nominations follow after that. Until then, this page's Open Poll covers all nine housemates still in the house, and it will narrow to the confirmed nominees once they are announced. ScoutOP is already on the list under his season-long nomination (Episode 68 punishments).</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Why is the Week 14 page open already?</summary>
+        <div class="bb-faq-body">
+          <p>VisitBest opens the next week's page early so readers can back their housemates without a gap between weeks. Nothing on it is a nomination list or a result: the Week 14 picture settles only after the Week 13 result is confirmed on air, and this page is updated at each step.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is still in the house?</summary>
+        <div class="bb-faq-body">
+          <p>Nine housemates: Mahhi Vij, Kanika Mann, Aamrapali Dubey, Arishfa Khan, Gullu (Kushal Tanwar), ScoutOP, Yung DSA, Qazi Touqeer and captain Uditi Singh. Love Gill was evicted in Week 12.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who was evicted in Week 12?</summary>
+        <div class="bb-faq-body">
+          <p>Love Gill. Salman Khan announced her eviction at the Weekend Ka Vaar in Episode 85 (Sunday 29 November 2026), after a detonator task with Gullu and Kanika Mann — Love Gill's detonator burst — and she left through a special tunnel without bidding goodbye. Mahhi Vij, Aamrapali Dubey and ScoutOP were declared safe on the night.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is currently leading the Week 14 Open Poll?</summary>
+        <div class="bb-faq-body">
+          <p>${poll.leaderNote} This is Open Poll audience sentiment only — it is not official voting and does not decide evictions.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>How does official Bigg Boss 20 voting work, and how is it different from the VisitBest poll?</summary>
+        <div class="bb-faq-body">
+          <p>Official voting, where opened by the show, is only through the official platform — JioCinema / JioHotstar — as announced on Colors TV / JioHotstar during the episode, under the rules and limits shown there. The VisitBest Open Poll is separate: it is an opinion poll for audience sentiment only, it is not official voting, and it does not decide nominations or evictions.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>When is the Bigg Boss 20 finale?</summary>
+        <div class="bb-faq-body">
+          <p>India TV News reported on 29 November 2026 that the finale is on 20 December 2026. The channel itself has not announced the date on air, so treat 20 December as reported rather than officially confirmed — the finale page carries the full position.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>When will this page be updated?</summary>
+        <div class="bb-faq-body">
+          <p>It will be updated with the Week 13 result once that is confirmed on air, and again with the confirmed Week 14 nominees once they are announced. The Open Poll stays open.</p>
         </div>
       </details>
     </div>
@@ -6183,6 +6329,55 @@ function renderWeek13Sections(poll) {
   return (
     storySection("The Housemates", "Meet the nine still in the house — Week 13", `<p>Nine housemates are left after Love Gill's Week 12 eviction (Episode 85, 29 November 2026). Here is each one's season so far — and what carries them into Week 13.</p>` + profiles) +
     storySection("Nominations", "Week 13 nominations — decided Monday", `<p>The Week 13 nominations are decided in Monday's episode (30 November 2026). Until then, only ScoutOP is a confirmed nominee — nominated for the rest of the season under his Episode 68 punishments — and only captain Uditi Singh is guaranteed safe. This page will narrow to the confirmed nominees once they are announced, and the Open Poll above will follow.</p>`)
+  );
+}
+
+const WEEK14_NOW = {
+  "qazi-touqeer": "The season's Open Poll leader — carrying the broadest sentiment into the final stretch.",
+  "scout": "Nominated for the rest of the season — every week is a public vote for him now.",
+  "gullu": "The house's comedy engine — survived the Week 12 vote and rolls on towards the finale.",
+  "yung-dsa": "The loyalty player — safe in Week 12, and one of the loudest voices in the house.",
+  "kanika-mann": "The ex-captain — survived the Week 12 vote and still standing.",
+  "mahhi-vij": "The season's great survivor — declared safe on the Week 12 eviction night.",
+  "amrapali-dubey": "The Bhojpuri superstar — nominated in every week from 7 to 12 and still standing.",
+  "arishfa-khan": "The house's own choice — a Week 10 captain with the season's biggest digital following.",
+  "uditi-singh": "The current captain (since Episode 74) — how long the badge lasts from here is decided week by week.",
+};
+
+function renderWeek14Sections(poll) {
+  if (poll.slug !== "bigg-boss-20-voting-week-14") return "";
+  const order = ["qazi-touqeer", "scout", "gullu", "yung-dsa", "kanika-mann", "mahhi-vij", "amrapali-dubey", "arishfa-khan", "uditi-singh"];
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const profiles = order
+    .map((id, i) => {
+      const c = contestants.find((x) => x.id === id);
+      if (!c) return "";
+      const votes = (poll.voteDistribution || {})[id];
+      const bio = [["Known for", c.role], ["From", c.city]];
+      if (c.age) bio.push(["Age", String(c.age)]);
+      bio.push(["Week 14 status", id === "scout" ? "Nominated — for the rest of the season" : id === "uditi-singh" ? "Captain — the current captain" : "In the house"]);
+      if (votes) bio.push(["Fan votes on this page", fmt(votes)]);
+      const bullets = [c.highlight, c.trend].filter(Boolean).map((b) => `<li>${b}</li>`).join("");
+      return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${c.name}</h3>
+      <p class="bb-placing">${id === "scout" ? "Nominated — rest of the season" : id === "uditi-singh" ? "Captain — current captain" : "In the house — Week 14"}</p>
+      <div class="bb-profile-cols">
+        ${renderStoryPhoto(c.image, c.name, `${c.name} — still in the Bigg Boss 20 house`)}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${c.alias || c.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${c.bio}</p>
+      <ul>${bullets}</ul>
+      <p class="bb-nowline"><strong>Now:</strong> ${WEEK14_NOW[id] || ""}</p>
+    </div>`;
+    })
+    .join("");
+  return (
+    storySection("The Housemates", "Meet the nine still in the house — Week 14", `<p>Nine housemates are left after Love Gill's Week 12 eviction (Episode 85, 29 November 2026). Week 13 is still running, so this is the field as it stands going towards Week 14 — each one's season so far, and what carries them towards the finale.</p>` + profiles) +
+    storySection("Nominations", "Week 14 nominations — still to come", `<p>The Week 14 nominations are not announced yet — they follow the Week 13 result, and Week 13's own nominations are only decided in Monday's episode (30 November 2026). Until the Week 14 list is confirmed on air, only ScoutOP is a confirmed Week 14 nominee — nominated for the rest of the season under his Episode 68 punishments. This page will narrow to the confirmed nominees once they are announced, and the Open Poll above will follow.</p>`)
   );
 }
 
@@ -12867,7 +13062,7 @@ export function renderBiggBossPollPage(poll) {
     ${poll.slug === "bigg-boss-20-eviction-list" ? renderEvictionListSections() : ""}
     ${poll.slug === "bigg-boss-20-scout-shaves-head" ? renderScoutHeadShaveSections() : ""}
     ${poll.slug === "bigg-boss-20-weekend-ka-vaar-episodes-70-71" ? renderWkvWeek10Sections() : ""}
-    ${poll.slug === "bigg-boss-20-voting-week-11" ? renderWeek11VotingSections() : ""}${poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12VotingSections() : ""}${poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13VotingSections() : ""}
+    ${poll.slug === "bigg-boss-20-voting-week-11" ? renderWeek11VotingSections() : ""}${poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12VotingSections() : ""}${poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13VotingSections() : ""}${poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14VotingSections() : ""}
     ${poll.slug === "who-will-win-bigg-boss-20" ? renderWhoWillWinSections() : ""}
     ${poll.slug === "bigg-boss-voting" ? renderVotingHubSections() : ""}
     ${poll.slug === "bigg-boss-17-voting" ? renderSeason17Sections() : ""}
@@ -12893,7 +13088,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWhoWillWinProfiles(poll)}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -12921,7 +13116,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : renderFaqSection(poll)}
   </div>
   `;
 }
