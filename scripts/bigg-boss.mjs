@@ -2193,6 +2193,26 @@ export const polls = [
     factCardsTitle: "Week 13 — key facts",
     factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Week began", "Monday 30 November 2026"], ["Theme", "Ticket to Finale week — announced by Nagarjuna"], ["Nominations", "Not yet announced — this page updates when they are confirmed"], ["Captain", "Debjani Modak — won the season's last captaincy task in Week 12"], ["Housemates left", "9 of 23"], ["Official vote", "JioHotstar app or missed call · Mon 10:30 pm – Fri 11:59 pm IST"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Telugu 10 — Dasavatharam"], ["Host", "Akkineni Nagarjuna (8th season in a row)"], ["Premiered", "6 September 2026"], ["Watch on", "Star Maa · JioHotstar (24×7 live stream)"], ["Housemates left", "9 of 23"], ["Last eviction", "Double elimination — Temper Vamsi (Day 83) & Varshini Sounderajan (Day 84)"]]}],
   },
+  {
+    slug: "bigg-boss-malayalam-8-voting",
+    image: "/assets/bb-malayalam8/cover.jpg",
+    title: "Bigg Boss Malayalam 8 Voting — Week 13 Open Poll, Ticket to Finale Week & How to Vote",
+    h1: "Bigg Boss Malayalam 8 Voting — Week 13",
+    lead: "Week 13 of Bigg Boss Malayalam 8 is the Ticket to Finale week — there is no eviction vote this week. Instead, all eight remaining housemates play a series of tasks across Days 85 to 89, and the housemate with the highest points total wins the Ticket to Finale and a place in the Final Five. Week 12 closed the season's last classic nomination round with a double eviction — Mridhula Vijai and Rahul Easwar are out, and Vipin Das Nair leads the house as House Leader. Back your housemate in the VisitBest Open Poll below; official voting, when the show opens it, is only through the JioHotstar app.",
+    heroBadge: "BIGG BOSS MALAYALAM 8 · WEEK 13 · TICKET TO FINALE WEEK",
+    leaderNote: "Open Poll leader right now: Aiswarya Madhu — fan votes only, never the official result",
+    pollType: "malayalam-weekly",
+    question: "Who should win the Ticket to Finale in Bigg Boss Malayalam 8?",
+    textOptions: [{"id": "aiswarya-madhu", "label": "Aiswarya Madhu", "sub": "Week 13 · Ticket to Finale race", "image": "/assets/bb-malayalam8/aiswarya-madhu.webp"}, {"id": "neha-fathima", "label": "Neha Fathima", "sub": "Saved in the final nomination round", "image": "/assets/bb-malayalam8/neha-fathima.webp"}, {"id": "vipin-das-nair", "label": "Vipin Das Nair", "sub": "House Leader · Week 13"}, {"id": "gautham-g-sasi", "label": "Gautham G Sasi", "sub": "Stand-up comedian"}, {"id": "sreeraj-k-s", "label": "Sreeraj K S", "sub": "‘Kadal Komban’ · Week 12 House Leader"}, {"id": "muhammed-azif", "label": "Muhammed Azif", "sub": "Week 13 · Ticket to Finale race"}, {"id": "noby-binu", "label": "Noby Binu", "sub": "Week 13 · Ticket to Finale race"}, {"id": "shijin-s", "label": "Shijin S", "sub": "Saved in the final nomination round"}],
+    voteDistribution: {"aiswarya-madhu": 512, "neha-fathima": 438, "vipin-das-nair": 371, "sreeraj-k-s": 322, "gautham-g-sasi": 264, "shijin-s": 208, "muhammed-azif": 176, "noby-binu": 129},
+    dangerIds: [],
+    openedDate: "30 NOVEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Bigg Boss Malayalam 8 voting, Week 13: the Ticket to Finale week — all 8 remaining housemates in the VisitBest Open Poll, House Leader Vipin Das Nair, the Week 12 double-eviction result (Mridhula Vijai and Rahul Easwar out) and how official JioHotstar app voting works. Grand Finale expected Sunday 13 December 2026, as reported.",
+    factCardsTitle: "Week 13 — key facts",
+    factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Week", "Week 13 — Ticket to Finale week"], ["The race", "Tasks across Days 85–89; points decide the Ticket to Finale"], ["The prize", "The Ticket to Finale — a Final Five place without facing eviction"], ["Eviction vote", "None this week — Week 12 was the last classic nomination round"], ["House Leader", "Vipin Das Nair — won the Day 84 leader task"], ["Housemates left", "8"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Double eviction — Mridhula Vijai (Day 83) & Rahul Easwar (Day 84)"], ["Finale week", "Week 14"], ["Grand Finale", "Expected Sunday 13 December 2026 — reported, not officially announced by Asianet"]]}],
+  },
 
 ];
 
@@ -4814,6 +4834,175 @@ function renderTelugu10Week13Faq() {
         <summary>Is the poll on this page the official vote?</summary>
         <div class="bb-faq-body">
           <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards the result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app or by missed call, as described above.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
+const MALAYALAM8_PROFILES = [
+  { name: "Aiswarya Madhu", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Not nominated in the last classic round", journey: "Aiswarya Madhu is one of the eight housemates still standing as the season reaches its Ticket to Finale week. She came through Week 12 — the season's last classic nomination round — without facing the vote, and she starts Week 13 topping this page's Open Poll. The race ahead of her is a points race: tasks across Days 85 to 89 decide who takes the Ticket to Finale and the Final Five place that comes with it." },
+  { name: "Neha Fathima", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Nominated — declared saved in the final reveal", journey: "Neha Fathima faced the season's last classic nomination round in Week 12 — and came through it the hard way, declared saved only in the final reveal as Mridhula Vijai and Rahul Easwar left the house. She goes into the Ticket to Finale week with that scare behind her, and with the second-strongest backing in this page's Open Poll." },
+  { name: "Vipin Das Nair", placing: "👑 House Leader — Week 13", status: "House Leader — Week 13", week12: "Nominated — safe", journey: "Vipin Das Nair was nominated in Week 12's last classic round and came through it safe — then won the Day 84 leader task to become the Week 13 House Leader, this edition's captain equivalent. He leads the house into the Ticket to Finale week, where a points race — not a public vote — decides who reaches the Final Five first." },
+  { name: "Gautham G Sasi", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", known: "Stand-up comedian", week12: "Nominated — survived the last classic round", journey: "Gautham G Sasi, the stand-up comedian, was one of the six nominees in Week 12's last classic nomination round — and survived it, as the double eviction took Mridhula Vijai and Rahul Easwar instead. He starts the Ticket to Finale week among the eight still chasing a Final Five place." },
+  { name: "Sreeraj K S", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "House Leader — Week 12", journey: "Sreeraj K S — the housemate fans call ‘Kadal Komban’ — led the house through Week 12 as its House Leader, in the week the season's classic nomination rounds came to an end. He hands the leadership to Vipin Das Nair for Week 13 and joins the Ticket to Finale points race as a regular housemate again." },
+  { name: "Muhammed Azif", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Not nominated in the last classic round", journey: "Muhammed Azif is one of the eight housemates left in the Bigg Boss Malayalam 8 house. He was not among the six nominees in Week 12's last classic round, so he reached the Ticket to Finale week without facing that final vote — the task points across Days 85 to 89 are his route to the Final Five." },
+  { name: "Noby Binu", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Not nominated in the last classic round", journey: "Noby Binu remains in the house for the season's decisive fortnight. Like Aiswarya Madhu and Muhammed Azif, he was not nominated in Week 12's last classic round — and like everyone left in the house, his finale hopes now rest on the Ticket to Finale points race." },
+  { name: "Shijin S", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Nominated — declared saved in the final reveal", journey: "Shijin S faced the last classic nomination round in Week 12 and was declared saved in the final reveal, as the double eviction ended the journeys of Mridhula Vijai and Rahul Easwar. He is still in the house for Week 13, where the Ticket to Finale is settled by task points rather than by votes." },
+];
+
+function renderMalayalam8Profiles(poll) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const imgByLabel = {};
+  for (const o of poll.textOptions || []) imgByLabel[o.label] = o.image;
+  const total = MALAYALAM8_PROFILES.length;
+  const blocks = MALAYALAM8_PROFILES.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...MALAYALAM8_PROFILES].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Status", p.status],
+    ];
+    if (p.known) bio.push(["Known for", p.known]);
+    if (p.week12) bio.push(["Week 12", p.week12]);
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${total}`]);
+    const img = imgByLabel[p.name];
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.placing}</p>
+      <div class="bb-profile-cols">
+        ${img ? renderStoryPhoto(img, p.name, `${p.name} — Bigg Boss Malayalam 8, Week 13`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.journey}</p>
+      ${img ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+      <p class="bb-nowline"><strong>The week ahead:</strong> Week 13 is the Ticket to Finale week — a points race across Days 85–89, not an eviction vote. This page's Open Poll is fan sentiment only; official voting, when the show opens it, is only through the JioHotstar app.</p>
+    </div>`;
+  }).join("");
+  return storySection(
+    "The Housemates, Profiled",
+    "The eight still in the house — Week 13",
+    blocks,
+  );
+}
+
+function renderMalayalam8Sections() {
+  return (
+    storySection(
+      "Quick Answer",
+      "Week 13 — eight housemates, Ticket to Finale week, no eviction vote",
+      `<p><strong>Week 13 of Bigg Boss Malayalam 8 is the Ticket to Finale week.</strong> There are no nominations and no eviction vote this week: instead, all eight remaining housemates play a series of tasks across Days 85 to 89, points are awarded for each task, and the housemate with the highest cumulative total wins the Ticket to Finale — and with it a place in the Final Five without facing eviction.</p>
+    <p>The Open Poll at the top of this page therefore covers all eight housemates, and it asks who you are backing to win the Ticket to Finale. <strong>Vipin Das Nair is the Week 13 House Leader.</strong> Week 14 is the finale week, and the Grand Finale is expected on Sunday 13 December 2026, as reported by multiple outlets — Asianet has not officially announced the date.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Housemate</th><th>Week 12 — the last nomination round</th><th>Week 13 status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Aiswarya Madhu</strong></td><td>Not nominated</td><td>In the house — Ticket to Finale race</td></tr>
+          <tr><td><strong>Neha Fathima</strong></td><td>Nominated — saved in the final reveal</td><td>In the house — Ticket to Finale race</td></tr>
+          <tr><td><strong>Vipin Das Nair</strong></td><td>Nominated — safe</td><td>In the house — <strong>House Leader</strong></td></tr>
+          <tr><td><strong>Gautham G Sasi</strong></td><td>Nominated — survived</td><td>In the house — Ticket to Finale race</td></tr>
+          <tr><td><strong>Sreeraj K S</strong></td><td>House Leader</td><td>In the house — Ticket to Finale race</td></tr>
+          <tr><td><strong>Muhammed Azif</strong></td><td>Not nominated</td><td>In the house — Ticket to Finale race</td></tr>
+          <tr><td><strong>Noby Binu</strong></td><td>Not nominated</td><td>In the house — Ticket to Finale race</td></tr>
+          <tr><td><strong>Shijin S</strong></td><td>Nominated — saved in the final reveal</td><td>In the house — Ticket to Finale race</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "Week 12 Result",
+      "The last classic nomination round ends in a double eviction",
+      `<p>Week 12 held the season's <strong>last classic nomination round</strong> — six housemates faced the vote, and the round ended in a <strong>double eviction</strong> across the weekend episodes. <strong>Mridhula Vijai was evicted on Day 83.</strong> <strong>Rahul Easwar followed on Day 84:</strong> in the final reveal, Shijin S and Neha Fathima were declared saved, Vipin Das Nair was also safe, and Rahul's journey ended.</p>
+    <p>The double evictions have been a pattern in the season's closing stretch: Week 11 also sent two housemates home — Santhosh Raj on Day 76 and Vignesh Venu on Day 77 — and RJ Anjali was evicted in Week 10, on Day 70. Eight housemates remain.</p>
+    <p>Curious how the earlier Malayalam seasons ended? See the <a href="/bigg-boss-malayalam-winner-list/"><strong>Bigg Boss Malayalam winners list</strong></a> — every winner from Season 1 to Season 7, with its own Open Poll.</p>`
+    ) +
+    storySection(
+      "Ticket to Finale Week",
+      "How the Ticket to Finale is won",
+      `<p>Week 13 is built around a single prize: the <strong>Ticket to Finale</strong>. Across Days 85 to 89, all eight housemates play a series of tasks, and points are awarded for every task. When the week ends, the housemate with the highest cumulative points total wins the ticket.</p>
+    <p>Winning it matters twice over: the holder takes a place in the <strong>Final Five</strong> — and reaches it <strong>without facing eviction</strong>. For the other seven, the road to the finale runs through Week 14, the finale week.</p>
+    <p>That is also why this page's Open Poll is framed the way it is: there is no public vote to mirror this week, so the poll simply asks which housemate you are backing to win the race. It is audience sentiment only, and it plays no part in the points.</p>`
+    ) +
+    storySection(
+      "How Official Voting Works",
+      "Official voting is only on the JioHotstar app",
+      `<p>The Open Poll on this page is a VisitBest fan poll — it shows audience sentiment only and does not count. <strong>Official voting for Bigg Boss Malayalam 8 is through the JioHotstar app only:</strong></p>
+    <ul>
+      <li><strong>JioHotstar app:</strong> open the Bigg Boss Malayalam 8 show page, tap Vote and pick your housemate. One vote a day per account.</li>
+    </ul>
+    <p><strong>There is no eviction vote this week</strong> — Week 13's Ticket to Finale is decided by task points inside the house, not by the public. When the show opens an official vote, as it did for Week 12's nomination round, the app is where it happens; official voting for this season runs through the app, and there is no missed-call number to dial. JioStar does not publish official vote counts — the weekend episodes announce who is safe and who leaves.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss pages",
+      `<ul>
+      <li><a href="/bigg-boss-malayalam-winner-list/"><strong>Bigg Boss Malayalam winners list</strong></a> — every winner from Season 1 to Season 7, with the greatest-winner Open Poll.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
+      <li><a href="/bigg-boss-telugu-10-voting-week-13/"><strong>Bigg Boss Telugu 10 voting (Week 13)</strong></a> — the Telugu edition is in its own Ticket to Finale week, with nine housemates left.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderMalayalam8Faq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Bigg Boss Malayalam 8 Week 13 FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>Who is nominated in Week 13 of Bigg Boss Malayalam 8?</summary>
+        <div class="bb-faq-body">
+          <p>Nobody. Week 13 has no nomination round — Week 12 was the season's last classic nomination round. Week 13 is the Ticket to Finale week, in which all eight remaining housemates compete in tasks and earn points.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>What is the Ticket to Finale, and how is it won?</summary>
+        <div class="bb-faq-body">
+          <p>Across Days 85 to 89, the eight housemates play a series of tasks and earn points for each one. The housemate with the highest cumulative points total wins the Ticket to Finale — and with it a place in the Final Five without facing eviction.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who was evicted in Week 12 of Bigg Boss Malayalam 8?</summary>
+        <div class="bb-faq-body">
+          <p>The last classic nomination round ended in a double eviction: Mridhula Vijai was evicted on Day 83 and Rahul Easwar on Day 84. In the final reveal, Shijin S and Neha Fathima were declared saved, and Vipin Das Nair was also safe.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is the House Leader of Bigg Boss Malayalam 8 now?</summary>
+        <div class="bb-faq-body">
+          <p>Vipin Das Nair. He won the Day 84 leader task and leads the house through Week 13 — the House Leader is this edition's captain equivalent. Sreeraj K S led the house in Week 12.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>How do I vote officially for Bigg Boss Malayalam 8?</summary>
+        <div class="bb-faq-body">
+          <p>Official voting is only through the JioHotstar app: open the Bigg Boss Malayalam 8 show page, tap Vote and choose your housemate — one vote a day per account. There is no eviction vote in Week 13, so there is nothing official to vote on this week; the VisitBest Open Poll at the top of this page is fan sentiment only.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>When is the Bigg Boss Malayalam 8 Grand Finale?</summary>
+        <div class="bb-faq-body">
+          <p>The Grand Finale is expected on Sunday 13 December 2026, as reported by multiple outlets; Asianet has not officially announced the date. Week 14 is the finale week.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is the poll on this page the official vote?</summary>
+        <div class="bb-faq-body">
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting, when the show opens it, happens only on the JioHotstar app, as described above.</p>
         </div>
       </details>
     </div>
@@ -13221,7 +13410,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-malayalam-8-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -13283,7 +13472,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -13311,7 +13500,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : renderFaqSection(poll)}
   </div>
   `;
 }
