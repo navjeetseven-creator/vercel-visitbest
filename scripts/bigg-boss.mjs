@@ -1132,7 +1132,7 @@ export const polls = [
   {
     slug: "bigg-boss-voting",
     factCardsTitle: "All seasons — key facts",
-    factCards: [{"name": "📋 The hub at a glance", "rows": [["Season pages", "22 — Hindi Seasons 1–19 + OTT 1–3"], ["Winner lists", "6 — Hindi, Telugu, Marathi, Kannada, Malayalam + the BB17 vote list"], ["Ultimate fan vote leader", "Sidharth Shukla (Open Poll)"], ["Currently running", "Bigg Boss 20 — Week 13"]]}],
+    factCards: [{"name": "📋 The hub at a glance", "rows": [["Season pages", "22 — Hindi Seasons 1–19 + OTT 1–3"], ["Winner lists", "6 — Hindi, Telugu, Marathi, Kannada, Malayalam + the BB17 vote list"], ["Ultimate fan vote leader", "Sidharth Shukla (Open Poll)"], ["Currently running", "Bigg Boss 20 — Week 14"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-voting.jpg",
     title: "Bigg Boss Voting — All Seasons Hub, Ultimate Winner Poll & Voting Results Today",
     h1: "Bigg Boss Voting — All Seasons Voting Hub & Ultimate Winner Poll",
@@ -2505,6 +2505,7 @@ function renderPollPills(currentSlug) {
     ["bigg-boss-20-voting-week-11", "🗳️ Week 11 Voting"],
     ["bigg-boss-20-voting-week-12", "🗳️ Week 12 Voting"],
     ["bigg-boss-20-voting-week-13", "🗳️ Week 13 Voting"],
+    ["bigg-boss-20-voting-week-14", "🗳️ Week 14 Voting"],
     ["who-will-win-bigg-boss-20", "🏆 Who Will Win BB20?"],
     ["bigg-boss-20-top-5-contestants", "🔝 Top 5 Contestants"],
     ["bigg-boss-20-voting-trend", "📈 Voting Trend Today"],
@@ -2515,6 +2516,10 @@ function renderPollPills(currentSlug) {
     ["bigg-boss-marathi-winner-list", "🏆 Marathi Winners"],
     ["bigg-boss-kannada-winner-list", "🏆 Kannada Winners"],
     ["bigg-boss-malayalam-winner-list", "🏆 Malayalam Winners"],
+    ["bigg-boss-telugu-10-voting-week-13", "🗳️ Telugu 10 Week 13 Voting"],
+    ["bigg-boss-malayalam-8-voting", "🗳️ Malayalam 8 Voting"],
+    ["bigg-boss-tamil-10-voting", "🗳️ Tamil 10 Voting"],
+    ["bigg-boss-bangla-3-voting", "🗳️ Bangla 3 Voting"],
     ["bigg-boss-17-winner-2024-vote-list", "🏆 BB17 Vote List"],
     ["bigg-boss-17-voting", "🗳️ Bigg Boss 17 Voting"],
     ["bigg-boss-19-voting", "🗳️ Bigg Boss 19 Voting"],
@@ -6508,12 +6513,12 @@ const VOTING_HUB_SEASONS = [
 ];
 
 function renderVotingHubSections() {
-  const week13 = pollBySlug.get("bigg-boss-20-voting-week-13");
+  const week14 = pollBySlug.get("bigg-boss-20-voting-week-14");
   const winnerRace = pollBySlug.get("who-will-win-bigg-boss-20");
-  const w13 = getPollStats(week13);
+  const w14 = getPollStats(week14);
   const win = getPollStats(winnerRace);
   const fmt = (n) => n.toLocaleString("en-IN");
-  const w13Leader = w13.list[0];
+  const w14Leader = w14.list[0];
   const winLeader = win.list[0];
   const seasonCards = [...VOTING_HUB_SEASONS]
     .reverse()
@@ -6541,12 +6546,12 @@ function renderVotingHubSections() {
     storySection(
       "Voting Results Today",
       "Bigg Boss 20 voting results today — as the Open Polls stand",
-      `<p>Two VisitBest Open Polls are live for Bigg Boss 20 right now. These are their leaders as the standings stand — VisitBest Open Poll numbers only, updated as readers vote. They are audience sentiment, not the show's official count: the Week 13 eviction itself is decided by the official vote and announced at Weekend Ka Vaar.</p>
+      `<p>Two VisitBest Open Polls are live for Bigg Boss 20 right now. These are their leaders as the standings stand — VisitBest Open Poll numbers only, updated as readers vote. They are audience sentiment, not the show's official count: the Week 14 eviction itself is decided by the official vote and announced at Weekend Ka Vaar.</p>
       <div class="bb-steps-grid">
         <div class="bb-step-card">
-          <div class="bb-step-num">W13</div>
-          <h3>Week 13 eviction poll — ${w13Leader.name} leads</h3>
-          <p>${fmt(w13Leader.votes)} Open Poll votes (${w13Leader.pctStr} of ${fmt(w13.total)} cast so far). <a href="/bigg-boss-20-voting-week-13/"><strong>Vote in the Week 13 Open Poll →</strong></a></p>
+          <div class="bb-step-num">W14</div>
+          <h3>Week 14 eviction poll — ${w14Leader.name} leads</h3>
+          <p>${fmt(w14Leader.votes)} Open Poll votes (${w14Leader.pctStr} of ${fmt(w14.total)} cast so far). <a href="/bigg-boss-20-voting-week-14/"><strong>Vote in the Week 14 Open Poll →</strong></a></p>
         </div>
         <div class="bb-step-card">
           <div class="bb-step-num">🏆</div>
@@ -6554,7 +6559,39 @@ function renderVotingHubSections() {
           <p>${fmt(winLeader.votes)} Open Poll votes (${winLeader.pctStr} of ${fmt(win.total)}) in the who-will-win poll. <a href="/who-will-win-bigg-boss-20/"><strong>See the winner prediction →</strong></a></p>
         </div>
       </div>
-      <p style="margin-top:1rem;">Full standings across the week, the season and the winner race: <a href="/bigg-boss-20-voting-trend/">today's voting trend</a> · <a href="/bigg-boss-20-voting/">the Bigg Boss 20 voting hub</a>.</p>
+      <p style="margin-top:1rem;">Full standings across the week, the season and the winner race: <a href="/bigg-boss-20-voting-trend/">today's voting trend</a> · <a href="/bigg-boss-20-voting/">the Bigg Boss 20 voting hub</a> · <a href="/bigg-boss-20-voting-week-13/">the Week 13 Open Poll</a>.</p>
+      ${HUB_DISCLAIMER_BOX}`,
+    ) +
+    storySection(
+      "Regional Bigg Boss",
+      "Regional Bigg Boss voting — the live Telugu, Malayalam, Tamil and Bangla seasons",
+      `<p>Four regional Bigg Boss seasons are running alongside Bigg Boss 20, and each one has its own VisitBest voting page with an Open Poll over its current housemates or finalists. These are audience sentiment polls, like every poll on this site — official voting for the regional seasons is only on JioHotstar, as announced on air.</p>
+      <div class="bb-steps-grid">
+        <a class="bb-step-card" href="/bigg-boss-telugu-10-voting-week-13/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">TEL</div>
+          <h3>Bigg Boss Telugu 10 · Week 13</h3>
+          <p>Telugu 10 is in its Ticket to Finale week — the Week 13 Open Poll covers the housemates still in the house.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Telugu 10 Week 13 page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/bigg-boss-malayalam-8-voting/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">MAL</div>
+          <h3>Bigg Boss Malayalam 8 · Week 13</h3>
+          <p>Malayalam 8 is in its Ticket to Finale week too, with the grand finale expected on 13 December 2026.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Malayalam 8 page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/bigg-boss-tamil-10-voting/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">TAM</div>
+          <h3>Bigg Boss Tamil 10 · Week 13</h3>
+          <p>The whole house is nominated in Tamil 10's Week 13 — all eight remaining housemates face the vote.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Tamil 10 page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/bigg-boss-bangla-3-voting/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">BAN</div>
+          <h3>Bigg Boss Bangla 3 · Finale Week</h3>
+          <p>Bangla 3 is in its finale week: seven finalists, Jeetu Kamal already a confirmed finalist through the Ticket to Finale, and the grand finale on Sunday 6 December 2026.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Bangla 3 page →</strong></p>
+        </a>
+      </div>
       ${HUB_DISCLAIMER_BOX}`,
     ) +
     storySection(
@@ -6565,7 +6602,7 @@ function renderVotingHubSections() {
         <a class="bb-step-card" href="/bigg-boss-20-voting/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">S20</div>
           <h3>Season 20 · 2026 — LIVE NOW</h3>
-          <p>The current season, hosted by Salman Khan. The Week 13 Open Poll is open and the winner is decided at the finale.</p>
+          <p>The current season, hosted by Salman Khan. The Week 14 Open Poll is open, nine housemates are left, and the grand finale is reported for 20 December 2026.</p>
           <p style="margin-top:0.5rem;"><strong>Open the Bigg Boss 20 voting hub →</strong></p>
         </a>
         ${seasonCards}
@@ -6598,6 +6635,12 @@ function renderVotingHubSections() {
           <h3>Week 13 Voting</h3>
           <p>The Week 13 Open Poll — all nine housemates still in the house, after Love Gill's Week 12 eviction (Episode 85, 29 November 2026).</p>
           <span class="bb-related-link">Open the Week 13 page →</span>
+        </a>
+        <a class="bb-related-card" href="/bigg-boss-20-voting-week-14/">
+          <span class="bb-related-emoji">🗳️</span>
+          <h3>Week 14 Voting</h3>
+          <p>The current week's Open Poll — the same nine housemates, with captain Uditi Singh, as the season moves towards the grand finale reported for 20 December 2026.</p>
+          <span class="bb-related-link">Open the Week 14 page →</span>
         </a>
         <a class="bb-related-card" href="/bigg-boss-20-voting-trend/">
           <span class="bb-related-emoji">📈</span>
@@ -6657,7 +6700,7 @@ function renderVotingHubFaq() {
       <details class="bb-faq-item">
         <summary>Where do I vote for this week's Bigg Boss 20 eviction?</summary>
         <div class="bb-faq-body">
-          <p>For the Open Poll, use the <a href="/bigg-boss-20-voting/">Bigg Boss 20 voting hub</a> or the <a href="/bigg-boss-20-voting-week-13/">Week 13 voting page</a> — both are free and take a few seconds. The vote that actually decides the eviction is the official vote on JioCinema / JioHotstar, cast inside the window announced on air.</p>
+          <p>For the Open Poll, use the <a href="/bigg-boss-20-voting/">Bigg Boss 20 voting hub</a> or the <a href="/bigg-boss-20-voting-week-14/">Week 14 voting page</a> — both are free and take a few seconds. The vote that actually decides the eviction is the official vote on JioCinema / JioHotstar, cast inside the window announced on air.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -7858,6 +7901,13 @@ function renderMalayalamWinnersSections() {
       renderRegionalWinnerProfiles(MALAYALAM_WINNERS, "bigg-boss-malayalam-winner-list"),
     ) +
     renderSeasonLinksRow([
+      {
+        href: "/bigg-boss-malayalam-8-voting/",
+        emoji: "🗳️",
+        title: "Bigg Boss Malayalam 8 Voting — Week 13",
+        text: "The current Malayalam season is in its Ticket to Finale week: the Week 13 Open Poll over the housemates still in the house, how official voting works, and the finale expected on 13 December 2026.",
+        linkText: "Open the Malayalam 8 voting page →",
+      },
       {
         href: "/bigg-boss-winner-list/",
         emoji: "🏆",
