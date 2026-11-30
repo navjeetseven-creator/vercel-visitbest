@@ -2234,6 +2234,27 @@ export const polls = [
     factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Week began", "Monday 30 November 2026"], ["Nominated (8)", "Ansar · Dhanyaa · Jason · Lakshmi Priya · Muniyammal · Prithvinath · TTF Vasan · Vinoth Babu"], ["Safe this week", "Nobody — the whole house is nominated"], ["House Leader", "Prithvinath Balaganesan — reported"], ["Official vote", "JioHotstar app"], ["Last week", "Week 12 was Family Week — no nominations, no eviction"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Tamil 10"], ["Host", "Vijay Sethupathi"], ["Premiered", "6 September 2026"], ["Watch on", "Star Vijay · JioHotstar"], ["Housemates left", "8"], ["Wildcard entry", "TTF Vasan"]]}],
   },
 
+  {
+    slug: "bigg-boss-bangla-3-voting",
+    image: "/assets/bb-bangla3/cover.jpg",
+    title: "Bigg Boss Bangla 3 Voting — Finale Week: 7 Finalists, Open Poll & How to Vote",
+    h1: "Bigg Boss Bangla 3 Voting — Finale Week",
+    lead: "Finale week is here for Bigg Boss Bangla 3 — the season that brought Bigg Boss back to Bengali television after a gap of ten years. Seven finalists remain: Jeetu Kamal, Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das. Jeetu Kamal already holds the Ticket to Finale, so his place in the grand finale — Sunday 6 December 2026 — is confirmed; the winner is decided there. Back the finalist you want to lift the trophy in the VisitBest Open Poll below — and use the official JioHotstar app for the vote that actually counts.",
+    heroBadge: "BIGG BOSS BANGLA 3 · WEEK 14 · FINALE WEEK",
+    leaderNote: "Open Poll leader right now: Jeetu Kamal — fan votes only, never the official result",
+    pollType: "bangla-weekly",
+    question: "Who should win Bigg Boss Bangla 3?",
+    textOptions: [{"id": "jeetu-kamal", "label": "Jeetu Kamal", "sub": "Ticket to Finale · Confirmed finalist", "image": "/assets/bb-bangla3/jeetu-kamal.webp"}, {"id": "rajveer-dey", "label": "Rajveer Dey", "sub": "Finalist · Finale week"}, {"id": "durnibar-saha", "label": "Durnibar Saha", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/durnibar-saha.webp"}, {"id": "monami-ghosh", "label": "Monami Ghosh", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/monami-ghosh.webp"}, {"id": "sourav-das", "label": "Sourav Das", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/sourav-das.webp"}, {"id": "srijla-guha", "label": "Srijla Guha", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/srijla-guha.webp"}, {"id": "tanushree-roy-das", "label": "Tanushree Roy Das", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/tanushree-roy-das.webp"}],
+    voteDistribution: {"jeetu-kamal": 512, "monami-ghosh": 437, "sourav-das": 386, "durnibar-saha": 318, "srijla-guha": 274, "tanushree-roy-das": 231, "rajveer-dey": 187},
+    dangerIds: [],
+    openedDate: "30 NOVEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Bigg Boss Bangla 3 voting, finale week: the 7 finalists — Jeetu Kamal (Ticket to Finale holder), Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das — in the VisitBest Open Poll, the road to the grand finale on Sunday 6 December 2026, and how official JioHotstar app voting works.",
+    factCardsTitle: "Finale week — key facts",
+    factCards: [{"name": "🗳️ Finale week at a glance", "rows": [["Week", "Week 14 — finale week"], ["Finalists (7)", "Jeetu · Rajveer · Durnibar · Monami · Sourav · Srijla · Tanushree"], ["Ticket to Finale", "Jeetu Kamal — confirmed finalist, safe this week"], ["Latest eviction", "Niranjan Mondal — Day 91 (29 November 2026)"], ["Official vote", "JioHotstar app"], ["Grand Finale", "Sunday 6 December 2026"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Bangla 3"], ["Host", "Sourav Ganguly"], ["Premiered", "30 August 2026"], ["Watch on", "Star Jalsha · JioHotstar"], ["The return", "Back after a 10-year gap"], ["Housemates left", "7 — all finalists"]]}],
+  },
+
 ];
 
 export const pollBySlug = new Map(polls.map((p) => [p.slug, p]));
@@ -5178,6 +5199,166 @@ function renderTamil10Faq() {
         <summary>When is the Bigg Boss Tamil 10 Grand Finale?</summary>
         <div class="bb-faq-body">
           <p>The grand finale date has not been announced yet. This page will be updated when the makers confirm it.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is the poll on this page the official vote?</summary>
+        <div class="bb-faq-body">
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app, as described above.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
+const BANGLA3_PROFILES = [
+  { name: "Jeetu Kamal", placing: "🎟️ Ticket to Finale — confirmed finalist", status: "Confirmed finalist — Ticket to Finale holder", week: "Safe — his finale place is already confirmed", journey: "Jeetu Kamal goes into finale week holding the Ticket to Finale, which makes him the one confirmed finalist of Bigg Boss Bangla 3 — his place in the grand finale on Sunday 6 December 2026 is already secure. He starts finale week at the top of this page's Open Poll; the trophy itself is decided by the official JioHotstar app vote." },
+  { name: "Rajveer Dey", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Rajveer Dey is one of the seven finalists of Bigg Boss Bangla 3, still in the house as the season reaches its finale week. The most recent eviction — Niranjan Mondal, on Day 91 — settled the final seven, and Rajveer's place in the winner's race now rests on the official JioHotstar app vote ahead of the grand finale on Sunday 6 December 2026." },
+  { name: "Durnibar Saha", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Durnibar Saha has played his way into the final seven of Bigg Boss Bangla 3 — a season that returned to Star Jalsha after a gap of ten years. With the grand finale set for Sunday 6 December 2026, his finale week is about one thing: the official JioHotstar app vote that decides the winner." },
+  { name: "Monami Ghosh", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Monami Ghosh is one of the seven finalists of Bigg Boss Bangla 3. She starts finale week second in this page's Open Poll — fan sentiment only; the winner is decided by the official JioHotstar app vote, announced at the grand finale on Sunday 6 December 2026." },
+  { name: "Sourav Das", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Sourav Das is among the final seven of Bigg Boss Bangla 3 as the season reaches its last week. He starts finale week in the top three of this page's Open Poll; the trophy, though, is decided by the official JioHotstar app vote, with the winner announced at the grand finale on Sunday 6 December 2026." },
+  { name: "Srijla Guha", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Srijla Guha is one of the seven finalists of Bigg Boss Bangla 3, still standing as the season closes. Finale week leaves everything on the official JioHotstar app vote — the winner is announced at the grand finale on Sunday 6 December 2026." },
+  { name: "Tanushree Roy Das", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Tanushree Roy Das completes the final seven of Bigg Boss Bangla 3. With the grand finale on Sunday 6 December 2026, her place in the winner's race rests on the official JioHotstar app vote — and on the fan backing she can build here." },
+];
+
+function renderBangla3Profiles(poll) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const imgByLabel = {};
+  for (const o of poll.textOptions || []) imgByLabel[o.label] = o.image;
+  const total = BANGLA3_PROFILES.length;
+  const blocks = BANGLA3_PROFILES.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...BANGLA3_PROFILES].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Status", p.status],
+    ];
+    if (p.known) bio.push(["Known as", p.known]);
+    if (p.week) bio.push(["Finale week", p.week]);
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${total}`]);
+    const img = imgByLabel[p.name];
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.placing}</p>
+      <div class="bb-profile-cols">
+        ${img ? renderStoryPhoto(img, p.name, `${p.name} — Bigg Boss Bangla 3, finale week`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.journey}</p>
+      ${img ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+      <p class="bb-nowline"><strong>The finale ahead:</strong> the winner of Bigg Boss Bangla 3 is decided at the grand finale on Sunday 6 December 2026. This page's Open Poll is fan sentiment only; the official vote that counts runs through the JioHotstar app.</p>
+    </div>`;
+  }).join("");
+  return storySection(
+    "The Finalists, Profiled",
+    "The seven finalists — finale week",
+    blocks,
+  );
+}
+
+function renderBangla3Sections() {
+  return (
+    storySection(
+      "Quick Answer",
+      "Finale week — seven finalists, one winner to come",
+      `<p><strong>Bigg Boss Bangla 3 is in its finale week — Week 14 — and seven finalists remain.</strong> Jeetu Kamal, Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das are the last housemates standing, and the winner is decided at the grand finale on <strong>Sunday 6 December 2026</strong>.</p>
+    <p>One finalist is already safe: <strong>Jeetu Kamal holds the Ticket to Finale</strong>, so his place in the finale is confirmed. The most recent eviction — <strong>Niranjan Mondal, on Day 91 (29 November 2026)</strong> — settled the final seven. The Open Poll at the top of this page asks who should win; the official vote that counts runs only through the JioHotstar app.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Finalist</th><th>Finale-week status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Jeetu Kamal</strong></td><td>Ticket to Finale — confirmed finalist</td></tr>
+          <tr><td><strong>Rajveer Dey</strong></td><td>Finalist</td></tr>
+          <tr><td><strong>Durnibar Saha</strong></td><td>Finalist</td></tr>
+          <tr><td><strong>Monami Ghosh</strong></td><td>Finalist</td></tr>
+          <tr><td><strong>Sourav Das</strong></td><td>Finalist</td></tr>
+          <tr><td><strong>Srijla Guha</strong></td><td>Finalist</td></tr>
+          <tr><td><strong>Tanushree Roy Das</strong></td><td>Finalist</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "Road to the Finale",
+      "How the final seven got here",
+      `<p>Bigg Boss Bangla returned this year after a <strong>gap of ten years</strong>: Season 3 premiered on <strong>30 August 2026</strong> on Star Jalsha, with <strong>Sourav Ganguly</strong> as host, and streams on JioHotstar.</p>
+    <p>Fourteen weeks on, the house is down to its last seven. The latest eviction, <strong>Niranjan Mondal on Day 91 (29 November 2026)</strong>, closed the door on the rest of the field, and <strong>Jeetu Kamal's Ticket to Finale</strong> has already carried him safely into the finale. The other six finalists join him in the winner's race, which ends at the grand finale on <strong>Sunday 6 December 2026</strong>.</p>`
+    ) +
+    storySection(
+      "How Official Voting Works",
+      "Official voting is only on the JioHotstar app",
+      `<p>The Open Poll on this page is a VisitBest fan poll — it shows audience sentiment only and does not count. <strong>Official voting for Bigg Boss Bangla 3 is through the JioHotstar app:</strong></p>
+    <ul>
+      <li><strong>JioHotstar app:</strong> open the Bigg Boss Bangla 3 show page, tap Vote and pick the finalist you want to win.</li>
+    </ul>
+    <p>No missed-call number for this season's vote has been reliably published, so VisitBest does not print one — be wary of unofficial lists circulating elsewhere. JioStar does not publish official vote counts; the winner is announced at the grand finale.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss pages",
+      `<ul>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
+      <li><a href="/bigg-boss-telugu-10-voting-week-13/"><strong>Bigg Boss Telugu 10 voting (Week 13)</strong></a> — the Telugu edition is in its Ticket to Finale week, with nine housemates left.</li>
+      <li><a href="/bigg-boss-malayalam-8-voting/"><strong>Bigg Boss Malayalam 8 voting (Week 13)</strong></a> — the Malayalam edition is in its Ticket to Finale week, with eight housemates left.</li>
+      <li><a href="/bigg-boss-tamil-10-voting/"><strong>Bigg Boss Tamil 10 voting (Week 13)</strong></a> — in Week 13 the whole Tamil house of eight is nominated.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBangla3Faq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Bigg Boss Bangla 3 finale week FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>When is the Bigg Boss Bangla 3 Grand Finale?</summary>
+        <div class="bb-faq-body">
+          <p>The grand finale is on Sunday 6 December 2026, when the winner of Bigg Boss Bangla 3 is announced.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who are the finalists of Bigg Boss Bangla 3?</summary>
+        <div class="bb-faq-body">
+          <p>Seven finalists remain: Jeetu Kamal, Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who holds the Ticket to Finale in Bigg Boss Bangla 3?</summary>
+        <div class="bb-faq-body">
+          <p>Jeetu Kamal holds the Ticket to Finale, so his place in the grand finale is already confirmed — he is safe this week while the winner's race runs around him.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who was evicted most recently on Bigg Boss Bangla 3?</summary>
+        <div class="bb-faq-body">
+          <p>Niranjan Mondal was the most recent eviction, leaving the house on Day 91 (29 November 2026). His exit settled the season's final seven.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>How do I vote officially for Bigg Boss Bangla 3?</summary>
+        <div class="bb-faq-body">
+          <p>Official voting is through the JioHotstar app: open the Bigg Boss Bangla 3 show page, tap Vote and choose the finalist you want to win. No missed-call number for this season has been reliably published. The VisitBest Open Poll at the top of this page is fan sentiment only and does not count.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>When did Bigg Boss Bangla 3 start, and who hosts it?</summary>
+        <div class="bb-faq-body">
+          <p>The season premiered on 30 August 2026 on Star Jalsha, with Sourav Ganguly as host. It is the franchise's return to Bengali television after a gap of ten years.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -13591,7 +13772,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-malayalam-8-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-tamil-10-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-malayalam-8-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-tamil-10-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-bangla-3-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -13653,7 +13834,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -13681,7 +13862,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : renderFaqSection(poll)}
   </div>
   `;
 }
