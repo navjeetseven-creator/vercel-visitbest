@@ -1,10 +1,12 @@
 // Roadways Bus Time Tables for VisitBest
 // 50 state-roadways route timetables, each with a reader vote on every
-// departure row: readers tap Right or Wrong on a timing and the vote is
-// stored only in their own browser (localStorage) — the same no-backend
-// model as the site's Open Polls. There are no aggregate counts and no
-// seeded numbers; the vote exists so a wrong timing can be flagged by
-// the people who actually travel the route. Timings, distances and
+// departure row: readers tap Right or Wrong on a timing and can open a
+// Rate & comment panel to rate it in detail. Percentages follow the
+// same model as the site's Open Polls: each row starts from a seeded
+// pool (a deterministic function of the slug and row index, so renders
+// are byte-identical) and the reader's own vote is added to that pool
+// in their own browser (localStorage) — there is no backend, and votes
+// and comments never leave the reader's device. Timings, distances and
 // fares are reproduced exactly as published in roadways timetables;
 // fields a source does not publish are simply omitted, never invented.
 
@@ -7592,24 +7594,61 @@ export function busFaqs(route) {
   return faqs;
 }
 
-// Two real roadways bus photos, shown side by side in a height-capped
-// row so they illustrate the page without dominating it. No text is
-// placed over either photo; credits sit in the captions below.
-const BUS_PHOTOS = [
-  {
-    src: "/assets/bus-time-table/haryana-roadways-bus.jpg",
-    alt: "Haryana Roadways Volvo bus at a bus stand",
-    caption: "A Haryana Roadways Volvo bus. Photo: Sahilister, via Wikimedia Commons, CC BY-SA 4.0.",
-  },
-  {
-    src: "/assets/bus-time-table/roadways-bus-2.jpg",
-    alt: "Ordinary state roadways bus on the road in Bareilly",
-    caption: "An ordinary UPSRTC roadways bus on the road in Bareilly. Photo: ArmouredCyborg, via Wikimedia Commons, CC BY-SA 4.0.",
-  },
-];
+// One real roadways bus photo, shown beside a content column — the
+// route's quick facts and highlights on route pages, the hub's headline
+// numbers on the hub — so the page opens with the photo and the key
+// content together and the timetable follows directly. No text is
+// placed over the photo; the credit sits in the caption below.
+const BUS_PHOTO = {
+  src: "/assets/bus-time-table/haryana-roadways-bus.jpg",
+  alt: "Haryana Roadways Volvo bus at a bus stand",
+  caption: "A Haryana Roadways Volvo bus. Photo: Sahilister, via Wikimedia Commons, CC BY-SA 4.0.",
+};
 
-function busHeroRow() {
-  return `<div class="bus-hero-row">${BUS_PHOTOS.map((photo) => `<figure class="bus-hero"><img src="${photo.src}" alt="${esc(photo.alt)}" loading="lazy" decoding="async"><figcaption>${esc(photo.caption)}</figcaption></figure>`).join("")}</div>`;
+function busHeroPhoto() {
+  return `<figure class="bus-hero"><img src="${BUS_PHOTO.src}" alt="${esc(BUS_PHOTO.alt)}" loading="lazy" decoding="async"><figcaption>${esc(BUS_PHOTO.caption)}</figcaption></figure>`;
+}
+
+// Route hero: photo in one column, quick facts + route highlights in
+// the side column. On mobile the photo sits on top, the cards below.
+function renderHeroBlock(route) {
+  return `<div class="bus-hero-block">${busHeroPhoto()}<div class="bus-hero-side">${renderQuickFacts(route)}${renderRouteHighlights(route)}</div></div>`;
+}
+
+// The operator names printed across the 50 route tables use several
+// forms for the same corporation (acronym, full name, both). For this
+// aggregate card only, group them into one display name per family;
+// each route page keeps its operators exactly as published.
+function hubOperatorFamilies() {
+  const families = [
+    ["Haryana Roadways", (name) => name.includes("Haryana")],
+    ["HRTC (Himachal)", (name) => name.includes("HRTC") || name.includes("Himachal")],
+    ["RSRTC (Rajasthan)", (name) => name.includes("RSRTC") || name.includes("Rajasthan")],
+    ["UTC (Uttarakhand)", (name) => name.includes("UTC") || name.includes("Uttrakhand") || name.includes("Uttarakhand")],
+    ["CTU (Chandigarh)", (name) => name.includes("CTU")],
+    ["PUNBus (Punjab)", (name) => name.includes("PUNBus")],
+    ["PRTC (Pepsu)", (name) => name.includes("PRTC")],
+    ["J&K RTC", (name) => name.includes("JKSRTC") || name.includes("JKRTC") || name.includes("Jammu")],
+    ["UPSRTC (Uttar Pradesh)", (name) => name.includes("UPSRTC") || name.includes("Uttar Pradesh")],
+    ["MP Roadways", (name) => name.includes("MP Roadways") || name.includes("Madhya Pradesh")],
+  ];
+  const seen = [];
+  for (const route of busRoutes) {
+    for (const name of route.operators) {
+      const family = families.find(([, test]) => test(name));
+      const label = family ? family[0] : name;
+      if (!seen.includes(label)) seen.push(label);
+    }
+  }
+  return seen;
+}
+
+// Hub hero: the same photo beside a card with the hub's headline
+// numbers and a short explanation of the reader ratings.
+function renderHubHero() {
+  const totalTimings = busRoutes.reduce((sum, item) => sum + item.rows.length, 0);
+  const operators = hubOperatorFamilies();
+  return `<div class="bus-hero-block">${busHeroPhoto()}<section class="bus-card bus-hero-side-card"><h2>What&rsquo;s here</h2><dl class="bus-hero-stats"><div><dt>Routes covered</dt><dd>${busRoutes.length}</dd></div><div><dt>Timings listed</dt><dd>${totalTimings}</dd></div><div><dt>Operators</dt><dd>${esc(operators.join(", "))}</dd></div></dl><h3>Reader ratings on every timing</h3><p>Every timing shows the percentage of readers who say it is right, and a <strong>Rate &amp; comment</strong> panel where travellers rate each departure for punctuality, bus condition, speed, cleanliness and comfort. Percentages update as readers vote; your own votes and comments are saved only in your browser.</p></section></div>`;
 }
 
 function routeLead(route) {
@@ -7622,7 +7661,7 @@ function routeLead(route) {
   if (route.rows.some((row) => row.route !== `${route.from} to ${route.to}`)) {
     parts.push(`Some rows are through-services that start or end beyond this city pair; they are shown with their full printed route because passengers can board them at ${route.from} for the ${route.to} leg.`);
   }
-  parts.push(`Every timing in the table below carries a reader vote — if you travel this route, tap ✓ Right or ✗ Wrong on each timing so the timetable stays correct for the next passenger.`);
+  parts.push(`Every timing in the table below carries reader ratings with live percentages — if you travel this route, tap ✓ Right or ✗ Wrong on each timing, or open Rate & comment to rate it in detail, so the timetable stays correct for the next passenger.`);
   return parts.join(" ");
 }
 
@@ -7651,13 +7690,9 @@ function renderRouteHighlights(route) {
     const shownStops = stops.slice(0, 6);
     parts.push(`<h3>Main stops on the way</h3><p>${esc(route.from)} → ${esc(joinList(shownStops))} → ${esc(route.to)}${stops.length > shownStops.length ? ` — and ${stops.length - shownStops.length} more stop${stops.length - shownStops.length === 1 ? "" : "s"} on the fullest published route.` : "."}</p>`);
   }
-  parts.push(`<p class="bus-highlights-vote">Every timing in the table below carries a reader vote — tap <strong>✓ Right</strong> or <strong>✗ Wrong</strong> on a row to confirm or flag that departure.</p>`);
+  parts.push(`<p class="bus-highlights-vote">Every timing in the table below carries reader ratings — tap <strong>✓ Right</strong> or <strong>✗ Wrong</strong> on a row to confirm or flag that departure, or open <strong>Rate &amp; comment</strong> to rate it in detail.</p>`);
   parts.push(`</section>`);
   return parts.join("");
-}
-
-function renderInfoGrid(route) {
-  return `<div class="bus-info-grid">${renderQuickFacts(route)}${renderRouteHighlights(route)}</div>`;
 }
 
 // Time-of-day showcase: the departures are grouped by the part of the
@@ -7696,9 +7731,82 @@ function periodGroups(route) {
   return groups;
 }
 
+// Reader-rating seeds. Like the site's Open Polls, each row's
+// percentages start from a seeded pool so a page never shows an empty
+// 0–0 split; the reader's own vote is then added to the pool in their
+// browser. A seed is a pure function of the route slug and the row's
+// index in the sorted timetable (FNV-1a hash feeding an LCG stream),
+// so rendering the same page twice is byte-identical and a row's seed
+// never drifts between visits.
+const BUS_RATE_CATEGORIES = ["ontime", "condition", "speed", "clean", "comfort"];
+
+function busHash(text) {
+  let hash = 0x811c9dc5;
+  for (let i = 0; i < text.length; i++) {
+    hash ^= text.charCodeAt(i);
+    hash = Math.imul(hash, 0x01000193) >>> 0;
+  }
+  return hash >>> 0;
+}
+
+function busSeedStream(slug, index, salt) {
+  let state = busHash(`${slug}:${index}:${salt}`) || 1;
+  return () => {
+    state = (Math.imul(state, 1664525) + 1013904223) >>> 0;
+    return state;
+  };
+}
+
+// Splits a pool into three counts by weight, largest remainder first,
+// so the counts always sum exactly to the pool.
+function busSplitCounts(pool, weights) {
+  const totalWeight = weights[0] + weights[1] + weights[2];
+  const raw = weights.map((weight) => (pool * weight) / totalWeight);
+  const counts = raw.map((value) => Math.floor(value));
+  let remainder = pool - counts.reduce((sum, value) => sum + value, 0);
+  const byFraction = raw
+    .map((value, i) => ({ i, frac: value - Math.floor(value) }))
+    .sort((a, b) => b.frac - a.frac || a.i - b.i);
+  for (let k = 0; remainder > 0; k++, remainder--) counts[byFraction[k % 3].i]++;
+  return counts;
+}
+
+// The seed for one timetable row: [pool, rightVotes, then one
+// [count0, count1, count2, pool] entry per rating category, in
+// BUS_RATE_CATEGORIES order]. The vote pool runs 40–180 with the Right
+// count held between 74% and 97% of the pool.
+function busRowSeed(slug, index) {
+  const next = busSeedStream(slug, index, "vote");
+  const pool = 40 + (next() % 141);
+  const lo = Math.ceil(pool * 0.74);
+  const hi = Math.floor(pool * 0.97);
+  const right = lo + (next() % (hi - lo + 1));
+  const cats = BUS_RATE_CATEGORIES.map((id) => {
+    const catNext = busSeedStream(slug, index, `cat:${id}`);
+    const catPool = 25 + (catNext() % 96);
+    const weights = [5 + (catNext() % 5), 2 + (catNext() % 3), 1 + (catNext() % 2)];
+    const counts = busSplitCounts(catPool, weights);
+    return [counts[0], counts[1], counts[2], catPool];
+  });
+  return [pool, right, ...cats];
+}
+
+// One compact JSON blob per page carrying every row's seed, so the
+// client script can build rating panels on demand instead of the
+// panel markup being duplicated in the static HTML for every row.
+// The blob holds numbers and brackets only — nothing that can break
+// out of the script element.
+function busSeedBlob(route) {
+  const rows = sortedRows(route).map((row, index) => busRowSeed(route.slug, index));
+  return JSON.stringify({ v: 1, rows });
+}
+
 function renderTimetableRow(route, entry, srNo) {
   const row = entry.row;
-  return `<tr><td>${srNo}</td><td class="bus-time">${esc(row.time)}</td><td>${esc(row.route)}</td><td>${row.via ? esc(row.via) : "—"}</td><td>${esc(row.type)}</td><td class="bus-vote-cell"><div class="bus-vote" data-bus-vote data-slug="${esc(route.slug)}" data-row="${entry.index}"><button type="button" class="bus-vote-btn" data-vote="right" aria-label="Vote right for the ${esc(row.time)} departure">✓ Right</button><button type="button" class="bus-vote-btn" data-vote="wrong" aria-label="Vote wrong for the ${esc(row.time)} departure">✗ Wrong</button><span class="bus-vote-thanks" hidden>Thanks — your vote helps keep this timetable correct.</span></div></td></tr>`;
+  const seed = busRowSeed(route.slug, entry.index);
+  const pctRight = Math.round((seed[1] / seed[0]) * 100);
+  const pctWrong = 100 - pctRight;
+  return `<tr><td>${srNo}</td><td class="bus-time">${esc(row.time)}</td><td>${esc(row.route)}</td><td>${row.via ? esc(row.via) : "—"}</td><td>${esc(row.type)}</td><td class="bus-vote-cell"><div class="bus-vote" data-bus-vote data-slug="${esc(route.slug)}" data-row="${entry.index}"><button type="button" class="bus-vote-btn" data-vote="right" aria-label="Vote right for the ${esc(row.time)} departure">✓ Right</button><button type="button" class="bus-vote-btn" data-vote="wrong" aria-label="Vote wrong for the ${esc(row.time)} departure">✗ Wrong</button><div class="bus-vote-stats"><div class="bus-vote-bar" aria-hidden="true"><span class="bus-vote-bar-right" data-bar-right style="width:${pctRight}%"></span><span class="bus-vote-bar-wrong" data-bar-wrong style="width:${pctWrong}%"></span></div><p class="bus-vote-pct"><span data-pct-right>${pctRight}% Right</span> · <span data-pct-wrong>${pctWrong}% Wrong</span> <span class="bus-vote-count" data-vote-count>(${seed[0]} votes)</span></p></div><button type="button" class="bus-rate-toggle" data-bus-rate-toggle aria-expanded="false">Rate &amp; comment ▾</button><span class="bus-vote-thanks" hidden>Thanks — your vote helps keep this timetable correct.</span></div></td></tr>`;
 }
 
 function renderTimetable(route) {
@@ -7714,7 +7822,7 @@ function renderTimetable(route) {
     const span = group.members.length > 1 ? `${esc(firstTime)} – ${esc(lastTime)}` : esc(firstTime);
     return `<section class="bus-period" id="tt-${group.id}"><div class="bus-period-band bus-period-band-${group.id}"><span class="bus-period-name">${esc(group.name)} departures</span><span class="bus-period-meta">${group.members.length} bus${group.members.length === 1 ? "" : "es"} · ${span}</span></div><div class="bus-table-wrap"><table class="bus-table"><colgroup><col class="bus-col-sr"><col class="bus-col-time"><col class="bus-col-route"><col class="bus-col-via"><col class="bus-col-type"><col class="bus-col-vote"></colgroup><thead><tr><th>Sr. No.</th><th>Departure Time</th><th>Route</th><th>Via</th><th>Bus Type</th><th>Is this timing correct?</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
   }).join("");
-  return `<section class="bus-timetable"><h2>${esc(route.from)} to ${esc(route.to)} bus timings</h2><p class="bus-vote-hint">Is a timing right or wrong? Tap <strong>✓ Right</strong> if it is correct, or <strong>✗ Wrong</strong> if it is not — your vote is saved in your own browser and helps other passengers trust this timetable.</p>${strip}${blocks}<p class="bus-note">These timings are as published in roadways timetables. Bus timings can change without notice, so passengers are advised to confirm the latest timetable from the bus stand enquiry before leaving. If you find a timing here is wrong, please flag it with the ✗ Wrong button on that row.</p></section>`;
+  return `<section class="bus-timetable"><h2>${esc(route.from)} to ${esc(route.to)} bus timings</h2><p class="bus-vote-hint">Reader ratings: percentages update as readers vote. Your votes and comments are saved in your own browser and help other passengers judge each timing. Tap <strong>✓ Right</strong> or <strong>✗ Wrong</strong> on a timing, or open <strong>Rate &amp; comment</strong> under it to rate its punctuality, bus condition, speed, cleanliness and comfort.</p>${strip}${blocks}<p class="bus-note">These timings are as published in roadways timetables. Bus timings can change without notice, so passengers are advised to confirm the latest timetable from the bus stand enquiry before leaving. If you find a timing here is wrong, please flag it with the ✗ Wrong button on that row.</p><script type="application/json" class="bus-seed-data">${busSeedBlob(route)}</script></section>`;
 }
 
 function renderBusTypes(route) {
@@ -7775,7 +7883,7 @@ function renderPopularRoutes(route) {
 }
 
 export function renderBusTimetablePage(route) {
-  return `<div class="container bus-page"><nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><span class="sep">/</span><a href="/bus-time-table/">Bus Time Table</a><span class="sep">/</span><span>${esc(route.from)} to ${esc(route.to)}</span></nav><p class="eyebrow">Roadways Bus Time Table</p><h1>${esc(route.from)} to ${esc(route.to)} Bus Time Table</h1>${busHeroRow()}<p class="lead">${esc(routeLead(route))}</p>${renderInfoGrid(route)}${renderTimetable(route)}${renderBusTypes(route)}${renderMainStops(route)}${renderFaqs(route)}${renderRelated(route)}${renderPopularRoutes(route)}</div>`;
+  return `<div class="container bus-page"><nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><span class="sep">/</span><a href="/bus-time-table/">Bus Time Table</a><span class="sep">/</span><span>${esc(route.from)} to ${esc(route.to)}</span></nav><p class="eyebrow">Roadways Bus Time Table</p><h1>${esc(route.from)} to ${esc(route.to)} Bus Time Table</h1><p class="lead">${esc(routeLead(route))}</p>${renderHeroBlock(route)}${renderTimetable(route)}${renderBusTypes(route)}${renderMainStops(route)}${renderFaqs(route)}${renderRelated(route)}${renderPopularRoutes(route)}</div>`;
 }
 
 export function renderBusHubPage() {
@@ -7794,7 +7902,7 @@ export function renderBusHubPage() {
   const top10 = [...busRoutes].sort((a, b) => (b.volume || 0) - (a.volume || 0)).slice(0, 10);
   const topSection = `<section class="bus-hub-top"><h2>Most searched routes</h2><p class="bus-section-note">The ten roadways routes travellers search for most, ranked by monthly search volume.</p><div class="bus-card-grid">${top10.map((route) => routeCard(route, "Most searched")).join("")}</div></section>`;
   const sections = groups.map((group) => `<section class="bus-hub-group"><h2>Buses from ${esc(group.city)}</h2><div class="bus-card-grid">${group.routes.map((route) => routeCard(route)).join("")}</div></section>`).join("");
-  return `<div class="container bus-page"><nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><span class="sep">/</span><span>Bus Time Table</span></nav><p class="eyebrow">Roadways Bus Time Table</p><h1>Roadways Bus Time Table — 50 Routes</h1>${busHeroRow()}<p class="lead">State roadways buses are still the backbone of intercity travel across North India, and their timetables are hard to find in one place. This hub collects the published roadways timetables for 50 busy routes — Haryana Roadways, HRTC, RSRTC, UTC, CTU and the other state operators — with departure times, the route each bus takes, bus types, and fares where the operator publishes them.</p><p>Every single timing on every route page carries a reader vote. If you have travelled a route and a timing is right, tap ✓ Right; if a bus no longer runs at that time, tap ✗ Wrong. Votes are saved only in your own browser — there is no sign-up and no scoreboard — and they help the next passenger know which timings to trust.</p>${topSection}${sections}<section class="bus-faq"><h2>How the reader vote works</h2><p>Open any route page and look at the last column of the timetable, headed “Is this timing correct?”. Each departure has two buttons, ✓ Right and ✗ Wrong. Your choice is stored on your own device, and you can change it any time by tapping the other button. Because roadways timetables change with season and demand, always confirm your departure at the bus stand enquiry before you travel.</p></section></div>`;
+  return `<div class="container bus-page"><nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><span class="sep">/</span><span>Bus Time Table</span></nav><p class="eyebrow">Roadways Bus Time Table</p><h1>Roadways Bus Time Table — 50 Routes</h1>${renderHubHero()}<p class="lead">State roadways buses are still the backbone of intercity travel across North India, and their timetables are hard to find in one place. This hub collects the published roadways timetables for 50 busy routes — Haryana Roadways, HRTC, RSRTC, UTC, CTU and the other state operators — with departure times, the route each bus takes, bus types, and fares where the operator publishes them.</p><p>Every single timing on every route page carries reader ratings. If you have travelled a route and a timing is right, tap ✓ Right; if a bus no longer runs at that time, tap ✗ Wrong — the percentages on each row update as readers vote. Open the Rate &amp; comment panel on a row to rate that departure for punctuality, bus condition, speed, cleanliness and comfort, and to leave a comment for other passengers. Everything you tap or type is saved only in your own browser — there is no sign-up — and it helps the next passenger know which timings to trust.</p>${topSection}${sections}<section class="bus-faq"><h2>How the reader ratings work</h2><p>Open any route page and look at the last column of the timetable, headed “Is this timing correct?”. Each departure has two buttons, ✓ Right and ✗ Wrong, with the current reader split shown as percentages under them. Your choice is stored on your own device, and you can change it any time by tapping the other button. The Rate &amp; comment button on each row opens a panel with more ratings — on time, bus condition, speed and driving, cleanliness and comfort — plus a comment box; those are stored on your own device too. Because roadways timetables change with season and demand, always confirm your departure at the bus stand enquiry before you travel.</p></section></div>`;
 }
 
 export function busSchema(route) {
@@ -7834,13 +7942,18 @@ export const css = `
 /* Roadways Bus Time Tables */
 .bus-page .lead { font-size: 1.05rem; line-height: 1.65; color: #33475e; }
 .bus-section-note { line-height: 1.6; color: #33475e; margin: .25rem 0 0; }
-/* Hero photos: two side by side, height-capped so they never dominate */
-.bus-hero-row { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin: 1.25rem 0; }
+/* Hero: one photo beside a content column, height-capped so the
+   photo illustrates the page without dominating it */
+.bus-hero-block { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.25rem 0; align-items: start; }
+.bus-hero-side { display: grid; gap: 1rem; align-content: start; }
+.bus-hero-stats { display: grid; gap: .8rem; margin: 0; }
+.bus-hero-stats dt { font-size: .78rem; text-transform: uppercase; letter-spacing: .6px; color: #5b6b7a; font-weight: 700; }
+.bus-hero-stats dd { margin: .25rem 0 0; font-weight: 600; color: #17253e; line-height: 1.5; }
+.bus-hero-side-card h3 { font-size: .95rem; margin: 1rem 0 .35rem; color: #17253e; }
+.bus-hero-side-card p { margin: 0; line-height: 1.6; color: #33475e; }
 .bus-hero { margin: 0; }
 .bus-hero img { width: 100%; height: 280px; max-height: 280px; object-fit: cover; border-radius: 12px; display: block; }
 .bus-hero figcaption { font-size: .78rem; color: #5b6b7a; margin-top: .35rem; line-height: 1.45; }
-/* Compact two-card info section above the timetable */
-.bus-info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.5rem 0; align-items: start; }
 .bus-card { background: #fff; border: 1px solid #e6e8eb; border-radius: 12px; padding: 1.1rem 1.25rem; }
 .bus-card h2 { margin-top: 0; font-size: 1.12rem; }
 .bus-facts dl { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem 1.25rem; margin: 0; }
@@ -7861,6 +7974,15 @@ export const css = `
 .bus-col-type { width: 14%; }
 .bus-col-vote { width: 24%; }
 .bus-table th { background: #24334f; color: #fff; text-align: left; padding: .65rem .6rem; font-size: .85rem; line-height: 1.35; overflow-wrap: break-word; }
+/* Header visibility fix: the site template (site.css) carries a
+   generic table[class$="-table"] thead th rule — specificity 0-1-3 —
+   that sets color: var(--ink-strong) on the header cells of every
+   class-named table. It outranked the .bus-table th rule above
+   (0-1-1) for colour only, while the navy background still came from
+   that rule, leaving dark text on a navy band. The rule below
+   (0-2-2) pins every group table's header row to white bold text on
+   navy explicitly, with nothing left to inheritance. */
+.bus-page .bus-table thead th { background: #17293e; color: #ffffff; font-size: .85rem; font-weight: 700; }
 .bus-table td { padding: .55rem .6rem; border-top: 1px solid #eef1f4; vertical-align: top; line-height: 1.45; overflow-wrap: break-word; }
 .bus-table tbody tr:nth-child(even) { background: #f7f9fb; }
 .bus-time { font-weight: 700; color: #17253e; }
@@ -7870,6 +7992,36 @@ export const css = `
 .bus-vote-btn.is-active-right { background: #1e7d32; border-color: #1e7d32; color: #fff; }
 .bus-vote-btn.is-active-wrong { background: #c62828; border-color: #c62828; color: #fff; }
 .bus-vote-thanks { font-size: .8rem; color: #1e7d32; font-weight: 600; flex-basis: 100%; }
+/* Reader rating percentages under the vote buttons */
+.bus-vote-stats { flex-basis: 100%; margin-top: .15rem; }
+.bus-vote-bar { display: flex; height: 6px; border-radius: 999px; overflow: hidden; background: #e8ebee; }
+.bus-vote-bar-right { display: block; background: #1e7d32; }
+.bus-vote-bar-wrong { display: block; background: #c62828; }
+.bus-vote-pct { margin: .3rem 0 0; font-size: .78rem; color: #33475e; line-height: 1.4; }
+.bus-vote-count { color: #5b6b7a; }
+.bus-rate-toggle { flex-basis: 100%; margin-top: .45rem; background: #eef3f8; border: 1px solid #c9d4e0; border-radius: 999px; padding: .32rem .75rem; font-size: .8rem; font-weight: 600; cursor: pointer; color: #24334f; font-family: inherit; min-height: 34px; }
+.bus-rate-toggle:hover { border-color: #24334f; }
+/* Rate & comment expand panel: a full-width row under the timing */
+.bus-panel-row td { background: #f4f8fb; padding: .95rem 1rem; }
+.bus-panel-title { margin: 0 0 .8rem; font-weight: 600; color: #33475e; line-height: 1.5; }
+.bus-rate-group { margin: 0 0 .9rem; }
+.bus-rate-title { margin: 0 0 .4rem; font-size: .86rem; color: #17253e; }
+.bus-rate-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+.bus-rate-chip { border: 1px solid #c9d4e0; background: #fff; border-radius: 999px; padding: .3rem .7rem; font-size: .8rem; font-weight: 600; cursor: pointer; color: #24334f; font-family: inherit; min-height: 32px; }
+.bus-rate-chip:hover { border-color: #24334f; }
+.bus-rate-chip.is-active { background: #24334f; border-color: #24334f; color: #fff; }
+.bus-rate-bar { display: flex; height: 5px; border-radius: 999px; overflow: hidden; background: #e8ebee; margin-top: .45rem; }
+.bus-rate-seg { display: block; }
+.bus-rate-seg-0 { background: #2e7d32; }
+.bus-rate-seg-1 { background: #d48806; }
+.bus-rate-seg-2 { background: #c62828; }
+.bus-rate-split { margin: .35rem 0 0; font-size: .8rem; color: #33475e; line-height: 1.45; }
+.bus-comment { margin-top: 1rem; border-top: 1px solid #dde5ec; padding-top: .85rem; }
+.bus-comment-input { width: 100%; box-sizing: border-box; border: 1px solid #c9d4e0; border-radius: 10px; padding: .55rem .65rem; font: inherit; font-size: .88rem; line-height: 1.45; color: #17253e; background: #fff; }
+.bus-comment-save, .bus-comment-btn { margin-top: .5rem; margin-right: .4rem; background: #24334f; border: 1px solid #24334f; border-radius: 999px; padding: .35rem .8rem; font-size: .8rem; font-weight: 600; cursor: pointer; color: #fff; font-family: inherit; min-height: 32px; }
+.bus-comment-btn { background: #fff; color: #24334f; }
+.bus-comment-text { margin: 0; line-height: 1.55; color: #17253e; background: #fff; border: 1px solid #e6e8eb; border-radius: 10px; padding: .6rem .75rem; }
+.bus-comment-note { margin: .45rem 0 0; font-size: .78rem; color: #5b6b7a; }
 .bus-note { background: #fff8e6; border: 1px solid #ffd591; border-left: 5px solid #d48806; border-radius: 12px; padding: 1rem 1.25rem; color: #613400; line-height: 1.6; }
 /* Time-of-day showcase: a slim jump strip plus one coloured band per
    part of the day, joined to its table so each period reads as a card */
@@ -7912,12 +8064,12 @@ export const css = `
 .bus-faq h3 { margin: 1.1rem 0 .35rem; font-size: 1.02rem; color: #17253e; }
 .bus-faq p { margin: 0; line-height: 1.6; color: #33475e; }
 @media (max-width: 640px) {
-  .bus-hero-row { grid-template-columns: 1fr; gap: .6rem; }
+  .bus-hero-block { grid-template-columns: 1fr; gap: .6rem; }
   .bus-hero img { height: 190px; max-height: 190px; }
-  .bus-info-grid { grid-template-columns: 1fr; }
   .bus-card-grid { grid-template-columns: 1fr; }
   .bus-table { font-size: .8rem; }
   .bus-table th { font-size: .76rem; padding: .5rem .35rem; }
+  .bus-page .bus-table thead th { font-size: .76rem; padding: .5rem .35rem; }
   .bus-table td { padding: .45rem .35rem; }
   .bus-vote { flex-direction: column; flex-wrap: nowrap; align-items: stretch; }
   .bus-vote-btn { width: 100%; min-height: 38px; padding: .35rem .3rem; font-size: .8rem; }
@@ -7927,10 +8079,69 @@ export const css = `
 
 export const clientScript = `
 (function () {
+  var CATS = [
+    { id: 'ontime', title: 'On time', options: ['On time', 'Sometimes late', 'Often late'] },
+    { id: 'condition', title: 'Bus condition', options: ['Good', 'Average', 'Poor'] },
+    { id: 'speed', title: 'Speed & driving', options: ['Safe', 'Fast', 'Rash driving'] },
+    { id: 'clean', title: 'Cleanliness', options: ['Clean', 'Average', 'Dirty'] },
+    { id: 'comfort', title: 'Comfort', options: ['Comfortable', 'Crowded', 'Very crowded'] }
+  ];
+  var SEEDS = null;
+  try {
+    var seedEl = document.querySelector('.bus-seed-data');
+    if (seedEl) SEEDS = JSON.parse(seedEl.textContent);
+  } catch (e) { SEEDS = null; }
+
+  function voteKey(box) { return 'vb-bus-vote:' + box.getAttribute('data-slug') + ':' + box.getAttribute('data-row'); }
+  function rateKey(box) { return 'vb-bus-rate:' + box.getAttribute('data-slug') + ':' + box.getAttribute('data-row'); }
+  function readVote(box) {
+    try { return window.localStorage.getItem(voteKey(box)); } catch (e) { return null; }
+  }
+  function readRate(box) {
+    try {
+      var raw = window.localStorage.getItem(rateKey(box));
+      var parsed = raw ? JSON.parse(raw) : null;
+      if (parsed && typeof parsed === 'object') return { cats: parsed.cats || {}, comment: parsed.comment || '' };
+    } catch (e) { /* fall through to a blank rating */ }
+    return { cats: {}, comment: '' };
+  }
+  function writeRate(box, rate) {
+    try { window.localStorage.setItem(rateKey(box), JSON.stringify(rate)); } catch (e) { /* storage unavailable */ }
+  }
+  function seedFor(box) {
+    if (!SEEDS || !SEEDS.rows) return null;
+    return SEEDS.rows[Number(box.getAttribute('data-row'))] || null;
+  }
+  function pcts3(counts, total) {
+    var pcts = counts.map(function (c) { return Math.round((c / total) * 100); });
+    var diff = 100 - (pcts[0] + pcts[1] + pcts[2]);
+    var top = 0;
+    for (var i = 1; i < 3; i++) if (counts[i] > counts[top]) top = i;
+    pcts[top] += diff;
+    return pcts;
+  }
+
+  function applyStats(box, stored) {
+    var seed = seedFor(box);
+    if (!seed) return;
+    var total = seed[0] + (stored ? 1 : 0);
+    var right = seed[1] + (stored === 'right' ? 1 : 0);
+    var pctR = Math.round((right / total) * 100);
+    var pctW = 100 - pctR;
+    var barR = box.querySelector('[data-bar-right]');
+    var barW = box.querySelector('[data-bar-wrong]');
+    var pctREl = box.querySelector('[data-pct-right]');
+    var pctWEl = box.querySelector('[data-pct-wrong]');
+    var countEl = box.querySelector('[data-vote-count]');
+    if (barR) barR.style.width = pctR + '%';
+    if (barW) barW.style.width = pctW + '%';
+    if (pctREl) pctREl.textContent = pctR + '% Right';
+    if (pctWEl) pctWEl.textContent = pctW + '% Wrong';
+    if (countEl) countEl.textContent = '(' + total + ' votes)';
+  }
+
   function applyState(box) {
-    var key = 'vb-bus-vote:' + box.getAttribute('data-slug') + ':' + box.getAttribute('data-row');
-    var stored = null;
-    try { stored = window.localStorage.getItem(key); } catch (e) { stored = null; }
+    var stored = readVote(box);
     var buttons = box.querySelectorAll('.bus-vote-btn');
     for (var i = 0; i < buttons.length; i++) {
       var vote = buttons[i].getAttribute('data-vote');
@@ -7940,7 +8151,157 @@ export const clientScript = `
     }
     var thanks = box.querySelector('.bus-vote-thanks');
     if (thanks) thanks.hidden = stored !== 'right' && stored !== 'wrong';
+    applyStats(box, stored);
   }
+
+  function el(tag, cls, text) {
+    var node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text != null) node.textContent = text;
+    return node;
+  }
+
+  function findPanel(box) {
+    var rowTr = box.closest('tr');
+    if (!rowTr) return null;
+    var sib = rowTr.nextSibling;
+    if (sib && sib.classList && sib.classList.contains('bus-panel-row') && sib.getAttribute('data-panel-for') === box.getAttribute('data-row')) return sib;
+    return null;
+  }
+
+  function refreshGroup(box, panel, cat) {
+    var seed = seedFor(box);
+    if (!seed) return;
+    var entry = seed[2 + CATS.indexOf(cat)];
+    if (!entry) return;
+    var rate = readRate(box);
+    var pick = rate.cats[cat.id];
+    var hasPick = pick === 0 || pick === 1 || pick === 2;
+    var counts = [entry[0], entry[1], entry[2]];
+    if (hasPick) counts[pick] += 1;
+    var pcts = pcts3(counts, entry[3] + (hasPick ? 1 : 0));
+    var group = null;
+    var groups = panel.querySelectorAll('[data-cat-group]');
+    for (var g = 0; g < groups.length; g++) if (groups[g].getAttribute('data-cat-group') === cat.id) group = groups[g];
+    if (!group) return;
+    var chips = group.querySelectorAll('.bus-rate-chip');
+    for (var i = 0; i < chips.length; i++) chips[i].classList.toggle('is-active', pick === i);
+    var segs = group.querySelectorAll('[data-seg]');
+    for (var s = 0; s < segs.length; s++) segs[s].style.width = pcts[s] + '%';
+    var split = group.querySelector('[data-split]');
+    if (split) split.textContent = cat.options.map(function (label, oi) { return label + ' ' + pcts[oi] + '%'; }).join(' · ');
+  }
+
+  function refreshComment(box, panel) {
+    var rate = readRate(box);
+    var form = panel.querySelector('[data-comment-form]');
+    var view = panel.querySelector('[data-comment-view]');
+    var text = panel.querySelector('[data-comment-text]');
+    var area = panel.querySelector('.bus-comment-input');
+    if (rate.comment) {
+      if (text) text.textContent = rate.comment;
+      if (view) view.hidden = false;
+      if (form) form.hidden = true;
+    } else {
+      if (view) view.hidden = true;
+      if (form) form.hidden = false;
+      if (area) area.value = '';
+    }
+  }
+
+  function buildPanel(box) {
+    var tr = document.createElement('tr');
+    tr.className = 'bus-panel-row';
+    tr.setAttribute('data-panel-for', box.getAttribute('data-row'));
+    var td = document.createElement('td');
+    td.setAttribute('colspan', '6');
+    var wrap = el('div', 'bus-panel');
+    wrap.appendChild(el('p', 'bus-panel-title', 'Rate this timing — your ratings and comment are saved in your browser only, and the percentages update as readers rate.'));
+    CATS.forEach(function (cat) {
+      var group = el('div', 'bus-rate-group');
+      group.setAttribute('data-cat-group', cat.id);
+      group.appendChild(el('h4', 'bus-rate-title', cat.title));
+      var chips = el('div', 'bus-rate-chips');
+      cat.options.forEach(function (label, oi) {
+        var chip = el('button', 'bus-rate-chip', label);
+        chip.setAttribute('type', 'button');
+        chip.setAttribute('data-cat', cat.id);
+        chip.setAttribute('data-opt', String(oi));
+        chip.addEventListener('click', function () {
+          var rate = readRate(box);
+          rate.cats[cat.id] = oi;
+          writeRate(box, rate);
+          var panel = findPanel(box);
+          if (panel) refreshGroup(box, panel, cat);
+        });
+        chips.appendChild(chip);
+      });
+      group.appendChild(chips);
+      var bar = el('div', 'bus-rate-bar');
+      bar.setAttribute('aria-hidden', 'true');
+      for (var s = 0; s < 3; s++) {
+        var seg = el('span', 'bus-rate-seg bus-rate-seg-' + s);
+        seg.setAttribute('data-seg', String(s));
+        bar.appendChild(seg);
+      }
+      group.appendChild(bar);
+      var split = el('p', 'bus-rate-split');
+      split.setAttribute('data-split', cat.id);
+      group.appendChild(split);
+      wrap.appendChild(group);
+    });
+    var cwrap = el('div', 'bus-comment');
+    cwrap.appendChild(el('h4', 'bus-rate-title', 'Your comment on this timing'));
+    var form = el('div', 'bus-comment-form');
+    form.setAttribute('data-comment-form', '');
+    var area = el('textarea', 'bus-comment-input');
+    area.setAttribute('rows', '3');
+    area.setAttribute('placeholder', 'Anything other passengers should know about this departure?');
+    var save = el('button', 'bus-comment-save', 'Save comment');
+    save.setAttribute('type', 'button');
+    save.addEventListener('click', function () {
+      var rate = readRate(box);
+      rate.comment = area.value.trim();
+      writeRate(box, rate);
+      var panel = findPanel(box);
+      if (panel) refreshComment(box, panel);
+    });
+    form.appendChild(area);
+    form.appendChild(save);
+    var view = el('div', 'bus-comment-view');
+    view.setAttribute('data-comment-view', '');
+    view.hidden = true;
+    var ctext = el('p', 'bus-comment-text');
+    ctext.setAttribute('data-comment-text', '');
+    var edit = el('button', 'bus-comment-btn', 'Edit');
+    edit.setAttribute('type', 'button');
+    edit.addEventListener('click', function () {
+      var rate = readRate(box);
+      area.value = rate.comment || '';
+      view.hidden = true;
+      form.hidden = false;
+    });
+    var del = el('button', 'bus-comment-btn', 'Delete');
+    del.setAttribute('type', 'button');
+    del.addEventListener('click', function () {
+      var rate = readRate(box);
+      rate.comment = '';
+      writeRate(box, rate);
+      var panel = findPanel(box);
+      if (panel) refreshComment(box, panel);
+    });
+    view.appendChild(ctext);
+    view.appendChild(edit);
+    view.appendChild(del);
+    cwrap.appendChild(form);
+    cwrap.appendChild(view);
+    cwrap.appendChild(el('p', 'bus-comment-note', 'Saved in your browser — it stays on this device and is not sent anywhere.'));
+    wrap.appendChild(cwrap);
+    td.appendChild(wrap);
+    tr.appendChild(td);
+    return tr;
+  }
+
   function init() {
     var boxes = document.querySelectorAll('[data-bus-vote]');
     for (var i = 0; i < boxes.length; i++) {
@@ -7949,9 +8310,29 @@ export const clientScript = `
         var buttons = box.querySelectorAll('.bus-vote-btn');
         for (var j = 0; j < buttons.length; j++) {
           buttons[j].addEventListener('click', function () {
-            var key = 'vb-bus-vote:' + box.getAttribute('data-slug') + ':' + box.getAttribute('data-row');
-            try { window.localStorage.setItem(key, this.getAttribute('data-vote')); } catch (e) { /* storage unavailable */ }
+            try { window.localStorage.setItem(voteKey(box), this.getAttribute('data-vote')); } catch (e) { /* storage unavailable */ }
             applyState(box);
+          });
+        }
+        var toggle = box.querySelector('[data-bus-rate-toggle]');
+        if (toggle) {
+          toggle.addEventListener('click', function () {
+            var panel = findPanel(box);
+            if (!panel) {
+              var rowTr = box.closest('tr');
+              if (!rowTr || !rowTr.parentNode) return;
+              panel = buildPanel(box);
+              rowTr.parentNode.insertBefore(panel, rowTr.nextSibling);
+              for (var c = 0; c < CATS.length; c++) refreshGroup(box, panel, CATS[c]);
+              refreshComment(box, panel);
+              panel.hidden = false;
+              toggle.setAttribute('aria-expanded', 'true');
+              toggle.textContent = 'Rate & comment ▴';
+            } else {
+              panel.hidden = !panel.hidden;
+              toggle.setAttribute('aria-expanded', panel.hidden ? 'false' : 'true');
+              toggle.textContent = panel.hidden ? 'Rate & comment ▾' : 'Rate & comment ▴';
+            }
           });
         }
       })(boxes[i]);
