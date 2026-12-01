@@ -1354,11 +1354,11 @@
   },
   {
     "slug": "best-bicycle-brand-in-india",
-    "title": "Top 8 Bicycle Brands in India: Compare by Rider and Use",
+    "title": "Top 11 Bicycle Brands in India: Compare by Rider and Use",
     "category": "Brands",
     "type": "product",
     "imageCluster": "cycling",
-    "summary": "Compare Indian bicycle brands by fit, frame, components, service reach, intended terrain, and total ownership cost.",
+    "summary": "Compare 11 Indian bicycle brands by fit, frame, components, service reach, intended terrain, and total ownership cost.",
     "editorial": "Fit and correct assembly matter more than logo alone. Test the size where possible and budget for a helmet, lights, lock, pump, and first service.",
     "items": [
       [
@@ -1392,8 +1392,23 @@
         "Rider height chart and service availability"
       ],
       [
-        "Rockrider / Riverside",
-        "Accessible sport and hybrid options through Decathlon",
+        "Montra",
+        "Premium performance and urban range from TI Cycles",
+        "Frame material and gearing for your terrain"
+      ],
+      [
+        "Lectro",
+        "Hero's e-cycle range for assisted commuting",
+        "Battery range, motor specification, and charging time"
+      ],
+      [
+        "Rockrider",
+        "Decathlon's mountain-bike range",
+        "Store support and intended category"
+      ],
+      [
+        "Riverside",
+        "Decathlon's hybrid and city range",
         "Store support and intended category"
       ],
       [
@@ -1423,7 +1438,7 @@
       },
       {
         "name": "Firefox",
-        "description": "Firefox Bikes is India's best-known premium cycle brand, aimed at riders who want more than a basic commuter. The range focuses on mountain bikes with suspension forks and disc brakes, hybrids for city-plus-trail riding, road bikes, junior and kids' cycles, and a growing set of geared models built around Shimano drivetrains. Firefox suits enthusiasts, fitness riders and parents buying a serious first geared bike, and it backs the range with its own stores and service support in major cities.",
+        "description": "Firefox Bikes is India's best-known premium cycle brand, aimed at riders who want more than a basic commuter. The range focuses on mountain bikes with suspension forks and disc brakes, hybrids for city-plus-trail riding, road bikes, junior and kids' cycles, and a growing set of geared models built around Shimano drivetrains. Firefox suits enthusiasts, fitness riders and parents buying a serious first geared bike, and it backs the range with its own stores and service support in major cities. One thing buyers should know: Firefox has been owned by Hero Cycles since 2015, when Hero acquired it in an all-cash deal, so it sits in the same group as the Hero and Lectro ranges rather than competing with them independently.",
         "modelTitle": "FIREFOX Tremor X 29D 21 Gear Mountain Bicycle for Adult | Grey | Front Suspension | Disc Brake | Steel Frame:18inch | Ideal Rider Height:5'5-5'11 | 98% Pre-Assembled | Ideal for Mens",
         "image": "https://m.media-amazon.com/images/I/61gvBp4CN2L._SL1024_.jpg",
         "imageAlt": "FIREFOX Tremor X 29D 21 Gear Mountain Bicycle for Adult | Grey | Front Suspension | Disc Brake | Steel Frame:18inch | Ideal Rider Height:5'5-5'11 | 98% Pre-Assembled | Ideal for Mens — Firefox bicycle",
@@ -1441,7 +1456,7 @@
       },
       {
         "name": "Avon",
-        "description": "Avon Cycles is one of India's oldest cycle makers, building bicycles in Ludhiana since 1948. The range is broad and practical: single-speed roadsters and city cycles for daily use, Spike and Draco mountain bikes for rougher roads, geared models, a wide kids' range, and the Cambio sub-brand for lighter aluminium performance cycles. Avon suits budget-focused families, students and daily commuters who want a dependable, easy-to-repair cycle, and its long dealer history means spares and servicing are easy to find across India.",
+        "description": "Avon Cycles is one of India's oldest cycle makers, a Ludhiana maker founded in 1951, growing out of a parts-manufacturing unit started there in 1948. The range is broad and practical: single-speed roadsters and city cycles for daily use, Spike and Draco mountain bikes for rougher roads, geared models, a wide kids' range, and the Cambio sub-brand (launched in 2022) for lighter aluminium performance cycles. Avon suits budget-focused families, students and daily commuters who want a dependable, easy-to-repair cycle, and its long dealer history means spares and servicing are easy to find across India.",
         "modelTitle": "Avon Buke Spike Cycle for Men Adult Bicycle 26T Bicycles for Adults | Frame Size:18.5 Inches | Wheel Size:26 inch | Road Bike | Short Bend Handle Bar | Rigid Fork with V Brakes | Chainwheel with PVC Disc (Matt Grey)",
         "image": "https://m.media-amazon.com/images/I/417ycWyBXgL.jpg",
         "imageAlt": "Avon Buke Spike Cycle for Men Adult Bicycle 26T Bicycles for Adults | Frame Size:18.5 Inches | Wheel Size:26 inch | Road Bike | Short Bend Handle Bar | Rigid Fork with V Brakes | Chainwheel with PVC Disc (Matt Grey) — Avon bicycle",
@@ -1458,13 +1473,25 @@
         "linkLabel": "Check price on Amazon"
       },
       {
-        "name": "Rockrider / Riverside",
-        "description": "Rockrider is Decathlon's own mountain-bike brand, and Riverside is its hybrid and city line — both sold only through Decathlon stores and decathlon.in in India. Rockrider covers beginner-friendly hardtail MTBs such as the ST series, trail bikes and electric mountain bikes, while Riverside hybrids are built for roads, canal paths and daily commuting. These cycles suit riders who want to test-ride before buying, prefer transparent sizing and spec sheets, and value Decathlon's store workshops for servicing, spares and adjustments after purchase.",
+        "name": "Montra",
+        "description": "Montra is the premium brand of TI Cycles, sold alongside Hercules and BSA in the company's current catalogue. It covers performance-leaning mountain bikes, hybrids and fitness models for riders who want lighter frames and better components than the entry-level ranges offer. Montra suits fitness riders and enthusiasts stepping up from a first cycle who still want an established Indian brand with dealer support through the TI Cycles network."
+      },
+      {
+        "name": "Lectro",
+        "description": "Lectro is Hero Cycles' electric-cycle brand, run as a division of Firefox Bikes. Its e-cycles add battery-and-motor assistance to regular pedalling, aimed at commuters who want help on longer or hillier rides without moving to a scooter. Lectro suits city riders comparing pedal-assist range, battery size and charging time, and it is the first range to check if you want an e-cycle from an established Indian cycle group."
+      },
+      {
+        "name": "Rockrider",
+        "description": "Rockrider is Decathlon's own mountain-bike brand, sold only through Decathlon stores and decathlon.in in India. The range runs from beginner-friendly hardtail MTBs such as the ST series to trail bikes and electric mountain bikes. Rockrider suits riders who want to test-ride before buying, prefer transparent sizing and spec sheets, and value Decathlon's store workshops for servicing, spares and adjustments after purchase.",
         "modelTitle": "Mountain Bike Rockrider ST100 - Aluminium Frame, 21 Speed, 80mm Suspension Grey",
         "image": "/assets/best-bicycle-brand-in-india/rockrider-st100.jpg",
         "imageAlt": "Mountain Bike Rockrider ST100 - Aluminium Frame, 21 Speed, 80mm Suspension Grey — Rockrider / Riverside bicycle",
         "linkUrl": "https://www.decathlon.in/p/9019622/mountain-bike-rockrider-st100-aluminium-frame-21-speed-80mm-suspension-grey",
         "linkLabel": "See it at Decathlon"
+      },
+      {
+        "name": "Riverside",
+        "description": "Riverside is Decathlon's hybrid and city line, sold only through Decathlon stores and decathlon.in in India. Its hybrids are built for roads, canal paths and daily commuting, with upright riding positions and practical fittings. Riverside suits commuters and leisure riders who want a comfortable all-rounder, with the same test-ride and store-workshop support Decathlon offers across its cycle ranges."
       },
       {
         "name": "Cradiac",
