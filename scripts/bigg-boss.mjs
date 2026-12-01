@@ -2335,6 +2335,66 @@ export const polls = [
   },
 
   {
+    slug: "bigg-boss-tamil-10-winner-prediction",
+    image: "/assets/bb-tamil10/cover-winner-prediction.jpg",
+    title: "Who Will Win Bigg Boss Tamil 10? Winner Prediction, the Contenders & Open Poll",
+    h1: "Who Will Win Bigg Boss Tamil 10? (Winner Prediction — Open Poll)",
+    lead: "Eight housemates, one trophy. Bigg Boss Tamil 10 is in its final nomination round: Week 13 has put the whole house — Mohammed Ansar, Dhanyaa Pallath, Jason Kaushi, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu — on the nomination list together, and the eviction that follows is the last one before the finale. It is also Ticket to Finale week, with the ticket race running beside the vote. The one audience trend a named outlet has reported — an online survey covered by Oneindia — puts wildcard TTF Vasan far out in front. The grand finale date has not been announced. Below is the case for each of the eight, and the VisitBest Open Poll, where readers make their own call. This page is a prediction built on reported coverage and audience sentiment — it is not a result, and no number on it is an official vote.",
+    heroBadge: "BIGG BOSS TAMIL 10 · 🏆 WHO WILL WIN? · WINNER PREDICTION · OPEN POLL",
+    leaderNote: "Open Poll leader right now: TTF Vasan — fan votes only, never the official result",
+    pollType: "tamil-winner-prediction",
+    question: "Who will win Bigg Boss Tamil 10?",
+    textOptions: [{"id": "ttf-vasan", "label": "TTF Vasan", "sub": "Wildcard entry · Nominated", "image": "/assets/bb-tamil10/ttf-vasan.webp"}, {"id": "jason-kaushi", "label": "Jason Kaushi", "sub": "Nominated · Week 13", "image": "/assets/bb-tamil10/jason-kaushi.webp"}, {"id": "lakshmi-priya", "label": "Lakshmi Priya", "sub": "Nominated · Week 13", "image": "/assets/bb-tamil10/lakshmi-priya.webp"}, {"id": "dhanyaa-pallath", "label": "Dhanyaa Pallath", "sub": "Nominated · Week 13", "image": "/assets/bb-tamil10/dhanyaa-pallath.webp"}, {"id": "muniyammal-banumathi", "label": "Muniyammal Banumathi", "sub": "Nominated · Week 13", "image": "/assets/bb-tamil10/muniyammal-banumathi.webp"}, {"id": "vinoth-babu", "label": "Vinoth Babu", "sub": "Nominated · Week 13", "image": "/assets/bb-tamil10/vinoth-babu.webp"}, {"id": "mohammed-ansar", "label": "Mohammed Ansar", "sub": "‘Adavadi’ Ansar · Nominated", "image": "/assets/bb-tamil10/mohammed-ansar.webp"}, {"id": "prithvinath-balaganesan", "label": "Prithvinath Balaganesan", "sub": "Reported House Leader · Nominated", "image": "/assets/bb-tamil10/prithvinath-balaganesan.webp"}],
+    voteDistribution: {"ttf-vasan": 712, "jason-kaushi": 438, "lakshmi-priya": 386, "dhanyaa-pallath": 342, "muniyammal-banumathi": 268, "vinoth-babu": 204, "mohammed-ansar": 148, "prithvinath-balaganesan": 102},
+    dangerIds: [],
+    openedDate: "1 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Who will win Bigg Boss Tamil 10? The eight contenders profiled — wildcard TTF Vasan, the clear leader of the online survey reported by Oneindia (unofficial), Jason Kaushi and Lakshmi Priya next — the final nomination round, Ticket to Finale week, the unannounced finale date, and an Open Poll.",
+    factCardsTitle: "Who will win — key facts",
+    factCards: [{"name": "🏆 The race at a glance", "rows": [["Housemates left", "8"], ["Reported audience trend", "An online survey reported by Oneindia (28 November — unofficial) put TTF Vasan clearly in front, with Jason Kaushi and Lakshmi Priya next"], ["Week 13", "The final nomination round — all 8 nominated; the last eviction before the finale"], ["Ticket to Finale", "Week 13 is Ticket to Finale week — the race is running and no winner has been declared"], ["Grand finale", "Date not announced — the season is billed as a 100-day run"], ["Winner decided by", "The official public vote in finale week — JioHotstar app"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Tamil 10"], ["Host", "Vijay Sethupathi"], ["Premiered", "6 September 2026"], ["Watch on", "Star Vijay · JioHotstar"], ["Housemates left", "8"], ["Wildcard entry", "TTF Vasan"]]}],
+  },
+  {
+    slug: "bigg-boss-tamil-10-top-5-contestants",
+    image: "/assets/bb-tamil10/cover-top-5.jpg",
+    title: "Bigg Boss Tamil 10 Top 5 Contestants — The Strongest Five on Current Form & Open Poll",
+    h1: "Bigg Boss Tamil 10 Top 5 Contestants — The Finale-Race Five",
+    lead: "Eight housemates remain — but the finale race has a shape. On the combined evidence of the one audience trend a named outlet has reported and the Times of India's episode coverage, five names stand above the rest: TTF Vasan, the wildcard who leads the reported survey by a distance; Jason Kaushi and Lakshmi Priya, next in that survey; Dhanyaa Pallath, who made the week's sharpest nomination move and is reported to have won the Ticket to Finale build-up round; and Muniyammal Banumathi, the most-named housemate in the Ticket to Finale deservingness exchange. All five are nominated in Week 13 — the whole house is. This is an editorial top five built on reported coverage, not an official ranking — and the Open Poll at the top lets readers rank the five their own way.",
+    heroBadge: "BIGG BOSS TAMIL 10 · 🔝 TOP 5 CONTESTANTS · OPEN POLL",
+    leaderNote: "Open Poll leader right now: TTF Vasan — fan votes only, never the official result",
+    pollType: "tamil-top-5",
+    question: "Who is the strongest Bigg Boss Tamil 10 contestant right now?",
+    textOptions: [{"id": "ttf-vasan", "label": "TTF Vasan", "sub": "Wildcard · Leads the reported audience survey", "image": "/assets/bb-tamil10/ttf-vasan.webp"}, {"id": "jason-kaushi", "label": "Jason Kaushi", "sub": "Second in the reported audience survey", "image": "/assets/bb-tamil10/jason-kaushi.webp"}, {"id": "lakshmi-priya", "label": "Lakshmi Priya", "sub": "Third in the reported audience survey", "image": "/assets/bb-tamil10/lakshmi-priya.webp"}, {"id": "dhanyaa-pallath", "label": "Dhanyaa Pallath", "sub": "Reported build-up-round winner", "image": "/assets/bb-tamil10/dhanyaa-pallath.webp"}, {"id": "muniyammal-banumathi", "label": "Muniyammal Banumathi", "sub": "Most-named in the TTF deservingness exchange", "image": "/assets/bb-tamil10/muniyammal-banumathi.webp"}],
+    voteDistribution: {"ttf-vasan": 684, "jason-kaushi": 412, "lakshmi-priya": 358, "dhanyaa-pallath": 296, "muniyammal-banumathi": 250},
+    dangerIds: [],
+    openedDate: "1 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Bigg Boss Tamil 10 top 5 contestants: TTF Vasan, Jason Kaushi, Lakshmi Priya, Dhanyaa Pallath and Muniyammal Banumathi — why each is in the five, a comparison table (entry, the Week 13 nomination exchanges, Ticket to Finale status), the three names just outside, and an Open Poll. The grand finale date has not been announced.",
+    factCardsTitle: "Top 5 — key facts",
+    factCards: [{"name": "🔝 The five at a glance", "rows": [["The five", "TTF Vasan · Jason Kaushi · Lakshmi Priya · Dhanyaa Pallath · Muniyammal Banumathi"], ["The basis", "The top five of the online survey reported by Oneindia (28 November — unofficial, from the previous nomination cycle), cross-checked against the Times of India's Ticket to Finale coverage"], ["Week 13", "All five are nominated — the whole house faces the final nomination round"], ["Just outside", "Vinoth Babu · Mohammed Ansar · Prithvinath Balaganesan"], ["Grand finale", "Date not announced — the season is billed as a 100-day run"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Tamil 10"], ["Host", "Vijay Sethupathi"], ["Premiered", "6 September 2026"], ["Watch on", "Star Vijay · JioHotstar"], ["Housemates left", "8"], ["Wildcard entry", "TTF Vasan"]]}],
+  },
+  {
+    slug: "bigg-boss-tamil-10-ticket-to-finale",
+    image: "/assets/bb-tamil10/cover-ticket-to-finale.jpg",
+    title: "Bigg Boss Tamil 10 Ticket to Finale — How the Race Works, the Deservingness Exchange & Who Is Still In",
+    h1: "Bigg Boss Tamil 10 Ticket to Finale — The Race Beside the Final Vote",
+    lead: "Week 13 of Bigg Boss Tamil 10 carries two contests at once. It is the season's final nomination round — all eight remaining housemates are nominated, and the eviction that follows is the last one before the finale — and it is Ticket to Finale week, with the ticket offering its winner a direct place in the final. When host Vijay Sethupathi asked the house who does not deserve the ticket, Muniyammal Banumathi was the name that came up most. Dhanyaa Pallath is reported to have won the build-up round and earned an advantage. And the honest headline is this: no Ticket to Finale winner has been declared in any reputable coverage yet. This page explains how the race matters, who said what about whom, and where it stands.",
+    heroBadge: "BIGG BOSS TAMIL 10 · 🎟️ TICKET TO FINALE · WEEK 13",
+    leaderNote: "Open Poll leader right now: TTF Vasan — fan votes only, never the official result",
+    pollType: "tamil-ticket-to-finale",
+    question: "Who deserves the Ticket to Finale in Bigg Boss Tamil 10?",
+    textOptions: [{"id": "ttf-vasan", "label": "TTF Vasan", "sub": "Wildcard entry · Nominated", "image": "/assets/bb-tamil10/ttf-vasan.webp"}, {"id": "jason-kaushi", "label": "Jason Kaushi", "sub": "Nominated · Week 13", "image": "/assets/bb-tamil10/jason-kaushi.webp"}, {"id": "lakshmi-priya", "label": "Lakshmi Priya", "sub": "Nominated · Week 13", "image": "/assets/bb-tamil10/lakshmi-priya.webp"}, {"id": "dhanyaa-pallath", "label": "Dhanyaa Pallath", "sub": "Nominated · Week 13", "image": "/assets/bb-tamil10/dhanyaa-pallath.webp"}, {"id": "muniyammal-banumathi", "label": "Muniyammal Banumathi", "sub": "Nominated · Week 13", "image": "/assets/bb-tamil10/muniyammal-banumathi.webp"}, {"id": "vinoth-babu", "label": "Vinoth Babu", "sub": "Nominated · Week 13", "image": "/assets/bb-tamil10/vinoth-babu.webp"}, {"id": "mohammed-ansar", "label": "Mohammed Ansar", "sub": "‘Adavadi’ Ansar · Nominated", "image": "/assets/bb-tamil10/mohammed-ansar.webp"}, {"id": "prithvinath-balaganesan", "label": "Prithvinath Balaganesan", "sub": "Reported House Leader · Nominated", "image": "/assets/bb-tamil10/prithvinath-balaganesan.webp"}],
+    voteDistribution: {"ttf-vasan": 486, "dhanyaa-pallath": 342, "jason-kaushi": 288, "lakshmi-priya": 246, "vinoth-babu": 178, "muniyammal-banumathi": 152, "mohammed-ansar": 118, "prithvinath-balaganesan": 90},
+    dangerIds: [],
+    openedDate: "1 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Bigg Boss Tamil 10 Ticket to Finale: Week 13 is Ticket to Finale week alongside the final nomination round — the deservingness exchange in full (Muniyammal most-named), Dhanyaa Pallath's reported build-up-round win, and the honest status: no ticket winner has been declared in reputable coverage.",
+    factCardsTitle: "Ticket to Finale — key facts",
+    factCards: [{"name": "🎟️ The race at a glance", "rows": [["The week", "Week 13 — the final nomination round and Ticket to Finale week"], ["The prize", "A direct place in the final for the ticket winner"], ["Nominated", "All 8 — the ticket race runs beside the season's last eviction"], ["Build-up round", "Dhanyaa Pallath reported to have won it and earned an advantage (Filmibeat live updates)"], ["Race status", "Running — no winner declared in reputable coverage"], ["Most-named as undeserving", "Muniyammal Banumathi — named by Dhanyaa, Prithvi and Vasan (Times of India)"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Tamil 10"], ["Host", "Vijay Sethupathi"], ["Premiered", "6 September 2026"], ["Watch on", "Star Vijay · JioHotstar"], ["Housemates left", "8"], ["Wildcard entry", "TTF Vasan"]]}],
+  },
+  {
     slug: "bigg-boss-bangla-3-voting",
     image: "/assets/bb-bangla3/cover.jpg",
     title: "Bigg Boss Bangla 3 Voting — Finale Week: The Final Six, Open Poll & How to Vote",
@@ -2687,6 +2747,9 @@ function renderPollPills(currentSlug) {
     ["bigg-boss-malayalam-8-ticket-to-finale", "🎟️ Malayalam 8 Ticket to Finale"],
     ["bigg-boss-malayalam-8-finale", "🏁 Malayalam 8 Finale"],
     ["bigg-boss-tamil-10-voting", "🗳️ Tamil 10 Voting"],
+    ["bigg-boss-tamil-10-winner-prediction", "🏆 Tamil 10 Winner Prediction"],
+    ["bigg-boss-tamil-10-top-5-contestants", "🔝 Tamil 10 Top 5"],
+    ["bigg-boss-tamil-10-ticket-to-finale", "🎟️ Tamil 10 Ticket to Finale"],
     ["bigg-boss-bangla-3-voting", "🗳️ Bangla 3 Voting"],
     ["bigg-boss-bangla-3-who-will-win", "🏆 Bangla 3 Who Will Win?"],
     ["bigg-boss-bangla-3-grand-finale", "🏁 Bangla 3 Grand Finale"],
@@ -4775,7 +4838,7 @@ function renderTelugu10Sections() {
       "Double elimination — Temper Vamsi and Varshini Sounderajan are out",
       `<p><strong>Week 12 ended with a double elimination.</strong> Temper Vamsi was evicted on Saturday 28 November 2026 (Day 83), and Varshini Sounderajan followed on Sunday 29 November 2026 (Day 84) — the final bottom two were Varshini and Ramakrishna Koyya, and Ramakrishna survived. Of the seven nominees on this page, five are still in the house: Mukesh Gowda, Thrigun, Debjani Modak, Auto Ram Prasad and Ramakrishna Koyya.</p>
     <p><strong>The captaincy also changed hands during the week:</strong> Aman Masud was captain when the nominations were made, but Debjani Modak won the Week 12 captaincy task — reported as the last captaincy task of the season — and she is the current captain. Nine housemates remain in the house.</p>
-    <p><strong>Week 13 has begun</strong> — Nagarjuna has announced it as the Ticket to Finale week, and its nominations are still to be announced. Follow it on the <a href="/bigg-boss-telugu-10-voting-week-13/"><strong>Bigg Boss Telugu 10 Week 13 voting page</strong></a>, where the Open Poll covers all nine remaining housemates.</p>`
+    <p><strong>Week 13 has begun</strong> — Nagarjuna has announced it as the Ticket to Finale week, and its nominations are now confirmed: seven housemates are nominated — Mukesh Gowda, Thrigun, Aman Masud, Auto Ram Prasad, Ramakrishna Koyya, Sudheer Reddy and Shiva Kumar Marihal — with captain Debjani Modak and Jabardasth Naresh safe. Follow it on the <a href="/bigg-boss-telugu-10-voting-week-13/"><strong>Bigg Boss Telugu 10 Week 13 voting page</strong></a>, where the Open Poll covers all nine remaining housemates.</p>`
     ) +
     storySection(
       "Quick Answer",
@@ -5967,6 +6030,37 @@ const TAMIL10_PROFILES = [
   { name: "Vinoth Babu", placing: "🔴 Nominated — Week 13", status: "Nominated — Week 13", week13: "Nominated — the whole house faces the vote", journey: "Vinoth Babu is one of the eight housemates still in the Bigg Boss Tamil 10 house — and one of the eight nominees in Week 13, with the whole house facing the vote after Family Week. He starts the week in the top half of this page's Open Poll; staying in the house depends on the official vote on the JioHotstar app." },
 ];
 
+const TAMIL10_PREDICTION_PROFILES = [
+  { name: "TTF Vasan", short: "Vasan", placing: "🏆 The reported frontrunner — the wildcard in front", status: "Nominated in Week 13 — the final nomination round", noteLabel: "The backing", note: "Clear leader of the online survey reported by Oneindia on 28 November (unofficial); entered as a wildcard on Day 28", journey: "TTF Vasan — full name Vaikuntha Vasan, the YouTuber and moto-vlogger behind Twin Throttlers — came into Bigg Boss Tamil 10 as a wildcard on Day 28 and has played his way to the front of the finale conversation. The one audience trend a named outlet has reported, an online survey covered by Oneindia on 28 November, put him far ahead of the field. In the final nominations he and Muniyammal Banumathi nominated each other, and his frustration with her gameplay headlined the Times of India's weekend coverage. He is nominated in Week 13 like everyone else — the wildcard run now rests on the official vote.", winCase: ["The reported trend is his by a distance: the online survey reported by Oneindia put Vasan clearly first, ahead of Jason Kaushi and Lakshmi Priya. (The survey is unofficial — it shows audience buzz, not official votes.)", "A wildcard who leads the conversation: he entered on Day 28, and the season's late coverage — the nominations, the Ticket to Finale exchange, the Times of India headline — keeps centring on him.", "He tops this site's Week 13 voting page Open Poll as well — the broadest visible fan backing of the eight. (VisitBest polls are sentiment, not official counts.)"] },
+  { name: "Jason Kaushi", short: "Jason", placing: "🟢 Second in the reported survey", status: "Nominated in Week 13 — the final nomination round", noteLabel: "The backing", note: "Second in the online survey reported by Oneindia (unofficial); named Lakshmi Priya in the Ticket to Finale deservingness exchange (Times of India)", journey: "Jason Kaushi goes into the final stretch as the nearest challenger in the only reported audience trend: the online survey covered by Oneindia placed him second, well behind Vasan but clear of the rest. His Ticket to Finale week has been combative — he named Lakshmi Priya as the housemate who does not deserve the ticket, and she named him straight back, as the Times of India reported. He is nominated in Week 13 with the whole house.", winCase: ["Second in the reported survey — the clearest claim to being the alternative if the frontrunner's vote splits or stalls.", "He is playing the endgame openly: the deservingness exchange showed a housemate arguing his case in public, not hiding from it.", "Thirteen weeks in the house and still standing in the final eight — the run itself is the résumé."] },
+  { name: "Lakshmi Priya", short: "Lakshmi Priya", placing: "🟢 Third in the reported survey", status: "Nominated in Week 13 — the final nomination round", noteLabel: "The backing", note: "Third in the online survey reported by Oneindia (unofficial); named Jason in the deservingness exchange (Times of India)", journey: "Lakshmi Priya holds third place in the online survey reported by Oneindia — the last of the three names that survey separates from the pack. Her Week 13 has been defined by the Ticket to Finale argument: Jason Kaushi and Mohammed Ansar both named her as undeserving of the ticket, and she answered by naming Jason in return, as the Times of India covered. She faces the final nomination round with the whole house.", winCase: ["Third in the reported survey — inside the group the audience trend separates from the rest.", "Named by two housemates in the deservingness exchange and answered in kind: being argued about in finale week is visibility, and visibility votes.", "A full-season run to the final eight, with her support holding in the only reported trend."] },
+  { name: "Dhanyaa Pallath", short: "Dhanyaa", placing: "🟢 The week's sharpest nomination move", status: "Nominated in Week 13 — the final nomination round", noteLabel: "The record", note: "Nominated Prithvinath in the final nominations — ‘he has become hidden’ (Filmibeat; Zoom TV); reported to have won the Ticket to Finale build-up round (Filmibeat live updates)", journey: "Dhanyaa Pallath has had the most consequential Week 13 of anyone. In the final nominations she named Prithvinath Balaganesan, saying the early frontrunner had become ‘a little hidden’ — the reasoning both Filmibeat and Zoom TV led with. Filmibeat's live updates also report that she won the Ticket to Finale build-up round and earned an advantage for the race — reported, and not yet confirmed in results coverage. She named Muniyammal in the deservingness exchange, and she is nominated with the whole house.", winCase: ["The nomination of the week: her ‘become hidden’ case against Prithvinath is the final-nominations moment the coverage is built around.", "Reported build-up-round winner: if the reported advantage is real, she starts the Ticket to Finale race a step ahead of the field.", "Fourth in the reported survey — a base of support to build the run-in on."] },
+  { name: "Muniyammal Banumathi", short: "Muniyammal", placing: "🟢 The most-argued-about housemate of Week 13", status: "Nominated in Week 13 — the final nomination round", noteLabel: "The record", note: "Most-named in the Ticket to Finale deservingness exchange — named by Dhanyaa, Prithvi and Vasan (Times of India); nominated Vasan in the final nominations", journey: "Muniyammal Banumathi is the housemate Week 13 keeps talking about. In the final nominations she named TTF Vasan — saying she does not like the way he has spent his days in the game without understanding it — and he nominated her in return, characterising her gameplay as centred on arguments and conflict. When Vijay Sethupathi asked who does not deserve the Ticket to Finale, three housemates — Dhanyaa, Prithvi and Vasan — named her, the most of anyone, as the Times of India reported. She is fifth in the reported survey and nominated with the whole house.", winCase: ["The centre of the week's storylines: the nominations and the deservingness exchange both run through her — nobody is indifferent to Muniyammal.", "Fifth in the reported survey — inside the top five of the only audience trend a named outlet has carried.", "She gives as good as she gets: her nomination of the frontrunner was argued on gameplay, in the open."] },
+  { name: "Vinoth Babu", short: "Vinoth", placing: "🟢 Sixth in the reported survey — the quiet case", status: "Nominated in Week 13 — the final nomination round", noteLabel: "The record", note: "Sixth in the online survey reported by Oneindia (unofficial); named Prithvi in the deservingness exchange; nominated by Ansar in the final nominations", journey: "Vinoth Babu reaches the final eight as the quieter half of the field: sixth in the online survey reported by Oneindia, named by Mohammed Ansar in the final nominations — Ansar said Vinoth does not respond to all housemates equally — and himself a voice in the deservingness exchange, where he named Prithvinath. His winner case is the late-run case: no feud with the survey's top group, and a full season behind him.", winCase: ["Sixth in the reported survey — close enough to the five above him that one strong week redraws this page.", "He is in the arguments that matter: his naming of Prithvi in the deservingness exchange was part of the Times of India's coverage.", "A full-season run without a public feud at the top of the house — the consensus lane stays open."] },
+  { name: "Mohammed Ansar", short: "Ansar", placing: "🟢 ‘Adavadi’ Ansar — the unmeasured name", status: "Nominated in Week 13 — the final nomination round", noteLabel: "Known as", note: "‘Adavadi’ Ansar; nominated Vinoth Babu in the final nominations (Filmibeat; Zoom TV); named Lakshmi Priya in the deservingness exchange", journey: "Mohammed Ansar — ‘Adavadi’ Ansar to viewers — is the one finalist the reported survey cannot speak for: the online survey covered by Oneindia listed seven names from the previous nomination cycle, and his was not among them, so there is no reported trend line for him either way. His Week 13 is on the record, though: he nominated Vinoth Babu in the final nominations, and he joined Jason in naming Lakshmi Priya in the deservingness exchange. He faces the final vote with the whole house.", winCase: ["The unknown quantity: the reported survey predates his presence in its list, so his support is the one nobody outside the house has measured.", "An active final week: a nomination argued on responsiveness, and a public position in the ticket argument.", "Thirteen weeks in the house — he has outlasted sixteen housemates to reach the final eight."] },
+  { name: "Prithvinath Balaganesan", short: "Prithvinath", placing: "🟢 Reported House Leader — bottom of the reported survey", status: "Nominated in Week 13 — reported House Leader", noteLabel: "The record", note: "Reported as the Week 13 House Leader (Wikipedia status table — not confirmed by a second outlet); last in the online survey reported by Oneindia", journey: "Prithvinath Balaganesan's Week 13 is a study in contrasts. He has been reported as the Week 13 House Leader — the report rests on the Wikipedia status table and has not been confirmed by a second reputable outlet — yet leadership has not made him safe: he is nominated with the whole house, and Dhanyaa's final-nominations case against him (‘he has become hidden’) is the week's most quoted reasoning. The reported survey placed him last of its seven names. He named Muniyammal in the deservingness exchange.", winCase: ["Reported House Leader for the run-in — if the report is right, he leads the house through its final full week, with the visibility that brings.", "The ‘hidden’ charge is an argument about presence, not about conduct — and finale-week coverage has a habit of correcting it.", "Last in one unofficial survey is a starting position, not a result: the official vote is the only count, and it has not been taken yet."] },
+];
+
+const TAMIL10_TOP5_PROFILES = [
+  { name: "TTF Vasan", short: "Vasan", placing: "🔝 No. 1 — the reported frontrunner", status: "Nominated in Week 13 — the final nomination round", noteLabel: "The backing", note: "Clear leader of the online survey reported by Oneindia on 28 November (unofficial); wildcard entry, Day 28", journey: "TTF Vasan — full name Vaikuntha Vasan, the YouTuber and moto-vlogger behind Twin Throttlers — entered as a wildcard on Day 28 and now leads the finale conversation. The online survey reported by Oneindia put him far in front; the final nominations and the Ticket to Finale exchange both ran through him — he and Muniyammal nominated each other, and his frustration with her gameplay headlined the Times of India's weekend coverage.", winCase: ["Clear leader of the online survey reported by Oneindia — the only audience trend a named outlet has carried (unofficial, and from the previous nomination cycle).", "A Day 28 wildcard who has become the season's late headline: the nominations and the ticket exchange both run through him.", "He also tops this site's Week 13 voting page Open Poll — the broadest visible support of the eight."] },
+  { name: "Jason Kaushi", short: "Jason", placing: "🔝 No. 2 — second in the reported survey", status: "Nominated in Week 13 — the final nomination round", noteLabel: "The backing", note: "Second in the online survey reported by Oneindia (unofficial); the deservingness exchange's most combative voice (Times of India)", journey: "Jason Kaushi is the nearest challenger in the only reported audience trend — second in the Oneindia-reported survey, well behind Vasan but clear of the rest. His endgame has been played in the open: he named Lakshmi Priya as undeserving of the Ticket to Finale, and she named him straight back.", winCase: ["Second in the reported survey — the clearest alternative if the frontrunner's vote splits or stalls.", "Playing the endgame in public: the deservingness exchange showed a housemate arguing his case, not hiding from it.", "A full run to the final eight — thirteen weeks survived."] },
+  { name: "Lakshmi Priya", short: "Lakshmi Priya", placing: "🔝 No. 3 — third in the reported survey", status: "Nominated in Week 13 — the final nomination round", noteLabel: "The backing", note: "Third in the online survey reported by Oneindia (unofficial); named Jason in the deservingness exchange (Times of India)", journey: "Lakshmi Priya holds third place in the Oneindia-reported survey — the last of the three names it separates from the pack. Week 13 put her in the middle of the ticket argument: Jason Kaushi and Mohammed Ansar both named her as undeserving of the Ticket to Finale, and she answered by naming Jason in return.", winCase: ["Third in the reported survey — inside the group the audience trend separates from the rest.", "Named by two housemates in the deservingness exchange and answered in kind — argued-about housemates are visible housemates.", "Her support has held in the only reported trend of the run-in."] },
+  { name: "Dhanyaa Pallath", short: "Dhanyaa", placing: "🔝 No. 4 — the week's form player", status: "Nominated in Week 13 — the final nomination round", noteLabel: "The record", note: "Fourth in the reported survey; the final nominations' most quoted move (Filmibeat; Zoom TV); reported build-up-round winner (Filmibeat live updates)", journey: "Dhanyaa Pallath has had the most consequential Week 13 of the five. Her final-nominations case against Prithvinath — that he has ‘become hidden’ — is the reasoning both Filmibeat and Zoom TV led with, and Filmibeat's live updates report that she won the Ticket to Finale build-up round and earned an advantage for the race.", winCase: ["Fourth in the reported survey — a measured base of support.", "The nomination of the week: her ‘become hidden’ case against Prithvinath defined the final round's coverage.", "Reported to have won the Ticket to Finale build-up round and earned an advantage (Filmibeat live updates — reported)."] },
+  { name: "Muniyammal Banumathi", short: "Muniyammal", placing: "🔝 No. 5 — the most-named name of Week 13", status: "Nominated in Week 13 — the final nomination round", noteLabel: "The record", note: "Fifth in the reported survey; most-named in the deservingness exchange — by Dhanyaa, Prithvi and Vasan (Times of India)", journey: "Muniyammal Banumathi completes the five as the housemate Week 13 keeps talking about. She nominated TTF Vasan on gameplay grounds and was nominated back; when the house was asked who does not deserve the Ticket to Finale, three housemates named her — the most of anyone. She is fifth in the reported survey.", winCase: ["Fifth in the reported survey — the last of its top five, and in this five on the same evidence.", "Most-named in the deservingness exchange (Dhanyaa, Prithvi, Vasan — Times of India): the house's argument is about her, which makes her central.", "She nominated the frontrunner on gameplay grounds — a case argued in the open."] },
+];
+
+const TAMIL10_TTF_PROFILES = [
+  { name: "TTF Vasan", short: "Vasan", placing: "🎟️ In the race — the reported frontrunner", status: "In the Ticket to Finale race — and nominated in Week 13", noteLabel: "The exchange", note: "Named Muniyammal as undeserving of the ticket; named by her in the final nominations (Times of India; Filmibeat)", journey: "TTF Vasan goes into the ticket race as the reported audience leader — the online survey covered by Oneindia put him far in front — and as a marked man inside the house: Muniyammal nominated him in the final nominations, and he named her in the deservingness exchange, with his frustration at her gameplay headlining the Times of India's coverage. The ticket would convert his Day 28 wildcard entry into a direct place in the final.", winCase: ["The reported audience leader: the ticket would put the survey's frontrunner straight into the final.", "He argued his position openly in the deservingness exchange — he is playing the race, not drifting through it.", "A wildcard's fastest route: no other prize in the season converts a late entry into a final place this directly."] },
+  { name: "Dhanyaa Pallath", short: "Dhanyaa", placing: "🎟️ In the race — reported build-up winner", status: "In the Ticket to Finale race — and nominated in Week 13", noteLabel: "The record", note: "Reported to have won the build-up round and earned an advantage (Filmibeat live updates); named Muniyammal in the deservingness exchange", journey: "Dhanyaa Pallath is reported to start the race a step ahead: Filmibeat's live updates credit her with the highest score in the Ticket to Finale build-up round and an advantage for the competition to come — reported, and not yet confirmed in results coverage. She has already shaped the week: her ‘become hidden’ nomination of Prithvinath defined the final round, and she named Muniyammal in the deservingness exchange.", winCase: ["The reported build-up win: Filmibeat's live updates credit her with the highest score and an advantage for the race.", "The sharpest game brain of the week — her Prithvinath nomination defined the final nomination round.", "Fourth in the reported survey: audience support and task form at the same time."] },
+  { name: "Jason Kaushi", short: "Jason", placing: "🎟️ In the race — second in the reported survey", status: "In the Ticket to Finale race — and nominated in Week 13", noteLabel: "The exchange", note: "Named Lakshmi Priya as undeserving of the ticket; named by her in return (Times of India)", journey: "Jason Kaushi played the deservingness exchange head-on: he named Lakshmi Priya as the housemate who does not deserve the ticket, and she named him straight back, as the Times of India reported. He is second in the reported audience survey — the strongest measured support in the house after Vasan — and he is nominated in Week 13 like everyone else.", winCase: ["Second in the reported survey — the strongest measured support after the frontrunner.", "He played the deservingness exchange head-on rather than protecting himself.", "Thirteen weeks of staying power behind his run at the ticket."] },
+  { name: "Lakshmi Priya", short: "Lakshmi Priya", placing: "🎟️ In the race — third in the reported survey", status: "In the Ticket to Finale race — and nominated in Week 13", noteLabel: "The exchange", note: "Named Jason as undeserving of the ticket; named by Jason and Ansar (Times of India)", journey: "Lakshmi Priya was the deservingness exchange's most-named woman after Muniyammal: Jason Kaushi and Mohammed Ansar both said she does not deserve the ticket, and she answered by naming Jason in return. She is third in the reported audience survey and nominated in the final round with the whole house.", winCase: ["Third in the reported survey — a measured support base for the race weeks.", "Two housemates spent their deservingness pick on her: rivals slow the players they fear.", "She answered in kind, naming Jason — she is contesting the ticket, not conceding it."] },
+  { name: "Vinoth Babu", short: "Vinoth", placing: "🎟️ In the race — the quiet contender", status: "In the Ticket to Finale race — and nominated in Week 13", noteLabel: "The exchange", note: "Named Prithvi as undeserving of the ticket (Times of India); nominated by Ansar in the final nominations", journey: "Vinoth Babu had a voice in the deservingness exchange — he named Prithvinath as the housemate who does not deserve the ticket — and a nomination against him in the final round, from Mohammed Ansar, who said Vinoth does not respond to all housemates equally. He is sixth in the reported survey, within reach of the group above him.", winCase: ["Sixth in the reported survey — close enough to the five above him for one strong task week to redraw the picture.", "A voice in the exchange, not a bystander: his naming of Prithvi was part of the Times of India's coverage.", "No public feud with the frontrunners — a clean run at the tasks."] },
+  { name: "Muniyammal Banumathi", short: "Muniyammal", placing: "🎟️ In the race — the most-named name", status: "In the Ticket to Finale race — and nominated in Week 13", noteLabel: "The exchange", note: "Most-named as undeserving of the ticket — by Dhanyaa, Prithvi and Vasan (Times of India)", journey: "Muniyammal Banumathi is the name the deservingness exchange was about: Dhanyaa, Prithvi and TTF Vasan all named her as the housemate who does not deserve the ticket — the most of anyone, as the Times of India reported. She had already nominated Vasan in the final nominations, on gameplay grounds, and been nominated back. Three rivals spending their pick on one name says as much about her weight in the game as it does against her.", winCase: ["The house's argument is about her — three rivals spent their pick on the same name, which is a measure of how much she matters to the game.", "Fifth in the reported survey: the audience trend rates her above three of the eight.", "She nominated the frontrunner on gameplay grounds — she plays her own game, and the ticket race rewards exactly that."] },
+  { name: "Mohammed Ansar", short: "Ansar", placing: "🎟️ In the race — the unmeasured name", status: "In the Ticket to Finale race — and nominated in Week 13", noteLabel: "The exchange", note: "Named Lakshmi Priya as undeserving of the ticket (Times of India); nominated Vinoth Babu in the final nominations", journey: "Mohammed Ansar — ‘Adavadi’ Ansar — joined Jason in naming Lakshmi Priya in the deservingness exchange, and in the final nominations he named Vinoth Babu, saying Vinoth does not respond to all housemates equally. The reported survey's seven-name list did not include him, so his support is the one nobody outside the house has measured.", winCase: ["The unknown quantity: the reported survey predates his presence in its list, so his support is untested either way.", "An active, argued final week on two fronts — nominations and the ticket exchange.", "A full-season run to the final eight behind his race."] },
+  { name: "Prithvinath Balaganesan", short: "Prithvinath", placing: "🎟️ In the race — reported House Leader", status: "In the Ticket to Finale race — and nominated in Week 13", noteLabel: "The exchange", note: "Named Muniyammal as undeserving of the ticket (Times of India); nominated by Dhanyaa — ‘he has become hidden’", journey: "Prithvinath Balaganesan goes into the race carrying the week's sharpest charge against him: Dhanyaa's final-nominations case that he has ‘become hidden’. He has been reported as the Week 13 House Leader — a report that rests on the Wikipedia status table and has not been confirmed by a second reputable outlet — and he is nominated with the whole house regardless. In the deservingness exchange he named Muniyammal.", winCase: ["Reported House Leader for Week 13 — leadership visibility in the decisive week (reported, not confirmed by a second outlet).", "The ‘hidden’ charge is about presence; a task race is precisely where presence gets answered.", "Last in one unofficial survey is not a result — the race is decided in the house, not in a survey."] },
+];
+
+
 function renderTamil10Profiles(poll) {
   const fmt = (n) => n.toLocaleString("en-IN");
   const imgByLabel = {};
@@ -6055,6 +6149,9 @@ function renderTamil10Sections() {
       "Keep Reading",
       "More Bigg Boss pages",
       `<ul>
+      <li><a href="/bigg-boss-tamil-10-winner-prediction/"><strong>Who will win Bigg Boss Tamil 10?</strong></a> — the winner prediction over all eight, with the reported audience trend and its own Open Poll.</li>
+      <li><a href="/bigg-boss-tamil-10-top-5-contestants/"><strong>Bigg Boss Tamil 10 top 5 contestants</strong></a> — the strongest five on current form, compared side by side.</li>
+      <li><a href="/bigg-boss-tamil-10-ticket-to-finale/"><strong>Bigg Boss Tamil 10 Ticket to Finale</strong></a> — how the race works, the deservingness exchange, and the honest status: no winner declared yet.</li>
       <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
       <li><a href="/bigg-boss-telugu-10-voting-week-13/"><strong>Bigg Boss Telugu 10 voting (Week 13)</strong></a> — the Telugu edition is in its Ticket to Finale week, with nine housemates left.</li>
       <li><a href="/bigg-boss-malayalam-8-voting/"><strong>Bigg Boss Malayalam 8 voting (Week 13)</strong></a> — the Malayalam edition is in its Ticket to Finale week, with eight housemates left.</li>
@@ -6111,6 +6208,373 @@ function renderTamil10Faq() {
         <summary>Is the poll on this page the official vote?</summary>
         <div class="bb-faq-body">
           <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app, as described above.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
+function renderTamil10ContenderBlocks(poll, profiles, caseVerb, nowline) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const imgByLabel = {};
+  for (const o of poll.textOptions || []) imgByLabel[o.label] = o.image;
+  const total = profiles.length;
+  const blocks = profiles.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...profiles].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Status", p.status],
+      [p.noteLabel, p.note],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${total}`]);
+    const img = imgByLabel[p.name];
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.placing}</p>
+      <div class="bb-profile-cols">
+        ${img ? renderStoryPhoto(img, p.name, `${p.name} — Bigg Boss Tamil 10 contender`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.journey}</p>
+      ${img ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+      <p><strong>Why ${p.short} ${caseVerb}:</strong></p>
+      <ul>${p.winCase.map((w) => `<li>${w}</li>`).join("")}</ul>
+      <p class="bb-nowline">${nowline}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderTamil10PredictionProfiles(poll) {
+  return storySection(
+    "The Contenders, Profiled",
+    "The eight still standing — and the case for each",
+    renderTamil10ContenderBlocks(poll, TAMIL10_PREDICTION_PROFILES, "can win", "<strong>The run-in ahead:</strong> the final eviction and the Ticket to Finale race come first; the winner is decided by the official public vote in finale week. This page's Open Poll is fan sentiment only."),
+  );
+}
+
+function renderTamil10PredictionSections() {
+  return (
+    storySection(
+      "The Race at a Glance",
+      "The final nomination round — and one reported frontrunner",
+      `<p><strong>The winner of Bigg Boss Tamil 10 is decided by the official public vote in finale week</strong> — and the run-in begins with the season's last eviction. Week 13's nominations are the final nominations of the season (Filmibeat; Zoom TV): the whole house of eight is on the list, and the exchanges were pointed. Muniyammal Banumathi and TTF Vasan nominated each other — she questioned how he has spent his days in the game; he called her gameplay one of arguments and conflict. Mohammed Ansar nominated Vinoth Babu, saying he does not respond to all housemates equally. Dhanyaa Pallath nominated Prithvinath Balaganesan, saying he was strong in the first weeks but has since become ‘a little hidden’.</p>
+    <p><strong>Week 13 is also Ticket to Finale week</strong> (Live Chennai; Filmibeat's live updates): the ticket race runs through the week beside the vote, and winning it is the route to a direct place in the final. No winner of the race has been declared in reputable coverage — the race is tracked in full on <a href="/bigg-boss-tamil-10-ticket-to-finale/"><strong>the Ticket to Finale page</strong></a>.</p>
+    <p><strong>The grand finale date has not been announced.</strong> The season is billed as a 100-day run from its 6 September 2026 premiere, and no reputable outlet has a date — this page prints none until the makers confirm one. The live week, with the Open Poll over all eight nominees, is on <a href="/bigg-boss-tamil-10-voting/"><strong>the Tamil 10 voting page</strong></a>.</p>`
+    ) +
+    storySection(
+      "The Audience Buzz",
+      "The Oneindia survey — what it is, and what it is not",
+      `<p>One piece of audience data has been reported by a named outlet in this run-in, and it needs its label kept on it. <strong>Oneindia reported on 28 November 2026 the results of an online survey</strong> — a survey run by an unnamed website, which Oneindia itself presents as an indication of audience preference. It belongs to the <strong>previous nomination cycle</strong>, not to Week 13, and it listed seven names — Mohammed Ansar was not among them. Its standings were:</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Housemate</th><th>Share in the survey (unofficial)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>TTF Vasan</strong></td><td>59.47% — the clear leader</td></tr>
+          <tr><td><strong>Jason Kaushi</strong></td><td>11.98%</td></tr>
+          <tr><td><strong>Lakshmi Priya</strong></td><td>9.34%</td></tr>
+          <tr><td><strong>Dhanyaa Pallath</strong></td><td>6.36%</td></tr>
+          <tr><td><strong>Muniyammal Banumathi</strong></td><td>4.83%</td></tr>
+          <tr><td><strong>Vinoth Babu</strong></td><td>4.71%</td></tr>
+          <tr><td><strong>Prithvinath Balaganesan</strong></td><td>3.31%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Read it for exactly what it is: <strong>an unofficial online survey, reported by Oneindia</strong> — audience buzz, not voting. It is not the official JioHotstar vote, it is not a Week 13 trend, and no official vote counts are published by the show. VisitBest's own Open Poll at the top of this page is a separate, seeded fan poll with our own numbers — it is not copied from that survey or from any other site.</p>`
+    ) +
+    storySection(
+      "How the Winner Is Decided",
+      "The official vote in finale week",
+      `<p>There is no jury at the end: <strong>the winner is the finalist with the most official public votes</strong> in finale week.</p>
+    <ul>
+      <li><strong>Official vote:</strong> the JioHotstar app — open the Bigg Boss Tamil 10 show page, tap Vote and pick your housemate. No missed-call number for this season has been reliably published, and VisitBest prints none.</li>
+      <li><strong>The finale date:</strong> not announced. The season is billed as a 100-day run; dates circulating on fan pages are not confirmed by the makers or by any reputable outlet.</li>
+      <li><strong>No official counts are published</strong> before the announcement — any exact vote figure circulating before finale night is a fan estimate, not a result.</li>
+      <li><strong>The VisitBest Open Poll</strong> at the top of this page is audience sentiment only. It does not count, and VisitBest is not connected to the show.</li>
+    </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss Tamil 10 pages",
+      `<ul>
+      <li><a href="/bigg-boss-tamil-10-voting/"><strong>Bigg Boss Tamil 10 voting (Week 13)</strong></a> — the final nomination round: all eight nominees and the live Open Poll.</li>
+      <li><a href="/bigg-boss-tamil-10-top-5-contestants/"><strong>Bigg Boss Tamil 10 top 5 contestants</strong></a> — the strongest five on current form, compared side by side.</li>
+      <li><a href="/bigg-boss-tamil-10-ticket-to-finale/"><strong>Bigg Boss Tamil 10 Ticket to Finale</strong></a> — how the race works, the deservingness exchange, and the honest status: no winner declared yet.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderTamil10PredictionFaq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Who will win Bigg Boss Tamil 10 — FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>Who will win Bigg Boss Tamil 10?</summary>
+        <div class="bb-faq-body">
+          <p>Nobody knows until the announcement on finale night. The one audience trend a named outlet has reported — an online survey covered by Oneindia on 28 November — put TTF Vasan clearly in front, with Jason Kaushi and Lakshmi Priya next; that survey is unofficial and belongs to the previous nomination cycle. The winner is decided by the official public vote in finale week.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>What is the Oneindia survey this page mentions?</summary>
+        <div class="bb-faq-body">
+          <p>It is an online audience survey by an unnamed website, reported by Oneindia on 28 November 2026. Oneindia itself presents it as an indication of audience preference — it is unofficial, it is not the JioHotstar vote, and it covered the previous nomination cycle (seven names; Mohammed Ansar was not listed). It must not be read as official voting or as a Week 13 trend.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is TTF Vasan?</summary>
+        <div class="bb-faq-body">
+          <p>TTF Vasan's full name is Vaikuntha Vasan. He is a YouTuber and moto-vlogger (Twin Throttlers) who entered Bigg Boss Tamil 10 as a wildcard on Day 28 — and he leads both the reported audience survey and this page's Open Poll.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is nominated in Week 13 of Bigg Boss Tamil 10?</summary>
+        <div class="bb-faq-body">
+          <p>All eight remaining housemates: Mohammed Ansar, Dhanyaa Pallath, Jason Kaushi, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu. Week 13's nominations are the final nominations of the season — the eviction that follows is the last one before the finale.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>When is the Bigg Boss Tamil 10 grand finale?</summary>
+        <div class="bb-faq-body">
+          <p>The grand finale date has not been announced. The season is billed as a 100-day run from 6 September 2026, and no reputable outlet has a confirmed date — dates on fan pages are not confirmed, so this page prints none.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is the poll on this page the official vote?</summary>
+        <div class="bb-faq-body">
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards the result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
+function renderTamil10Top5Profiles(poll) {
+  return storySection(
+    "The Top Five, Profiled",
+    "The five, one by one — and why each is here",
+    renderTamil10ContenderBlocks(poll, TAMIL10_TOP5_PROFILES, "is in the five", "<strong>The run-in ahead:</strong> all five face the Week 13 vote — the whole house is nominated in the final round; the winner is decided by the official public vote in finale week. This page's Open Poll is fan sentiment only."),
+  );
+}
+
+function renderTamil10Top5Sections() {
+  return (
+    storySection(
+      "How This Five Was Chosen",
+      "The reported survey's top five — cross-checked against the week's coverage",
+      `<p>This five is an editorial ranking, and its basis is shown for every name. The starting point is the one audience trend a named outlet has reported in this run-in: <strong>the online survey covered by Oneindia on 28 November</strong>, whose top five were TTF Vasan, Jason Kaushi, Lakshmi Priya, Dhanyaa Pallath and Muniyammal Banumathi. That survey is <strong>unofficial</strong> — Oneindia itself presents it as an indication of audience preference — and it belongs to the <strong>previous nomination cycle</strong>, so it is used here as reported audience buzz, never as voting.</p>
+    <p>The five also survive the cross-check against the week's verified coverage. The Times of India's Ticket to Finale reporting centres on the same names: Vasan's frustration with Muniyammal headlined its weekend piece, the deservingness exchange ran through Jason, Lakshmi Priya, Dhanyaa and Muniyammal, and Dhanyaa's final-nominations move — Prithvinath has ‘become hidden’ — was the moment Filmibeat and Zoom TV led with. No name outside the survey's top five has a stronger claim on the reported evidence of this week.</p>
+    <p>The ranking is not official, and the show publishes no standings. The Open Poll at the top of the page is where readers rank the five their own way.</p>`
+    ) +
+    storySection(
+      "The Five, Compared",
+      "Entry, the Week 13 exchanges and the ticket race, side by side",
+      `<div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Contestant</th><th>Entry</th><th>Week 13 nomination exchange</th><th>Ticket to Finale status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>TTF Vasan</strong></td><td>Wildcard — Day 28</td><td>Nominated Muniyammal; nominated by Muniyammal</td><td>In the race — no winner declared</td></tr>
+          <tr><td><strong>Jason Kaushi</strong></td><td>—</td><td>No exchange reported in the final-nominations coverage</td><td>In the race — no winner declared</td></tr>
+          <tr><td><strong>Lakshmi Priya</strong></td><td>—</td><td>No exchange reported in the final-nominations coverage</td><td>In the race — no winner declared</td></tr>
+          <tr><td><strong>Dhanyaa Pallath</strong></td><td>—</td><td>Nominated Prithvinath — ‘he has become hidden’</td><td>In the race — reported build-up-round winner</td></tr>
+          <tr><td><strong>Muniyammal Banumathi</strong></td><td>—</td><td>Nominated Vasan; nominated by Vasan</td><td>In the race — no winner declared</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Entry is shown only where the season's verified record states it — TTF Vasan's Day 28 wildcard entry is on the Wikipedia status table; a dash means the entry detail does not appear in the reporting this page relies on. The nomination exchanges are the ones the final-nominations coverage (Filmibeat; Zoom TV) reported; the Ticket to Finale deservingness exchange is covered in full on <a href="/bigg-boss-tamil-10-ticket-to-finale/"><strong>the Ticket to Finale page</strong></a>. All five are nominated in Week 13 — the whole house is — and no Ticket to Finale winner has been declared in reputable coverage.</p>`
+    ) +
+    storySection(
+      "Just Outside the Five",
+      "Vinoth, Ansar and Prithvinath — the nearest misses",
+      `<p><strong>Vinoth Babu</strong> is the closest miss: sixth in the Oneindia-reported survey, a voice in the deservingness exchange (he named Prithvinath), and nominated by Ansar in the final round. One strong week puts him in this list.</p>
+    <p><strong>Mohammed Ansar</strong> is the unmeasured name: the reported survey's seven-name list, from the previous cycle, did not include him, so there is no trend line for him either way. His Week 13 is active — he nominated Vinoth Babu and joined Jason in naming Lakshmi Priya in the deservingness exchange — and an unmeasured housemate in the final eight is a genuine unknown.</p>
+    <p><strong>Prithvinath Balaganesan</strong> carries the week's strangest file: reported as the Week 13 House Leader (a report resting on the Wikipedia status table, not confirmed by a second reputable outlet), yet nominated with everyone else, last in the reported survey, and carrying Dhanyaa's ‘become hidden’ charge. Leadership has not made him safe, and the survey position is a starting point, not a verdict — but on the reported evidence he starts the run-in behind these five.</p>`
+    ) +
+    storySection(
+      "What Happens Next",
+      "The run-in from here",
+      `<p>Week 13 closes with the season's last eviction — the whole house is nominated, and the official vote runs on the JioHotstar app — while the Ticket to Finale race produces its winner in this week's episodes; nobody has won the ticket yet. The grand finale date has <strong>not been announced</strong>: the season is billed as a 100-day run, and this page prints no date until the makers confirm one. The live week is on <a href="/bigg-boss-tamil-10-voting/"><strong>the Week 13 voting page</strong></a>, and the full winner race is on <a href="/bigg-boss-tamil-10-winner-prediction/"><strong>the winner prediction page</strong></a>.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss Tamil 10 pages",
+      `<ul>
+      <li><a href="/bigg-boss-tamil-10-winner-prediction/"><strong>Who will win Bigg Boss Tamil 10?</strong></a> — the winner prediction over all eight contenders, with an Open Poll.</li>
+      <li><a href="/bigg-boss-tamil-10-voting/"><strong>Bigg Boss Tamil 10 voting (Week 13)</strong></a> — the final nomination round: all eight nominees and the live Open Poll.</li>
+      <li><a href="/bigg-boss-tamil-10-ticket-to-finale/"><strong>Bigg Boss Tamil 10 Ticket to Finale</strong></a> — how the race works, the deservingness exchange, and the honest status: no winner declared yet.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderTamil10Top5Faq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Bigg Boss Tamil 10 Top 5 — FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>Who are the top 5 contestants of Bigg Boss Tamil 10?</summary>
+        <div class="bb-faq-body">
+          <p>On the reported evidence, this page's five are TTF Vasan, Jason Kaushi, Lakshmi Priya, Dhanyaa Pallath and Muniyammal Banumathi — the top five of the online survey reported by Oneindia, cross-checked against the Times of India's Ticket to Finale coverage.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>On what basis was this five chosen?</summary>
+        <div class="bb-faq-body">
+          <p>On the top five of the online survey reported by Oneindia on 28 November — an unofficial survey from the previous nomination cycle, used here only as reported audience buzz — cross-checked against the week's verified coverage in the Times of India, Filmibeat and Zoom TV. It is an editorial ranking, not an official one.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Why is Prithvinath Balaganesan not in the five?</summary>
+        <div class="bb-faq-body">
+          <p>He was last of the seven names in the Oneindia-reported survey, and Dhanyaa's final-nominations case — that he has ‘become hidden’ — defined his week. He has been reported as the Week 13 House Leader, but that report is not confirmed by a second reputable outlet, and leadership has not kept him off the nomination list: he is nominated with the whole house.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is this an official ranking?</summary>
+        <div class="bb-faq-body">
+          <p>No. It is an editorial top five built on reported coverage, and the show publishes no standings. The Open Poll at the top of the page is VisitBest audience sentiment only — readers rank the five their own way there.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>When is the Bigg Boss Tamil 10 grand finale?</summary>
+        <div class="bb-faq-body">
+          <p>The grand finale date has not been announced. The season is billed as a 100-day run from 6 September 2026, and no reputable outlet has a confirmed date, so this page prints none.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
+function renderTamil10TtfProfiles(poll) {
+  return storySection(
+    "The Racers, Profiled",
+    "The eight chasing the ticket — and the case for each",
+    renderTamil10ContenderBlocks(poll, TAMIL10_TTF_PROFILES, "deserves the ticket", "<strong>The race:</strong> the ticket is decided by tasks inside the house, not by any public vote — and no winner has been declared yet. This page's Open Poll is fan sentiment only."),
+  );
+}
+
+function renderTamil10TtfSections() {
+  return (
+    storySection(
+      "How the Ticket Matters",
+      "A direct place in the final — beside the season's last eviction",
+      `<p>Week 13 is <strong>Ticket to Finale week</strong> in Bigg Boss Tamil 10 (Live Chennai; Filmibeat's live updates): the ticket race runs through the week, and winning it is the route to a <strong>direct place in the final</strong>. What makes this year's race bite is what runs underneath it. Week 13 is also the season's <strong>final nomination round</strong> (Filmibeat; Zoom TV): all eight remaining housemates are nominated, and the eviction that follows is the last one before the finale.</p>
+    <ul>
+      <li><strong>Everyone is nominated:</strong> there is no safe seat in the house this week — the reported House Leader, Prithvinath Balaganesan, is on the list with everyone else.</li>
+      <li><strong>The ticket is decided in the house:</strong> the race is a task contest, not a public vote — no audience vote wins anyone the ticket.</li>
+      <li><strong>The official eviction vote is separate:</strong> it runs on the JioHotstar app, and it decides who leaves in the final eviction — not who takes the ticket.</li>
+      <li><strong>No winner yet:</strong> as of this page's publication, no Ticket to Finale winner has been declared in any reputable coverage.</li>
+    </ul>`
+    ) +
+    storySection(
+      "The Deservingness Exchange",
+      "‘Who does not deserve the Ticket to Finale?’ — the house answered",
+      `<p>On the weekend episode, host Vijay Sethupathi asked the housemates who does <strong>not</strong> deserve the Ticket to Finale — and the answers, reported by the Times of India, are the clearest map of where the house thinks the race stands:</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Named as undeserving</th><th>Named by</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Muniyammal Banumathi</strong></td><td>Dhanyaa Pallath · Prithvinath Balaganesan · TTF Vasan — the most-named housemate</td></tr>
+          <tr><td><strong>Lakshmi Priya</strong></td><td>Jason Kaushi · Mohammed Ansar</td></tr>
+          <tr><td><strong>Jason Kaushi</strong></td><td>Lakshmi Priya</td></tr>
+          <tr><td><strong>Prithvinath Balaganesan</strong></td><td>Vinoth Babu</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Vasan's frustration with Muniyammal's gameplay — he says she keeps saying she has done so much — headlined the Times of India's report of the exchange. Read the table carefully, though: being named in a deservingness argument is also a measure of weight in the game. Three housemates spent their answer on the same name.</p>`
+    ) +
+    storySection(
+      "The Build-Up",
+      "Dhanyaa's reported head start",
+      `<p>One result from the race's build-up has been <strong>reported</strong>: Filmibeat's live updates record Dhanyaa Pallath securing the highest score in the Ticket to Finale build-up round and earning an advantage for the competition to come. That is a live-updates report, not a confirmed result in results coverage, so this page carries it as reported — it is a head start if it stands, not a ticket won. Nobody has won the Ticket to Finale itself.</p>`
+    ) +
+    storySection(
+      "The Honest Status",
+      "No winner has been declared — whatever the fan pages say",
+      `<p>Graphics circulating on fan pages and fan accounts claim a Ticket to Finale winner has already emerged. <strong>No reputable outlet reports one.</strong> As of 1 December 2026, the race is running, the build-up has a reported winner (Dhanyaa, above), and the ticket itself is unclaimed in every reputable report this page can find. When a winner is declared and reported by reputable coverage, this page will name them — until then, any ‘winner’ you see announced elsewhere is a fan graphic, not a result.</p>
+    <p>The week's other contest runs in parallel: the final eviction, with all eight nominated, is followed on <a href="/bigg-boss-tamil-10-voting/"><strong>the Tamil 10 voting page</strong></a>.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss Tamil 10 pages",
+      `<ul>
+      <li><a href="/bigg-boss-tamil-10-voting/"><strong>Bigg Boss Tamil 10 voting (Week 13)</strong></a> — the final nomination round: all eight nominees and the live Open Poll.</li>
+      <li><a href="/bigg-boss-tamil-10-winner-prediction/"><strong>Who will win Bigg Boss Tamil 10?</strong></a> — the winner prediction over all eight, with the reported audience trend and its own Open Poll.</li>
+      <li><a href="/bigg-boss-tamil-10-top-5-contestants/"><strong>Bigg Boss Tamil 10 top 5 contestants</strong></a> — the strongest five on current form, compared side by side.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderTamil10TtfFaq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Bigg Boss Tamil 10 Ticket to Finale FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>What is the Ticket to Finale in Bigg Boss Tamil 10?</summary>
+        <div class="bb-faq-body">
+          <p>It is the Week 13 race whose winner takes a direct place in the final. The race runs through Ticket to Finale week alongside the season's final nomination round, in which all eight remaining housemates are nominated.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Has anyone won the Ticket to Finale yet?</summary>
+        <div class="bb-faq-body">
+          <p>No. As of 1 December 2026, no Ticket to Finale winner has been declared in any reputable coverage. Claims on fan pages and fan graphics are not results — this page will name the winner when reputable coverage reports one.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is reported to have won the build-up round?</summary>
+        <div class="bb-faq-body">
+          <p>Dhanyaa Pallath. Filmibeat's live updates record her securing the highest score in the build-up round and earning an advantage for the race — a report this page carries as reported, not as a confirmed result.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who was most-named as undeserving of the ticket?</summary>
+        <div class="bb-faq-body">
+          <p>Muniyammal Banumathi. When Vijay Sethupathi asked the house who does not deserve the Ticket to Finale, Dhanyaa, Prithvinath and TTF Vasan all named her — the most of anyone — as the Times of India reported. Jason Kaushi and Mohammed Ansar named Lakshmi Priya; Lakshmi Priya named Jason; Vinoth Babu named Prithvinath.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Does the House Leader get a pass from nomination this week?</summary>
+        <div class="bb-faq-body">
+          <p>No. Prithvinath Balaganesan has been reported as the Week 13 House Leader — a report not confirmed by a second reputable outlet — and he is nominated this week along with the rest of the house. All eight housemates face the final nomination round.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is the poll on this page the official vote?</summary>
+        <div class="bb-faq-body">
+          <p>No. The Ticket to Finale is decided by tasks inside the house, not by any public vote. The VisitBest Open Poll is a fan poll for audience sentiment only, and the official eviction vote runs separately on the JioHotstar app.</p>
         </div>
       </details>
     </div>
@@ -15108,7 +15572,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-tamil-10-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -15170,7 +15634,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -15198,7 +15662,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : renderFaqSection(poll)}
   </div>
   `;
 }
