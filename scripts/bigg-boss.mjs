@@ -2198,7 +2198,7 @@ export const polls = [
     image: "/assets/bb-malayalam8/cover.jpg",
     title: "Bigg Boss Malayalam 8 Voting — Week 13 Open Poll, Ticket to Finale Week & How to Vote",
     h1: "Bigg Boss Malayalam 8 Voting — Week 13",
-    lead: "Week 13 of Bigg Boss Malayalam 8 is the Ticket to Finale week — there is no eviction vote this week. Instead, all eight remaining housemates play a series of tasks across Days 85 to 89, and the housemate with the highest points total wins the Ticket to Finale and a place in the Final Five. Week 12 closed the season's last classic nomination round with a double eviction — Mridhula Vijai and Rahul Easwar are out, and Vipin Das Nair leads the house as House Leader. Back your housemate in the VisitBest Open Poll below; official voting, when the show opens it, is only through the JioHotstar app.",
+    lead: "Week 13 of Bigg Boss Malayalam 8 is the Ticket to Finale week — and it has a double edge. On Day 85, Bigg Boss directly nominated all eight remaining housemates for eviction, so an eviction vote over the whole house is live on the JioHotstar app. At the same time, the eight are running the Ticket to Finale race across Days 85 to 89 — an elimination race, not a points league — and its one winner takes direct entry into the Final Five, skipping every eviction. Task 1 is already done: Neha Fathima and Sreeraj K S won it, and Aiswarya Madhu and Shijin S are out of the race, though still in the house. Vipin Das Nair leads the house as House Leader. Back your housemate in the VisitBest Open Poll below — and cast the vote that counts on the JioHotstar app.",
     heroBadge: "BIGG BOSS MALAYALAM 8 · WEEK 13 · TICKET TO FINALE WEEK",
     leaderNote: "Open Poll leader right now: Aiswarya Madhu — fan votes only, never the official result",
     pollType: "malayalam-weekly",
@@ -2211,7 +2211,67 @@ export const polls = [
     buttonIcon: "🗳️",
     metaDesc: "Bigg Boss Malayalam 8 voting, Week 13: the Ticket to Finale week — all 8 remaining housemates in the VisitBest Open Poll, House Leader Vipin Das Nair, the Week 12 double-eviction result (Mridhula Vijai and Rahul Easwar out) and how official JioHotstar app voting works. Grand Finale expected Sunday 13 December 2026, as reported.",
     factCardsTitle: "Week 13 — key facts",
-    factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Week", "Week 13 — Ticket to Finale week"], ["The race", "Tasks across Days 85–89; points decide the Ticket to Finale"], ["The prize", "The Ticket to Finale — a Final Five place without facing eviction"], ["Eviction vote", "None this week — Week 12 was the last classic nomination round"], ["House Leader", "Vipin Das Nair — won the Day 84 leader task"], ["Housemates left", "8"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Double eviction — Mridhula Vijai (Day 83) & Rahul Easwar (Day 84)"], ["Finale week", "Week 14"], ["Grand Finale", "Expected Sunday 13 December 2026 — reported, not officially announced by Asianet"]]}],
+    factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Week", "Week 13 — Ticket to Finale week"], ["Nominated", "All 8 — nominated directly by Bigg Boss on Day 85"], ["Eviction vote", "LIVE — a Week 13 eviction follows at the weekend"], ["The race", "Ticket to Finale elimination race, Days 85–89 — no points; the last housemate standing takes the ticket"], ["The prize", "Direct entry into the Final Five, bypassing all evictions — a Malayalam first"], ["House Leader", "Vipin Das Nair — won the Day 84 leader task"], ["Housemates left", "8"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Double eviction — Mridhula Vijai (Day 83) & Rahul Easwar (Day 84)"], ["Finale week", "Week 14"], ["Grand Finale", "Expected Sunday 13 December 2026 — reported, not officially announced by Asianet"]]}],
+  },
+  {
+    slug: "bigg-boss-malayalam-8-winner-prediction",
+    image: "/assets/bb-malayalam8/cover-winner-prediction.jpg",
+    title: "Who Will Win Bigg Boss Malayalam 8? Winner Prediction, the Contenders & Open Poll",
+    h1: "Who Will Win Bigg Boss Malayalam 8? (Winner Prediction — Open Poll)",
+    lead: "Eight housemates, one trophy. Bigg Boss Malayalam 8 is in its run-in: all eight were nominated directly by Bigg Boss on Day 85, the Ticket to Finale race is under way, and the grand finale is expected on Sunday 13 December 2026, as reported — Asianet has not officially announced the date. The press has split behind two names: Season 1 winner Sabumon has picked Shijin S to win (Times of India), while Nadira Mehrin and evicted housemate Shibina both back Sreeraj K S, ‘Kadal Komban’. Below is the case for each of the eight, and the VisitBest Open Poll, where readers make their own call. This page is a prediction built on reported backing and audience sentiment — it is not a result, and no number on it is an official vote.",
+    heroBadge: "BIGG BOSS MALAYALAM 8 · 🏆 WHO WILL WIN? · WINNER PREDICTION · OPEN POLL",
+    leaderNote: "Open Poll leader right now: Sreeraj K S — fan votes only, never the official result",
+    pollType: "malayalam-winner-prediction",
+    question: "Who will win Bigg Boss Malayalam 8?",
+    textOptions: [{"id": "sreeraj-k-s", "label": "Sreeraj K S", "sub": "‘Kadal Komban’ · Backed by Nadira Mehrin & Shibina", "image": "/assets/bb-malayalam8/sreeraj-k-s.webp"}, {"id": "shijin-s", "label": "Shijin S", "sub": "Sabumon's pick to win — the Season 1 winner", "image": "/assets/bb-malayalam8/shijin-s.webp"}, {"id": "neha-fathima", "label": "Neha Fathima", "sub": "Won Task 1 — still in the Ticket to Finale race", "image": "/assets/bb-malayalam8/neha-fathima.webp"}, {"id": "aiswarya-madhu", "label": "Aiswarya Madhu", "sub": "Out of the TTF race — still in the house", "image": "/assets/bb-malayalam8/aiswarya-madhu.webp"}, {"id": "vipin-das-nair", "label": "Vipin Das Nair", "sub": "House Leader · Week 13", "image": "/assets/bb-malayalam8/vipin-das-nair.webp"}, {"id": "gautham-g-sasi", "label": "Gautham G Sasi", "sub": "Stand-up comedian · Still in the TTF race", "image": "/assets/bb-malayalam8/gautham-g-sasi.webp"}, {"id": "muhammed-azif", "label": "Muhammed Azif", "sub": "Still in the Ticket to Finale race", "image": "/assets/bb-malayalam8/muhammed-azif.webp"}, {"id": "noby-binu", "label": "Noby Binu", "sub": "Still in the Ticket to Finale race", "image": "/assets/bb-malayalam8/noby-binu.webp"}],
+    voteDistribution: {"sreeraj-k-s": 512, "shijin-s": 486, "neha-fathima": 402, "aiswarya-madhu": 356, "vipin-das-nair": 268, "gautham-g-sasi": 207, "muhammed-azif": 149, "noby-binu": 120},
+    dangerIds: [],
+    openedDate: "1 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Who will win Bigg Boss Malayalam 8? The eight contenders profiled — Sabumon's pick Shijin S, Nadira Mehrin and Shibina's choice Sreeraj K S, Neha Fathima and Aiswarya Madhu — the Ticket to Finale race state, the expected grand finale on Sunday 13 December 2026 (as reported), and an Open Poll.",
+    factCardsTitle: "Who will win — key facts",
+    factCards: [{"name": "🏆 The race at a glance", "rows": [["Housemates left", "8"], ["Press favourites", "Shijin S (Sabumon's pick) · Sreeraj K S (backed by Nadira Mehrin & Shibina)"], ["Also in Top-5 predictions", "Neha Fathima · Aiswarya Madhu"], ["Week 13", "All 8 nominated directly by Bigg Boss (Day 85); Ticket to Finale race under way"], ["Winner decided by", "Official JioHotstar app vote in finale week"], ["Grand Finale", "Expected Sunday 13 December 2026 — reported, not officially announced by Asianet"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Double eviction — Mridhula Vijai (Day 83) & Rahul Easwar (Day 84)"], ["Finale week", "Week 14"], ["Grand Finale", "Expected Sunday 13 December 2026 — reported, not officially announced by Asianet"]]}],
+  },
+  {
+    slug: "bigg-boss-malayalam-8-ticket-to-finale",
+    image: "/assets/bb-malayalam8/cover-ticket-to-finale.jpg",
+    title: "Bigg Boss Malayalam 8 Ticket to Finale — How the Race Works, Task 1 Result & Who Is Still In",
+    h1: "Bigg Boss Malayalam 8 Ticket to Finale — The Race for the Final Five",
+    lead: "The Ticket to Finale is the biggest prize of Week 13 — and this year it works differently. For the first time in Bigg Boss Malayalam history, the ticket gives its winner direct entry into the Final Five, bypassing every nomination and eviction, as the Times of India reported when Bigg Boss announced the twist on air. It is an elimination race across Days 85 to 89 — two rounds a day, and the last housemate standing takes it. Task 1 is done: Neha Fathima and Sreeraj K S won it, Aiswarya Madhu and Shijin S are out of the race (still in the house), and Task 2, ‘Izhapiditham’, runs today. There is no points table — this page tracks who is in, who is out, and what happens next.",
+    heroBadge: "BIGG BOSS MALAYALAM 8 · 🎟️ TICKET TO FINALE · DAYS 85–89",
+    leaderNote: "Open Poll leader right now: Neha Fathima — fan votes only, never the official result",
+    pollType: "malayalam-ticket-to-finale",
+    question: "Who wins the Ticket to Finale in Bigg Boss Malayalam 8?",
+    textOptions: [{"id": "neha-fathima", "label": "Neha Fathima", "sub": "Won Task 1 (Star Hunt) — straight through", "image": "/assets/bb-malayalam8/neha-fathima.webp"}, {"id": "sreeraj-k-s", "label": "Sreeraj K S", "sub": "Won Task 1 (Star Hunt) — straight through", "image": "/assets/bb-malayalam8/sreeraj-k-s.webp"}, {"id": "gautham-g-sasi", "label": "Gautham G Sasi", "sub": "2nd in Task 1 — through to Task 2", "image": "/assets/bb-malayalam8/gautham-g-sasi.webp"}, {"id": "vipin-das-nair", "label": "Vipin Das Nair", "sub": "Won his challenge round — still in", "image": "/assets/bb-malayalam8/vipin-das-nair.webp"}, {"id": "muhammed-azif", "label": "Muhammed Azif", "sub": "Won his challenge round — still in", "image": "/assets/bb-malayalam8/muhammed-azif.webp"}, {"id": "noby-binu", "label": "Noby Binu", "sub": "2nd in Task 1 — through to Task 2", "image": "/assets/bb-malayalam8/noby-binu.webp"}],
+    voteDistribution: {"neha-fathima": 428, "sreeraj-k-s": 396, "gautham-g-sasi": 312, "vipin-das-nair": 264, "muhammed-azif": 218, "noby-binu": 182},
+    dangerIds: [],
+    openedDate: "1 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Bigg Boss Malayalam 8 Ticket to Finale: how the elimination race works (Days 85–89, no points table), the Final Five prize, the Task 1 Star Hunt result — Neha and Sreeraj through, Aiswarya and Shijin out of the race — the Task 2 preview, and who is still in.",
+    factCardsTitle: "Ticket to Finale — key facts",
+    factCards: [{"name": "🎟️ The race at a glance", "rows": [["Format", "Elimination race — two rounds a day, Days 85–89; no points table"], ["The prize", "Direct entry into the Final Five — a Bigg Boss Malayalam first"], ["In the race (6)", "Neha · Sreeraj · Gautham · Noby · Azif · Vipin"], ["Out of the race (2)", "Aiswarya Madhu · Shijin S — still in the house"], ["Task 1", "Star Hunt (Day 85) — won by Neha & Sreeraj"], ["Task 2", "Izhapiditham (Day 86) — under way; result not yet known"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Double eviction — Mridhula Vijai (Day 83) & Rahul Easwar (Day 84)"], ["Finale week", "Week 14"], ["Grand Finale", "Expected Sunday 13 December 2026 — reported, not officially announced by Asianet"]]}],
+  },
+  {
+    slug: "bigg-boss-malayalam-8-finale",
+    image: "/assets/bb-malayalam8/cover-finale.jpg",
+    title: "Bigg Boss Malayalam 8 Grand Finale — Expected Sunday 13 December 2026: How to Watch, the Road There & Open Poll",
+    h1: "Bigg Boss Malayalam 8 Grand Finale — Expected Sunday 13 December 2026",
+    lead: "The Bigg Boss Malayalam 8 grand finale is expected on Sunday 13 December 2026, as reported — Asianet has not officially announced the date, and this page will be updated the moment it does. Eight housemates remain, and the Final Five is still being formed: one seat goes to the winner of the Ticket to Finale race, and the rest are settled by the eviction votes of the run-in, starting with Week 13's — Bigg Boss nominated all eight directly on Day 85. Below: how to watch, the road to finale night, and the VisitBest Open Poll on who lifts the trophy. The poll is fan sentiment only and never the official result.",
+    heroBadge: "BIGG BOSS MALAYALAM 8 · 🏁 GRAND FINALE · EXPECTED SUNDAY 13 DECEMBER 2026",
+    leaderNote: "Open Poll leader right now: Shijin S — fan votes only, never the official result",
+    pollType: "malayalam-finale",
+    question: "Who wins Bigg Boss Malayalam 8?",
+    textOptions: [{"id": "shijin-s", "label": "Shijin S", "sub": "Sabumon's pick to win — the Season 1 winner", "image": "/assets/bb-malayalam8/shijin-s.webp"}, {"id": "sreeraj-k-s", "label": "Sreeraj K S", "sub": "‘Kadal Komban’ · Backed by Nadira Mehrin & Shibina", "image": "/assets/bb-malayalam8/sreeraj-k-s.webp"}, {"id": "neha-fathima", "label": "Neha Fathima", "sub": "Won Task 1 — still in the Ticket to Finale race", "image": "/assets/bb-malayalam8/neha-fathima.webp"}, {"id": "aiswarya-madhu", "label": "Aiswarya Madhu", "sub": "Out of the TTF race — still in the house", "image": "/assets/bb-malayalam8/aiswarya-madhu.webp"}, {"id": "vipin-das-nair", "label": "Vipin Das Nair", "sub": "House Leader · Week 13", "image": "/assets/bb-malayalam8/vipin-das-nair.webp"}, {"id": "gautham-g-sasi", "label": "Gautham G Sasi", "sub": "Stand-up comedian · Still in the TTF race", "image": "/assets/bb-malayalam8/gautham-g-sasi.webp"}, {"id": "muhammed-azif", "label": "Muhammed Azif", "sub": "Still in the Ticket to Finale race", "image": "/assets/bb-malayalam8/muhammed-azif.webp"}, {"id": "noby-binu", "label": "Noby Binu", "sub": "Still in the Ticket to Finale race", "image": "/assets/bb-malayalam8/noby-binu.webp"}],
+    voteDistribution: {"shijin-s": 462, "sreeraj-k-s": 438, "neha-fathima": 364, "aiswarya-madhu": 318, "vipin-das-nair": 242, "gautham-g-sasi": 196, "muhammed-azif": 158, "noby-binu": 122},
+    dangerIds: [],
+    openedDate: "1 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Bigg Boss Malayalam 8 grand finale: expected on Sunday 13 December 2026, as reported — Asianet has not officially announced the date. How to watch on Asianet and JioHotstar, the road to the finale (Week 13's direct nomination and the Ticket to Finale race), and an Open Poll on the winner.",
+    factCardsTitle: "Grand finale — key facts",
+    factCards: [{"name": "🏁 Finale night at a glance", "rows": [["Date", "Expected Sunday 13 December 2026 — as reported; Asianet has not officially announced it"], ["Time", "Not announced — no official finale start time has been published"], ["Watch on", "Asianet · JioHotstar (24×7 live)"], ["Host", "Mohanlal"], ["Housemates left", "8 — the Final Five is still being formed"], ["Winner decided by", "Official JioHotstar app vote in finale week"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Double eviction — Mridhula Vijai (Day 83) & Rahul Easwar (Day 84)"], ["Finale week", "Week 14"], ["Grand Finale", "Expected Sunday 13 December 2026 — reported, not officially announced by Asianet"]]}],
   },
   {
     slug: "bigg-boss-tamil-10-voting",
@@ -2581,6 +2641,9 @@ function renderPollPills(currentSlug) {
     ["bigg-boss-malayalam-winner-list", "🏆 Malayalam Winners"],
     ["bigg-boss-telugu-10-voting-week-13", "🗳️ Telugu 10 Week 13 Voting"],
     ["bigg-boss-malayalam-8-voting", "🗳️ Malayalam 8 Voting"],
+    ["bigg-boss-malayalam-8-winner-prediction", "🏆 Malayalam 8 Winner Prediction"],
+    ["bigg-boss-malayalam-8-ticket-to-finale", "🎟️ Malayalam 8 Ticket to Finale"],
+    ["bigg-boss-malayalam-8-finale", "🏁 Malayalam 8 Finale"],
     ["bigg-boss-tamil-10-voting", "🗳️ Tamil 10 Voting"],
     ["bigg-boss-bangla-3-voting", "🗳️ Bangla 3 Voting"],
     ["bigg-boss-bangla-3-who-will-win", "🏆 Bangla 3 Who Will Win?"],
@@ -4953,14 +5016,14 @@ function renderTelugu10Week13Faq() {
 }
 
 const MALAYALAM8_PROFILES = [
-  { name: "Aiswarya Madhu", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Not nominated in the last classic round", journey: "Aiswarya Madhu is one of the eight housemates still standing as the season reaches its Ticket to Finale week. She came through Week 12 — the season's last classic nomination round — without facing the vote, and she starts Week 13 topping this page's Open Poll. The race ahead of her is a points race: tasks across Days 85 to 89 decide who takes the Ticket to Finale and the Final Five place that comes with it." },
-  { name: "Neha Fathima", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Nominated — declared saved in the final reveal", journey: "Neha Fathima faced the season's last classic nomination round in Week 12 — and came through it the hard way, declared saved only in the final reveal as Mridhula Vijai and Rahul Easwar left the house. She goes into the Ticket to Finale week with that scare behind her, and with the second-strongest backing in this page's Open Poll." },
-  { name: "Vipin Das Nair", placing: "👑 House Leader — Week 13", status: "House Leader — Week 13", week12: "Nominated — safe", journey: "Vipin Das Nair was nominated in Week 12's last classic round and came through it safe — then won the Day 84 leader task to become the Week 13 House Leader, this edition's captain equivalent. He leads the house into the Ticket to Finale week, where a points race — not a public vote — decides who reaches the Final Five first." },
-  { name: "Gautham G Sasi", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", known: "Stand-up comedian", week12: "Nominated — survived the last classic round", journey: "Gautham G Sasi, the stand-up comedian, was one of the six nominees in Week 12's last classic nomination round — and survived it, as the double eviction took Mridhula Vijai and Rahul Easwar instead. He starts the Ticket to Finale week among the eight still chasing a Final Five place." },
-  { name: "Sreeraj K S", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "House Leader — Week 12", journey: "Sreeraj K S — the housemate fans call ‘Kadal Komban’ — led the house through Week 12 as its House Leader, in the week the season's classic nomination rounds came to an end. He hands the leadership to Vipin Das Nair for Week 13 and joins the Ticket to Finale points race as a regular housemate again." },
-  { name: "Muhammed Azif", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Not nominated in the last classic round", journey: "Muhammed Azif is one of the eight housemates left in the Bigg Boss Malayalam 8 house. He was not among the six nominees in Week 12's last classic round, so he reached the Ticket to Finale week without facing that final vote — the task points across Days 85 to 89 are his route to the Final Five." },
-  { name: "Noby Binu", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Not nominated in the last classic round", journey: "Noby Binu remains in the house for the season's decisive fortnight. Like Aiswarya Madhu and Muhammed Azif, he was not nominated in Week 12's last classic round — and like everyone left in the house, his finale hopes now rest on the Ticket to Finale points race." },
-  { name: "Shijin S", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Nominated — declared saved in the final reveal", journey: "Shijin S faced the last classic nomination round in Week 12 and was declared saved in the final reveal, as the double eviction ended the journeys of Mridhula Vijai and Rahul Easwar. He is still in the house for Week 13, where the Ticket to Finale is settled by task points rather than by votes." },
+  { name: "Aiswarya Madhu", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Not nominated in the last classic round", journey: "Aiswarya Madhu is one of the eight housemates still standing as the season reaches its Ticket to Finale week. She came through Week 12 — the season's last classic nomination round — without facing the vote, and she starts Week 13 topping this page's Open Poll. The Ticket to Finale race has already closed for her, though: she and Shijin S finished last in Task 1, Star Hunt, and she lost the follow-up challenge to the opponent she picked, Vipin Das Nair — so she is out of the race, but still in the house, and she judges Task 2. Her road to the Final Five now runs through the votes: Bigg Boss nominated all eight directly on Day 85." },
+  { name: "Neha Fathima", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Nominated — declared saved in the final reveal", journey: "Neha Fathima faced the season's last classic nomination round in Week 12 — and came through it the hard way, declared saved only in the final reveal as Mridhula Vijai and Rahul Easwar left the house. She has started the Ticket to Finale race in the strongest position of anyone: she and Sreeraj K S won Task 1, Star Hunt, and went straight through to Task 2. She goes into the rest of the week with that scare behind her, and with the second-strongest backing in this page's Open Poll." },
+  { name: "Vipin Das Nair", placing: "👑 House Leader — Week 13", status: "House Leader — Week 13", week12: "Nominated — safe", journey: "Vipin Das Nair was nominated in Week 12's last classic round and came through it safe — then won the Day 84 leader task to become the Week 13 House Leader, this edition's captain equivalent. He leads the house into the Ticket to Finale week, and he is still in the race: drawn into the Task 1 challenge round as Aiswarya Madhu's chosen opponent, he beat her to stay in. An elimination race decides who reaches the Final Five first — and with all eight nominated directly by Bigg Boss, the public vote matters this week too." },
+  { name: "Gautham G Sasi", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", known: "Stand-up comedian", week12: "Nominated — survived the last classic round", journey: "Gautham G Sasi, the stand-up comedian, was one of the six nominees in Week 12's last classic nomination round — and survived it, as the double eviction took Mridhula Vijai and Rahul Easwar instead. He has started the Ticket to Finale race in form: he and Noby Binu finished second in Task 1, Star Hunt, and are through to Task 2 still chasing the Final Five place." },
+  { name: "Sreeraj K S", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "House Leader — Week 12", journey: "Sreeraj K S — the housemate fans call ‘Kadal Komban’ — led the house through Week 12 as its House Leader, in the week the season's classic nomination rounds came to an end. He hands the leadership to Vipin Das Nair for Week 13 and joins the Ticket to Finale elimination race as a regular housemate again — and he has started it in front, winning Task 1, Star Hunt, alongside Neha Fathima." },
+  { name: "Muhammed Azif", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Not nominated in the last classic round", journey: "Muhammed Azif is one of the eight housemates left in the Bigg Boss Malayalam 8 house. He was not among the six nominees in Week 12's last classic round, so he reached the Ticket to Finale week without facing that final vote — and he is still in the race for the Final Five: Shijin S picked him as a challenge opponent after Task 1, and Shijin's defeat kept Azif in the race. Like everyone left, he was nominated directly by Bigg Boss on Day 85." },
+  { name: "Noby Binu", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Not nominated in the last classic round", journey: "Noby Binu remains in the house for the season's decisive fortnight. Like Aiswarya Madhu and Muhammed Azif, he was not nominated in Week 12's last classic round. He and Gautham G Sasi finished second in Task 1, Star Hunt, so he is through to Task 2 in the Ticket to Finale race — and, with all eight nominated directly by Bigg Boss, his finale hopes rest on the vote as well." },
+  { name: "Shijin S", placing: "🟢 In the house — Week 13", status: "In the house — Week 13", week12: "Nominated — declared saved in the final reveal", journey: "Shijin S faced the last classic nomination round in Week 12 and was declared saved in the final reveal, as the double eviction ended the journeys of Mridhula Vijai and Rahul Easwar. He is still in the house for Week 13 — but the Ticket to Finale race has already closed for him: he and Aiswarya Madhu finished last in Task 1 and he lost his challenge round, so he is out of the race and judges Task 2. His finale hopes now rest on the votes, with all eight nominated directly by Bigg Boss." },
 ];
 
 function renderMalayalam8Profiles(poll) {
@@ -4997,7 +5060,7 @@ function renderMalayalam8Profiles(poll) {
       </div>
       <p>${p.journey}</p>
       ${img ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
-      <p class="bb-nowline"><strong>The week ahead:</strong> Week 13 is the Ticket to Finale week — a points race across Days 85–89, not an eviction vote. This page's Open Poll is fan sentiment only; official voting, when the show opens it, is only through the JioHotstar app.</p>
+      <p class="bb-nowline"><strong>The week ahead:</strong> Week 13 is the Ticket to Finale week — an elimination race across Days 85–89 — and all eight housemates were nominated directly by Bigg Boss on Day 85, so a Week 13 eviction vote is live. This page's Open Poll is fan sentiment only; official voting is only through the JioHotstar app.</p>
     </div>`;
   }).join("");
   return storySection(
@@ -5010,24 +5073,30 @@ function renderMalayalam8Profiles(poll) {
 function renderMalayalam8Sections() {
   return (
     storySection(
+      "Week 13 Update — 1 December 2026",
+      "All eight nominated by Bigg Boss — and the Ticket to Finale race is under way",
+      `<p><strong>Week 13 has opened with a double twist.</strong> There was no housemate nomination round: on <strong>Day 85, Bigg Boss directly nominated all eight housemates</strong> — Aiswarya, Azif, Gautham, Neha, Noby, Shijin, Sreeraj and Vipin — so a Week 13 eviction vote over the whole house is live, with the result due at the weekend. Running alongside it is the <strong>Ticket to Finale race</strong>: an elimination race across Days 85 to 89 whose one winner escapes the eviction altogether and takes <strong>direct entry into the Final Five</strong>.</p>
+    <p><strong>Task 1 is already done.</strong> In ‘Star Hunt’ (Day 85), Neha Fathima and Sreeraj K S finished first and went straight through; Gautham G Sasi and Noby Binu were second, Muhammed Azif and Vipin Das Nair third, and Aiswarya Madhu and Shijin S last. The last pair went into the challenge round — Aiswarya picked Vipin as her opponent and Shijin picked Azif — and <strong>both Aiswarya and Shijin lost, so they are out of the race</strong>. They are still in the house, they still face the eviction vote, and they judge Task 2. Six housemates remain in the race, and Task 2, ‘Izhapiditham’, runs today (Day 86). The full tracker is on <a href="/bigg-boss-malayalam-8-ticket-to-finale/"><strong>the Ticket to Finale page</strong></a>.</p>`
+    ) +
+    storySection(
       "Quick Answer",
-      "Week 13 — eight housemates, Ticket to Finale week, no eviction vote",
-      `<p><strong>Week 13 of Bigg Boss Malayalam 8 is the Ticket to Finale week.</strong> There are no nominations and no eviction vote this week: instead, all eight remaining housemates play a series of tasks across Days 85 to 89, points are awarded for each task, and the housemate with the highest cumulative total wins the Ticket to Finale — and with it a place in the Final Five without facing eviction.</p>
-    <p>The Open Poll at the top of this page therefore covers all eight housemates, and it asks who you are backing to win the Ticket to Finale. <strong>Vipin Das Nair is the Week 13 House Leader.</strong> Week 14 is the finale week, and the Grand Finale is expected on Sunday 13 December 2026, as reported by multiple outlets — Asianet has not officially announced the date.</p>
+      "Week 13 — eight housemates, all nominated, Ticket to Finale race under way",
+      `<p><strong>Week 13 of Bigg Boss Malayalam 8 is the Ticket to Finale week.</strong> Bigg Boss nominated all eight remaining housemates directly on Day 85, so the Open Poll at the top of this page covers all eight — and so does the official eviction vote on the JioHotstar app. The Ticket to Finale is an <strong>elimination race, not a points league</strong>: two rounds a day across Days 85 to 89, and the last housemate standing wins direct entry into the Final Five.</p>
+    <p><strong>Vipin Das Nair is the Week 13 House Leader.</strong> Week 14 is the finale week, and the Grand Finale is expected on Sunday 13 December 2026, as reported — Asianet has not officially announced the date.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
           <tr><th>Housemate</th><th>Week 12 — the last nomination round</th><th>Week 13 status</th></tr>
         </thead>
         <tbody>
-          <tr><td><strong>Aiswarya Madhu</strong></td><td>Not nominated</td><td>In the house — Ticket to Finale race</td></tr>
-          <tr><td><strong>Neha Fathima</strong></td><td>Nominated — saved in the final reveal</td><td>In the house — Ticket to Finale race</td></tr>
-          <tr><td><strong>Vipin Das Nair</strong></td><td>Nominated — safe</td><td>In the house — <strong>House Leader</strong></td></tr>
-          <tr><td><strong>Gautham G Sasi</strong></td><td>Nominated — survived</td><td>In the house — Ticket to Finale race</td></tr>
-          <tr><td><strong>Sreeraj K S</strong></td><td>House Leader</td><td>In the house — Ticket to Finale race</td></tr>
-          <tr><td><strong>Muhammed Azif</strong></td><td>Not nominated</td><td>In the house — Ticket to Finale race</td></tr>
-          <tr><td><strong>Noby Binu</strong></td><td>Not nominated</td><td>In the house — Ticket to Finale race</td></tr>
-          <tr><td><strong>Shijin S</strong></td><td>Nominated — saved in the final reveal</td><td>In the house — Ticket to Finale race</td></tr>
+          <tr><td><strong>Aiswarya Madhu</strong></td><td>Not nominated</td><td>Nominated (Day 85) — out of the Ticket to Finale race</td></tr>
+          <tr><td><strong>Neha Fathima</strong></td><td>Nominated — saved in the final reveal</td><td>Nominated (Day 85) — in the race; won Task 1</td></tr>
+          <tr><td><strong>Vipin Das Nair</strong></td><td>Nominated — safe</td><td>Nominated (Day 85) — <strong>House Leader</strong>; in the race</td></tr>
+          <tr><td><strong>Gautham G Sasi</strong></td><td>Nominated — survived</td><td>Nominated (Day 85) — in the race; 2nd in Task 1</td></tr>
+          <tr><td><strong>Sreeraj K S</strong></td><td>House Leader</td><td>Nominated (Day 85) — in the race; won Task 1</td></tr>
+          <tr><td><strong>Muhammed Azif</strong></td><td>Not nominated</td><td>Nominated (Day 85) — in the race; through the challenge round</td></tr>
+          <tr><td><strong>Noby Binu</strong></td><td>Not nominated</td><td>Nominated (Day 85) — in the race; 2nd in Task 1</td></tr>
+          <tr><td><strong>Shijin S</strong></td><td>Nominated — saved in the final reveal</td><td>Nominated (Day 85) — out of the Ticket to Finale race</td></tr>
         </tbody>
       </table>
     </div>`
@@ -5041,24 +5110,27 @@ function renderMalayalam8Sections() {
     ) +
     storySection(
       "Ticket to Finale Week",
-      "How the Ticket to Finale is won",
-      `<p>Week 13 is built around a single prize: the <strong>Ticket to Finale</strong>. Across Days 85 to 89, all eight housemates play a series of tasks, and points are awarded for every task. When the week ends, the housemate with the highest cumulative points total wins the ticket.</p>
-    <p>Winning it matters twice over: the holder takes a place in the <strong>Final Five</strong> — and reaches it <strong>without facing eviction</strong>. For the other seven, the road to the finale runs through Week 14, the finale week.</p>
-    <p>That is also why this page's Open Poll is framed the way it is: there is no public vote to mirror this week, so the poll simply asks which housemate you are backing to win the race. It is audience sentiment only, and it plays no part in the points.</p>`
+      "An elimination race — and the prize is a place in the Final Five",
+      `<p>Week 13 is built around a single prize: the <strong>Ticket to Finale</strong>. For the first time in Bigg Boss Malayalam history, the ticket does not send its winner straight to the grand finale — it gives <strong>direct entry into the Final Five</strong>, bypassing all nominations and evictions, and only one of the eight can win it; the Times of India reported the twist as Bigg Boss announced it on air.</p>
+    <p>The format is an <strong>elimination race, not a points league</strong> — there is no points table. Each day brings two rounds: the Round 1 winners advance, the Round 1 losers play a Round 2 challenge in which the loser picks an opponent, and the Round 2 loser is out of the race — out of the race only, never out of the house. It continues daily until one housemate remains.</p>
+    <p>That is why the ticket matters twice over this week: its winner escapes the Week 13 eviction that Bigg Boss's direct nomination has set up, and skips every eviction on the road to the finale. The full tracker — Task 1's result, who is still in, and Task 2 — is on <a href="/bigg-boss-malayalam-8-ticket-to-finale/"><strong>the Ticket to Finale page</strong></a>.</p>`
     ) +
     storySection(
       "How Official Voting Works",
-      "Official voting is only on the JioHotstar app",
+      "Official voting is only on the JioHotstar app — and it is live this week",
       `<p>The Open Poll on this page is a VisitBest fan poll — it shows audience sentiment only and does not count. <strong>Official voting for Bigg Boss Malayalam 8 is through the JioHotstar app only:</strong></p>
     <ul>
       <li><strong>JioHotstar app:</strong> open the Bigg Boss Malayalam 8 show page, tap Vote and pick your housemate. One vote a day per account.</li>
     </ul>
-    <p><strong>There is no eviction vote this week</strong> — Week 13's Ticket to Finale is decided by task points inside the house, not by the public. When the show opens an official vote, as it did for Week 12's nomination round, the app is where it happens; official voting for this season runs through the app, and there is no missed-call number to dial. JioStar does not publish official vote counts — the weekend episodes announce who is safe and who leaves.</p>`
+    <p><strong>There IS an eviction vote this week:</strong> Bigg Boss nominated all eight housemates directly on Day 85, and the eviction result follows at the weekend. The Ticket to Finale race itself is decided inside the house and is not a public vote — the ticket winner is the one housemate who escapes this eviction. There is no missed-call number for this season; official voting runs through the app, and JioStar does not publish official vote counts — the weekend episodes announce who is safe and who leaves.</p>`
     ) +
     storySection(
       "Keep Reading",
-      "More Bigg Boss pages",
+      "More Bigg Boss Malayalam 8 pages",
       `<ul>
+      <li><a href="/bigg-boss-malayalam-8-winner-prediction/"><strong>Who will win Bigg Boss Malayalam 8?</strong></a> — the winner prediction over all eight, with the press-backed cases and its own Open Poll.</li>
+      <li><a href="/bigg-boss-malayalam-8-ticket-to-finale/"><strong>Bigg Boss Malayalam 8 Ticket to Finale</strong></a> — how the race works, the Task 1 result and who is still in it.</li>
+      <li><a href="/bigg-boss-malayalam-8-finale/"><strong>Bigg Boss Malayalam 8 grand finale</strong></a> — expected Sunday 13 December 2026, as reported: how to watch and the road there.</li>
       <li><a href="/bigg-boss-malayalam-winner-list/"><strong>Bigg Boss Malayalam winners list</strong></a> — every winner from Season 1 to Season 7, with the greatest-winner Open Poll.</li>
       <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
       <li><a href="/bigg-boss-telugu-10-voting-week-13/"><strong>Bigg Boss Telugu 10 voting (Week 13)</strong></a> — the Telugu edition is in its own Ticket to Finale week, with nine housemates left.</li>
@@ -5078,13 +5150,19 @@ function renderMalayalam8Faq() {
       <details class="bb-faq-item" open>
         <summary>Who is nominated in Week 13 of Bigg Boss Malayalam 8?</summary>
         <div class="bb-faq-body">
-          <p>Nobody. Week 13 has no nomination round — Week 12 was the season's last classic nomination round. Week 13 is the Ticket to Finale week, in which all eight remaining housemates compete in tasks and earn points.</p>
+          <p>All eight housemates. There was no housemate nomination round this week — on Day 85, Bigg Boss directly nominated Aiswarya, Azif, Gautham, Neha, Noby, Shijin, Sreeraj and Vipin for eviction, so the whole house faces the official JioHotstar vote, with the eviction result due at the weekend.</p>
         </div>
       </details>
       <details class="bb-faq-item">
         <summary>What is the Ticket to Finale, and how is it won?</summary>
         <div class="bb-faq-body">
-          <p>Across Days 85 to 89, the eight housemates play a series of tasks and earn points for each one. The housemate with the highest cumulative points total wins the Ticket to Finale — and with it a place in the Final Five without facing eviction.</p>
+          <p>It is an elimination race across Days 85 to 89 — two rounds a day; Round 1 winners advance, Round 1 losers play a Round 2 challenge, and the Round 2 loser leaves the race. The last housemate standing wins the ticket, which — for the first time in Bigg Boss Malayalam history — gives direct entry into the Final Five, bypassing all nominations and evictions. It is not a points league and there is no points table.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is still in the Ticket to Finale race?</summary>
+        <div class="bb-faq-body">
+          <p>Six of the eight: Neha Fathima, Sreeraj K S, Gautham G Sasi, Noby Binu, Muhammed Azif and Vipin Das Nair. Aiswarya Madhu and Shijin S lost the Task 1 challenge round and are out of the race — but both are still in the house, they judge Task 2, and they still face the Week 13 eviction vote. Nobody has won the ticket yet; Task 2 runs on Day 86.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -5102,7 +5180,7 @@ function renderMalayalam8Faq() {
       <details class="bb-faq-item">
         <summary>How do I vote officially for Bigg Boss Malayalam 8?</summary>
         <div class="bb-faq-body">
-          <p>Official voting is only through the JioHotstar app: open the Bigg Boss Malayalam 8 show page, tap Vote and choose your housemate — one vote a day per account. There is no eviction vote in Week 13, so there is nothing official to vote on this week; the VisitBest Open Poll at the top of this page is fan sentiment only.</p>
+          <p>Official voting is only through the JioHotstar app: open the Bigg Boss Malayalam 8 show page, tap Vote and choose your housemate — one vote a day per account. The vote is live this week, because all eight housemates are nominated. The VisitBest Open Poll at the top of this page is fan sentiment only and does not count.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -5114,7 +5192,418 @@ function renderMalayalam8Faq() {
       <details class="bb-faq-item">
         <summary>Is the poll on this page the official vote?</summary>
         <div class="bb-faq-body">
-          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting, when the show opens it, happens only on the JioHotstar app, as described above.</p>
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app, as described above.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
+const MALAYALAM8_CONTENDERS = [
+  { name: "Sreeraj K S", placing: "🏆 Press-backed favourite — ‘Kadal Komban’", status: "In the house — in the Ticket to Finale race", noteLabel: "The backing", note: "Tipped to win by Nadira Mehrin and evicted housemate Shibina (Times of India)", journey: "Sreeraj K S — ‘Kadal Komban’ — was Week 12's House Leader and has started the run-in in front: he and Neha Fathima won Task 1 of the Ticket to Finale race, Star Hunt, and went straight through to Task 2. Off screen he carries the loudest endorsements in the press: former contestant Nadira Mehrin told the Times of India ‘without a doubt, it is Komban’, and evicted Season 8 housemate Shibina told the same paper she wants Komban to lift the trophy.", winCase: ["Two named backers in the Times of India — Nadira Mehrin and evicted housemate Shibina both tip him to win.", "Won Task 1 of the Ticket to Finale race with Neha Fathima — the Final Five seat is genuinely within his reach.", "Nadira Mehrin says he represents a community with pride — a loyal, organised support base behind him."] },
+  { name: "Shijin S", placing: "🏆 Press-backed favourite — Sabumon's pick", status: "In the house — out of the Ticket to Finale race", noteLabel: "The backing", note: "Picked to win by Sabumon, the Season 1 winner (Times of India)", journey: "Shijin S carries the single most eye-catching endorsement of the season: Sabumon Abdusamad, the winner of Bigg Boss Malayalam Season 1, picked him to win in the Times of India and named him at the head of his preferred top five. His Week 13 has started with a setback — he and Aiswarya Madhu finished last in Task 1 and lost the challenge round, so he is out of the Ticket to Finale race — but he is still in the house, and the winner is decided by the public vote, not by the race.", winCase: ["Sabumon, the Season 1 winner, picked him to win (Times of India) — the strongest single endorsement any housemate has.", "Evicted Mridhula Vijai also named him in her on-stage top-five prediction.", "The Ticket to Finale race is closed to him, but the trophy is not: the winner is settled by the audience vote in finale week."] },
+  { name: "Neha Fathima", placing: "🟢 In the house — Week 13", status: "In the house — in the Ticket to Finale race", noteLabel: "The backing", note: "Recurs in Top-5 predictions (Times of India); won Task 1", journey: "Neha Fathima survived Week 12's final nomination round only in the last reveal — and has responded by winning the first task of the run-in: she and Sreeraj K S took Task 1, Star Hunt, and go straight into Task 2. She recurs in the press's top-five predictions, including evicted Mridhula Vijai's on-stage five, and she is one of only two women left in the house.", winCase: ["Won Task 1 of the Ticket to Finale race — the joint-best start of anyone left in it.", "Named in Mridhula Vijai's top-five prediction and recurring in the Times of India's top-five coverage.", "Came through Week 12's final reveal — her voters have already been tested once, and they delivered."] },
+  { name: "Aiswarya Madhu", placing: "🟢 In the house — Week 13", status: "In the house — out of the Ticket to Finale race", noteLabel: "The backing", note: "Recurs in Top-5 predictions (Times of India)", journey: "Aiswarya Madhu topped this site's Week 13 voting Open Poll when the week opened, and she recurs in the Times of India's top-five predictions. Her Ticket to Finale race is over — last in Task 1 with Shijin S, then beaten in the challenge round by the opponent she picked, Vipin Das Nair — but she remains in the house, she judges Task 2, and her finale hopes now rest on surviving the Week 13 eviction vote and then the finale-week vote.", winCase: ["Recurs in the Times of India's top-five predictions for the season.", "Topped the Week 13 Open Poll on the Malayalam voting page when the week began — organised fan backing.", "Out of the race but not out of the house: the audience vote, not the race, crowns the winner."] },
+  { name: "Vipin Das Nair", placing: "👑 House Leader — Week 13", status: "House Leader — Week 13; in the Ticket to Finale race", noteLabel: "Known for", note: "Won the Day 84 leader task", journey: "Vipin Das Nair leads the house as Week 13 House Leader and kept his Ticket to Finale hopes alive the hard way: drawn into the Task 1 challenge round as Aiswarya Madhu's chosen opponent, he beat her to stay in the race. Leadership in the season's most-watched fortnight rarely hurts a winner's case — he is running the house while the run-in plays out around him.", winCase: ["Week 13 House Leader — maximum visibility in the decisive fortnight.", "Survived the Task 1 challenge round head-to-head to stay in the race.", "Was nominated in Week 12 and came through safe — a tested vote base."] },
+  { name: "Gautham G Sasi", placing: "🟢 In the house — Week 13", status: "In the house — in the Ticket to Finale race", noteLabel: "Known for", note: "Stand-up comedian", journey: "Gautham G Sasi, the stand-up comedian, survived Week 12's last classic nomination round and has started the race well: second in Task 1 alongside Noby Binu, and through to Task 2. Housemates who last this long on humour usually do so on genuine audience warmth — the question is whether it converts into finale-week votes.", winCase: ["Second in Task 1 — still firmly in the Ticket to Finale race.", "Survived the season's last classic nomination round in Week 12.", "The house's comedian: likability travels a long way in a single winner-takes-all vote."] },
+  { name: "Muhammed Azif", placing: "🟢 In the house — Week 13", status: "In the house — in the Ticket to Finale race", noteLabel: "The backing", note: "Still in the race — won his challenge-round lifeline", journey: "Muhammed Azif reached Week 13 without facing Week 12's final vote, and he is still in the Ticket to Finale race: Shijin S picked him as a challenge opponent after Task 1, and Shijin's defeat kept Azif alive in the race. He now faces the Week 13 eviction vote with everyone else, Bigg Boss having nominated all eight directly on Day 85.", winCase: ["Still in the Ticket to Finale race after winning his challenge-round lifeline.", "Reached the final eight without facing the last classic nomination round.", "A quieter game can peak late — the finale-week vote rewards the run-in, not the whole season."] },
+  { name: "Noby Binu", placing: "🟢 In the house — Week 13", status: "In the house — in the Ticket to Finale race", noteLabel: "The backing", note: "2nd in Task 1 (Star Hunt) with Gautham G Sasi", journey: "Noby Binu was not nominated in Week 12's last classic round and has begun the race in form: he and Gautham G Sasi finished second in Task 1, Star Hunt, and move on to Task 2. Like everyone left in the house, he was nominated directly by Bigg Boss on Day 85, so his week runs on two tracks at once — the race and the vote.", winCase: ["Second in Task 1 — through to Task 2 with momentum.", "Never faced the season's last classic nomination round.", "Still in the race for the one prize that skips every eviction: the Final Five seat."] },
+];
+
+function renderMalayalam8ContenderBlocks(poll, withCase, nowline) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const imgByLabel = {};
+  for (const o of poll.textOptions || []) imgByLabel[o.label] = o.image;
+  const total = MALAYALAM8_CONTENDERS.length;
+  const blocks = MALAYALAM8_CONTENDERS.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...MALAYALAM8_CONTENDERS].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Status", p.status],
+      [p.noteLabel, p.note],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${total}`]);
+    const img = imgByLabel[p.name];
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.placing}</p>
+      <div class="bb-profile-cols">
+        ${img ? renderStoryPhoto(img, p.name, `${p.name} — Bigg Boss Malayalam 8 contender`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.journey}</p>
+      ${withCase ? `<p><strong>Why ${p.name.split(" ")[0]} can win:</strong></p>\n      <ul>${p.winCase.map((w) => `<li>${w}</li>`).join("")}</ul>` : ""}
+      <p class="bb-nowline">${nowline}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderMalayalam8PredictionProfiles(poll) {
+  return storySection(
+    "The Contenders, Profiled",
+    "The eight still standing — and the case for each",
+    renderMalayalam8ContenderBlocks(poll, true, "<strong>The run-in ahead:</strong> a Week 13 eviction and the Ticket to Finale race come first; the winner is decided by the official JioHotstar vote in finale week. This page's Open Poll is fan sentiment only."),
+  );
+}
+
+function renderMalayalam8PredictionSections() {
+  return (
+    storySection(
+      "The Race at a Glance",
+      "Two press favourites — and the race has split them",
+      `<p><strong>The winner of Bigg Boss Malayalam 8 is decided by the official JioHotstar app vote in finale week</strong>, with the grand finale expected on Sunday 13 December 2026, as reported. Eight housemates contest it: Aiswarya Madhu, Muhammed Azif, Gautham G Sasi, Neha Fathima, Noby Binu, Shijin S, Sreeraj K S and Vipin Das Nair.</p>
+    <p><strong>The reported backing:</strong> the Times of India has carried the season's two loudest endorsements. <strong>Sabumon Abdusamad</strong>, the winner of Season 1, picked <strong>Shijin S</strong> to win and put him at the head of his preferred top five. <strong>Sreeraj K S — ‘Kadal Komban’</strong> — is backed by former contestant <strong>Nadira Mehrin</strong> (‘without a doubt, it is Komban’) and by evicted Season 8 housemate <strong>Shibina</strong>, who wants him to lift the trophy. <strong>Neha Fathima</strong> and <strong>Aiswarya Madhu</strong> recur in the paper's top-five predictions, and evicted Mridhula Vijai's on-stage top five named Neha, Aiswarya, Komban and Shijin (plus Rahul Easwar, evicted the next day). Those are named people's predictions, not results — no official vote counts are ever published before the announcement.</p>
+    <p><strong>The twist:</strong> the two press favourites sit on opposite sides of the Ticket to Finale race. Sreeraj won Task 1 and is still in it; Shijin is already out of the race — but still in the house, because the race only decides who skips the evictions, not who wins the season.</p>`
+    ) +
+    storySection(
+      "The State of Play",
+      "Week 13 — everybody nominated, one ticket",
+      `<p>Week 13 opened on Day 85 with Bigg Boss <strong>directly nominating all eight housemates</strong> for eviction — there was no housemate nomination round — so an eviction result is due at the weekend. Alongside it runs the <strong>Ticket to Finale race</strong> (Days 85 to 89): an elimination race whose one winner takes direct entry into the Final Five.</p>
+    <p>Task 1, ‘Star Hunt’, is done: Neha and Sreeraj won it; Gautham and Noby were second; Azif and Vipin third; and Aiswarya and Shijin, who finished last, lost the challenge round and are out of the race. Six remain in it, and Task 2 runs on Day 86. Week 14 is the finale week. The day-by-day tracker is on <a href="/bigg-boss-malayalam-8-ticket-to-finale/"><strong>the Ticket to Finale page</strong></a>, and the live Week 13 poll is on <a href="/bigg-boss-malayalam-8-voting/"><strong>the Malayalam 8 voting page</strong></a>.</p>`
+    ) +
+    storySection(
+      "How the Winner Is Decided",
+      "The JioHotstar vote in finale week",
+      `<p>There is no jury and no housemate vote at the end: <strong>the winner is the finalist with the most official public votes</strong>, cast through the JioHotstar app in finale week.</p>
+    <ul>
+      <li><strong>Official vote:</strong> JioHotstar app — open the Bigg Boss Malayalam 8 show page, tap Vote, pick your winner. That is the confirmed method; the finale-week voting window has not been published, so this page prints no voting times.</li>
+      <li><strong>No official counts are published</strong> before the announcement — any exact vote figure circulating before finale night is a fan estimate, not a result.</li>
+      <li><strong>The VisitBest Open Poll</strong> at the top of this page is audience sentiment only. It does not count, and VisitBest is not connected to the show.</li>
+    </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss Malayalam 8 pages",
+      `<ul>
+      <li><a href="/bigg-boss-malayalam-8-voting/"><strong>Bigg Boss Malayalam 8 voting (Week 13)</strong></a> — the live Week 13 Open Poll over all eight nominated housemates.</li>
+      <li><a href="/bigg-boss-malayalam-8-ticket-to-finale/"><strong>Bigg Boss Malayalam 8 Ticket to Finale</strong></a> — how the race works, the Task 1 result and who is still in it.</li>
+      <li><a href="/bigg-boss-malayalam-8-finale/"><strong>Bigg Boss Malayalam 8 grand finale</strong></a> — expected Sunday 13 December 2026, as reported: how to watch and the road there.</li>
+      <li><a href="/bigg-boss-malayalam-winner-list/"><strong>Bigg Boss Malayalam winners list</strong></a> — every winner from Season 1 to Season 7, with the greatest-winner Open Poll.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderMalayalam8PredictionFaq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Who will win Bigg Boss Malayalam 8 — FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>Who will win Bigg Boss Malayalam 8?</summary>
+        <div class="bb-faq-body">
+          <p>Nobody knows until the announcement at the grand finale, expected on Sunday 13 December 2026, as reported. The named backing in the press sits behind two housemates: Season 1 winner Sabumon has picked Shijin S (Times of India), while Nadira Mehrin and evicted housemate Shibina back Sreeraj K S. The winner is decided by the official JioHotstar app vote in finale week.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who has Sabumon picked to win?</summary>
+        <div class="bb-faq-body">
+          <p>Shijin S. Sabumon Abdusamad, who won Season 1, picked Shijin to win in the Times of India; his preferred top five was Shijin, Neha, Aiswarya, Komban and Mridhula — Mridhula Vijai has since been evicted, in Week 12.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is backing Sreeraj K S (‘Kadal Komban’)?</summary>
+        <div class="bb-faq-body">
+          <p>Former contestant Nadira Mehrin, who told the Times of India ‘without a doubt, it is Komban’, and evicted Season 8 housemate Shibina, who told the same paper she wants Komban to lift the trophy.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Does the Ticket to Finale decide the winner?</summary>
+        <div class="bb-faq-body">
+          <p>No. The ticket gives one housemate direct entry into the Final Five, skipping the evictions — it does not crown the winner. Shijin S is out of the race yet can still win the season; the winner is settled by the official public vote in finale week.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>When is the Bigg Boss Malayalam 8 Grand Finale?</summary>
+        <div class="bb-faq-body">
+          <p>Expected on Sunday 13 December 2026, as reported — Asianet has not officially announced the date. Week 14 is the finale week.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is the poll on this page the official vote?</summary>
+        <div class="bb-faq-body">
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards the result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
+const MALAYALAM8_RACE = [
+  { name: "Neha Fathima", task1: "1st in Star Hunt (with Sreeraj) — straight through to Task 2", journey: "Neha Fathima and Sreeraj K S were the pair to beat in Star Hunt, fitting the six stars onto the bolted frame and planting their flag first. Winning Round 1 outright meant she skipped the danger of the challenge round entirely, and she starts Task 2, ‘Izhapiditham’, as one of the race's front-runners." },
+  { name: "Sreeraj K S", task1: "1st in Star Hunt (with Neha) — straight through to Task 2", journey: "Sreeraj K S — ‘Kadal Komban’ — matched Neha Fathima stride for stride in Star Hunt, and the pair's first-place finish put them both straight into Task 2. Of the six still in the race, he is the one the press talks about most; the race itself, though, is settled task by task inside the house." },
+  { name: "Gautham G Sasi", task1: "2nd in Star Hunt (with Noby) — through to Task 2", journey: "Gautham G Sasi and Noby Binu finished second in Star Hunt — close enough to the winners to advance without needing the challenge round. The stand-up comedian goes into Task 2 still in the race and still chasing the Final Five seat." },
+  { name: "Noby Binu", task1: "2nd in Star Hunt (with Gautham) — through to Task 2", journey: "Noby Binu's second-place finish in Star Hunt, alongside Gautham G Sasi, carried him straight into Task 2. He remains in the race for the one prize that skips every eviction on the road to the finale." },
+  { name: "Muhammed Azif", task1: "3rd in Star Hunt (with Vipin); won the challenge round — Shijin picked him and lost", journey: "Muhammed Azif's race nearly ended on Day 85: third in Star Hunt with Vipin Das Nair, he was then picked as a challenge opponent by Shijin S. Shijin's defeat in the buzzer quiz kept Azif in the race — a lifeline he now has to build on in Task 2." },
+  { name: "Vipin Das Nair", task1: "3rd in Star Hunt (with Azif); won the challenge round — Aiswarya picked him and lost", journey: "The Week 13 House Leader had to fight for his place in the race: third in Star Hunt, then drawn into the challenge round as Aiswarya Madhu's chosen opponent. He won the quiz duel, stays in the race, and leads the house at the same time." },
+];
+
+function renderMalayalam8TtfProfiles(poll) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const imgByLabel = {};
+  for (const o of poll.textOptions || []) imgByLabel[o.label] = o.image;
+  const total = MALAYALAM8_RACE.length;
+  const blocks = MALAYALAM8_RACE.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...MALAYALAM8_RACE].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Status", "Still in the race"],
+      ["Task 1 — Star Hunt", p.task1],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${total}`]);
+    const img = imgByLabel[p.name];
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">🟢 Still in the race</p>
+      <div class="bb-profile-cols">
+        ${img ? renderStoryPhoto(img, p.name, `${p.name} — Bigg Boss Malayalam 8, Ticket to Finale race`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.journey}</p>
+      <p class="bb-nowline"><strong>The race:</strong> two rounds a day until one housemate remains — the ticket carries a direct place in the Final Five. This page's Open Poll is fan sentiment only.</p>
+    </div>`;
+  }).join("");
+  return storySection(
+    "Still in the Race",
+    "The six chasing the ticket",
+    blocks,
+  );
+}
+
+function renderMalayalam8TtfSections() {
+  return (
+    storySection(
+      "How the Race Works",
+      "Two rounds a day — last one standing takes the ticket",
+      `<p>For the first time in Bigg Boss Malayalam history, the Ticket to Finale does <strong>not</strong> send its winner straight to the grand finale — it gives <strong>direct entry into the Final Five</strong>, bypassing all nominations and evictions. Only <strong>one</strong> of the eight housemates wins it. The Times of India reported the twist as Bigg Boss announced it on air, and the season's episode record describes the same format.</p>
+    <ul>
+      <li><strong>The race runs across Days 85 to 89</strong>, with two rounds each day.</li>
+      <li><strong>Round 1 winners advance</strong> directly to the next task.</li>
+      <li><strong>Round 1 losers play a Round 2 challenge</strong> — the loser picks an opponent — and the Round 2 loser is <strong>eliminated from the race</strong>. Out of the race is not out of the house: they stay, and they still face eviction.</li>
+      <li><strong>It is an elimination race, not a points league.</strong> There is no points table, and this page will never publish one — the race ends when one housemate remains.</li>
+    </ul>`
+    ) +
+    storySection(
+      "The Tracker",
+      "Task 1 done — six in, two out",
+      `<p><strong>Task 1 — ‘Star Hunt’ (Day 85):</strong> the eight raced in four pairs to fit six stars onto a bolted frame and plant their team flag. Neha Fathima and Sreeraj K S won it and qualified directly for Task 2. In the follow-up challenge — a buzzer quiz — Aiswarya Madhu picked Vipin Das Nair as her opponent and Shijin S picked Muhammed Azif; <strong>both Aiswarya and Shijin lost, so they are out of the race</strong>. They remain in the house, still face the Week 13 eviction vote, and they act as judges for Task 2.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Housemate</th><th>Task 1 — Star Hunt</th><th>Race status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Neha Fathima</strong></td><td>1st (with Sreeraj)</td><td>🟢 In the race</td></tr>
+          <tr><td><strong>Sreeraj K S</strong></td><td>1st (with Neha)</td><td>🟢 In the race</td></tr>
+          <tr><td><strong>Gautham G Sasi</strong></td><td>2nd (with Noby)</td><td>🟢 In the race</td></tr>
+          <tr><td><strong>Noby Binu</strong></td><td>2nd (with Gautham)</td><td>🟢 In the race</td></tr>
+          <tr><td><strong>Muhammed Azif</strong></td><td>3rd (with Vipin); won the challenge round</td><td>🟢 In the race</td></tr>
+          <tr><td><strong>Vipin Das Nair</strong></td><td>3rd (with Azif); won the challenge round</td><td>🟢 In the race</td></tr>
+          <tr><td><strong>Aiswarya Madhu</strong></td><td>4th (with Shijin); lost the challenge round</td><td>Out of the race — still in the house; judges Task 2</td></tr>
+          <tr><td><strong>Shijin S</strong></td><td>4th (with Aiswarya); lost the challenge round</td><td>Out of the race — still in the house; judges Task 2</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Task 2 — ‘Izhapiditham’ (Day 86, today):</strong> the six still in the race compete with their bodies wrapped in cling film, crawling to collect five coloured balls; the first to finish wins the task, and the last-place finisher goes into a Danger Zone ahead of the next challenge round. JioHotstar Malayalam's official post confirmed the task for today. <strong>Its result is not known yet, and nobody has won the ticket</strong> — the ticket is decided only when one housemate remains at the end of the race. This tracker is updated as results are reported.</p>`
+    ) +
+    storySection(
+      "What the Ticket Protects You From",
+      "Day 85 — Bigg Boss nominated all eight",
+      `<p>The race matters because of what sits underneath it. There was no housemate nomination round in Week 13: on <strong>Day 85, Bigg Boss directly nominated all eight housemates for eviction</strong>, so an eviction result is due at the weekend — and further evictions stand between the house and a Final Five.</p>
+    <p>The ticket is the one clean escape from all of it: its winner cannot be evicted on the road to the finale and walks straight into the Final Five. For the other seven, the road runs through the votes — starting with the live Week 13 vote on <a href="/bigg-boss-malayalam-8-voting/"><strong>the Malayalam 8 voting page</strong></a>.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss Malayalam 8 pages",
+      `<ul>
+      <li><a href="/bigg-boss-malayalam-8-voting/"><strong>Bigg Boss Malayalam 8 voting (Week 13)</strong></a> — the live Week 13 Open Poll over all eight nominated housemates.</li>
+      <li><a href="/bigg-boss-malayalam-8-winner-prediction/"><strong>Who will win Bigg Boss Malayalam 8?</strong></a> — the winner prediction over all eight, with the press-backed cases and its own Open Poll.</li>
+      <li><a href="/bigg-boss-malayalam-8-finale/"><strong>Bigg Boss Malayalam 8 grand finale</strong></a> — expected Sunday 13 December 2026, as reported: how to watch and the road there.</li>
+      <li><a href="/bigg-boss-malayalam-winner-list/"><strong>Bigg Boss Malayalam winners list</strong></a> — every winner from Season 1 to Season 7, with the greatest-winner Open Poll.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderMalayalam8TtfFaq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Bigg Boss Malayalam 8 Ticket to Finale FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>How does the Ticket to Finale work in Bigg Boss Malayalam 8?</summary>
+        <div class="bb-faq-body">
+          <p>It is an elimination race across Days 85 to 89, with two rounds a day. Round 1 winners advance; Round 1 losers play a Round 2 challenge (the loser picks an opponent), and the Round 2 loser is eliminated from the race. The last housemate standing wins the ticket — direct entry into the Final Five, bypassing all nominations and evictions.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is there a points table for the race?</summary>
+        <div class="bb-faq-body">
+          <p>No. The Ticket to Finale is an elimination race, not a points league — no points table exists, and any points table published elsewhere is invented.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is still in the Ticket to Finale race?</summary>
+        <div class="bb-faq-body">
+          <p>Six housemates: Neha Fathima, Sreeraj K S, Gautham G Sasi, Noby Binu, Muhammed Azif and Vipin Das Nair.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is out of the race — have Aiswarya and Shijin been evicted?</summary>
+        <div class="bb-faq-body">
+          <p>No. Aiswarya Madhu and Shijin S lost the Task 1 challenge round, so they are out of the Ticket to Finale race only. Both are still in the house, both still face the Week 13 eviction vote, and both act as judges for Task 2.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Has anyone won the Ticket to Finale yet?</summary>
+        <div class="bb-faq-body">
+          <p>No. The ticket is decided only when one housemate remains at the end of the Days 85–89 race. Task 1 is complete and Task 2 runs on Day 86; no winner exists yet.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>What does the ticket winner get?</summary>
+        <div class="bb-faq-body">
+          <p>Direct entry into the Final Five of Bigg Boss Malayalam 8, bypassing all nominations and evictions — the first time in the show's history the ticket has carried a Final Five place rather than a straight place in the grand finale.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is the poll on this page the official vote?</summary>
+        <div class="bb-faq-body">
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only. The race itself is decided by tasks inside the house, not by any public vote.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
+function renderMalayalam8FinaleProfiles(poll) {
+  return storySection(
+    "The Housemates, Profiled",
+    "The eight still standing — one of them lifts the trophy",
+    renderMalayalam8ContenderBlocks(poll, false, "<strong>Finale night:</strong> the grand finale is expected on Sunday 13 December 2026, as reported — Asianet has not officially announced the date. This page's Open Poll is fan sentiment only; official voting is only through the JioHotstar app."),
+  );
+}
+
+function renderMalayalam8FinaleSections() {
+  return (
+    storySection(
+      "The Date",
+      "Expected Sunday 13 December 2026 — as reported, not confirmed",
+      `<p><strong>The grand finale of Bigg Boss Malayalam 8 is expected on Sunday 13 December 2026, as reported — Asianet has not officially announced the finale date.</strong> Kerala TV, the outlet carrying the date, advises treating it as expected until Asianet confirms the final schedule; the season's reference table still lists the finale date as to be announced.</p>
+    <p>One scheduling clue points the same way: Asianet has confirmed its new serial <em>Kireedam – Vilkkappetta Swapnangal</em> launches on Monday 14 December 2026, the day after the expected finale — the slot a finished Bigg Boss season leaves behind. This page will be updated to ‘confirmed’ the moment Asianet or JioHotstar announces the date, and no finale start time is printed here because none has been officially published.</p>`
+    ) +
+    storySection(
+      "How to Watch",
+      "Asianet on TV, JioHotstar for the live stream and the vote",
+      `<ul>
+      <li><strong>Asianet (TV):</strong> Bigg Boss Malayalam 8 airs Monday to Friday at 9:30 PM and Saturday to Sunday at 9:00 PM. A finale special's own start time has not been announced, so none is printed here.</li>
+      <li><strong>JioHotstar:</strong> the 24×7 live stream from the house, every episode on demand, and the official voting — all in the app.</li>
+      <li><strong>Host:</strong> Mohanlal.</li>
+    </ul>`
+    ) +
+    storySection(
+      "The Road to the Finale",
+      "From eight housemates to the Final Five",
+      `<p>Week 12 closed the season's last classic nomination round with a <strong>double eviction</strong> — Mridhula Vijai out on Day 83 and Rahul Easwar on Day 84 — leaving eight housemates. Week 13 then opened with Bigg Boss <strong>directly nominating all eight</strong> on Day 85, so an eviction result is due at the weekend.</p>
+    <p>Running across the same days (85 to 89) is the <strong>Ticket to Finale race</strong>: its one winner takes the first seat in the Final Five and skips every eviction. The remaining Final Five places go to the housemates who survive the eviction votes of the run-in. Week 14 is the finale week, and the season ends at the grand finale — expected on Sunday 13 December 2026, as reported.</p>`
+    ) +
+    storySection(
+      "The Final Five, Explained",
+      "One seat is raced for — the rest are voted for",
+      `<p>The Final Five is this season's finishing group, and it is formed two ways. <strong>One seat</strong> belongs to the winner of the Ticket to Finale race — decided by tasks inside the house, and the only seat that cannot be taken away by an eviction. <strong>The other seats</strong> belong to the housemates still standing when the run-in's eviction votes are done.</p>
+    <p>As of today, no seat is filled: the race has six housemates left in it, Task 2 is under way, and the Week 13 eviction — with all eight nominated — is still to land. The finalists will be profiled on this page as they are confirmed.</p>`
+    ) +
+    storySection(
+      "The Result",
+      "🏆 The result — updated here after the finale",
+      `<p><strong>The winner of Bigg Boss Malayalam 8 has not been announced yet.</strong> The result is declared at the grand finale — expected on Sunday 13 December 2026, as reported — and the winner's name will be updated here after the broadcast, from the show itself.</p>
+    <p>This page carries no result before it is announced on air.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss Malayalam 8 pages",
+      `<ul>
+      <li><a href="/bigg-boss-malayalam-8-winner-prediction/"><strong>Who will win Bigg Boss Malayalam 8?</strong></a> — the winner prediction over all eight, with the press-backed cases and its own Open Poll.</li>
+      <li><a href="/bigg-boss-malayalam-8-ticket-to-finale/"><strong>Bigg Boss Malayalam 8 Ticket to Finale</strong></a> — how the race works, the Task 1 result and who is still in it.</li>
+      <li><a href="/bigg-boss-malayalam-8-voting/"><strong>Bigg Boss Malayalam 8 voting (Week 13)</strong></a> — the live Week 13 Open Poll over all eight nominated housemates.</li>
+      <li><a href="/bigg-boss-malayalam-winner-list/"><strong>Bigg Boss Malayalam winners list</strong></a> — every winner from Season 1 to Season 7, with the greatest-winner Open Poll.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderMalayalam8FinaleFaq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Bigg Boss Malayalam 8 grand finale FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>When is the Bigg Boss Malayalam 8 Grand Finale?</summary>
+        <div class="bb-faq-body">
+          <p>Expected on Sunday 13 December 2026, as reported — Asianet has not officially announced the finale date. This page will be updated to ‘confirmed’ when Asianet or JioHotstar announces it.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>What time does the finale start?</summary>
+        <div class="bb-faq-body">
+          <p>Asianet has not published a start time for the finale, so this page does not print one. Regular episodes air at 9:30 PM Monday to Friday and 9:00 PM on Saturday and Sunday on Asianet, with the 24×7 live stream on JioHotstar — those are the season's regular slots, not a confirmed finale time.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who are the finalists of Bigg Boss Malayalam 8?</summary>
+        <div class="bb-faq-body">
+          <p>Not decided yet. Eight housemates remain, and the Final Five is still being formed: one seat goes to the winner of the Ticket to Finale race, and the remaining seats go to the housemates who survive the run-in's eviction votes, starting with Week 13's.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>How is the winner decided?</summary>
+        <div class="bb-faq-body">
+          <p>By the official public vote on the JioHotstar app in finale week — that method is confirmed, though the voting window has not been published. No official vote counts are released before the announcement.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>How can I watch the finale?</summary>
+        <div class="bb-faq-body">
+          <p>On Asianet (TV) or on JioHotstar, which carries the 24×7 live stream, every episode and the official voting. The finale is expected on Sunday 13 December 2026, as reported.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is the poll on this page the official vote?</summary>
+        <div class="bb-faq-body">
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards the result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app.</p>
         </div>
       </details>
     </div>
@@ -14272,7 +14761,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-malayalam-8-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-tamil-10-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-tamil-10-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -14334,7 +14823,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -14362,7 +14851,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : renderFaqSection(poll)}
   </div>
   `;
 }
