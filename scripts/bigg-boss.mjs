@@ -988,10 +988,10 @@ export const polls = [
     factCardsTitle: "Week 14 — key facts",
     factCards: [{"name": "🗳️ Week 14 at a glance", "rows": [["Nominations", "Not yet announced — Week 14 begins Monday 7 December; its nominations follow the Week 13 eviction (5–6 December)"], ["In the house (9)", "Mahhi Vij · Kanika Mann · Aamrapali Dubey · Arishfa Khan · Gullu · ScoutOP · Yung DSA · Qazi Touqeer · Uditi Singh"], ["Captain", "Kanika Mann"], ["Week 12 result", "Love Gill evicted — Episode 85 (29 November 2026)"], ["Open Poll leader", "Qazi Touqeer (fan votes)"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-voting-week-14.jpg",
-    title: "Bigg Boss 20 Week 14 Voting – Open Poll (Nine Housemates Left, Page Opened Early)",
+    title: "Bigg Boss 20 Week 14 Voting – Open Poll (Nine Housemates Left)",
     h1: "Bigg Boss 20 Week 14 Voting — Open Poll",
-    lead: "Week 14: this page has opened early. Nine housemates are left after Love Gill's eviction at the Weekend Ka Vaar in Episode 85 (Sunday 29 November 2026), and Week 13 is still running — its eight nominees were confirmed in Monday's episode (30 November 2026) and its eviction comes at the Weekend Ka Vaar on 5–6 December. Week 14 begins on Monday 7 December 2026, and its nominations have not been announced, so for now this VisitBest Open Poll covers all nine housemates still in the house: Mahhi Vij, Kanika Mann, Aamrapali Dubey, Arishfa Khan, Gullu, ScoutOP, Yung DSA, Qazi Touqeer and Uditi Singh. Kanika Mann is the house captain. ScoutOP is already on the list under his season-long nomination (Episode 68 punishments). Who are you backing in Week 14? Open Poll — for audience sentiment only; it does not decide nominations or evictions.",
-    heroBadge: "🗳️ WEEK 14 · OPENED EARLY · OPEN POLL",
+    lead: "Week 14: nine housemates are left after Love Gill's eviction at the Weekend Ka Vaar in Episode 85 (Sunday 29 November 2026), and Week 13 is still running — its eight nominees were confirmed in Monday's episode (30 November 2026) and its eviction comes at the Weekend Ka Vaar on 5–6 December. Week 14 begins on Monday 7 December 2026, and its nominations have not been announced, so for now this VisitBest Open Poll covers all nine housemates still in the house: Mahhi Vij, Kanika Mann, Aamrapali Dubey, Arishfa Khan, Gullu, ScoutOP, Yung DSA, Qazi Touqeer and Uditi Singh. Kanika Mann is the house captain. ScoutOP is already on the list under his season-long nomination (Episode 68 punishments). Who are you backing in Week 14? Open Poll — for audience sentiment only; it does not decide nominations or evictions.",
+    heroBadge: "🗳️ WEEK 14 · OPEN POLL",
     leaderNote: "The Week 14 Open Poll opened on 30 November 2026, ahead of the Week 14 nominations, covering all nine housemates still in the house; it will narrow to the confirmed nominees once they are announced. Week 13 is still running — its nominations are confirmed and its eviction is due at the Weekend Ka Vaar on 5–6 December 2026, which will settle the Week 14 house. Love Gill was evicted in Week 12 (Episode 85, 29 November 2026). [VisitBest Open Poll votes — not official votes.]",
     pollType: "weekly",
     optionIds: ["amrapali-dubey", "arishfa-khan", "gullu", "kanika-mann", "mahhi-vij", "qazi-touqeer", "scout", "uditi-singh", "yung-dsa"],
@@ -1008,11 +1008,11 @@ export const polls = [
     },
     dangerIds: [],
     embedEyebrow: "Looking Ahead · Week 14 · All Nine Housemates",
-    embedIntro: "The Week 14 Open Poll has opened early, covering all nine housemates still in the house — Mahhi Vij, Kanika Mann, Aamrapali Dubey, Arishfa Khan, Gullu, ScoutOP, Yung DSA, Qazi Touqeer and Uditi Singh — because Week 13 is still running and the Week 14 nominations are not announced yet. Kanika Mann is the house captain. The poll opened on 30 November 2026 and will narrow to the confirmed nominees once they are announced.",
+    embedIntro: "The Week 14 Open Poll covers all nine housemates still in the house — Mahhi Vij, Kanika Mann, Aamrapali Dubey, Arishfa Khan, Gullu, ScoutOP, Yung DSA, Qazi Touqeer and Uditi Singh — because Week 13 is still running and the Week 14 nominations are not announced yet. Kanika Mann is the house captain. The poll opened on 30 November 2026 and will narrow to the confirmed nominees once they are announced.",
     openedDate: "30 NOVEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss 20 Week 14 Open Poll: opened early with nine housemates left after Love Gill's Week 12 eviction (Episode 85, 29 November 2026). Back your favourite in the VisitBest Open Poll over all nine — Week 13 is still running — its eviction is due on 5–6 December — and the Week 14 nominations are announced after its result. Audience sentiment only; official voting is only via JioCinema / JioHotstar as announced on air.",
+    metaDesc: "Bigg Boss 20 Week 14 Open Poll: nine housemates left after Love Gill's Week 12 eviction (Episode 85, 29 November 2026). Week 14 begins on Monday 7 December 2026. Back your favourite in the VisitBest Open Poll over all nine — Week 13 is still running — its eviction is due on 5–6 December — and the Week 14 nominations are announced after its result. Audience sentiment only; official voting is only via JioCinema / JioHotstar as announced on air.",
   },
   {
     slug: "bigg-boss-20-eviction-prediction-week-11",
@@ -7300,8 +7300,8 @@ function renderWeek14VotingSections() {
   return (
     storySection(
       "Quick Answer",
-      "Week 14, opened early — Week 13 is still running",
-      `<p><strong>This page has opened ahead of the Week 14 nominations.</strong> Week 13 is still running: its eight nominees are confirmed and its eviction is due at the Weekend Ka Vaar on 5–6 December 2026. Week 14 begins on Monday 7 December 2026, and its nominations have not been announced — so until they are confirmed on air, this page's Open Poll covers all nine housemates still in the house, and it will narrow to the confirmed nominees once they are announced.</p>
+      "Week 14 — begins Monday 7 December 2026",
+      `<p>Week 13 is still running: its eight nominees are confirmed and its eviction is due at the Weekend Ka Vaar on 5–6 December 2026. Week 14 begins on Monday 7 December 2026, and its nominations have not been announced — so until they are confirmed on air, this page's Open Poll covers all nine housemates still in the house, and it will narrow to the confirmed nominees once they are announced.</p>
     <p><strong>The last confirmed result:</strong> Love Gill was evicted in Week 12. Salman Khan announced her eviction at the Weekend Ka Vaar in Episode 85 (Sunday 29 November 2026), after a detonator task with Gullu and Kanika Mann — Love Gill's detonator burst — and she left through a special tunnel without bidding goodbye. Mahhi Vij, Aamrapali Dubey and ScoutOP were declared safe on the night.</p>
     <p><strong>The finale:</strong> India TV News reported on 29 November 2026 that the Bigg Boss 20 finale is on 20 December 2026. The channel itself has not announced the date on air, so treat 20 December as reported rather than officially confirmed.</p>
     ${renderPortraitStrip(["qazi-touqeer", "scout", "gullu", "yung-dsa", "kanika-mann"])}`
@@ -8306,11 +8306,11 @@ function renderVotingHubSections() {
     storySection(
       "Voting Results Today",
       "Bigg Boss 20 voting results today — as the Open Polls stand",
-      `<p>Two VisitBest Open Polls are live for Bigg Boss 20 right now. These are their leaders as the standings stand — VisitBest Open Poll numbers only, updated as readers vote. They are audience sentiment, not the show's official count: the next eviction is Week 13's, decided by the official vote and announced at the Weekend Ka Vaar on 5–6 December; the Week 14 poll has opened early and its nominations have not been announced.</p>
+      `<p>Two VisitBest Open Polls are live for Bigg Boss 20 right now. These are their leaders as the standings stand — VisitBest Open Poll numbers only, updated as readers vote. They are audience sentiment, not the show's official count: the next eviction is Week 13's, decided by the official vote and announced at the Weekend Ka Vaar on 5–6 December; the Week 14 poll is open and its nominations have not been announced.</p>
       <div class="bb-steps-grid">
         <div class="bb-step-card">
           <div class="bb-step-num">W14</div>
-          <h3>Week 14 Open Poll (opened early) — ${w14Leader.name} leads</h3>
+          <h3>Week 14 Open Poll — ${w14Leader.name} leads</h3>
           <p>${fmt(w14Leader.votes)} Open Poll votes (${w14Leader.pctStr} of ${fmt(w14.total)} cast so far). <a href="/bigg-boss-20-voting-week-14/"><strong>Vote in the Week 14 Open Poll →</strong></a></p>
         </div>
         <div class="bb-step-card">
@@ -8401,7 +8401,7 @@ function renderVotingHubSections() {
         <a class="bb-related-card" href="/bigg-boss-20-voting-week-14/">
           <span class="bb-related-emoji">🗳️</span>
           <h3>Week 14 Voting</h3>
-          <p>The Week 14 Open Poll, opened early — the same nine housemates, with captain Kanika Mann, as the season moves towards the grand finale reported for 20 December 2026.</p>
+          <p>The Week 14 Open Poll — the same nine housemates, with captain Kanika Mann, as the season moves towards the grand finale reported for 20 December 2026.</p>
           <span class="bb-related-link">Open the Week 14 page →</span>
         </a>
         <a class="bb-related-card" href="/bigg-boss-20-voting-trend/">
