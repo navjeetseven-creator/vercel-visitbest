@@ -7660,9 +7660,61 @@ function renderInfoGrid(route) {
   return `<div class="bus-info-grid">${renderQuickFacts(route)}${renderRouteHighlights(route)}</div>`;
 }
 
+// Time-of-day showcase: the departures are grouped by the part of the
+// day they leave in, and each part gets its own coloured band — sunrise
+// amber for the morning, bright sky for the afternoon, dusk orange for
+// the evening and deep navy for the night — so a passenger can jump
+// straight to the part of the day they travel in. Groups follow the
+// travelling day: morning first and night last, and inside the night
+// group the late-evening departures come before the after-midnight
+// ones. A period with no departures is omitted entirely.
+const BUS_PERIODS = [
+  { id: "morning", name: "Morning", inPeriod: (mins) => mins >= 240 && mins < 720 },
+  { id: "afternoon", name: "Afternoon", inPeriod: (mins) => mins >= 720 && mins < 1020 },
+  { id: "evening", name: "Evening", inPeriod: (mins) => mins >= 1020 && mins < 1260 },
+  { id: "night", name: "Night", inPeriod: (mins) => mins !== null && (mins >= 1260 || mins < 240) },
+  { id: "other", name: "Other timings", inPeriod: (mins) => mins === null },
+];
+
+// Groups the route's sorted departures by time of day. Every entry keeps
+// its index in the full sorted list, so each row's vote key (data-row)
+// is exactly the one earlier packs used — grouping changes the
+// presentation only, never the data or the votes attached to a row.
+function periodGroups(route) {
+  const entries = sortedRows(route).map((row, index) => ({ row, index, mins: timeToMinutes(row.time) }));
+  const groups = [];
+  for (const period of BUS_PERIODS) {
+    const members = entries.filter((entry) => period.inPeriod(entry.mins));
+    if (!members.length) continue;
+    if (period.id === "night") {
+      // A night unfolds from the evening into the small hours, so the
+      // 21:00–23:59 departures are shown before the 00:00–03:59 ones.
+      members.sort((a, b) => ((a.mins - 1260 + 1440) % 1440) - ((b.mins - 1260 + 1440) % 1440));
+    }
+    groups.push({ id: period.id, name: period.name, members });
+  }
+  return groups;
+}
+
+function renderTimetableRow(route, entry, srNo) {
+  const row = entry.row;
+  return `<tr><td>${srNo}</td><td class="bus-time">${esc(row.time)}</td><td>${esc(row.route)}</td><td>${row.via ? esc(row.via) : "—"}</td><td>${esc(row.type)}</td><td class="bus-vote-cell"><div class="bus-vote" data-bus-vote data-slug="${esc(route.slug)}" data-row="${entry.index}"><button type="button" class="bus-vote-btn" data-vote="right" aria-label="Vote right for the ${esc(row.time)} departure">✓ Right</button><button type="button" class="bus-vote-btn" data-vote="wrong" aria-label="Vote wrong for the ${esc(row.time)} departure">✗ Wrong</button><span class="bus-vote-thanks" hidden>Thanks — your vote helps keep this timetable correct.</span></div></td></tr>`;
+}
+
 function renderTimetable(route) {
-  const rows = sortedRows(route).map((row, index) => `<tr><td>${index + 1}</td><td class="bus-time">${esc(row.time)}</td><td>${esc(row.route)}</td><td>${row.via ? esc(row.via) : "—"}</td><td>${esc(row.type)}</td><td class="bus-vote-cell"><div class="bus-vote" data-bus-vote data-slug="${esc(route.slug)}" data-row="${index}"><button type="button" class="bus-vote-btn" data-vote="right" aria-label="Vote right for the ${esc(row.time)} departure">✓ Right</button><button type="button" class="bus-vote-btn" data-vote="wrong" aria-label="Vote wrong for the ${esc(row.time)} departure">✗ Wrong</button><span class="bus-vote-thanks" hidden>Thanks — your vote helps keep this timetable correct.</span></div></td></tr>`).join("");
-  return `<section class="bus-timetable"><h2>${esc(route.from)} to ${esc(route.to)} bus timings</h2><p class="bus-vote-hint">Is a timing right or wrong? Tap <strong>✓ Right</strong> if it is correct, or <strong>✗ Wrong</strong> if it is not — your vote is saved in your own browser and helps other passengers trust this timetable.</p><div class="bus-table-wrap"><table class="bus-table"><colgroup><col class="bus-col-sr"><col class="bus-col-time"><col class="bus-col-route"><col class="bus-col-via"><col class="bus-col-type"><col class="bus-col-vote"></colgroup><thead><tr><th>Sr. No.</th><th>Departure Time</th><th>Route</th><th>Via</th><th>Bus Type</th><th>Is this timing correct?</th></tr></thead><tbody>${rows}</tbody></table></div><p class="bus-note">These timings are as published in roadways timetables. Bus timings can change without notice, so passengers are advised to confirm the latest timetable from the bus stand enquiry before leaving. If you find a timing here is wrong, please flag it with the ✗ Wrong button on that row.</p></section>`;
+  const groups = periodGroups(route);
+  const strip = groups.length > 1
+    ? `<nav class="bus-period-strip" aria-label="Jump to a time of day">${groups.map((group) => `<a class="bus-period-pill bus-period-pill-${group.id}" href="#tt-${group.id}">${esc(group.name)} · ${group.members.length} bus${group.members.length === 1 ? "" : "es"}</a>`).join("")}</nav>`
+    : "";
+  let srNo = 0;
+  const blocks = groups.map((group) => {
+    const rows = group.members.map((entry) => renderTimetableRow(route, entry, ++srNo)).join("");
+    const firstTime = group.members[0].row.time;
+    const lastTime = group.members[group.members.length - 1].row.time;
+    const span = group.members.length > 1 ? `${esc(firstTime)} – ${esc(lastTime)}` : esc(firstTime);
+    return `<section class="bus-period" id="tt-${group.id}"><div class="bus-period-band bus-period-band-${group.id}"><span class="bus-period-name">${esc(group.name)} departures</span><span class="bus-period-meta">${group.members.length} bus${group.members.length === 1 ? "" : "es"} · ${span}</span></div><div class="bus-table-wrap"><table class="bus-table"><colgroup><col class="bus-col-sr"><col class="bus-col-time"><col class="bus-col-route"><col class="bus-col-via"><col class="bus-col-type"><col class="bus-col-vote"></colgroup><thead><tr><th>Sr. No.</th><th>Departure Time</th><th>Route</th><th>Via</th><th>Bus Type</th><th>Is this timing correct?</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
+  }).join("");
+  return `<section class="bus-timetable"><h2>${esc(route.from)} to ${esc(route.to)} bus timings</h2><p class="bus-vote-hint">Is a timing right or wrong? Tap <strong>✓ Right</strong> if it is correct, or <strong>✗ Wrong</strong> if it is not — your vote is saved in your own browser and helps other passengers trust this timetable.</p>${strip}${blocks}<p class="bus-note">These timings are as published in roadways timetables. Bus timings can change without notice, so passengers are advised to confirm the latest timetable from the bus stand enquiry before leaving. If you find a timing here is wrong, please flag it with the ✗ Wrong button on that row.</p></section>`;
 }
 
 function renderBusTypes(route) {
@@ -7819,6 +7871,26 @@ export const css = `
 .bus-vote-btn.is-active-wrong { background: #c62828; border-color: #c62828; color: #fff; }
 .bus-vote-thanks { font-size: .8rem; color: #1e7d32; font-weight: 600; flex-basis: 100%; }
 .bus-note { background: #fff8e6; border: 1px solid #ffd591; border-left: 5px solid #d48806; border-radius: 12px; padding: 1rem 1.25rem; color: #613400; line-height: 1.6; }
+/* Time-of-day showcase: a slim jump strip plus one coloured band per
+   part of the day, joined to its table so each period reads as a card */
+.bus-period-strip { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 .25rem; }
+.bus-period-pill { border-radius: 999px; padding: .42rem .85rem; font-size: .86rem; font-weight: 700; line-height: 1.3; text-decoration: none; border: 1px solid transparent; }
+.bus-period-pill:hover { text-decoration: underline; }
+.bus-period-pill-morning { background: #ffecb3; color: #6d4300; border-color: #f0b429; }
+.bus-period-pill-afternoon { background: #d6efff; color: #083d5c; border-color: #5aa9e6; }
+.bus-period-pill-evening { background: #ffe3cf; color: #8a3a00; border-color: #f08c4a; }
+.bus-period-pill-night { background: #232c52; color: #e6eaff; border-color: #232c52; }
+.bus-period-pill-other { background: #e8ebee; color: #33475e; border-color: #c9d4e0; }
+.bus-period { margin-top: 1.1rem; scroll-margin-top: 90px; }
+.bus-period-band { display: flex; flex-wrap: wrap; gap: .3rem 1rem; align-items: baseline; justify-content: space-between; padding: .7rem 1rem; border-radius: 12px 12px 0 0; }
+.bus-period-name { font-size: 1.06rem; font-weight: 800; letter-spacing: .2px; }
+.bus-period-meta { font-size: .88rem; font-weight: 600; }
+.bus-period-band-morning { background: linear-gradient(90deg, #ffe3a3, #ffc94d); color: #6d4300; }
+.bus-period-band-afternoon { background: linear-gradient(90deg, #bfe3ff, #7cc0f7); color: #083d5c; }
+.bus-period-band-evening { background: linear-gradient(90deg, #ff8a3d, #d9480f); color: #fff; }
+.bus-period-band-night { background: linear-gradient(90deg, #232c52, #12172e); color: #e6eaff; }
+.bus-period-band-other { background: #e8ebee; color: #33475e; }
+.bus-period .bus-table-wrap { margin: 0 0 .5rem; border-radius: 0 0 12px 12px; }
 /* Bus type cards */
 .bus-type-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: .75rem; margin: 1rem 0 1.5rem; }
 .bus-type-card { background: #fff; border: 1px solid #e6e8eb; border-radius: 12px; padding: .85rem 1rem; }
