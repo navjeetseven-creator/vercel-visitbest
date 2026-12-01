@@ -2237,22 +2237,85 @@ export const polls = [
   {
     slug: "bigg-boss-bangla-3-voting",
     image: "/assets/bb-bangla3/cover.jpg",
-    title: "Bigg Boss Bangla 3 Voting — Finale Week: 7 Finalists, Open Poll & How to Vote",
+    title: "Bigg Boss Bangla 3 Voting — Finale Week: The Final Six, Open Poll & How to Vote",
     h1: "Bigg Boss Bangla 3 Voting — Finale Week",
-    lead: "Finale week is here for Bigg Boss Bangla 3 — the season that brought Bigg Boss back to Bengali television after a gap of ten years. Seven finalists remain: Jeetu Kamal, Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das. Jeetu Kamal already holds the Ticket to Finale, so his place in the grand finale — Sunday 6 December 2026 — is confirmed; the winner is decided there. Back the finalist you want to lift the trophy in the VisitBest Open Poll below — and use the official JioHotstar app for the vote that actually counts.",
+    lead: "Finale week is here for Bigg Boss Bangla 3 — the season that brought Bigg Boss back to Bengali television after a gap of ten years. Six finalists remain: Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das. The seventh finalist, Jeetu Kamal — the Ticket to Finale holder — left the house on Day 93 (the full update is below), so the winner's race is now between the final six, and the trophy is decided at the grand finale on Sunday 6 December 2026 at 8:00 PM IST. Back the finalist you want to lift it in the VisitBest Open Poll below — and use the official JioHotstar app for the vote that actually counts.",
     heroBadge: "BIGG BOSS BANGLA 3 · WEEK 14 · FINALE WEEK",
-    leaderNote: "Open Poll leader right now: Jeetu Kamal — fan votes only, never the official result",
+    leaderNote: "Open Poll leader right now: Monami Ghosh — fan votes only, never the official result",
     pollType: "bangla-weekly",
     question: "Who should win Bigg Boss Bangla 3?",
-    textOptions: [{"id": "jeetu-kamal", "label": "Jeetu Kamal", "sub": "Ticket to Finale · Confirmed finalist", "image": "/assets/bb-bangla3/jeetu-kamal.webp"}, {"id": "rajveer-dey", "label": "Rajveer Dey", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/rajveer-dey.webp"}, {"id": "durnibar-saha", "label": "Durnibar Saha", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/durnibar-saha.webp"}, {"id": "monami-ghosh", "label": "Monami Ghosh", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/monami-ghosh.webp"}, {"id": "sourav-das", "label": "Sourav Das", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/sourav-das.webp"}, {"id": "srijla-guha", "label": "Srijla Guha", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/srijla-guha.webp"}, {"id": "tanushree-roy-das", "label": "Tanushree Roy Das", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/tanushree-roy-das.webp"}],
-    voteDistribution: {"jeetu-kamal": 512, "monami-ghosh": 437, "sourav-das": 386, "durnibar-saha": 318, "srijla-guha": 274, "tanushree-roy-das": 231, "rajveer-dey": 187},
+    textOptions: [{"id": "rajveer-dey", "label": "Rajveer Dey", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/rajveer-dey.webp"}, {"id": "durnibar-saha", "label": "Durnibar Saha", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/durnibar-saha.webp"}, {"id": "monami-ghosh", "label": "Monami Ghosh", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/monami-ghosh.webp"}, {"id": "sourav-das", "label": "Sourav Das", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/sourav-das.webp"}, {"id": "srijla-guha", "label": "Srijla Guha", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/srijla-guha.webp"}, {"id": "tanushree-roy-das", "label": "Tanushree Roy Das", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/tanushree-roy-das.webp"}],
+    voteDistribution: {"monami-ghosh": 437, "sourav-das": 386, "durnibar-saha": 318, "srijla-guha": 274, "tanushree-roy-das": 231, "rajveer-dey": 187},
     dangerIds: [],
-    openedDate: "30 NOVEMBER 2026",
+    openedDate: "1 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss Bangla 3 voting, finale week: the 7 finalists — Jeetu Kamal (Ticket to Finale holder), Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das — in the VisitBest Open Poll, the road to the grand finale on Sunday 6 December 2026, and how official JioHotstar app voting works.",
+    metaDesc: "Bigg Boss Bangla 3 voting, finale week: the final six — Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das — in the VisitBest Open Poll, why Jeetu Kamal left the house on Day 93, the road to the grand finale on Sunday 6 December 2026 (8:00 PM IST), and how official JioHotstar app voting works.",
     factCardsTitle: "Finale week — key facts",
-    factCards: [{"name": "🗳️ Finale week at a glance", "rows": [["Week", "Week 14 — finale week"], ["Finalists (7)", "Jeetu · Rajveer · Durnibar · Monami · Sourav · Srijla · Tanushree"], ["Ticket to Finale", "Jeetu Kamal — confirmed finalist, safe this week"], ["Latest eviction", "Niranjan Mondal — Day 91 (29 November 2026)"], ["Official vote", "JioHotstar app"], ["Grand Finale", "Sunday 6 December 2026"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Bangla 3"], ["Host", "Sourav Ganguly"], ["Premiered", "30 August 2026"], ["Watch on", "Star Jalsha · JioHotstar"], ["The return", "Back after a 10-year gap"], ["Housemates left", "7 — all finalists"]]}],
+    factCards: [{"name": "🗳️ Finale week at a glance", "rows": [["Week", "Week 14 — finale week"], ["Finalists (6)", "Rajveer · Durnibar · Monami · Sourav · Srijla · Tanushree"], ["Left the house", "Jeetu Kamal — walked out on Day 93 (not a vote eviction)"], ["Latest eviction", "Niranjan Mondal — Day 91 (29 November 2026)"], ["Official vote", "JioHotstar app"], ["Grand Finale", "Sunday 6 December 2026, 8:00 PM IST"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Bangla 3"], ["Host", "Sourav Ganguly"], ["Premiered", "30 August 2026"], ["Watch on", "Star Jalsha · JioHotstar"], ["The return", "Back after a 10-year gap"], ["Housemates left", "6 — all finalists"]]}],
+  },
+
+  {
+    slug: "bigg-boss-bangla-3-who-will-win",
+    image: "/assets/bb-bangla3/cover-who-will-win.jpg",
+    title: "Who Will Win Bigg Boss Bangla 3? Winner Prediction, the Final Six & Open Poll",
+    h1: "Who Will Win Bigg Boss Bangla 3? (Winner Prediction — Open Poll)",
+    lead: "Six finalists, one trophy. Bigg Boss Bangla 3 ends at the grand finale on Sunday 6 December 2026 (8:00 PM IST, on Star Jalsha and JioHotstar), and the winner is decided by the official JioHotstar app vote — the show's own finale-week promo calls it the last vote. Voting-trend coverage by Zoom TV and Filmibeat puts Rajveer Dey in front, with Srijla Guha strongly placed behind him; the season's early favourite, Jeetu Kamal, is out of the race after leaving the house on Day 93. Below is the case for each of the final six, and the VisitBest Open Poll, where readers make their own call. This page is a prediction built on reported trends and audience sentiment — it is not a result, and no number on it is an official vote.",
+    heroBadge: "BIGG BOSS BANGLA 3 · 🏆 WHO WILL WIN? · WINNER PREDICTION · OPEN POLL",
+    leaderNote: "Open Poll leader right now: Rajveer Dey — fan votes only, never the official result",
+    pollType: "bangla-who-will-win",
+    question: "Who will win Bigg Boss Bangla 3?",
+    textOptions: [{"id": "rajveer-dey", "label": "Rajveer Dey", "sub": "Reported frontrunner", "image": "/assets/bb-bangla3/rajveer-dey.webp"}, {"id": "srijla-guha", "label": "Srijla Guha", "sub": "Strong fan following", "image": "/assets/bb-bangla3/srijla-guha.webp"}, {"id": "monami-ghosh", "label": "Monami Ghosh", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/monami-ghosh.webp"}, {"id": "sourav-das", "label": "Sourav Das", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/sourav-das.webp"}, {"id": "durnibar-saha", "label": "Durnibar Saha", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/durnibar-saha.webp"}, {"id": "tanushree-roy-das", "label": "Tanushree Roy Das", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/tanushree-roy-das.webp"}],
+    voteDistribution: {"rajveer-dey": 612, "srijla-guha": 524, "monami-ghosh": 468, "sourav-das": 417, "durnibar-saha": 326, "tanushree-roy-das": 253},
+    dangerIds: [],
+    openedDate: "1 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Who will win Bigg Boss Bangla 3? The final six — Rajveer Dey, Srijla Guha, Monami Ghosh, Sourav Das, Durnibar Saha and Tanushree Roy Das — the reported trend (Rajveer in front, per Zoom TV and Filmibeat), the case for each finalist, why Jeetu Kamal is out of the race, and an Open Poll ahead of the grand finale on Sunday 6 December 2026.",
+    factCardsTitle: "Who will win — key facts",
+    factCards: [{"name": "🏆 The race at a glance", "rows": [["Finalists (6)", "Rajveer · Srijla · Monami · Sourav · Durnibar · Tanushree"], ["Reported frontrunner", "Rajveer Dey — Zoom TV and Filmibeat trend reports"], ["Also strongly placed", "Srijla Guha — strong fan following"], ["Out of the race", "Jeetu Kamal — left the house on Day 93"], ["Winner decided by", "Official JioHotstar app vote — the last vote"], ["Grand Finale", "Sunday 6 December 2026, 8:00 PM IST"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Bangla 3"], ["Host", "Sourav Ganguly"], ["Premiered", "30 August 2026"], ["Watch on", "Star Jalsha · JioHotstar"], ["The return", "Back after a 10-year gap"], ["Housemates left", "6 — all finalists"]]}],
+  },
+
+  {
+    slug: "bigg-boss-bangla-3-grand-finale",
+    image: "/assets/bb-bangla3/cover-grand-finale.jpg",
+    title: "Bigg Boss Bangla 3 Grand Finale — Sunday 6 December 2026, 8 PM IST: Finalists, the Last Vote & the Result",
+    h1: "Bigg Boss Bangla 3 Grand Finale — Sunday 6 December 2026",
+    lead: "The Bigg Boss Bangla 3 grand finale airs on Sunday 6 December 2026 at 8:00 PM IST on Star Jalsha and JioHotstar — an earlier start than the season's usual 9:30 PM slot. Six finalists remain: Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das, and the winner is decided by the official JioHotstar app vote — the last vote of the season. This page carries the finalists, how the last vote works and the road here; the result itself will be updated on this page on finale night, from the broadcast. The Open Poll below is fan sentiment only and never the official result.",
+    heroBadge: "BIGG BOSS BANGLA 3 · 🏁 GRAND FINALE · SUNDAY 6 DECEMBER 2026 · 8:00 PM IST",
+    leaderNote: "Open Poll leader right now: Rajveer Dey — fan votes only, never the official result",
+    pollType: "bangla-grand-finale",
+    question: "Who lifts the Bigg Boss Bangla 3 trophy?",
+    textOptions: [{"id": "rajveer-dey", "label": "Rajveer Dey", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/rajveer-dey.webp"}, {"id": "srijla-guha", "label": "Srijla Guha", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/srijla-guha.webp"}, {"id": "monami-ghosh", "label": "Monami Ghosh", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/monami-ghosh.webp"}, {"id": "sourav-das", "label": "Sourav Das", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/sourav-das.webp"}, {"id": "durnibar-saha", "label": "Durnibar Saha", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/durnibar-saha.webp"}, {"id": "tanushree-roy-das", "label": "Tanushree Roy Das", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/tanushree-roy-das.webp"}],
+    voteDistribution: {"rajveer-dey": 527, "srijla-guha": 449, "monami-ghosh": 396, "sourav-das": 354, "durnibar-saha": 271, "tanushree-roy-das": 203},
+    dangerIds: [],
+    openedDate: "1 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Bigg Boss Bangla 3 grand finale: Sunday 6 December 2026 at 8:00 PM IST on Star Jalsha and JioHotstar — the six finalists, how the last official JioHotstar vote works, the road to the finale (including Jeetu Kamal's Day 93 exit), and the winner, updated here on finale night from the broadcast.",
+    factCardsTitle: "Grand finale — key facts",
+    factCards: [{"name": "🏁 Finale night at a glance", "rows": [["Date", "Sunday 6 December 2026"], ["Time", "8:00 PM IST — earlier than the usual 9:30 PM slot"], ["Watch on", "Star Jalsha · JioHotstar"], ["Finalists (6)", "Rajveer · Durnibar · Monami · Sourav · Srijla · Tanushree"], ["Winner decided by", "Official JioHotstar app vote — the last vote"], ["The result", "Announced live at the finale; updated here on the night"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Bangla 3"], ["Host", "Sourav Ganguly"], ["Premiered", "30 August 2026"], ["Watch on", "Star Jalsha · JioHotstar"], ["The return", "Back after a 10-year gap"], ["Housemates left", "6 — all finalists"]]}],
+  },
+
+  {
+    slug: "bigg-boss-bangla-3-finalists",
+    image: "/assets/bb-bangla3/cover-finalists.jpg",
+    title: "Bigg Boss Bangla 3 Finalists — The Final Six: Profiles, Journeys & Open Poll",
+    h1: "Bigg Boss Bangla 3 Finalists — The Final Six",
+    lead: "Meet the final six of Bigg Boss Bangla 3: Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das — four Day 1 originals and two wild-card entries, profiled below with their routes to the finale. The seventh finalist, Jeetu Kamal, left the house on Day 93; his story is told at the foot of this page. One of the six lifts the trophy at the grand finale on Sunday 6 December 2026 (8:00 PM IST). Back your finalist in the Open Poll below — audience sentiment only; the official vote is on the JioHotstar app.",
+    heroBadge: "BIGG BOSS BANGLA 3 · 🏁 THE FINALISTS · FINALE WEEK",
+    leaderNote: "Open Poll leader right now: Rajveer Dey — fan votes only, never the official result",
+    pollType: "bangla-finalists",
+    question: "Which finalist are you backing to win Bigg Boss Bangla 3?",
+    textOptions: [{"id": "rajveer-dey", "label": "Rajveer Dey", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/rajveer-dey.webp"}, {"id": "srijla-guha", "label": "Srijla Guha", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/srijla-guha.webp"}, {"id": "monami-ghosh", "label": "Monami Ghosh", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/monami-ghosh.webp"}, {"id": "sourav-das", "label": "Sourav Das", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/sourav-das.webp"}, {"id": "durnibar-saha", "label": "Durnibar Saha", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/durnibar-saha.webp"}, {"id": "tanushree-roy-das", "label": "Tanushree Roy Das", "sub": "Finalist · Finale week", "image": "/assets/bb-bangla3/tanushree-roy-das.webp"}],
+    voteDistribution: {"rajveer-dey": 438, "srijla-guha": 372, "monami-ghosh": 341, "sourav-das": 298, "durnibar-saha": 243, "tanushree-roy-das": 208},
+    dangerIds: [],
+    openedDate: "1 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Bigg Boss Bangla 3 finalists: the final six — Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das — profiled with their entry routes and journeys, why Jeetu Kamal left the house on Day 93, and the grand finale details for Sunday 6 December 2026 (8:00 PM IST).",
+    factCardsTitle: "The finalists — key facts",
+    factCards: [{"name": "🏁 The final six at a glance", "rows": [["Day 1 originals (4)", "Monami · Durnibar · Srijla · Tanushree"], ["Wild-card entries (2)", "Rajveer Dey (Day 7) · Sourav Das (Day 48)"], ["Left before the finale", "Jeetu Kamal — walked out on Day 93"], ["Grand Finale", "Sunday 6 December 2026, 8:00 PM IST"], ["Official vote", "JioHotstar app"], ["Host", "Sourav Ganguly"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Bangla 3"], ["Host", "Sourav Ganguly"], ["Premiered", "30 August 2026"], ["Watch on", "Star Jalsha · JioHotstar"], ["The return", "Back after a 10-year gap"], ["Housemates left", "6 — all finalists"]]}],
   },
 
 ];
@@ -2520,6 +2583,9 @@ function renderPollPills(currentSlug) {
     ["bigg-boss-malayalam-8-voting", "🗳️ Malayalam 8 Voting"],
     ["bigg-boss-tamil-10-voting", "🗳️ Tamil 10 Voting"],
     ["bigg-boss-bangla-3-voting", "🗳️ Bangla 3 Voting"],
+    ["bigg-boss-bangla-3-who-will-win", "🏆 Bangla 3 Who Will Win?"],
+    ["bigg-boss-bangla-3-grand-finale", "🏁 Bangla 3 Grand Finale"],
+    ["bigg-boss-bangla-3-finalists", "👥 Bangla 3 Finalists"],
     ["bigg-boss-17-winner-2024-vote-list", "🏆 BB17 Vote List"],
     ["bigg-boss-17-voting", "🗳️ Bigg Boss 17 Voting"],
     ["bigg-boss-19-voting", "🗳️ Bigg Boss 19 Voting"],
@@ -5217,13 +5283,12 @@ function renderTamil10Faq() {
 }
 
 const BANGLA3_PROFILES = [
-  { name: "Jeetu Kamal", placing: "🎟️ Ticket to Finale — confirmed finalist", status: "Confirmed finalist — Ticket to Finale holder", week: "Safe — his finale place is already confirmed", journey: "Jeetu Kamal goes into finale week holding the Ticket to Finale, which makes him the one confirmed finalist of Bigg Boss Bangla 3 — his place in the grand finale on Sunday 6 December 2026 is already secure. He starts finale week at the top of this page's Open Poll; the trophy itself is decided by the official JioHotstar app vote." },
-  { name: "Rajveer Dey", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Rajveer Dey is one of the seven finalists of Bigg Boss Bangla 3, still in the house as the season reaches its finale week. The most recent eviction — Niranjan Mondal, on Day 91 — settled the final seven, and Rajveer's place in the winner's race now rests on the official JioHotstar app vote ahead of the grand finale on Sunday 6 December 2026." },
-  { name: "Durnibar Saha", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Durnibar Saha has played his way into the final seven of Bigg Boss Bangla 3 — a season that returned to Star Jalsha after a gap of ten years. With the grand finale set for Sunday 6 December 2026, his finale week is about one thing: the official JioHotstar app vote that decides the winner." },
-  { name: "Monami Ghosh", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Monami Ghosh is one of the seven finalists of Bigg Boss Bangla 3. She starts finale week second in this page's Open Poll — fan sentiment only; the winner is decided by the official JioHotstar app vote, announced at the grand finale on Sunday 6 December 2026." },
-  { name: "Sourav Das", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Sourav Das is among the final seven of Bigg Boss Bangla 3 as the season reaches its last week. He starts finale week in the top three of this page's Open Poll; the trophy, though, is decided by the official JioHotstar app vote, with the winner announced at the grand finale on Sunday 6 December 2026." },
-  { name: "Srijla Guha", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Srijla Guha is one of the seven finalists of Bigg Boss Bangla 3, still standing as the season closes. Finale week leaves everything on the official JioHotstar app vote — the winner is announced at the grand finale on Sunday 6 December 2026." },
-  { name: "Tanushree Roy Das", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Tanushree Roy Das completes the final seven of Bigg Boss Bangla 3. With the grand finale on Sunday 6 December 2026, her place in the winner's race rests on the official JioHotstar app vote — and on the fan backing she can build here." },
+  { name: "Rajveer Dey", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Rajveer Dey is one of the six finalists of Bigg Boss Bangla 3, still in the house as the season reaches its finale week. Voting-trend coverage by Zoom TV and Filmibeat puts him in front of the winner's race; the most recent eviction — Niranjan Mondal, on Day 91 — settled the field he now leads. The trophy itself rests on the official JioHotstar app vote ahead of the grand finale on Sunday 6 December 2026 (8:00 PM IST)." },
+  { name: "Durnibar Saha", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Durnibar Saha has played his way into the final six of Bigg Boss Bangla 3 — a season that returned to Star Jalsha after a gap of ten years. With the grand finale set for Sunday 6 December 2026 (8:00 PM IST), his finale week is about one thing: the official JioHotstar app vote that decides the winner." },
+  { name: "Monami Ghosh", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Monami Ghosh is one of the six finalists of Bigg Boss Bangla 3. She starts the final days leading this page's Open Poll — fan sentiment only; the winner is decided by the official JioHotstar app vote, announced at the grand finale on Sunday 6 December 2026 (8:00 PM IST)." },
+  { name: "Sourav Das", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Sourav Das is among the final six of Bigg Boss Bangla 3 as the season reaches its last week. He starts the final days in the top three of this page's Open Poll; the trophy, though, is decided by the official JioHotstar app vote, with the winner announced at the grand finale on Sunday 6 December 2026 (8:00 PM IST)." },
+  { name: "Srijla Guha", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Srijla Guha is one of the six finalists of Bigg Boss Bangla 3, still standing as the season closes. Finale week leaves everything on the official JioHotstar app vote — the winner is announced at the grand finale on Sunday 6 December 2026 (8:00 PM IST)." },
+  { name: "Tanushree Roy Das", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", week: "In the winner's race — decided at the 6 December finale", journey: "Tanushree Roy Das completes the final six of Bigg Boss Bangla 3. With the grand finale on Sunday 6 December 2026 (8:00 PM IST), her place in the winner's race rests on the official JioHotstar app vote — and on the fan backing she can build here." },
 ];
 
 function renderBangla3Profiles(poll) {
@@ -5260,12 +5325,12 @@ function renderBangla3Profiles(poll) {
       </div>
       <p>${p.journey}</p>
       ${img ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
-      <p class="bb-nowline"><strong>The finale ahead:</strong> the winner of Bigg Boss Bangla 3 is decided at the grand finale on Sunday 6 December 2026. This page's Open Poll is fan sentiment only; the official vote that counts runs through the JioHotstar app.</p>
+      <p class="bb-nowline"><strong>The finale ahead:</strong> the winner of Bigg Boss Bangla 3 is decided at the grand finale on Sunday 6 December 2026 (8:00 PM IST). This page's Open Poll is fan sentiment only; the official vote that counts runs through the JioHotstar app.</p>
     </div>`;
   }).join("");
   return storySection(
     "The Finalists, Profiled",
-    "The seven finalists — finale week",
+    "The six finalists — finale week",
     blocks,
   );
 }
@@ -5273,32 +5338,40 @@ function renderBangla3Profiles(poll) {
 function renderBangla3Sections() {
   return (
     storySection(
+      "Finale-Week Update — 1 December 2026",
+      "Jeetu Kamal has left the house",
+      `${renderStoryPhoto("/assets/bb-bangla3/jeetu-kamal.webp", "Jeetu Kamal", "Jeetu Kamal — the Ticket to Finale holder, who left the house on Day 93.")}
+    <p><strong>The biggest twist of the season has landed five days before the finale: Jeetu Kamal is out of the Bigg Boss Bangla house.</strong> Jeetu Kamal left the Bigg Boss Bangla house on Day 93 after Bigg Boss warned him over reported remarks about host Sourav Ganguly and the show's makers; the channel has not issued an official statement. The exit is reported by Anandabazar Patrika, Asianet News Bangla, Aaj Tak and ETV Bharat; VisitBest does not publish the remarks themselves, which have not been broadcast or verified.</p>
+    <p>His exit was <strong>not a public-vote eviction</strong> — no viewer vote removed him, and he was not voted out by the audience. He had won the Ticket to Finale in Week 12, so his place in the grand finale had looked the safest of all; the ticket is now void. Host Sourav Ganguly had already announced that one more housemate would leave mid-week so that only six reached the finale stage — Jeetu's exit has filled that cut, and the remaining six finalists are confirmed, with no further mid-week eviction expected before Sunday.</p>
+    <p>Because he is no longer in the house, <strong>Jeetu has been removed from this page's Open Poll</strong>. The six finalists keep the exact fan-vote numbers they already had — nothing else about the poll has been changed.</p>`
+    ) +
+    storySection(
       "Quick Answer",
-      "Finale week — seven finalists, one winner to come",
-      `<p><strong>Bigg Boss Bangla 3 is in its finale week — Week 14 — and seven finalists remain.</strong> Jeetu Kamal, Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das are the last housemates standing, and the winner is decided at the grand finale on <strong>Sunday 6 December 2026</strong>.</p>
-    <p>One finalist is already safe: <strong>Jeetu Kamal holds the Ticket to Finale</strong>, so his place in the finale is confirmed. The most recent eviction — <strong>Niranjan Mondal, on Day 91 (29 November 2026)</strong> — settled the final seven. The Open Poll at the top of this page asks who should win; the official vote that counts runs only through the JioHotstar app.</p>
+      "Finale week — six finalists, one winner to come",
+      `<p><strong>Bigg Boss Bangla 3 is in its finale week — Week 14 — and six finalists remain.</strong> Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das are the last housemates standing, and the winner is decided at the grand finale on <strong>Sunday 6 December 2026 at 8:00 PM IST</strong>.</p>
+    <p>The most recent eviction — <strong>Niranjan Mondal, on Day 91 (29 November 2026)</strong> — took the house to seven, and Jeetu Kamal's Day 93 exit (above) settled the final six. The Open Poll at the top of this page asks who should win; the official vote that counts runs only through the JioHotstar app.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
           <tr><th>Finalist</th><th>Finale-week status</th></tr>
         </thead>
         <tbody>
-          <tr><td><strong>Jeetu Kamal</strong></td><td>Ticket to Finale — confirmed finalist</td></tr>
           <tr><td><strong>Rajveer Dey</strong></td><td>Finalist</td></tr>
           <tr><td><strong>Durnibar Saha</strong></td><td>Finalist</td></tr>
           <tr><td><strong>Monami Ghosh</strong></td><td>Finalist</td></tr>
           <tr><td><strong>Sourav Das</strong></td><td>Finalist</td></tr>
           <tr><td><strong>Srijla Guha</strong></td><td>Finalist</td></tr>
           <tr><td><strong>Tanushree Roy Das</strong></td><td>Finalist</td></tr>
+          <tr><td><strong>Jeetu Kamal</strong></td><td>Walked out — Day 93 (Ticket to Finale holder)</td></tr>
         </tbody>
       </table>
     </div>`
     ) +
     storySection(
       "Road to the Finale",
-      "How the final seven got here",
+      "How the final six got here",
       `<p>Bigg Boss Bangla returned this year after a <strong>gap of ten years</strong>: Season 3 premiered on <strong>30 August 2026</strong> on Star Jalsha, with <strong>Sourav Ganguly</strong> as host, and streams on JioHotstar.</p>
-    <p>Fourteen weeks on, the house is down to its last seven. The latest eviction, <strong>Niranjan Mondal on Day 91 (29 November 2026)</strong>, closed the door on the rest of the field, and <strong>Jeetu Kamal's Ticket to Finale</strong> has already carried him safely into the finale. The other six finalists join him in the winner's race, which ends at the grand finale on <strong>Sunday 6 December 2026</strong>.</p>`
+    <p>Fourteen weeks on, the house is down to its last six. The latest eviction, <strong>Niranjan Mondal on Day 91 (29 November 2026)</strong> at the final Dadar Darbar, closed the door on the rest of the field. The host had announced one further mid-week exit before the finale — and it came on <strong>Day 93</strong>, when <strong>Jeetu Kamal</strong>, the Ticket to Finale holder, left the house after a warning from Bigg Boss (see the update at the top of this page). The six who remain now contest the winner's race, which ends at the grand finale on <strong>Sunday 6 December 2026 (8:00 PM IST)</strong>.</p>`
     ) +
     storySection(
       "How Official Voting Works",
@@ -5307,12 +5380,15 @@ function renderBangla3Sections() {
     <ul>
       <li><strong>JioHotstar app:</strong> open the Bigg Boss Bangla 3 show page, tap Vote and pick the finalist you want to win.</li>
     </ul>
-    <p>No missed-call number for this season's vote has been reliably published, so VisitBest does not print one — be wary of unofficial lists circulating elsewhere. JioStar does not publish official vote counts; the winner is announced at the grand finale.</p>`
+    <p>The show's finale-week promo frames this as <strong>the last vote</strong> of the season — the vote that decides the winner. No missed-call number for this season's vote has been reliably published, so VisitBest does not print one — be wary of unofficial lists circulating elsewhere. JioStar does not publish official vote counts; the winner is announced at the grand finale.</p>`
     ) +
     storySection(
       "Keep Reading",
-      "More Bigg Boss pages",
+      "More Bigg Boss Bangla 3 pages",
       `<ul>
+      <li><a href="/bigg-boss-bangla-3-who-will-win/"><strong>Who will win Bigg Boss Bangla 3?</strong></a> — the winner prediction over the final six, with the reported trend and its own Open Poll.</li>
+      <li><a href="/bigg-boss-bangla-3-grand-finale/"><strong>Bigg Boss Bangla 3 grand finale</strong></a> — Sunday 6 December 2026, 8:00 PM IST: the finalists, the last vote, and the result, updated on the night.</li>
+      <li><a href="/bigg-boss-bangla-3-finalists/"><strong>Bigg Boss Bangla 3 finalists</strong></a> — the final six profiled: entry routes, journeys and the case for each.</li>
       <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
       <li><a href="/bigg-boss-telugu-10-voting-week-13/"><strong>Bigg Boss Telugu 10 voting (Week 13)</strong></a> — the Telugu edition is in its Ticket to Finale week, with nine housemates left.</li>
       <li><a href="/bigg-boss-malayalam-8-voting/"><strong>Bigg Boss Malayalam 8 voting (Week 13)</strong></a> — the Malayalam edition is in its Ticket to Finale week, with eight housemates left.</li>
@@ -5321,7 +5397,6 @@ function renderBangla3Sections() {
     )
   );
 }
-
 function renderBangla3Faq() {
   return `<section class="bb-faq-section">
     <div class="bb-section-head">
@@ -5333,31 +5408,31 @@ function renderBangla3Faq() {
       <details class="bb-faq-item" open>
         <summary>When is the Bigg Boss Bangla 3 Grand Finale?</summary>
         <div class="bb-faq-body">
-          <p>The grand finale is on Sunday 6 December 2026, when the winner of Bigg Boss Bangla 3 is announced.</p>
+          <p>The grand finale is on Sunday 6 December 2026 at 8:00 PM IST, on Star Jalsha and JioHotstar — an earlier start than the season's usual 9:30 PM slot. The winner of Bigg Boss Bangla 3 is announced live during the broadcast.</p>
         </div>
       </details>
       <details class="bb-faq-item">
         <summary>Who are the finalists of Bigg Boss Bangla 3?</summary>
         <div class="bb-faq-body">
-          <p>Seven finalists remain: Jeetu Kamal, Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das.</p>
+          <p>Six finalists remain: Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das.</p>
         </div>
       </details>
       <details class="bb-faq-item">
-        <summary>Who holds the Ticket to Finale in Bigg Boss Bangla 3?</summary>
+        <summary>What happened to Jeetu Kamal?</summary>
         <div class="bb-faq-body">
-          <p>Jeetu Kamal holds the Ticket to Finale, so his place in the grand finale is already confirmed — he is safe this week while the winner's race runs around him.</p>
+          <p>Jeetu Kamal left the Bigg Boss Bangla house on Day 93 after Bigg Boss warned him over reported remarks about host Sourav Ganguly and the show's makers; the channel has not issued an official statement. He had won the Ticket to Finale in Week 12, so his finale place had been confirmed — but his exit was not a public-vote eviction: no audience vote removed him.</p>
         </div>
       </details>
       <details class="bb-faq-item">
         <summary>Who was evicted most recently on Bigg Boss Bangla 3?</summary>
         <div class="bb-faq-body">
-          <p>Niranjan Mondal was the most recent eviction, leaving the house on Day 91 (29 November 2026). His exit settled the season's final seven.</p>
+          <p>Niranjan Mondal was the most recent eviction, leaving the house on Day 91 (29 November 2026). Jeetu Kamal's Day 93 departure was a walkout after a warning from Bigg Boss, not an eviction.</p>
         </div>
       </details>
       <details class="bb-faq-item">
         <summary>How do I vote officially for Bigg Boss Bangla 3?</summary>
         <div class="bb-faq-body">
-          <p>Official voting is through the JioHotstar app: open the Bigg Boss Bangla 3 show page, tap Vote and choose the finalist you want to win. No missed-call number for this season has been reliably published. The VisitBest Open Poll at the top of this page is fan sentiment only and does not count.</p>
+          <p>Official voting is through the JioHotstar app: open the Bigg Boss Bangla 3 show page, tap Vote and choose the finalist you want to win. The show's finale-week promo calls this the last vote of the season. No missed-call number for this season has been reliably published. The VisitBest Open Poll at the top of this page is fan sentiment only and does not count.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -5370,6 +5445,380 @@ function renderBangla3Faq() {
         <summary>Is the poll on this page the official vote?</summary>
         <div class="bb-faq-body">
           <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app, as described above.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+const BANGLA3_FINALISTS = [
+  { name: "Rajveer Dey", placing: "🏆 Reported frontrunner — finalist", status: "Finalist — finale week", route: "Entered on Day 7 — wild-card entry", journey: "Rajveer Dey came in a week into the season, on Day 7, as a wild-card entry — and goes into the finale as the name to beat. Voting-trend coverage by Zoom TV and Filmibeat both put him in front of the winner's race, and fan trackers agree with them; the trophy itself is settled only by the official JioHotstar app vote on finale night.", why: ["Voting-trend reports by Zoom TV and Filmibeat both place him first in the winner's race.", "A wild-card entry who has outlasted almost the entire original cast — he has been building support since Day 7.", "Fan trackers rank him number one as well, so his finale-week momentum is broad rather than borrowed."] },
+  { name: "Srijla Guha", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", route: "Day 1 original — hospital exit on Day 23, returned on Day 27", journey: "Srijla Guha is a Day 1 original who has already left this house once and come back: a hospital exit on Day 23, then a return on Day 27. Zoom TV and Filmibeat both describe her fan following as strong. ETV Bharat also reports online calls for her to be removed over the same late-night conversation that preceded Jeetu Kamal's exit — no action against her has been reported by any outlet, and she is a confirmed finalist.", why: ["Zoom TV and Filmibeat both describe her fan following as strong enough to keep her secure in the race.", "Her supporters have already been tested once — by her Day 23 hospital exit and Day 27 return — and stayed with her.", "She is one of only two finalists the trend reports name at the front of the race."] },
+  { name: "Monami Ghosh", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", route: "Day 1 original", journey: "Monami Ghosh has been in the house since Day 1 and starts the final days leading VisitBest's Bangla 3 voting Open Poll. Fan trackers credit her with one of the season's largest fan bases, while also calling her a divisive presence — the kind of finalist whose vote either lands in force or not at all. That is fan sentiment, not a result; the official count is never published.", why: ["She leads the finale-week voting Open Poll on this site — the clearest sign of organised fan backing.", "A Day 1 original: fourteen weeks of screen time is fourteen weeks of viewers getting to know her.", "Fan trackers credit her with one of the largest fan bases of the season."] },
+  { name: "Sourav Das", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", route: "Entered on Day 48 — wild-card entry", journey: "Sourav Das arrived as late as Day 48 — nearly halfway through the season — and still played his way into the final six. Fan trackers rate him a likely runner-up and a popular pick among reviewers; that is fan sentiment, not a result, but it marks him out as the finalist none of the others can afford to dismiss.", why: ["Fan trackers tip him as the likely runner-up — the reviewers' pick of the final six.", "He reached the final six despite entering on Day 48, the latest arrival still standing.", "A steady, low-conflict game can travel a long way in a single winner-takes-all vote."] },
+  { name: "Durnibar Saha", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", route: "Day 1 original", journey: "Durnibar Saha is a Day 1 original who has reached the final six without ever dominating the headlines. Fan trackers describe him as quietly strong — a finalist whose support may be broader than the noise around him suggests.", why: ["Fan trackers rate him quietly strong — support that does not always show in the daily noise.", "A Day 1 original who has never needed a twist, a ticket or a lifeline to survive.", "With the vote split six ways, a finalist few viewers actively oppose can draw support from every corner."] },
+  { name: "Tanushree Roy Das", placing: "🏁 Finalist — finale week", status: "Finalist — finale week", route: "Day 1 original", journey: "Tanushree Roy Das completes the final six — a Day 1 original who has survived the whole season, including the final nomination rounds that ended bigger names' runs, to stand one vote away from the trophy.", why: ["A Day 1 original who has come through every nomination round the season has thrown at her.", "She survived the final nomination rounds — the same rounds that closed the season for the rest of the field.", "Finale-week votes often reward the journey viewers have watched from the very first day."] },
+];
+
+function renderBangla3ContenderBlocks(poll, withWhy) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const imgByLabel = {};
+  for (const o of poll.textOptions || []) imgByLabel[o.label] = o.image;
+  const total = BANGLA3_FINALISTS.length;
+  const blocks = BANGLA3_FINALISTS.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...BANGLA3_FINALISTS].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Status", p.status],
+      ["Route to the finale", p.route],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${total}`]);
+    const img = imgByLabel[p.name];
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.placing}</p>
+      <div class="bb-profile-cols">
+        ${img ? renderStoryPhoto(img, p.name, `${p.name} — Bigg Boss Bangla 3 finalist`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.journey}</p>
+      ${withWhy ? `<p><strong>Why ${p.name.split(" ")[0]} can win:</strong></p>\n      <ul>${p.why.map((w) => `<li>${w}</li>`).join("")}</ul>` : ""}
+      <p class="bb-nowline"><strong>The finale ahead:</strong> the winner of Bigg Boss Bangla 3 is decided at the grand finale on Sunday 6 December 2026 (8:00 PM IST). This page's Open Poll is fan sentiment only; the official vote that counts runs through the JioHotstar app.</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderBangla3WhoWillWinProfiles(poll) {
+  return storySection(
+    "The Contenders, Profiled",
+    "The final six — and why each can win",
+    renderBangla3ContenderBlocks(poll, true),
+  );
+}
+
+function renderBangla3WhoWillWinSections() {
+  return (
+    storySection(
+      "The Race at a Glance",
+      "Six finalists, one trophy — the state of the race",
+      `<p><strong>The winner of Bigg Boss Bangla 3 is decided on Sunday 6 December 2026</strong>, at the grand finale (8:00 PM IST, Star Jalsha and JioHotstar), by the official JioHotstar app vote. Six finalists contest it: Rajveer Dey, Srijla Guha, Monami Ghosh, Sourav Das, Durnibar Saha and Tanushree Roy Das.</p>
+    <p><strong>The reported trend:</strong> voting-trend coverage by <strong>Zoom TV</strong> and <strong>Filmibeat</strong> puts <strong>Rajveer Dey</strong> in front, with <strong>Srijla Guha</strong> strongly placed on the strength of her fan following. Those are media trend reports, not results — JioStar never publishes official counts, and the only standings that exist before finale night are fan polls like the Open Poll at the top of this page.</p>
+    <p><strong>The twist that reshaped the race:</strong> the season's early favourite, Jeetu Kamal, is no longer in it. He left the house on Day 93 (see below), five days before the finale — which is why the man many expected to win does not appear in this poll.</p>`
+    ) +
+    storySection(
+      "How the Winner Is Decided",
+      "The last vote decides the trophy",
+      `<p>There is no jury and no housemate vote at the end: <strong>the winner is the finalist with the most official public votes</strong>, cast through the JioHotstar app. The show's finale-week promo has each finalist make a podium appeal to viewers and frames the week as <strong>the last vote</strong> — vote for who deserves to win.</p>
+    <ul>
+      <li><strong>Official vote:</strong> JioHotstar app — open the Bigg Boss Bangla 3 show page, tap Vote, pick your winner.</li>
+      <li><strong>No official counts are published</strong> before the announcement — any exact vote figure circulating this week is a fan estimate, not a result.</li>
+      <li><strong>The VisitBest Open Poll</strong> at the top of this page is audience sentiment only. It does not count, and VisitBest is not connected to the show.</li>
+    </ul>`
+    ) +
+    storySection(
+      "The Name Missing From This Poll",
+      "Why Jeetu Kamal is not in the race",
+      `<p>Until Day 93, Jeetu Kamal looked like the man to beat: the season's most talked-about housemate, a leading fan favourite, and the holder of the Ticket to Finale he had won in Week 12. Then, five days before the finale, he was gone.</p>
+    <p>Jeetu Kamal left the Bigg Boss Bangla house on Day 93 after Bigg Boss warned him over reported remarks about host Sourav Ganguly and the show's makers; the channel has not issued an official statement. His exit was not a public-vote eviction, and VisitBest does not publish the remarks themselves, which have not been broadcast or verified. The full account is on <a href="/bigg-boss-bangla-3-voting/"><strong>the Bangla 3 voting page</strong></a>.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss Bangla 3 pages",
+      `<ul>
+      <li><a href="/bigg-boss-bangla-3-grand-finale/"><strong>Bigg Boss Bangla 3 grand finale</strong></a> — Sunday 6 December 2026, 8:00 PM IST: the finalists, the last vote, and the result, updated on the night.</li>
+      <li><a href="/bigg-boss-bangla-3-voting/"><strong>Bigg Boss Bangla 3 voting (finale week)</strong></a> — the finale-week Open Poll over the final six, and the full Jeetu Kamal update.</li>
+      <li><a href="/bigg-boss-bangla-3-finalists/"><strong>Bigg Boss Bangla 3 finalists</strong></a> — the final six profiled: entry routes, journeys and the case for each.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBangla3WhoWillWinFaq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Who will win Bigg Boss Bangla 3 — FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>Who will win Bigg Boss Bangla 3?</summary>
+        <div class="bb-faq-body">
+          <p>Nobody knows until the announcement at the grand finale on Sunday 6 December 2026. Voting-trend coverage by Zoom TV and Filmibeat puts Rajveer Dey in front, with Srijla Guha strongly placed — but those are trend reports, not results. The winner is decided by the official JioHotstar app vote.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who are the finalists of Bigg Boss Bangla 3?</summary>
+        <div class="bb-faq-body">
+          <p>Six finalists remain: Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Why is Jeetu Kamal not among the finalists?</summary>
+        <div class="bb-faq-body">
+          <p>Jeetu Kamal left the Bigg Boss Bangla house on Day 93 after Bigg Boss warned him over reported remarks about host Sourav Ganguly and the show's makers; the channel has not issued an official statement. He had won the Ticket to Finale, but his exit — which was not a public-vote eviction — ended his season five days before the finale.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>How is the Bigg Boss Bangla 3 winner decided?</summary>
+        <div class="bb-faq-body">
+          <p>By the official public vote on the JioHotstar app — the show's finale-week promo calls it the last vote. The finalist with the most official votes is announced as the winner at the grand finale. No official vote counts are published in advance.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>When is the Bigg Boss Bangla 3 Grand Finale?</summary>
+        <div class="bb-faq-body">
+          <p>Sunday 6 December 2026 at 8:00 PM IST, on Star Jalsha and JioHotstar.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is the poll on this page the official vote?</summary>
+        <div class="bb-faq-body">
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards the result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
+function renderBangla3FinaleProfiles(poll) {
+  return storySection(
+    "The Finalists, Profiled",
+    "The six still standing on finale night",
+    renderBangla3ContenderBlocks(poll, false),
+  );
+}
+
+function renderBangla3FinaleSections() {
+  return (
+    storySection(
+      "Finale Night",
+      "When, where and how to watch",
+      `<p><strong>The Bigg Boss Bangla 3 grand finale airs on Sunday 6 December 2026 at 8:00 PM IST</strong> — a change from the season's usual 9:30 PM slot, which the finale-week episodes still keep. Watch it live on <strong>Star Jalsha</strong> (TV) or stream it on <strong>JioHotstar</strong>.</p>
+    <ul>
+      <li><strong>Date:</strong> Sunday 6 December 2026</li>
+      <li><strong>Time:</strong> 8:00 PM IST</li>
+      <li><strong>Channels:</strong> Star Jalsha · JioHotstar</li>
+      <li><strong>Host:</strong> Sourav Ganguly</li>
+      <li><strong>Decided by:</strong> the official JioHotstar app vote — the last vote of the season</li>
+    </ul>`
+    ) +
+    storySection(
+      "The Finalists",
+      "The six finalists — one of them lifts the trophy",
+      `<div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Finalist</th><th>Route to the finale</th><th>One-line journey</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><img src="/assets/bb-bangla3/rajveer-dey.webp" alt="Rajveer Dey" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Rajveer Dey</strong></td><td>Day 7 wild-card entry</td><td>The reported frontrunner — Zoom TV and Filmibeat trend reports put him first.</td></tr>
+          <tr><td><img src="/assets/bb-bangla3/srijla-guha.webp" alt="Srijla Guha" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Srijla Guha</strong></td><td>Day 1 original (hospital exit Day 23, back Day 27)</td><td>Strongly placed on a strong fan following, per the same trend reports.</td></tr>
+          <tr><td><img src="/assets/bb-bangla3/monami-ghosh.webp" alt="Monami Ghosh" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Monami Ghosh</strong></td><td>Day 1 original</td><td>Leads this site's finale-week voting Open Poll; one of the season's largest fan bases.</td></tr>
+          <tr><td><img src="/assets/bb-bangla3/sourav-das.webp" alt="Sourav Das" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Sourav Das</strong></td><td>Day 48 wild-card entry</td><td>The latest arrival still standing; fan trackers tip him as a likely runner-up.</td></tr>
+          <tr><td><img src="/assets/bb-bangla3/durnibar-saha.webp" alt="Durnibar Saha" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Durnibar Saha</strong></td><td>Day 1 original</td><td>Quietly strong all season — into the final six without a single lifeline.</td></tr>
+          <tr><td><img src="/assets/bb-bangla3/tanushree-roy-das.webp" alt="Tanushree Roy Das" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Tanushree Roy Das</strong></td><td>Day 1 original</td><td>Survived every nomination round of the season to reach finale night.</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "How the Last Vote Works",
+      "The official vote that decides the winner",
+      `<p>The winner is decided by the <strong>official JioHotstar app vote</strong> — the show's finale-week promo calls it <strong>the last vote</strong>, and each finalist makes a podium appeal to viewers during finale week.</p>
+    <ul>
+      <li><strong>JioHotstar app:</strong> open the Bigg Boss Bangla 3 show page, tap Vote and pick the finalist you want to win.</li>
+      <li><strong>No missed-call number</strong> for this season's vote has been reliably published, so VisitBest does not print one.</li>
+      <li><strong>No official counts are published</strong> before the announcement — the standings in the Open Poll at the top of this page are VisitBest fan sentiment only.</li>
+    </ul>`
+    ) +
+    storySection(
+      "The Road to the Finale",
+      "How the season reached its final six",
+      `${renderStoryPhoto("/assets/bb-bangla3/jeetu-kamal.webp", "Jeetu Kamal", "Jeetu Kamal — the Ticket to Finale holder, who left the house on Day 93 and does not contest the finale.")}
+    <p>Bigg Boss Bangla 3 — the franchise's return to Bengali television after ten years — premiered on 30 August 2026 with 20 housemates. The last public-vote eviction, <strong>Niranjan Mondal on Day 91 (29 November 2026)</strong>, took the house to seven, and host Sourav Ganguly had announced that one more would leave mid-week so six reached the finale stage.</p>
+    <p>That exit came on <strong>Day 93</strong>, and it was the season's biggest twist: <strong>Jeetu Kamal</strong> — the Week 12 Ticket to Finale winner, whose finale place was already confirmed — left the house after Bigg Boss warned him over reported remarks about host Sourav Ganguly and the show's makers; the channel has not issued an official statement. It was not a public-vote eviction. The six who remain are the confirmed finalists, and no further eviction is expected before the finale.</p>`
+    ) +
+    storySection(
+      "The Result",
+      "🏆 The result — updated here on finale night",
+      `<p><strong>The winner of Bigg Boss Bangla 3 has not been announced yet.</strong> The result is declared live at the grand finale on Sunday 6 December 2026, and the winner's name will be updated here on finale night, from the broadcast.</p>
+    <p>This page carries no result before it is announced on air — and a warning worth repeating: "winner" images already circulating on social media ahead of the finale are fabricated fan posts. There is no winner until Sunday night.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss Bangla 3 pages",
+      `<ul>
+      <li><a href="/bigg-boss-bangla-3-who-will-win/"><strong>Who will win Bigg Boss Bangla 3?</strong></a> — the winner prediction over the final six, with the reported trend and its own Open Poll.</li>
+      <li><a href="/bigg-boss-bangla-3-voting/"><strong>Bigg Boss Bangla 3 voting (finale week)</strong></a> — the finale-week Open Poll over the final six, and the full Jeetu Kamal update.</li>
+      <li><a href="/bigg-boss-bangla-3-finalists/"><strong>Bigg Boss Bangla 3 finalists</strong></a> — the final six profiled: entry routes, journeys and the case for each.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBangla3FinaleFaq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Bigg Boss Bangla 3 grand finale FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>When is the Bigg Boss Bangla 3 Grand Finale?</summary>
+        <div class="bb-faq-body">
+          <p>Sunday 6 December 2026 at 8:00 PM IST — an earlier start than the season's usual 9:30 PM slot. Watch on Star Jalsha or stream on JioHotstar.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who won Bigg Boss Bangla 3?</summary>
+        <div class="bb-faq-body">
+          <p>The winner is announced live at the grand finale on Sunday 6 December 2026 and will be updated on this page on the night, from the broadcast. There is no winner before then — "winner" images circulating on social media ahead of the finale are fabricated.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who are the finalists on finale night?</summary>
+        <div class="bb-faq-body">
+          <p>Six finalists: Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>How do I cast the last vote?</summary>
+        <div class="bb-faq-body">
+          <p>Through the JioHotstar app: open the Bigg Boss Bangla 3 show page, tap Vote and choose the finalist you want to win. The show's finale-week promo calls this the last vote of the season. No missed-call number has been reliably published.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Why is Jeetu Kamal not in the finale?</summary>
+        <div class="bb-faq-body">
+          <p>Jeetu Kamal left the Bigg Boss Bangla house on Day 93 after Bigg Boss warned him over reported remarks about host Sourav Ganguly and the show's makers; the channel has not issued an official statement. He had won the Ticket to Finale, but his exit — not a public-vote eviction — ended his season before the finale.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is the poll on this page the official vote?</summary>
+        <div class="bb-faq-body">
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards the result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
+function renderBangla3FinalistsProfiles(poll) {
+  return storySection(
+    "The Finalists, Profiled",
+    "The final six — routes, journeys and form",
+    renderBangla3ContenderBlocks(poll, false),
+  );
+}
+
+function renderBangla3FinalistsSections() {
+  return (
+    storySection(
+      "Quick Answer",
+      "The final six — four originals, two wild cards",
+      `<p><strong>Six housemates contest the Bigg Boss Bangla 3 finale:</strong> Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das. Four of them — Monami, Durnibar, Srijla and Tanushree — entered on Day 1; Rajveer arrived as a wild card on Day 7 and Sourav as late as Day 48.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Finalist</th><th>Entered</th><th>Route</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Rajveer Dey</strong></td><td>Day 7</td><td>Wild-card entry</td></tr>
+          <tr><td><strong>Durnibar Saha</strong></td><td>Day 1</td><td>Original housemate</td></tr>
+          <tr><td><strong>Monami Ghosh</strong></td><td>Day 1</td><td>Original housemate</td></tr>
+          <tr><td><strong>Sourav Das</strong></td><td>Day 48</td><td>Wild-card entry</td></tr>
+          <tr><td><strong>Srijla Guha</strong></td><td>Day 1</td><td>Original — hospital exit Day 23, returned Day 27</td></tr>
+          <tr><td><strong>Tanushree Roy Das</strong></td><td>Day 1</td><td>Original housemate</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "The One Who Left",
+      "Jeetu Kamal — the finalist who will not be there",
+      `${renderStoryPhoto("/assets/bb-bangla3/jeetu-kamal.webp", "Jeetu Kamal", "Jeetu Kamal — Ticket to Finale holder, out of the house since Day 93.")}
+    <p>There should have been seven names on this page. <strong>Jeetu Kamal</strong> won the Ticket to Finale in Week 12 and was the first confirmed finalist of the season — and then, on <strong>Day 93</strong>, five days before the finale, he left the house.</p>
+    <p>Jeetu Kamal left the Bigg Boss Bangla house on Day 93 after Bigg Boss warned him over reported remarks about host Sourav Ganguly and the show's makers; the channel has not issued an official statement. His exit was not a public-vote eviction. He is profiled here because no account of this final is honest without him — but he does not appear in this page's poll, and he will not contest Sunday's finale.</p>`
+    ) +
+    storySection(
+      "Finale Details",
+      "Where the final six are decided",
+      `<ul>
+      <li><strong>Grand finale:</strong> Sunday 6 December 2026, 8:00 PM IST — earlier than the season's usual 9:30 PM slot.</li>
+      <li><strong>Watch on:</strong> Star Jalsha (TV) and JioHotstar (streaming).</li>
+      <li><strong>Winner decided by:</strong> the official JioHotstar app vote — the last vote of the season.</li>
+      <li><strong>No further eviction</strong> is expected before the finale: the six on this page are the confirmed finalists.</li>
+    </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss Bangla 3 pages",
+      `<ul>
+      <li><a href="/bigg-boss-bangla-3-who-will-win/"><strong>Who will win Bigg Boss Bangla 3?</strong></a> — the winner prediction over the final six, with the reported trend and its own Open Poll.</li>
+      <li><a href="/bigg-boss-bangla-3-grand-finale/"><strong>Bigg Boss Bangla 3 grand finale</strong></a> — Sunday 6 December 2026, 8:00 PM IST: the finalists, the last vote, and the result, updated on the night.</li>
+      <li><a href="/bigg-boss-bangla-3-voting/"><strong>Bigg Boss Bangla 3 voting (finale week)</strong></a> — the finale-week Open Poll over the final six, and the full Jeetu Kamal update.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBangla3FinalistsFaq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Bigg Boss Bangla 3 finalists FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>Who are the finalists of Bigg Boss Bangla 3?</summary>
+        <div class="bb-faq-body">
+          <p>Six finalists remain: Rajveer Dey, Durnibar Saha, Monami Ghosh, Sourav Das, Srijla Guha and Tanushree Roy Das.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Which finalists entered as wild cards?</summary>
+        <div class="bb-faq-body">
+          <p>Two: Rajveer Dey, who entered on Day 7, and Sourav Das, who entered on Day 48. The other four finalists — Monami Ghosh, Durnibar Saha, Srijla Guha and Tanushree Roy Das — are Day 1 originals. Srijla also left the house briefly for hospital care on Day 23 and returned on Day 27.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>What happened to Jeetu Kamal?</summary>
+        <div class="bb-faq-body">
+          <p>Jeetu Kamal left the Bigg Boss Bangla house on Day 93 after Bigg Boss warned him over reported remarks about host Sourav Ganguly and the show's makers; the channel has not issued an official statement. He had won the Ticket to Finale in Week 12, but his exit — not a public-vote eviction — means he does not contest the finale.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is favourite to win Bigg Boss Bangla 3?</summary>
+        <div class="bb-faq-body">
+          <p>Voting-trend coverage by Zoom TV and Filmibeat puts Rajveer Dey in front, with Srijla Guha strongly placed. Those are media trend reports, not results — the winner is decided by the official JioHotstar app vote and announced at the grand finale on Sunday 6 December 2026.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>When is the Bigg Boss Bangla 3 Grand Finale?</summary>
+        <div class="bb-faq-body">
+          <p>Sunday 6 December 2026 at 8:00 PM IST, on Star Jalsha and JioHotstar.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is the poll on this page the official vote?</summary>
+        <div class="bb-faq-body">
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards the result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app.</p>
         </div>
       </details>
     </div>
@@ -6588,10 +7037,11 @@ function renderVotingHubSections() {
         <a class="bb-step-card" href="/bigg-boss-bangla-3-voting/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">BAN</div>
           <h3>Bigg Boss Bangla 3 · Finale Week</h3>
-          <p>Bangla 3 is in its finale week: seven finalists, Jeetu Kamal already a confirmed finalist through the Ticket to Finale, and the grand finale on Sunday 6 December 2026.</p>
+          <p>Bangla 3 is in its finale week: six finalists remain after Jeetu Kamal left the house on Day 93, and the grand finale is on Sunday 6 December 2026 at 8:00 PM IST.</p>
           <p style="margin-top:0.5rem;"><strong>Open the Bangla 3 page →</strong></p>
         </a>
       </div>
+      <p style="margin-top:1rem;">Bangla 3's winner is decided on finale night — see the <a href="/bigg-boss-bangla-3-grand-finale/"><strong>Bigg Boss Bangla 3 grand finale page</strong></a> for the finalists, the last vote and the result, updated on the night.</p>
       ${HUB_DISCLAIMER_BOX}`,
     ) +
     storySection(
@@ -13822,7 +14272,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-malayalam-8-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-tamil-10-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-bangla-3-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-malayalam-8-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-tamil-10-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -13884,7 +14334,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -13912,7 +14362,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : renderFaqSection(poll)}
   </div>
   `;
 }
