@@ -25,6 +25,15 @@ import {
   css as listPollCss,
   clientScript as listPollClient,
 } from "./list-polls.mjs";
+import {
+  busRoutes,
+  busHub,
+  renderBusTimetablePage,
+  renderBusHubPage,
+  busSchema,
+  css as busCss,
+  clientScript as busClient,
+} from "./bus-timetables.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const sourceDir = path.join(root, "content", "source");
@@ -238,6 +247,8 @@ for (const item of businessLocations) addRoute(urlFor(item.slug, "/business-loca
 for (const item of calculatorPages) addRoute(urlFor(item.slug), { title: item.title, type: "calculator" });
 for (const item of bbPolls) addRoute(urlFor(item.slug), { title: item.title, type: "poll" });
 for (const item of listPolls) addRoute(urlFor(item.slug), { title: item.title, type: "article" });
+for (const item of busRoutes) addRoute(urlFor(item.slug), { title: item.title, type: "page" });
+addRoute(urlFor(busHub.slug), { title: busHub.title, type: "page" });
 addRoute(urlFor("bigg-boss-20-contestants"), { title: "Bigg Boss 20 Contestants List with Photos, Age, Bio & Journey So Far", type: "page" });
 addRoute(urlFor("bigg-boss-20-voting-rules"), { title: "Bigg Boss 20 Voting Rules & Timings — How Official Voting Works", type: "page" });
 addRoute(urlFor("hottest-chinese-actors"), { title: "Hottest Chinese Actors in 2026: Top 25 Most Attractive & Popular C-Drama Stars", type: "article", dateModified: "2026-10-06" });
@@ -1217,6 +1228,31 @@ for (const poll of listPolls) {
   });
   await writeRoute(urlFor(poll.slug), html);
 }
+
+for (const route of busRoutes) {
+  const body = `${renderBusTimetablePage(route)}<style>${busCss}</style><script>${busClient}</script>`;
+  const html = renderPage({
+    title: `${route.title} - VisitBest`,
+    description: route.metaDesc,
+    canonical: urlFor(route.slug),
+    currentPath: urlFor(route.slug),
+    body,
+    schema: busSchema(route),
+    image: route.image || null,
+  });
+  await writeRoute(urlFor(route.slug), html);
+}
+
+const busHubBody = `${renderBusHubPage()}<style>${busCss}</style><script>${busClient}</script>`;
+await writeRoute(urlFor(busHub.slug), renderPage({
+  title: `${busHub.title} - VisitBest`,
+  description: busHub.metaDesc,
+  canonical: urlFor(busHub.slug),
+  currentPath: urlFor(busHub.slug),
+  body: busHubBody,
+  schema: busSchema(null),
+  image: busHub.image || null,
+}));
 
 const bbContestantsBody = `${renderBiggBossContestantsPage()}<style>${bbCss}</style><script>${bbClient}</script>`;
 await writeRoute(urlFor("bigg-boss-20-contestants"), renderPage({
