@@ -26,7 +26,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Manali bus time table: 14 departures, first bus 06.40 hrs, last bus 22.45 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 40500,
-    "sourceUrl": "https://www.roadwaysbustime.com/2020/10/delhi-border-to-manali-bus-time-table.html",
     "operators": [
       "Haryana Roadways",
       "HRTC"
@@ -128,7 +127,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Dehradun bus time table: 45 departures, first bus 00.30 hrs, last bus 23.59 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 22200,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/02/delhi-to-dehradun-bus-time-table.html",
     "operators": [
       "UTC",
       "Haryana Roadways",
@@ -417,7 +415,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Jaipur bus time table: 40 departures, first bus 02.15 hrs, last bus 23.40 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 14800,
-    "sourceUrl": "https://www.roadwaysbustime.com/2023/09/delhi-to-jaipur-bus-time-table.html",
     "operators": [
       "Haryana Roadways",
       "Rajasthan Roadways (RSRTC)"
@@ -681,7 +678,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Lucknow bus time table: 4 departures, first bus 06.00 hrs, last bus 08.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 14800,
-    "sourceUrl": "https://www.roadwaysbustime.com/2020/11/delhi-to-lucknow-bus-time-table.html",
     "operators": [
       "Haryana Roadways"
     ],
@@ -722,7 +718,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Chandigarh bus time table: 102 departures, first bus 00.15 hrs, last bus 23.55 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 12100,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/05/delhi-to-chandigarh-bus-timetable.html",
     "operators": [
       "Haryana Roadways",
       "HRTC",
@@ -1358,7 +1353,6 @@ export const busRoutes = [
     "metaDesc": "Dehradun to Delhi bus time table: 35 departures, first bus 05.00 hrs, last bus 23.59 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 12100,
-    "sourceUrl": "https://www.roadwaysbustime.com/2020/11/dehradun-isbt-to-delhi-kashmerigate-bus.html",
     "operators": [
       "UTC (Uttrakhand Roadways)",
       "Haryana Roadways"
@@ -1589,7 +1583,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Shimla bus time table: 30 departures, first bus 00.40 hrs, last bus 23.40 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 12100,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/04/delhi-to-shimla-bus-time.html",
     "operators": [
       "Haryana Roadways",
       "Rajasthan Roadways (RSRTC)",
@@ -1791,7 +1784,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Nainital bus time table: 3 departures, first bus 07.00 hrs, last bus 21.30 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 12100,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/02/delhi-to-nainital-bus-time-table.html",
     "operators": [
       "UTC (Uttrakhand Roadways)"
     ],
@@ -1826,7 +1818,6 @@ export const busRoutes = [
     "metaDesc": "Chandigarh to Manali bus time table: 22 departures, first bus 01.15 hrs, last bus 22.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 9900,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/05/chandigarh-to-manali-bus-service.html",
     "operators": [
       "Haryana Roadways",
       "CTU",
@@ -1979,7 +1970,6 @@ export const busRoutes = [
     "metaDesc": "Manali to Delhi bus time table: 3 departures, first bus 18.00 hrs, last bus 20.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 9900,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/06/manali-to-delhi-bus-service.html",
     "operators": [
       "Haryana Roadways"
     ],
@@ -2014,7 +2004,6 @@ export const busRoutes = [
     "metaDesc": "Chandigarh to Delhi bus time table: 97 departures, first bus 00.01 hrs, last bus 23.30 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 8100,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/03/chandigarh-to-delhi-bus-time-table.html",
     "operators": [
       "Haryana Roadways"
     ],
@@ -2613,7 +2602,6 @@ export const busRoutes = [
     "metaDesc": "Chandigarh to Shimla bus time table: 42 departures, first bus 01.00 hrs, last bus 23.12 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 8100,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/05/chandigarh-to-shimla-bus-service.html",
     "operators": [
       "Haryana Roadways",
       "CTU"
@@ -2883,7 +2871,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Agra bus time table: 12 departures, first bus 05.58 hrs, last bus 17.20 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 8100,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/03/delhi-to-agra-bus-timetable.html",
     "operators": [
       "Haryana Roadways",
       "Rajasthan Roadways"
@@ -2973,7 +2960,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Amritsar bus time table: 9 departures, first bus 05.10 hrs, last bus 23.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 8100,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/04/delhi-to-amritsar-bus-time.html",
     "operators": [
       "Haryana Roadways"
     ],
@@ -3044,7 +3030,6 @@ export const busRoutes = [
     "metaDesc": "Jaipur to Bikaner bus time table: 14 departures, first bus 05.00 hrs, last bus 22.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 6600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2020/12/jaipur-to-bikaner-bus-time-table.html",
     "operators": [
       "Rajasthan Roadways (RSRTC)"
     ],
@@ -3145,7 +3130,6 @@ export const busRoutes = [
     "metaDesc": "Jammu to Delhi bus time table: 12 departures, first bus 03.30 hrs, last bus 19.30 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 6600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/06/jammu-to-delhi-bus-service.html",
     "operators": [
       "Haryana Roadways",
       "JKRTC"
@@ -3235,7 +3219,6 @@ export const busRoutes = [
     "metaDesc": "Haridwar to Delhi bus time table: 12 departures, first bus 04.00 hrs, last bus 23.45 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 6600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/06/haridwar-to-delhi-bus-service.html",
     "operators": [
       "Haryana Roadways",
       "Uttrakhand Roadways (UTC)",
@@ -3329,7 +3312,6 @@ export const busRoutes = [
     "metaDesc": "Rishikesh to Delhi bus time table: 10 departures, first bus 05.00 hrs, last bus 23.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 6600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2020/11/rishikesh-to-delhi-bus-time-table.html",
     "operators": [
       "UTC (Uttrakhand Roadways)"
     ],
@@ -3410,7 +3392,6 @@ export const busRoutes = [
     "metaDesc": "Bikaner to Jaipur bus time table: 15 departures, first bus 04.45 hrs, last bus 21.55 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 6600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2020/12/bikaner-to-jaipur-bus-time-table.html",
     "operators": [
       "Rajasthan Roadways (RSRTC)"
     ],
@@ -3520,7 +3501,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Jammu bus time table: 17 departures, first bus 00.30 hrs, last bus 20.30 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 6600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/12/delhi-to-jammu-bus-time-table.html",
     "operators": [
       "JKRTC",
       "Haryana Roadways"
@@ -3640,7 +3620,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Katra bus time table: 15 departures, first bus 00.40 hrs, last bus 21.50 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 6600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/04/delhi-to-katra-bus-time.html",
     "operators": [
       "Haryana Roadways"
     ],
@@ -3747,7 +3726,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Udaipur bus time table: 2 departures, first bus 11.20 hrs, last bus 13.50 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 6600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/04/delhi-to-udaipur-bus-time-table.html",
     "operators": [
       "Haryana Roadways",
       "RSRTC"
@@ -3777,7 +3755,6 @@ export const busRoutes = [
     "metaDesc": "Haldwani to Delhi bus time table: 15 departures, first bus 05.00 hrs, last bus 23.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 5400,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/02/haldwani-to-delhi-bus-time-table.html",
     "operators": [
       "UTC (Uttrakhand Roadways)",
       "Haryana Roadways"
@@ -3890,7 +3867,6 @@ export const busRoutes = [
     "metaDesc": "Bhopal to Ujjain bus time table: 8 departures, first bus 06.30 hrs, last bus 16.30 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 5400,
-    "sourceUrl": "https://www.roadwaysbustime.com/2023/04/bhopal-to-ujjain-bus-time-table.html",
     "operators": [
       "MP Roadways (Madhya Pradesh Roadways)"
     ],
@@ -3955,7 +3931,6 @@ export const busRoutes = [
     "metaDesc": "Jodhpur to Udaipur bus time table: 20 departures, first bus 05.00 hrs, last bus 20.30 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 5400,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/11/jodhpur-to-udaipur-bus-time-table.html",
     "operators": [
       "RSRTC (Rajasthan Roadways)"
     ],
@@ -4092,7 +4067,6 @@ export const busRoutes = [
     "metaDesc": "Shimla to Delhi bus time table: 30 departures, first bus 00.45 hrs, last bus 22.30 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 5400,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/05/shimla-to-delhi-bus-service.html",
     "operators": [
       "Haryana Roadways",
       "HRTC"
@@ -4290,7 +4264,6 @@ export const busRoutes = [
     "metaDesc": "Chandigarh to Amritsar bus time table: 10 departures, first bus 05.21 hrs, last bus 16.05 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 4400,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/02/chandigarh-isbt-43-to-amritsar-bus-time.html",
     "operators": [
       "Haryana Roadways",
       "CTU"
@@ -4370,7 +4343,6 @@ export const busRoutes = [
     "metaDesc": "Chandigarh to Dehradun bus time table: 19 departures, first bus 05.30 hrs, last bus 23.40 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 4400,
-    "sourceUrl": "https://www.roadwaysbustime.com/2020/10/chandigarh-to-dehradun-bus-time-table.html",
     "operators": [
       "Haryana Roadways",
       "CTU",
@@ -4507,7 +4479,6 @@ export const busRoutes = [
     "metaDesc": "Chandigarh to Jammu bus time table: 8 departures, first bus 07.20 hrs, last bus 22.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 4400,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/09/bus-time-table-chandigarh-to-jammu.html",
     "operators": [
       "CTU",
       "JKSRTC",
@@ -4577,7 +4548,6 @@ export const busRoutes = [
     "metaDesc": "Agra to Delhi bus time table: 6 departures, first bus 05.30 hrs, last bus 20.30 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 4400,
-    "sourceUrl": "https://www.roadwaysbustime.com/2020/11/agra-to-delhi-bus-time-table.html",
     "operators": [
       "Haryana Roadways"
     ],
@@ -4630,7 +4600,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Ludhiana bus time table: 69 departures, first bus 00.30 hrs, last bus 23.15 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 4400,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/04/delhi-to-ludhiana-bus-time.html",
     "operators": [
       "Haryana Roadways",
       "PRTC",
@@ -5063,7 +5032,6 @@ export const busRoutes = [
     "metaDesc": "Dharamshala to Delhi bus time table: 2 departures, first bus 13.45 hrs, last bus 18.10 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 4400,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/06/dharamshala-to-delhi-bus-service.html",
     "operators": [
       "Haryana Roadways"
     ],
@@ -5092,7 +5060,6 @@ export const busRoutes = [
     "metaDesc": "Delhi to Ayodhya bus time table: 4 departures, first bus 11.30 hrs, last bus 20.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 4400,
-    "sourceUrl": "https://www.roadwaysbustime.com/2023/11/delhi-to-ayodhya-bus-time-table.html",
     "operators": [
       "UPSRTC (Uttar Pradesh Roadways)"
     ],
@@ -5133,7 +5100,6 @@ export const busRoutes = [
     "metaDesc": "Jaipur to Ahmedabad bus time table: 5 departures, first bus 03.30 hrs, last bus 21.31 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 4400,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/11/jaipur-to-ahmedabad-bus-time-table.html",
     "operators": [
       "RSRTC (Rajasthan Roadways)"
     ],
@@ -5183,7 +5149,6 @@ export const busRoutes = [
     "metaDesc": "Ludhiana to Delhi bus time table: 17 departures, first bus 00.01 hrs, last bus 19.30 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 3600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/06/ludhiana-to-delhi-bus-service.html",
     "operators": [
       "Haryana Roadways"
     ],
@@ -5302,7 +5267,6 @@ export const busRoutes = [
     "metaDesc": "Jaipur to Chandigarh bus time table: 10 departures, first bus 04.40 hrs, last bus 22.45 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 3600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/03/jaipur-to-chandigarh-bus-time.html",
     "operators": [
       "Haryana Roadways",
       "CTU",
@@ -5381,7 +5345,6 @@ export const busRoutes = [
     "metaDesc": "Dehradun to Chandigarh bus time table: 24 departures, first bus 05.00 hrs, last bus 23.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 3600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2020/11/dehradun-to-chandigarh-bus-time-table.html",
     "operators": [
       "Haryana Roadways",
       "HRTC",
@@ -5548,7 +5511,6 @@ export const busRoutes = [
     "metaDesc": "Chandigarh to Jaipur bus time table: 10 departures, first bus 04.25 hrs, last bus 21.15 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 3600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/05/chandigarh-to-jaipur-bus-service.html",
     "operators": [
       "Haryana Roadways",
       "RSRTC (Rajasthan Roadways)",
@@ -5630,7 +5592,6 @@ export const busRoutes = [
     "metaDesc": "Jammu to Chandigarh bus time table: 7 departures, first bus 04.51 hrs, last bus 12.15 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 3600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2022/12/jammu-to-chandigarh-bus-timetable.html",
     "operators": [
       "JKRTC (Jammu-Kashmir Roadways)",
       "CTU",
@@ -5694,7 +5655,6 @@ export const busRoutes = [
     "metaDesc": "Shimla to Chandigarh bus time table: 27 departures, first bus 06.12 hrs, last bus 23.30 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 3600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/04/shimla-tutikandi-to-chandigarh-bus.html",
     "operators": [
       "HRTC (Himachal Roadways)"
     ],
@@ -5876,7 +5836,6 @@ export const busRoutes = [
     "metaDesc": "Manali to Chandigarh bus time table: 31 departures, first bus 04.30 hrs, last bus 21.30 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 3600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/06/manali-to-chandigarh-bus-service.html",
     "operators": [
       "Haryana Roadways",
       "CTU",
@@ -6083,7 +6042,6 @@ export const busRoutes = [
     "metaDesc": "Jaipur to Kota bus time table: 29 departures, first bus 07.00 hrs, last bus 21.50 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 3600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/04/jaipur-to-kota-bus-time.html",
     "operators": [
       "RSRTC (Rajasthan Roadways)",
       "Haryana Roadways"
@@ -6279,7 +6237,6 @@ export const busRoutes = [
     "metaDesc": "Jaipur to Indore bus time table: 2 departures, first bus 10.30 hrs, last bus 16.40 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 3600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2020/11/jaipur-to-indore-bus-time-table.html",
     "operators": [
       "RSRTC (Rajasthan Roadways)"
     ],
@@ -6308,7 +6265,6 @@ export const busRoutes = [
     "metaDesc": "Agra to Jaipur bus time table: 7 departures, first bus 02.30 hrs, last bus 23.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 3600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/03/agra-to-jaipur-bus-time-table.html",
     "operators": [
       "RSRTC (Rajasthan Roadways)"
     ],
@@ -6367,7 +6323,6 @@ export const busRoutes = [
     "metaDesc": "Udaipur to Delhi bus time table: 2 departures, first bus 16.30 hrs, last bus 17.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 3600,
-    "sourceUrl": "https://www.roadwaysbustime.com/2021/03/udaipur-to-delhi-bus-time-table.html",
     "operators": [
       "RSRTC (Rajasthan Roadways)",
       "Haryana Roadways"
@@ -6397,7 +6352,6 @@ export const busRoutes = [
     "metaDesc": "Chandigarh to Hisar bus time table: 38 departures, first bus 03.50 hrs, last bus 22.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 2900,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/03/chandigarh-to-hisar-bus-time-table.html",
     "operators": [
       "Haryana Roadways",
       "RSRTC",
@@ -6649,7 +6603,6 @@ export const busRoutes = [
     "metaDesc": "Narnaul to Chandigarh bus time table: 12 departures, first bus 04:00 hrs, last bus 17:00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 2900,
-    "sourceUrl": "https://www.roadwaysbustime.com/2022/09/narnaul-to-chandigarh-via-152-d-bus.html",
     "operators": [
       "Haryana Roadways",
       "CTU"
@@ -6743,7 +6696,6 @@ export const busRoutes = [
     "metaDesc": "Hisar to Chandigarh bus time table: 38 departures, first bus 03.15 hrs, last bus 23.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 2900,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/03/hisar-to-chandigarh-bus-time.html",
     "operators": [
       "Haryana Roadways",
       "RSRTC",
@@ -6994,7 +6946,6 @@ export const busRoutes = [
     "metaDesc": "Gurgaon to Chandigarh bus time table: 29 departures, first bus 03.30 hrs, last bus 22.30 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 2900,
-    "sourceUrl": "https://www.roadwaysbustime.com/2019/03/gurgaon-gurugram-to-chandigarh-bus-time.html",
     "operators": [
       "Haryana Roadways"
     ],
@@ -7187,7 +7138,6 @@ export const busRoutes = [
     "metaDesc": "Gurgaon to Jaipur bus time table: 40 departures, first bus 05.00 hrs, last bus 19.00 hrs. Timings, published fares and a reader vote on every timing.",
     "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
     "volume": 2900,
-    "sourceUrl": "https://www.roadwaysbustime.com/2020/06/bus-time-table-from-gurgaon-to-jaipur.html",
     "operators": [
       "Haryana Roadways"
     ],
