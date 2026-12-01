@@ -7477,6 +7477,46 @@ export function busFirstLast(route) {
   };
 }
 
+// Departures in time order for display: parseable times ascending, and
+// rows whose printed time cannot be parsed keep their relative order
+// after them. Only the order changes — row text is never altered.
+function sortedRows(route) {
+  return route.rows
+    .map((row, index) => ({ row, index, mins: timeToMinutes(row.time) }))
+    .sort((a, b) => {
+      if (a.mins === null && b.mins === null) return a.index - b.index;
+      if (a.mins === null) return 1;
+      if (b.mins === null) return -1;
+      return a.mins - b.mins || a.index - b.index;
+    })
+    .map((entry) => entry.row);
+}
+
+function busTypeCounts(route) {
+  const counts = new Map();
+  for (const row of route.rows) counts.set(row.type, (counts.get(row.type) || 0) + 1);
+  return [...counts.entries()]
+    .map(([type, count]) => ({ type, count }))
+    .sort((a, b) => b.count - a.count || a.type.localeCompare(b.type));
+}
+
+// The fullest via list printed for the route, de-duplicated, in order.
+function mainStops(route) {
+  let best = [];
+  for (const row of route.rows) {
+    if (!row.via) continue;
+    const stops = row.via.split(",").map((stop) => stop.trim()).filter(Boolean);
+    if (stops.length > best.length) best = stops;
+  }
+  const seen = new Set();
+  return best.filter((stop) => {
+    const key = stop.toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
 const FARE_ACRONYMS = new Set(["ac", "hr", "ctu", "gst", "hvac", "utc", "rsrtc", "hrtc"]);
 
 function fareLabel(key) {
@@ -7497,6 +7537,23 @@ export function busFareLines(route) {
   if (!route.fares) return [];
   if (typeof route.fares === "string") return [route.fares];
   return Object.entries(route.fares).map(([key, value]) => `${fareLabel(key)}: ${value}`);
+}
+
+// A published fare is attached to a bus type only when every word of the
+// fare label appears as a word in the bus type name — no guessing, so a
+// type card shows a fare only where the source prints a matching one.
+function fareForType(route, type) {
+  if (!route.fares || typeof route.fares !== "object") return null;
+  const typeTokens = new Set(String(type).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean));
+  let best = null;
+  for (const [key, value] of Object.entries(route.fares)) {
+    const label = fareLabel(key);
+    const tokens = label.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+    if (!tokens.length) continue;
+    if (!tokens.every((token) => typeTokens.has(token))) continue;
+    if (!best || tokens.length > best.tokenCount) best = { label, value, tokenCount: tokens.length };
+  }
+  return best;
 }
 
 export function busFaqs(route) {
@@ -7535,8 +7592,24 @@ export function busFaqs(route) {
   return faqs;
 }
 
-function busHero(route) {
-  return `<figure class="bus-hero"><img src="${esc(route.image || busHub.image)}" alt="Haryana Roadways bus at a bus stand" loading="lazy" decoding="async"><figcaption>A Haryana Roadways bus. Photo: Sahilister, via Wikimedia Commons, CC BY-SA 4.0.</figcaption></figure>`;
+// Two real roadways bus photos, shown side by side in a height-capped
+// row so they illustrate the page without dominating it. No text is
+// placed over either photo; credits sit in the captions below.
+const BUS_PHOTOS = [
+  {
+    src: "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    alt: "Haryana Roadways Volvo bus at a bus stand",
+    caption: "A Haryana Roadways Volvo bus. Photo: Sahilister, via Wikimedia Commons, CC BY-SA 4.0.",
+  },
+  {
+    src: "/assets/bus-time-table/roadways-bus-2.jpg",
+    alt: "Ordinary state roadways bus on the road in Bareilly",
+    caption: "An ordinary UPSRTC roadways bus on the road in Bareilly. Photo: ArmouredCyborg, via Wikimedia Commons, CC BY-SA 4.0.",
+  },
+];
+
+function busHeroRow() {
+  return `<div class="bus-hero-row">${BUS_PHOTOS.map((photo) => `<figure class="bus-hero"><img src="${photo.src}" alt="${esc(photo.alt)}" loading="lazy" decoding="async"><figcaption>${esc(photo.caption)}</figcaption></figure>`).join("")}</div>`;
 }
 
 function routeLead(route) {
@@ -7564,12 +7637,50 @@ function renderQuickFacts(route) {
   facts.push(["Last bus", esc(last.time)]);
   facts.push(["Departures listed", String(route.rows.length)]);
   facts.push(["Operators", esc(joinList(route.operators))]);
-  return `<section class="bus-facts"><h2>${esc(route.from)} to ${esc(route.to)} — quick facts</h2><dl>${facts.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${value}</dd></div>`).join("")}</dl></section>`;
+  return `<section class="bus-card bus-facts"><h2>${esc(route.from)} to ${esc(route.to)} — quick facts</h2><dl>${facts.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${value}</dd></div>`).join("")}</dl></section>`;
+}
+
+function renderRouteHighlights(route) {
+  const types = busTypeCounts(route);
+  const stops = mainStops(route);
+  const shownTypes = types.slice(0, 5);
+  const parts = [`<section class="bus-card bus-highlights"><h2>Route highlights</h2>`];
+  parts.push(`<h3>Bus types on this route</h3><ul>${shownTypes.map((entry) => `<li><strong>${esc(entry.type)}</strong> · ${entry.count} departure${entry.count === 1 ? "" : "s"}</li>`).join("")}</ul>`);
+  if (types.length > shownTypes.length) parts.push(`<p class="bus-highlights-more">…and ${types.length - shownTypes.length} more bus type${types.length - shownTypes.length === 1 ? "" : "s"} — the full list is under the timetable.</p>`);
+  if (stops.length) {
+    const shownStops = stops.slice(0, 6);
+    parts.push(`<h3>Main stops on the way</h3><p>${esc(route.from)} → ${esc(joinList(shownStops))} → ${esc(route.to)}${stops.length > shownStops.length ? ` — and ${stops.length - shownStops.length} more stop${stops.length - shownStops.length === 1 ? "" : "s"} on the fullest published route.` : "."}</p>`);
+  }
+  parts.push(`<p class="bus-highlights-vote">Every timing in the table below carries a reader vote — tap <strong>✓ Right</strong> or <strong>✗ Wrong</strong> on a row to confirm or flag that departure.</p>`);
+  parts.push(`</section>`);
+  return parts.join("");
+}
+
+function renderInfoGrid(route) {
+  return `<div class="bus-info-grid">${renderQuickFacts(route)}${renderRouteHighlights(route)}</div>`;
 }
 
 function renderTimetable(route) {
-  const rows = route.rows.map((row, index) => `<tr><td>${index + 1}</td><td class="bus-time">${esc(row.time)}</td><td>${esc(row.route)}</td><td>${row.via ? esc(row.via) : "—"}</td><td>${esc(row.type)}</td><td class="bus-vote-cell"><div class="bus-vote" data-bus-vote data-slug="${esc(route.slug)}" data-row="${index}"><button type="button" class="bus-vote-btn" data-vote="right" aria-label="Vote right for the ${esc(row.time)} departure">✓ Right</button><button type="button" class="bus-vote-btn" data-vote="wrong" aria-label="Vote wrong for the ${esc(row.time)} departure">✗ Wrong</button><span class="bus-vote-thanks" hidden>Thanks — your vote helps keep this timetable correct.</span></div></td></tr>`).join("");
-  return `<section class="bus-timetable"><h2>${esc(route.from)} to ${esc(route.to)} bus timings</h2><p class="bus-vote-hint">Is a timing right or wrong? Tap <strong>✓ Right</strong> if it is correct, or <strong>✗ Wrong</strong> if it is not — your vote is saved in your own browser and helps other passengers trust this timetable.</p><div class="bus-table-wrap"><table class="bus-table"><thead><tr><th>Sr. No.</th><th>Departure Time</th><th>Route</th><th>Via</th><th>Bus Type</th><th>Is this timing correct?</th></tr></thead><tbody>${rows}</tbody></table></div><p class="bus-note">These timings are as published in roadways timetables. Bus timings can change without notice, so passengers are advised to confirm the latest timetable from the bus stand enquiry before leaving. If you find a timing here is wrong, please flag it with the ✗ Wrong button on that row.</p></section>`;
+  const rows = sortedRows(route).map((row, index) => `<tr><td>${index + 1}</td><td class="bus-time">${esc(row.time)}</td><td>${esc(row.route)}</td><td>${row.via ? esc(row.via) : "—"}</td><td>${esc(row.type)}</td><td class="bus-vote-cell"><div class="bus-vote" data-bus-vote data-slug="${esc(route.slug)}" data-row="${index}"><button type="button" class="bus-vote-btn" data-vote="right" aria-label="Vote right for the ${esc(row.time)} departure">✓ Right</button><button type="button" class="bus-vote-btn" data-vote="wrong" aria-label="Vote wrong for the ${esc(row.time)} departure">✗ Wrong</button><span class="bus-vote-thanks" hidden>Thanks — your vote helps keep this timetable correct.</span></div></td></tr>`).join("");
+  return `<section class="bus-timetable"><h2>${esc(route.from)} to ${esc(route.to)} bus timings</h2><p class="bus-vote-hint">Is a timing right or wrong? Tap <strong>✓ Right</strong> if it is correct, or <strong>✗ Wrong</strong> if it is not — your vote is saved in your own browser and helps other passengers trust this timetable.</p><div class="bus-table-wrap"><table class="bus-table"><colgroup><col class="bus-col-sr"><col class="bus-col-time"><col class="bus-col-route"><col class="bus-col-via"><col class="bus-col-type"><col class="bus-col-vote"></colgroup><thead><tr><th>Sr. No.</th><th>Departure Time</th><th>Route</th><th>Via</th><th>Bus Type</th><th>Is this timing correct?</th></tr></thead><tbody>${rows}</tbody></table></div><p class="bus-note">These timings are as published in roadways timetables. Bus timings can change without notice, so passengers are advised to confirm the latest timetable from the bus stand enquiry before leaving. If you find a timing here is wrong, please flag it with the ✗ Wrong button on that row.</p></section>`;
+}
+
+function renderBusTypes(route) {
+  const types = busTypeCounts(route);
+  if (!types.length) return "";
+  const cards = types.map((entry) => {
+    const fare = fareForType(route, entry.type);
+    return `<div class="bus-type-card"><h3>${esc(entry.type)}</h3><p>${entry.count} departure${entry.count === 1 ? "" : "s"} a day</p>${fare ? `<p class="bus-type-fare">${esc(fare.label)} fare as published: ${esc(fare.value)}</p>` : ""}</div>`;
+  }).join("");
+  return `<section class="bus-types"><h2>Bus types on this route</h2><div class="bus-type-grid">${cards}</div></section>`;
+}
+
+function renderMainStops(route) {
+  const stops = mainStops(route).filter((stop) => stop.toLowerCase() !== route.from.toLowerCase() && stop.toLowerCase() !== route.to.toLowerCase());
+  if (!stops.length) return "";
+  const chain = [route.from, ...stops, route.to];
+  const chips = chain.map((stop, index) => `${index ? `<span class="bus-stop-arrow" aria-hidden="true">→</span>` : ""}<span class="bus-stop-chip">${esc(stop)}</span>`).join("");
+  return `<section class="bus-stops"><h2>Main stops on the way</h2><p class="bus-stops-note">The fullest published route for this journey runs:</p><div class="bus-stops-chain">${chips}</div></section>`;
 }
 
 function renderFaqs(route) {
@@ -7577,28 +7688,42 @@ function renderFaqs(route) {
   return `<section class="bus-faq"><h2>Frequently asked questions</h2>${faqs.map((faq) => `<h3>${esc(faq.q)}</h3><p>${esc(faq.a)}</p>`).join("")}</section>`;
 }
 
+function routeCard(item, tag) {
+  return `<a class="bus-route-card" href="/${esc(item.slug)}/">${tag ? `<span class="bus-route-tag">${esc(tag)}</span>` : ""}<span class="bus-route-name">${esc(item.from)} to ${esc(item.to)} Bus Time Table</span><span class="bus-route-meta">${item.rows.length} departure${item.rows.length === 1 ? "" : "s"}</span></a>`;
+}
+
 function relatedRoutes(route) {
+  const byVolume = (a, b) => (b.volume || 0) - (a.volume || 0);
   const reverse = busRoutes.find((item) => item.from === route.to && item.to === route.from) || null;
-  const sameOrigin = busRoutes
-    .filter((item) => item.from === route.from && item.slug !== route.slug && (!reverse || item.slug !== reverse.slug))
-    .sort((a, b) => (b.volume || 0) - (a.volume || 0))
-    .slice(0, 5);
-  return { reverse, sameOrigin };
+  const used = new Set([route.slug]);
+  if (reverse) used.add(reverse.slug);
+  const sameOrigin = busRoutes.filter((item) => item.from === route.from && !used.has(item.slug)).sort(byVolume).slice(0, 4);
+  for (const item of sameOrigin) used.add(item.slug);
+  const sameDestination = busRoutes.filter((item) => item.to === route.to && !used.has(item.slug)).sort(byVolume).slice(0, 4);
+  return { reverse, sameOrigin, sameDestination };
 }
 
 function renderRelated(route) {
-  const { reverse, sameOrigin } = relatedRoutes(route);
-  const items = [];
-  if (reverse) items.push(`<li><a href="/${esc(reverse.slug)}/">${esc(reverse.from)} to ${esc(reverse.to)} Bus Time Table</a> <span>· return journey · ${reverse.rows.length} departures</span></li>`);
-  for (const item of sameOrigin) {
-    items.push(`<li><a href="/${esc(item.slug)}/">${esc(item.from)} to ${esc(item.to)} Bus Time Table</a> <span>· ${item.rows.length} departures</span></li>`);
-  }
-  items.push(`<li><a href="/bus-time-table/">All 50 roadways bus time tables</a> <span>· every route on one page</span></li>`);
-  return `<section class="bus-related"><h2>More bus time tables</h2><ul class="bus-related-list">${items.join("")}</ul></section>`;
+  const { reverse, sameOrigin, sameDestination } = relatedRoutes(route);
+  const cards = [];
+  if (reverse) cards.push(routeCard(reverse, "Return journey"));
+  for (const item of sameOrigin) cards.push(routeCard(item, `More buses from ${route.from}`));
+  for (const item of sameDestination) cards.push(routeCard(item, `More buses to ${route.to}`));
+  cards.push(`<a class="bus-route-card" href="/bus-time-table/"><span class="bus-route-tag">Full index</span><span class="bus-route-name">All 50 roadways bus time tables</span><span class="bus-route-meta">Every route on one page</span></a>`);
+  return `<section class="bus-related"><h2>Related bus time tables</h2><div class="bus-card-grid">${cards.join("")}</div></section>`;
+}
+
+function popularRoutes() {
+  return [...busRoutes].sort((a, b) => (b.volume || 0) - (a.volume || 0)).slice(0, 8);
+}
+
+function renderPopularRoutes(route) {
+  const cards = popularRoutes().map((item) => routeCard(item, item.slug === route.slug ? "This route" : "Popular route"));
+  return `<section class="bus-popular"><h2>Popular bus routes</h2><p class="bus-section-note">The most searched roadways routes, ranked by monthly search volume.</p><div class="bus-card-grid">${cards.join("")}</div></section>`;
 }
 
 export function renderBusTimetablePage(route) {
-  return `<div class="container bus-page"><nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><span class="sep">/</span><a href="/bus-time-table/">Bus Time Table</a><span class="sep">/</span><span>${esc(route.from)} to ${esc(route.to)}</span></nav><p class="eyebrow">Roadways Bus Time Table</p><h1>${esc(route.from)} to ${esc(route.to)} Bus Time Table</h1>${busHero(route)}<p class="lead">${esc(routeLead(route))}</p>${renderQuickFacts(route)}${renderTimetable(route)}${renderFaqs(route)}${renderRelated(route)}</div>`;
+  return `<div class="container bus-page"><nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><span class="sep">/</span><a href="/bus-time-table/">Bus Time Table</a><span class="sep">/</span><span>${esc(route.from)} to ${esc(route.to)}</span></nav><p class="eyebrow">Roadways Bus Time Table</p><h1>${esc(route.from)} to ${esc(route.to)} Bus Time Table</h1>${busHeroRow()}<p class="lead">${esc(routeLead(route))}</p>${renderInfoGrid(route)}${renderTimetable(route)}${renderBusTypes(route)}${renderMainStops(route)}${renderFaqs(route)}${renderRelated(route)}${renderPopularRoutes(route)}</div>`;
 }
 
 export function renderBusHubPage() {
@@ -7614,8 +7739,10 @@ export function renderBusHubPage() {
       volume: Math.max(...routes.map((route) => route.volume || 0)),
     }))
     .sort((a, b) => b.volume - a.volume);
-  const sections = groups.map((group) => `<section class="bus-hub-group"><h2>Buses from ${esc(group.city)}</h2><ul class="bus-hub-list">${group.routes.map((route) => `<li><a href="/${esc(route.slug)}/">${esc(route.from)} to ${esc(route.to)} Bus Time Table</a> <span>· ${route.rows.length} departures</span></li>`).join("")}</ul></section>`).join("");
-  return `<div class="container bus-page"><nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><span class="sep">/</span><span>Bus Time Table</span></nav><p class="eyebrow">Roadways Bus Time Table</p><h1>Roadways Bus Time Table — 50 Routes</h1>${busHero(busHub)}<p class="lead">State roadways buses are still the backbone of intercity travel across North India, and their timetables are hard to find in one place. This hub collects the published roadways timetables for 50 busy routes — Haryana Roadways, HRTC, RSRTC, UTC, CTU and the other state operators — with departure times, the route each bus takes, bus types, and fares where the operator publishes them.</p><p>Every single timing on every route page carries a reader vote. If you have travelled a route and a timing is right, tap ✓ Right; if a bus no longer runs at that time, tap ✗ Wrong. Votes are saved only in your own browser — there is no sign-up and no scoreboard — and they help the next passenger know which timings to trust.</p>${sections}<section class="bus-faq"><h2>How the reader vote works</h2><p>Open any route page and look at the last column of the timetable, headed “Is this timing correct?”. Each departure has two buttons, ✓ Right and ✗ Wrong. Your choice is stored on your own device, and you can change it any time by tapping the other button. Because roadways timetables change with season and demand, always confirm your departure at the bus stand enquiry before you travel.</p></section></div>`;
+  const top10 = [...busRoutes].sort((a, b) => (b.volume || 0) - (a.volume || 0)).slice(0, 10);
+  const topSection = `<section class="bus-hub-top"><h2>Most searched routes</h2><p class="bus-section-note">The ten roadways routes travellers search for most, ranked by monthly search volume.</p><div class="bus-card-grid">${top10.map((route) => routeCard(route, "Most searched")).join("")}</div></section>`;
+  const sections = groups.map((group) => `<section class="bus-hub-group"><h2>Buses from ${esc(group.city)}</h2><div class="bus-card-grid">${group.routes.map((route) => routeCard(route)).join("")}</div></section>`).join("");
+  return `<div class="container bus-page"><nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><span class="sep">/</span><span>Bus Time Table</span></nav><p class="eyebrow">Roadways Bus Time Table</p><h1>Roadways Bus Time Table — 50 Routes</h1>${busHeroRow()}<p class="lead">State roadways buses are still the backbone of intercity travel across North India, and their timetables are hard to find in one place. This hub collects the published roadways timetables for 50 busy routes — Haryana Roadways, HRTC, RSRTC, UTC, CTU and the other state operators — with departure times, the route each bus takes, bus types, and fares where the operator publishes them.</p><p>Every single timing on every route page carries a reader vote. If you have travelled a route and a timing is right, tap ✓ Right; if a bus no longer runs at that time, tap ✗ Wrong. Votes are saved only in your own browser — there is no sign-up and no scoreboard — and they help the next passenger know which timings to trust.</p>${topSection}${sections}<section class="bus-faq"><h2>How the reader vote works</h2><p>Open any route page and look at the last column of the timetable, headed “Is this timing correct?”. Each departure has two buttons, ✓ Right and ✗ Wrong. Your choice is stored on your own device, and you can change it any time by tapping the other button. Because roadways timetables change with season and demand, always confirm your departure at the bus stand enquiry before you travel.</p></section></div>`;
 }
 
 export function busSchema(route) {
@@ -7654,33 +7781,76 @@ export function busSchema(route) {
 export const css = `
 /* Roadways Bus Time Tables */
 .bus-page .lead { font-size: 1.05rem; line-height: 1.65; color: #33475e; }
-.bus-hero { margin: 1.25rem 0; }
-.bus-hero img { width: 100%; height: auto; border-radius: 12px; display: block; }
-.bus-hero figcaption { font-size: .8rem; color: #5b6b7a; margin-top: .4rem; }
-.bus-facts { background: #fff; border: 1px solid #e6e8eb; border-radius: 12px; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
-.bus-facts h2 { margin-top: 0; font-size: 1.15rem; }
-.bus-facts dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .9rem 1.5rem; margin: 0; }
+.bus-section-note { line-height: 1.6; color: #33475e; margin: .25rem 0 0; }
+/* Hero photos: two side by side, height-capped so they never dominate */
+.bus-hero-row { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin: 1.25rem 0; }
+.bus-hero { margin: 0; }
+.bus-hero img { width: 100%; height: 280px; max-height: 280px; object-fit: cover; border-radius: 12px; display: block; }
+.bus-hero figcaption { font-size: .78rem; color: #5b6b7a; margin-top: .35rem; line-height: 1.45; }
+/* Compact two-card info section above the timetable */
+.bus-info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.5rem 0; align-items: start; }
+.bus-card { background: #fff; border: 1px solid #e6e8eb; border-radius: 12px; padding: 1.1rem 1.25rem; }
+.bus-card h2 { margin-top: 0; font-size: 1.12rem; }
+.bus-facts dl { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem 1.25rem; margin: 0; }
 .bus-facts dt { font-size: .78rem; text-transform: uppercase; letter-spacing: .6px; color: #5b6b7a; font-weight: 700; }
 .bus-facts dd { margin: .25rem 0 0; font-weight: 600; color: #17253e; line-height: 1.5; }
+.bus-highlights h3 { font-size: .8rem; text-transform: uppercase; letter-spacing: .6px; color: #5b6b7a; font-weight: 700; margin: 1rem 0 .4rem; }
+.bus-highlights h3:first-of-type { margin-top: 0; }
+.bus-highlights ul { margin: 0; padding-left: 1.1rem; line-height: 1.55; color: #33475e; }
+.bus-highlights p { margin: .35rem 0; line-height: 1.55; color: #33475e; }
 .bus-vote-hint { line-height: 1.6; color: #33475e; }
+/* Timetable: fixed layout with percentage widths so it fits any screen */
 .bus-table-wrap { overflow-x: auto; border: 1px solid #e6e8eb; border-radius: 12px; margin: 1rem 0 1.25rem; }
-.bus-table { width: 100%; border-collapse: collapse; font-size: .95rem; min-width: 660px; background: #fff; }
-.bus-table th { background: #24334f; color: #fff; text-align: left; padding: .65rem .8rem; font-size: .85rem; }
-.bus-table td { padding: .55rem .8rem; border-top: 1px solid #eef1f4; vertical-align: top; line-height: 1.45; }
+.bus-table { width: 100%; border-collapse: collapse; font-size: .95rem; table-layout: fixed; background: #fff; }
+.bus-col-sr { width: 7%; }
+.bus-col-time { width: 13%; }
+.bus-col-route { width: 19%; }
+.bus-col-via { width: 23%; }
+.bus-col-type { width: 14%; }
+.bus-col-vote { width: 24%; }
+.bus-table th { background: #24334f; color: #fff; text-align: left; padding: .65rem .6rem; font-size: .85rem; line-height: 1.35; overflow-wrap: break-word; }
+.bus-table td { padding: .55rem .6rem; border-top: 1px solid #eef1f4; vertical-align: top; line-height: 1.45; overflow-wrap: break-word; }
 .bus-table tbody tr:nth-child(even) { background: #f7f9fb; }
-.bus-time { font-weight: 700; white-space: nowrap; color: #17253e; }
-.bus-vote { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; min-width: 168px; }
-.bus-vote-btn { border: 1px solid #c9d4e0; background: #fff; border-radius: 999px; padding: .32rem .72rem; font-size: .82rem; font-weight: 600; cursor: pointer; color: #24334f; font-family: inherit; }
+.bus-time { font-weight: 700; color: #17253e; }
+.bus-vote { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.bus-vote-btn { border: 1px solid #c9d4e0; background: #fff; border-radius: 999px; padding: .32rem .72rem; font-size: .82rem; font-weight: 600; cursor: pointer; color: #24334f; font-family: inherit; min-height: 34px; }
 .bus-vote-btn:hover { border-color: #24334f; }
 .bus-vote-btn.is-active-right { background: #1e7d32; border-color: #1e7d32; color: #fff; }
 .bus-vote-btn.is-active-wrong { background: #c62828; border-color: #c62828; color: #fff; }
 .bus-vote-thanks { font-size: .8rem; color: #1e7d32; font-weight: 600; flex-basis: 100%; }
 .bus-note { background: #fff8e6; border: 1px solid #ffd591; border-left: 5px solid #d48806; border-radius: 12px; padding: 1rem 1.25rem; color: #613400; line-height: 1.6; }
+/* Bus type cards */
+.bus-type-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: .75rem; margin: 1rem 0 1.5rem; }
+.bus-type-card { background: #fff; border: 1px solid #e6e8eb; border-radius: 12px; padding: .85rem 1rem; }
+.bus-type-card h3 { margin: 0 0 .3rem; font-size: .98rem; color: #17253e; }
+.bus-type-card p { margin: 0; line-height: 1.5; color: #33475e; }
+.bus-type-card .bus-type-fare { font-weight: 600; color: #17253e; margin-top: .25rem; }
+/* Main stops chain */
+.bus-stops-note { line-height: 1.6; color: #33475e; margin: .25rem 0 0; }
+.bus-stops-chain { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; margin: .75rem 0 1.5rem; }
+.bus-stop-chip { background: #eef3f8; border: 1px solid #d5e0ec; color: #17253e; border-radius: 999px; padding: .3rem .75rem; font-size: .88rem; font-weight: 600; }
+.bus-stop-arrow { color: #5b6b7a; }
+/* Route cards: related, popular and hub listings */
+.bus-card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin: .75rem 0 1.5rem; }
+.bus-route-card { display: block; background: #fff; border: 1px solid #e6e8eb; border-radius: 12px; padding: .85rem 1rem; text-decoration: none; }
+.bus-route-card:hover { border-color: #24334f; }
+.bus-route-tag { display: block; font-size: .72rem; text-transform: uppercase; letter-spacing: .6px; color: #5b6b7a; font-weight: 700; margin-bottom: .25rem; }
+.bus-route-name { display: block; font-weight: 700; color: #17253e; line-height: 1.4; }
+.bus-route-meta { display: block; color: #5b6b7a; font-size: .88rem; margin-top: .2rem; }
 .bus-faq h3 { margin: 1.1rem 0 .35rem; font-size: 1.02rem; color: #17253e; }
 .bus-faq p { margin: 0; line-height: 1.6; color: #33475e; }
-.bus-related-list, .bus-hub-list { list-style: none; padding: 0; margin: .5rem 0 1.5rem; }
-.bus-related-list li, .bus-hub-list li { padding: .5rem 0; border-bottom: 1px solid #eef1f4; line-height: 1.5; }
-.bus-related-list span, .bus-hub-list span { color: #5b6b7a; font-size: .9rem; }
+@media (max-width: 640px) {
+  .bus-hero-row { grid-template-columns: 1fr; gap: .6rem; }
+  .bus-hero img { height: 190px; max-height: 190px; }
+  .bus-info-grid { grid-template-columns: 1fr; }
+  .bus-card-grid { grid-template-columns: 1fr; }
+  .bus-table { font-size: .8rem; }
+  .bus-table th { font-size: .76rem; padding: .5rem .35rem; }
+  .bus-table td { padding: .45rem .35rem; }
+  .bus-vote { flex-direction: column; flex-wrap: nowrap; align-items: stretch; }
+  .bus-vote-btn { width: 100%; min-height: 38px; padding: .35rem .3rem; font-size: .8rem; }
+  .bus-vote-thanks { flex-basis: auto; }
+}
 `;
 
 export const clientScript = `
