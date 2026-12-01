@@ -2041,6 +2041,1558 @@ const gbSections = `
 <p>Honourable mentions: Lily James and Felicity Jones, both current and decorated with major nominations; Emma Watson, whom her own profile now describes as a former actress — her last acting credit is <em>Little Women</em> (2019), and her work since is activism and business; and, on honours alone, Olivia Colman and Rachel Weisz outrank several names here — this is a beauty-led list, and their profiles lead with prestige character work.</p>
 `;
 
+const bollywoodSections = `<section class="lp-article"><section id="quick-answer-top-10">
+  <h2>Quick Answer: Top 10 Most Beautiful Bollywood Actresses at a Glance</h2>
+  <div class="table-scroll">
+    <table class="comparison-table">
+      <thead>
+        <tr>
+          <th>Rank</th>
+          <th>Actress</th>
+          <th>Known For</th>
+          <th>Signature Style Strength</th>
+          <th>Best Movie to Start</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+        <tr>
+          <td><strong>#1</strong></td>
+          <td><a href="#actress-1"><strong>Deepika Padukone</strong></a></td>
+          <td>Piku, Om Shanti Om</td>
+          <td>Timeless Elegance</td>
+          <td><em>Piku (2015)</em></td>
+        </tr>
+        <tr>
+          <td><strong>#2</strong></td>
+          <td><a href="#actress-2"><strong>Aishwarya Rai Bachchan</strong></a></td>
+          <td>Devdas, Iruvar</td>
+          <td>Timeless Classical Royalty</td>
+          <td><em>Devdas (2002)</em></td>
+        </tr>
+        <tr>
+          <td><strong>#3</strong></td>
+          <td><a href="#actress-3"><strong>Alia Bhatt</strong></a></td>
+          <td>Gangubai Kathiawadi, Student of the Year</td>
+          <td>Contemporary Fresh</td>
+          <td><em>Gangubai Kathiawadi (2022)</em></td>
+        </tr>
+        <tr>
+          <td><strong>#4</strong></td>
+          <td><a href="#actress-4"><strong>Katrina Kaif</strong></a></td>
+          <td>Zindagi Na Milegi Dobara, Boom</td>
+          <td>Modern Glamour</td>
+          <td><em>Zindagi Na Milegi Dobara (2011)</em></td>
+        </tr>
+        <tr>
+          <td><strong>#5</strong></td>
+          <td><a href="#actress-5"><strong>Priyanka Chopra Jonas</strong></a></td>
+          <td>Barfi!, The Hero: Love Story of a Spy</td>
+          <td>Fierce Global Power Glamour</td>
+          <td><em>Barfi! (2012)</em></td>
+        </tr>
+        <tr>
+          <td><strong>#6</strong></td>
+          <td><a href="#actress-6"><strong>Kiara Advani</strong></a></td>
+          <td>Shershaah, Fugly</td>
+          <td>Radiant Grace</td>
+          <td><em>Shershaah (2021)</em></td>
+        </tr>
+        <tr>
+          <td><strong>#7</strong></td>
+          <td><a href="#actress-7"><strong>Shraddha Kapoor</strong></a></td>
+          <td>Aashiqui 2, Teen Patti</td>
+          <td>Girl-Next-Door Radiance</td>
+          <td><em>Aashiqui 2 (2013)</em></td>
+        </tr>
+        <tr>
+          <td><strong>#8</strong></td>
+          <td><a href="#actress-8"><strong>Kriti Sanon</strong></a></td>
+          <td>Mimi, Heropanti</td>
+          <td>Statuesque Runway Poise</td>
+          <td><em>Mimi (2021)</em></td>
+        </tr>
+        <tr>
+          <td><strong>#9</strong></td>
+          <td><a href="#actress-9"><strong>Disha Patani</strong></a></td>
+          <td>Malang, M.S. Dhoni: The Untold Story</td>
+          <td>Athletic Siren</td>
+          <td><em>Malang (2020)</em></td>
+        </tr>
+        <tr>
+          <td><strong>#10</strong></td>
+          <td><a href="#actress-10"><strong>Triptii Dimri</strong></a></td>
+          <td>Bulbbul, Poster Boys</td>
+          <td>Ethereal Mystique</td>
+          <td><em>Bulbbul (2020) / Qala (2022)</em></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+<section id="ranking-methodology">
+  <h2>How We Ranked the Actresses: The 8-Pillar Scoring Framework</h2>
+  <p>To ensure a transparent, multi-dimensional assessment, each actress was evaluated across eight weighted factors:</p>
+  <div class="table-scroll">
+    <table class="comparison-table">
+      <thead>
+        <tr>
+          <th>Evaluation Factor</th>
+          <th>Weight</th>
+          <th>Key Criteria &amp; Observable Elements</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Screen Presence &amp; Gravitas</strong></td><td>20%</td><td>Commanding aura on 70mm cinema screens, eye acting, and dramatic intensity.</td></tr>
+        <tr><td><strong>Style &amp; Fashion Influence</strong></td><td>15%</td><td>Red carpet leadership, runway impact, saree drapes, and high-fashion versatility.</td></tr>
+        <tr><td><strong>Public Recognition &amp; Fan Appeal</strong></td><td>15%</td><td>Box office pull, social media engagement, and widespread popularity across demographics.</td></tr>
+        <tr><td><strong>Career &amp; Cultural Impact</strong></td><td>15%</td><td>Defining memorable characters that influenced Indian society and popular culture.</td></tr>
+        <tr><td><strong>On-Screen Romantic &amp; Emotional Chemistry</strong></td><td>10%</td><td>Emotional generosity and believable romantic synergy with diverse co-stars.</td></tr>
+        <tr><td><strong>International Recognition</strong></td><td>10%</td><td>Global luxury ambassadorships (Cannes, Met Gala, European fashion houses).</td></tr>
+        <tr><td><strong>Longevity &amp; Grace Across Eras</strong></td><td>10%</td><td>Sustained relevance, evolution of personal style, and enduring public admiration.</td></tr>
+        <tr><td><strong>Current 2026 Relevance</strong></td><td>5%</td><td>Recent critical or commercial successes and active cultural presence.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+<section id="top-30-profiles">
+  <h2>Top 30 Most Beautiful Bollywood Actresses: Detailed Profiles</h2>
+  
+  <div id="actress-1" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #1 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Deepika Padukone</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Timeless Elegance</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/deepika-padukone.webp" alt="Deepika Padukone" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Deepika Padukone &middot; Source: IMDb</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>January 5, 1986</td><td><strong>Birthplace</strong></td><td>Copenhagen, Denmark</td></tr>
+          <tr><td><strong>Acting Debut</strong></td><td>Aishwarya (2006) — Kannada</td><td><strong>Hindi Debut</strong></td><td>Om Shanti Om (2007)</td></tr> <tr><td><strong>Essential First Watch</strong></td><td colspan="3"><em>Piku (2015)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Timeless Elegance & Global Haute Couture</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Shantipriya / Sandy in Om Shanti Om, Mastani, Rani Padmavati</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Statuesque elegance, luminous expressive eyes, infectious dimpled smile, and effortless transition from classic royal Indian sarees to international red-carpet silhouettes.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Global ambassador for Louis Vuitton, Cartier, BAFTA presenter, Academy Awards presenter.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Piku (2015)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-2" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #2 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Aishwarya Rai Bachchan</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Timeless Classical Royalty</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/aishwarya-rai-bachchan.webp" alt="Aishwarya Rai Bachchan" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Aishwarya Rai Bachchan &middot; Source: iDiva</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>November 1, 1973</td><td><strong>Birthplace</strong></td><td>Mangalore, Karnataka, India</td></tr>
+          <tr><td><strong>Acting Debut</strong></td><td>Iruvar (1997) — Tamil</td><td><strong>Hindi Debut</strong></td><td>Aur Pyaar Ho Gaya (1997)</td></tr> <tr><td><strong>Essential First Watch</strong></td><td colspan="3"><em>Devdas (2002)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Timeless Classical Royalty</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Paro in Devdas, Nandini in Hum Dil De Chuke Sanam, Jodhaa Bai</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Globally celebrated blue-green eyes, immaculate classical facial symmetry, and graceful Kathak poise that has defined Indian beauty internationally for three decades.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Miss World 1994, 20+ years as L'Oréal global ambassador at Cannes, Padma Shri awardee.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Devdas (2002)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-3" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #3 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Alia Bhatt</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Contemporary Fresh</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/alia-bhatt.webp" alt="Alia Bhatt" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Alia Bhatt &middot; Source: Gethu Cinema</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>March 15, 1993</td><td><strong>Birthplace</strong></td><td>Mumbai, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Student of the Year (2012)</td><td><strong>Essential First Watch</strong></td><td><em>Gangubai Kathiawadi (2022)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Contemporary Fresh & Minimalist Chic</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Gangubai in Gangubai Kathiawadi, Sehmat in Raazi, Safeena in Gully Boy</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Unfiltered natural charm, expressive emotive vulnerability, radiant dimples, and modern minimalist fashion versatility.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>First Indian Global Ambassador for Gucci, Met Gala headline appearance, Hollywood debut in Heart of Stone.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Gangubai Kathiawadi (2022)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-4" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #4 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Katrina Kaif</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Modern Glamour</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/katrina-kaif.webp" alt="Katrina Kaif" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Katrina Kaif &middot; Source: Republic Bharat</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>July 16, 1983</td><td><strong>Birthplace</strong></td><td>Hong Kong</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Boom (2003)</td><td><strong>Essential First Watch</strong></td><td><em>Zindagi Na Milegi Dobara (2011)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Modern Glamour & Athletic Sophistication</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Laila in ZNMD, Zoya in Tiger franchise, Babita Kumari in Zero</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Chiseled athletic physique, radiant porcelain complexion, magnetic dance screen presence, and chic contemporary styling.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Founder of beauty brand Kay Beauty, international brand icon for Uniqlo and Etihad.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Zindagi Na Milegi Dobara (2011)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-5" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #5 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Priyanka Chopra Jonas</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Fierce Global Power Glamour</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/priyanka-chopra-jonas.webp" alt="Priyanka Chopra Jonas" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Priyanka Chopra Jonas &middot; Source: TMDB</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>July 18, 1982</td><td><strong>Birthplace</strong></td><td>Jamshedpur, Jharkhand, India</td></tr>
+          <tr><td><strong>Acting Debut</strong></td><td>Thamizhan (2002) — Tamil</td><td><strong>Hindi Debut</strong></td><td>The Hero: Love Story of a Spy (2003)</td></tr> <tr><td><strong>Essential First Watch</strong></td><td colspan="3"><em>Barfi! (2012)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Fierce Global Power Glamour</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Jhilmil in Barfi!, Meghna Mathur in Fashion, Kashibai in Bajirao Mastani</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Commanding charisma, full expressive features, versatile vocal timbre, and boundary-pushing red carpet daring.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Miss World 2000, National Film Award winner, global icon headline series Citadel, Bulgari ambassador.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Barfi! (2012)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-6" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #6 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Kiara Advani</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Radiant Grace</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/kiara-advani.webp" alt="Kiara Advani" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Kiara Advani &middot; Source: Bollywood Hungama</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>July 31, 1991</td><td><strong>Birthplace</strong></td><td>Mumbai, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Fugly (2014)</td><td><strong>Essential First Watch</strong></td><td><em>Shershaah (2021)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Radiant Grace & Contemporary Femininity</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Dimple Cheema in Shershaah, Preeti in Kabir Singh, Katha in Satyaprem Ki Katha</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Sweet natural warmth, luminous smile, poised bridal and festive elegance that makes her India's beloved screen romantic lead.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Represented India at the Red Sea International Film Festival's Women in Cinema gala.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Shershaah (2021)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-7" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #7 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Shraddha Kapoor</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Girl-Next-Door Radiance</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/shraddha-kapoor.webp" alt="Shraddha Kapoor" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Shraddha Kapoor &middot; Source: HDQWalls</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>March 3, 1987</td><td><strong>Birthplace</strong></td><td>Mumbai, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Teen Patti (2010)</td><td><strong>Essential First Watch</strong></td><td><em>Aashiqui 2 (2013)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Girl-Next-Door Radiance & Effortless Charm</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Arohi in Aashiqui 2, Stree in Stree & Stree 2</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Soulful hazel eyes, authentic approachable warmth, melodic singing talent, and record-breaking box-office pull.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>One of the most-followed Indian celebrities on Instagram with over 94 million followers.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Aashiqui 2 (2013)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-8" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #8 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Kriti Sanon</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Statuesque Runway Poise</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/kriti-sanon.webp" alt="Kriti Sanon" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Kriti Sanon &middot; Source: Gethu Cinema</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>July 27, 1990</td><td><strong>Birthplace</strong></td><td>New Delhi, India</td></tr>
+          <tr><td><strong>Acting Debut</strong></td><td>1: Nenokkadine (2014) — Telugu</td><td><strong>Hindi Debut</strong></td><td>Heropanti (2014)</td></tr> <tr><td><strong>Essential First Watch</strong></td><td colspan="3"><em>Mimi (2021)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Statuesque Runway Poise & Sartorial Edge</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Mimi in Mimi, Bitti in Bareilly Ki Barfi, Sifra in Teri Baaton Mein</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Tall model proportions (178 cm), razor-sharp bone structure, high-fashion experimental courage, and National Award-winning craft.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>National Film Award for Best Actress; founder of luxury skincare brand Hyphen.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Mimi (2021)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-9" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #9 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Disha Patani</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Athletic Siren</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/disha-patani.webp" alt="Disha Patani" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Disha Patani &middot; Source: Wallpaper Abyss</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>June 13, 1992</td><td><strong>Birthplace</strong></td><td>Bareilly, Uttar Pradesh, India</td></tr>
+          <tr><td><strong>Acting Debut</strong></td><td>Loafer (2015) — Telugu</td><td><strong>Hindi Debut</strong></td><td>M.S. Dhoni: The Untold Story (2016)</td></tr> <tr><td><strong>Essential First Watch</strong></td><td colspan="3"><em>Malang (2020)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Athletic Siren & Fitness Icon</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Priyanka in M.S. Dhoni, Sara in Malang, Roxie in Kalki 2898 AD</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Flawless athletic fitness, martial arts flexibility, youthful glow, and sultry modern swimwear and streetwear aesthetics.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>National ambassador for Calvin Klein, major social media youth phenomenon.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Malang (2020)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-10" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #10 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Triptii Dimri</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Ethereal Mystique</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/triptii-dimri.webp" alt="Triptii Dimri" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Triptii Dimri &middot; Source: Bollywood Hungama</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>February 23, 1994</td><td><strong>Birthplace</strong></td><td>Rudraprayag, Uttarakhand, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Poster Boys (2017)</td><td><strong>Essential First Watch</strong></td><td><em>Bulbbul (2020) / Qala (2022)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Ethereal Mystique & Smoldering Screen Gravity</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Bulbbul in Bulbbul, Qala Manjushree in Qala, Zoya in Animal</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Haunting soulful eyes, classic vintage Indian beauty, profound dramatic subtlety, and undeniable modern screen magnetism.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Forbes Asia 30 Under 30 honoree; India's fastest-rising box-office phenomenon.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Bulbbul (2020) / Qala (2022)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-11" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #11 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Kareena Kapoor Khan</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Royal Pout</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/kareena-kapoor-khan.webp" alt="Kareena Kapoor Khan" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Kareena Kapoor Khan &middot; Source: Vogue India</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>September 21, 1980</td><td><strong>Birthplace</strong></td><td>Mumbai, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Refugee (2000)</td><td><strong>Essential First Watch</strong></td><td><em>Jab We Met (2007)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Royal Pout & Unapologetic Star Power</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Geet in Jab We Met, Poo in Kabhi Khushi Kabhie Gham, Mahi in Heroine</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Iconic bone structure, incandescent natural skin, sharp comic timing, and two decades of setting fashion trends.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>UNICEF National Ambassador, iconic Bollywood royalty.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Jab We Met (2007)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-12" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #12 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Anushka Sharma</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Breezy High-Fashion Simplicity</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/anushka-sharma.webp" alt="Anushka Sharma" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Anushka Sharma &middot; Source: Mehndiz</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>May 1, 1988</td><td><strong>Birthplace</strong></td><td>Ayodhya, Uttar Pradesh, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Rab Ne Bana Di Jodi (2008)</td><td><strong>Essential First Watch</strong></td><td><em>Band Baaja Baaraat (2010) / NH10</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Breezy High-Fashion Simplicity</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Taani in RNBDJ, Shruti in BBB, Alizeh in Ae Dil Hai Mushkil</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Glowing porcelain complexion, vibrant vivacious energy, impeccable airport tailoring, and acclaimed producer sensibility.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Co-founder of Clean Slate Filmz, prominent international luxury endorsements.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Band Baaja Baaraat (2010) / NH10</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-13" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #13 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Madhuri Dixit</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">The Million-Dollar Smile</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/madhuri-dixit.webp" alt="Madhuri Dixit" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Madhuri Dixit &middot; Source: Wikimedia Commons</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>May 15, 1967</td><td><strong>Birthplace</strong></td><td>Mumbai, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Abodh (1984)</td><td><strong>Essential First Watch</strong></td><td><em>Hum Aapke Hain Koun..! (1994) / Devdas</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">The Million-Dollar Smile & Kathak Royalty</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Mohini in Tezaab, Nisha in HAHK, Chandramukhi in Devdas</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>The gold standard of classical Indian dance expression, unmatched radiant smile, and timeless graceful dignity.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Padma Shri awardee, historic cultural icon of Indian cinema.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Hum Aapke Hain Koun..! (1994) / Devdas</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-14" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #14 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Jacqueline Fernandez</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">High-Octane Glamour</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/jacqueline-fernandez.webp" alt="Jacqueline Fernandez" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Jacqueline Fernandez &middot; Source: Bollywood Hungama</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>August 11, 1985</td><td><strong>Birthplace</strong></td><td>Manama, Bahrain</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Aladin (2009)</td><td><strong>Essential First Watch</strong></td><td><em>Kick (2014)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">High-Octane Glamour & Exotic Charm</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Shaina in Kick, Jessica in Race 3</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Miss Universe Sri Lanka 2006, infectious joyful smile, incredible dance flexibility, and high-fashion red carpet flair.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>International beauty campaigns and animal welfare advocacy.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Kick (2014)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-15" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #15 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Tamannaah Bhatia</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Milky Elegance</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/tamannaah-bhatia.webp" alt="Tamannaah Bhatia" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Tamannaah Bhatia &middot; Source: 4kwallpapers</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>December 21, 1989</td><td><strong>Birthplace</strong></td><td>Mumbai, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Chand Sa Roshan Chehra (2005)</td><td><strong>Essential First Watch</strong></td><td><em>Baahubali: The Beginning (2015)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Milky Elegance & Dynamic Pan-India Appeal</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Avanthika in Baahubali, Keerthi in F2</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Luminous fair complexion, sensational dance agility, and effortless command across Hindi, Telugu, and Tamil cinema.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Global ambassador for Shiseido, Cannes Film Festival red carpet regular.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Baahubali: The Beginning (2015)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-16" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #16 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Rashmika Mandanna</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">The National Crush: Sunshine</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/rashmika-mandanna.webp" alt="Rashmika Mandanna" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Rashmika Mandanna &middot; Source: Lokmat</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>April 5, 1996</td><td><strong>Birthplace</strong></td><td>Virajpet, Karnataka, India</td></tr>
+          <tr><td><strong>Acting Debut</strong></td><td>Kirik Party (2016) — Kannada</td><td><strong>Hindi Debut</strong></td><td>Goodbye (2022)</td></tr> <tr><td><strong>Essential First Watch</strong></td><td colspan="3"><em>Pushpa: The Rise (2021) / Animal</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">The National Crush: Sunshine & Vivacity</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Srivalli in Pushpa, Geetanjali in Animal</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Infectious joyful expressions, relatable warmth, and dominant pan-India box-office presence.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>First Indian ambassador for luxury Italian fashion house Onitsuka Tiger.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Pushpa: The Rise (2021) / Animal</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-17" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #17 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Janhvi Kapoor</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Sultry Siren</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/janhvi-kapoor.webp" alt="Janhvi Kapoor" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Janhvi Kapoor &middot; Source: Wikimedia Commons</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>March 6, 1997</td><td><strong>Birthplace</strong></td><td>Mumbai, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Dhadak (2018)</td><td><strong>Essential First Watch</strong></td><td><em>Gunjan Saxena (2020) / Mili</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Sultry Siren & Classic Indian Draped Glamour</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Gunjan in Gunjan Saxena, Jerry in Good Luck Jerry</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Doe-like expressive eyes reminiscent of her mother Sridevi, hour-glass traditional silhouette, and bold fashion choices.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Front-row regular at international fashion weeks and couture galas.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Gunjan Saxena (2020) / Mili</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-18" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #18 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Sara Ali Khan</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Royal Pataudi Heritage</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/sara-ali-khan.webp" alt="Sara Ali Khan" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Sara Ali Khan &middot; Source: TV9 Hindi</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>August 12, 1995</td><td><strong>Birthplace</strong></td><td>Mumbai, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Kedarnath (2018)</td><td><strong>Essential First Watch</strong></td><td><em>Kedarnath (2018) / Atrangi Re</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Royal Pataudi Heritage & Breezy Chikankari</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Mukku in Kedarnath, Rinku in Atrangi Re</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Royal lineage, sharp intellect (Columbia University graduate), self-deprecating wit, and stunning traditional Indian bridal elegance.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Cannes Film Festival red carpet debut in traditional Indian lehenga.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Kedarnath (2018) / Atrangi Re</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-19" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #19 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Mrunal Thakur</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Poetic Vintage Romance</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/mrunal-thakur.webp" alt="Mrunal Thakur" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Mrunal Thakur &middot; Source: MovieTalkies</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>August 1, 1992</td><td><strong>Birthplace</strong></td><td>Dhule, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting Debut</strong></td><td>Hello Nandan / Vitti Dandu (2014) — Marathi</td><td><strong>Hindi Debut</strong></td><td>Love Sonia (2018)</td></tr> <tr><td><strong>Essential First Watch</strong></td><td colspan="3"><em>Sita Ramam (2022)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Poetic Vintage Romance & Saree Perfection</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Sita Mahalakshmi in Sita Ramam, Tara in Hi Nanna</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Regal vintage Indian facial bone structure, expressive teardrop eyes, and profound romantic sincerity on screen.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Cannes Film Festival red-carpet debut celebrated for custom Indian couture.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Sita Ramam (2022)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-20" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #20 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Aditi Rao Hydari</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Aristocratic Royal Heirloom Grace</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/aditi-rao-hydari.webp" alt="Aditi Rao Hydari" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Aditi Rao Hydari &middot; Source: Sakshi</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>October 28, 1986</td><td><strong>Birthplace</strong></td><td>Hyderabad, Telangana, India</td></tr>
+          <tr><td><strong>Acting Debut</strong></td><td>Prajapathi (2006) — Malayalam</td><td><strong>Hindi Debut</strong></td><td>Delhi-6 (2009)</td></tr> <tr><td><strong>Essential First Watch</strong></td><td colspan="3"><em>Padmaavat (2018) / Heeramandi (2024)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Aristocratic Royal Heirloom Grace</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Mehrunisa in Padmaavat, Bibbojaan in Heeramandi</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Dual royal lineage, porcelain ethereal skin, delicate classical features, and mesmerizing Kathak grace ('Gajagamini walk').</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>L'Oréal Paris ambassador at the Cannes Film Festival.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Padmaavat (2018) / Heeramandi (2024)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-21" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #21 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Sanya Malhotra</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Authentic Curly-Haired Chic</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/sanya-malhotra.webp" alt="Sanya Malhotra" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Sanya Malhotra &middot; Source: Bollywood Hungama</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>February 25, 1992</td><td><strong>Birthplace</strong></td><td>Delhi, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Dangal (2016)</td><td><strong>Essential First Watch</strong></td><td><em>Pagglait (2021) / Dangal</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Authentic Curly-Haired Chic & Earthy Grace</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Babita Phogat in Dangal, Sandhya in Pagglait</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Gorgeous natural curls, athletic dancing mastery, radiant expressive face, and fearless character choices.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Critically acclaimed festival screenings from Sundance to TIFF.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Pagglait (2021) / Dangal</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-22" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #22 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Taapsee Pannu</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Unconventional Strength</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/taapsee-pannu.webp" alt="Taapsee Pannu" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Taapsee Pannu &middot; Source: Goodfon</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>August 1, 1987</td><td><strong>Birthplace</strong></td><td>New Delhi, India</td></tr>
+          <tr><td><strong>Acting Debut</strong></td><td>Jhummandi Naadam (2010) — Telugu</td><td><strong>Hindi Debut</strong></td><td>Chashme Baddoor (2013)</td></tr> <tr><td><strong>Essential First Watch</strong></td><td colspan="3"><em>Thappad (2020) / Pink</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Unconventional Strength & Modern Saree Edge</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Amrita in Thappad, Minal in Pink, Rumi in Manmarziyaan</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Fierce intelligent screen presence, athletic physique, and pioneering contemporary drape styling.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Leading figure in progressive women-centric Indian cinema.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Thappad (2020) / Pink</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-23" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #23 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Vaani Kapoor</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Sculpted Runway Glamour</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/vaani-kapoor.webp" alt="Vaani Kapoor" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Vaani Kapoor &middot; Source: Instant Bollywood</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>August 23, 1988</td><td><strong>Birthplace</strong></td><td>Delhi, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Shuddh Desi Romance (2013)</td><td><strong>Essential First Watch</strong></td><td><em>Chandigarh Kare Aashiqui (2021)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Sculpted Runway Glamour & High Slits</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Tara in SDR, Maanvi in Chandigarh Kare Aashiqui</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Endless model height, razor-sharp jawline, sensational dance stamina, and high-fashion red carpet swagger.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Top muse for leading Indian couture designers including Manish Malhotra.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Chandigarh Kare Aashiqui (2021)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-24" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #24 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Sonam Kapoor</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">The Undisputed Fashion Icon of Modern India</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/sonam-kapoor.webp" alt="Sonam Kapoor" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Sonam Kapoor &middot; Source: Bollywood Hungama</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>June 9, 1985</td><td><strong>Birthplace</strong></td><td>Mumbai, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Saawariya (2007)</td><td><strong>Essential First Watch</strong></td><td><em>Neerja (2016)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">The Undisputed Fashion Icon of Modern India</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Neerja Bhanot in Neerja, Zoya in Raanjhanaa</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Fearless sartorial avant-garde styling, towering aristocrat height, and pioneering international fashion alliances.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Regular fixture at Paris Haute Couture Week, Cannes, and Business of Fashion 500.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Neerja (2016)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-25" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #25 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Bhumi Pednekar</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Bold Experimental Glamour</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/bhumi-pednekar.webp" alt="Bhumi Pednekar" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Bhumi Pednekar &middot; Source: Filmibeat</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>July 18, 1989</td><td><strong>Birthplace</strong></td><td>Mumbai, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Dum Laga Ke Haisha (2015)</td><td><strong>Essential First Watch</strong></td><td><em>Dum Laga Ke Haisha (2015) / Badhaai Do</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Bold Experimental Glamour & Earthy Power</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Sandhya in DLKH, Sumi in Badhaai Do</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Dramatic chameleon transformations, deeply expressive Indian features, and climate activism advocacy.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>UNDP National Advocate for Sustainable Development Goals.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Dum Laga Ke Haisha (2015) / Badhaai Do</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-26" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #26 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Parineeti Chopra</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Spunk, Intellect</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/parineeti-chopra.webp" alt="Parineeti Chopra" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Parineeti Chopra &middot; Source: Filmibeat</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>October 22, 1988</td><td><strong>Birthplace</strong></td><td>Ambala, Haryana, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Ladies vs Ricky Bahl (2011)</td><td><strong>Essential First Watch</strong></td><td><em>Hasee Toh Phasee (2014) / Amar Singh Chamkila (2024)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Spunk, Intellect & Classic Punjabi Glow</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Meeta in Hasee Toh Phasee, Amarjot in Chamkila</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Triple honours degree from Manchester Business School, soulful playback singing voice, and radiant natural warmth.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>National Tourism Ambassador, critically lauded musical performances.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Hasee Toh Phasee (2014) / Amar Singh Chamkila (2024)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-27" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #27 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Pooja Hegde</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Statuesque Pan-India Elegance</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/pooja-hegde.webp" alt="Pooja Hegde" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Pooja Hegde &middot; Source: Wikimedia Commons</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>October 13, 1990</td><td><strong>Birthplace</strong></td><td>Mumbai, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting Debut</strong></td><td>Mugamoodi (2012) — Tamil</td><td><strong>Hindi Debut</strong></td><td>Mohenjo Daro (2016)</td></tr> <tr><td><strong>Essential First Watch</strong></td><td colspan="3"><em>Ala Vaikunthapurramuloo (2020)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Statuesque Pan-India Elegance</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Chaani in Mohenjo Daro, Amulya in Ala Vaikunthapurramuloo</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Miss Universe India 2010 runner-up, tall elegant frame, stunning smile, and effortless multilingual stardom.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Cannes Film Festival red carpet honoree.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Ala Vaikunthapurramuloo (2020)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-28" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #28 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Ananya Panday</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Gen-Z Trendsetter</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/ananya-panday.webp" alt="Ananya Panday" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Ananya Panday &middot; Source: Editorji</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>October 30, 1998</td><td><strong>Birthplace</strong></td><td>Mumbai, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Student of the Year 2 (2019)</td><td><strong>Essential First Watch</strong></td><td><em>Kho Gaye Hum Kahan (2023) / Gehraiyaan</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Gen-Z Trendsetter & Cool Minimalist</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Tia in Gehraiyaan, Ahana in Kho Gaye Hum Kahan, Bella in Call Me Bae</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Long model limbs, fresh youthful aesthetic, chic pastel styling, and rapid artistic maturity in contemporary urban cinema.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Youth ambassador for major global lifestyle labels and Paris Fashion Week attendee.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Kho Gaye Hum Kahan (2023) / Gehraiyaan</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-29" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #29 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Yami Gautam</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Pristine Pahadi Glow</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/yami-gautam.webp" alt="Yami Gautam" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Yami Gautam &middot; Source: Filmibeat</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>November 28, 1988</td><td><strong>Birthplace</strong></td><td>Bilaspur, Himachal Pradesh, India</td></tr>
+          <tr><td><strong>Acting Debut</strong></td><td>Ullasa Utsaha (2010) — Kannada</td><td><strong>Hindi Debut</strong></td><td>Vicky Donor (2012)</td></tr> <tr><td><strong>Essential First Watch</strong></td><td colspan="3"><em>A Thursday (2022) / Article 370 (2024)</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Pristine Pahadi Glow & Steely Sophistication</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Ashima in Vicky Donor, Naina in A Thursday, Zooni in Article 370</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Crystal-clear radiant skin, striking light brown eyes, and commanding dramatic intensity in high-stakes thrillers.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Leading force in commercially lucrative, content-driven modern Hindi cinema.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>A Thursday (2022) / Article 370 (2024)</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+  <div id="actress-30" style="border:1px solid var(--line); border-radius:14px; padding:1.8rem; margin:2rem 0; background:#fff;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem; border-bottom:1px solid #f0f0ef; padding-bottom:0.8rem;">
+      <div>
+        <span class="eyebrow">Rank #30 • Bollywood Icon</span>
+        <h3 style="margin:0.2rem 0 0; font-size:1.75rem;">Rani Mukerji</h3>
+      </div>
+      <div>
+        <span class="pill" style="background:var(--cream); color:var(--accent-dark); font-weight:800; border-color:var(--accent);">Husky-Voiced Bengal Empress</span>
+      </div>
+    </div>
+
+    <figure class="profile-photo" style="margin:0 0 1.2rem;">
+      <img src="/assets/most-beautiful-bollywood-actresses/rani-mukerji.webp" alt="Rani Mukerji" loading="lazy" decoding="async" style="width:100%; max-width:400px; border-radius:12px; display:block;">
+      <figcaption style="font-size:0.82rem; color:var(--muted); margin-top:0.45rem;">Photo: Rani Mukerji &middot; Source: Bollywood Hungama</figcaption>
+    </figure>
+
+    <h4>Quick Facts &amp; Career Highlights</h4>
+    <div class="table-scroll">
+      <table class="comparison-table" style="font-size:0.88rem;">
+        <tbody>
+          <tr><td><strong>Date of Birth</strong></td><td>March 21, 1978</td><td><strong>Birthplace</strong></td><td>Mumbai, Maharashtra, India</td></tr>
+          <tr><td><strong>Acting &amp; Hindi Debut</strong></td><td>Raja Ki Aayegi Baraat (1996)</td><td><strong>Essential First Watch</strong></td><td><em>Black (2005) / Hum Tum</em></td></tr>
+          <tr><td><strong>Signature Style</strong></td><td colspan="3">Husky-Voiced Bengal Empress & Traditional Sabyasachi Grace</td></tr>
+          <tr><td><strong>Iconic Roles</strong></td><td colspan="3">Michelle in Black, Rhea in Hum Tum, Shivani Shivaji Roy in Mardaani</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Why She Stands Out in Hindi Cinema</h4>
+    <p>Captivating hazel-green eyes, iconic husky voice, emotional mastery, and breathtaking traditional saree styling.</p>
+
+    <h4>Fashion, Red Carpet &amp; Global Impact</h4>
+    <p>Multiple Filmfare Best Actress record holder and Indian cinema cultural ambassador.</p>
+
+    <p style="font-size:0.88rem; color:var(--muted); background:#fdfdfd; padding:0.8rem; border-radius:8px; border-left:3px solid var(--line);">
+      <strong>Where to Start Watching:</strong> For new viewers, start with <em>Black (2005) / Hum Tum</em> to appreciate both her screen presence and acting talent.
+    </p>
+  </div>
+  
+</section>
+
+
+<section id="generational-breakdowns">
+  <h2>Bollywood Beauty Icons by Generation</h2>
+  <ul>
+    <li><strong>The 1990s Golden Era:</strong> Aishwarya Rai Bachchan, Madhuri Dixit, Rani Mukerji. Defined by opulent handloom sarees, expressive classical dance, and cinematic melodrama.</li>
+    <li><strong>The 2000s Global Glamour Wave:</strong> Kareena Kapoor Khan, Katrina Kaif, Priyanka Chopra Jonas, Anushka Sharma. Blended international high fashion, zero-size trends, and modern athletic empowerment.</li>
+    <li><strong>The 2010s Nuanced Powerhouses:</strong> Deepika Padukone, Alia Bhatt, Shraddha Kapoor, Kriti Sanon, Sonam Kapoor. Championed author-backed female characters, red-carpet daring, and international luxury representation.</li>
+    <li><strong>The 2020s New Wave:</strong> Kiara Advani, Triptii Dimri, Rashmika Mandanna, Janhvi Kapoor, Mrunal Thakur. Celebrate vintage Indian classical aesthetics, diverse regional roots, and digital authenticity.</li>
+  </ul>
+</section>
+
+
+<section id="style-aesthetics">
+  <h2>Style Archetypes: Sarees, Cannes &amp; Red-Carpet Magic</h2>
+  <div class="table-scroll">
+    <table class="comparison-table">
+      <thead>
+        <tr>
+          <th>Style Category</th>
+          <th>Iconic Leading Actresses</th>
+          <th>What Defines Their Look</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Timeless Saree Grace</strong></td><td>Deepika Padukone, Rani Mukerji</td><td>Regal Kanjeevarams, Sabyasachi silks, high-neck blouses, and temple jewelry.</td></tr>
+        <tr><td><strong>Cannes Red Carpet Royalty</strong></td><td>Aishwarya Rai Bachchan, Deepika Padukone, Sonam Kapoor</td><td>Architectural ballgowns, custom capes, and fearless international couture.</td></tr>
+        <tr><td><strong>Aristocratic Royal Heritage</strong></td><td>Aditi Rao Hydari, Sara Ali Khan</td><td>Delicate chikankari, heirloom shararas, and understated rawatan pearls.</td></tr>
+        <tr><td><strong>Modern Minimalist Chic</strong></td><td>Alia Bhatt, Anushka Sharma</td><td>Monochrome clean tailoring, fresh dewy makeup, and effortless airport looks.</td></tr>
+        <tr><td><strong>Athletic Siren &amp; Glamour</strong></td><td>Katrina Kaif, Disha Patani, Vaani Kapoor</td><td>Body-skimming gowns, high-slit silhouettes, and sculpted athletic poise.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+
+<section id="frequently-asked-questions" class="content-section faq">
+  <h2>Frequently Asked Questions About Bollywood Actresses</h2>
+  
+  <details>
+    <summary>1. Who is considered the most beautiful Bollywood actress in 2026?</summary>
+    <p>On VisitBest's comprehensive 2026 editorial ranking, <strong>Deepika Padukone</strong> holds the #1 position due to her combination of statuesque grace, iconic roles (<em>Piku</em>, <em>Padmaavat</em>), and unprecedented global fashion ambassadorships with Louis Vuitton and Cartier.</p>
+  </details>
+
+  <details>
+    <summary>2. Is Aishwarya Rai Bachchan still considered one of the most beautiful women in the world?</summary>
+    <p>Yes. Over three decades after winning Miss World in 1994, Aishwarya Rai Bachchan remains universally celebrated for her timeless classical facial symmetry, mesmerizing eyes, and enduring international red-carpet presence at the Cannes Film Festival.</p>
+  </details>
+
+  <details>
+    <summary>3. Which Bollywood actresses have won major international beauty pageants?</summary>
+    <p>Notable Miss World winners include Aishwarya Rai (1994) and Priyanka Chopra (2000). Sushmita Sen and Lara Dutta won Miss Universe in 1994 and 2000, respectively, while Dia Mirza won Miss Asia Pacific in 2000.</p>
+  </details>
+
+  <details>
+    <summary>4. What is the difference between Bollywood actresses and Indian actresses?</summary>
+    <p>Bollywood specifically refers to the Hindi-language film industry based in Mumbai. Indian cinema encompasses multiple vibrant regional film industries including Telugu (Tollywood), Tamil (Kollywood), Malayalam (Mollywood), and Kannada (Sandalwood). Many stars (such as Rashmika Mandanna and Tamannaah Bhatia) work successfully across multiple industries as pan-Indian stars.</p>
+  </details>
+
+  <details>
+    <summary>5. Who is the most beautiful new-generation Bollywood actress?</summary>
+    <p><strong>Triptii Dimri</strong> is widely celebrated as the breakthrough sensation of the current decade, winning widespread acclaim for her haunting vintage beauty in <em>Bulbbul</em> and <em>Qala</em> before achieving blockbuster stardom in <em>Animal</em>.</p>
+  </details>
+
+  <details>
+    <summary>6. Which Bollywood actress has the highest international fashion influence?</summary>
+    <p>Deepika Padukone, Priyanka Chopra Jonas, Alia Bhatt, and Sonam Kapoor lead international fashion, regularly representing global luxury brands including Louis Vuitton, Gucci, Bulgari, and Dior at the Met Gala and European fashion weeks.</p>
+  </details>
+</section>
+
+
+<section id="final-editorial-verdict">
+  <h2>Final Verdict: The Multi-Faceted Evolution of Bollywood Beauty</h2>
+  <div class="table-scroll">
+    <table class="comparison-table">
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>VisitBest Editorial Pick</th>
+          <th>Key Reason</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Overall #1</strong></td><td>Deepika Padukone</td><td>Unrivaled combination of elegance, global influence, and dramatic versatility.</td></tr>
+        <tr><td><strong>Timeless Classical Beauty</strong></td><td>Aishwarya Rai Bachchan</td><td>Three decades of unmatched international recognition and classical grace.</td></tr>
+        <tr><td><strong>Modern Screen Craft</strong></td><td>Alia Bhatt</td><td>National Award-winning emotional authenticity and minimalist global appeal.</td></tr>
+        <tr><td><strong>Global Cultural Icon</strong></td><td>Priyanka Chopra Jonas</td><td>Fearless trailblazer across Bollywood, Hollywood, and global charity.</td></tr>
+        <tr><td><strong>Sensational Rising Star</strong></td><td>Triptii Dimri</td><td>Haunting, soulful vintage Indian screen presence and meteoric box-office rise.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="button-row" style="margin:1.5rem 0;">
+    <a class="button button-primary" href="/category/actress/">Explore More Actress Guides</a>
+    <a class="button button-quiet" href="/search/?q=Bollywood">Search Bollywood Guides</a>
+  </div>
+</section></section><section class="lp-article"><h2>More Actresses Lists on VisitBest</h2><p>Continue exploring: <a href="/most-beautiful-british-actresses/">Top 10 Most Beautiful British Actresses</a>, <a href="/most-beautiful-south-korean-actresses/">Top 10 Most Beautiful South Korean Actresses</a> and <a href="/famous-thai-actress/">Famous Thai Actresses</a>.</p></section>`;
+
+const nativeSections = `<section class="lp-article"><p class="wp-block-paragraph">From Lily Gladstone&#8217;s history-making awards run to a new generation of Indigenous-led series, Native American actresses have shaped film and television for generations. This guide profiles 27 of them &#8212; Oscar nominees, franchise leads, voice artists, playwrights and advocates &#8212; with every career checked and updated to November 2026.</p><p class="wp-block-paragraph">A note on scope: inclusion follows documented Indigenous heritage &#8212; tribal citizenship or documented descent &#8212; as reported by reliable sources. Performers whose claimed affiliation is undocumented or disputed are not included, however often older lists repeated the claim.</p></section><section class="lp-article"><h2 class="wp-block-heading">Quick answer</h2>
+<ul><li>Twenty-seven actresses are profiled, in the list&rsquo;s established order, each with her photograph, career summary and sourced key facts.</li><li>The most decorated recent run belongs to Lily Gladstone, the first Native American to win the Golden Globe for Best Actress in a Drama and the first nominated for the Academy Award for Best Actress.</li><li>The newest franchise names include Amber Midthunder, who headlined <em>Prey</em>, and Alyssa Wapanat&acirc;hk, who plays White Sun in Netflix&rsquo;s <em>Little House on the Prairie</em>.</li><li>The longest career span runs from Geraldine Keams, who debuted in <em>The Outlaw Josey Wales</em> in 1976, to the streaming-era leads of <em>Dark Winds</em> and <em>Reservation Dogs</em>.</li><li>The list includes citizens of sovereign nations such as the Blackfeet Nation, the Cherokee Nation, the Navajo Nation and the Kahnaw&agrave;:ke Mohawk community.</li></ul>
+</section><section class="lp-article"><h2 class="wp-block-heading">Award firsts and milestones</h2>
+<ul><li><strong>1995:</strong> Irene Bedard provides the speaking voice and physical model for Disney&rsquo;s Pocahontas, the studio&rsquo;s first Native American princess.</li><li><strong>2008:</strong> Misty Upham wins Best Supporting Actress at the American Indian Film Festival and an Independent Spirit Award nomination for <em>Frozen River</em>.</li><li><strong>2020:</strong> Nyla Rose becomes the first transgender wrestler to win a world championship in a major United States promotion, alongside her acting work.</li><li><strong>2022:</strong> Amber Midthunder becomes the first Indigenous actor to headline a major franchise film, leading <em>Prey</em>.</li><li><strong>2024:</strong> Lily Gladstone becomes the first Native American to win the Golden Globe for Best Actress in a Drama and the first nominated for the Best Actress Oscar.</li></ul>
+</section><section class="lp-article"><h2 class="wp-block-heading">The new generation</h2>
+<p>A generation of Indigenous-led series has changed who gets cast and who gets to create. <em>Reservation Dogs</em>, <em>Dark Winds</em> and <em>Little Bird</em> all put Native actresses at the centre, several of them writing and directing as well as performing.</p>
+<ul><li>Devery Jacobs played Elora Danan in <em>Reservation Dogs</em> and also wrote and directed on the series.</li><li>Jessica Matten leads <em>Dark Winds</em> as Sergeant Bernadette Manuelito; season three premiered in March 2025.</li><li>Elle-M&aacute;ij&aacute; Tailfeathers directed the first three episodes of <em>Little Bird</em>, winning Directors Guild of Canada and Canadian Screen Award honours.</li><li>Kaniehtiio Horn wrote, directed and starred in <em>Seeds</em> (2024), which premiered at the Toronto International Film Festival.</li></ul>
+</section><section class="lp-article"><h2 class="wp-block-heading">How this list was researched</h2>
+<ul><li>Every profile was rewritten from fresh research carried out in November 2026, using official biographies, major entertainment press and award bodies.</li><li>Tribal affiliation or nation is stated only where a reliable source documents it; where none could be found, the profile records that honestly.</li><li>Earlier versions of this list carried unsourced tables of net worth, zodiac signs and relationship status. Those have been removed in full.</li><li>Each actress keeps the photograph published with her profile. Where the stored photograph could not be confidently matched to its subject, that is flagged in the pack&rsquo;s editorial report.</li></ul> In the November 2026 rebuild, entries whose Indigenous affiliation could not be documented, was disputed by family or researchers, or belonged to Indigenous peoples of South America rather than Native American nations were removed; the list now profiles 27 actresses.
+</section><section class="lp-article"><h2 class="wp-block-heading">The 27 actresses at a glance</h2>
+<table><thead><tr><th>#</th><th>Actress</th><th>Heritage or nation (as sourced)</th><th>Best known for</th></tr></thead><tbody><tr><td>1</td><td>Lily Gladstone</td><td>Piegan Blackfeet and Nez Perce descent</td><td><em>Killers of the Flower Moon</em></td></tr><tr><td>2</td><td>Elle-Máijá Tailfeathers</td><td>Kainai First Nation (Blood Tribe) and S&aacute;mi heritage</td><td><em>The Body Remembers When the World Broke Open</em>; <em>Little Bird</em></td></tr><tr><td>3</td><td>Tantoo Cardinal</td><td>Cree and M&eacute;tis heritage</td><td><em>Dances with Wolves</em>; <em>Killers of the Flower Moon</em></td></tr><tr><td>4</td><td>Irene Bedard</td><td>I&ntilde;upiaq and Yup&rsquo;ik mother, Cree and French father; citizen of the Native Village of Koyuk</td><td>Voice of Disney&rsquo;s <em>Pocahontas</em></td></tr><tr><td>5</td><td>Michelle Thrush</td><td>Cree</td><td><em>Blackstone</em></td></tr><tr><td>6</td><td>Carmen Moore</td><td>Wet&rsquo;suwet&rsquo;en heritage; registered with Hagwilget Village First Nation</td><td><em>Blackstone</em>; <em>Arctic Air</em></td></tr><tr><td>7</td><td>Kaniehtiio Horn</td><td>Kahnawake Mohawk</td><td><em>Letterkenny</em>; <em>Seeds</em></td></tr><tr><td>8</td><td>Devery Jacobs</td><td>Kanien&rsquo;keh&aacute;:ka (Mohawk) of Kahnaw&agrave;:ke</td><td><em>Reservation Dogs</em></td></tr><tr><td>9</td><td>Jennifer Podemski</td><td>Anishinaabe (Muscowpetung Saulteux Nation) and Ashkenazi Jewish heritage</td><td>Co-creator of <em>Little Bird</em>; <em>Empire of Dirt</em></td></tr><tr><td>10</td><td>Misty Upham</td><td>Member of the Blackfeet Nation</td><td><em>Frozen River</em>; <em>August: Osage County</em></td></tr><tr><td>11</td><td>Tonantzin Carmelo</td><td>Tongva and Kumeyaay descent</td><td><em>Into the West</em>; <em>La Brea</em>; <em>Dark Winds</em></td></tr><tr><td>12</td><td>Julia Jones</td><td>Choctaw and Chickasaw descent through her father</td><td><em>The Twilight Saga</em>; <em>Dexter: New Blood</em></td></tr><tr><td>13</td><td>Amber Midthunder</td><td>Citizen of the Fort Peck Assiniboine and Sioux Tribes</td><td><em>Prey</em></td></tr><tr><td>14</td><td>Sheila May Tousey</td><td>Menominee and Stockbridge-Munsee descent</td><td><em>Thunderheart</em></td></tr><tr><td>15</td><td>Kimberly Norris Guerrero</td><td>Citizen of the Confederated Tribes of the Colville Reservation; Salish-Kootenai heritage</td><td><em>Seinfeld</em>; professor at UC Riverside</td></tr><tr><td>16</td><td>DeLanna Studi</td><td>Citizen of the Cherokee Nation</td><td><em>Dreamkeeper</em>; <em>And So We Walked</em></td></tr><tr><td>17</td><td>Alex Rice</td><td>Mohawk of Kahnaw&agrave;:ke</td><td>Sue Clearwater in <em>The Twilight Saga</em></td></tr><tr><td>18</td><td>Crystle Lightning</td><td>Enoch Cree Nation</td><td><em>Trickster</em></td></tr><tr><td>19</td><td>Carla-Rae Beshaw</td><td>Seneca and Mohawk descent, per published biographies</td><td><em>We Shall Remain</em>; <em>Bones of Crows</em></td></tr><tr><td>20</td><td>Elaine Miles</td><td>Enrolled citizen of the Confederated Tribes of the Umatilla Indian Reservation; Cayuse and Nez Perce ancestry</td><td><em>Northern Exposure</em></td></tr><tr><td>21</td><td>Karina Lombard</td><td>Lakota mother</td><td><em>Legends of the Fall</em>; <em>The L Word</em></td></tr><tr><td>22</td><td>Alyssa Wapanatâhk</td><td>Member of the Bigstone Cree Nation</td><td>Tiger Lily in <em>Peter Pan &amp; Wendy</em></td></tr><tr><td>23</td><td>Jessica Matten</td><td>M&eacute;tis</td><td><em>Dark Winds</em></td></tr><tr><td>24</td><td>Geraldine Keams</td><td>Citizen of the Navajo Nation</td><td><em>The Outlaw Josey Wales</em></td></tr><tr><td>25</td><td>Shauna Baker</td><td>Carrier (Dakelh), of the Stellat&rsquo;en First Nation</td><td>The Baker Twins; <em>Smallville</em></td></tr><tr><td>26</td><td>Nyla Rose</td><td>Oneida ancestry</td><td>AEW Women&rsquo;s World Champion; <em>The Switch</em></td></tr><tr><td>27</td><td>Ashley Callingbull</td><td>Member of the Enoch Cree Nation</td><td>Mrs. Universe 2015; Miss Universe Canada 2024</td></tr></tbody></table>
+<h2 class="wp-block-heading">The 27 actresses, profiled</h2><h3 class="wp-block-heading">1. Lily Gladstone</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/b394427e4f5e-1.jpg" alt="Lily Gladstone" class="wp-image-9805" /></figure>
+<p>Lily Gladstone is of Piegan Blackfeet and Nez Perce descent and was raised on the Blackfeet Reservation in Montana. After years of independent-film work, her performance as Mollie Burkhart in Martin Scorsese&rsquo;s <em>Killers of the Flower Moon</em> (2023) made awards history on three fronts.</p>
+<p>She became the first Native American to win the Golden Globe for Best Actress in a Drama, the first to win the Screen Actors Guild Award for a leading film role, and the first nominated for the Academy Award for Best Actress. She followed it with an Emmy nomination for <em>Under the Bridge</em> (2024) and a starring role in <em>The Wedding Banquet</em> (2025).</p>
+<ul><li><strong>Heritage:</strong> Piegan Blackfeet and Nez Perce descent; raised on the Blackfeet Reservation</li><li><strong>Breakthrough role:</strong> Mollie Burkhart in <em>Killers of the Flower Moon</em> (2023)</li><li><strong>Awards firsts:</strong> First Native American to win the Golden Globe for Best Actress (Drama) and the first nominated for the Best Actress Oscar</li><li><strong>Recent work:</strong> <em>Under the Bridge</em> (2024); <em>Fancy Dance</em>; <em>The Wedding Banquet</em> (2025)</li></ul>
+<h3 class="wp-block-heading">2. Elle-Máijá Tailfeathers</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/6dba3ee445f0-2.jpg" alt="Elle-Máijá Tailfeathers" class="wp-image-9806" /></figure>
+<p>Elle-M&aacute;ij&aacute; Apiniskim Tailfeathers is a member of the Kainai First Nation (Blood Tribe) of the Blackfoot Confederacy and is also S&aacute;mi, from U&#331;&aacute;rga in Norway. She works as an actor, writer and director, and co-wrote, co-directed and starred in <em>The Body Remembers When the World Broke Open</em>, which won Canadian Screen Awards for direction and screenplay.</p>
+<p>Her acting credits include <em>Night Raiders</em> and <em>Blood Quantum</em>. Behind the camera she directed the acclaimed documentary <em>K&iacute;mmapiiyipitssini: The Meaning of Empathy</em> and the first three episodes of <em>Little Bird</em>, winning a Directors Guild of Canada Award in 2023 and a Canadian Screen Award in 2024. She starred in <em>Sweet Angel Baby</em> (2024).</p>
+<ul><li><strong>Nation:</strong> Member of the Kainai First Nation (Blood Tribe), Blackfoot Confederacy</li><li><strong>Heritage:</strong> Blackfoot and S&aacute;mi (from U&#331;&aacute;rga, Norway)</li><li><strong>Known for:</strong> <em>The Body Remembers When the World Broke Open</em>; <em>Night Raiders</em></li><li><strong>Directing:</strong> First three episodes of <em>Little Bird</em>; DGC Award 2023 and Canadian Screen Award 2024</li></ul>
+<h3 class="wp-block-heading">3. Tantoo Cardinal</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/4dc2f85d0a34-4.jpg" alt="Tantoo Cardinal" class="wp-image-9808" /></figure>
+<p>Tantoo Cardinal, born on 20 July 1950 in Anzac, Alberta, is a Cree and M&eacute;tis actor whose career spans five decades of Canadian and American screen work. She played Black Shawl in <em>Dances with Wolves</em>, appeared in <em>Legends of the Fall</em> and <em>Smoke Signals</em>, and was appointed a Member of the Order of Canada in 2009.</p>
+<p>Younger audiences know her as Lizzie Q in <em>Killers of the Flower Moon</em> (2023) and from Marvel&rsquo;s <em>Echo</em> (2024). In 2021 she founded the Tap Root Actors Academy on the Kikino M&eacute;tis Settlement to train new Indigenous performers.</p>
+<ul><li><strong>Born:</strong> 20 July 1950, Anzac (Fort McMurray), Alberta</li><li><strong>Heritage:</strong> Cree and M&eacute;tis</li><li><strong>Honours:</strong> Member of the Order of Canada (2009)</li><li><strong>Recent work:</strong> Lizzie Q in <em>Killers of the Flower Moon</em> (2023); <em>Echo</em> (2024)</li></ul>
+<h3 class="wp-block-heading">4. Irene Bedard</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="767" height="1000" src="/assets/native-american-actresses/irene-bedard.jpg" alt="Irene Bedard" /></figure>
+<p>Irene Bedard was born on 22 July 1967 in Anchorage, Alaska, to an I&ntilde;upiaq and Yup&rsquo;ik mother and a Cree and French father, and is an enrolled citizen of the Native Village of Koyuk. She provided both the speaking voice and the physical model for Disney&rsquo;s <em>Pocahontas</em> (1995), returning for the 1998 sequel and a cameo in <em>Ralph Breaks the Internet</em> (2018).</p>
+<p>On screen she played Suzy Song in <em>Smoke Signals</em> (1998) and appeared in <em>Alaska Daily</em> (2022). In 2024 she joined Netflix&rsquo;s live-action <em>Avatar: The Last Airbender</em> as Yagoda.</p>
+<ul><li><strong>Born:</strong> 22 July 1967, Anchorage, Alaska</li><li><strong>Heritage:</strong> I&ntilde;upiaq and Yup&rsquo;ik mother; Cree and French father</li><li><strong>Citizenship:</strong> Enrolled citizen of the Native Village of Koyuk</li><li><strong>Known for:</strong> Voice and model for <em>Pocahontas</em> (1995); <em>Smoke Signals</em></li><li><strong>Recent work:</strong> Yagoda in <em>Avatar: The Last Airbender</em> (2024)</li></ul>
+<h3 class="wp-block-heading">5. Michelle Thrush</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/9eaa579e7f3b-11.jpg" alt="Michelle Thrush" class="wp-image-9815" /></figure>
+<p>Michelle Thrush is a Cree actor born on 6 February 1967 in Calgary, Alberta. She won the Gemini Award for Best Performance by an Actress in a Continuing Leading Dramatic Role in 2011 for playing Gail Stoney in <em>Blackstone</em>, and held recurring roles in <em>North of 60</em> and <em>Arctic Air</em>.</p>
+<p>She starred opposite Benicio del Toro in <em>Jimmy P: Psychotherapy of a Plains Indian</em>, appeared in <em>Prey</em> (2022), and was named a Distinguished Artist at the 2023 Lieutenant Governor of Alberta Arts Awards. Her one-woman stage show <em>Inner Elder</em> played Vancouver&rsquo;s Firehall Arts Centre in May 2025.</p>
+<ul><li><strong>Born:</strong> 6 February 1967, Calgary, Alberta</li><li><strong>Nation:</strong> Cree</li><li><strong>Honours:</strong> Gemini Award for <em>Blackstone</em> (2011); Alberta arts Distinguished Artist (2023)</li><li><strong>Known for:</strong> <em>Blackstone</em>; <em>Arctic Air</em>; <em>Jimmy P.</em></li><li><strong>Recent work:</strong> <em>Prey</em> (2022); <em>Inner Elder</em> on stage (2025)</li></ul>
+<h3 class="wp-block-heading">6. Carmen Moore</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/1191fe1e5ce7-13.jpg" alt="Carmen Moore" class="wp-image-9817" /></figure>
+<p>Carmen Moore, born on 24 December 1972, is of Wet&rsquo;suwet&rsquo;en heritage and is registered with the Hagwilget Village First Nation in Hazelton, British Columbia. She led the APTN drama <em>Blackstone</em> as Leona Stoney from 2011 to 2015, winning three Leo Awards for Best Lead Performance by a Female in a Dramatic Series.</p>
+<p>She played Loreen Cassway in <em>Arctic Air</em> and Wahkatiiosta in season four of <em>Outlander</em>. Recent credits include the series <em>Allegiance</em> (2024&ndash;) and voice work in <em>Jurassic World: Chaos Theory</em> (2024&ndash;25), plus the 2025 film <em>Meadowlarks</em>.</p>
+<ul><li><strong>Born:</strong> 24 December 1972</li><li><strong>Nation:</strong> Wet&rsquo;suwet&rsquo;en; registered with the Hagwilget Village First Nation</li><li><strong>Honours:</strong> Three Leo Awards for Best Lead Performance (<em>Blackstone</em>)</li><li><strong>Known for:</strong> <em>Blackstone</em>; <em>Arctic Air</em>; <em>Outlander</em></li><li><strong>Recent work:</strong> <em>Allegiance</em>; <em>Jurassic World: Chaos Theory</em>; <em>Meadowlarks</em> (2025)</li></ul>
+<h3 class="wp-block-heading">7. Kaniehtiio Horn</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="573" height="1000" src="/assets/native-american-actresses/kaniehtiio-horn.jpg" alt="Kaniehtiio Horn" /></figure>
+<p>Kaniehtiio Horn is a Kahnawake Mohawk actor born on 8 November 1985. She is best known as Tanis in the comedy <em>Letterkenny</em> (2016&ndash;23), a role that won her the Canadian Screen Award for Best Supporting Actress in a Comedy in 2022, and as Deer Lady in <em>Reservation Dogs</em>.</p>
+<p>In 2024 she stepped behind the camera, writing, directing and starring in the feature film <em>Seeds</em>, which premiered at the Toronto International Film Festival and won her a Directors Guild of Canada Award.</p>
+<ul><li><strong>Born:</strong> 8 November 1985</li><li><strong>Nation:</strong> Kahnawake Mohawk</li><li><strong>Known for:</strong> Tanis in <em>Letterkenny</em>; Deer Lady in <em>Reservation Dogs</em></li><li><strong>Honours:</strong> Canadian Screen Award, Best Supporting Actress in a Comedy (2022)</li><li><strong>Recent work:</strong> Wrote, directed and starred in <em>Seeds</em> (2024)</li></ul>
+<h3 class="wp-block-heading">8. Devery Jacobs</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/3804e427d50c-16.jpg" alt="Devery Jacobs" class="wp-image-9820" /></figure>
+<p>Kawenn&aacute;here Devery Jacobs is Kanien&rsquo;keh&aacute;:ka (Mohawk) from Kahnaw&agrave;:ke, of the Bear Clan, born on 8 August 1993. She broke through in <em>Rhymes for Young Ghouls</em> (2013), earning a Canadian Screen Award nomination, and reached a worldwide audience as Elora Danan in <em>Reservation Dogs</em> (2021&ndash;23), where she also wrote and directed.</p>
+<p>Her <em>Reservation Dogs</em> work brought Critics&rsquo; Choice nominations in 2023 and 2024. She played Bonnie in Marvel&rsquo;s <em>Echo</em> (2024), voiced Kahhori in <em>What If&hellip;?</em>, starred in and produced the cheerleading drama <em>Backspot</em>, and appears as Donna in <em>Oh. What. Fun.</em> (2025).</p>
+<ul><li><strong>Born:</strong> 8 August 1993</li><li><strong>Nation:</strong> Kanien&rsquo;keh&aacute;:ka (Mohawk) of Kahnaw&agrave;:ke, Bear Clan</li><li><strong>Known for:</strong> Elora Danan in <em>Reservation Dogs</em> (also writer and director)</li><li><strong>Honours:</strong> Critics&rsquo; Choice nominations (2023, 2024)</li><li><strong>Recent work:</strong> <em>Echo</em> (2024); <em>Backspot</em>; <em>Oh. What. Fun.</em> (2025)</li></ul>
+<h3 class="wp-block-heading">9. Jennifer Podemski</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="717" height="1000" src="/assets/native-american-actresses/jennifer-podemski.jpg" alt="Jennifer Podemski" /></figure>
+<p>Jennifer Podemski is an Anishinaabe (Muscowpetung Saulteux Nation) and Ashkenazi Jewish actor and producer who broke through as Sadie in <em>Dance Me Outside</em>. Deciding that Indigenous stories needed Indigenous producers, she co-founded Big Soul Productions in 1999 &mdash; Canada&rsquo;s first full-service Indigenous-owned production company &mdash; and launched Redcloud Studios in 2005.</p>
+<p>She produced and starred in <em>Empire of Dirt</em> and co-created <em>Little Bird</em> (2023), which became the most nominated drama series in Canadian Screen Awards history. In 2020 she founded the Shine Network Institute to advance Indigenous women in the screen industries, and in June 2025 she received the inaugural Norman Jewison Founder&rsquo;s Council Award at the Canadian Film Centre gala.</p>
+<ul><li><strong>Heritage:</strong> Anishinaabe (Muscowpetung Saulteux Nation) and Ashkenazi Jewish</li><li><strong>Companies:</strong> Co-founded Big Soul Productions (1999); founded Redcloud Studios (2005)</li><li><strong>Known for:</strong> <em>Empire of Dirt</em>; co-creator of <em>Little Bird</em> (2023)</li><li><strong>Advocacy:</strong> Founded the Shine Network Institute (2020)</li><li><strong>Honours:</strong> Norman Jewison Founder&rsquo;s Council Award, Canadian Film Centre (2025)</li></ul>
+<h3 class="wp-block-heading">10. Misty Upham</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/838c8af9db73-18.jpg" alt="Misty Upham" class="wp-image-9822" /></figure>
+<p>Misty Upham (6 July 1982 &ndash; 5 October 2014) was a member of the Blackfeet Nation, born in Kalispell, Montana and raised in Auburn, Washington. Her performance as Lila Littlewolf in <em>Frozen River</em> (2008) won her Best Supporting Actress at the American Indian Film Festival and a nomination for the Independent Spirit Award for Best Supporting Female.</p>
+<p>She went on to play Johnna in <em>August: Osage County</em> (2013) and to appear in <em>Jimmy P.</em> and <em>Django Unchained</em>. Upham died in October 2014, aged 32; after she went missing in Auburn, her body was found eleven days later, and the King County Medical Examiner recorded her death as caused by blunt-force injuries to the head and torso.</p>
+<ul><li><strong>Born:</strong> 6 July 1982, Kalispell, Montana</li><li><strong>Died:</strong> 5 October 2014, Auburn, Washington, aged 32</li><li><strong>Nation:</strong> Member of the Blackfeet Nation</li><li><strong>Known for:</strong> Lila Littlewolf in <em>Frozen River</em> (2008); Johnna in <em>August: Osage County</em></li><li><strong>Honours:</strong> Best Supporting Actress, American Indian Film Festival; Independent Spirit Award nomination</li></ul>
+<h3 class="wp-block-heading">11. Tonantzin Carmelo</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/d4da4568fd99-19.jpg" alt="Tonantzin Carmelo" class="wp-image-9823" /></figure>
+<p>Tonantzin Carmelo descends on her mother&rsquo;s side from the Tongva and Kumeyaay peoples of Southern California and grew up in Orange County. Her portrayal of Thunder Heart Woman in Steven Spielberg&rsquo;s miniseries <em>Into the West</em> (2005) earned her a Screen Actors Guild Award nomination.</p>
+<p>She played Paara across <em>La Brea</em> (2021&ndash;24) and appeared in <em>The English</em> (2022). In 2025 she guest-starred as Border Patrol Agent Eleanda Garza in season three of <em>Dark Winds</em>. She is also a member of the Tongva Language Committee for Revitalization.</p>
+<ul><li><strong>Heritage:</strong> Tongva and Kumeyaay descent (mother&rsquo;s side)</li><li><strong>Known for:</strong> Thunder Heart Woman in <em>Into the West</em> (2005)</li><li><strong>Honours:</strong> Screen Actors Guild Award nomination for <em>Into the West</em></li><li><strong>Recent work:</strong> <em>La Brea</em> (2021&ndash;24); <em>Dark Winds</em> season 3 (2025)</li><li><strong>Advocacy:</strong> Member of the Tongva Language Committee for Revitalization</li></ul>
+<h3 class="wp-block-heading">12. Julia Jones</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="769" height="1000" src="/assets/native-american-actresses/julia-jones.jpg" alt="Julia Jones" /></figure>
+<p>Julia Jones was born on 23 January 1981 in Boston, Massachusetts. Her mother is of English descent and her father, in her own account, &ldquo;is part Choctaw, Chickasaw, and African-American&rdquo;. She is best known as Leah Clearwater in <em>The Twilight Saga</em> films (2010&ndash;12).</p>
+<p>She played police chief Angela Bishop opposite Michael C. Hall in <em>Dexter: New Blood</em> (2021&ndash;22) and Kohana in the acclaimed <em>Westworld</em> episode &ldquo;Kiksuya&rdquo;. In 2024 she portrayed Chafa, the first Choctaw, in Marvel&rsquo;s <em>Echo</em>.</p>
+<ul><li><strong>Born:</strong> 23 January 1981, Boston, Massachusetts</li><li><strong>Heritage:</strong> Choctaw, Chickasaw and African-American descent through her father; English through her mother</li><li><strong>Known for:</strong> Leah Clearwater in <em>The Twilight Saga</em></li><li><strong>Recent work:</strong> <em>Dexter: New Blood</em> (2021&ndash;22); Chafa in <em>Echo</em> (2024)</li></ul>
+<h3 class="wp-block-heading">13. Amber Midthunder</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/13e8590c1cda-23.jpg" alt="Amber Midthunder" class="wp-image-9827" /></figure>
+<p>Amber Midthunder is a citizen of the Fort Peck Assiniboine and Sioux Tribes in Montana and was born on the Navajo Nation in New Mexico. After roles in <em>Legion</em> and <em>Roswell, New Mexico</em>, she carried the <em>Predator</em> prequel <em>Prey</em> (2022) as the Comanche hunter Naru &mdash; the first Indigenous actor to headline a major franchise film.</p>
+<p>In March 2025 she had two films released on the same day, playing Sherry in the action comedy <em>Novocaine</em> and appearing in <em>Opus</em>.</p>
+<ul><li><strong>Citizenship:</strong> Citizen of the Fort Peck Assiniboine and Sioux Tribes, Montana</li><li><strong>Born:</strong> On the Navajo Nation, New Mexico</li><li><strong>Known for:</strong> Naru in <em>Prey</em> (2022)</li><li><strong>Milestone:</strong> First Indigenous actor to headline a major franchise film</li><li><strong>Recent work:</strong> <em>Novocaine</em> and <em>Opus</em> (both 2025)</li></ul>
+<h3 class="wp-block-heading">14. Sheila May Tousey</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/13edec4b6c13-25.jpg" alt="Sheila May Tousey" class="wp-image-9829" /></figure>
+<p>Sheila May Tousey was born on 4 June 1959 in Keshena, Wisconsin, and is of Menominee and Stockbridge-Munsee descent, raised on both reservations. She first planned a legal career at the University of New Mexico before switching to theatre, then trained in the graduate acting programme at New York University&rsquo;s Tisch School of the Arts.</p>
+<p>Her first film role was Maggie Eagle Bear in <em>Thunderheart</em> (1992). She went on to appear in <em>Silent Tongue</em>, <em>Ravenous</em>, four adaptations of Tony Hillerman&rsquo;s novels including <em>Coyote Waits</em>, and the miniseries <em>Into the West</em> (2005).</p>
+<ul><li><strong>Born:</strong> 4 June 1959, Keshena, Wisconsin</li><li><strong>Heritage:</strong> Menominee and Stockbridge-Munsee descent; raised on both reservations</li><li><strong>Training:</strong> University of New Mexico; NYU Tisch School of the Arts</li><li><strong>Known for:</strong> Maggie Eagle Bear in <em>Thunderheart</em> (1992)</li><li><strong>Other work:</strong> Tony Hillerman adaptations; <em>Into the West</em> (2005)</li></ul>
+<h3 class="wp-block-heading">15. Kimberly Norris Guerrero</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/cc613b4d832d-29.jpg" alt="Kimberly Norris Guerrero" class="wp-image-9833" /></figure>
+<p>Kimberly Norris Guerrero, born in Oklahoma in 1967, is a citizen of the Confederated Tribes of the Colville Reservation and also has Salish-Kootenai heritage. On screen she is best known as Winona, Jerry&rsquo;s girlfriend, in the <em>Seinfeld</em> episode &ldquo;The Cigar Store Indian&rdquo; (1993), and she has twice played Cherokee leader Wilma Mankiller. On stage she originated the role of Johnna in the Broadway production of <em>August: Osage County</em>.</p>
+<p>She now combines acting with academia: as of September 2025 she is a professor in the Department of Theatre, Film and Digital Production at the University of California, Riverside. Her recent guest credits include <em>It: Welcome to Derry</em>.</p>
+<ul><li><strong>Born:</strong> 1967, Oklahoma</li><li><strong>Citizenship:</strong> Citizen of the Confederated Tribes of the Colville Reservation; Salish-Kootenai heritage</li><li><strong>Known for:</strong> Winona in <em>Seinfeld</em> (1993); twice played Wilma Mankiller</li><li><strong>Stage:</strong> Originated Johnna in <em>August: Osage County</em> on Broadway</li><li><strong>Current role:</strong> Professor at the University of California, Riverside</li></ul>
+<h3 class="wp-block-heading">16. DeLanna Studi</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/e8b631b35a08-31.jpg" alt="DeLanna Studi" class="wp-image-9835" /></figure>
+<p>DeLanna Studi is a citizen of the Cherokee Nation, born on 4 June 1976 in Muldrow, Oklahoma, and a niece of the actor Wes Studi. She played Talks A Lot in <em>Dreamkeeper</em> (2003), winning the American Indian Movie Award for Best Supporting Actress, and appeared in <em>Edge of America</em> and <em>Shameless</em>.</p>
+<p>In 2015 she retraced the Trail of Tears with her father along the route their family was forced to walk; the journey became her solo play <em>And So We Walked</em>. She is the Artistic Director of Native Voices at the Autry, chairs SAG-AFTRA&rsquo;s National Native Americans Committee, and was named a USA Fellow in 2022.</p>
+<ul><li><strong>Born:</strong> 4 June 1976, Muldrow, Oklahoma</li><li><strong>Citizenship:</strong> Citizen of the Cherokee Nation</li><li><strong>Known for:</strong> Talks A Lot in <em>Dreamkeeper</em> (2003)</li><li><strong>Theatre:</strong> Author and performer of <em>And So We Walked</em></li><li><strong>Roles off screen:</strong> Artistic Director of Native Voices at the Autry; chair of SAG-AFTRA&rsquo;s National Native Americans Committee; USA Fellow (2022)</li></ul>
+<h3 class="wp-block-heading">17. Alex Rice</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/7c32b8de970f-32.jpg" alt="Alex Rice" class="wp-image-9836" /></figure>
+<p>Alexandrea Kawisenhawe Rice was born into a Kanien&rsquo;kehaka (Mohawk) family on the Kahnawake reserve in Quebec and spent much of her childhood in Brooklyn, New York. She is perhaps best known as Janet Pete in the PBS adaptations of Tony Hillerman&rsquo;s novels &mdash; <em>Skinwalkers</em> (2002), <em>Coyote Waits</em> (2003) and <em>A Thief of Time</em> (2004) &mdash; winning the American Indian Film Institute&rsquo;s Best Actress award for <em>Coyote Waits</em>.</p>
+<p>She reached a global audience as Sue Clearwater, mother of Leah and Seth, in <em>The Twilight Saga: Eclipse</em> (2010) and both parts of <em>Breaking Dawn</em> (2011&ndash;12).</p>
+<ul><li><strong>Born:</strong> Kahnawake, Quebec</li><li><strong>Nation:</strong> Kanien&rsquo;kehaka (Mohawk), Kahnaw&agrave;:ke</li><li><strong>Known for:</strong> Janet Pete in the Tony Hillerman films; Sue Clearwater in <em>The Twilight Saga</em></li><li><strong>Honours:</strong> Best Actress, American Indian Film Institute, for <em>Coyote Waits</em> (2003)</li></ul>
+<h3 class="wp-block-heading">18. Crystle Lightning</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="376" height="1000" src="/assets/native-american-actresses/crystle-lightning.jpg" alt="Crystle Lightning" /></figure>
+<p>Crystle Lea Lightning, born on 5 February 1981 in Edmonton, Alberta, is an artist of the Enoch Cree Nation and the daughter of filmmaker Georgina Lightning. She won the Canadian Screen Award for Best Actress in a Drama Series in 2021 for playing Maggie in <em>Trickster</em>, acting opposite her own mother &mdash; three generations of her family appeared in the series.</p>
+<p>Her credits since include <em>Three Pines</em>, <em>Lawmen: Bass Reeves</em>, <em>Rutherford Falls</em> and <em>Fancy Dance</em>, alongside work as a musician, DJ and hip-hop MC. In September 2026 her mother Georgina died in an accident at a rodeo on the Enoch Cree Nation, where the community mourned her as a trailblazer of Indigenous cinema.</p>
+<ul><li><strong>Born:</strong> 5 February 1981, Edmonton, Alberta</li><li><strong>Nation:</strong> Enoch Cree Nation</li><li><strong>Family:</strong> Daughter of filmmaker Georgina Lightning; sister of actor Cody Lightning</li><li><strong>Honours:</strong> Canadian Screen Award, Best Actress in a Drama Series, for <em>Trickster</em> (2021)</li><li><strong>Known for:</strong> <em>Trickster</em>; <em>Three Pines</em>; <em>Fancy Dance</em></li></ul>
+<h3 class="wp-block-heading">19. Carla-Rae Beshaw</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/c318836079f0-34.jpg" alt="Carla-Rae Beshaw" class="wp-image-9838" /></figure>
+<p>Carla-Rae Beshaw is a New York-born stage and screen actor whose professional r&eacute;sum&eacute; lists the lead role of Susanna Ridge in the PBS series <em>We Shall Remain</em>, a Lenape medicine woman in the 2007 <em>New Amsterdam</em> pilot, and Mrs. Tihoobaanii in ABC&rsquo;s <em>Scoundrels</em>. More recently she played Older Aline Spears in <em>Bones of Crows</em>, and her stage work includes productions with Native Voices at the Autry in Los Angeles.</p>
+<p>Published biographies describe Beshaw as being of Seneca and Mohawk descent. Coverage of her career is limited to professional listings and biographical summaries, so this profile is kept to those recorded facts.</p>
+<ul><li><strong>Background:</strong> Born in New York; Seneca and Mohawk descent per published biographies</li><li><strong>Known for:</strong> Susanna Ridge in <em>We Shall Remain</em> (PBS)</li><li><strong>Television:</strong> <em>New Amsterdam</em> pilot; <em>Scoundrels</em>; <em>Bones of Crows</em></li><li><strong>Stage:</strong> Productions with Native Voices at the Autry</li><li><strong>Source note:</strong> Facts drawn from her professional r&eacute;sum&eacute; and biographical listings</li></ul>
+<h3 class="wp-block-heading">20. Elaine Miles</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/773fc55ac392-35.jpg" alt="Elaine Miles" class="wp-image-9839" /></figure>
+<p>Elaine Miles was born on 7 April 1960 in Pendleton, Oregon, and is an enrolled citizen of the Confederated Tribes of the Umatilla Indian Reservation, of Cayuse and Nez Perce ancestry. She had never acted when she drove her mother to an audition and was spotted in the waiting room; the part her mother sought, Marilyn Whirlwind in <em>Northern Exposure</em>, went to her, and she played it for all six seasons (1990&ndash;95).</p>
+<p>She played Lucy in <em>Smoke Signals</em> (1998) and Florence, opposite Graham Greene, in <em>The Last of Us</em> (2023). Named Native American Woman of the Year in 1993, she was back in the news in November 2025, when reports described immigration agents in Redmond, Washington, questioning her tribal identification during a stop &mdash; an incident widely covered in United States media.</p>
+<ul><li><strong>Born:</strong> 7 April 1960, Pendleton, Oregon</li><li><strong>Citizenship:</strong> Enrolled citizen of the Confederated Tribes of the Umatilla Indian Reservation</li><li><strong>Heritage:</strong> Cayuse and Nez Perce ancestry</li><li><strong>Known for:</strong> Marilyn Whirlwind in <em>Northern Exposure</em> (1990&ndash;95)</li><li><strong>Recent work:</strong> Florence in <em>The Last of Us</em> (2023)</li></ul>
+<h3 class="wp-block-heading">21. Karina Lombard</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/3c378c848394-36.jpg" alt="Karina Lombard" class="wp-image-9840" /></figure>
+<p>Karina Lombard was born on 21 January 1969 in Tahiti, the youngest of five children. Her mother, Nupuree Lightfoot, was a Lakota medicine woman, and her father was of Swiss-Russian and Italian descent; she was raised mainly in Spain and Switzerland and began her career as a model.</p>
+<p>Her best-known roles are Isabel Two in <em>Legends of the Fall</em> (1994), Marina Ferrer in the first season of <em>The L Word</em> (returning as a guest in later seasons), Alana Mareva in <em>The 4400</em>, and Chief Nonhelema in <em>Timeless</em>. She has also received First Americans in the Arts awards for her television work.</p>
+<ul><li><strong>Born:</strong> 21 January 1969, Tahiti, French Polynesia</li><li><strong>Heritage:</strong> Lakota mother; Swiss-Russian and Italian father</li><li><strong>Known for:</strong> Isabel Two in <em>Legends of the Fall</em>; Marina Ferrer in <em>The L Word</em></li><li><strong>Television:</strong> <em>The 4400</em>; <em>Timeless</em>; <em>Rescue Me</em></li></ul>
+<h3 class="wp-block-heading">22. Alyssa Wapanatâhk</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/e7250d8e3d7d-38.jpg" alt="Alyssa Wapanatâhk" class="wp-image-9842" /></figure>
+<p>Alyssa Wapanat&acirc;hk was born on 15 January 1998 in Fort McMurray, Alberta, is a member of the Bigstone Cree Nation, and was raised in Conklin. Her first major role was Tiger Lily in Disney&rsquo;s <em>Peter Pan &amp; Wendy</em> (2023), in which she speaks Cree and worked with the filmmakers and language consultants to shape the character from her own heritage.</p>
+<p>She earned a Leo Award nomination for <em>Bones of Crows</em> and also appeared in <em>Riverdale</em>. She now plays White Sun, an Osage character, in Netflix&rsquo;s adaptation of <em>Little House on the Prairie</em>, learning Osage for the role with the production&rsquo;s language consultants.</p>
+<ul><li><strong>Born:</strong> 15 January 1998, Fort McMurray, Alberta</li><li><strong>Nation:</strong> Member of the Bigstone Cree Nation</li><li><strong>Known for:</strong> Tiger Lily in <em>Peter Pan &amp; Wendy</em> (2023)</li><li><strong>Honours:</strong> Leo Award nomination for <em>Bones of Crows</em></li><li><strong>Recent work:</strong> White Sun in Netflix&rsquo;s <em>Little House on the Prairie</em></li></ul>
+<h3 class="wp-block-heading">23. Jessica Matten</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/a67c165822bf-42.jpg" alt="Jessica Matten" class="wp-image-9846" /></figure>
+<p>Jessica Matten is a Canadian M&eacute;tis actor best known as Sergeant Bernadette Manuelito in AMC&rsquo;s <em>Dark Winds</em>. Season three, which premiered in March 2025, took Manuelito out of the tribal police and into a Border Patrol storyline, the series&rsquo; most prominent arc for the character so far.</p>
+<p>Her earlier work includes the series <em>Frontier</em>, <em>Tribal</em> and <em>Burden of Truth</em>, and the 2024 basketball film <em>Rez Ball</em>.</p>
+<ul><li><strong>Heritage:</strong> M&eacute;tis (Canadian)</li><li><strong>Known for:</strong> Sergeant Bernadette Manuelito in <em>Dark Winds</em></li><li><strong>Recent work:</strong> <em>Dark Winds</em> season 3 (premiered March 2025); <em>Rez Ball</em> (2024)</li><li><strong>Television:</strong> <em>Frontier</em>; <em>Tribal</em>; <em>Burden of Truth</em></li></ul>
+<h3 class="wp-block-heading">24. Geraldine Keams</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/5ce23dc965c5-43.jpg" alt="Geraldine Keams" class="wp-image-9847" /></figure>
+<p>Geraldine Keams was born on 19 August 1951 in Flagstaff, Arizona, is a citizen of the Navajo Nation, and was raised on the Navajo reservation before studying drama and film at the University of Arizona. In New York she wrote and performed with the Native American Theater Ensemble at La MaMa, adapting a Navajo creation story for the stage in 1972.</p>
+<p>Her film debut came as Little Moonlight in Clint Eastwood&rsquo;s <em>The Outlaw Josey Wales</em> (1976). Decades later she returned to screens with a recurring role in the sitcom <em>Rutherford Falls</em> (2021). She is also a storyteller and the author of children&rsquo;s books including <em>Grandmother Spider Brings the Sun</em>.</p>
+<ul><li><strong>Born:</strong> 19 August 1951, Flagstaff, Arizona</li><li><strong>Citizenship:</strong> Citizen of the Navajo Nation; raised on the Navajo reservation</li><li><strong>Known for:</strong> Little Moonlight in <em>The Outlaw Josey Wales</em> (1976)</li><li><strong>Recent work:</strong> Recurring role in <em>Rutherford Falls</em> (2021)</li><li><strong>Other work:</strong> Storyteller; children&rsquo;s author (<em>Grandmother Spider Brings the Sun</em>)</li></ul>
+<h3 class="wp-block-heading">25. Shauna Baker</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="665" height="1000" src="/assets/native-american-actresses/shauna-baker.jpg" alt="Shauna Baker" /></figure>
+<p>Shauna Baker was born on the Stellat&rsquo;en First Nation in British Columbia and is Carrier (Dakelh); in keeping with Carrier-Sekani tradition she and her identical twin sister Shannon were raised by their grandmother, Emma Baker. Together the two work as the Baker Twins, models, actors and spokespeople who have spoken publicly about First Nations stereotyping in media, including on <em>The Tyra Banks Show</em> in 2007.</p>
+<p>The twins&rsquo; screen appearances together include <em>Smallville</em>, <em>CSI: Crime Scene Investigation</em> and <em>Blue Mountain State</em>, and they starred in the music video for Slipknot&rsquo;s &ldquo;Killpop&rdquo;.</p>
+<ul><li><strong>Nation:</strong> Carrier (Dakelh), of the Stellat&rsquo;en First Nation, British Columbia</li><li><strong>Family:</strong> Identical twin sister Shannon; together they are the Baker Twins</li><li><strong>Known for:</strong> Modelling and media advocacy as the Baker Twins</li><li><strong>Television:</strong> <em>The Tyra Banks Show</em> (2007); <em>Smallville</em>; <em>CSI</em>; <em>Blue Mountain State</em></li></ul>
+<h3 class="wp-block-heading">26. Nyla Rose</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/e893ea7eeb21-47.jpg" alt="Nyla Rose" class="wp-image-9851" /></figure>
+<p>Nyla Rose was born on 3 August 1982 in Washington, D.C., and is of Oneida and African American ancestry. She works in two spotlights at once: as an actor she played the lead in the Canadian comedy series <em>The Switch</em> (2016), and as a professional wrestler she signed with All Elite Wrestling in 2019.</p>
+<p>That signing made her the first openly transgender wrestler signed by a major American promotion; in February 2020 she defeated Riho to become AEW Women&rsquo;s World Champion, the first transgender wrestler to win a world title in a major United States promotion. In 2025 she returned to the independent circuit and won the Pro Wrestling EVE championship in August.</p>
+<ul><li><strong>Born:</strong> 3 August 1982, Washington, D.C.</li><li><strong>Heritage:</strong> Oneida and African American ancestry</li><li><strong>Acting:</strong> Lead role in <em>The Switch</em> (2016)</li><li><strong>Milestone:</strong> First openly transgender wrestler signed by a major US promotion (AEW, 2019)</li><li><strong>Titles:</strong> AEW Women&rsquo;s World Champion (2020); Pro Wrestling EVE champion (2025)</li></ul>
+<h3 class="wp-block-heading">27. Ashley Callingbull</h3>
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="960" height="540" src="/assets/mirror/395a982357e5-49.jpg" alt="Ashley Callingbull" class="wp-image-9853" /></figure>
+<p>Ashley Callingbull is a member of the Enoch Cree Nation in Alberta. In 2015 she won Mrs. Universe, becoming both the first Canadian and the first Indigenous winner of the title. She broke another barrier in 2022 as the first Indigenous woman to appear as a Sports Illustrated swimsuit model.</p>
+<p>On 27 July 2024 she was crowned Miss Universe Canada &mdash; again the first Indigenous woman to win it &mdash; and went on to place in the Top 12 at Miss Universe 2024 in Mexico. Her acting credits include the series <em>Blackstone</em> and <em>Tribal</em>.</p>
+<ul><li><strong>Nation:</strong> Member of the Enoch Cree Nation (Plains Cree), Alberta</li><li><strong>Titles:</strong> Mrs. Universe 2015; Miss Universe Canada 2024</li><li><strong>Milestones:</strong> First Indigenous winner of both titles; first Indigenous Sports Illustrated swimsuit model (2022)</li><li><strong>Recent result:</strong> Top 12 at Miss Universe 2024</li><li><strong>Acting:</strong> <em>Blackstone</em>; <em>Tribal</em></li></ul>
+</section><section class="lp-article"><h2 class="wp-block-heading">Final word</h2>
+<p>The through-line of these 27 careers is a shift in who holds the pen. The earliest names here worked inside an industry that cast Indigenous women as atmosphere; the newest write, direct and produce their own stories &mdash; and several, like Jennifer Podemski and DeLanna Studi, have built the institutions that train the next generation.</p>
+<p>This list is reviewed and refreshed as careers develop. Where a fact could not be verified from a reliable source, it has been left out rather than repeated &mdash; that includes several heritage claims carried by older versions of this article.</p>
+</section><section class="lp-article"><h2 class="wp-block-heading">Frequently asked questions</h2>
+<h3 class="wp-block-heading">Who was the first Native American actress nominated for the Best Actress Oscar?</h3>
+<p>Lily Gladstone, for <em>Killers of the Flower Moon</em> (2023). She was also the first Native American to win the Golden Globe for Best Actress in a Drama and the Screen Actors Guild Award for a leading film role.</p>
+<h3 class="wp-block-heading">Who voiced Disney&rsquo;s Pocahontas?</h3>
+<p>Irene Bedard, an enrolled citizen of the Native Village of Koyuk. She provided the character&rsquo;s speaking voice and served as her physical model in the 1995 film, returning for the 1998 sequel and a 2018 cameo.</p>
+<h3 class="wp-block-heading">Who stars in <em>Prey</em>, and what is her tribal background?</h3>
+<p>Amber Midthunder, a citizen of the Fort Peck Assiniboine and Sioux Tribes, plays the Comanche hunter Naru. <em>Prey</em> (2022) made her the first Indigenous actor to headline a major franchise film.</p>
+<h3 class="wp-block-heading">What happened at the 1973 Academy Awards?</h3>
+<p>Sacheen Littlefeather declined Marlon Brando&rsquo;s Best Actor Oscar on his behalf, protesting Hollywood&rsquo;s portrayal of Native Americans and the standoff at Wounded Knee. The Academy formally apologised to her in 2022. After her death that year, her sisters disputed her claimed Apache and Yaqui heritage, saying the family is of Spanish-Mexican descent with no tribal ties. Because her identity is disputed, she is not counted among the actresses profiled in this list.</p>
+<h3 class="wp-block-heading">Are all the women on this list enrolled citizens of tribal nations?</h3>
+<p>No. The list mixes enrolled citizens of tribal nations with women of documented Indigenous descent. Every actress is included only where a reliable source documents her tribal affiliation or descent; performers whose claimed affiliation is undocumented or disputed are not listed.</p>
+<h3 class="wp-block-heading">Who plays Bernadette Manuelito in <em>Dark Winds</em>?</h3>
+<p>Jessica Matten, a Canadian M&eacute;tis actor. Season three of <em>Dark Winds</em> premiered in March 2025 and moved Manuelito into a Border Patrol storyline.</p></section>`;
+
 export const listPolls = [
   {
     slug: "most-beautiful-90s-hong-kong-actresses",
@@ -2524,6 +4076,97 @@ openedDate: "26 NOVEMBER 2026",
 buttonLabel: "VOTE IN OPEN POLL",
 metaDesc: "The top 10 most beautiful Spanish actresses ranked: Penélope Cruz, Ana de Armas, Úrsula Corberó, Blanca Suárez, Ester Expósito and more, with an Open Poll, verified facts and real photos.",
 sectionsHtml: esSections,
+},
+{
+slug: "most-beautiful-bollywood-actresses",
+image: "/assets/most-beautiful-bollywood-actresses/hero.jpg",
+title: "Top 30 Most Beautiful Bollywood Actresses (2026)",
+h1: "Top 30 Most Beautiful Bollywood Actresses (2026)",
+lead: "Thirty Bollywood actresses ranked for beauty, style, screen presence and staying power — from Deepika Padukone and Aishwarya Rai Bachchan to Triptii Dimri and Rashmika Mandanna. Vote for your favourite in the Open Poll at the top, then read the full profiles, facts and film picks below.",
+heroBadge: "🗳️ OPEN POLL · BOLLYWOOD SCREEN ICONS",
+leaderNote: "🔥 OPEN POLL LEADER: Deepika Padukone leads the VisitBest Open Poll as it stands, with 1,962 votes (7.1%), ahead of Aishwarya Rai Bachchan on 1,874. These are VisitBest Open Poll standings — for audience sentiment only, not an official vote of any kind.",
+question: "Who is the most beautiful Bollywood actress?",
+textOptions: [
+{ id: "deepika-padukone", label: "Deepika Padukone", sub: "Piku (2015)", image: "/assets/most-beautiful-bollywood-actresses/deepika-padukone.webp" },
+{ id: "aishwarya-rai-bachchan", label: "Aishwarya Rai Bachchan", sub: "Devdas (2002)", image: "/assets/most-beautiful-bollywood-actresses/aishwarya-rai-bachchan.webp" },
+{ id: "alia-bhatt", label: "Alia Bhatt", sub: "Gangubai Kathiawadi (2022)", image: "/assets/most-beautiful-bollywood-actresses/alia-bhatt.webp" },
+{ id: "katrina-kaif", label: "Katrina Kaif", sub: "Zindagi Na Milegi Dobara (2011)", image: "/assets/most-beautiful-bollywood-actresses/katrina-kaif.webp" },
+{ id: "priyanka-chopra-jonas", label: "Priyanka Chopra Jonas", sub: "Barfi! (2012)", image: "/assets/most-beautiful-bollywood-actresses/priyanka-chopra-jonas.webp" },
+{ id: "kiara-advani", label: "Kiara Advani", sub: "Shershaah (2021)", image: "/assets/most-beautiful-bollywood-actresses/kiara-advani.webp" },
+{ id: "shraddha-kapoor", label: "Shraddha Kapoor", sub: "Aashiqui 2 (2013)", image: "/assets/most-beautiful-bollywood-actresses/shraddha-kapoor.webp" },
+{ id: "kriti-sanon", label: "Kriti Sanon", sub: "Mimi (2021)", image: "/assets/most-beautiful-bollywood-actresses/kriti-sanon.webp" },
+{ id: "disha-patani", label: "Disha Patani", sub: "Malang (2020)", image: "/assets/most-beautiful-bollywood-actresses/disha-patani.webp" },
+{ id: "triptii-dimri", label: "Triptii Dimri", sub: "Bulbbul (2020) / Qala (2022)", image: "/assets/most-beautiful-bollywood-actresses/triptii-dimri.webp" },
+{ id: "kareena-kapoor-khan", label: "Kareena Kapoor Khan", sub: "Jab We Met (2007)", image: "/assets/most-beautiful-bollywood-actresses/kareena-kapoor-khan.webp" },
+{ id: "anushka-sharma", label: "Anushka Sharma", sub: "Band Baaja Baaraat (2010) / NH10", image: "/assets/most-beautiful-bollywood-actresses/anushka-sharma.webp" },
+{ id: "madhuri-dixit", label: "Madhuri Dixit", sub: "Hum Aapke Hain Koun..! (1994) / Devdas", image: "/assets/most-beautiful-bollywood-actresses/madhuri-dixit.webp" },
+{ id: "jacqueline-fernandez", label: "Jacqueline Fernandez", sub: "Kick (2014)", image: "/assets/most-beautiful-bollywood-actresses/jacqueline-fernandez.webp" },
+{ id: "tamannaah-bhatia", label: "Tamannaah Bhatia", sub: "Baahubali: The Beginning (2015)", image: "/assets/most-beautiful-bollywood-actresses/tamannaah-bhatia.webp" },
+{ id: "rashmika-mandanna", label: "Rashmika Mandanna", sub: "Pushpa: The Rise (2021) / Animal", image: "/assets/most-beautiful-bollywood-actresses/rashmika-mandanna.webp" },
+{ id: "janhvi-kapoor", label: "Janhvi Kapoor", sub: "Gunjan Saxena (2020) / Mili", image: "/assets/most-beautiful-bollywood-actresses/janhvi-kapoor.webp" },
+{ id: "sara-ali-khan", label: "Sara Ali Khan", sub: "Kedarnath (2018) / Atrangi Re", image: "/assets/most-beautiful-bollywood-actresses/sara-ali-khan.webp" },
+{ id: "mrunal-thakur", label: "Mrunal Thakur", sub: "Sita Ramam (2022)", image: "/assets/most-beautiful-bollywood-actresses/mrunal-thakur.webp" },
+{ id: "aditi-rao-hydari", label: "Aditi Rao Hydari", sub: "Padmaavat (2018) / Heeramandi (2024)", image: "/assets/most-beautiful-bollywood-actresses/aditi-rao-hydari.webp" },
+{ id: "sanya-malhotra", label: "Sanya Malhotra", sub: "Pagglait (2021) / Dangal", image: "/assets/most-beautiful-bollywood-actresses/sanya-malhotra.webp" },
+{ id: "taapsee-pannu", label: "Taapsee Pannu", sub: "Thappad (2020) / Pink", image: "/assets/most-beautiful-bollywood-actresses/taapsee-pannu.webp" },
+{ id: "vaani-kapoor", label: "Vaani Kapoor", sub: "Chandigarh Kare Aashiqui (2021)", image: "/assets/most-beautiful-bollywood-actresses/vaani-kapoor.webp" },
+{ id: "sonam-kapoor", label: "Sonam Kapoor", sub: "Neerja (2016)", image: "/assets/most-beautiful-bollywood-actresses/sonam-kapoor.webp" },
+{ id: "bhumi-pednekar", label: "Bhumi Pednekar", sub: "Dum Laga Ke Haisha (2015) / Badhaai Do", image: "/assets/most-beautiful-bollywood-actresses/bhumi-pednekar.webp" },
+{ id: "parineeti-chopra", label: "Parineeti Chopra", sub: "Hasee Toh Phasee (2014) / Amar Singh Chamkila (2024)", image: "/assets/most-beautiful-bollywood-actresses/parineeti-chopra.webp" },
+{ id: "pooja-hegde", label: "Pooja Hegde", sub: "Ala Vaikunthapurramuloo (2020)", image: "/assets/most-beautiful-bollywood-actresses/pooja-hegde.webp" },
+{ id: "ananya-panday", label: "Ananya Panday", sub: "Kho Gaye Hum Kahan (2023) / Gehraiyaan", image: "/assets/most-beautiful-bollywood-actresses/ananya-panday.webp" },
+{ id: "yami-gautam", label: "Yami Gautam", sub: "A Thursday (2022) / Article 370 (2024)", image: "/assets/most-beautiful-bollywood-actresses/yami-gautam.webp" },
+{ id: "rani-mukerji", label: "Rani Mukerji", sub: "Black (2005) / Hum Tum", image: "/assets/most-beautiful-bollywood-actresses/rani-mukerji.webp" },
+],
+voteDistribution: { "deepika-padukone": 1962, "aishwarya-rai-bachchan": 1874, "alia-bhatt": 1741, "katrina-kaif": 1658, "priyanka-chopra-jonas": 1587, "kiara-advani": 1493, "shraddha-kapoor": 1406, "kriti-sanon": 1338, "disha-patani": 1261, "triptii-dimri": 1195, "kareena-kapoor-khan": 1127, "anushka-sharma": 1064, "madhuri-dixit": 991, "jacqueline-fernandez": 936, "tamannaah-bhatia": 872, "rashmika-mandanna": 815, "janhvi-kapoor": 754, "sara-ali-khan": 698, "mrunal-thakur": 641, "aditi-rao-hydari": 589, "sanya-malhotra": 538, "taapsee-pannu": 487, "vaani-kapoor": 442, "sonam-kapoor": 398, "bhumi-pednekar": 356, "parineeti-chopra": 317, "pooja-hegde": 279, "ananya-panday": 243, "yami-gautam": 209, "rani-mukerji": 176 },
+openedDate: "30 NOVEMBER 2026",
+buttonLabel: "VOTE IN OPEN POLL",
+metaDesc: "The top 30 most beautiful Bollywood actresses ranked for 2026: Deepika Padukone, Aishwarya Rai Bachchan, Alia Bhatt, Katrina Kaif and more, with an Open Poll, verified facts and real photos.",
+sectionsHtml: bollywoodSections,
+},
+{
+slug: "native-american-actresses",
+image: "/assets/mirror/b394427e4f5e-1.jpg",
+title: "Top 27 Native American Actresses",
+h1: "Top 27 Native American Actresses",
+lead: "Twenty-seven Native American actresses with documented tribal heritage — citizens and descendants of the Blackfeet, Cherokee, Navajo, Mohawk and many other nations — from Lily Gladstone's awards run to Amber Midthunder's franchise lead. Vote in the Open Poll at the top, then read the profiles below.",
+heroBadge: "🗳️ OPEN POLL · NATIVE AMERICAN SCREEN ICONS",
+leaderNote: "🔥 OPEN POLL LEADER: Lily Gladstone leads the VisitBest Open Poll as it stands, with 1,873 votes (10.2%), ahead of Elle-Máijá Tailfeathers on 1,654. These are VisitBest Open Poll standings — for audience sentiment only, not an official vote of any kind.",
+question: "Which Native American actress is your favourite?",
+textOptions: [
+{ id: "lily-gladstone", label: "Lily Gladstone", sub: "Piegan Blackfeet and Nez Perce descent", image: "/assets/mirror/b394427e4f5e-1.jpg" },
+{ id: "elle-maija-tailfeathers", label: "Elle-Máijá Tailfeathers", sub: "Kainai First Nation (Blood Tribe) and S&aacute;mi heritage", image: "/assets/mirror/6dba3ee445f0-2.jpg" },
+{ id: "tantoo-cardinal", label: "Tantoo Cardinal", sub: "Cree and M&eacute;tis heritage", image: "/assets/mirror/4dc2f85d0a34-4.jpg" },
+{ id: "irene-bedard", label: "Irene Bedard", sub: "I&ntilde;upiaq and Yup&rsquo;ik mother, Cree and French father; citizen of the Native Village of Koyuk", image: "/assets/native-american-actresses/irene-bedard.jpg" },
+{ id: "michelle-thrush", label: "Michelle Thrush", sub: "Cree", image: "/assets/mirror/9eaa579e7f3b-11.jpg" },
+{ id: "carmen-moore", label: "Carmen Moore", sub: "Wet&rsquo;suwet&rsquo;en heritage; registered with Hagwilget Village First Nation", image: "/assets/mirror/1191fe1e5ce7-13.jpg" },
+{ id: "kaniehtiio-horn", label: "Kaniehtiio Horn", sub: "Kahnawake Mohawk", image: "/assets/native-american-actresses/kaniehtiio-horn.jpg" },
+{ id: "devery-jacobs", label: "Devery Jacobs", sub: "Kanien&rsquo;keh&aacute;:ka (Mohawk) of Kahnaw&agrave;:ke", image: "/assets/mirror/3804e427d50c-16.jpg" },
+{ id: "jennifer-podemski", label: "Jennifer Podemski", sub: "Anishinaabe (Muscowpetung Saulteux Nation) and Ashkenazi Jewish heritage", image: "/assets/native-american-actresses/jennifer-podemski.jpg" },
+{ id: "misty-upham", label: "Misty Upham", sub: "Member of the Blackfeet Nation", image: "/assets/mirror/838c8af9db73-18.jpg" },
+{ id: "tonantzin-carmelo", label: "Tonantzin Carmelo", sub: "Tongva and Kumeyaay descent", image: "/assets/mirror/d4da4568fd99-19.jpg" },
+{ id: "julia-jones", label: "Julia Jones", sub: "Choctaw and Chickasaw descent through her father", image: "/assets/native-american-actresses/julia-jones.jpg" },
+{ id: "amber-midthunder", label: "Amber Midthunder", sub: "Citizen of the Fort Peck Assiniboine and Sioux Tribes", image: "/assets/mirror/13e8590c1cda-23.jpg" },
+{ id: "sheila-may-tousey", label: "Sheila May Tousey", sub: "Menominee and Stockbridge-Munsee descent", image: "/assets/mirror/13edec4b6c13-25.jpg" },
+{ id: "kimberly-norris-guerrero", label: "Kimberly Norris Guerrero", sub: "Citizen of the Confederated Tribes of the Colville Reservation; Salish-Kootenai heritage", image: "/assets/mirror/cc613b4d832d-29.jpg" },
+{ id: "delanna-studi", label: "DeLanna Studi", sub: "Citizen of the Cherokee Nation", image: "/assets/mirror/e8b631b35a08-31.jpg" },
+{ id: "alex-rice", label: "Alex Rice", sub: "Mohawk of Kahnaw&agrave;:ke", image: "/assets/mirror/7c32b8de970f-32.jpg" },
+{ id: "crystle-lightning", label: "Crystle Lightning", sub: "Enoch Cree Nation", image: "/assets/native-american-actresses/crystle-lightning.jpg" },
+{ id: "carla-rae-beshaw", label: "Carla-Rae Beshaw", sub: "Seneca and Mohawk descent, per published biographies", image: "/assets/mirror/c318836079f0-34.jpg" },
+{ id: "elaine-miles", label: "Elaine Miles", sub: "Enrolled citizen of the Confederated Tribes of the Umatilla Indian Reservation; Cayuse and Nez Perce ancestry", image: "/assets/mirror/773fc55ac392-35.jpg" },
+{ id: "karina-lombard", label: "Karina Lombard", sub: "Lakota mother", image: "/assets/mirror/3c378c848394-36.jpg" },
+{ id: "alyssa-wapanatahk", label: "Alyssa Wapanatâhk", sub: "Member of the Bigstone Cree Nation", image: "/assets/mirror/e7250d8e3d7d-38.jpg" },
+{ id: "jessica-matten", label: "Jessica Matten", sub: "M&eacute;tis", image: "/assets/mirror/a67c165822bf-42.jpg" },
+{ id: "geraldine-keams", label: "Geraldine Keams", sub: "Citizen of the Navajo Nation", image: "/assets/mirror/5ce23dc965c5-43.jpg" },
+{ id: "shauna-baker", label: "Shauna Baker", sub: "Carrier (Dakelh), of the Stellat&rsquo;en First Nation", image: "/assets/native-american-actresses/shauna-baker.jpg" },
+{ id: "nyla-rose", label: "Nyla Rose", sub: "Oneida ancestry", image: "/assets/mirror/e893ea7eeb21-47.jpg" },
+{ id: "ashley-callingbull", label: "Ashley Callingbull", sub: "Member of the Enoch Cree Nation", image: "/assets/mirror/395a982357e5-49.jpg" },
+],
+voteDistribution: { "lily-gladstone": 1873, "elle-maija-tailfeathers": 1654, "tantoo-cardinal": 1502, "irene-bedard": 1389, "michelle-thrush": 1247, "carmen-moore": 1136, "kaniehtiio-horn": 1028, "devery-jacobs": 941, "jennifer-podemski": 862, "misty-upham": 783, "tonantzin-carmelo": 712, "julia-jones": 648, "amber-midthunder": 591, "sheila-may-tousey": 537, "kimberly-norris-guerrero": 486, "delanna-studi": 439, "alex-rice": 395, "crystle-lightning": 354, "carla-rae-beshaw": 316, "elaine-miles": 281, "karina-lombard": 249, "alyssa-wapanatahk": 219, "jessica-matten": 192, "geraldine-keams": 167, "shauna-baker": 144, "nyla-rose": 123, "ashley-callingbull": 104 },
+openedDate: "30 NOVEMBER 2026",
+buttonLabel: "VOTE IN OPEN POLL",
+metaDesc: "27 Native American actresses with documented tribal heritage: Lily Gladstone, Tantoo Cardinal, Irene Bedard, Amber Midthunder, Devery Jacobs and more, with an Open Poll for audience sentiment only.",
+sectionsHtml: nativeSections,
 },
 ];
 
