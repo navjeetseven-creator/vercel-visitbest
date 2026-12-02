@@ -34,6 +34,13 @@ import {
   css as busCss,
   clientScript as busClient,
 } from "./bus-timetables.mjs";
+import {
+  educationLists,
+  renderEducationListPage,
+  educationSchema,
+  css as eduCss,
+  clientScript as eduClient,
+} from "./education-lists.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const sourceDir = path.join(root, "content", "source");
@@ -249,6 +256,7 @@ for (const item of bbPolls) addRoute(urlFor(item.slug), { title: item.title, typ
 for (const item of listPolls) addRoute(urlFor(item.slug), { title: item.title, type: "article" });
 for (const item of busRoutes) addRoute(urlFor(item.slug), { title: item.title, type: "page" });
 addRoute(urlFor(busHub.slug), { title: busHub.title, type: "page" });
+for (const list of educationLists) addRoute(urlFor(list.slug), { title: list.title, type: "page" });
 addRoute(urlFor("bigg-boss-20-contestants"), { title: "Bigg Boss 20 Contestants List with Photos, Age, Bio & Journey So Far", type: "page" });
 addRoute(urlFor("bigg-boss-20-voting-rules"), { title: "Bigg Boss 20 Voting Rules & Timings — How Official Voting Works", type: "page" });
 addRoute(urlFor("hottest-chinese-actors"), { title: "Hottest Chinese Actors in 2026: Top 25 Most Attractive & Popular C-Drama Stars", type: "article", dateModified: "2026-10-06" });
@@ -1253,6 +1261,20 @@ await writeRoute(urlFor(busHub.slug), renderPage({
   schema: busSchema(null),
   image: busHub.image || null,
 }));
+
+for (const list of educationLists) {
+  const body = `${renderEducationListPage(list)}<style>${eduCss}</style><script>${eduClient}</script>`;
+  const html = renderPage({
+    title: `${list.title} - VisitBest`,
+    description: list.metaDesc,
+    canonical: urlFor(list.slug),
+    currentPath: urlFor(list.slug),
+    body,
+    schema: educationSchema(list),
+    image: null,
+  });
+  await writeRoute(urlFor(list.slug), html);
+}
 
 const bbContestantsBody = `${renderBiggBossContestantsPage()}<style>${bbCss}</style><script>${bbClient}</script>`;
 await writeRoute(urlFor("bigg-boss-20-contestants"), renderPage({
