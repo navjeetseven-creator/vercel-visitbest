@@ -548,7 +548,7 @@ function renderFooter() {
         <li><a href="/education/">Education Guides Hub</a></li>
         <li><a href="/education/schools/">Top Schools Worldwide</a></li>
         <li><a href="/education/universities/">Top Universities</a></li>
-        <li><a href="/education/medical-colleges/">Medical Colleges (NIRF)</a></li>
+        <li><a href="/education/medical-colleges/">Medical Colleges</a></li>
         <li><a href="/business/">Business Directory (700+)</a></li>
         <li><a href="/search/">Search All Guides</a></li>
         <li><a href="/assets/bb20-new/image-credits.html">Image Credits</a></li>
