@@ -176,7 +176,7 @@ export const educationLists = [
     lead: "One hundred medical institutions across India: the country's leading teaching hospitals and medical colleges in ranked order first, then fifty more colleges and specialist institutes listed by state. Every institution carries reader ratings on environment, campus, academics and teaching, hospital and clinical exposure, facilities and value for money — rate one, recommend it, and leave a comment for the students who follow.",
     organisedTitle: "How this list is organised",
     organised: [
-      "The first table presents fifty institutions in ranked order, led by the country's best-known medical institutes. The second table lists fifty further institutions without rank numbers — established teaching colleges, specialist institutes and a small number of Ayurveda, Unani, homoeopathy and nursing institutions that sit in the same national listings — arranged by state.",
+      "The first table presents fifty institutions in the order of the published NIRF medical ranking, led by the country's best-known medical institutes. The second table lists fifty further institutions without rank numbers — established teaching colleges, specialist institutes and a small number of Ayurveda, Unani, homoeopathy and nursing institutions that sit in the same national listings — arranged by state.",
       "Rank is only a starting point. Clinical training depends on the hospital attached to a college — its patient load and case mix — far more than on a number. Use the view buttons to re-sort either table by readers' ratings for academics, campus, clinical exposure or value for money.",
     ],
     lenses: [
