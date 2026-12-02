@@ -7901,7 +7901,7 @@ export const css = `
 .bus-hero-stats dd { margin: .25rem 0 0; font-weight: 600; color: #17253e; line-height: 1.5; }
 .bus-hero-side-card h3 { font-size: .95rem; margin: 1rem 0 .35rem; color: #17253e; }
 .bus-hero-side-card p { margin: 0; line-height: 1.6; color: #33475e; }
-.bus-hero { margin: 0; }
+.bus-hero { margin: 0; position: sticky; top: 84px; }
 .bus-hero img { width: 100%; height: 280px; max-height: 280px; object-fit: cover; border-radius: 12px; display: block; }
 .bus-hero figcaption { font-size: .78rem; color: #5b6b7a; margin-top: .35rem; line-height: 1.45; }
 .bus-card { background: #fff; border: 1px solid #e6e8eb; border-radius: 12px; padding: 1.1rem 1.25rem; }
@@ -8015,6 +8015,7 @@ export const css = `
 .bus-faq p { margin: 0; line-height: 1.6; color: #33475e; }
 @media (max-width: 640px) {
   .bus-hero-block { grid-template-columns: 1fr; gap: .6rem; }
+  .bus-hero { position: static; }
   .bus-hero img { height: 190px; max-height: 190px; }
   .bus-card-grid { grid-template-columns: 1fr; }
   .bus-table { font-size: .8rem; }
