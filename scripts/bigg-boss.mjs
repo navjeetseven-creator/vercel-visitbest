@@ -2276,9 +2276,9 @@ export const polls = [
   {
     slug: "bigg-boss-malayalam-8-ticket-to-finale",
     image: "/assets/bb-malayalam8/cover-ticket-to-finale.jpg",
-    title: "Bigg Boss Malayalam 8 Ticket to Finale — How the Race Works, Task 1 Result & Who Is Still In",
+    title: "Bigg Boss Malayalam 8 Ticket to Finale — Race Tracker: Azif Leads, Five Still In, Two Tasks to Go",
     h1: "Bigg Boss Malayalam 8 Ticket to Finale — The Race for the Final Five",
-    lead: "The Ticket to Finale is the biggest prize of Week 13 — and this year it works differently. For the first time in Bigg Boss Malayalam history, the ticket gives its winner direct entry into the Final Five, bypassing every nomination and eviction, as the Times of India reported when Bigg Boss announced the twist on air. It is an elimination race across Days 85 to 89 — two rounds a day, and the last housemate standing takes it. Task 1 is done: Neha Fathima and Sreeraj K S won it, Aiswarya Madhu and Shijin S are out of the race (still in the house), and Task 2, ‘Izhapiditham’, runs today. There is no points table — this page tracks who is in, who is out, and what happens next.",
+    lead: "The Ticket to Finale is the biggest prize of Week 13 — and this year it works differently. For the first time in Bigg Boss Malayalam history, the ticket gives its winner direct entry into the Final Five, bypassing every nomination and eviction. It is an elimination race across Days 85 to 89 — two rounds a day, and the last housemate standing takes it. Three tasks in, five housemates are still racing: Muhammed Azif has won both completed Round 1 tasks — ‘Izhapiditham’ and ‘Cold War’ — and leads the race, with Sreeraj K S, Vipin Das Nair and Neha Fathima through alongside him, while Gautham G Sasi sits in the Danger Zone with his Task 3 challenge still to play. Noby Binu is out of the race — he lost the Task 2 blindfolded-maze challenge to Neha — joining Aiswarya Madhu and Shijin S, who lost the Task 1 challenge round; all three are still in the house and still face the Week 13 eviction vote. Two tasks remain, on Thursday 3 and Friday 4 December, and the winner is expected to be decided in the Friday episode. There is no points table — this page tracks who is in, who is out, and what happens next.",
     heroBadge: "BIGG BOSS MALAYALAM 8 · 🎟️ TICKET TO FINALE · DAYS 85–89",
     leaderNote: "Open Poll leader right now: Neha Fathima — fan votes only, never the official result",
     pollType: "malayalam-ticket-to-finale",
@@ -2289,9 +2289,9 @@ export const polls = [
     openedDate: "1 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss Malayalam 8 Ticket to Finale: how the elimination race works (Days 85–89, no points table), the Final Five prize, the Task 1 Star Hunt result — Neha and Sreeraj through, Aiswarya and Shijin out of the race — the Task 2 preview, and who is still in.",
+    metaDesc: "Bigg Boss Malayalam 8 Ticket to Finale: how the elimination race works (Days 85–89, no points table), the Final Five prize, and the latest state of the race — Azif has won the Task 2 and Task 3 first rounds, Noby Binu is out, five housemates remain and two tasks are still to go on 3–4 December.",
     factCardsTitle: "Ticket to Finale — key facts",
-    factCards: [{"name": "🎟️ The race at a glance", "rows": [["Format", "Elimination race — two rounds a day, Days 85–89; no points table"], ["The prize", "Direct entry into the Final Five — a Bigg Boss Malayalam first"], ["In the race (6)", "Neha · Sreeraj · Gautham · Noby · Azif · Vipin"], ["Out of the race (2)", "Aiswarya Madhu · Shijin S — still in the house"], ["Task 1", "Star Hunt (Day 85) — won by Neha & Sreeraj"], ["Task 2", "Izhapiditham (Day 86) — under way; result not yet known"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Double eviction — Mridhula Vijai (Day 83) & Rahul Easwar (Day 84)"], ["Finale week", "Week 14"], ["Grand Finale", "Expected Sunday 13 December 2026 — reported, not officially announced by Asianet"]]}],
+    factCards: [{"name": "🎟️ The race at a glance", "rows": [["Format", "Elimination race — two rounds a day, Days 85–89; no points table"], ["The prize", "Direct entry into the Final Five — a Bigg Boss Malayalam first"], ["In the race (5)", "Azif · Sreeraj · Vipin · Neha · Gautham"], ["Out of the race (3)", "Aiswarya Madhu · Shijin S · Noby Binu — still in the house"], ["Task 1", "Star Hunt (Day 85) — won by Neha & Sreeraj"], ["Task 2", "Izhapiditham (Day 86) — won by Azif; Noby out in the challenge round"], ["Task 3", "Cold War (Day 87) — Azif won Round 1; Gautham in the Danger Zone, challenge to come"], ["Still to come", "Tasks 4–5 (Days 88–89, 3–4 Dec) — winner named when one racer remains"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Double eviction — Mridhula Vijai (Day 83) & Rahul Easwar (Day 84)"], ["Finale week", "Week 14"], ["Grand Finale", "Expected Sunday 13 December 2026 — reported, not officially announced by Asianet"]]}],
   },
   {
     slug: "bigg-boss-malayalam-8-finale",
@@ -5764,19 +5764,18 @@ function renderMalayalam8PredictionFaq() {
 }
 
 const MALAYALAM8_RACE = [
-  { name: "Neha Fathima", task1: "1st in Star Hunt (with Sreeraj) — straight through to Task 2", journey: "Neha Fathima and Sreeraj K S were the pair to beat in Star Hunt, fitting the six stars onto the bolted frame and planting their flag first. Winning Round 1 outright meant she skipped the danger of the challenge round entirely, and she starts Task 2, ‘Izhapiditham’, as one of the race's front-runners." },
-  { name: "Sreeraj K S", task1: "1st in Star Hunt (with Neha) — straight through to Task 2", journey: "Sreeraj K S — ‘Kadal Komban’ — matched Neha Fathima stride for stride in Star Hunt, and the pair's first-place finish put them both straight into Task 2. Of the six still in the race, he is the one the press talks about most; the race itself, though, is settled task by task inside the house." },
-  { name: "Gautham G Sasi", task1: "2nd in Star Hunt (with Noby) — through to Task 2", journey: "Gautham G Sasi and Noby Binu finished second in Star Hunt — close enough to the winners to advance without needing the challenge round. The stand-up comedian goes into Task 2 still in the race and still chasing the Final Five seat." },
-  { name: "Noby Binu", task1: "2nd in Star Hunt (with Gautham) — through to Task 2", journey: "Noby Binu's second-place finish in Star Hunt, alongside Gautham G Sasi, carried him straight into Task 2. He remains in the race for the one prize that skips every eviction on the road to the finale." },
-  { name: "Muhammed Azif", task1: "3rd in Star Hunt (with Vipin); won the challenge round — Shijin picked him and lost", journey: "Muhammed Azif's race nearly ended on Day 85: third in Star Hunt with Vipin Das Nair, he was then picked as a challenge opponent by Shijin S. Shijin's defeat in the buzzer quiz kept Azif in the race — a lifeline he now has to build on in Task 2." },
-  { name: "Vipin Das Nair", task1: "3rd in Star Hunt (with Azif); won the challenge round — Aiswarya picked him and lost", journey: "The Week 13 House Leader had to fight for his place in the race: third in Star Hunt, then drawn into the challenge round as Aiswarya Madhu's chosen opponent. He won the quiz duel, stays in the race, and leads the house at the same time." },
+  { name: "Neha Fathima", task1: "1st in Star Hunt (with Sreeraj) — straight through to Task 2", task2: "6th (last) in Izhapiditham Round 1 — Danger Zone; beat Noby in the blindfolded-maze challenge to stay in", task3: "4th in Cold War Round 1 — through to Task 4", journey: "Neha Fathima's race has already had its scare. She and Sreeraj won Star Hunt outright, but in Task 2 she finished last of the six and dropped into the Danger Zone — then picked Noby Binu as her challenge opponent and beat him in the blindfolded maze to keep her place in the race. Fourth in Task 3's first round, she is still in it with two tasks to go." },
+  { name: "Sreeraj K S", task1: "1st in Star Hunt (with Neha) — straight through to Task 2", task2: "2nd in Izhapiditham Round 1 — straight through", task3: "2nd in Cold War Round 1 — straight through to Task 4", journey: "Sreeraj K S — ‘Kadal Komban’ — has been the race's most consistent chaser: first in Star Hunt with Neha, then second in the first rounds of both Task 2 and Task 3, qualifying directly every time. Only Azif stands ahead of him; the race itself, though, is settled task by task inside the house." },
+  { name: "Gautham G Sasi", task1: "2nd in Star Hunt (with Noby) — through to Task 2", task2: "4th in Izhapiditham Round 1 — through", task3: "5th (last) in Cold War Round 1 — in the Danger Zone; challenge round still to play", journey: "Gautham G Sasi is the racer under pressure. Second in Star Hunt and fourth in Task 2, he finished last in Task 3's first round and sits in the Danger Zone: his challenge round is still to be played, and the loser of it leaves the race. The stand-up comedian's Final Five hopes hang on that one challenge." },
+  { name: "Muhammed Azif", task1: "3rd in Star Hunt (with Vipin); won the challenge round — Shijin picked him and lost", task2: "Won Izhapiditham (1st) — and used the winner's save on Vipin", task3: "Won Cold War Round 1 — straight through to Task 4", journey: "Muhammed Azif's race nearly ended on Day 85: third in Star Hunt with Vipin Das Nair, he was picked as a challenge opponent by Shijin S and survived the buzzer quiz. Since then he has taken control — he won Task 2's Izhapiditham crawl and used the winner's save on Vipin, then won Task 3's Cold War first round as well. Two straight Round 1 wins make him the man to beat with two tasks left." },
+  { name: "Vipin Das Nair", task1: "3rd in Star Hunt (with Azif); won the challenge round — Aiswarya picked him and lost", task2: "3rd in Izhapiditham Round 1 — saved from the challenge by Azif's winner save", task3: "3rd in Cold War Round 1 — through to Task 4", journey: "The Week 13 House Leader has had to fight for his place in the race: third in Star Hunt, he won his Task 1 challenge duel against Aiswarya Madhu, then finished third in Task 2 and was saved from its challenge round by Azif's winner save. Third again in Task 3's first round, he stays in the race while leading the house." },
 ];
 
 function renderMalayalam8TtfProfiles(poll) {
   const fmt = (n) => n.toLocaleString("en-IN");
   const imgByLabel = {};
   for (const o of poll.textOptions || []) imgByLabel[o.label] = o.image;
-  const total = MALAYALAM8_RACE.length;
+  const total = (poll.textOptions || []).length;
   const blocks = MALAYALAM8_RACE.map((p, i) => {
     const opt = (poll.textOptions || []).find((o) => o.label === p.name);
     const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
@@ -5790,6 +5789,8 @@ function renderMalayalam8TtfProfiles(poll) {
       ["Status", "Still in the race"],
       ["Task 1 — Star Hunt", p.task1],
     ];
+    if (p.task2) bio.push(["Task 2 — Izhapiditham", p.task2]);
+    if (p.task3) bio.push(["Task 3 — Cold War", p.task3]);
     if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${total}`]);
     const img = imgByLabel[p.name];
     return `
@@ -5809,7 +5810,7 @@ function renderMalayalam8TtfProfiles(poll) {
   }).join("");
   return storySection(
     "Still in the Race",
-    "The six chasing the ticket",
+    "The five still chasing the ticket",
     blocks,
   );
 }
@@ -5829,8 +5830,8 @@ function renderMalayalam8TtfSections() {
     ) +
     storySection(
       "The Tracker",
-      "Task 1 done — six in, two out",
-      `<p><strong>Task 1 — ‘Star Hunt’ (Day 85):</strong> the eight raced in four pairs to fit six stars onto a bolted frame and plant their team flag. Neha Fathima and Sreeraj K S won it and qualified directly for Task 2. In the follow-up challenge — a buzzer quiz — Aiswarya Madhu picked Vipin Das Nair as her opponent and Shijin S picked Muhammed Azif; <strong>both Aiswarya and Shijin lost, so they are out of the race</strong>. They remain in the house, still face the Week 13 eviction vote, and they act as judges for Task 2.</p>
+      "Three tasks in — five still racing, three out",
+      `<p><strong>Task 1 — ‘Star Hunt’ (Day 85):</strong> the eight raced in four pairs to fit six stars onto a bolted frame and plant their team flag. Neha Fathima and Sreeraj K S won it and qualified directly for Task 2. In the follow-up challenge — a buzzer quiz — Aiswarya Madhu picked Vipin Das Nair as her opponent and Shijin S picked Muhammed Azif; <strong>both Aiswarya and Shijin lost, so they are out of the race</strong>. They remain in the house, still face the Week 13 eviction vote, and they judged Task 2.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -5839,16 +5840,18 @@ function renderMalayalam8TtfSections() {
         <tbody>
           <tr><td><strong>Neha Fathima</strong></td><td>1st (with Sreeraj)</td><td>🟢 In the race</td></tr>
           <tr><td><strong>Sreeraj K S</strong></td><td>1st (with Neha)</td><td>🟢 In the race</td></tr>
-          <tr><td><strong>Gautham G Sasi</strong></td><td>2nd (with Noby)</td><td>🟢 In the race</td></tr>
-          <tr><td><strong>Noby Binu</strong></td><td>2nd (with Gautham)</td><td>🟢 In the race</td></tr>
-          <tr><td><strong>Muhammed Azif</strong></td><td>3rd (with Vipin); won the challenge round</td><td>🟢 In the race</td></tr>
+          <tr><td><strong>Gautham G Sasi</strong></td><td>2nd (with Noby)</td><td>🟢 In the race — in the Danger Zone (Task 3 challenge to come)</td></tr>
+          <tr><td><strong>Noby Binu</strong></td><td>2nd (with Gautham)</td><td>Out of the race — lost the Task 2 challenge to Neha; still in the house</td></tr>
+          <tr><td><strong>Muhammed Azif</strong></td><td>3rd (with Vipin); won the challenge round</td><td>🟢 In the race — won Tasks 2 and 3</td></tr>
           <tr><td><strong>Vipin Das Nair</strong></td><td>3rd (with Azif); won the challenge round</td><td>🟢 In the race</td></tr>
-          <tr><td><strong>Aiswarya Madhu</strong></td><td>4th (with Shijin); lost the challenge round</td><td>Out of the race — still in the house; judges Task 2</td></tr>
-          <tr><td><strong>Shijin S</strong></td><td>4th (with Aiswarya); lost the challenge round</td><td>Out of the race — still in the house; judges Task 2</td></tr>
+          <tr><td><strong>Aiswarya Madhu</strong></td><td>4th (with Shijin); lost the challenge round</td><td>Out of the race — still in the house; judged Task 2</td></tr>
+          <tr><td><strong>Shijin S</strong></td><td>4th (with Aiswarya); lost the challenge round</td><td>Out of the race — still in the house; judged Task 2</td></tr>
         </tbody>
       </table>
     </div>
-    <p><strong>Task 2 — ‘Izhapiditham’ (Day 86, today):</strong> the six still in the race compete with their bodies wrapped in cling film, crawling to collect five coloured balls; the first to finish wins the task, and the last-place finisher goes into a Danger Zone ahead of the next challenge round. JioHotstar Malayalam's official post confirmed the task for today. <strong>Its result is not known yet, and nobody has won the ticket</strong> — the ticket is decided only when one housemate remains at the end of the race. This tracker is updated as results are reported.</p>`
+    <p><strong>Task 2 — ‘Izhapiditham’ (Day 86):</strong> the six raced with their bodies wrapped in cling film, crawling to collect five coloured balls. <strong>Muhammed Azif finished first and won the task</strong>; behind him the order was Sreeraj second, Vipin third, Gautham fourth, Noby fifth and Neha last. As task winner, Azif held a winner's save and used it on Vipin, while Neha — last home — went into the Danger Zone and picked Noby as her challenge opponent. The challenge was a blindfolded maze: guided by a helper, each runner had to collect six body parts, assemble and dress the figure, and press the buzzer first. <strong>Neha won it — so Noby Binu is out of the race.</strong> He is still in the house and still in the Week 13 eviction pool; Aiswarya and Shijin judged the task.</p>
+    <p><strong>Task 3 — ‘Cold War’ (Day 87, today):</strong> the five remaining racers broke lemons out of ice blocks with forks, squeezed three shot glasses full by mouth and raced for the buzzer. <strong>Azif won the first round again</strong> — his second straight Round 1 win — with Sreeraj second, Vipin third and Neha fourth. <strong>Gautham finished last and is in the Danger Zone</strong>: his challenge round is still to be played, and the loser of it leaves the race, cutting the field to four.</p>
+    <p><strong>What is left:</strong> two tasks — Task 4 on Day 88 (Thursday 3 December) and Task 5 on Day 89 (Friday 4 December) — each with its challenge round. <strong>Nobody has won the ticket yet</strong>; the winner is expected to be decided in the Friday 4 December episode, when one housemate remains. This tracker is updated as results are reported.</p>`
     ) +
     storySection(
       "What the Ticket Protects You From",
@@ -5893,19 +5896,19 @@ function renderMalayalam8TtfFaq() {
       <details class="bb-faq-item">
         <summary>Who is still in the Ticket to Finale race?</summary>
         <div class="bb-faq-body">
-          <p>Six housemates: Neha Fathima, Sreeraj K S, Gautham G Sasi, Noby Binu, Muhammed Azif and Vipin Das Nair.</p>
+          <p>Five housemates: Muhammed Azif — who has won both completed Round 1 tasks — Sreeraj K S, Vipin Das Nair, Neha Fathima and Gautham G Sasi. Gautham is in the Danger Zone, with his Task 3 challenge round still to play.</p>
         </div>
       </details>
       <details class="bb-faq-item">
-        <summary>Who is out of the race — have Aiswarya and Shijin been evicted?</summary>
+        <summary>Who is out of the race — has anyone been evicted?</summary>
         <div class="bb-faq-body">
-          <p>No. Aiswarya Madhu and Shijin S lost the Task 1 challenge round, so they are out of the Ticket to Finale race only. Both are still in the house, both still face the Week 13 eviction vote, and both act as judges for Task 2.</p>
+          <p>No. Three housemates are out of the Ticket to Finale race — Aiswarya Madhu and Shijin S, who lost the Task 1 challenge round, and Noby Binu, who lost the Task 2 blindfolded-maze challenge to Neha Fathima. All three are out of the race only: they are still in the house, and all three still face the Week 13 eviction vote.</p>
         </div>
       </details>
       <details class="bb-faq-item">
         <summary>Has anyone won the Ticket to Finale yet?</summary>
         <div class="bb-faq-body">
-          <p>No. The ticket is decided only when one housemate remains at the end of the Days 85–89 race. Task 1 is complete and Task 2 runs on Day 86; no winner exists yet.</p>
+          <p>No. The ticket is decided only when one housemate remains at the end of the Days 85–89 race. The race has reached Task 3 — Azif won the Task 2 and Task 3 first rounds, and Gautham's Task 3 challenge is still to come — and Tasks 4 and 5 run on Thursday 3 and Friday 4 December, with the winner expected to be decided in the Friday episode.</p>
         </div>
       </details>
       <details class="bb-faq-item">
