@@ -3656,7 +3656,8 @@ const punjabiSingersSections = `<section class="lp-article"><p><strong>The most 
 </tbody></table></figure>
 
 <h3 class="wp-block-heading" id="amar-singh-chamkila"><strong>2. Amar Singh Chamkila</strong></h3>
-<p class="vb-meta">Punjabi folk duets · Active 1979–1988 · "Elvis of Punjab" · Profiled without a photograph</p>
+<p class="vb-meta">Punjabi folk duets · Active 1979–1988 · "Elvis of Punjab"</p>
+<figure class="wp-block-image size-large"><img src="/assets/famous-punjabi-singers/amar-singh-chamkila.webp" alt="Amar Singh Chamkila with his singing partner Amarjot"/></figure>
 <p><strong>Quick highlights:</strong></p>
 <ul class="wp-block-list">
 <li>Born Dhani Ram on 21 July 1960 in Dugri, Ludhiana</li>
@@ -3673,7 +3674,8 @@ const punjabiSingersSections = `<section class="lp-article"><p><strong>The most 
 </tbody></table></figure>
 
 <h3 class="wp-block-heading" id="kuldeep-manak"><strong>3. Kuldeep Manak</strong></h3>
-<p class="vb-meta">Punjabi folk ballads · Active 1968–2011 · "King of Kaliyan" · Profiled without a photograph</p>
+<p class="vb-meta">Punjabi folk ballads · Active 1968–2011 · "King of Kaliyan"</p>
+<figure class="wp-block-image size-large"><img src="/assets/famous-punjabi-singers/kuldeep-manak.webp" alt="Kuldeep Manak, the King of Kaliyan"/></figure>
 <p><strong>Quick highlights:</strong></p>
 <ul class="wp-block-list">
 <li>Born 15 November 1951 in Latifpura, Jalandhar; died 30 November 2011</li>
@@ -6454,8 +6456,8 @@ leaderNote: "🔥 OPEN POLL LEADER: Diljit Dosanjh leads the VisitBest Open Poll
 question: "Who is your favourite Punjabi singer of all time?",
 textOptions: [
 { id: "surinder-kaur", label: "Surinder Kaur", sub: "Pioneering Punjabi folk singing on radio and record", image: "/assets/famous-punjabi-singers/surinder-kaur.webp" },
-{ id: "amar-singh-chamkila", label: "Amar Singh Chamkila", sub: "Best-selling cassette-era duets with Amarjot", image: "" },
-{ id: "kuldeep-manak", label: "Kuldeep Manak", sub: "Kali ballads such as \"Tere Tille Ton\"", image: "" },
+{ id: "amar-singh-chamkila", label: "Amar Singh Chamkila", sub: "Best-selling cassette-era duets with Amarjot", image: "/assets/famous-punjabi-singers/amar-singh-chamkila.webp" },
+{ id: "kuldeep-manak", label: "Kuldeep Manak", sub: "Kali ballads such as \"Tere Tille Ton\"", image: "/assets/famous-punjabi-singers/kuldeep-manak.webp" },
 { id: "gurdas-maan", label: "Gurdas Maan", sub: "Self-written classics from \"Dil Da Mamla Hai\" onwards", image: "/assets/famous-punjabi-singers/gurdas-maan.webp" },
 { id: "hans-raj-hans", label: "Hans Raj Hans", sub: "Sufi and folk singing; the Padma Shri in 2008", image: "/assets/famous-punjabi-singers/hans-raj-hans.webp" },
 { id: "daler-mehndi", label: "Daler Mehndi", sub: "\"Bolo Ta Ra Ra\" and the worldwide \"Tunak Tunak Tun\"", image: "/assets/famous-punjabi-singers/daler-mehndi.webp" },
@@ -6693,6 +6695,13 @@ export const css = `
 .lp-table th{background:#3b1032 !important;color:#fff !important;text-align:left;padding:10px 12px}
 .lp-table td{border-bottom:1px solid #e6d7e1;padding:9px 12px;vertical-align:top;line-height:1.5}
 .lp-table tr:nth-child(even) td{background:#faf4f8}
+.lp-table td:first-child{font-weight:700}
+.lp-article .wp-block-table{overflow-x:auto;margin:0 0 18px}
+.lp-article table:not(.lp-table):not(.comparison-table){width:100%;border-collapse:collapse;font-size:.93rem;background:#fff}
+.lp-article table:not(.lp-table):not(.comparison-table) th{background:#3b1032 !important;color:#fff !important;text-align:left;padding:10px 12px;border:1px solid #d8c2d1}
+.lp-article table:not(.lp-table):not(.comparison-table) td{border:1px solid #e6d7e1;padding:9px 12px;vertical-align:top;line-height:1.5;overflow-wrap:break-word}
+.lp-article table:not(.lp-table):not(.comparison-table) tbody tr:nth-child(even) td{background:#faf4f8}
+.lp-article table:not(.lp-table):not(.comparison-table) td:first-child{font-weight:700}
 .lp-wide{margin:18px 0}
 .lp-wide img{width:100%;height:auto;display:block;border-radius:12px}
 .lp-wide figcaption,.lp-shot figcaption{background:#3b1032;color:#f5e9f1;font-size:.88rem;line-height:1.55;padding:9px 12px;border-radius:0 0 10px 10px}
