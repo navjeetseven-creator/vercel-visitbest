@@ -2773,6 +2773,228 @@ function eduStatsLine(item) {
   return parts.length ? `<span class="edu-statsline">${parts.join(" · ")}</span>` : "";
 }
 
+// ---- Australia photo column (pack 545) ----
+// One real photograph per school for the Australia list's tables,
+// keyed by the institution's stable id (the same id reader votes are
+// stored against). 99 of the 100 schools have a verified photograph;
+// Alpha Omega Senior College has none, so its photo cell renders
+// empty — no placeholder and no substitute image. Thumbnails live
+// in public/assets/education/australia-schools/.
+const AUSTRALIA_PHOTOS = {
+  "north-sydney-boys-high-school": "nsw-north-sydney-boys-high-school.jpg",
+  "james-ruse-agricultural-high-school": "nsw-james-ruse-agricultural-high-school.jpg",
+  "sydney-grammar-school": "nsw-sydney-grammar-school.jpg",
+  "north-sydney-girls-high-school": "nsw-north-sydney-girls-high-school.jpg",
+  "normanhurst-boys-high-school": "nsw-normanhurst-boys-high-school.jpg",
+  "sydney-boys-high-school": "nsw-sydney-boys-high-school.jpg",
+  "baulkham-hills-high-school": "nsw-baulkham-hills-high-school.jpg",
+  "hornsby-girls-high-school": "nsw-hornsby-girls-high-school.jpg",
+  "st-aloysius-college": "nsw-st-aloysius-college.jpg",
+  "reddam-house": "nsw-reddam-house.jpg",
+  "abbotsleigh": "nsw-abbotsleigh.jpg",
+  "ascham-school": "nsw-ascham-school.jpg",
+  "sydney-girls-high-school": "nsw-sydney-girls-high-school.jpg",
+  "ravenswood-school-for-girls": "nsw-ravenswood-school-for-girls.jpg",
+  "conservatorium-high-school": "nsw-conservatorium-high-school.jpg",
+  "presbyterian-ladies-college-sydney": "nsw-presbyterian-ladies-college-sydney.jpg",
+  "penrith-selective-high-school": "nsw-penrith-selective-high-school.jpg",
+  "pymble-ladies-college": "nsw-pymble-ladies-college.jpg",
+  "roseville-college": "nsw-roseville-college.jpg",
+  "fort-street-high-school": "nsw-fort-street-high-school.jpg",
+  "sceggs-darlinghurst": "nsw-sceggs-darlinghurst.jpg",
+  "al-faisal-college": "nsw-al-faisal-college.jpg",
+  "merewether-high-school": "nsw-merewether-high-school.jpg",
+  "meriden-school": "nsw-meriden-school.jpg",
+  "northern-beaches-secondary-college-manly-campus": "nsw-northern-beaches-secondary-college-manly-campus.jpg",
+  "girraween-high-school": "nsw-girraween-high-school.jpg",
+  "shore-school": "nsw-shore-school.jpg",
+  "knox-grammar-school": "nsw-knox-grammar-school.jpg",
+  "loreto-kirribilli": "nsw-loreto-kirribilli.jpg",
+  "caringbah-high-school": "nsw-caringbah-high-school.jpg",
+  "ballarat-clarendon-college": "vic-ballarat-clarendon-college.jpg",
+  "mac-robertson-girls-high-school": "vic-mac-robertson-girls-high-school.jpg",
+  "nossal-high-school": "vic-nossal-high-school.jpg",
+  "haileybury-girls-college": "vic-haileybury-girls-college.jpg",
+  "ruyton-girls-school": "vic-ruyton-girls-school.jpg",
+  "melbourne-girls-grammar": "vic-melbourne-girls-grammar.jpg",
+  "melbourne-high-school": "vic-melbourne-high-school.jpg",
+  "melbourne-grammar-school": "vic-melbourne-grammar-school.jpg",
+  "huntingtower-school": "vic-huntingtower-school.jpg",
+  "camberwell-girls-grammar-school": "vic-camberwell-girls-grammar-school.jpg",
+  "fintona-girls-school": "vic-fintona-girls-school.jpg",
+  "haileybury-college": "vic-haileybury-college.jpg",
+  "mount-scopus-memorial-college": "vic-mount-scopus-memorial-college.jpg",
+  "suzanne-cory-high-school": "vic-suzanne-cory-high-school.jpg",
+  "bialik-college": "vic-bialik-college.jpg",
+  "loreto-mandeville-hall": "vic-loreto-mandeville-hall.jpg",
+  "korowa-anglican-girls-school": "vic-korowa-anglican-girls-school.jpg",
+  "leibler-yavneh-college": "vic-leibler-yavneh-college.jpg",
+  "presbyterian-ladies-college-melbourne": "vic-presbyterian-ladies-college-melbourne.jpg",
+  "yarra-valley-grammar-school": "vic-yarra-valley-grammar-school.jpg",
+  "st-kevins-college": "vic-st-kevins-college.jpg",
+  "methodist-ladies-college--kew-vic": "vic-methodist-ladies-college.jpg",
+  "firbank-grammar-school": "vic-firbank-grammar-school.jpg",
+  "lauriston-girls-school": "vic-lauriston-girls-school.jpg",
+  "caulfield-grammar-school": "vic-caulfield-grammar-school.jpg",
+  "brisbane-girls-grammar-school": "qld-brisbane-girls-grammar-school.jpg",
+  "whitsunday-anglican-school": "qld-whitsunday-anglican-school.jpg",
+  "brisbane-grammar-school": "qld-brisbane-grammar-school.jpg",
+  "st-aidans-anglican-girls-school": "qld-st-aidans-anglican-girls-school.jpg",
+  "queensland-academy-for-science-mathematics-and-technology": "qld-queensland-academy-for-science-mathematics-and-technology.jpg",
+  "all-hallows-school": "qld-all-hallows-school.jpg",
+  "matthew-flinders-anglican-college": "qld-matthew-flinders-anglican-college.jpg",
+  "canterbury-college": "qld-canterbury-college.jpg",
+  "john-paul-college": "qld-john-paul-college.jpg",
+  "townsville-grammar-school": "qld-townsville-grammar-school.jpg",
+  "st-josephs-college-gregory-terrace": "qld-st-josephs-college-gregory-terrace.jpg",
+  "anglican-church-grammar-school": "qld-anglican-church-grammar-school.jpg",
+  "st-peters-lutheran-college": "qld-st-peters-lutheran-college.jpg",
+  "st-margarets-anglican-girls-school": "qld-st-margarets-anglican-girls-school.jpg",
+  "brisbane-state-high-school": "qld-brisbane-state-high-school.jpg",
+  "somerset-college": "qld-somerset-college.jpg",
+  "st-josephs-nudgee-college": "qld-st-josephs-nudgee-college.jpg",
+  "the-gap-state-high-school": "qld-the-gap-state-high-school.jpg",
+  "queensland-academy-for-creative-industries": "qld-queensland-academy-for-creative-industries.jpg",
+  "kelvin-grove-state-college": "qld-kelvin-grove-state-college.jpg",
+  "perth-modern-school": "wa-perth-modern-school.jpg",
+  "rossmoyne-senior-high-school": "wa-rossmoyne-senior-high-school.jpg",
+  "christ-church-grammar-school": "wa-christ-church-grammar-school.jpg",
+  "methodist-ladies-college--claremont-wa": "wa-methodist-ladies-college.jpg",
+  "shenton-college": "wa-shenton-college.jpg",
+  "bob-hawke-college": "wa-bob-hawke-college.jpg",
+  "st-hildas-anglican-school-for-girls": "wa-st-hildas-anglican-school-for-girls.jpg",
+  "hale-school": "wa-hale-school.jpg",
+  "willetton-senior-high-school": "wa-willetton-senior-high-school.jpg",
+  "penrhos-college": "wa-penrhos-college.jpg",
+  "wilderness-school": "sa-wilderness-school.jpg",
+  "st-peters-collegiate-girls-school": "sa-st-peters-collegiate-girls-school.jpg",
+  "st-peters-college": "sa-st-peters-college.jpg",
+  "pulteney-grammar-school": "sa-pulteney-grammar-school.jpg",
+  "walford-anglican-school-for-girls": "sa-walford-anglican-school-for-girls.jpg",
+  "glenunga-international-high-school": "sa-glenunga-international-high-school.jpg",
+  "pembroke-school": "sa-pembroke-school.jpg",
+  "narrabundah-college": "act-narrabundah-college.jpg",
+  "canberra-grammar-school": "act-canberra-grammar-school.jpg",
+  "radford-college": "act-radford-college.jpg",
+  "the-hutchins-school": "tas-the-hutchins-school.jpg",
+  "the-friends-school": "tas-the-friends-school.jpg",
+  "darwin-high-school": "nt-darwin-high-school.jpg",
+  "casuarina-senior-college": "nt-casuarina-senior-college.jpg",
+};
+
+// Credits for those photographs, in list order: Wikimedia Commons
+// photographs carry their photographer and licence; the rest are
+// credited to the school itself (its official website). The two
+// Methodist Ladies' Colleges are told apart by their locations.
+const AUSTRALIA_PHOTO_CREDITS = [
+  ["North Sydney Boys High School", "Dxwkx via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["James Ruse Agricultural High School", "Donald Garland via Wikimedia Commons (CC BY-SA 3.0)"],
+  ["Sydney Grammar School", "Shkuru Afshar via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["North Sydney Girls High School", "Sardaka via Wikimedia Commons (CC BY-SA 3.0)"],
+  ["Normanhurst Boys High School", "Collywolly via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["Sydney Boys High School", "User:Jirrupin via Wikimedia Commons (CC BY-SA 3.0)"],
+  ["Baulkham Hills High School", "Baulkham Hills High School"],
+  ["Hornsby Girls High School", "Sardaka via Wikimedia Commons (CC BY 3.0)"],
+  ["St Aloysius' College", "Sardaka via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["Reddam House", "Reddam House Sydney"],
+  ["Abbotsleigh", "Abbotsleigh"],
+  ["Ascham School", "J Bar via Wikimedia Commons (CC BY 3.0)"],
+  ["Sydney Girls High School", "Sydney Girls High School"],
+  ["Ravenswood School for Girls", "Clytemnestra via Wikimedia Commons (CC BY-SA 3.0)"],
+  ["Conservatorium High School", "User:Paulscf via Wikimedia Commons (CC BY-SA 3.0)"],
+  ["Presbyterian Ladies' College, Sydney", "J Bar via Wikimedia Commons (CC BY 2.5)"],
+  ["Penrith Selective High School", "Penrith Selective High School"],
+  ["Pymble Ladies' College", "Pymble Ladies' College"],
+  ["Roseville College", "Toby Hudson via Wikimedia Commons (CC BY-SA 3.0)"],
+  ["Fort Street High School", "Fort Street High School"],
+  ["SCEGGS Darlinghurst", "Sardaka via Wikimedia Commons (CC BY 3.0)"],
+  ["Al-Faisal College", "Al-Faisal College"],
+  ["Merewether High School", "Merewether High School"],
+  ["Meriden School", "Meriden School"],
+  ["Northern Beaches Secondary College Manly Campus", "Northern Beaches Secondary College Manly Campus"],
+  ["Girraween High School", "Girraween High School"],
+  ["Shore School", "Shore School"],
+  ["Knox Grammar School", "Knox Grammar School"],
+  ["Loreto Kirribilli", "Sardaka via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["Caringbah High School", "Caringbah High School"],
+  ["Ballarat Clarendon College", "Ballarat Clarendon College"],
+  ["Mac.Robertson Girls' High School", "Sandra Cohen-Rose and Colin Rose from Montreal, Canada via Wikimedia Commons (CC BY 2.0)"],
+  ["Nossal High School", "-ndha- via Wikimedia Commons (CC BY 4.0)"],
+  ["Haileybury Girls College", "Haileybury Girls College"],
+  ["Ruyton Girls' School", "Ruyton Girls' School"],
+  ["Melbourne Girls' Grammar", "Melbourne Girls' Grammar"],
+  ["Melbourne High School", "Wilson Leung via Wikimedia Commons (CC BY-SA 3.0)"],
+  ["Melbourne Grammar School", "Print hello worlds via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["Huntingtower School", "Huntingtower School"],
+  ["Camberwell Girls' Grammar School", "Camberwell Girls' Grammar School"],
+  ["Fintona Girls' School", "Fintona Girls' School"],
+  ["Haileybury College", "Haileybury College"],
+  ["Mount Scopus Memorial College", "Mount Scopus Memorial College"],
+  ["Suzanne Cory High School", "Suzanne Cory High School"],
+  ["Bialik College", "User:Orderinchaos via Wikimedia Commons (CC BY-SA 3.0)"],
+  ["Loreto Mandeville Hall", "Loreto Mandeville Hall"],
+  ["Korowa Anglican Girls' School", "Korowa Anglican Girls' School"],
+  ["Leibler Yavneh College", "Leibler Yavneh College"],
+  ["Presbyterian Ladies' College, Melbourne", "Presbyterian Ladies' College, Melbourne"],
+  ["Yarra Valley Grammar School", "Dr.Editorias via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["St Kevin's College", "St Kevin's College"],
+  ["Methodist Ladies' College (Kew, VIC)", "Methodist Ladies' College (Kew, VIC)"],
+  ["Firbank Grammar School", "Firbank Grammar School"],
+  ["Lauriston Girls' School", "Lauriston Girls' School"],
+  ["Caulfield Grammar School", "Caulfield Grammar School"],
+  ["Brisbane Girls Grammar School", "Tuffley via Wikimedia Commons (CC BY-SA 3.0)"],
+  ["Whitsunday Anglican School", "Whitsunday Anglican School"],
+  ["Brisbane Grammar School", "Brisbane Grammar School"],
+  ["St Aidan's Anglican Girls' School", "Kgbo via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["Queensland Academy for Science Mathematics and Technology", "Queensland Academy for Science Mathematics and Technology"],
+  ["All Hallows' School", "Scott Burrows Photo / All Hallows' School"],
+  ["Matthew Flinders Anglican College", "Matthew Flinders Anglican College"],
+  ["Canterbury College", "Canterbury College"],
+  ["John Paul College", "John Paul College"],
+  ["Townsville Grammar School", "Townsville Grammar School"],
+  ["St Joseph's College, Gregory Terrace", "St Joseph's College, Gregory Terrace"],
+  ["Anglican Church Grammar School", "Anglican Church Grammar School (Churchie)"],
+  ["St Peters Lutheran College", "St Peters Lutheran College"],
+  ["St Margaret's Anglican Girls School", "St Margaret's Anglican Girls School"],
+  ["Brisbane State High School", "Brisbane State High School"],
+  ["Somerset College", "Somerset College"],
+  ["St Joseph's Nudgee College", "Chris Olszewski via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["The Gap State High School", "The Gap State High School"],
+  ["Queensland Academy for Creative Industries", "Chris Olszewski via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["Kelvin Grove State College", "Kelvin Grove State College"],
+  ["Perth Modern School", "Samuel Wiki via Wikimedia Commons (CC0)"],
+  ["Rossmoyne Senior High School", "Hughesdarren via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["Christ Church Grammar School", "User:Orderinchaos via Wikimedia Commons (CC BY-SA 3.0)"],
+  ["Methodist Ladies' College (Claremont, WA)", "Methodist Ladies' College (Claremont, WA)"],
+  ["Shenton College", "Steelkamp via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["Bob Hawke College", "Steelkamp via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["St Hilda's Anglican School for Girls", "St Hilda's Anglican School for Girls"],
+  ["Hale School", "Wikimedia Commons"],
+  ["Willetton Senior High School", "Betterkeks via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["Penrhos College", "Penrhos College"],
+  ["Wilderness School", "Wilderness School"],
+  ["St Peter's Collegiate Girls' School", "St Peter's Collegiate Girls' School"],
+  ["St Peter's College", "St Peter's College"],
+  ["Pulteney Grammar School", "Wikimedia Commons"],
+  ["Walford Anglican School for Girls", "Walford Anglican School for Girls"],
+  ["Glenunga International High School", "Glenunga International High School"],
+  ["Pembroke School", "Pembroke School"],
+  ["Narrabundah College", "Wikimedia Commons (Public domain)"],
+  ["Canberra Grammar School", "VisionUnitWasTaken via Wikimedia Commons (CC BY-SA 4.0)"],
+  ["Radford College", "Radford College"],
+  ["The Hutchins School", "The Hutchins School"],
+  ["The Friends' School", "The Friends' School"],
+  ["Darwin High School", "Bidgee via Wikimedia Commons (CC BY 3.0)"],
+  ["Casuarina Senior College", "Casuarina Senior College"],
+];
+
+function renderPhotoCredits() {
+  const entries = AUSTRALIA_PHOTO_CREDITS.map(([name, credit]) =>
+    credit === name ? esc(name) : `${esc(name)} — ${esc(credit)}`
+  );
+  return `<section class="edu-photo-credits"><h2>Photo credits</h2><p>${entries.join(" · ")}. Photographs without a named photographer come from the schools' own websites.</p></section>`;
+}
+
 // ---- Table columns (shared design, all lists) ----
 // A column is only printed when the list's data can fill it honestly:
 // City where locations carry one, Est. where founding years are known
@@ -2845,6 +3067,9 @@ function eduColumns(list) {
     { id: "num", label: "Rank", cls: "edu-th-num", w: 5 },
     { id: "name", label: "Institution", cls: "edu-th-name", w: 30 },
   ];
+  if (list.id === "australia-top-100-secondary-schools") {
+    cols.splice(1, 0, { id: "photo", label: "Photo", cls: "edu-th-photo", w: 9 });
+  }
   if (cityShare >= 0.5) cols.push({ id: "city", label: "City", cls: "edu-th-city", w: 9 });
   cols.push({ id: "region", label: eduRegionLabel(list), cls: "edu-th-region", w: 10 });
   cols.push({ id: "type", label: "Type", cls: "edu-th-type", w: 12 });
@@ -2880,6 +3105,12 @@ function renderRow(list, item, index, rank, instId, cols) {
   const cells = cols
     .map((col) => {
       if (col.id === "num") return `<td class="edu-num">${num}</td>`;
+      if (col.id === "photo") {
+        const file = AUSTRALIA_PHOTOS[instId];
+        return file
+          ? `<td class="edu-photo-cell"><img class="edu-photo-thumb" src="/assets/education/australia-schools/${file}" alt="${esc(item.name)}" width="72" height="54" loading="lazy"></td>`
+          : `<td class="edu-photo-cell"></td>`;
+      }
       if (col.id === "name")
         return `<td class="edu-name-cell"><span class="edu-name">${esc(item.name)}</span><span class="edu-meta">${esc(item.location)} · ${esc(item.type)}</span><span class="edu-known">${esc(item.known)}</span>${why}${statsline}${tags}</td>`;
       if (col.id === "city") return `<td class="edu-city">${esc(place.city)}</td>`;
@@ -2955,7 +3186,7 @@ export function renderEducationListPage(list) {
   const tables = list.tables.map((table, ti) => renderTable(list, table, cols, ids, ti === 0)).join("");
   const organised = list.organised.map((para) => `<p>${esc(para)}</p>`).join("");
   const shortlist = list.shortlist.map((point) => `<li>${esc(point)}</li>`).join("");
-  return `<div class="container edu-page"><nav class="breadcrumbs" aria-label="Breadcrumbs">${crumbs}<span>${esc(list.crumbCurrent)}</span></nav><p class="eyebrow">${esc(list.eyebrow)}</p><h1>${esc(list.h1)}</h1><p class="lead">${esc(list.lead)}</p><section class="edu-organised" id="how-this-list-is-ranked"><h2>${esc(list.organisedTitle)}</h2>${organised}</section><section class="edu-ratings"><p class="edu-vote-hint">Reader ratings: percentages update as readers vote. Your votes and comments are saved in your own browser and help other readers judge each ${esc(list.noun)}. Tap <strong>👍 Recommend</strong> on an institution, or open <strong>Rate &amp; comment</strong> under it to rate its environment, campus, academics, facilities and value for money, and to leave a comment.</p>${renderLensBar(list)}${tables}<script type="application/json" class="edu-seed-data">${eduSeedBlob(list)}</script></section>${renderFactsAndNumbers(list)}<section class="edu-shortlist"><h2>${esc(list.shortlistTitle)}</h2><ul>${shortlist}</ul></section><p class="edu-note">${esc(list.note)}</p>${renderFaqs(list)}${renderRelated(list)}</div>`;
+  return `<div class="container edu-page${list.id === "australia-top-100-secondary-schools" ? " edu-page--aus" : ""}"><nav class="breadcrumbs" aria-label="Breadcrumbs">${crumbs}<span>${esc(list.crumbCurrent)}</span></nav><p class="eyebrow">${esc(list.eyebrow)}</p><h1>${esc(list.h1)}</h1><p class="lead">${esc(list.lead)}</p><section class="edu-organised" id="how-this-list-is-ranked"><h2>${esc(list.organisedTitle)}</h2>${organised}</section><section class="edu-ratings"><p class="edu-vote-hint">Reader ratings: percentages update as readers vote. Your votes and comments are saved in your own browser and help other readers judge each ${esc(list.noun)}. Tap <strong>👍 Recommend</strong> on an institution, or open <strong>Rate &amp; comment</strong> under it to rate its environment, campus, academics, facilities and value for money, and to leave a comment.</p>${renderLensBar(list)}${tables}<script type="application/json" class="edu-seed-data">${eduSeedBlob(list)}</script></section>${renderFactsAndNumbers(list)}<section class="edu-shortlist"><h2>${esc(list.shortlistTitle)}</h2><ul>${shortlist}</ul></section><p class="edu-note">${esc(list.note)}</p>${renderFaqs(list)}${renderRelated(list)}${list.id === "australia-top-100-secondary-schools" ? renderPhotoCredits() : ""}</div>`;
 }
 
 export function educationSchema(list) {
@@ -3104,6 +3335,26 @@ export const css = `
 .edu-statsline { display: block; margin-top: .45rem; font-size: .84rem; line-height: 1.55; color: #33475e; background: #eef3f8; border: 1px solid #d5e0ec; border-radius: 8px; padding: .4rem .55rem; }
 .edu-statsline strong { color: #17253e; }
 .edu-students { color: #33475e; font-size: .9rem; font-weight: 600; }
+/* Australia photo column (pack 545): a narrow thumbnail immediately
+   before the institution name, on the Australia list only. The cell
+   is a fixed part of the row, so schools without a photograph keep
+   an empty cell and the layout never shifts. */
+.edu-photo-thumb { display: block; width: 72px; height: 54px; max-width: 100%; object-fit: cover; border-radius: 8px; }
+.edu-photo-credits { margin: 1.5rem 0 .5rem; }
+.edu-photo-credits h2 { font-size: 1rem; color: #17253e; margin: 0 0 .4rem; }
+.edu-photo-credits p { font-size: .8rem; line-height: 1.65; color: #5b6b7a; margin: 0; }
+@media (max-width: 640px) {
+  /* On the Australia page the photo column pins alongside Rank and
+     Institution, so a row's identity never scrolls away. Offsets are
+     the pinned columns' widths at the 940px table minimum: Rank 5%
+     (47px) and Photo 9% (85px). */
+  .edu-page--aus .edu-table { min-width: 940px; }
+  .edu-page--aus .edu-table td.edu-photo-cell { position: sticky; left: 47px; background: inherit; box-shadow: 1px 0 0 #e6e8eb; }
+  .edu-page--aus .edu-table th.edu-th-photo { position: sticky; left: 47px; }
+  .edu-page--aus .edu-table td.edu-name-cell { left: 132px; }
+  .edu-page--aus .edu-table th.edu-th-name { left: 132px; }
+  .edu-page--aus .edu-photo-thumb { width: 60px; height: 45px; }
+}
 `;
 
 export const clientScript = `
