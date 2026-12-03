@@ -1,5 +1,5 @@
 // Roadways Bus Time Tables for VisitBest
-// 100 state-roadways route timetables, each with a reader vote on every
+// 150 state-roadways route timetables, each with a reader vote on every
 // departure row: readers tap Right or Wrong on a timing and can open a
 // Rate & comment panel to rate it in detail. Percentages follow the
 // same model as the site's Open Polls: each row starts from a seeded
@@ -12,8 +12,8 @@
 
 export const busHub = {
   slug: "bus-time-table",
-  title: "Roadways Bus Time Table – 100 Routes, Timings & Fares",
-  metaDesc: "Roadways bus time tables for 100 routes: departure timings, fares where published, and a reader vote on every timing to keep each timetable correct.",
+  title: "Roadways Bus Time Table – 150 Routes, Timings & Fares",
+  metaDesc: "Roadways bus time tables for 150 routes: departure timings, fares where published, and a reader vote on every timing to keep each timetable correct.",
   image: "/assets/bus-time-table/haryana-roadways-bus.jpg",
 };
 
@@ -11476,6 +11476,6625 @@ export const busRoutes = [
         "type": "RSRTC Express"
       }
     ]
+  },
+  {
+    "slug": "chandigarh-to-ludhiana-bus-time-table",
+    "from": "Chandigarh",
+    "to": "Ludhiana",
+    "title": "Chandigarh to Ludhiana Roadways Bus Time Table",
+    "metaDesc": "Chandigarh to Ludhiana Roadways Bus Time Table with all 10 departure timings, first bus 07.16 hrs, last bus 17.14 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 2400,
+    "operators": [
+      "CTU"
+    ],
+    "distance": null,
+    "fares": {
+      "ordinary": "Rs.135/-",
+      "ac": "Rs.181/-"
+    },
+    "rows": [
+      {
+        "time": "07.16 hrs",
+        "route": "Chandigarh to Ludhiana",
+        "via": "Kharar, Samrala",
+        "type": "CTU AC"
+      },
+      {
+        "time": "07.31 hrs",
+        "route": "Chandigarh to Ludhiana",
+        "via": "Kharar, Samrala",
+        "type": "CTU AC"
+      },
+      {
+        "time": "08.25 hrs",
+        "route": "Chandigarh to Ludhiana",
+        "via": "Kharar, Samrala",
+        "type": "CTU Ordinary"
+      },
+      {
+        "time": "08.56 hrs",
+        "route": "Chandigarh to Ludhiana",
+        "via": "Kharar, Samrala",
+        "type": "CTU Ordinary"
+      },
+      {
+        "time": "09.01 hrs",
+        "route": "Chandigarh to Ludhiana",
+        "via": "Kharar, Samrala",
+        "type": "CTU AC"
+      },
+      {
+        "time": "13.14 hrs",
+        "route": "Chandigarh to Ludhiana",
+        "via": "Kharar, Samrala",
+        "type": "CTU AC"
+      },
+      {
+        "time": "14.40 hrs",
+        "route": "Chandigarh to Ludhiana",
+        "via": "Kharar, Samrala",
+        "type": "CTU AC"
+      },
+      {
+        "time": "15.33 hrs",
+        "route": "Chandigarh to Ludhiana",
+        "via": "Kharar, Samrala",
+        "type": "CTU Ordinary"
+      },
+      {
+        "time": "16.59 hrs",
+        "route": "Chandigarh to Ludhiana",
+        "via": "Kharar, Samrala",
+        "type": "CTU AC"
+      },
+      {
+        "time": "17.14 hrs",
+        "route": "Chandigarh to Ludhiana",
+        "via": "Kharar, Samrala",
+        "type": "CTU Ordinary"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-haridwar-bus-time-table",
+    "from": "Delhi",
+    "to": "Haridwar",
+    "title": "Delhi to Haridwar Roadways Bus Time Table",
+    "metaDesc": "Delhi to Haridwar Roadways Bus Time Table with all 12 departure timings, first bus 01.30 hrs, last bus 23.59 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 2400,
+    "operators": [
+      "Haryana Roadways",
+      "RSRTC",
+      "UTC"
+    ],
+    "distance": "208 KMs",
+    "fares": "Rs.350/-",
+    "rows": [
+      {
+        "time": "01.30 hrs",
+        "route": "Ladnu to Haridwar",
+        "via": "Meerut, Roorkee",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "03.15 hrs",
+        "route": "Jaipur to Haridwar",
+        "via": "Meerut, Roorkee",
+        "type": "RSRTC AC Sleeper"
+      },
+      {
+        "time": "07.40 hrs",
+        "route": "Palwal to Haridwar",
+        "via": "Meerut, Roorkee",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.00 hrs",
+        "route": "Delhi ISBT to Haridwar",
+        "via": "Roorkee",
+        "type": "UTC Volvo Super Luxury"
+      },
+      {
+        "time": "08.50 hrs",
+        "route": "Delhi to Haridwar",
+        "via": "Meerut, Roorkee",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.00 hrs",
+        "route": "Alwar to Haridwar",
+        "via": "Meerut, Roorkee",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "11.15 hrs",
+        "route": "Jhunjhunu to Haridwar",
+        "via": "Meerut, Roorkee",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "12.40 hrs",
+        "route": "Palwal to Haridwar",
+        "via": "Meerut, Roorkee",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.30 hrs",
+        "route": "Delhi ISBT to Haridwar",
+        "via": "Ghaziabad, Roorkee",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "22.00 hrs",
+        "route": "Delhi ISBT to Haridwar",
+        "via": "Roorkee",
+        "type": "UTC Smart AC Non Stop"
+      },
+      {
+        "time": "23.00 hrs",
+        "route": "Delhi ISBT to Haridwar",
+        "via": "Roorkee",
+        "type": "UTC Volvo Super Luxury"
+      },
+      {
+        "time": "23.59 hrs",
+        "route": "Delhi ISBT to Haridwar",
+        "via": "Roorkee",
+        "type": "UTC Smart AC Non Stop"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-pathankot-bus-time-table",
+    "from": "Delhi",
+    "to": "Pathankot",
+    "title": "Delhi to Pathankot Roadways Bus Time Table",
+    "metaDesc": "Delhi to Pathankot Roadways Bus Time Table with all 22 departure timings, first bus 06.40 hrs, last bus 21.50 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 2400,
+    "operators": [
+      "Haryana Roadways",
+      "HRTC"
+    ],
+    "distance": null,
+    "fares": {
+      "ordinary": "Rs.700 to 804/-",
+      "acVolvo": "Rs.1002 to 1689/-"
+    },
+    "rows": [
+      {
+        "time": "06.40 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.30 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.30 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.10 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.30 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.30 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.20 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "16.20 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "16.50 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.30 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.40 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "19.20 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "19.50 hrs",
+        "route": "Ballabgarh to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "20.30 hrs",
+        "route": "Rewari to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "21.10 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "21.30 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "21.50 hrs",
+        "route": "Delhi to Katra",
+        "via": "Panipat, Karnal, Pipli, Ambala, Jalandhar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.00 hrs",
+        "route": "Delhi to Pathankot",
+        "via": "Chandigarh, Una, Jassure",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "17.50 hrs",
+        "route": "Delhi to Chamba",
+        "via": "Ambala, Ludhiana, Jalandhar, Mukerian",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "19.00 hrs",
+        "route": "Delhi to Chamba",
+        "via": "Chandigarh, Una, Jassure",
+        "type": "HRTC Himdhara AC"
+      },
+      {
+        "time": "20.15 hrs",
+        "route": "Delhi to Chamba",
+        "via": "Chandigarh, Una, Jassure",
+        "type": "Himsuta AC Volvo"
+      },
+      {
+        "time": "21.00 hrs",
+        "route": "Delhi to Pathankot",
+        "via": "Chandigarh, Una, Jassure",
+        "type": "HRTC Himdhara AC"
+      }
+    ]
+  },
+  {
+    "slug": "indore-to-udaipur-bus-time-table",
+    "from": "Indore",
+    "to": "Udaipur",
+    "title": "Indore to Udaipur Roadways Bus Time Table",
+    "metaDesc": "Indore to Udaipur Roadways Bus Time Table with all 3 departure timings, first bus 05.00 hrs, last bus 21.30 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 2400,
+    "operators": [
+      "RSRTC"
+    ],
+    "distance": "394 KMs",
+    "fares": "Rs.604 to 619/-",
+    "rows": [
+      {
+        "time": "05.00 hrs",
+        "route": "Indore to Udaipur",
+        "via": "Banswara, Aspur",
+        "type": "RSRTC Ordinary"
+      },
+      {
+        "time": "07.45 hrs",
+        "route": "Indore to Udaipur",
+        "via": "Banswara, Aspur",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "21.30 hrs",
+        "route": "Burhanpur to Udaipur",
+        "via": "Banswara",
+        "type": "RSRTC Express"
+      }
+    ]
+  },
+  {
+    "slug": "jodhpur-to-barmer-bus-time-table",
+    "from": "Jodhpur",
+    "to": "Barmer",
+    "title": "Jodhpur to Barmer Roadways Bus Time Table",
+    "metaDesc": "Jodhpur to Barmer Roadways Bus Time Table with all 38 departure timings, first bus 05.15 hrs, last bus 23.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 2400,
+    "operators": [
+      "RSRTC"
+    ],
+    "distance": "220 KMs",
+    "fares": "Rs.217/-",
+    "rows": [
+      {
+        "time": "05.15 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Dhawa, Pachpadra, Kawas",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "05.45 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Dhawa, Pachpadra, Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "05.50 hrs",
+        "route": "Jaipur to Barmer",
+        "via": "Pachpadra, Baytu",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.00 hrs",
+        "route": "Ajmer to Barmer",
+        "via": "Pachpadra, Balotra, Baytu",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.15 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Pachpadra, Balotra, Baytu",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.40 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Pachpadra, Balotra, Baytu",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.00 hrs",
+        "route": "Jaipur to Barmer",
+        "via": "Pachpadra, Balotra, Baytu",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.00 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Pachpadra, Balotra, Baytu",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.06 hrs",
+        "route": "Jaipur to Biratramata",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.25 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.50 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.15 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.00 hrs",
+        "route": "Jodhpur to Sendwa",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "11.14 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "11.35 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "11.50 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "12.05 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "12.10 hrs",
+        "route": "Jodhpur to Chotan",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "12.30 hrs",
+        "route": "Jodhpur to Sendwa",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "13.00 hrs",
+        "route": "Jodhpur to Dhorimaina",
+        "via": "Balotra, Baytu",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "13.30 hrs",
+        "route": "Jodhpur to Pavariya Tala",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "14.30 hrs",
+        "route": "Jaipur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "15.00 hrs",
+        "route": "Jodhpur to Akli",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "15.18 hrs",
+        "route": "Jaipur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "15.20 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Patodi",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "15.40 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "16.00 hrs",
+        "route": "Shahpura to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "16.20 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "16.45 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "17.00 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "17.20 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Pachpadra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "17.30 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Pachpadra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "17.40 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "18.00 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "18.30 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "19.00 hrs",
+        "route": "Jodhpur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "22.00 hrs",
+        "route": "Jaipur to Barmer",
+        "via": "Balotra",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "23.00 hrs",
+        "route": "Jaipur to Biratramata",
+        "via": "Balotra",
+        "type": "RSRTC Sleeper Semi Deluxe"
+      }
+    ]
+  },
+  {
+    "slug": "shimla-to-manali-bus-time-table",
+    "from": "Shimla",
+    "to": "Manali",
+    "title": "Shimla to Manali Roadways Bus Time Table",
+    "metaDesc": "Shimla to Manali Roadways Bus Time Table with all 7 departure timings, first bus 08.00 hrs, last bus 21.40 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 2400,
+    "operators": [
+      "HRTC"
+    ],
+    "distance": null,
+    "fares": {
+      "ordinary": "Rs.663/-",
+      "acVolvo": "Rs.727 to 760/-"
+    },
+    "rows": [
+      {
+        "time": "08.00 hrs",
+        "route": "Shimla ISBT to Manali",
+        "via": "Sundernagar, Mandi, Kullu",
+        "type": "Himani Deluxe Non AC"
+      },
+      {
+        "time": "09.15 hrs",
+        "route": "Shimla ISBT to Manali",
+        "via": "Sunder Nagar, Mandi, Kullu",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "10.35 hrs",
+        "route": "Shimla ISBT to Manali",
+        "via": "Sunder Nagar, Mandi, Kullu",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "19.00 hrs",
+        "route": "Shimla ISBT to Keylong",
+        "via": "Sunder Nagar, Mandi, Kullu",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "20.20 hrs",
+        "route": "Shimla ISBT to Manali",
+        "via": "Bilaspur, Sunder Nagar, Mandi, Kullu",
+        "type": "Himani Deluxe Non AC"
+      },
+      {
+        "time": "21.00 hrs",
+        "route": "Shimla ISBT to Manali",
+        "via": "Bilaspur",
+        "type": "HRTC Himsuta AC Volvo"
+      },
+      {
+        "time": "21.40 hrs",
+        "route": "Shimla ISBT to Manali",
+        "via": "Bilaspur, Sunder Nagar, Mandi, Kullu",
+        "type": "HRTC Ordinary"
+      }
+    ]
+  },
+  {
+    "slug": "chandigarh-to-gurgaon-bus-time-table",
+    "from": "Chandigarh",
+    "to": "Gurgaon",
+    "title": "Chandigarh to Gurgaon Roadways Bus Time Table",
+    "metaDesc": "Chandigarh to Gurgaon Roadways Bus Time Table with all 31 departure timings, first bus 01.20 hrs, last bus 23.45 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1900,
+    "operators": [
+      "Haryana Roadways"
+    ],
+    "distance": "315 KMs",
+    "fares": "663/- (Luxury)",
+    "rows": [
+      {
+        "time": "01.20 hrs",
+        "route": "Baijnath to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "02.16 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi, IGI Airport",
+        "type": "Haryana Roadways HVAC"
+      },
+      {
+        "time": "04.30 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi, IGI Airport",
+        "type": "Haryana Roadways Volvo AC"
+      },
+      {
+        "time": "05.48 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi, IGI Airport",
+        "type": "Haryana Roadways HVAC"
+      },
+      {
+        "time": "05.53 hrs",
+        "route": "Chandigarh to Nuh",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.40 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, KMP",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.40 hrs",
+        "route": "Chandigarh to Jaipur",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.54 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.03 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, KMP",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.16 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi IGI Airport",
+        "type": "Haryana Roadways HVAC"
+      },
+      {
+        "time": "11.50 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.10 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, KMP",
+        "type": "Haryana Roadways Volvo AC"
+      },
+      {
+        "time": "12.20 hrs",
+        "route": "Chandigarh to Nuh",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.46 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi IGI Airport",
+        "type": "Haryana Roadways HVAC"
+      },
+      {
+        "time": "13.32 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, KMP",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.40 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, KMP",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.49 hrs",
+        "route": "Chandigarh to Nuh",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.02 hrs",
+        "route": "Chandigarh to Jaipur",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi IGI Airport",
+        "type": "Haryana Roadways HVAC"
+      },
+      {
+        "time": "15.41 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi IGI Airport",
+        "type": "Haryana Roadways HVAC"
+      },
+      {
+        "time": "16.00 hrs",
+        "route": "Chandigarh to Jaipur",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.00 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Dwarka",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.45 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.15 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Dwarka",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.40 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi IGI Airport",
+        "type": "Haryana Roadways HVAC"
+      },
+      {
+        "time": "19.50 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "20.00 hrs",
+        "route": "Chandigarh to Rewari",
+        "via": "Ambala, Pipli, Karnal, Panipat, KMP",
+        "type": "Haryana Roadways Volvo AC"
+      },
+      {
+        "time": "21.08 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "21.37 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "22.21 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "23.15 hrs",
+        "route": "Chandigarh to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "23.45 hrs",
+        "route": "Baijnath to Gurugram",
+        "via": "Ambala, Pipli, Karnal, Panipat, Delhi",
+        "type": "Haryana Roadways"
+      }
+    ]
+  },
+  {
+    "slug": "chandigarh-to-jalandhar-bus-time-table",
+    "from": "Chandigarh",
+    "to": "Jalandhar",
+    "title": "Chandigarh to Jalandhar Roadways Bus Time Table",
+    "metaDesc": "Chandigarh to Jalandhar Roadways Bus Time Table with all 8 departure timings, first bus 03.30 hrs, last bus 13.28 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1900,
+    "operators": [
+      "CTU",
+      "Haryana Roadways"
+    ],
+    "distance": null,
+    "fares": null,
+    "rows": [
+      {
+        "time": "06.10 hrs",
+        "route": "Chandigarh to Amritsar",
+        "via": "Ropar",
+        "type": "CTU AC"
+      },
+      {
+        "time": "08.21 hrs",
+        "route": "Chandigarh to Amritsar",
+        "via": "Ropar",
+        "type": "CTU AC"
+      },
+      {
+        "time": "10.35 hrs",
+        "route": "Chandigarh to Amritsar",
+        "via": "Ropar",
+        "type": "CTU AC"
+      },
+      {
+        "time": "13.28 hrs",
+        "route": "Chandigarh to Amritsar",
+        "via": "Ropar",
+        "type": "CTU AC"
+      },
+      {
+        "time": "03.30 hrs",
+        "route": "Panchkual to Beas",
+        "via": "Ropar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.50 hrs",
+        "route": "Panchkula to Amritsar",
+        "via": "Ropar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.37 hrs",
+        "route": "Panchkula to Amritsar",
+        "via": "Ropar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.37 hrs",
+        "route": "Chandigarh to Amritsar",
+        "via": "Ropar",
+        "type": "HR Volvo AC"
+      }
+    ]
+  },
+  {
+    "slug": "dehradun-to-gurgaon-bus-time-table",
+    "from": "Dehradun",
+    "to": "Gurgaon",
+    "title": "Dehradun to Gurgaon Roadways Bus Time Table",
+    "metaDesc": "Dehradun to Gurgaon Roadways Bus Time Table with all 4 departure timings, first bus 09.30 hrs, last bus 22.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1900,
+    "operators": [
+      "UTC"
+    ],
+    "distance": "304 KMs",
+    "fares": {
+      "ordinary": "Rs.455/-",
+      "volvo": "Rs.1050/-"
+    },
+    "rows": [
+      {
+        "time": "09.30 hrs",
+        "route": "Dehradun to Gurugram",
+        "via": "Roorkee, Delhi Kashmirigate ISBT",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "10.00 hrs",
+        "route": "Dehradun to Gurugram",
+        "via": "Roorkee, Delhi Kashmirigate ISBT",
+        "type": "UTC Volvo Non-Stop"
+      },
+      {
+        "time": "22.00 hrs",
+        "route": "Dehradun to Gurugram",
+        "via": "Kashmirigate ISBT",
+        "type": "UTC Volvo Non-Stop"
+      },
+      {
+        "time": "22.00 hrs",
+        "route": "Dehradun to Gurugram",
+        "via": "Roorkee, Delhi Kashmirigate ISBT",
+        "type": "UTC Ordinary"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-rishikesh-bus-time-table",
+    "from": "Delhi",
+    "to": "Rishikesh",
+    "title": "Delhi to Rishikesh Roadways Bus Time Table",
+    "metaDesc": "Delhi to Rishikesh Roadways Bus Time Table with all 10 departure timings, first bus 07.30 hrs, last bus 23.59 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1900,
+    "operators": [
+      "UTC"
+    ],
+    "distance": "248 KMs",
+    "fares": {
+      "ordinary": "Rs.420/-",
+      "volvoAc": "Rs.694 to 956/-"
+    },
+    "rows": [
+      {
+        "time": "07.30 hrs",
+        "route": "Delhi to Rishikesh",
+        "via": "Roorkee",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "08.00 hrs",
+        "route": "Delhi to Rishikesh",
+        "via": "Roorkee",
+        "type": "UTC Volvo Super Luxury"
+      },
+      {
+        "time": "11.30 hrs",
+        "route": "Delhi to Rishikesh",
+        "via": "Roorkee",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "13.00 hrs",
+        "route": "Delhi to Rishikesh",
+        "via": "Roorkee",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "16.00 hrs",
+        "route": "Delhi to Rishikesh",
+        "via": "Roorkee, Haridwar",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "21.45 hrs",
+        "route": "Delhi to Rishikesh",
+        "via": "Roorkee",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "22.00 hrs",
+        "route": "Delhi to Rishikesh",
+        "via": "Roorkee",
+        "type": "UTC Smart Non Stop AC"
+      },
+      {
+        "time": "23.00 hrs",
+        "route": "Delhi to Rishikesh",
+        "via": "Roorkee",
+        "type": "UTC Volvo Super Luxury"
+      },
+      {
+        "time": "23.15 hrs",
+        "route": "Delhi to Rishikesh",
+        "via": "Roorkee",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "23.59 hrs",
+        "route": "Delhi to Rishikesh",
+        "via": "Roorkee",
+        "type": "UTC Smart Non Stop AC"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-rudrapur-bus-time-table",
+    "from": "Delhi",
+    "to": "Rudrapur",
+    "title": "Delhi to Rudrapur Roadways Bus Time Table",
+    "metaDesc": "Delhi to Rudrapur Roadways Bus Time Table with all 13 departure timings, first bus 05.30 hrs, last bus 22.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1900,
+    "operators": [
+      "UTC"
+    ],
+    "distance": null,
+    "fares": "Rs.240/-",
+    "rows": [
+      {
+        "time": "05.30 hrs",
+        "route": "Delhi to Pithoragarh",
+        "via": "Ghaziabad",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "08.00 hrs",
+        "route": "Delhi to Haldwani",
+        "via": "Ghaziabad",
+        "type": "UTC Volvo/ Super Luxury"
+      },
+      {
+        "time": "08.00 hrs",
+        "route": "Delhi to Haldwani",
+        "via": "Ghaziabad",
+        "type": "UTC AC Janrath"
+      },
+      {
+        "time": "09.00 hrs",
+        "route": "Delhi to Haldwani",
+        "via": "Ghaziabad",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "10.00 hrs",
+        "route": "Delhi to Haldwani",
+        "via": "Ghaziabad",
+        "type": "UTC Volvo/ Super Luxury"
+      },
+      {
+        "time": "11.00 hrs",
+        "route": "Delhi to Haldwani",
+        "via": "Ghaziabad",
+        "type": "Volvo Non Stop"
+      },
+      {
+        "time": "14.00 hrs",
+        "route": "Delhi to Haldwani",
+        "via": "Ghaziabad",
+        "type": "Volvo Non Stop"
+      },
+      {
+        "time": "18.30 hrs",
+        "route": "Delhi to Pithoragarh",
+        "via": "Ghaziabad",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "20.00 hrs",
+        "route": "Delhi to Ranikhet",
+        "via": "Ghaziabad",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "20.30 hrs",
+        "route": "Delhi to Haldwani",
+        "via": "Ghaziabad",
+        "type": "UTC AC Janrath"
+      },
+      {
+        "time": "21.00 hrs",
+        "route": "Delhi to Almora",
+        "via": "Ghaziabad",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "21.00 hrs",
+        "route": "Delhi to Haldwani",
+        "via": "Ghaziabad",
+        "type": "UTC Volvo/ Super Luxury"
+      },
+      {
+        "time": "22.00 hrs",
+        "route": "Delhi to Haldwani",
+        "via": "Ghaziabad",
+        "type": "UTC Volvo/ Super Luxury"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-sikar-bus-time-table",
+    "from": "Delhi",
+    "to": "Sikar",
+    "title": "Delhi to Sikar Roadways Bus Time Table",
+    "metaDesc": "Delhi to Sikar Roadways Bus Time Table with all 4 departure timings, first bus 06.00 hrs, last bus 12.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1900,
+    "operators": [
+      "RSRTC"
+    ],
+    "distance": "252 KMs",
+    "fares": "Rs.330 to 391/-",
+    "rows": [
+      {
+        "time": "06.00 hrs",
+        "route": "Delhi to Deedwana",
+        "via": "Gurugram, Kotputli, Neem Ka Thana",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.00 hrs",
+        "route": "Delhi to Sikar",
+        "via": "Gurugram, Kotputli, Neem Ka Thana",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.15 hrs",
+        "route": "Delhi to Deedwana",
+        "via": "Gurugram, Rewari, Narnaul, Singhana, Jhunjhunu",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "12.00 hrs",
+        "route": "Delhi to Sikar",
+        "via": "Gurugram, Kotputli, Neem Ka Thana",
+        "type": "RSRTC Semi Deluxe"
+      }
+    ]
+  },
+  {
+    "slug": "jaipur-to-gurgaon-bus-time-table",
+    "from": "Jaipur",
+    "to": "Gurgaon",
+    "title": "Jaipur to Gurgaon Roadways Bus Time Table",
+    "metaDesc": "Jaipur to Gurgaon Roadways Bus Time Table with all 66 departure timings, first bus 00.10 hrs, last bus 23.40 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1900,
+    "operators": [
+      "Haryana Roadways",
+      "RSRTC"
+    ],
+    "distance": "253 KMs",
+    "fares": "Rs.274, 347/-",
+    "rows": [
+      {
+        "time": "00.10 hrs",
+        "route": "Jaipur to Sonipat",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "03.05 hrs",
+        "route": "Jaipur to Kaithal",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "03.50 hrs",
+        "route": "Jaipur to Sonipat",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "03.57 hrs",
+        "route": "Jaipur to Ambala",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "04.00 hrs",
+        "route": "Jaipur to Sonipat",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.20 hrs",
+        "route": "Jaipur to Narwana",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.23 hrs",
+        "route": "Jaipur to Kurukshetra",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.25 hrs",
+        "route": "Jaipur to Kaithal",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.43 hrs",
+        "route": "Jaipur to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.45 hrs",
+        "route": "Jaipur to Chandigarh",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.48 hrs",
+        "route": "Ajmer to Gohana",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.54 hrs",
+        "route": "Jaipur to Panipat",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.14 hrs",
+        "route": "Ajmer to Gohana",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.26 hrs",
+        "route": "Ajmer to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.44 hrs",
+        "route": "Jaipur to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.44 hrs",
+        "route": "Ajmer to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.02 hrs",
+        "route": "Ajmer to Delhi",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.08 hrs",
+        "route": "Jaipur to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.25 hrs",
+        "route": "Jaipur to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.50 hrs",
+        "route": "Ajmer to Panipat",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.56 hrs",
+        "route": "Ajmer to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.56 hrs",
+        "route": "Jaipur to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.26 hrs",
+        "route": "Jaipur to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.50 hrs",
+        "route": "Jaipur to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.56 hrs",
+        "route": "Jaipur to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.02 hrs",
+        "route": "Jaipur to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.20 hrs",
+        "route": "Kota to Delhi",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.38 hrs",
+        "route": "Jaipur to Sonipat",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.46 hrs",
+        "route": "Jaipur to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.50 hrs",
+        "route": "Jaipur to Ballabgarh",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.56 hrs",
+        "route": "Jodhpur to Delhi",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.00 hrs",
+        "route": "Jaipur to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.14 hrs",
+        "route": "Jaipur to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.30 hrs",
+        "route": "Jaipur to Ballabgarh",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.30 hrs",
+        "route": "Jaipur to Sonipat",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.40 hrs",
+        "route": "Jaipur to Palwal",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.48 hrs",
+        "route": "Jaipur to Sonipat",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.56 hrs",
+        "route": "Jaipur to Sonipat",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.09 hrs",
+        "route": "Jaipur to Dhola Kuan",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.30 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.00 hrs",
+        "route": "Jaipur to Chandigarh",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.12 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli, Dharuhera",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "01.15 hrs",
+        "route": "Jalore to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Sleeper Semi Deluxe"
+      },
+      {
+        "time": "02.35 hrs",
+        "route": "Baran to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Sleeper Semi Deluxe"
+      },
+      {
+        "time": "05.01 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "05.18 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.17 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.43 hrs",
+        "route": "Jaipur to Dehradun",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.54 hrs",
+        "route": "Jaipur to Chandigarh",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.00 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.42 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "09.46 hrs",
+        "route": "Jaipur to Ludhiana",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.56 hrs",
+        "route": "Jaipur to Muradabad",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.15 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.42 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.51 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "11.44 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "12.20 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "12.59 hrs",
+        "route": "Jaipur to Ramnagar",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "13.23 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "13.31 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "13.48 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "14.00 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "14.08 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "15.05 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "23.40 hrs",
+        "route": "Jaipur to Delhi",
+        "via": "Shahpura, Kotputli",
+        "type": "RSRTC Express"
+      }
+    ]
+  },
+  {
+    "slug": "narnaul-to-jaipur-bus-time-table",
+    "from": "Narnaul",
+    "to": "Jaipur",
+    "title": "Narnaul to Jaipur Roadways Bus Time Table",
+    "metaDesc": "Narnaul to Jaipur Roadways Bus Time Table with all 30 departure timings, first bus 05.00 hrs, last bus 18.20 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1900,
+    "operators": [
+      "Haryana Roadways",
+      "PRTC"
+    ],
+    "distance": "170 KMs",
+    "fares": null,
+    "rows": [
+      {
+        "time": "05.00 hrs",
+        "route": "Narnaul to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.20 hrs",
+        "route": "Mahendragarh to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.00 hrs",
+        "route": "Narnaul to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "06.25 hrs",
+        "route": "Narnaul to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.40 hrs",
+        "route": "Charkhi Dadri to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.10 hrs",
+        "route": "Narnaul to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.30 hrs",
+        "route": "Mahendragarh to Kota",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.45 hrs",
+        "route": "Charkhi Dadri to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.10 hrs",
+        "route": "Narnaul to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.40 hrs",
+        "route": "Narnaul to Chittorgarh",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.10 hrs",
+        "route": "Charkhi Dadri to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.40 hrs",
+        "route": "Satnali to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.50 hrs",
+        "route": "Charkhi Dadri to Kota",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.10 hrs",
+        "route": "Hisar to Ajmer",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.30 hrs",
+        "route": "Narnaul to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.20 hrs",
+        "route": "Narnaul to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.40 hrs",
+        "route": "Bhiwani to Pushkar",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.05 hrs",
+        "route": "Narnaul to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.20 hrs",
+        "route": "Bhiwani to Ajmer",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.50 hrs",
+        "route": "Narnaul to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.10 hrs",
+        "route": "Charkhi Dadri to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.30 hrs",
+        "route": "Narnaul to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.10 hrs",
+        "route": "Narnaul to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.40 hrs",
+        "route": "Chandigarh to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "14.40 hrs",
+        "route": "Hisar to Ajmer",
+        "via": "Kotputli, Shahpura",
+        "type": "PRTC"
+      },
+      {
+        "time": "15.20 hrs",
+        "route": "Hisar to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "16.20 hrs",
+        "route": "Narnaul to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.10 hrs",
+        "route": "Narnaul to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.30 hrs",
+        "route": "Sangrur to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "PRTC"
+      },
+      {
+        "time": "18.20 hrs",
+        "route": "Bhiwani to Jaipur",
+        "via": "Kotputli, Shahpura",
+        "type": "Haryana Roadways"
+      }
+    ]
+  },
+  {
+    "slug": "pathankot-to-chandigarh-bus-time-table",
+    "from": "Pathankot",
+    "to": "Chandigarh",
+    "title": "Pathankot to Chandigarh Roadways Bus Time Table",
+    "metaDesc": "Pathankot to Chandigarh Roadways Bus Time Table with all 6 departure timings, first bus 09.48 hrs, last bus 13.41 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1900,
+    "operators": [
+      "CTU",
+      "Haryana Roadways"
+    ],
+    "distance": null,
+    "fares": null,
+    "rows": [
+      {
+        "time": "09.48 hrs",
+        "route": "Pathankot to Chandigarh",
+        "via": "Hoshiarpur",
+        "type": "CTU AC"
+      },
+      {
+        "time": "10.13 hrs",
+        "route": "Katra to Chandigarh",
+        "via": "Mukerian, Hoshiarpur, Ropar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.18 hrs",
+        "route": "Pathankot to Chandigarh",
+        "via": "Jassure, Talwara, Amb, Una, Ropar",
+        "type": "CTU AC"
+      },
+      {
+        "time": "11.18 hrs",
+        "route": "Pathankot to Chandigarh",
+        "via": "Hoshiarpur",
+        "type": "CTU AC"
+      },
+      {
+        "time": "12.37 hrs",
+        "route": "Pathankot to Chandigarh",
+        "via": "Hoshiarpur",
+        "type": "CTU Ordinary"
+      },
+      {
+        "time": "13.41 hrs",
+        "route": "Pathankot to Chandigarh",
+        "via": "Hoshiarpur",
+        "type": "CTU AC"
+      }
+    ]
+  },
+  {
+    "slug": "sikar-to-delhi-bus-time-table",
+    "from": "Sikar",
+    "to": "Delhi",
+    "title": "Sikar to Delhi Roadways Bus Time Table",
+    "metaDesc": "Sikar to Delhi Roadways Bus Time Table with all 16 departure timings, first bus 04.10 hrs, last bus 17.30 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1900,
+    "operators": [
+      "RSRTC",
+      "Haryana Roadways"
+    ],
+    "distance": "300 KMs (via Kotputli); 326 KMs (via Narnaul); 344 KMs (via Bhiwani)",
+    "fares": {
+      "viaKotputli": "Rs.330/-",
+      "viaNarnaul": "Rs.391/-"
+    },
+    "rows": [
+      {
+        "time": "04.10 hrs",
+        "route": "Sikar to Delhi",
+        "via": "Kotputli",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "05.00 hrs",
+        "route": "Sikar to Delhi",
+        "via": "Jhunjhunu, Singhana, Narnaul",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.00 hrs",
+        "route": "Deedwana to Delhi",
+        "via": "Jhunjhunu, Singhana, Narnaul",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.40 hrs",
+        "route": "Sikar to Delhi",
+        "via": "Udaipurvati, Neem ka Thana, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.10 hrs",
+        "route": "Sikar to Delhi",
+        "via": "Udaipurvati, Neem ka Thana, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.10 hrs",
+        "route": "Sikar to Delhi",
+        "via": "Jhunjhunu, Singhana, Narnaul",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.45 hrs",
+        "route": "Sikar to Delhi",
+        "via": "Udaipurvati, Neem ka Thana, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "11.15 hrs",
+        "route": "Sikar to Delhi",
+        "via": "Jhunjhunu, Singhana, Narnaul",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "11.30 hrs",
+        "route": "Deedwana to Delhi",
+        "via": "Jhunjhunu, Singhana, Narnaul",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "12.15 hrs",
+        "route": "Sikar to Delhi",
+        "via": "Udaipurvati, Neem ka Thana, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "13.30 hrs",
+        "route": "Sikar to Delhi",
+        "via": "Jhunjhunu, Loharu, Bhiwani, Rohtak, Bahadurgarh",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.00 hrs",
+        "route": "Sikar to Delhi",
+        "via": "Udaipurvati, Neem ka Thana, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "15.30 hrs",
+        "route": "Nagaur to Delhi",
+        "via": "Jhunjhunu, Singhana, Narnaul",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "16.00 hrs",
+        "route": "Sikar to Delhi",
+        "via": "Udaipurvati, Neem ka Thana, Kotputli",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "16.20 hrs",
+        "route": "Sikar to Delhi",
+        "via": "Jhunjhunu, Singhana, Narnaul",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "17.30 hrs",
+        "route": "Sikar to Delhi",
+        "via": "Udaipurvati, Neem ka Thana, Kotputli",
+        "type": "RSRTC Express"
+      }
+    ]
+  },
+  {
+    "slug": "bikaner-to-sikar-bus-time-table",
+    "from": "Bikaner",
+    "to": "Sikar",
+    "title": "Bikaner to Sikar Roadways Bus Time Table",
+    "metaDesc": "Bikaner to Sikar Roadways Bus Time Table with all 14 departure timings, first bus 04.45 hrs, last bus 21.55 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1600,
+    "operators": [
+      "RSRTC"
+    ],
+    "distance": "237 KMs",
+    "fares": {
+      "ordinary": "Rs.243 to 289/-",
+      "acDeluxe": "Rs.460/-",
+      "superLuxury": "Rs.461+GST"
+    },
+    "rows": [
+      {
+        "time": "04.45 hrs",
+        "route": "Bikaner to Jaipur",
+        "via": "Dungargarh, Rajal Desar",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "05.20 hrs",
+        "route": "Deshnokh to Jaipur",
+        "via": "Jasrasar, Bidasar, Sujangarh, Salasar",
+        "type": "RSRTC Super Luxury Low Fare"
+      },
+      {
+        "time": "06.10 hrs",
+        "route": "Bikaner to Jaipur",
+        "via": "Jasrasar, Bidasar, Sujangarh, Salasar",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.30 hrs",
+        "route": "Bikaner to Jaipur",
+        "via": "Sri Dungargarh, Ratangarh, Fatehpur",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "08.00 hrs",
+        "route": "Bikaner to Karauli",
+        "via": "Dungargarh, Ratamgarh",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.15 hrs",
+        "route": "Bikaner to Jaipur",
+        "via": "Laxmangarh",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.15 hrs",
+        "route": "Anoopgarh to Jaipur",
+        "via": "Dungargarh, Ratangarh, Fatehpur, Laxmangarh",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.45 hrs",
+        "route": "Bikaner to Jaipur",
+        "via": "Dungargarh, Ratangarh, Fatehpur, Laxmangarh",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "12.40 hrs",
+        "route": "Jaisalmer to Jaipur",
+        "via": "Dungargarh, Ratangarh",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "13.45 hrs",
+        "route": "Bikaner to Jaipur",
+        "via": "Dungargarh, Ratangarh, Fatehpur",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "14.30 hrs",
+        "route": "Bikaner to Jaipur",
+        "via": "Dungargarh, Ratangarh, Fatehpur",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "16.30 hrs",
+        "route": "Bikaner to Jaipur",
+        "via": "Dungargarh, Ratangarh, Fatehpur",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "17.00 hrs",
+        "route": "Bikaner to Sanganer",
+        "via": "Sri Dungargarh, Ratangarh, Fatehpur",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "21.55 hrs",
+        "route": "Ganganagar to Kota",
+        "via": "",
+        "type": "RSRTC Express"
+      }
+    ]
+  },
+  {
+    "slug": "chandigarh-to-narnaul-bus-time-table",
+    "from": "Chandigarh",
+    "to": "Narnaul",
+    "title": "Chandigarh to Narnaul Roadways Bus Time Table",
+    "metaDesc": "Chandigarh to Narnaul Roadways Bus Time Table with all 14 departure timings, first bus 04.45 hrs, last bus 17.40 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1600,
+    "operators": [
+      "Haryana Roadways",
+      "CTU"
+    ],
+    "distance": "337 KMs",
+    "fares": {
+      "ordinary": "Rs.390",
+      "ac": "Rs.540"
+    },
+    "rows": [
+      {
+        "time": "04.45 hrs",
+        "route": "Chandigarh to Narnaul",
+        "via": "152D, Khardi Mor, Mahendragarh",
+        "type": "Haryana Roadways (Narnaul)"
+      },
+      {
+        "time": "05.10 hrs",
+        "route": "Chandigarh to Narnaul",
+        "via": "152D, Kharidi Mor, Charkhi Dadri, Mahendragarh",
+        "type": "Haryana Roadways (Charkhi Dadri)"
+      },
+      {
+        "time": "06.20 hrs",
+        "route": "Chandigarh to Narnaul",
+        "via": "152D, Khardi Mor, Charkhi Dadri, Mahendragarh",
+        "type": "Haryana Roadways (Charkhi Dadri)"
+      },
+      {
+        "time": "07.00 hrs",
+        "route": "Chandigarh to Narnaul",
+        "via": "152D",
+        "type": "Haryana Roadways Volvo AC Bus (Chandigarh)"
+      },
+      {
+        "time": "07.50 hrs",
+        "route": "Chandigarh to Jaipur",
+        "via": "152D",
+        "type": "Haryana Roadways AC (Narnaul)"
+      },
+      {
+        "time": "09.00 hrs",
+        "route": "Chandigarh to Narnaul",
+        "via": "Delhi",
+        "type": "CTU AC"
+      },
+      {
+        "time": "09.50 hrs",
+        "route": "Chandigarh to Narnaul",
+        "via": "152D",
+        "type": "CTU AC"
+      },
+      {
+        "time": "11.00 hrs",
+        "route": "Chandigarh to Narnaul",
+        "via": "152D, Khardi Mor, Charkhi Dadri, Mahendragarh",
+        "type": "Haryana Roadways (Charkhi Dadri)"
+      },
+      {
+        "time": "11.40 hrs",
+        "route": "Chandigarh to Narnaul",
+        "via": "152D",
+        "type": "Haryana Roadways (Narnaul)"
+      },
+      {
+        "time": "14.00 hrs",
+        "route": "Chandigarh to Narnaul",
+        "via": "152D, Khardi Mor, Mahendragarh",
+        "type": "Haryana Roadways (Charkhi Dadri)"
+      },
+      {
+        "time": "14.20 hrs",
+        "route": "Chandigarh to Narnaul",
+        "via": "152D",
+        "type": "Haryana Roadways (Chandigarh)"
+      },
+      {
+        "time": "15.00 hrs",
+        "route": "Chandigarh to Narnaul",
+        "via": "152D",
+        "type": "Haryana Roadways (Narnaul)"
+      },
+      {
+        "time": "16.00 hrs",
+        "route": "Chandigarh to Narnaul",
+        "via": "152D",
+        "type": "Haryana Roadways (Chandigarh)"
+      },
+      {
+        "time": "17.40 hrs",
+        "route": "Chandigarh to Narnaul",
+        "via": "152D, Mahendragarh",
+        "type": "Haryana Roadways AC (Narnaul)"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-gwalior-bus-time-table",
+    "from": "Delhi",
+    "to": "Gwalior",
+    "title": "Delhi to Gwalior Roadways Bus Time Table",
+    "metaDesc": "Delhi to Gwalior Roadways Bus Time Table with all 3 departure timings, first bus 07.30 hrs, last bus 21.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1600,
+    "operators": [
+      "RSRTC",
+      "Haryana Roadways"
+    ],
+    "distance": "336 KMs",
+    "fares": "Rs.375/-",
+    "rows": [
+      {
+        "time": "07.30 hrs",
+        "route": "Delhi to Gwalior",
+        "via": "Agra, Dhaulpur",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "12.43 hrs",
+        "route": "Delhi to Gwalior",
+        "via": "Palwal, Agra, Murena, Jhansi",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "21.00 hrs",
+        "route": "Delhi to Gwalior",
+        "via": "Agra, Dhaulpur",
+        "type": "RSRTC Express"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-kangra-bus-time-table",
+    "from": "Delhi",
+    "to": "Kangra",
+    "title": "Delhi to Kangra Roadways Bus Time Table",
+    "metaDesc": "Delhi to Kangra Roadways Bus Time Table with all 6 departure timings, first bus 04.06 hrs, last bus 19.50 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1600,
+    "operators": [
+      "Haryana Roadways"
+    ],
+    "distance": null,
+    "fares": null,
+    "rows": [
+      {
+        "time": "04.06 hrs",
+        "route": "Delhi to Dharamshala",
+        "via": "Panipat, Karnal, Ambala, Chandigarh, Una, Jawalaji",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.15 hrs",
+        "route": "Bahadurgarh to Baijnath",
+        "via": "Panipat, Karnal, Ambala, Una",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.45 hrs",
+        "route": "Delhi to Dharamshala",
+        "via": "Panipat, Karnal, Ambala, Chandigarh, Una, Dehra",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.10 hrs",
+        "route": "Ballabgarh to Baijnath",
+        "via": "Panipat, Karnal, Ambala, Una",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.42 hrs",
+        "route": "Gurugram to Baijnath",
+        "via": "Panipat, Karnal, Ambala, Una",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "19.50 hrs",
+        "route": "Ballabgarh to Dharamshala",
+        "via": "Panipat, Karnal, Ambala, Una",
+        "type": "Haryana Roadways"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-palampur-bus-time-table",
+    "from": "Delhi",
+    "to": "Palampur",
+    "title": "Delhi to Palampur Roadways Bus Time Table",
+    "metaDesc": "Delhi to Palampur Roadways Bus Time Table with all 4 departure timings, first bus 11.35 hrs, last bus 18.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1600,
+    "operators": [
+      "Haryana Roadways"
+    ],
+    "distance": null,
+    "fares": null,
+    "rows": [
+      {
+        "time": "11.35 hrs",
+        "route": "Jhajjar to Baijnath",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh 43, Una, Kangra",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.00 hrs",
+        "route": "Delhi to Baijnath",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh 43, Una, Kangra",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.10 hrs",
+        "route": "Ballabgarh to Baijnath",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh 43, Una, Kangra",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.00 hrs",
+        "route": "Delhi to Baijnath",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh 43, Una, Kangra",
+        "type": "Haryana Roadways"
+      }
+    ]
+  },
+  {
+    "slug": "gurgaon-to-haridwar-bus-time-table",
+    "from": "Gurgaon",
+    "to": "Haridwar",
+    "title": "Gurgaon to Haridwar Roadways Bus Time Table",
+    "metaDesc": "Gurgaon to Haridwar Roadways Bus Time Table with all 2 departure timings, first bus 07.00 hrs, last bus 12.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1600,
+    "operators": [
+      "Haryana Roadways"
+    ],
+    "distance": null,
+    "fares": "Rs.400/-",
+    "rows": [
+      {
+        "time": "07.00 hrs",
+        "route": "Gurugram to Haridwar",
+        "via": "Delhi Kale Khan, Meerut, Roorkee",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.00 hrs",
+        "route": "Gurugram to Haridwar",
+        "via": "Delhi Kale Khan, Meerut, Roorkee",
+        "type": "Haryana Roadways"
+      }
+    ]
+  },
+  {
+    "slug": "jaipur-to-bhilwara-bus-time-table",
+    "from": "Jaipur",
+    "to": "Bhilwara",
+    "title": "Jaipur to Bhilwara Roadways Bus Time Table",
+    "metaDesc": "Jaipur to Bhilwara Roadways Bus Time Table with all 27 departure timings, first bus 00.20 hrs, last bus 23.30 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1600,
+    "operators": [
+      "RSRTC"
+    ],
+    "distance": null,
+    "fares": null,
+    "rows": [
+      {
+        "time": "00.20 hrs",
+        "route": "Alwar to Udaipur",
+        "via": "",
+        "type": "RSRTC Sleeper Semi Deluxe"
+      },
+      {
+        "time": "04.15 hrs",
+        "route": "Jaipur to Bhilwara",
+        "via": "Khawas",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.00 hrs",
+        "route": "Jaipur to Sanwariya Ji",
+        "via": "Ajmer",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.00 hrs",
+        "route": "Jaipur to Bhilwara",
+        "via": "Nasirabad",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.30 hrs",
+        "route": "Jaipur to Banswara",
+        "via": "Nasirabad",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.00 hrs",
+        "route": "Jaipur to Udaipur",
+        "via": "",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.00 hrs",
+        "route": "Jaipur to Bhilwara",
+        "via": "Nasirabad",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.10 hrs",
+        "route": "Jaipur to Udaipur",
+        "via": "Kishangarh, Ajmer",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "08.55 hrs",
+        "route": "Jaipur to Udaipur",
+        "via": "Ajmer",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.00 hrs",
+        "route": "Jaipur to Udaipur",
+        "via": "",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "09.30 hrs",
+        "route": "Jaipur to Bhilwara",
+        "via": "Nasirabad",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "10.55 hrs",
+        "route": "Jaipur to Bhilwara",
+        "via": "Dudu Highway",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "11.00 hrs",
+        "route": "Jaipur to Udaipur",
+        "via": "Kishangarh, Ajmer, Vijay Nagar CHO",
+        "type": "RSRTC Super Luxury Low Fare"
+      },
+      {
+        "time": "11.45 hrs",
+        "route": "Jaipur to Bhinmall",
+        "via": "",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "14.00 hrs",
+        "route": "Jaipur to Chittorgarh",
+        "via": "Nasirabad",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "14.45 hrs",
+        "route": "Karauli to Sanwariya Ji",
+        "via": "",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "15.10 hrs",
+        "route": "Jaipur to Bhilwara",
+        "via": "Phagi",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "15.31 hrs",
+        "route": "Jaipur to Chittorgarh",
+        "via": "Nasirabad",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "18.05 hrs",
+        "route": "Jaipur to Banswara",
+        "via": "Kishangarh, Ajmer",
+        "type": "RSRTC Sleeper Semi Deluxe"
+      },
+      {
+        "time": "20.16 hrs",
+        "route": "Jaipur to Banswara",
+        "via": "Ajmer",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "20.30 hrs",
+        "route": "Jaipur to Banswara",
+        "via": "Tonk, Deoli, Shahpura",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "20.30 hrs",
+        "route": "Alwar to Sanwariya Ji",
+        "via": "Ajmer",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "21.31 hrs",
+        "route": "Jaipur to Ahmedabad",
+        "via": "Kishangarh, Ajmer",
+        "type": "RSRTC Super Luxury Low Fare"
+      },
+      {
+        "time": "21.45 hrs",
+        "route": "Pilani to Nimbahera",
+        "via": "Ajmer",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "22.30 hrs",
+        "route": "Bharatpur to Udaipur",
+        "via": "Kishangarh, Ajmer",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "22.55 hrs",
+        "route": "Tijara to Udaipur",
+        "via": "Ajmer",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "23.30 hrs",
+        "route": "Jaipur to Bhilwara",
+        "via": "Ajmer",
+        "type": "RSRTC AC Deluxe"
+      }
+    ]
+  },
+  {
+    "slug": "jaipur-to-narnaul-bus-time-table",
+    "from": "Jaipur",
+    "to": "Narnaul",
+    "title": "Jaipur to Narnaul Roadways Bus Time Table",
+    "metaDesc": "Jaipur to Narnaul Roadways Bus Time Table with all 33 departure timings, first bus 04.50 hrs, last bus 18.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1600,
+    "operators": [
+      "Haryana Roadways",
+      "PRTC"
+    ],
+    "distance": "170 KMs",
+    "fares": "Rs.200/-",
+    "rows": [
+      {
+        "time": "04.50 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "05.15 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.30 hrs",
+        "route": "Jaipur to Bhiwani",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.10 hrs",
+        "route": "Jaipur to Charkhi Dadri",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.10 hrs",
+        "route": "Jaipur to Hisar",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.00 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.00 hrs",
+        "route": "Pushkar to Bhiwani",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.30 hrs",
+        "route": "Ajmer to Hisar",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.00 hrs",
+        "route": "Ajmer to Bhiwani",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.10 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.40 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.30 hrs",
+        "route": "Jaipur to Chandigarh",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "10.40 hrs",
+        "route": "Jaipur to Charkhi Dadri",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.55 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.05 hrs",
+        "route": "Ajmer to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.15 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.30 hrs",
+        "route": "Kota to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.40 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.20 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.40 hrs",
+        "route": "Jaipur to Charkhi Dadri",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.00 hrs",
+        "route": "Chittorgarh to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.20 hrs",
+        "route": "Jaipur to Charkhi Dadri",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.40 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.10 hrs",
+        "route": "Kota to Charkhi Dadri",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.20 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.40 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.20 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.40 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "16.00 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "16.50 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.00 hrs",
+        "route": "Jaipur to Charkhi Dadri",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.30 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.00 hrs",
+        "route": "Jaipur to Narnaul",
+        "via": "Shahpura, Kotputli",
+        "type": "Haryana Roadways"
+      }
+    ]
+  },
+  {
+    "slug": "jind-to-chandigarh-bus-time-table",
+    "from": "Jind",
+    "to": "Chandigarh",
+    "title": "Jind to Chandigarh Roadways Bus Time Table",
+    "metaDesc": "Jind to Chandigarh Roadways Bus Time Table with all 28 departure timings, first bus 04.20 hrs, last bus 17.35 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1600,
+    "operators": [
+      "Haryana Roadways"
+    ],
+    "distance": "196 KMs",
+    "fares": "Rs.230/-",
+    "rows": [
+      {
+        "time": "04.20 hrs",
+        "route": "Jind to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.10 hrs",
+        "route": "Jind to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.15 hrs",
+        "route": "Hansi to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.30 hrs",
+        "route": "Jind to Chandigarh",
+        "via": "Patiala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.40 hrs",
+        "route": "Hansi to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.50 hrs",
+        "route": "Jind to Panchkula",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.30 hrs",
+        "route": "Bhiwani to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.40 hrs",
+        "route": "Jind to Chandigarh",
+        "via": "152D Expressway",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.58 hrs",
+        "route": "Tosham to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.20 hrs",
+        "route": "Jind to Chandigarh",
+        "via": "152D Expressway",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.50 hrs",
+        "route": "Jind to Chandigarh",
+        "via": "152D Expressway",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.00 hrs",
+        "route": "Hansi to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.35 hrs",
+        "route": "Bhiwani to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.20 hrs",
+        "route": "Jind to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "09.20 hrs",
+        "route": "Hansi to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.50 hrs",
+        "route": "Jind to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.50 hrs",
+        "route": "Jind to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.20 hrs",
+        "route": "Hansi to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.00 hrs",
+        "route": "Jind to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "12.25 hrs",
+        "route": "Hansi to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.16 hrs",
+        "route": "Bhiwani to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.40 hrs",
+        "route": "Jind to Kalka",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.20 hrs",
+        "route": "Jind to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.50 hrs",
+        "route": "Jind to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.50 hrs",
+        "route": "Jind to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.50 hrs",
+        "route": "Bhiwani to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "16.08 hrs",
+        "route": "Tosham to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.35 hrs",
+        "route": "Hansi to Chandigarh",
+        "via": "Kaithal, Pehowa, Ambala City",
+        "type": "Haryana Roadways"
+      }
+    ]
+  },
+  {
+    "slug": "sikar-to-jodhpur-bus-time-table",
+    "from": "Sikar",
+    "to": "Jodhpur",
+    "title": "Sikar to Jodhpur Roadways Bus Time Table",
+    "metaDesc": "Sikar to Jodhpur Roadways Bus Time Table with all 10 departure timings, first bus 05.30 hrs, last bus 21.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1600,
+    "operators": [
+      "RSRTC"
+    ],
+    "distance": "318 KMs",
+    "fares": {
+      "express": "Rs.348/-",
+      "sleeperSemiDeluxe": "Rs.433/-"
+    },
+    "rows": [
+      {
+        "time": "05.30 hrs",
+        "route": "Sikar to Jodhpur",
+        "via": "Deedwana, Nagaur",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.15 hrs",
+        "route": "Sikar to Nakoda",
+        "via": "Deedwana, Jayal, Nagaur",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.30 hrs",
+        "route": "Sikar to Bhinmall",
+        "via": "Deedwana, Nagaur",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.45 hrs",
+        "route": "Sikar to Khetlaji",
+        "via": "Deedwana, Nagaur",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.05 hrs",
+        "route": "Sri Madhopur to Jodhpur",
+        "via": "Deedwana, Nagaur",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.30 hrs",
+        "route": "Jhunjhunu to Jodhpur",
+        "via": "Deedwana, Jayal, Nagaur, Khivsar",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "13.45 hrs",
+        "route": "Sikar to Jodhpur",
+        "via": "Losal, Deedwana, Nagaur, Khivsar",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "15.00 hrs",
+        "route": "Sikar to Jodhpur",
+        "via": "Deedwana, Nagaur",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "15.45 hrs",
+        "route": "Sikar to Jodhpur",
+        "via": "Deedwana, Nagaur",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "21.00 hrs",
+        "route": "Jhunjhunu to Jalore",
+        "via": "Losal, Deedwana, Jayal, Nagaur, Khivsar",
+        "type": "RSRTC Sleeper Semi Deluxe"
+      }
+    ]
+  },
+  {
+    "slug": "baddi-to-chandigarh-bus-time-table",
+    "from": "Baddi",
+    "to": "Chandigarh",
+    "title": "Baddi to Chandigarh Roadways Bus Time Table",
+    "metaDesc": "Baddi to Chandigarh Roadways Bus Time Table with all 31 departure timings, first bus 07.10 hrs, last bus 20.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "CTU",
+      "HRTC"
+    ],
+    "distance": null,
+    "fares": "Rs.62/-",
+    "rows": [
+      {
+        "time": "07.10 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "07.40 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "08.10 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "08.30 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "09.00 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "09.15 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "09.30 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "10.15 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "10.30 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "11.10 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "11.30 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "11.35 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "12.10 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "12.30 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "13.30 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "13.35 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "13.45 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "14.10 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "14.30 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "15.30 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "15.45 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "16.30 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "16.45 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "17.15 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "17.30 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "17.40 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "18.30 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "18.40 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "19.00 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "19.30 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "20.00 hrs",
+        "route": "Baddi to Chandigarh 43",
+        "via": "Siswan",
+        "type": "CTU"
+      }
+    ]
+  },
+  {
+    "slug": "bhilwara-to-jaipur-bus-time-table",
+    "from": "Bhilwara",
+    "to": "Jaipur",
+    "title": "Bhilwara to Jaipur Roadways Bus Time Table",
+    "metaDesc": "Bhilwara to Jaipur Roadways Bus Time Table with all 37 departure timings, first bus 02.05 hrs, last bus 23.59 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "RSRTC"
+    ],
+    "distance": "255 KMs",
+    "fares": {
+      "ordinary": "Rs.277 to 300/-",
+      "acDeluxeLuxury": "Rs.485 & 532+5%"
+    },
+    "rows": [
+      {
+        "time": "02.05 hrs",
+        "route": "Ahmedabad to Jaipur",
+        "via": "Ajmer, Kishangarh",
+        "type": "RSRTC AC Sleeper"
+      },
+      {
+        "time": "03.15 hrs",
+        "route": "Banswara to Jaipur",
+        "via": "Ajmer, Kishangarh",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "05.00 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "05.29 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "Tonk",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.00 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.30 hrs",
+        "route": "Chittorgarh to Jaipur",
+        "via": "",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.00 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.30 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.00 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "Srinagar",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.25 hrs",
+        "route": "Chittorgarh to Jaipur",
+        "via": "Nasirabad",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.50 hrs",
+        "route": "Sanwariya ji to Karauli",
+        "via": "Vijay Nagar",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.25 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "Srinagar",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.00 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "Srinagar",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.25 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "Srinagar",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.30 hrs",
+        "route": "Udaipur to Jaipur",
+        "via": "",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.50 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "Srinagar",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "11.30 hrs",
+        "route": "Udaipur to Khatushyam",
+        "via": "Nasirabad",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "12.10 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "Tonk",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "12.55 hrs",
+        "route": "Udaipur to Jaipur",
+        "via": "",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "13.30 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "Fuliya",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "13.45 hrs",
+        "route": "Udaiapur to Jaipur",
+        "via": "Nasirabad Bupass",
+        "type": "RSRTC Super Luxury Low Fare"
+      },
+      {
+        "time": "15.00 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "Fuliya",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "15.30 hrs",
+        "route": "Udaiapur to Jaipur",
+        "via": "Vijay Nagar",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "16.30 hrs",
+        "route": "Bhilwara to Delhi",
+        "via": "Ajmer",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "16.40 hrs",
+        "route": "Udaipur to Jaipur",
+        "via": "Ajmer",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "17.20 hrs",
+        "route": "Nimbahera to Jhunjhunu",
+        "via": "Nasirabad, Ajmer",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "17.45 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "Khawas",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "18.00 hrs",
+        "route": "Banswara to Jaipur",
+        "via": "Nasirabad",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "18.30 hrs",
+        "route": "Bhilwara to Jaipur",
+        "via": "Nasirabad Bypass",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "19.10 hrs",
+        "route": "Banswara to Jaipur",
+        "via": "Ajmer",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "19.35 hrs",
+        "route": "Udaipur to Bharatpur",
+        "via": "Ajmer, Kishangarh",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "20.30 hrs",
+        "route": "Udaipur to Tijara",
+        "via": "Amjer",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "21.30 hrs",
+        "route": "Sanwariya ji to Alwar",
+        "via": "Ajmer",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "22.00 hrs",
+        "route": "Udaipur to Jaipur",
+        "via": "",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "22.30 hrs",
+        "route": "Banswara to Jaipur",
+        "via": "Amjer",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "23.00 hrs",
+        "route": "Udaipur to Alwar",
+        "via": "",
+        "type": "RSRTC Sleeper Semi Deluxe"
+      },
+      {
+        "time": "23.59 hrs",
+        "route": "Banswara to Jaipur",
+        "via": "Ajmer, Kishangarh",
+        "type": "RSRTC Sleeper Semi Deluxe"
+      }
+    ]
+  },
+  {
+    "slug": "chandigarh-to-baddi-bus-time-table",
+    "from": "Chandigarh",
+    "to": "Baddi",
+    "title": "Chandigarh to Baddi Roadways Bus Time Table",
+    "metaDesc": "Chandigarh to Baddi Roadways Bus Time Table with all 30 departure timings, first bus 05.20 hrs, last bus 18.30 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "CTU",
+      "HRTC"
+    ],
+    "distance": null,
+    "fares": "Rs.64/-",
+    "rows": [
+      {
+        "time": "05.20 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "06.10 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "06.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "06.40 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "07.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "07.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "07.45 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "08.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "08.45 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "09.15 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "09.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "09.40 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "10.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "10.40 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "11.15 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "11.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "12.15 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "12.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "12.40 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "13.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "13.45 hrs",
+        "route": "Chandigarh 43 to Kunihar",
+        "via": "Siswan",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "14.15 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "14.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "15.10 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "15.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "15.45 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "16.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Pinjore",
+        "type": "CTU"
+      },
+      {
+        "time": "17.00 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "17.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      },
+      {
+        "time": "18.30 hrs",
+        "route": "Chandigarh 43 to Baddi",
+        "via": "Siswan",
+        "type": "CTU"
+      }
+    ]
+  },
+  {
+    "slug": "chandigarh-to-haldwani-bus-time-table",
+    "from": "Chandigarh",
+    "to": "Haldwani",
+    "title": "Chandigarh to Haldwani Roadways Bus Time Table",
+    "metaDesc": "Chandigarh to Haldwani Roadways Bus Time Table with all 5 departure timings, first bus 07.45 hrs, last bus 20.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "UTC",
+      "CTU"
+    ],
+    "distance": "484 to 506 KMs",
+    "fares": {
+      "ordinary": "Rs.795 to 825/-",
+      "ac": "Rs.950/-"
+    },
+    "rows": [
+      {
+        "time": "07.45 hrs",
+        "route": "Chandigarh to Haldwani",
+        "via": "",
+        "type": "CTU AC"
+      },
+      {
+        "time": "17.00 hrs",
+        "route": "Chandigarh to Haldwani",
+        "via": "Kaladhungi",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "18.00 hrs",
+        "route": "Chandigarh to Haldwani",
+        "via": "Haridwar, Ramnagar",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "19.10 hrs",
+        "route": "Chandigarh to Kathgodam",
+        "via": "Haridwar",
+        "type": "CTU AC"
+      },
+      {
+        "time": "20.00 hrs",
+        "route": "Chandigarh to Haldwani",
+        "via": "Bazpur",
+        "type": "UTC Ordinary"
+      }
+    ]
+  },
+  {
+    "slug": "chandigarh-to-jind-bus-time-table",
+    "from": "Chandigarh",
+    "to": "Jind",
+    "title": "Chandigarh to Jind Roadways Bus Time Table",
+    "metaDesc": "Chandigarh to Jind Roadways Bus Time Table with all 28 departure timings, first bus 04.40 hrs, last bus 20.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "Haryana Roadways",
+      "CTU"
+    ],
+    "distance": null,
+    "fares": null,
+    "rows": [
+      {
+        "time": "04.40 hrs",
+        "route": "Chandigarh to Hansi",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.20 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.50 hrs",
+        "route": "Chandigarh to Bhiwani",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.15 hrs",
+        "route": "Chandigarh to Tosham",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.50 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "CTU Ordinary"
+      },
+      {
+        "time": "08.48 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.15 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.35 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.48 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.00 hrs",
+        "route": "Chandigarh to Hansi",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.25 hrs",
+        "route": "Chandigarh to Bhiwani",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.37 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, 152D",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.55 hrs",
+        "route": "Chandigarh to Tosham",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.58 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Patiala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.50 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.16 hrs",
+        "route": "Chandigarh to Hansi",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.37 hrs",
+        "route": "Chandigarh to Hansi",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.55 hrs",
+        "route": "Chandigarh to Bhiwani",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.36 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "15.42 hrs",
+        "route": "Chandigarh to Hansi",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "15.54 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "16.46 hrs",
+        "route": "Chandigarh to Hansi",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.08 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "17.34 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.54 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.15 hrs",
+        "route": "Chandigarh to Hansi",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.40 hrs",
+        "route": "Chandigarh to Bhiwani",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "20.00 hrs",
+        "route": "Chandigarh to Jind",
+        "via": "Ambala City, Pehowa, Kaithal",
+        "type": "Haryana Roadways AC"
+      }
+    ]
+  },
+  {
+    "slug": "chandigarh-to-katra-bus-time-table",
+    "from": "Chandigarh",
+    "to": "Katra",
+    "title": "Chandigarh to Katra Roadways Bus Time Table",
+    "metaDesc": "Chandigarh to Katra Roadways Bus Time Table with all 5 departure timings, first bus 08.50 hrs, last bus 19.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "CTU",
+      "Haryana Roadways"
+    ],
+    "distance": null,
+    "fares": null,
+    "rows": [
+      {
+        "time": "08.50 hrs",
+        "route": "Chandigarh to Katra",
+        "via": "Hoshiarpur, Pathankot, Jammu",
+        "type": "CTU AC"
+      },
+      {
+        "time": "10.20 hrs",
+        "route": "Chandigarh to Katra",
+        "via": "Hoshiarpur, Pathankot, Jammu",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.50 hrs",
+        "route": "Chandigarh to Katra",
+        "via": "Hoshiarpur, Pathankot, Jammu",
+        "type": "CTU AC"
+      },
+      {
+        "time": "14.32 hrs",
+        "route": "Chandigarh to Katra",
+        "via": "Hoshiarpur, Pathankot, Jammu",
+        "type": "CTU AC"
+      },
+      {
+        "time": "19.00 hrs",
+        "route": "Chandigarh to Katra",
+        "via": "Hoshiarpur, Pathankot, Jammu",
+        "type": "Haryana Roadways"
+      }
+    ]
+  },
+  {
+    "slug": "chandigarh-to-palampur-bus-time-table",
+    "from": "Chandigarh",
+    "to": "Palampur",
+    "title": "Chandigarh to Palampur Roadways Bus Time Table",
+    "metaDesc": "Chandigarh to Palampur Roadways Bus Time Table with all 17 departure timings, first bus 00.01 hrs, last bus 23.40 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "HRTC",
+      "Haryana Roadways"
+    ],
+    "distance": null,
+    "fares": {
+      "ordinary": "Rs.522 to 573/-",
+      "acVolvo": "Rs.964 to 1028/-"
+    },
+    "rows": [
+      {
+        "time": "00.01 hrs",
+        "route": "Rohtak to Baijnath",
+        "via": "Una, Dehra, Kangra",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "00.01 hrs",
+        "route": "Delhi to Panchrukhi",
+        "via": "Una, Dehra, Kangra",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "00.15 hrs",
+        "route": "Delhi to Baijnath",
+        "via": "Una, Dehra, Kangra",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "01.30 hrs",
+        "route": "Delhi to Bir",
+        "via": "Una, Amb, Dehra, Kangra",
+        "type": "HRTC Himsuta AC Volvo"
+      },
+      {
+        "time": "06.48 hrs",
+        "route": "Chandigarh to Katwali",
+        "via": "Una, Amb, Dehra, Kangra",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "07.40 hrs",
+        "route": "Chandigarh to Baijnath",
+        "via": "Amb, Dehra, Kangra",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.15 hrs",
+        "route": "Kurukshetra to Baijnath",
+        "via": "Una, Dehra, Kangra",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.00 hrs",
+        "route": "Delhi to Baijnath",
+        "via": "Kiratpur, Ghumarwin, Hamirpur",
+        "type": "HRTC Himsuta AC Volvo"
+      },
+      {
+        "time": "14.20 hrs",
+        "route": "Chandigarh to Palampur",
+        "via": "Baddi, Una, Amb, Nadaun, Sujanpur",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "15.30 hrs",
+        "route": "Chandigarh to Palampur",
+        "via": "Una, Amb, Dehra, Kangra",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "16.00 hrs",
+        "route": "Chandigarh to Baijnath",
+        "via": "Nadaun, Jawalaji",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "17.25 hrs",
+        "route": "Chandigarh to Palampur",
+        "via": "Una, Amb, Dehra, Kangra",
+        "type": "HRTC Himsuta AC Volvo"
+      },
+      {
+        "time": "20.16 hrs",
+        "route": "Chandigarh to Baijnath",
+        "via": "Una, Amb, Dehra, Kangra",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "20.50 hrs",
+        "route": "Haridwar to Palampur",
+        "via": "Una, Hamirpur, Sujanpur",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "21.00 hrs",
+        "route": "Chandigarh to Palampur",
+        "via": "Una, Amb, Nadaun, Sujanpur",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "22.00 hrs",
+        "route": "Chandigarh to Palampur",
+        "via": "Amb, Dehra, Kangra",
+        "type": "HRTC Ordinary"
+      },
+      {
+        "time": "23.40 hrs",
+        "route": "Delhi to Jogindernagar",
+        "via": "Una, Dehra, Kangra",
+        "type": "HRTC Ordinary"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-almora-bus-time-table",
+    "from": "Delhi",
+    "to": "Almora",
+    "title": "Delhi to Almora Roadways Bus Time Table",
+    "metaDesc": "Delhi to Almora Roadways Bus Time Table with all 2 departure timings, first bus 20.00 hrs, last bus 21.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "UTC"
+    ],
+    "distance": "368 KMs",
+    "fares": "Rs.655/-",
+    "rows": [
+      {
+        "time": "20.00 hrs",
+        "route": "Delhi to Almora",
+        "via": "Moradabad, Rampur, Rudrapur",
+        "type": "UTC Ordinary"
+      },
+      {
+        "time": "21.00 hrs",
+        "route": "Delhi to Almora",
+        "via": "Moradabad, Rampur, Rudrapur",
+        "type": "UTC Ordinary"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-ambala-bus-time-table",
+    "from": "Delhi",
+    "to": "Ambala",
+    "title": "Delhi to Ambala Roadways Bus Time Table",
+    "metaDesc": "Delhi to Ambala Roadways Bus Time Table with all 50 departure timings, first bus 01.10 hrs, last bus 19.30 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "Haryana Roadways"
+    ],
+    "distance": "250 KMs",
+    "fares": null,
+    "rows": [
+      {
+        "time": "01.10 hrs",
+        "route": "Delhi to Ambala",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "01.15 hrs",
+        "route": "Delhi to Ambala",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "01.30 hrs",
+        "route": "Delhi to Ambala",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "01.45 hrs",
+        "route": "Delhi to Ambala",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "01.50 hrs",
+        "route": "Gurugram to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "02.30 hrs",
+        "route": "Delhi to Ambala",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "04.25 hrs",
+        "route": "Ballabgarh to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "04.45 hrs",
+        "route": "Gurugram to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "05.20 hrs",
+        "route": "Palwal to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.25 hrs",
+        "route": "Ballabgarh to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "05.30 hrs",
+        "route": "Ballabgarh to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.50 hrs",
+        "route": "Ballabgarh to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.00 hrs",
+        "route": "Palwal to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.05 hrs",
+        "route": "Delhi to Jammu",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.42 hrs",
+        "route": "Delhi to Shimla",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.48 hrs",
+        "route": "Delhi to Jammu",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.55 hrs",
+        "route": "Ballabgarh to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "07.04 hrs",
+        "route": "Palwal to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.12 hrs",
+        "route": "Nuh to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.16 hrs",
+        "route": "Ballabgarh to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.40 hrs",
+        "route": "Ballabgarh to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "08.04 hrs",
+        "route": "Delhi to Hoshiarpur",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.10 hrs",
+        "route": "Gurugram to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "08.19 hrs",
+        "route": "Palwal to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.20 hrs",
+        "route": "Ballabgarh to Shimla",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "08.36 hrs",
+        "route": "Delhi to Shimla",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.04 hrs",
+        "route": "Delhi to Manali",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.05 hrs",
+        "route": "Gurugram to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "09.32 hrs",
+        "route": "Palwal to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.40 hrs",
+        "route": "Ballabgarh to Panchkula",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "09.53 hrs",
+        "route": "Delhi to Amritsar",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "10.15 hrs",
+        "route": "Delhi to Ambala",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "10.21 hrs",
+        "route": "Gurugram to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.50 hrs",
+        "route": "Delhi to Ambala",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.05 hrs",
+        "route": "Delhi to Shimla",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "11.20 hrs",
+        "route": "Palwal to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.34 hrs",
+        "route": "Ballabgarh to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.50 hrs",
+        "route": "Delhi to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "12.00 hrs",
+        "route": "Delhi to Naraingarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.35 hrs",
+        "route": "Delhi to Ambala",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.30 hrs",
+        "route": "Gurugram to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "HR Volvo AC"
+      },
+      {
+        "time": "14.40 hrs",
+        "route": "Ballabgarh to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.03 hrs",
+        "route": "Delhi to Manali",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.25 hrs",
+        "route": "Delhi to Ambala",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.55 hrs",
+        "route": "Ballabgarh to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "16.20 hrs",
+        "route": "Delhi to Ambala",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.00 hrs",
+        "route": "Delhi to Ludhiana",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "18.30 hrs",
+        "route": "Delhi to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "18.40 hrs",
+        "route": "Delhi to Kalka",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "19.30 hrs",
+        "route": "Gurugram to Chandigarh",
+        "via": "Panipat, Karnal, Pipli",
+        "type": "Haryana Roadways AC"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-bikaner-bus-time-table",
+    "from": "Delhi",
+    "to": "Bikaner",
+    "title": "Delhi to Bikaner Roadways Bus Time Table",
+    "metaDesc": "Delhi to Bikaner Roadways Bus Time Table with all 5 departure timings, first bus 06.00 hrs, last bus 09.20 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "RSRTC",
+      "Haryana Roadways"
+    ],
+    "distance": "478 KMs",
+    "fares": "Rs.475/-",
+    "rows": [
+      {
+        "time": "06.00 hrs",
+        "route": "Delhi to Bikaner",
+        "via": "IFFCO Chowk, Rewari, Narnaul, Singhana, Chirawa, Jhunjhunu, Fatehpur, Ratangarh, Sri Dungargarh",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.20 hrs",
+        "route": "Delhi to Bikaner",
+        "via": "Bahadurgarh, Rohtak, Hansi, Hisar, Rajgarh, Taranagar, Sardarshar, Sri Dungargarh",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.25 hrs",
+        "route": "Delhi to Bikaner",
+        "via": "Bahadurgarh, Rohtak, Hansi, Hisar, Bhadra, Nohar, Rawatsar. Pallu. Arjunsar, Mahajan, Lunkaransar",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.30 hrs",
+        "route": "Delhi to Bikaner",
+        "via": "IFFCO Chowk, Rewari, Narnaul, Singhana, Chirawa, Jhunjhunu, Fatehpur, Ratangarh, Sri Dungargarh",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.20 hrs",
+        "route": "Delhi to Bikaner",
+        "via": "IFFCO Chowk, Rewari, Narnaul, Singhana, Chirawa, Jhunjhunu, Fatehpur, Ratangarh, Sri Dungargarh",
+        "type": "Haryana Roadways"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-jhunjhunu-bus-time-table",
+    "from": "Delhi",
+    "to": "Jhunjhunu",
+    "title": "Delhi to Jhunjhunu Roadways Bus Time Table",
+    "metaDesc": "Delhi to Jhunjhunu Roadways Bus Time Table with all 30 departure timings, first bus 03.45 hrs, last bus 23.30 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "RSRTC",
+      "Haryana Roadways"
+    ],
+    "distance": "275 KMs (via Rohtak); 236 KMs (via Jhajjar)",
+    "fares": null,
+    "rows": [
+      {
+        "time": "03.45 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "04.30 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "05.00 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "05.45 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.00 hrs",
+        "route": "SKK Delhi to Bikaner",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.20 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "06.40 hrs",
+        "route": "SKK Delhi ISBT to Churu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.30 hrs",
+        "route": "SKK Delhi to Deedwana",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.15 hrs",
+        "route": "SKK Delhi to Ladnu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "08.34 hrs",
+        "route": "Delhi ISBT to Jhunjhunu",
+        "via": "Bahadurgarh, Rohtak Bhiwani, Loharu, Pilani",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.00 hrs",
+        "route": "SKK Delhi to Bikaner",
+        "via": "IFFCO Chowk, Rewari, Narnaul, Singhana",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.30 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Rewari, Narnaul, Singhana, Chirawa",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.40 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "11.30 hrs",
+        "route": "SKK Delhi to Sardarshahr",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.58 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.05 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.30 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.30 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "16.00 hrs",
+        "route": "Delhi ISBT to Jhunjhunu",
+        "via": "Bahadurgarh, Rohtak Bhiwani, Loharu, Pilani",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "16.30 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "17.15 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "18.20 hrs",
+        "route": "Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "18.30 hrs",
+        "route": "SKK Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.40 hrs",
+        "route": "Delhi to Churu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "19.30 hrs",
+        "route": "Haridwar to Ladnu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "19.50 hrs",
+        "route": "Delhi ISBT to Sikar",
+        "via": "Bahadurgarh, Rohtak Bhiwani, Loharu, Pilani",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "20.30 hrs",
+        "route": "Delhi to Churu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "21.30 hrs",
+        "route": "Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "22.30 hrs",
+        "route": "Delhi to Ladnu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "23.30 hrs",
+        "route": "Delhi to Jhunjhunu",
+        "via": "Gurugram, Dharuhera Rewari, Narnaul, Singhana, Chirawa",
+        "type": "RSRTC Express"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-kalka-bus-time-table",
+    "from": "Delhi",
+    "to": "Kalka",
+    "title": "Delhi to Kalka Roadways Bus Time Table",
+    "metaDesc": "Delhi to Kalka Roadways Bus Time Table with all 13 departure timings, first bus 06.42 hrs, last bus 21.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "Haryana Roadways"
+    ],
+    "distance": null,
+    "fares": null,
+    "rows": [
+      {
+        "time": "06.42 hrs",
+        "route": "Delhi to Shimla",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.25 hrs",
+        "route": "Delhi to Shimla",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "08.20 hrs",
+        "route": "Ballabgarh to Shimla",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "08.36 hrs",
+        "route": "Delhi to Shimla",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.11 hrs",
+        "route": "Delhi to Shimla",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.20 hrs",
+        "route": "Delhi to Shimla",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "10.10 hrs",
+        "route": "Delhi to Shimla",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.40 hrs",
+        "route": "Delhi to Kalka",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.52 hrs",
+        "route": "Delhi to Kalka",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.55 hrs",
+        "route": "Delhi to Kalka",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "15.30 hrs",
+        "route": "Delhi to Kalka",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.10 hrs",
+        "route": "Delhi to Kalka",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "21.00 hrs",
+        "route": "Delhi to Kalka",
+        "via": "Panipat, Karnal, Pipli, Ambala, Chandigarh",
+        "type": "Haryana Roadways AC"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-moradabad-bus-time-table",
+    "from": "Delhi",
+    "to": "Moradabad",
+    "title": "Delhi to Moradabad Roadways Bus Time Table",
+    "metaDesc": "Delhi to Moradabad Roadways Bus Time Table with all 25 departure timings, first bus 05.15 hrs, last bus 23.15 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "UPSRTC"
+    ],
+    "distance": "164 KMs",
+    "fares": null,
+    "rows": [
+      {
+        "time": "05.15 hrs",
+        "route": "Kaushambi to Moradabad",
+        "via": "",
+        "type": "UPSRTC Janrath"
+      },
+      {
+        "time": "06.15 hrs",
+        "route": "Kaushambi to Moradabad",
+        "via": "",
+        "type": "UPSRTC Janrath"
+      },
+      {
+        "time": "07.15 hrs",
+        "route": "Kaushambi to Moradabad",
+        "via": "",
+        "type": "UPSRTC Janrath"
+      },
+      {
+        "time": "08.01 hrs",
+        "route": "Kaushambi to Pilibhit",
+        "via": "",
+        "type": "UPSRTC Shatabdi"
+      },
+      {
+        "time": "08.15 hrs",
+        "route": "Kaushambi to Moradabad",
+        "via": "",
+        "type": "UPSRTC Janrath"
+      },
+      {
+        "time": "10.15 hrs",
+        "route": "Kaushambi to Moradabad",
+        "via": "",
+        "type": "UPSRTC Janrath"
+      },
+      {
+        "time": "10.30 hrs",
+        "route": "Anand Vihar to Barhni",
+        "via": "",
+        "type": "UPSRTC Ordinary"
+      },
+      {
+        "time": "11.00 hrs",
+        "route": "Kaushambi to Pilibhit",
+        "via": "",
+        "type": "UPSRTC Shatabdi"
+      },
+      {
+        "time": "11.15 hrs",
+        "route": "Kaushambi to Moradabad",
+        "via": "",
+        "type": "UPSRTC Janrath"
+      },
+      {
+        "time": "12.00 hrs",
+        "route": "Anand Vihar to Bareilly",
+        "via": "",
+        "type": "UPSRTC Ordinary"
+      },
+      {
+        "time": "12.15 hrs",
+        "route": "Kaushambi to Moradabad",
+        "via": "",
+        "type": "UPSRTC Janrath"
+      },
+      {
+        "time": "12.15 hrs",
+        "route": "Anand Vihar to Bareilly",
+        "via": "",
+        "type": "UPSRTC Ordinary"
+      },
+      {
+        "time": "12.30 hrs",
+        "route": "Anand Vihar to Bareilly",
+        "via": "",
+        "type": "UPSRTC Ordinary"
+      },
+      {
+        "time": "12.51 hrs",
+        "route": "Anand Vihar to Bareilly",
+        "via": "",
+        "type": "UPSRTC Ordinary"
+      },
+      {
+        "time": "13.15 hrs",
+        "route": "Kaushambi to Moradabad",
+        "via": "",
+        "type": "UPSRTC Janrath"
+      },
+      {
+        "time": "15.15 hrs",
+        "route": "Kaushambi to Moradabad",
+        "via": "",
+        "type": "UPSRTC Janrath"
+      },
+      {
+        "time": "16.15 hrs",
+        "route": "Kaushambi to Moradabad",
+        "via": "",
+        "type": "UPSRTC Janrath"
+      },
+      {
+        "time": "16.30 hrs",
+        "route": "Kaushambi to Haidergarh",
+        "via": "",
+        "type": "UPSRTC Ordinary"
+      },
+      {
+        "time": "17.15 hrs",
+        "route": "Kaushambi to Moradabad",
+        "via": "",
+        "type": "UPSRTC Janrath"
+      },
+      {
+        "time": "18.00 hrs",
+        "route": "Anand Vihar to Bareilly",
+        "via": "",
+        "type": "UPSRTC Ordinary"
+      },
+      {
+        "time": "18.15 hrs",
+        "route": "Kaushambi to Moradabad",
+        "via": "",
+        "type": "UPSRTC Janrath"
+      },
+      {
+        "time": "18.15 hrs",
+        "route": "Anand Vihar to Bareilly",
+        "via": "",
+        "type": "UPSRTC Ordinary"
+      },
+      {
+        "time": "19.00 hrs",
+        "route": "Kaushambi to Sultanpur",
+        "via": "",
+        "type": "UPSRTC Janrath"
+      },
+      {
+        "time": "22.16 hrs",
+        "route": "Kaushambi to Puranpur",
+        "via": "",
+        "type": "UPSRTC Shatabdi"
+      },
+      {
+        "time": "23.15 hrs",
+        "route": "Kaushambi to Pilibhit",
+        "via": "",
+        "type": "UPSRTC Shatabdi"
+      }
+    ]
+  },
+  {
+    "slug": "delhi-to-sirsa-bus-time-table",
+    "from": "Delhi",
+    "to": "Sirsa",
+    "title": "Delhi to Sirsa Roadways Bus Time Table",
+    "metaDesc": "Delhi to Sirsa Roadways Bus Time Table with all 23 departure timings, first bus 00.01 hrs, last bus 19.45 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "Haryana Roadways",
+      "RSRTC"
+    ],
+    "distance": "275 KMs",
+    "fares": null,
+    "rows": [
+      {
+        "time": "00.01 hrs",
+        "route": "Delhi to Dabwali",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "01.05 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "02.40 hrs",
+        "route": "Delhi to Dabwali",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "03.35 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "04.50 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "05.15 hrs",
+        "route": "Delhi ISBT to Ganganagar",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "05.20 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.45 hrs",
+        "route": "Delhi ISBT to Ganganagar",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.00 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.09 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.55 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.55 hrs",
+        "route": "Delhi to Bathinda",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.10 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.31 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.52 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "12.55 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.26 hrs",
+        "route": "Delhi to Dabwali",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.50 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "14.45 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.44 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "16.50 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.05 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "19.45 hrs",
+        "route": "Delhi to Sirsa",
+        "via": "Rohtak, Hansi, Hisar",
+        "type": "Haryana Roadways AC"
+      }
+    ]
+  },
+  {
+    "slug": "haridwar-to-panipat-bus-time-table",
+    "from": "Haridwar",
+    "to": "Panipat",
+    "title": "Haridwar to Panipat Roadways Bus Time Table",
+    "metaDesc": "Haridwar to Panipat Roadways Bus Time Table with all 20 departure timings, first bus 06.15 hrs, last bus 17.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "Haryana Roadways"
+    ],
+    "distance": "178 KMs",
+    "fares": null,
+    "rows": [
+      {
+        "time": "06.15 hrs",
+        "route": "Haridwar to Rohtak",
+        "via": "Shamli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "06.30 hrs",
+        "route": "Haridwar to Panipat",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.00 hrs",
+        "route": "Haridwar to Bhiwani",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.18 hrs",
+        "route": "Haridwar to Hisar",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.50 hrs",
+        "route": "Haridwar to Charkhi Dadri",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.20 hrs",
+        "route": "Haridwar to Sonipat",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.30 hrs",
+        "route": "Haridwar to Hisar",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.50 hrs",
+        "route": "Haridwar to Bhiwani",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.00 hrs",
+        "route": "Haridwar to Sonipat",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.35 hrs",
+        "route": "Haridwar to Rohtak",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.50 hrs",
+        "route": "Haridwar to Rohtak",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.10 hrs",
+        "route": "Haridwar to Rohtak",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.20 hrs",
+        "route": "Haridwar to Sonipat",
+        "via": "Shamli",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "11.45 hrs",
+        "route": "Haridwar to Fatehabad",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.15 hrs",
+        "route": "Haridwar to Rohtak",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.50 hrs",
+        "route": "Haridwar to Jind",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.20 hrs",
+        "route": "Haridwar to Jhajjar",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.50 hrs",
+        "route": "Haridwar to Jind",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.20 hrs",
+        "route": "Haridwar to Jind",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.00 hrs",
+        "route": "Haridwar to Jind",
+        "via": "Shamli",
+        "type": "Haryana Roadways"
+      }
+    ]
+  },
+  {
+    "slug": "jaipur-to-bharatpur-bus-time-table",
+    "from": "Jaipur",
+    "to": "Bharatpur",
+    "title": "Jaipur to Bharatpur Roadways Bus Time Table",
+    "metaDesc": "Jaipur to Bharatpur Roadways Bus Time Table with all 26 departure timings, first bus 01.30 hrs, last bus 23.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "RSRTC"
+    ],
+    "distance": "185 KMs",
+    "fares": "Rs.213/-",
+    "rows": [
+      {
+        "time": "01.30 hrs",
+        "route": "Jaipur to Bharatpur",
+        "via": "Mahua",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "02.45 hrs",
+        "route": "Jaipur to Bharatpur",
+        "via": "Mahua",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "06.30 hrs",
+        "route": "Jaipur to Aligarh",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.51 hrs",
+        "route": "Jaipur to Aligarh",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC AC Gandhi Rath"
+      },
+      {
+        "time": "08.10 hrs",
+        "route": "Jaipur to Soroji",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.30 hrs",
+        "route": "Khatushyam to Bharatpur",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "08.50 hrs",
+        "route": "Ajmer to Aligarh",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.45 hrs",
+        "route": "Jaipur to Soroji",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.50 hrs",
+        "route": "Ajmer to Dhaulpur",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.40 hrs",
+        "route": "Ajmer to Firozabad",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "11.00 hrs",
+        "route": "Khatushyam to Dhaulpur",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "11.31 hrs",
+        "route": "Jaipur to Agra",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC AC Gandhi Rath"
+      },
+      {
+        "time": "12.45 hrs",
+        "route": "Pali to Mathura",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "13.30 hrs",
+        "route": "Jaipur to Mathura",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "13.50 hrs",
+        "route": "Ajmer to Vrindavan",
+        "via": "Dausa, Bharatpur",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "14.10 hrs",
+        "route": "Jaipur to Bharatpur",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "14.40 hrs",
+        "route": "Jaipur to Dhaulpur",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "15.30 hrs",
+        "route": "Udaipur to Vrindavan",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "16.30 hrs",
+        "route": "Jaipur to Bharatpur",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "17.00 hrs",
+        "route": "Jaipur to Agra",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "20.10 hrs",
+        "route": "Jaipur to Soroji",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "20.40 hrs",
+        "route": "Jaipur to Farrukhabad",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Sleeper Semi Deluxe"
+      },
+      {
+        "time": "22.01 hrs",
+        "route": "Jaipur to Aligarh",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "22.20 hrs",
+        "route": "Jaipur to Bareilly",
+        "via": "",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "22.40 hrs",
+        "route": "Jaipur to Kama",
+        "via": "Dausa, Bandikui",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "23.00 hrs",
+        "route": "Jaipur to Aligarh",
+        "via": "",
+        "type": "RSRTC Super Luxury Low Fare"
+      }
+    ]
+  },
+  {
+    "slug": "jhunjhunu-to-delhi-bus-time-table",
+    "from": "Jhunjhunu",
+    "to": "Delhi",
+    "title": "Jhunjhunu to Delhi Roadways Bus Time Table",
+    "metaDesc": "Jhunjhunu to Delhi Roadways Bus Time Table with all 25 departure timings, first bus 05.20 hrs, last bus 23.00 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "Haryana Roadways",
+      "RSRTC"
+    ],
+    "distance": "275 KMs (via Narnaul); 275 KMs (via Rohtak); 236 KMs (via Jhajjar)",
+    "fares": {
+      "viaNarnaul": "Rs.282, 423/-",
+      "viaRohtak": "Rs.245/-",
+      "viaJhajjar": "Rs.200/-"
+    },
+    "rows": [
+      {
+        "time": "05.20 hrs",
+        "route": "Jhunjhunu to Dhola Kuan, Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "05.40 hrs",
+        "route": "Jhunjhunu to Dhola Kuan",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.00 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.20 hrs",
+        "route": "Sardarshahr to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.40 hrs",
+        "route": "Bikaner to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.00 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "09.20 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.40 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.45 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.05 hrs",
+        "route": "Ladnu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.20 hrs",
+        "route": "Churu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.40 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "11.00 hrs",
+        "route": "Deedwana to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Semi Deluxe"
+      },
+      {
+        "time": "12.00 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC AC Deluxe"
+      },
+      {
+        "time": "12.40 hrs",
+        "route": "Bikaner to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "13.00 hrs",
+        "route": "Churu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "13.40 hrs",
+        "route": "Deedwana to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "14.10 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "14.40 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Loharu, Bhiwani, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.00 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "15.30 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "16.00 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "17.00 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "18.00 hrs",
+        "route": "Churu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "23.00 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Chirawa, Singhana, Narnaul, Rewari",
+        "type": "RSRTC Express"
+      }
+    ]
+  },
+  {
+    "slug": "jodhpur-to-sikar-bus-time-table",
+    "from": "Jodhpur",
+    "to": "Sikar",
+    "title": "Jodhpur to Sikar Roadways Bus Time Table",
+    "metaDesc": "Jodhpur to Sikar Roadways Bus Time Table with all 8 departure timings, first bus 04.30 hrs, last bus 19.30 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "RSRTC"
+    ],
+    "distance": "318 KMs",
+    "fares": "Rs.348, 433/-",
+    "rows": [
+      {
+        "time": "04.30 hrs",
+        "route": "Bhinmall to Sikar",
+        "via": "Nagaur, Deedwana",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "09.50 hrs",
+        "route": "Jodhpur to Sikar",
+        "via": "Nagaur, Deedwana",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.45 hrs",
+        "route": "Jodhpur to Sikar",
+        "via": "Nagaur, Deedwana",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "13.30 hrs",
+        "route": "Jodhpur to Sikar",
+        "via": "Nagaur, Deedwana",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "15.00 hrs",
+        "route": "Khetla ji to Sikar",
+        "via": "Nadol",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "16.40 hrs",
+        "route": "Bhinmall to Jhunjhunu",
+        "via": "Nagaur, Deedwana",
+        "type": "RSRTC Sleeper Semi Deluxe"
+      },
+      {
+        "time": "18.16 hrs",
+        "route": "Barmer to Shahpura",
+        "via": "Nagaur, Jayal, Deedwana, Losal",
+        "type": "RSRTC Sleeper Semi Deluxe"
+      },
+      {
+        "time": "19.30 hrs",
+        "route": "Jodhpur to Sikar",
+        "via": "Nagaur, Deedwana",
+        "type": "RSRTC Express"
+      }
+    ]
+  },
+  {
+    "slug": "kangra-to-chandigarh-bus-time-table",
+    "from": "Kangra",
+    "to": "Chandigarh",
+    "title": "Kangra to Chandigarh Roadways Bus Time Table",
+    "metaDesc": "Kangra to Chandigarh Roadways Bus Time Table with all 7 departure timings, first bus 05.20 hrs, last bus 16.08 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "Haryana Roadways"
+    ],
+    "distance": "253 KMs",
+    "fares": null,
+    "rows": [
+      {
+        "time": "05.20 hrs",
+        "route": "Kangra to Yamunanagar",
+        "via": "Chintpurni, Una, Ropar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.46 hrs",
+        "route": "Dharamshala to Delhi",
+        "via": "Una, Ropar",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "07.14 hrs",
+        "route": "Baijnath to Ambala",
+        "via": "Una, Ropar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.17 hrs",
+        "route": "Baijnath to Kurukshetra",
+        "via": "Una, Ropar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.20 hrs",
+        "route": "Baijnath to Chandigarh",
+        "via": "Amb",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.24 hrs",
+        "route": "Baijnath to Delhi",
+        "via": "Una, Ropar",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "16.08 hrs",
+        "route": "Dharamshala to Delhi",
+        "via": "Una, Ropar",
+        "type": "Haryana Roadways"
+      }
+    ]
+  },
+  {
+    "slug": "narnaul-to-delhi-bus-time-table",
+    "from": "Narnaul",
+    "to": "Delhi",
+    "title": "Narnaul to Delhi Roadways Bus Time Table",
+    "metaDesc": "Narnaul to Delhi Roadways Bus Time Table with all 37 departure timings, first bus 04.10 hrs, last bus 20.20 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "Haryana Roadways",
+      "RSRTC"
+    ],
+    "distance": "156 KMs",
+    "fares": "Rs.252/-",
+    "rows": [
+      {
+        "time": "04.10 hrs",
+        "route": "Khetri to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "04.40 hrs",
+        "route": "Narnaul to Dhaula Kuan",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.10 hrs",
+        "route": "Narnaul to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.30 hrs",
+        "route": "Narnaul to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.10 hrs",
+        "route": "Narnaul to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "06.50 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.00 hrs",
+        "route": "Narnaul to Yamunanagar",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.35 hrs",
+        "route": "Jhunjhunu to Haridwar",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "07.40 hrs",
+        "route": "Narnaul to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.00 hrs",
+        "route": "Jhunjhu to Dhola Kuan",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.15 hrs",
+        "route": "Narnaul to Dhola Kuan",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.21 hrs",
+        "route": "Jhunjhu to Dhola Kuan",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.40 hrs",
+        "route": "Narnaul to Chandigarh",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "08.50 hrs",
+        "route": "Narnaul to Dhola Kuan",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "09.15 hrs",
+        "route": "Narnaul to Dhaula Kuan",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.20 hrs",
+        "route": "Narnaul to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.45 hrs",
+        "route": "Narnaul to Dhola Kuan",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "10.00 hrs",
+        "route": "Khatushyam to Dhola Kuan",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "10.15 hrs",
+        "route": "Narnaul to Dhola Kuan",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.40 hrs",
+        "route": "Narnaul to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "11.00 hrs",
+        "route": "Sardarshahr to Dhola Kuan",
+        "via": "",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.26 hrs",
+        "route": "Bikaner to Dhola Kuan",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.45 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "12.05 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "12.20 hrs",
+        "route": "Narnaul to Dhola Kuan",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.50 hrs",
+        "route": "Narnaul to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.15 hrs",
+        "route": "Churu to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "15.30 hrs",
+        "route": "Narnaul to Amritsar",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "16.44 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "16.50 hrs",
+        "route": "Narnaul to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.27 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "17.40 hrs",
+        "route": "Narnaul to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.03 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "18.27 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "19.10 hrs",
+        "route": "Narnaul to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "19.30 hrs",
+        "route": "Jhunjhunu to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "RSRTC Express"
+      },
+      {
+        "time": "20.20 hrs",
+        "route": "Churu to Delhi",
+        "via": "Rewari, Dharuhera, Gurugram",
+        "type": "RSRTC Express"
+      }
+    ]
+  },
+  {
+    "slug": "rewari-to-chandigarh-bus-time-table",
+    "from": "Rewari",
+    "to": "Chandigarh",
+    "title": "Rewari to Chandigarh Roadways Bus Time Table",
+    "metaDesc": "Rewari to Chandigarh Roadways Bus Time Table with all 12 departure timings, first bus 04.10 hrs, last bus 19.20 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "Haryana Roadways",
+      "CTU"
+    ],
+    "distance": "371 KMs",
+    "fares": null,
+    "rows": [
+      {
+        "time": "04.10 hrs",
+        "route": "Rewari to Chandigarh",
+        "via": "IFFCO Chowk, Delhi, Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "04.30 hrs",
+        "route": "Rewari to Chandigarh",
+        "via": "Jhajjar, Rohtak, Gohana, Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "04.50 hrs",
+        "route": "Rewari to Chandigarh",
+        "via": "IFFCO Chowk, Delhi, Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.20 hrs",
+        "route": "Rewari to Chandigarh",
+        "via": "Dahina, Kanina, Buchawas, 152 D Expressway",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.30 hrs",
+        "route": "Rewari to Chandigarh",
+        "via": "Jhajjar, Rohtak, Gohana, Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.40 hrs",
+        "route": "Rewari to Shimla",
+        "via": "IFFCO Chowk, Delhi, Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.00 hrs",
+        "route": "Rewari to Chandigarh",
+        "via": "IFFCO Chowk, Delhi, Panipat, Karnal, Pipli, Ambala",
+        "type": "CTU AC"
+      },
+      {
+        "time": "08.00 hrs",
+        "route": "Rewari to Chandigarh",
+        "via": "IFFCO Chowk, Delhi, Panipat, Karnal, Pipli, Ambala",
+        "type": "CTU AC"
+      },
+      {
+        "time": "08.40 hrs",
+        "route": "Rewari to Chandigarh",
+        "via": "IFFCO Chowk, Delhi, Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "10.00 hrs",
+        "route": "Rewari to Chandigarh",
+        "via": "IFFCO Chowk, Delhi, Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.40 hrs",
+        "route": "Rewari to Chandigarh",
+        "via": "IFFCO Chowk, Delhi, Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "19.20 hrs",
+        "route": "Rewari to Chandigarh",
+        "via": "Pataudi, Gurugram, Delhi, Panipat, Karnal",
+        "type": "Haryana Roadways"
+      }
+    ]
+  },
+  {
+    "slug": "rohtak-to-chandigarh-bus-time-table",
+    "from": "Rohtak",
+    "to": "Chandigarh",
+    "title": "Rohtak to Chandigarh Roadways Bus Time Table",
+    "metaDesc": "Rohtak to Chandigarh Roadways Bus Time Table with all 65 departure timings, first bus 04.00 hrs, last bus 18.40 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "Haryana Roadways",
+      "CTU"
+    ],
+    "distance": null,
+    "fares": null,
+    "rows": [
+      {
+        "time": "04.00 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "04.40 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.20 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.28 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.33 hrs",
+        "route": "Jhajjar to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.40 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.58 hrs",
+        "route": "Majra to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.08 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "06.10 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.23 hrs",
+        "route": "Jhajjar to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.33 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "07.00 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.05 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.12 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "07.29 hrs",
+        "route": "Jhajjar to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.30 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "07.48 hrs",
+        "route": "Jhajjar to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.10 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "08.16 hrs",
+        "route": "Narnaul to Chandigarh",
+        "via": "Rajaund, Assandh",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.24 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.38 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.52 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.57 hrs",
+        "route": "Jhajjar to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.04 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.11 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.18 hrs",
+        "route": "Jhajjar to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.25 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.37 hrs",
+        "route": "Jhajjar to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.51 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.00 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.10 hrs",
+        "route": "Jhajjar to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.30 hrs",
+        "route": "Rohtak to Shimla",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.38 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.50 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.02 hrs",
+        "route": "Kosli to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "11.13 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "11.53 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.00 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.20 hrs",
+        "route": "Loharu to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.28 hrs",
+        "route": "Charkhi Dadri to Kalka",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.49 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.58 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.12 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.20 hrs",
+        "route": "Rohtak to Kalka",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.22 hrs",
+        "route": "Rohtak to Panchkula",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "14.28 hrs",
+        "route": "Charkhi Dadri to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.40 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.00 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "15.07 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.10 hrs",
+        "route": "Rohtak to Kalka",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.20 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "16.08 hrs",
+        "route": "Bhiwani to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "16.17 hrs",
+        "route": "Jhajjar to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "16.45 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.08 hrs",
+        "route": "Loharu to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.15 hrs",
+        "route": "Charkhi Dadri to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "17.40 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.15 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.05 hrs",
+        "route": "Jhajjar to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.30 hrs",
+        "route": "Jhajjar to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "18.40 hrs",
+        "route": "Bhiwani to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.18 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "CTU Ordinary"
+      },
+      {
+        "time": "06.48 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "CTU AC"
+      },
+      {
+        "time": "13.40 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "CTU Ordinary"
+      },
+      {
+        "time": "13.54 hrs",
+        "route": "Rohtak to Chandigarh",
+        "via": "Panipat, Karnal, Pipli, Ambala",
+        "type": "CTU AC"
+      }
+    ]
+  },
+  {
+    "slug": "sirsa-to-chandigarh-bus-time-table",
+    "from": "Sirsa",
+    "to": "Chandigarh",
+    "title": "Sirsa to Chandigarh Roadways Bus Time Table",
+    "metaDesc": "Sirsa to Chandigarh Roadways Bus Time Table with all 11 departure timings, first bus 02.20 hrs, last bus 10.35 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "Haryana Roadways"
+    ],
+    "distance": "297 KMs",
+    "fares": "Rs.340/- (Ordinary)",
+    "rows": [
+      {
+        "time": "02.20 hrs",
+        "route": "Sirsa to Chandigarh",
+        "via": "Fatehabad, Kaithal, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "02.50 hrs",
+        "route": "Sirsa to Chandigarh",
+        "via": "Fatehabad, Kaithal, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "03.10 hrs",
+        "route": "Sirsa to Chandigarh",
+        "via": "Fatehabad, Kaithal, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "04.15 hrs",
+        "route": "Sirsa to Chandigarh",
+        "via": "Fatehabad, Kaithal, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.05 hrs",
+        "route": "Sirsa to Chandigarh",
+        "via": "Fatehabad, Kaithal, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.40 hrs",
+        "route": "Sirsa to Chandigarh",
+        "via": "Fatehabad, Kaithal, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.50 hrs",
+        "route": "Sirsa to Chandigarh",
+        "via": "Fatehabad, Kaithal, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "07.15 hrs",
+        "route": "Sirsa to Chandigarh",
+        "via": "Fatehabad, Kaithal, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.30 hrs",
+        "route": "Sirsa to Chandigarh",
+        "via": "Fatehabad, Kaithal, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.30 hrs",
+        "route": "Sirsa to Chandigarh",
+        "via": "Fatehabad, Kaithal, Ambala City",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "10.35 hrs",
+        "route": "Sirsa to Chandigarh",
+        "via": "Fatehabad, Kaithal, Ambala City",
+        "type": "Haryana Roadways"
+      }
+    ]
+  },
+  {
+    "slug": "sirsa-to-delhi-bus-time-table",
+    "from": "Sirsa",
+    "to": "Delhi",
+    "title": "Sirsa to Delhi Roadways Bus Time Table",
+    "metaDesc": "Sirsa to Delhi Roadways Bus Time Table with all 26 departure timings, first bus 03.10 hrs, last bus 21.30 hrs and a reader rating on every timing.",
+    "image": "/assets/bus-time-table/haryana-roadways-bus.jpg",
+    "volume": 1300,
+    "operators": [
+      "Haryana Roadways"
+    ],
+    "distance": "275 KMs",
+    "fares": null,
+    "rows": [
+      {
+        "time": "03.10 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "04.00 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "04.40 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "04.55 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "05.24 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "05.30 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "06.10 hrs",
+        "route": "Dabwali to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "06.45 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "07.20 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "08.12 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "09.12 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "09.24 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "10.16 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "11.00 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "11.36 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "12.08 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "12.24 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Hisar, Hansi, Bahadurgarh",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.18 hrs",
+        "route": "Dabwali to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "13.34 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "14.58 hrs",
+        "route": "Dabwali to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "15.10 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.22 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "15.45 hrs",
+        "route": "Dabwali to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "16.50 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways AC"
+      },
+      {
+        "time": "19.05 hrs",
+        "route": "Dabwali to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways"
+      },
+      {
+        "time": "21.30 hrs",
+        "route": "Sirsa to Delhi",
+        "via": "Fatehabad, Hisar, Hansi, Rohtak",
+        "type": "Haryana Roadways"
+      }
+    ]
   }
 ];
 
@@ -11943,7 +18562,7 @@ export function renderBusHubPage() {
   const top10 = [...busRoutes].sort((a, b) => (b.volume || 0) - (a.volume || 0)).slice(0, 10);
   const topSection = `<section class="bus-hub-top"><h2>Most searched routes</h2><p class="bus-section-note">The ten roadways routes travellers search for most, ranked by monthly search volume.</p><div class="bus-card-grid">${top10.map((route) => routeCard(route, "Most searched")).join("")}</div></section>`;
   const sections = groups.map((group) => `<section class="bus-hub-group"><h2>Buses from ${esc(group.city)}</h2><div class="bus-card-grid">${group.routes.map((route) => routeCard(route)).join("")}</div></section>`).join("");
-  return `<div class="container bus-page"><nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><span class="sep">/</span><span>Bus Time Table</span></nav><p class="eyebrow">Roadways Bus Time Table</p><h1>Roadways Bus Time Table — 100 Routes</h1>${renderHubHero()}<p class="lead">State roadways buses are still the backbone of intercity travel across North India, and their timetables are hard to find in one place. This hub collects the published roadways timetables for 100 busy routes — Haryana Roadways, HRTC, RSRTC, UTC, CTU and the other state operators — with departure times, the route each bus takes, bus types, and fares where the operator publishes them.</p><p>Every single timing on every route page carries reader ratings. If you have travelled a route and a timing is right, tap ✓ Right; if a bus no longer runs at that time, tap ✗ Wrong — the percentages on each row update as readers vote. Open the Rate &amp; comment panel on a row to rate that departure for punctuality, bus condition, speed, cleanliness and comfort, and to leave a comment for other passengers. Everything you tap or type is saved only in your own browser — there is no sign-up — and it helps the next passenger know which timings to trust.</p>${topSection}${sections}<section class="bus-faq"><h2>How the reader ratings work</h2><p>Open any route page and look at the last column of the timetable, headed “Is this timing correct?”. Each departure has two buttons, ✓ Right and ✗ Wrong, with the current reader split shown as percentages under them. Your choice is stored on your own device, and you can change it any time by tapping the other button. The Rate &amp; comment button on each row opens a panel with more ratings — on time, bus condition, speed and driving, cleanliness and comfort — plus a comment box; those are stored on your own device too. Because roadways timetables change with season and demand, always confirm your departure at the bus stand enquiry before you travel.</p></section></div>`;
+  return `<div class="container bus-page"><nav class="breadcrumbs" aria-label="Breadcrumbs"><a href="/">Home</a><span class="sep">/</span><span>Bus Time Table</span></nav><p class="eyebrow">Roadways Bus Time Table</p><h1>Roadways Bus Time Table — 150 Routes</h1>${renderHubHero()}<p class="lead">State roadways buses are still the backbone of intercity travel across North India, and their timetables are hard to find in one place. This hub collects the published roadways timetables for 150 busy routes — Haryana Roadways, HRTC, RSRTC, UTC, CTU and the other state operators — with departure times, the route each bus takes, bus types, and fares where the operator publishes them.</p><p>Every single timing on every route page carries reader ratings. If you have travelled a route and a timing is right, tap ✓ Right; if a bus no longer runs at that time, tap ✗ Wrong — the percentages on each row update as readers vote. Open the Rate &amp; comment panel on a row to rate that departure for punctuality, bus condition, speed, cleanliness and comfort, and to leave a comment for other passengers. Everything you tap or type is saved only in your own browser — there is no sign-up — and it helps the next passenger know which timings to trust.</p>${topSection}${sections}<section class="bus-faq"><h2>How the reader ratings work</h2><p>Open any route page and look at the last column of the timetable, headed “Is this timing correct?”. Each departure has two buttons, ✓ Right and ✗ Wrong, with the current reader split shown as percentages under them. Your choice is stored on your own device, and you can change it any time by tapping the other button. The Rate &amp; comment button on each row opens a panel with more ratings — on time, bus condition, speed and driving, cleanliness and comfort — plus a comment box; those are stored on your own device too. Because roadways timetables change with season and demand, always confirm your departure at the bus stand enquiry before you travel.</p></section></div>`;
 }
 
 export function busSchema(route) {
