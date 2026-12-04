@@ -4243,20 +4243,34 @@ function eduColumns(list) {
   const items = list.tables.flatMap((t) => t.items);
   const places = items.map(eduPlace);
   const cityShare = places.filter((p) => p.city && p.city !== p.region).length / Math.max(items.length, 1);
+  // Pack 547: column widths are sized from each list's own data so a
+  // place name never has to split mid-word. segOf measures the longest
+  // unbreakable segment of a value (spaces, hyphens and slashes are
+  // legal CSS line-break points; the segment between them is not).
+  // The old fixed widths (Rank 5%, City 9%, Region 10%) starved the
+  // narrow columns at desktop widths — "Rank" and "Chandigarh" broke
+  // across lines on the live Medical page (owner screenshots, 4 Dec).
+  const segOf = (text) => String(text || "").split(/[\s\-\/]+/).reduce((m, s) => Math.max(m, s.length), 0);
+  const citySeg = places.reduce((m, p) => Math.max(m, segOf(p.city)), 0);
+  const regionSeg = places.reduce((m, p) => Math.max(m, segOf(p.region)), 0);
+  const typeSeg = items.reduce((m, i) => Math.max(m, segOf(i.type)), 0);
+  const cityW = citySeg >= 17 ? 17 : citySeg >= 15 ? 15 : citySeg >= 12 ? 13 : 11;
+  const regionW = regionSeg >= 14 ? 14 : regionSeg >= 12 ? 12 : 11;
+  const typeW = typeSeg >= 13 ? 13 : typeSeg >= 12 ? 12 : typeSeg >= 9 ? 11 : 9;
   const cols = [
-    { id: "num", label: "Rank", cls: "edu-th-num", w: 5 },
-    { id: "name", label: "Institution", cls: "edu-th-name", w: 30 },
+    { id: "num", label: "Rank", cls: "edu-th-num", w: 6 },
+    { id: "name", label: "Institution", cls: "edu-th-name", w: 22 },
   ];
   if (list.id === "australia-top-100-secondary-schools") {
     cols.splice(1, 0, { id: "photo", label: "Photo", cls: "edu-th-photo", w: 9 });
   }
-  if (cityShare >= 0.5) cols.push({ id: "city", label: "City", cls: "edu-th-city", w: 9 });
-  cols.push({ id: "region", label: eduRegionLabel(list), cls: "edu-th-region", w: 10 });
-  cols.push({ id: "type", label: "Type", cls: "edu-th-type", w: 12 });
+  if (cityShare >= 0.5) cols.push({ id: "city", label: "City", cls: "edu-th-city", w: cityW });
+  cols.push({ id: "region", label: eduRegionLabel(list), cls: "edu-th-region", w: regionW });
+  cols.push({ id: "type", label: "Type", cls: "edu-th-type", w: typeW });
   const estShare = items.filter((i) => i.est).length / Math.max(items.length, 1);
   if (estShare >= 0.8) cols.push({ id: "est", label: "Est.", cls: "edu-th-est", w: 6 });
   const studentsShare = items.filter((i) => i.stats && typeof i.stats.students === "number").length / Math.max(items.length, 1);
-  if (studentsShare >= 0.8) cols.push({ id: "students", label: "Students", cls: "edu-th-students", w: 8 });
+  if (studentsShare >= 0.8) cols.push({ id: "students", label: "Students", cls: "edu-th-students", w: 9 });
   if (items.some((i) => eduFigure(list, i))) {
     cols.push({ id: "figure", label: FIGURE_LABELS[list.id] || "Key figure", cls: "edu-th-figure", w: 13 });
   }
@@ -4427,14 +4441,20 @@ export const css = `
      combined meta line is the mobile fold-in only. */
   .edu-meta { display: none; }
 }
-.edu-table th { background: #24334f; color: #fff; text-align: left; padding: .65rem .6rem; font-size: .85rem; line-height: 1.35; overflow-wrap: break-word; }
+.edu-table th { background: #24334f; color: #fff; text-align: left; padding: .65rem .5rem; font-size: .85rem; line-height: 1.35; overflow-wrap: break-word; }
 /* Header visibility fix (same trap as the bus tables): the site
    template (site.css) carries a generic table[class$="-table"] thead
    th rule — specificity 0-1-3 — that sets color: var(--ink-strong)
    on header cells. The rule below (0-2-2) pins this table's header
    row to white bold text on navy explicitly. */
 .edu-page .edu-table thead th { background: #17293e; color: #ffffff; font-size: .85rem; font-weight: 700; }
-.edu-table td { padding: .55rem .6rem; border-top: 1px solid #eef1f4; vertical-align: top; line-height: 1.45; overflow-wrap: break-word; }
+.edu-table td { padding: .55rem .5rem; border-top: 1px solid #eef1f4; vertical-align: top; line-height: 1.45; overflow-wrap: break-word; }
+/* Pack 547: the Rank header and rank numbers never wrap, and City /
+   Region names may wrap only at spaces or hyphens — never mid-word.
+   eduColumns sizes those columns from each list's longest names;
+   these rules are the guarantee behind the sizing. */
+.edu-table th.edu-th-num, .edu-table td.edu-num { white-space: nowrap; }
+.edu-table td.edu-city, .edu-table td.edu-region { overflow-wrap: normal; }
 .edu-table tbody tr:nth-child(even) { background: #f7f9fb; }
 .edu-table tbody tr.edu-row-top { background: #fdf6e0; }
 .edu-num { font-weight: 700; color: #17253e; }
@@ -4444,19 +4464,27 @@ export const css = `
 .edu-tags { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .45rem; }
 .edu-tag { background: #eef3f8; border: 1px solid #d5e0ec; color: #24334f; border-radius: 999px; padding: .14rem .6rem; font-size: .74rem; font-weight: 700; letter-spacing: .2px; }
 /* Recommend vote + rating summary */
-.edu-vote-btns { display: flex; flex-wrap: wrap; gap: .4rem; }
-.edu-vote-btn { border: 1px solid #c9d4e0; background: #fff; border-radius: 999px; padding: .32rem .72rem; font-size: .82rem; font-weight: 600; cursor: pointer; color: #24334f; font-family: inherit; min-height: 34px; }
+/* Pack 547 (owner follow-up): the Reader rating cell is compact —
+   the vote box is a wrapping flex row, so the two vote pills sit
+   side by side where the column allows (stacking only where it
+   does not), the bar + % line and the Rate & comment toggle share
+   one row where they fit, and the old margin stack is one gap.
+   Markup, classes, data attributes and the client script are
+   unchanged; only layout shrinks. */
+.edu-vote { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .5rem; }
+.edu-vote-btns { display: flex; flex-wrap: wrap; gap: .3rem; flex: 1 1 100%; }
+.edu-vote-btn { flex: 1 1 auto; border: 1px solid #c9d4e0; background: #fff; border-radius: 999px; padding: .3rem .5rem; font-size: .76rem; font-weight: 600; cursor: pointer; color: #24334f; font-family: inherit; min-height: 32px; line-height: 1.2; }
 .edu-vote-btn:hover { border-color: #24334f; }
 .edu-vote-btn.is-active-up { background: #1e7d32; border-color: #1e7d32; color: #fff; }
 .edu-vote-btn.is-active-down { background: #c62828; border-color: #c62828; color: #fff; }
-.edu-vote-thanks { display: block; font-size: .8rem; color: #1e7d32; font-weight: 600; margin-top: .35rem; }
-.edu-vote-stats { margin-top: .45rem; }
-.edu-vote-bar { display: flex; height: 6px; border-radius: 999px; overflow: hidden; background: #e8ebee; }
+.edu-vote-thanks { display: block; flex: 1 1 100%; font-size: .78rem; color: #1e7d32; font-weight: 600; }
+.edu-vote-stats { flex: 1 1 6.5rem; min-width: 0; }
+.edu-vote-bar { display: flex; height: 5px; border-radius: 999px; overflow: hidden; background: #e8ebee; }
 .edu-vote-bar-up { display: block; background: #1e7d32; }
 .edu-vote-bar-down { display: block; background: #c62828; }
-.edu-vote-pct { margin: .3rem 0 0; font-size: .78rem; color: #33475e; line-height: 1.4; }
+.edu-vote-pct { margin: .25rem 0 0; font-size: .76rem; color: #33475e; line-height: 1.35; }
 .edu-vote-count { color: #5b6b7a; }
-.edu-rate-toggle { display: block; margin-top: .45rem; background: #eef3f8; border: 1px solid #c9d4e0; border-radius: 999px; padding: .32rem .75rem; font-size: .8rem; font-weight: 600; cursor: pointer; color: #24334f; font-family: inherit; min-height: 34px; }
+.edu-rate-toggle { flex: 0 0 auto; background: #eef3f8; border: 1px solid #c9d4e0; border-radius: 999px; padding: .28rem .55rem; font-size: .74rem; font-weight: 600; cursor: pointer; color: #24334f; font-family: inherit; min-height: 30px; }
 .edu-rate-toggle:hover { border-color: #24334f; }
 /* Rate & comment expand panel: a full-width row under the institution */
 .edu-panel-row td { background: #f4f8fb; padding: .95rem 1rem; }
@@ -4501,13 +4529,15 @@ export const css = `
   .edu-table { min-width: 880px; }
   .edu-table td.edu-num, .edu-table td.edu-name-cell { position: sticky; background: inherit; }
   .edu-table td.edu-num { left: 0; }
-  .edu-table td.edu-name-cell { left: 44px; box-shadow: 1px 0 0 #e6e8eb; }
+  .edu-table td.edu-name-cell { left: 53px; box-shadow: 1px 0 0 #e6e8eb; }
   .edu-table th.edu-th-num, .edu-table th.edu-th-name { position: sticky; }
   .edu-table th.edu-th-num { left: 0; }
-  .edu-table th.edu-th-name { left: 44px; }
-  .edu-vote-btns { flex-direction: column; flex-wrap: nowrap; align-items: stretch; }
-  .edu-vote-btn { width: 100%; min-height: 38px; padding: .35rem .3rem; font-size: .8rem; }
-  .edu-rate-toggle { width: 100%; }
+  .edu-table th.edu-th-name { left: 53px; }
+  /* Pack 547: phones keep the compact rating cell too — the old
+     rules forced the vote buttons into a full-width stack and the
+     toggle to full width; now the pills just get a taller tap
+     target and wrap/stack by the same flex rules as desktop. */
+  .edu-vote-btn { min-height: 36px; font-size: .78rem; }
 }
 /* Institution stats strip + Students column (pack 542): the strip
    sits inside the name cell under the Known-for line and shows only
@@ -4526,13 +4556,13 @@ export const css = `
 @media (max-width: 640px) {
   /* On the Australia page the photo column pins alongside Rank and
      Institution, so a row's identity never scrolls away. Offsets are
-     the pinned columns' widths at the 940px table minimum: Rank 5%
-     (47px) and Photo 9% (85px). */
+     the pinned columns' widths at the 940px table minimum: Rank 6%
+     (56px) and Photo 9% (85px). */
   .edu-page--aus .edu-table { min-width: 940px; }
-  .edu-page--aus .edu-table td.edu-photo-cell { position: sticky; left: 47px; background: inherit; box-shadow: 1px 0 0 #e6e8eb; }
-  .edu-page--aus .edu-table th.edu-th-photo { position: sticky; left: 47px; }
-  .edu-page--aus .edu-table td.edu-name-cell { left: 132px; }
-  .edu-page--aus .edu-table th.edu-th-name { left: 132px; }
+  .edu-page--aus .edu-table td.edu-photo-cell { position: sticky; left: 56px; background: inherit; box-shadow: 1px 0 0 #e6e8eb; }
+  .edu-page--aus .edu-table th.edu-th-photo { position: sticky; left: 56px; }
+  .edu-page--aus .edu-table td.edu-name-cell { left: 141px; }
+  .edu-page--aus .edu-table th.edu-th-name { left: 141px; }
   .edu-page--aus .edu-photo-thumb { width: 60px; height: 45px; }
 }
 `;
