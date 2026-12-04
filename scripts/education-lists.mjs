@@ -25,19 +25,683 @@
 // order, completions counts or research output, as its own page
 // explains) and no ranking is invented.
 
-const CBSE_SCHOOLS = [{"name": "Air Force School", "location": "Bengaluru, Karnataka", "type": "Air Force School · CBSE senior secondary", "known": "Run by the Indian Air Force's educational society; Air Force Schools were set up for the children of service personnel and also admit other students.", "tags": [], "fact": "Affiliation no. 830021 · Senior secondary"}, {"name": "Air Force School", "location": "Bengaluru, Karnataka", "type": "Air Force School · CBSE senior secondary", "known": "Run by the Indian Air Force's educational society; Air Force Schools were set up for the children of service personnel and also admit other students.", "tags": [], "fact": "Affiliation no. 830022 · Senior secondary"}, {"name": "Air Force School", "location": "Bidar, Karnataka", "type": "Air Force School · CBSE senior secondary", "known": "Run by the Indian Air Force's educational society; Air Force Schools were set up for the children of service personnel and also admit other students.", "tags": [], "fact": "Affiliation no. 880008 · Senior secondary"}, {"name": "Air Force School", "location": "Bengaluru, Karnataka", "type": "Air Force School · CBSE senior secondary", "known": "Run by the Indian Air Force's educational society; Air Force Schools were set up for the children of service personnel and also admit other students.", "tags": [], "fact": "Affiliation no. 880009 · Senior secondary"}, {"name": "Air Force School", "location": "Bengaluru, Karnataka", "type": "Air Force School · CBSE senior secondary", "known": "Run by the Indian Air Force's educational society; Air Force Schools were set up for the children of service personnel and also admit other students.", "tags": [], "fact": "Affiliation no. 880010 · Senior secondary"}, {"name": "Air Force School", "location": "Alipurduar, West Bengal", "type": "Air Force School · CBSE senior secondary", "known": "Run by the Indian Air Force's educational society; Air Force Schools were set up for the children of service personnel and also admit other students.", "tags": [], "fact": "Affiliation no. 2480003 · Senior secondary"}, {"name": "Air Force School Bagdogra", "location": "Darjeeling, West Bengal", "type": "Air Force School · CBSE senior secondary", "known": "Run by the Indian Air Force's educational society; Air Force Schools were set up for the children of service personnel and also admit other students.", "tags": [], "fact": "Affiliation no. 2480005 · Senior secondary"}, {"name": "Adarsh Vidyalaya", "location": "Hailakandi, Assam", "type": "Government · CBSE senior secondary", "known": "One of Assam's Adarsh Vidyalayas — the state government's model schools — serving Hailakandi district.", "tags": ["value"], "fact": "Affiliation no. 220003 · Senior secondary"}, {"name": "Adarsh Vidyalaya", "location": "Goalpara, Assam", "type": "Government · CBSE senior secondary", "known": "One of Assam's Adarsh Vidyalayas — the state government's model schools — serving Goalpara district.", "tags": ["value"], "fact": "Affiliation no. 220004 · Senior secondary"}, {"name": "Adarsh Vidyalaya", "location": "Barpeta, Assam", "type": "Government · CBSE senior secondary", "known": "One of Assam's Adarsh Vidyalayas — the state government's model schools — serving Barpeta district.", "tags": ["value"], "fact": "Affiliation no. 220005 · Senior secondary"}, {"name": "Adarsh Vidyalaya", "location": "Barpeta, Assam", "type": "Government · CBSE senior secondary", "known": "One of Assam's Adarsh Vidyalayas — the state government's model schools — serving Barpeta district.", "tags": ["value"], "fact": "Affiliation no. 220014 · Senior secondary"}, {"name": "Adarsh Vidyalaya", "location": "Morigaon, Assam", "type": "Government · CBSE senior secondary", "known": "One of Assam's Adarsh Vidyalayas — the state government's model schools — serving Morigaon district.", "tags": ["value"], "fact": "Affiliation no. 220015 · Senior secondary"}, {"name": "Adarsh Vidyalaya Dahalapara", "location": "Barpeta, Assam", "type": "Government · CBSE senior secondary", "known": "One of Assam's Adarsh Vidyalayas — the state government's model schools — serving Barpeta district.", "tags": ["value"], "fact": "Affiliation no. 220002 · Senior secondary"}, {"name": "Adarsh Vidyalaya Dalimbari", "location": "Karbi Anglong, Assam", "type": "Government · CBSE senior secondary", "known": "One of Assam's Adarsh Vidyalayas — the state government's model schools — serving Karbi Anglong district.", "tags": ["value"], "fact": "Affiliation no. 220006 · Senior secondary"}, {"name": "Adarsh Vidyalaya", "location": "Nagaon, Assam", "type": "Government · CBSE senior secondary", "known": "One of Assam's Adarsh Vidyalayas — the state government's model schools — serving Nagaon district.", "tags": ["value"], "fact": "Affiliation no. 220007 · Senior secondary"}, {"name": "Adarsh Vidyalaya", "location": "Sivasagar, Assam", "type": "Government · CBSE senior secondary", "known": "One of Assam's Adarsh Vidyalayas — the state government's model schools — serving Sivasagar district.", "tags": ["value"], "fact": "Affiliation no. 220009 · Senior secondary"}, {"name": "PM Shri Shaheed Shri Raghuraj Singh Government Senior Secondary School", "location": "Gurugram, Haryana", "type": "Government · CBSE senior secondary", "known": "A government senior secondary school in Gurugram selected under the PM SHRI central scheme for exemplar schools.", "tags": ["value"], "fact": "Affiliation no. 520389 · Senior secondary"}, {"name": "Amrita Vidyalayam", "location": "Hyderabad, Telangana", "type": "CBSE senior secondary", "known": "Part of Amrita Vidyalayam, the national school network run under the Mata Amritanandamayi Math.", "tags": [], "fact": "Affiliation no. 130190 · Senior secondary"}, {"name": "A K DAV Public School", "location": "Kurukshetra, Haryana", "type": "CBSE senior secondary", "known": "Part of the DAV network, the large school family run by the DAV College Managing Committee.", "tags": [], "fact": "Affiliation no. 530382 · Senior secondary"}, {"name": "Academic Heights World School", "location": "North West Delhi, Delhi", "type": "CBSE senior secondary", "known": "Delhi campus of Academic Heights, a school network with branches in several states.", "tags": [], "fact": "Affiliation no. 2730105 · Senior secondary"}, {"name": "Academic Heights Public School", "location": "Satara, Maharashtra", "type": "CBSE senior secondary", "known": "Part of Academic Heights, a school network with branches in several states.", "tags": [], "fact": "Affiliation no. 1130852 · Senior secondary"}, {"name": "Academic Heights Public School", "location": "Nagaur, Rajasthan", "type": "CBSE senior secondary", "known": "Part of Academic Heights, a school network with branches in several states.", "tags": [], "fact": "Affiliation no. 1730961 · Senior secondary"}, {"name": "Academic Heights Public School", "location": "Hyderabad, Telangana", "type": "CBSE senior secondary", "known": "Part of Academic Heights, a school network with branches in several states.", "tags": [], "fact": "Affiliation no. 3630234 · Senior secondary"}, {"name": "Aditya Birla Vani Bharati", "location": "Hooghly, West Bengal", "type": "CBSE senior secondary", "known": "An Aditya Birla Group school that has taught at Rishra since 1959.", "tags": ["heritage"], "fact": "Affiliation no. 2430283 · Senior secondary"}, {"name": "Adamas World School", "location": "North 24 Parganas, West Bengal", "type": "CBSE senior secondary", "known": "Part of Adamas Knowledge City, the Adamas Group's large education campus at Barasat; the school opened in 2011.", "tags": ["campus"], "fact": "Affiliation no. 2430157 · Senior secondary"}, {"name": "A&M's GEMS Cambridge International School", "location": "Pathankot, Punjab", "type": "CBSE senior secondary", "known": "A GEMS Cambridge international school in Pathankot, Punjab.", "tags": [], "fact": "Affiliation no. 1630925 · Senior secondary"}, {"name": "Alphores High School", "location": "Karimnagar, Telangana", "type": "CBSE senior secondary", "known": "Run by Alphores, a well-known group of schools and colleges in the Karimnagar region.", "tags": [], "fact": "Affiliation no. 3630162 · Senior secondary"}, {"name": "Abanti Kumar Mahanta Educational Institution", "location": "Karimganj, Assam", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Karimganj, Assam.", "tags": [], "fact": "Affiliation no. 230117 · Senior secondary"}, {"name": "A R S D Sr. Sec. School", "location": "Central Delhi, Delhi", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Central Delhi, Delhi.", "tags": [], "fact": "Affiliation no. 2778036 · Senior secondary"}, {"name": "A S N Sr. Sec. School", "location": "East Delhi, Delhi", "type": "CBSE senior secondary", "known": "Private senior secondary school in Mayur Vihar, East Delhi.", "tags": [], "fact": "Affiliation no. 2730203 · Senior secondary"}, {"name": "A S V J Sr. Sec. School", "location": "New Delhi, Delhi", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in New Delhi, Delhi.", "tags": [], "fact": "Affiliation no. 2778041 · Senior secondary"}, {"name": "Aadharshila Vidyapeeth", "location": "North West Delhi, Delhi", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in North West Delhi, Delhi.", "tags": [], "fact": "Affiliation no. 2730494 · Senior secondary"}, {"name": "Aakash Public School", "location": "South West Delhi, Delhi", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in South West Delhi, Delhi.", "tags": [], "fact": "Affiliation no. 2730733 · Senior secondary"}, {"name": "Aaryan International School", "location": "West Delhi, Delhi", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in West Delhi, Delhi.", "tags": [], "fact": "Affiliation no. 2730641 · Senior secondary"}, {"name": "Abhinav Global School", "location": "South West Delhi, Delhi", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in South West Delhi, Delhi.", "tags": [], "fact": "Affiliation no. 2730805 · Senior secondary"}, {"name": "Abhinav Public School", "location": "North West Delhi, Delhi", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in North West Delhi, Delhi.", "tags": [], "fact": "Affiliation no. 2730442 · Senior secondary"}, {"name": "Acharya Tulsi Govt.sarvodaya Boys Sr", "location": "New Delhi, Delhi", "type": "Government · CBSE senior secondary", "known": "A Delhi government boys' senior secondary school in New Delhi.", "tags": ["value"], "fact": "Affiliation no. 2754041 · Senior secondary"}, {"name": "A P Senior Secondary School", "location": "Faridabad, Haryana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Faridabad, Haryana.", "tags": [], "fact": "Affiliation no. 531498 · Senior secondary"}, {"name": "A V International Public School", "location": "Sirsa, Haryana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Sirsa, Haryana.", "tags": [], "fact": "Affiliation no. 530476 · Senior secondary"}, {"name": "A. P.garg Public School", "location": "Sonipat, Haryana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Sonipat, Haryana.", "tags": [], "fact": "Affiliation no. 530375 · Senior secondary"}, {"name": "A. V. Vidyamandir", "location": "Kaithal, Haryana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Kaithal, Haryana.", "tags": [], "fact": "Affiliation no. 531135 · Senior secondary"}, {"name": "A. Xavier's International School", "location": "Kaithal, Haryana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Kaithal, Haryana.", "tags": [], "fact": "Affiliation no. 531002 · Senior secondary"}, {"name": "A.b.m Public School", "location": "Faridabad, Haryana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Faridabad, Haryana.", "tags": [], "fact": "Affiliation no. 530832 · Senior secondary"}, {"name": "A.d. Senior Secondary School", "location": "Faridabad, Haryana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Faridabad, Haryana.", "tags": [], "fact": "Affiliation no. 530816 · Senior secondary"}, {"name": "Aadhar International Public School", "location": "Jhajjar, Haryana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Jhajjar, Haryana.", "tags": [], "fact": "Affiliation no. 531295 · Senior secondary"}, {"name": "Aaryans Public School", "location": "Dharwad, Karnataka", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Dharwad, Karnataka.", "tags": [], "fact": "Affiliation no. 831327 · Senior secondary"}, {"name": "AECS Magnolia Maaruti Public School", "location": "Bengaluru, Karnataka", "type": "CBSE senior secondary", "known": "Senior secondary school in Bengaluru's AECS Layout area, Kundalahalli.", "tags": [], "fact": "Affiliation no. 830230 · Senior secondary"}, {"name": "Agragami Vidya Kendra", "location": "Bengaluru, Karnataka", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Bengaluru, Karnataka.", "tags": [], "fact": "Affiliation no. 830199 · Senior secondary"}, {"name": "Airaa Academy", "location": "Bengaluru, Karnataka", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Bengaluru, Karnataka.", "tags": [], "fact": "Affiliation no. 831113 · Senior secondary"}, {"name": "Akash International Residential Public School", "location": "Bengaluru, Karnataka", "type": "Residential · CBSE senior secondary", "known": "A residential CBSE school in Bengaluru, offering boarding alongside day schooling.", "tags": ["boarding"], "fact": "Affiliation no. 830419 · Senior secondary"}, {"name": "A.d.mane International Academy", "location": "Kolhapur, Maharashtra", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Kolhapur, Maharashtra.", "tags": [], "fact": "Affiliation no. 1131238 · Senior secondary"}, {"name": "A.s.ms Empros International School", "location": "Pune, Maharashtra", "type": "CBSE senior secondary", "known": "One of the ASM Group's Empros International School campuses in Pune.", "tags": [], "fact": "Affiliation no. 1130983 · Senior secondary"}, {"name": "A.s.ms Empros International School, Chinchwad", "location": "Pune, Maharashtra", "type": "CBSE senior secondary", "known": "The Chinchwad campus of the ASM Group's Empros International School in Pune.", "tags": [], "fact": "Affiliation no. 1130984 · Senior secondary"}, {"name": "Ab International Primary, Secondary,and Higher Secondary English School", "location": "Chhatrapati Sambhajinagar, Maharashtra", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Chhatrapati Sambhajinagar, Maharashtra.", "tags": [], "fact": "Affiliation no. 1130912 · Senior secondary"}, {"name": "Abhinav Education Societys Vasundhara Academy, Akole", "location": "Ahilyanagar, Maharashtra", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Ahilyanagar, Maharashtra.", "tags": [], "fact": "Affiliation no. 1130637 · Senior secondary"}, {"name": "Abhinav English School", "location": "Pune, Maharashtra", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Pune, Maharashtra.", "tags": [], "fact": "Affiliation no. 1130340 · Senior secondary"}, {"name": "Abhinav Public School", "location": "Pune, Maharashtra", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Pune, Maharashtra.", "tags": [], "fact": "Affiliation no. 1130932 · Senior secondary"}, {"name": "Abhyasa English School", "location": "Amravati, Maharashtra", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Amravati, Maharashtra.", "tags": [], "fact": "Affiliation no. 1130487 · Senior secondary"}, {"name": "Academic High & Junior College", "location": "Sangli, Maharashtra", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Sangli, Maharashtra.", "tags": [], "fact": "Affiliation no. 1131003 · Senior secondary"}, {"name": "A P J Public School", "location": "Rupnagar, Punjab", "type": "CBSE senior secondary", "known": "Established in 1994 at Mandi Kharar and run by the Amar Prakash Ji Education Society.", "tags": [], "fact": "Affiliation no. 1630244 · Senior secondary"}, {"name": "A S Modern School", "location": "Ludhiana, Punjab", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Ludhiana, Punjab.", "tags": [], "fact": "Affiliation no. 1680020 · Senior secondary"}, {"name": "A V Public School", "location": "Ferozepur, Punjab", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Ferozepur, Punjab.", "tags": [], "fact": "Affiliation no. 1630314 · Senior secondary"}, {"name": "A.a.r. Jain Model Senior Secondary School", "location": "Patiala, Punjab", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Patiala, Punjab.", "tags": [], "fact": "Affiliation no. 1630877 · Senior secondary"}, {"name": "Aadesh International School", "location": "Hoshiarpur, Punjab", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Hoshiarpur, Punjab.", "tags": [], "fact": "Affiliation no. 1630643 · Senior secondary"}, {"name": "Aakarshan Public School", "location": "Gurdaspur, Punjab", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Gurdaspur, Punjab.", "tags": [], "fact": "Affiliation no. 1631185 · Senior secondary"}, {"name": "Academic World School Khokhar", "location": "Sangrur, Punjab", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Sangrur, Punjab.", "tags": [], "fact": "Affiliation no. 1631111 · Senior secondary"}, {"name": "Acadia World School", "location": "Sangrur, Punjab", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Sangrur, Punjab.", "tags": [], "fact": "Affiliation no. 1631287 · Senior secondary"}, {"name": "Acme Public School", "location": "Ferozepur, Punjab", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Ferozepur, Punjab.", "tags": [], "fact": "Affiliation no. 1630604 · Senior secondary"}, {"name": "A I S", "location": "Jaipur, Rajasthan", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Jaipur, Rajasthan.", "tags": [], "fact": "Affiliation no. 1731113 · Senior secondary"}, {"name": "A N Public Secondary School", "location": "Jaipur, Rajasthan", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Jaipur, Rajasthan.", "tags": [], "fact": "Affiliation no. 1730345 · Senior secondary"}, {"name": "A V S Public School", "location": "Bhilwara, Rajasthan", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Bhilwara, Rajasthan.", "tags": [], "fact": "Affiliation no. 1730497 · Senior secondary"}, {"name": "A's Saint Steward Morris School", "location": "Bhilwara, Rajasthan", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Bhilwara, Rajasthan.", "tags": [], "fact": "Affiliation no. 1730371 · Senior secondary"}, {"name": "A.c.academy", "location": "Jodhpur, Rajasthan", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Jodhpur, Rajasthan.", "tags": [], "fact": "Affiliation no. 1731133 · Senior secondary"}, {"name": "A.s.m. Public School", "location": "Sri Ganganagar, Rajasthan", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Sri Ganganagar, Rajasthan.", "tags": [], "fact": "Affiliation no. 1730453 · Senior secondary"}, {"name": "Aakanksha International School-the Gurukul", "location": "Nagaur, Rajasthan", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Nagaur, Rajasthan.", "tags": [], "fact": "Affiliation no. 1730392 · Senior secondary"}, {"name": "Aarambh Public School", "location": "Jhunjhunu, Rajasthan", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Jhunjhunu, Rajasthan.", "tags": [], "fact": "Affiliation no. 1731201 · Senior secondary"}, {"name": "Acharya Nanesh Academy", "location": "Chittorgarh, Rajasthan", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Chittorgarh, Rajasthan.", "tags": [], "fact": "Affiliation no. 1730575 · Senior secondary"}, {"name": "A J C English School", "location": "Thanjavur, Tamil Nadu", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Thanjavur, Tamil Nadu.", "tags": [], "fact": "Affiliation no. 1930134 · Senior secondary"}, {"name": "A M Public School", "location": "Salem, Tamil Nadu", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Salem, Tamil Nadu.", "tags": [], "fact": "Affiliation no. 1930516 · Senior secondary"}, {"name": "A.k.t. Memorial Vidya Saaket School", "location": "Villupuram, Tamil Nadu", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Villupuram, Tamil Nadu.", "tags": [], "fact": "Affiliation no. 1930235 · Senior secondary"}, {"name": "A.m.m. School", "location": "Chennai, Tamil Nadu", "type": "CBSE senior secondary", "known": "Run by the AMM Foundation of the Murugappa group, one of Chennai's established school trusts.", "tags": [], "fact": "Affiliation no. 1931513 · Senior secondary"}, {"name": "A.r.j. Public School", "location": "Tiruvallur, Tamil Nadu", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Tiruvallur, Tamil Nadu.", "tags": [], "fact": "Affiliation no. 1930354 · Senior secondary"}, {"name": "Aaa International School", "location": "Virudhunagar, Tamil Nadu", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Virudhunagar, Tamil Nadu.", "tags": [], "fact": "Affiliation no. 1930784 · Senior secondary"}, {"name": "Aadhav Public School", "location": "Perambalur, Tamil Nadu", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Perambalur, Tamil Nadu.", "tags": [], "fact": "Affiliation no. 1931467 · Senior secondary"}, {"name": "Abacus International Montessori School", "location": "Coimbatore, Tamil Nadu", "type": "CBSE senior secondary", "known": "A Montessori-rooted school in Coimbatore following the CBSE curriculum.", "tags": [], "fact": "Affiliation no. 1930238 · Senior secondary"}, {"name": "Abcs Kenbridge School", "location": "Ramanathapuram, Tamil Nadu", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Ramanathapuram, Tamil Nadu.", "tags": [], "fact": "Affiliation no. 1930573 · Senior secondary"}, {"name": "Abs Global Smart School", "location": "Chennai, Tamil Nadu", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Chennai, Tamil Nadu.", "tags": [], "fact": "Affiliation no. 1931489 · Senior secondary"}, {"name": "Abhaya School", "location": "Ranga Reddy, Telangana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Ranga Reddy, Telangana.", "tags": [], "fact": "Affiliation no. 3630083 · Senior secondary"}, {"name": "Abode School", "location": "Sangareddy, Telangana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Sangareddy, Telangana.", "tags": [], "fact": "Affiliation no. 3630604 · Senior secondary"}, {"name": "Academic Heights School", "location": "Hyderabad, Telangana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Hyderabad, Telangana.", "tags": [], "fact": "Affiliation no. 3630450 · Senior secondary"}, {"name": "Akshara School", "location": "Ranga Reddy, Telangana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Ranga Reddy, Telangana.", "tags": [], "fact": "Affiliation no. 3630061 · Senior secondary"}, {"name": "Akshara the School", "location": "Hyderabad, Telangana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Hyderabad, Telangana.", "tags": [], "fact": "Affiliation no. 3630187 · Senior secondary"}, {"name": "Arbor International School Kondapur Hyderabad Tl", "location": "Ranga Reddy, Telangana", "type": "CBSE senior secondary", "known": "An international-format school in Kondapur, in Hyderabad's technology corridor.", "tags": [], "fact": "Affiliation no. 130422 · Senior secondary"}, {"name": "Arca Global International School", "location": "Ranga Reddy, Telangana", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Ranga Reddy, Telangana.", "tags": [], "fact": "Affiliation no. 3630073 · Senior secondary"}, {"name": "Aaloke Bharti Model School", "location": "Kolkata, West Bengal", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Kolkata, West Bengal.", "tags": [], "fact": "Affiliation no. 2430178 · Senior secondary"}, {"name": "Abhinav Bharati High School", "location": "Kolkata, West Bengal", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Kolkata, West Bengal.", "tags": [], "fact": "Affiliation no. 2430036 · Senior secondary"}, {"name": "Aditya Academy Secondary", "location": "North 24 Parganas, West Bengal", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in North 24 Parganas, West Bengal.", "tags": [], "fact": "Affiliation no. 2430079 · Senior secondary"}, {"name": "Aditya Academy Sr. Sec School", "location": "North 24 Parganas, West Bengal", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in North 24 Parganas, West Bengal.", "tags": [], "fact": "Affiliation no. 2430168 · Senior secondary"}, {"name": "Agpn Convent & Eklabya Residential School", "location": "Purulia, West Bengal", "type": "Residential · CBSE senior secondary", "known": "A residential school in Purulia district, combining convent schooling with hostel life.", "tags": ["boarding"], "fact": "Affiliation no. 2430143 · Senior secondary"}, {"name": "Aims Model School", "location": "Paschim Bardhaman, West Bengal", "type": "CBSE senior secondary", "known": "CBSE-affiliated senior secondary school in Paschim Bardhaman, West Bengal.", "tags": [], "fact": "Affiliation no. 2430385 · Senior secondary"}];
+const CBSE_SCHOOLS = [
+  {"name":"Delhi Public School, R.K. Puram","location":"New Delhi, Delhi","type":"Private day-cum-boarding school","known":"India's most consistently top-ranked CBSE day school; its Class XII school topper scored 99.4% in reported results coverage.","tags":["boarding"],"figure":{"main":"Ivy League","sub":"Day-cum-boarding · national school survey"},"why":"Heads the national survey's Ivy League group of day-cum-boarding schools and tops independent CBSE compilations year after year.","fact":"The R.K. Puram campus is the flagship of the DPS Society and one of the largest CBSE schools in the country."},
+  {"name":"Vasant Valley School","location":"New Delhi, Delhi","type":"Private day school","known":"Elevated to the national survey's Ivy League of day schools with a 5-star rating in 2025-26.","tags":[],"figure":{"main":"Ivy League","sub":"Day schools · 5-star · national survey"},"why":"One of a handful of day schools given the survey's Ivy League, 5-star standing in 2025-26.","fact":"Set in Vasant Kunj, the school was founded in 1990 by the India Today group."},
+  {"name":"Daly College","location":"Indore, Madhya Pradesh","type":"Private day-cum-boarding school","known":"CBSE-affiliated since the board's early decades; founded 1882, among India's oldest co-educational boarding schools.","tags":["boarding","heritage"],"figure":{"main":"Ivy League","sub":"Day-cum-boarding · top score in its group"},"why":"The highest-scored school in the survey's Ivy League day-cum-boarding group.","fact":"Founded in 1882 for the princes of Central India, it now educates over two thousand pupils on a 119-acre Indore campus."},
+  {"name":"Mayo College","location":"Ajmer, Rajasthan","type":"Private boarding school (boys)","known":"India's best-known boys' boarding school, in the survey's Ivy League boarding group.","tags":["boarding","heritage"],"figure":{"main":"Ivy League","sub":"Boarding schools · national survey"},"why":"The reference point for boys' boarding in India, placed in the survey's Ivy League boarding group.","fact":"Founded in 1875 for the sons of Indian princes; its main building is a landmark of Indo-Saracenic architecture."},
+  {"name":"The Lawrence School, Sanawar","location":"Sanawar, Himachal Pradesh","type":"Private boarding school","known":"Founded 1847; named the No. 1 vintage-legacy co-educational boarding school in the 2025-26 national survey.","tags":["boarding","heritage"],"figure":{"main":"No. 1","sub":"Vintage legacy co-ed boarding · national survey"},"why":"The survey's top vintage-legacy co-educational boarding school, and one of the oldest boarding schools in the world.","fact":"Founded in 1847 by Sir Henry Lawrence in the Shimla hills; its motto is 'Never Give In'."},
+  {"name":"Modern School, Barakhamba Road","location":"New Delhi, Delhi","type":"Private day-cum-boarding school","known":"Delhi's century-old Barakhamba Road institution, No. 1 vintage-legacy day-cum-boarding school in 2025-26.","tags":["boarding","heritage"],"figure":{"main":"No. 1","sub":"Vintage legacy day-cum-boarding"},"why":"Top of the survey's vintage-legacy day-cum-boarding category, a century after its founding.","fact":"Founded in 1920; its Barakhamba Road building was designed by the architect of much of Lutyens' Delhi's civic core."},
+  {"name":"The Scindia School","location":"Gwalior, Madhya Pradesh","type":"Private boarding school (boys)","known":"Fort-campus boys' boarding school, No. 1 vintage-legacy boys' boarding school in 2025-26.","tags":["boarding","heritage"],"figure":{"main":"No. 1","sub":"Vintage legacy boys' boarding"},"why":"The survey's top vintage-legacy boys' boarding school, on a campus inside Gwalior Fort.","fact":"Founded in 1897 inside the historic Gwalior Fort, some 300 feet above the city."},
+  {"name":"Emerald Heights International School","location":"Indore, Madhya Pradesh","type":"Private day-cum-boarding school","known":"Ranked India's No. 1 day-cum-boarding school in the 2025-26 national survey.","tags":["boarding"],"figure":{"main":"No. 1","sub":"Day-cum-boarding schools · 2025-26"},"why":"First in the survey's scored day-cum-boarding table for 2025-26.","fact":"Indore's Emerald Heights runs one of the largest school sports programmes in Madhya Pradesh."},
+  {"name":"Delhi Public School, Vasant Kunj","location":"New Delhi, Delhi","type":"Private day-cum-boarding school","known":"DPS Society flagship in south-west Delhi, top-3 day-cum-boarding school nationally.","tags":["boarding"],"figure":{"main":"No. 3","sub":"Day-cum-boarding schools · 2025-26"},"why":"Third in the national day-cum-boarding table, behind only Emerald Heights and The Sanskaar Valley.","fact":"Established in 1991, the Vasant Kunj campus is among the largest day-cum-boarding schools in Delhi."},
+  {"name":"Sanskriti School, Chanakyapuri","location":"New Delhi, Delhi","type":"Private day school","known":"Founded by the Civil Services Society in the diplomatic enclave; top-15 in three separate survey editions.","tags":[],"figure":{"main":"No. 13","sub":"Co-ed day schools · 2025-26"},"why":"A fixture of the national co-ed day top 15 across three survey editions, from Delhi's diplomatic enclave.","fact":"The school was set up in 1998 by the Civil Services Society, wives of serving civil servants, in Chanakyapuri."},
+  {"name":"Shiv Nadar School, Gurugram","location":"Gurugram, Haryana","type":"Private day school","known":"Rose from No. 4 (2024-25) to No. 3 nationally in the co-ed day category.","tags":[],"figure":{"main":"No. 3","sub":"Co-ed day schools · 2025-26"},"fact":"Part of the Shiv Nadar Foundation's school group, the Gurugram campus opened in 2012."},
+  {"name":"Suncity School, Sector 54","location":"Gurugram, Haryana","type":"Private day school","known":"Top-5 co-ed day school nationally two years running; No. 1 on the survey's academic-reputation parameter in its group.","tags":[],"figure":{"main":"No. 4","sub":"Co-ed day schools · 2025-26"},"fact":"Suncity's Sector 54 campus sits on Golf Course Road, Gurugram."},
+  {"name":"SAI International School","location":"Bhubaneswar, Odisha","type":"Private day-cum-boarding school","known":"Odisha's flagship private school; Class XII 2025 school average 88.8% with its topper at 98.8%.","tags":["boarding"],"figure":{"main":"Ivy League","sub":"Day-cum-boarding · national survey"},"fact":"Founded in 2008 in Bhubaneswar, SAI International grew into Odisha's best-known private school within a decade."},
+  {"name":"Neerja Modi School","location":"Jaipur, Rajasthan","type":"Private day-cum-boarding school","known":"Jaipur's top-ranked school, also named a distinguished CBSE school for holistic excellence in 2025 awards.","tags":["boarding"],"figure":{"main":"Ivy League","sub":"Day-cum-boarding · national survey"},"fact":"A Mansarovar, Jaipur campus of the Modi group, with boarding on a 25-acre site."},
+  {"name":"The Sanskaar Valley School","location":"Bhopal, Madhya Pradesh","type":"Private day-cum-boarding school","known":"Top-2 day-cum-boarding school nationally in 2025-26 and top-5 in the 2021-22 edition.","tags":["boarding"],"figure":{"main":"No. 2","sub":"Day-cum-boarding schools · 2025-26"},"fact":"Spread over a 40-acre campus on Bhopal's Hoshangabad Road, with boarding houses for boys and girls."},
+  {"name":"CHIREC International School","location":"Hyderabad, Telangana","type":"Private day school","known":"Hyderabad's leading CBSE-stream school, elevated to the survey's Ivy League day schools.","tags":[],"figure":{"main":"Ivy League","sub":"Day schools · national survey"},"fact":"Founded in 1989 in Kondapur, CHIREC runs CBSE alongside Cambridge and IB streams."},
+  {"name":"Springdales School, Dhaula Kuan","location":"New Delhi, Delhi","type":"Private day school","known":"Ranked India's No. 1 co-ed day school in the survey's 2026-27 edition, with a score of 1314.","tags":[],"figure":{"main":"No. 1","sub":"Co-ed day schools · latest survey"},"fact":"Founded in 1955, the Dhaula Kuan campus is the flagship of the Springdales group."},
+  {"name":"Heritage Xperiential Learning School","location":"Gurugram, Haryana","type":"Private day school","known":"Experiential-learning flagship; CBSE affiliation no. 530550 alongside its international streams.","tags":[],"figure":{"main":"Ivy League","sub":"Day schools · national survey"},"fact":"The school teaches through project-based, experiential learning on its Sector 62, Gurugram campus."},
+  {"name":"Nirmal Bhartia School","location":"New Delhi, Delhi","type":"Private day school","known":"Top-5 co-ed day school nationally in 2025-26; top-11 in the 2020-21 edition.","tags":[],"figure":{"main":"No. 5","sub":"Co-ed day schools · 2025-26"},"fact":"A deliberately small Dwarka school that caps class sizes well below Delhi norms."},
+  {"name":"Sarala Birla Academy","location":"Bengaluru, Karnataka","type":"Private boarding school (boys)","known":"Named among India's No. 1 boys' boarding schools in the 2025-26 survey.","tags":["boarding"],"figure":{"main":"Top band","sub":"Boys' boarding schools · 2025-26"},"fact":"A fully residential boys' school on Bannerghatta Road, Bengaluru, run by the Sarala Birla group."},
+  {"name":"Ecole Globale International Girls' School","location":"Dehradun, Uttarakhand","type":"Private boarding school (girls)","known":"Named among India's No. 1 girls' boarding schools in the 2025-26 survey.","tags":["boarding"],"figure":{"main":"Top band","sub":"Girls' boarding schools · 2025-26"},"fact":"A girls-only residential school on Sahastradhara Road, Dehradun, in the foothills of Mussoorie."},
+  {"name":"Rajmata Krishna Kumari Girls' Public School","location":"Jodhpur, Rajasthan","type":"Private day school (girls)","known":"Ranked India's No. 1 girls' day school in the 2025-26 national survey.","tags":[],"figure":{"main":"No. 1","sub":"Girls' day schools · 2025-26"},"fact":"Run from Jodhpur's Raika Bagh palace precinct under the patronage of the erstwhile royal family."},
+  {"name":"DAV Public School, Sector 8","location":"Chandigarh, Chandigarh","type":"Private day school","known":"Chandigarh's DAV flagship; produced an all-India second topper in Class XII and repeatedly posts 100% results in city coverage.","tags":[],"figure":{"main":"99.4%","sub":"Class XII · all-India 2nd topper"},"fact":"Its pupil's 99.4% was the second-highest Class XII score in the country in the reported results."},
+  {"name":"Delhi Public School, Bangalore North","location":"Bengaluru, Karnataka","type":"Private day school","known":"Bengaluru's top-ranked DPS campus in the national survey, up from No. 20 in 2024-25.","tags":[],"figure":{"main":"No. 10","sub":"Co-ed day schools · 2025-26"},"fact":"The Bagalur campus is the largest of the DPS Bengaluru family."},
+  {"name":"Sardar Patel Vidyalaya","location":"New Delhi, Delhi","type":"Private day school","known":"Lodhi Estate school in the national co-ed day top 10 in both the 2020-21 and 2025-26 editions.","tags":[],"figure":{"main":"No. 10","sub":"Co-ed day schools · 2025-26"},"fact":"Run by the Gujarat Education Society on Lodhi Estate since 1958, with Gujarati taught alongside English and Hindi."},
+  {"name":"Suchitra Academy","location":"Hyderabad, Telangana","type":"Private day school","known":"Top-10 co-ed day school nationally two years running (No. 9 in 2024-25).","tags":[],"figure":{"main":"No. 8","sub":"Co-ed day schools · 2025-26"},"fact":"A Suchitra Junction, Hyderabad campus known for its sports infrastructure, including a cricket academy."},
+  {"name":"Lakshmipat Singhania Academy","location":"Kolkata, West Bengal","type":"Private day school","known":"Kolkata's top-ranked co-ed day school in the national survey.","tags":[],"figure":{"main":"No. 9","sub":"Co-ed day schools · 2025-26"},"fact":"Run by the JK group's education trust on Alipore Road, Kolkata, since 1996."},
+  {"name":"Step by Step School","location":"Noida, Uttar Pradesh","type":"Private day school","known":"Top-10 co-ed day school nationally; No. 5 in the 2024-25 edition.","tags":[],"figure":{"main":"No. 7","sub":"Co-ed day schools · 2025-26"},"fact":"A Sector 132, Noida school built around small classes and an inclusive-education programme."},
+  {"name":"Army Public School, Delhi Cantt","location":"New Delhi, Delhi","type":"Central government day school","known":"Ranked India's No. 1 central-government day school in the 2025-26 survey, scoring 1191 of 1500.","tags":[],"figure":{"main":"1191 / 1500","sub":"Central-government day schools · No. 1"},"fact":"Run by the Army Welfare Education Society for the children of service personnel and civilians alike."},
+  {"name":"Kendriya Vidyalaya Pattom","location":"Thiruvananthapuram, Kerala","type":"Central government day school","known":"The highest-ranked Kendriya Vidyalaya in the survey's government day schools table; the KV system's Class XII 2025 pass rate was 99.05%.","tags":[],"figure":{"main":"No. 9","sub":"Government day schools · highest-ranked KV"},"fact":"Pattom is routinely cited as the model Kendriya Vidyalaya, with a library blog network used across the KV system."},
+  {"name":"The Mother's International School","location":"New Delhi, Delhi","type":"Private day school","known":"Sri Aurobindo Marg school long regarded among Delhi's strongest for board results; top-6 nationally in the 2020-21 survey.","tags":[],"figure":{"main":"No. 6","sub":"Co-ed day schools · 2020-21 survey"},"fact":"Founded in 1956 on the Sri Aurobindo Ashram's Delhi campus, it follows the Mother's integral-education approach."},
+  {"name":"Delhi Public School, Bopal","location":"Ahmedabad, Gujarat","type":"Private day school","known":"Ahmedabad and Gujarat's No. 1 CBSE school in national merit awards coverage.","tags":[],"figure":{"main":"No. 15","sub":"Co-ed day schools · 2025-26"},"fact":"The Bopal campus serves Ahmedabad's western growth corridor."},
+  {"name":"Blue Bells Model School, Sector 4","location":"Gurugram, Haryana","type":"Private day school","known":"Gurugram's long-established CBSE school, also placed No. 1 in an independent Top 25 CBSE compilation.","tags":[],"figure":{"main":"No. 17","sub":"Co-ed day schools · 2025-26"},"fact":"Founded in 1980, Blue Bells is one of Gurugram's oldest private schools."},
+  {"name":"Delhi Public School, Sector 45","location":"Gurugram, Haryana","type":"Private day school","known":"Gurugram's DPS flagship, up from No. 19 in the 2024-25 edition.","tags":[],"figure":{"main":"No. 14","sub":"Co-ed day schools · 2025-26"},"fact":"The Sector 45 campus anchors the DPS presence in Gurugram."},
+  {"name":"Lotus Valley International School","location":"Gurugram, Haryana","type":"Private day school","known":"Golf Course Road CBSE-stream school in the national co-ed day top 15.","tags":[],"figure":{"main":"No. 14","sub":"Co-ed day schools · 2025-26"},"fact":"Lotus Valley's Gurugram campus runs CBSE alongside an international stream."},
+  {"name":"Birla High School, Moira Street","location":"Kolkata, West Bengal","type":"Private day school (boys)","known":"The only boys' school elevated to the survey's Ivy League day schools in 2025-26.","tags":[],"figure":{"main":"Ivy League","sub":"Day schools · national survey"},"fact":"A Moira Street institution in central Kolkata run by the Birla group's education trust."},
+  {"name":"St. Columba's School","location":"New Delhi, Delhi","type":"Private day school (boys)","known":"Founded 1941; CBSE affiliation verified on the board's own register (2730144); top-5 boys' day school nationally.","tags":[],"figure":{"main":"No. 5","sub":"Boys' day schools · 2025-26"},"fact":"Run by the Congregation of Christian Brothers on Ashok Place, beside Delhi's Gole Market."},
+  {"name":"DAV Boys Senior Secondary School, Gopalapuram","location":"Chennai, Tamil Nadu","type":"Private day school (boys)","known":"Chennai's best-known DAV boys' school, also in an independent Top 25 CBSE compilation.","tags":[],"figure":{"main":"No. 8","sub":"Boys' day schools · 2025-26"},"fact":"The Gopalapuram campus is the flagship of the DAV group's Chennai schools."},
+  {"name":"Chennai Public School, Anna Nagar","location":"Chennai, Tamil Nadu","type":"Private day school","known":"Chennai's highest-placed school in the national co-ed day table, up from No. 26.","tags":[],"figure":{"main":"No. 18","sub":"Co-ed day schools · 2025-26"},"fact":"The Anna Nagar campus is the first of the Chennai Public School group."},
+  {"name":"Ahlcon International School, Mayur Vihar","location":"New Delhi, Delhi","type":"Private day school","known":"East Delhi's leading CBSE school across three survey editions.","tags":[],"figure":{"main":"No. 11","sub":"Co-ed day schools · 2020-21 survey"},"fact":"Ahlcon's Mayur Vihar Phase 1 campus serves East Delhi's trans-Yamuna neighbourhoods."},
+  {"name":"National Public School, Indiranagar","location":"Bengaluru, Karnataka","type":"Private day school","known":"The NPS group's senior flagship; 90.66% school average in its reported 2026 Class 10 results; CBSE affiliation confirmed current (no. 830007, senior secondary).","tags":[],"figure":{"main":"No. 7","sub":"Bengaluru CBSE schools · city survey"},"fact":"Founded in 1982, the Indiranagar campus is the best-known of the National Public School group."},
+  {"name":"National Public School, Rajajinagar","location":"Bengaluru, Karnataka","type":"Private day school","known":"The original NPS campus, ranked in the city's CBSE top group across survey editions; affiliation confirmed in the same verification pass.","tags":[],"figure":{"main":"No. 11","sub":"Bengaluru CBSE schools · city survey"},"fact":"The Rajajinagar campus, founded in 1959, is where the National Public School group began."},
+  {"name":"Rashtriya Indian Military College (RIMC)","location":"Dehradun, Uttarakhand","type":"Central government boarding school (boys)","known":"The armed-forces boarding school ranked India's No. 1 government boarding school.","tags":["boarding"],"figure":{"main":"No. 1","sub":"Government boarding schools · 2025-26"},"fact":"Founded in 1922 to prepare Indian boys for the Royal Military College, Sandhurst; it now feeds the National Defence Academy."},
+  {"name":"Army Public School, Dhaula Kuan","location":"New Delhi, Delhi","type":"Central government day school","known":"Ridge Road army school in the government day schools top 3, scoring 1158 of 1500.","tags":[],"figure":{"main":"1158 / 1500","sub":"Central-government day schools · No. 3"},"fact":"The Dhaula Kuan campus overlooks Delhi's Ridge forest."},
+  {"name":"Navy Children School, Nausena Baugh","location":"Visakhapatnam, Andhra Pradesh","type":"Central government day school","known":"India's No. 2 central-government day school in the 2025-26 survey, scoring 1167 of 1500.","tags":[],"figure":{"main":"1167 / 1500","sub":"Central-government day schools · No. 2"},"fact":"Run by the Navy Education Society at the Eastern Naval Command's Nausena Baugh township."},
+  {"name":"Army Public School, Bolarum","location":"Secunderabad, Telangana","type":"Central government day school","known":"Joint No. 3 government day school nationally, scoring 1158 of 1500.","tags":[],"figure":{"main":"1158 / 1500","sub":"Central-government day schools · joint No. 3"},"fact":"Serves the Bolarum cantonment community in Secunderabad."},
+  {"name":"Air Force School, Hebbal","location":"Bengaluru, Karnataka","type":"Central government day school","known":"The nationally evidenced Bengaluru air-force school, No. 4 among central-government day schools with 1156 of 1500.","tags":[],"figure":{"main":"1156 / 1500","sub":"Central-government day schools · No. 4"},"fact":"Attached to the Air Force's Training Command at Hebbal, Bengaluru."},
+  {"name":"Kendriya Vidyalaya, IIT Madras","location":"Chennai, Tamil Nadu","type":"Central government day school","known":"Campus KV inside IIT Madras; the KV system's Class XII 2025 pass rate was 99.05%.","tags":[],"figure":{"main":"1122 / 1500","sub":"Central-government day schools · No. 13"},"fact":"Set inside the IIT Madras campus, it draws many pupils from the institute's faculty families."},
+  {"name":"Kendriya Vidyalaya, IIT Bombay (Powai)","location":"Mumbai, Maharashtra","type":"Central government day school","known":"Mumbai's highest-placed KV in the government day schools table, scoring 1109 of 1500.","tags":[],"figure":{"main":"1109 / 1500","sub":"Central-government day schools · No. 17"},"fact":"Inside the IIT Bombay campus at Powai, beside the lake of the same name."},
+  {"name":"Gitanjali School, Begumpet","location":"Hyderabad, Telangana","type":"Private day school","known":"Hyderabad's No. 3 school in the survey's city table, top-25 nationally.","tags":[],"figure":{"main":"No. 24","sub":"Co-ed day schools · national survey"},"fact":"A Begumpet school founded in 1990 by the Gitanjali group."},
+  {"name":"Gyanshree School","location":"Noida, Uttar Pradesh","type":"Private day school","known":"Top-15 co-ed day school nationally; also recognised in a national parameter-wise CBSE table for innovative teaching.","tags":[],"figure":{"main":"No. 13","sub":"Co-ed day schools · 2025-26"},"fact":"A Sector 127, Noida school in the Shree Educare group."},
+  {"name":"Delhi Public School, Bangalore East","location":"Bengaluru, Karnataka","type":"Private day school","known":"Whitefield-side DPS campus in the national co-ed day top 11.","tags":[],"figure":{"main":"No. 11","sub":"Co-ed day schools · 2025-26"},"fact":"Serves Bengaluru's eastern IT corridor from its Dommasandra campus."},
+  {"name":"Bal Bharati Public School, GRH Marg","location":"New Delhi, Delhi","type":"Private day school","known":"Pusa Road-area Bal Bharati flagship in the national co-ed day top 20.","tags":[],"figure":{"main":"No. 18","sub":"Co-ed day schools · 2025-26"},"fact":"Run by the Child Education Society, the Ganga Ram Hospital Marg campus is the group's flagship."},
+  {"name":"K.R. Mangalam World School, Greater Kailash II","location":"New Delhi, Delhi","type":"Private day school","known":"South Delhi CBSE school in the national co-ed day top 20.","tags":[],"figure":{"main":"No. 19","sub":"Co-ed day schools · 2025-26"},"fact":"The GK-II campus is the first of the K.R. Mangalam group."},
+  {"name":"Springdales School, Pusa Road","location":"New Delhi, Delhi","type":"Private day school","known":"The Pusa Road campus of the Springdales group, in the national top 20.","tags":[],"figure":{"main":"No. 19","sub":"Co-ed day schools · 2025-26"},"fact":"Springdales' Pusa Road campus opened in 1985 as the group's second Delhi school."},
+  {"name":"Venkateshwar Global School, Rohini","location":"New Delhi, Delhi","type":"Private day school","known":"Rohini school placed in the co-ed day top 20 in consecutive editions.","tags":[],"figure":{"main":"No. 18","sub":"Co-ed day schools · 2025-26"},"fact":"A Sector 13, Rohini campus of the Venkateshwar group."},
+  {"name":"Bhavan Vidyalaya, Panchkula","location":"Panchkula, Haryana","type":"Private day school","known":"Bharatiya Vidya Bhavan's Panchkula school (Sector 15, est. 1994), a consistent producer of board toppers in the Chandigarh tricity.","tags":[],"figure":{"main":"99.8%","sub":"Class XII · national top score"},"fact":"Its pupil Hiteshwar Sharma scored 99.8% in Class XII — the highest score in the country that year — after topping Class X in 2019."},
+  {"name":"Shiv Nadar School, Noida","location":"Noida, Uttar Pradesh","type":"Private day school","known":"Noida campus of the Shiv Nadar group; Class XII 2025 school topper 98.8% in results coverage.","tags":[],"figure":{"main":"No. 20","sub":"Co-ed day schools · 2025-26"},"fact":"The Noida campus is the Shiv Nadar Foundation's second school, opened in 2013."},
+  {"name":"SSVM World School","location":"Coimbatore, Tamil Nadu","type":"Private day school","known":"Coimbatore's entry in the national co-ed day top 20.","tags":[],"figure":{"main":"No. 20","sub":"Co-ed day schools · 2025-26"},"fact":"Part of Coimbatore's SSVM group of institutions, running since 2015."},
+  {"name":"The Mann School","location":"New Delhi, Delhi","type":"Private day-cum-boarding school","known":"Civil Lines day-cum-boarding school in the national DCB top 10.","tags":["boarding"],"figure":{"main":"No. 6","sub":"Day-cum-boarding schools · 2025-26"},"fact":"Founded in 1989 at Holambi Khurd, Delhi, with boarding for boys and girls."},
+  {"name":"Apeejay School, Noida","location":"Noida, Uttar Pradesh","type":"Private day-cum-boarding school","known":"Apeejay group's Noida flagship in the national DCB top 10.","tags":["boarding"],"figure":{"main":"No. 9","sub":"Day-cum-boarding schools · 2025-26"},"fact":"Established in 1981, it is the Apeejay group's first Noida school."},
+  {"name":"ODM Public School","location":"Bhubaneswar, Odisha","type":"Private day-cum-boarding school","known":"Odisha's second school in the national DCB top 10.","tags":["boarding"],"figure":{"main":"No. 10","sub":"Day-cum-boarding schools · 2025-26"},"fact":"ODM's Patia campus in Bhubaneswar runs day and residential programmes."},
+  {"name":"The Hyderabad Public School, Ramanthapuram","location":"Hyderabad, Telangana","type":"Private day-cum-boarding school","known":"The CBSE campus of the Hyderabad Public School society — the Begumpet campus follows a different board; the two are separate schools.","tags":["boarding"],"figure":{"main":"No. 12","sub":"Day-cum-boarding schools · 2025-26"},"fact":"The Ramanthapuram campus opened in 2009 as the HPS Society's second school."},
+  {"name":"Maharana Mewar Public School","location":"Udaipur, Rajasthan","type":"Private day-cum-boarding school","known":"City Palace-run Udaipur school in the national DCB table.","tags":["boarding"],"figure":{"main":"No. 11","sub":"Day-cum-boarding schools · 2025-26"},"fact":"The school is run from within Udaipur's City Palace complex by the Mewar education trust."},
+  {"name":"L.K. Singhania Education Centre, Gotan","location":"Gotan, Rajasthan","type":"Private day-cum-boarding school","known":"Rural Nagaur boarding school in the national DCB top 10.","tags":["boarding"],"figure":{"main":"No. 7","sub":"Day-cum-boarding schools · 2025-26"},"fact":"Set up by the JK group in the village of Gotan, Nagaur district, as a residential school for rural Rajasthan."},
+  {"name":"BSF Senior Secondary School, Paloura","location":"Jammu, Jammu & Kashmir","type":"Central government day school","known":"The Border Security Force's school placed No. 5 among all central-government day schools, scoring 1155 of 1500.","tags":[],"figure":{"main":"1155 / 1500","sub":"Central-government day schools · No. 5"},"fact":"Run by the BSF at its Paloura campus in Jammu for the children of force personnel."},
+  {"name":"Chennai Public School, Thirumazhisai","location":"Chennai, Tamil Nadu","type":"Private day-cum-boarding school","known":"The group's residential campus in the national DCB top 10.","tags":["boarding"],"figure":{"main":"No. 8","sub":"Day-cum-boarding schools · 2025-26"},"fact":"Thirumazhisai is the Chennai Public group's boarding campus on the city's western edge."},
+  {"name":"Delhi Public School, Siliguri","location":"Siliguri, West Bengal","type":"Private day-cum-boarding school","known":"North Bengal's entry in the national DCB top 10.","tags":["boarding"],"figure":{"main":"No. 9","sub":"Day-cum-boarding schools · 2025-26"},"fact":"DPS Siliguri serves the Dooars and North Bengal region."},
+  {"name":"Royal Global School","location":"Guwahati, Assam","type":"Private day-cum-boarding school","known":"Guwahati school in the national DCB table.","tags":["boarding"],"figure":{"main":"No. 13","sub":"Day-cum-boarding schools · 2025-26"},"fact":"A Betkuchi, Guwahati campus with boarding, part of the Royal Group of Institutions."},
+  {"name":"Delhi Public School, Guwahati","location":"Guwahati, Assam","type":"Private day-cum-boarding school","known":"Assam's DPS campus in the national DCB table.","tags":["boarding"],"figure":{"main":"No. 18","sub":"Day-cum-boarding schools · 2025-26"},"fact":"DPS Guwahati at Ahomgaon is the DPS Society's Assam flagship."},
+  {"name":"The Choice School","location":"Kochi, Kerala","type":"Private day-cum-boarding school","known":"Kochi school in the national DCB table.","tags":["boarding"],"figure":{"main":"No. 17","sub":"Day-cum-boarding schools · 2025-26"},"fact":"Founded in 1991 at Thripunithura, Kochi, by the Choice group."},
+  {"name":"KC Public School","location":"Jammu, Jammu & Kashmir","type":"Private day-cum-boarding school","known":"Jammu school in the national DCB table.","tags":["boarding"],"figure":{"main":"No. 16","sub":"Day-cum-boarding schools · 2025-26"},"fact":"An Akhnoor Road, Jammu school with residential facilities."},
+  {"name":"Sunbeam English School, Bhagwanpur","location":"Varanasi, Uttar Pradesh","type":"Private day-cum-boarding school","known":"Sunbeam group's Bhagwanpur campus, also a 2025 distinguished-CBSE-school award winner.","tags":["boarding"],"figure":{"main":"No. 15","sub":"Day-cum-boarding schools · 2025-26"},"fact":"Bhagwanpur is the Sunbeam group's largest Varanasi campus."},
+  {"name":"Sushila Birla Girls' School","location":"Kolkata, West Bengal","type":"Private day school (girls)","known":"Kolkata girls' school in the national girls' day top 10.","tags":[],"figure":{"main":"No. 10","sub":"Girls' day schools · 2025-26"},"fact":"A Moira Street girls' school run by the Birla group's education trust, sister school to Birla High."},
+  {"name":"Doon International School","location":"Dehradun, Uttarakhand","type":"Private day-cum-boarding school","known":"CBSE day-cum-boarding school in Dehradun — a separate school from The Doon School, which follows other boards.","tags":["boarding"],"figure":{"main":"No. 14","sub":"Day-cum-boarding schools · 2025-26"},"fact":"Founded in 2003 on Sahastradhara Road, Dehradun; despite the similar name it has no connection to The Doon School."},
+  {"name":"Vikash Residential School","location":"Bhawanipatna, Odisha","type":"Private day-cum-boarding school","known":"Kalahandi-district residential school in the national DCB table.","tags":["boarding"],"figure":{"main":"No. 14","sub":"Day-cum-boarding schools · 2025-26"},"fact":"A residential school serving Odisha's Kalahandi region, part of the Vikash group."},
+  {"name":"Delhi Public School, Vijayawada","location":"Vijayawada, Andhra Pradesh","type":"Private day-cum-boarding school","known":"Andhra Pradesh DPS campus in the national DCB table.","tags":["boarding"],"figure":{"main":"No. 19","sub":"Day-cum-boarding schools · 2025-26"},"fact":"DPS Vijayawada at Nidamanuru serves the Amaravati capital region."},
+  {"name":"Usha Martin World School","location":"Patna, Bihar","type":"Private day-cum-boarding school","known":"Bihar's entry in the national DCB table.","tags":["boarding"],"figure":{"main":"No. 18","sub":"Day-cum-boarding schools · 2025-26"},"fact":"Run by the Usha Martin group on Patna's southern outskirts."},
+  {"name":"Army Public School, Southern Command","location":"Pune, Maharashtra","type":"Central government day school","known":"Pune's highest-placed school in any national table in this research, scoring 1152 of 1500.","tags":[],"figure":{"main":"1152 / 1500","sub":"Central-government day schools · No. 7"},"fact":"Serves the Southern Command cantonment community in Pune."},
+  {"name":"ODM Sapphire Global School","location":"Ranchi, Jharkhand","type":"Private day-cum-boarding school","known":"Jharkhand's entry in the national DCB table.","tags":["boarding"],"figure":{"main":"No. 20","sub":"Day-cum-boarding schools · 2025-26"},"fact":"ODM's Ranchi campus extends the Odisha group into Jharkhand."},
+  {"name":"M.C. Kejriwal Vidyapeeth","location":"Howrah, West Bengal","type":"Private day school (boys)","known":"Howrah boys' school ranked No. 3 nationally in the boys' day category.","tags":[],"figure":{"main":"No. 3","sub":"Boys' day schools · 2025-26"},"fact":"A Liluah, Howrah school run by the Kejriwal charitable trust."},
+  {"name":"Seth Anandram Jaipuria School","location":"Kanpur, Uttar Pradesh","type":"Private day school","known":"The survey's top-ranked school in Uttar Pradesh in 2025-26.","tags":[],"figure":{"main":"State No. 1","sub":"Uttar Pradesh · co-ed day schools"},"fact":"The Kanpur flagship of the Jaipuria group, founded in 1974."},
+  {"name":"Udgam School for Children, Thaltej","location":"Ahmedabad, Gujarat","type":"Private day school","known":"Ahmedabad's second school in the national co-ed day top 15.","tags":[],"figure":{"main":"No. 15","sub":"Co-ed day schools · 2025-26"},"fact":"A Thaltej school run by the Kangaroo Kids education group."},
+  {"name":"Carmel Convent School","location":"Chandigarh, Chandigarh","type":"Private day school (girls)","known":"Chandigarh girls' school tied at No. 3 in the national girls' day table.","tags":[],"figure":{"main":"No. 3","sub":"Girls' day schools · 2025-26"},"fact":"Run by the Apostolic Carmel sisters in Sector 9, Chandigarh, since 1959."},
+  {"name":"Sacred Heart Senior Secondary School","location":"Chandigarh, Chandigarh","type":"Private day school (girls)","known":"Chandigarh girls' school tied at No. 3 in the national girls' day table.","tags":[],"figure":{"main":"No. 3","sub":"Girls' day schools · 2025-26"},"fact":"A Sector 26, Chandigarh school run by the Institute of the Blessed Virgin Mary (Loreto) sisters."},
+  {"name":"Maharani Gayatri Devi Girls' School","location":"Jaipur, Rajasthan","type":"Private day school (girls)","known":"Jaipur's palace-era girls' school in the national girls' day top 5.","tags":[],"figure":{"main":"No. 5","sub":"Girls' day schools · 2025-26"},"fact":"Founded in 1943 by Maharani Gayatri Devi, it was among the first girls' schools in Rajasthan."},
+  {"name":"Delhi Public School, Nerul","location":"Navi Mumbai, Maharashtra","type":"Private day school","known":"Navi Mumbai's No. 1 school in the survey's city table.","tags":[],"figure":{"main":"No. 1","sub":"Navi Mumbai · city survey"},"fact":"DPS Nerul serves Navi Mumbai's Nerul node."},
+  {"name":"R.N. Podar School, Santacruz","location":"Mumbai, Maharashtra","type":"Private day school","known":"Mumbai CBSE school placed in a published national Top 10 CBSE list.","tags":[],"fact":"Part of the Anandilal Podar education trust in Santacruz West, Mumbai."},
+  {"name":"City Montessori School","location":"Lucknow, Uttar Pradesh","type":"Private day school","known":"The world's largest school by pupil numbers, CBSE-affiliated across its Lucknow campuses.","tags":[],"fact":"Founded in 1959, CMS holds the world record as the largest school by enrolment, with tens of thousands of pupils across Lucknow campuses."},
+  {"name":"Sri Kumaran Children's Home (CBSE)","location":"Bengaluru, Karnataka","type":"Private day school","known":"Ranked No. 1 CBSE school in Bangalore in a 2026 weighted independent guide, scoring 8.98 of 10.","tags":[],"figure":{"main":"8.98 / 10","sub":"Independent Bengaluru CBSE guide"},"fact":"A Bengaluru institution founded in 1959, running CBSE and state-board streams."},
+  {"name":"P.S. Senior Secondary School, Mylapore","location":"Chennai, Tamil Nadu","type":"Private day school","known":"Named among Tamil Nadu's top educational institutes in 2025 education awards.","tags":[],"fact":"A Mylapore school founded in 1928, attached to the P.S. Charities trust."},
+  {"name":"Kola Perumal Chetty Vaishnav Senior Secondary School","location":"Chennai, Tamil Nadu","type":"Private day school","known":"Named a distinguished CBSE school of the year in 2025 education awards.","tags":[],"fact":"An Arumbakkam, Chennai school run by the Vallal Kola Perumal Chetty charities."},
+  {"name":"Government Model Senior Secondary School, Sector 16","location":"Chandigarh, Chandigarh","type":"State government day school","known":"Ranked India's No. 1 state-government day school in the 2025-26 survey.","tags":[],"figure":{"main":"No. 1","sub":"State-government day schools · 2025-26"},"fact":"Chandigarh's flagship government model school in Sector 16."},
+  {"name":"Rajkiya Pratibha Vikas Vidyalaya, Sector 10, Dwarka","location":"New Delhi, Delhi","type":"Delhi government day school","known":"Delhi-government RPVV placed in a national parameter-wise CBSE table for student advancement and mentoring, scoring 1145.","tags":[],"figure":{"main":"1145","sub":"Parameter score · mentoring"},"fact":"The RPVVs are the Delhi government's schools of specialised excellence for high-performing pupils."},
+  {"name":"Bal Bharati Public School, Pitampura","location":"New Delhi, Delhi","type":"Private day school","known":"Named an outstanding CBSE school of the year in 2025 awards; top-30 in the survey's Delhi NCR table.","tags":[],"figure":{"main":"Top 30","sub":"Delhi NCR schools · survey table"},"fact":"The Pitampura campus is one of the Child Education Society's largest schools."},
+  {"name":"Mayo College Girls' School","location":"Ajmer, Rajasthan","type":"Private boarding school (girls)","known":"Girls' counterpart of Mayo College, in the survey's boarding parameter top ranks.","tags":["boarding"],"figure":{"main":"Top 5","sub":"Boarding parameter · faculty"},"fact":"Opened in 1988 on its own Ajmer campus, a generation after Mayo College itself."},
+  {"name":"Vidya Niketan (Birla Public School)","location":"Pilani, Rajasthan","type":"Private boarding school (boys)","known":"Birla boarding school at Pilani topping a national boarding parameter table for community service.","tags":["boarding","heritage"],"figure":{"main":"No. 1","sub":"Boarding parameter · community service"},"fact":"Founded in 1944 at Pilani, the Birla group's hometown in Shekhawati."},
+  {"name":"Vidya Devi Jindal School","location":"Hisar, Haryana","type":"Private boarding school (girls)","known":"Hisar girls' boarding school in the survey's boarding parameter top ranks.","tags":["boarding"],"figure":{"main":"No. 2","sub":"Boarding parameter · community service"},"fact":"A residential girls' school founded in 1984 by the Jindal group at Hisar."},
+  {"name":"Unison World School","location":"Dehradun, Uttarakhand","type":"Private boarding school (girls)","known":"Dehradun girls' boarding school in the survey's boarding parameter top ranks.","tags":["boarding"],"figure":{"main":"No. 3","sub":"Boarding parameter · faculty"},"fact":"A girls-only residential school on Mussoorie Road, Dehradun."},
+  {"name":"Jawahar Navodaya Vidyalaya, Bengaluru Urban (Bagalur)","location":"Bengaluru, Karnataka","type":"Central government residential school","known":"Hosts a national centre of excellence for JNV pupils; CBSE affiliation 840020; the JNV system's Class XII pass rate of 99.29% (2025) was the best of all institution categories.","tags":["boarding"],"figure":{"main":"99.29%","sub":"JNV system Class XII pass rate · 2025"},"fact":"Established in 1995 at Bagalur, this JNV hosts the NVS–Dakshana Centre of Excellence."},
+];
 
-const MED_RANKED = [{"name": "All India Institute of Medical Sciences, Delhi", "location": "New Delhi, Delhi", "type": "Institute of National Importance", "known": "India's best-known public medical institute and an Institute of National Importance; its hospital is among the country's busiest referral centres.", "tags": ["academics", "research", "value"], "fact": "Institute of National Importance"}, {"name": "Post Graduate Institute of Medical Education and Research", "location": "Chandigarh, Chandigarh", "type": "Institute of National Importance", "known": "A national institute devoted to postgraduate medical education and research, attached to Nehru Hospital.", "tags": ["academics", "research"], "fact": "Institute of National Importance"}, {"name": "Christian Medical College", "location": "Vellore, Tamil Nadu", "type": "Private medical college", "known": "A private teaching institution founded in 1900, known for service-oriented training and super-speciality care.", "tags": ["academics", "heritage"], "fact": ""}, {"name": "Jawaharlal Institute of Post Graduate Medical Education & Research", "location": "Puducherry", "type": "Institute of National Importance", "known": "An Institute of National Importance whose medical school traces its roots to 1823.", "tags": ["academics", "heritage", "research"], "fact": "Institute of National Importance"}, {"name": "Sanjay Gandhi Postgraduate Institute of Medical Sciences", "location": "Lucknow, Uttar Pradesh", "type": "Medical institution", "known": "Uttar Pradesh's apex postgraduate institute for super-speciality training and research, established in 1983.", "tags": ["academics", "research"], "fact": ""}, {"name": "Banaras Hindu University", "location": "Varanasi, Uttar Pradesh", "type": "University / deemed university", "known": "The Institute of Medical Sciences sits inside Banaras Hindu University's large residential campus in Varanasi.", "tags": ["academics", "campus"], "fact": ""}, {"name": "National Institute of Mental Health & Neuro Sciences, Bangalore", "location": "Bengaluru, Karnataka", "type": "Institute of National Importance", "known": "India's apex institute for mental health and neurosciences, an Institute of National Importance.", "tags": ["academics", "research"], "fact": "Institute of National Importance"}, {"name": "King George's Medical University", "location": "Lucknow, Uttar Pradesh", "type": "University / deemed university", "known": "One of India's oldest medical universities, founded as King George's Medical College in 1905.", "tags": ["heritage", "academics"], "fact": ""}, {"name": "Amrita Vishwa Vidyapeetham", "location": "Coimbatore, Tamil Nadu", "type": "University / deemed university", "known": "The health-sciences arm of Amrita Vishwa Vidyapeetham, known for a very large teaching hospital and strong research output.", "tags": ["research", "academics"], "fact": ""}, {"name": "Kasturba Medical College, Manipal", "location": "Manipal, Karnataka", "type": "Private medical college", "known": "Among India's oldest private medical colleges (established 1953), in the Manipal university town.", "tags": ["heritage", "campus", "academics"], "fact": ""}, {"name": "Saveetha Institute of Medical and Technical Sciences", "location": "Chennai, Tamil Nadu", "type": "University / deemed university", "known": "A Chennai deemed university whose medical college trains at a large campus hospital in Thandalam.", "tags": ["campus"], "fact": ""}, {"name": "Dr. D. Y. Patil Vidyapeeth", "location": "Pune, Maharashtra", "type": "University / deemed university", "known": "Part of the Dr. D. Y. Patil deemed university group in Pune, with a large attached teaching hospital.", "tags": ["campus"], "fact": ""}, {"name": "All India Institute of Medical Sciences Rishikesh", "location": "Rishikesh, Uttarakhand", "type": "Institute of National Importance", "known": "One of the newer AIIMS, set in the Himalayan foothills at Rishikesh.", "tags": ["campus", "value"], "fact": "Institute of National Importance"}, {"name": "All India Institute of Medical Sciences Bhubaneswar", "location": "Khordha, Odisha", "type": "Institute of National Importance", "known": "Odisha's AIIMS and the state's apex public teaching hospital, at Bhubaneswar.", "tags": ["value"], "fact": "Institute of National Importance"}, {"name": "Siksha 'O' Anusandhan", "location": "Bhubaneswar, Odisha", "type": "Medical institution", "known": "Bhubaneswar deemed university whose medical institute and SUM Hospital form one of Odisha's largest teaching facilities.", "tags": ["campus"], "fact": ""}, {"name": "Madras Medical College & Government General Hospital, Chennai", "location": "Chennai, Tamil Nadu", "type": "Government institution", "known": "Teaching since 1835 — among the oldest medical schools in India, attached to the Government General Hospital in Chennai.", "tags": ["heritage", "academics", "value"], "fact": ""}, {"name": "Sree Chitra Tirunal Institute for Medical Sciences and Technology, Thiruvananthapuram", "location": "Thiruvananthapuram, Kerala", "type": "Institute of National Importance", "known": "A national institute specialising in cardiac care, neurosciences and medical-technology research.", "tags": ["research", "academics"], "fact": "Institute of National Importance"}, {"name": "S.R.M. Institute of Science and Technology", "location": "Chennai, Tamil Nadu", "type": "University / deemed university", "known": "Part of the SRM group's large campus near Chennai, with medicine alongside engineering and other faculties.", "tags": ["campus"], "fact": ""}, {"name": "All India Institute of Medical Sciences Jodhpur", "location": "Jodhpur, Rajasthan", "type": "Institute of National Importance", "known": "Western Rajasthan's AIIMS and its main public referral centre.", "tags": ["value"], "fact": "Institute of National Importance"}, {"name": "Datta Meghe Institute of Higher Education and Research", "location": "Wardha, Maharashtra", "type": "Medical institution", "known": "A deemed university at Wardha whose teaching hospitals serve the rural Vidarbha region.", "tags": ["value"], "fact": ""}, {"name": "Sri Ramachandra Institute of Higher Education and Research", "location": "Chennai, Tamil Nadu", "type": "Medical institution", "known": "A Chennai deemed university known for its large multi-speciality teaching hospital at Porur.", "tags": ["campus"], "fact": ""}, {"name": "Vardhman Mahavir Medical College & Safdarjung Hospital", "location": "New Delhi, Delhi", "type": "Government institution", "known": "Delhi training at Safdarjung Hospital, one of India's largest public hospitals.", "tags": ["value", "academics"], "fact": ""}, {"name": "Institute of Post Graduate Medical Education & Research", "location": "Kolkata, West Bengal", "type": "Government institution", "known": "The postgraduate institute attached to SSKM Hospital, West Bengal's apex government teaching hospital.", "tags": ["academics", "value"], "fact": ""}, {"name": "Kalinga Institute of Industrial Technology", "location": "Bhubaneswar, Odisha", "type": "Medical institution", "known": "Part of the KIIT deemed university in Bhubaneswar; its KIMS hospital is a major private teaching facility in Odisha.", "tags": ["campus"], "fact": ""}, {"name": "All India Institute of Medical Sciences Bhopal", "location": "Bhopal, Madhya Pradesh", "type": "Institute of National Importance", "known": "Madhya Pradesh's AIIMS, still expanding its super-speciality services.", "tags": ["value"], "fact": "Institute of National Importance"}, {"name": "Maulana Azad Medical College", "location": "Delhi, Delhi", "type": "Government institution", "known": "Among Delhi's most sought-after government medical colleges (established 1959), attached to Lok Nayak Hospital.", "tags": ["academics", "value"], "fact": ""}, {"name": "All India Institute of Medical Sciences Patna", "location": "Patna, Bihar", "type": "Institute of National Importance", "known": "Bihar's AIIMS, at Phulwari Sharif in Patna.", "tags": ["value"], "fact": "Institute of National Importance"}, {"name": "Institute of Liver and Biliary Sciences", "location": "New Delhi, Delhi", "type": "Government institution", "known": "A specialist institute devoted to liver and biliary diseases, with its own teaching hospital in Delhi.", "tags": ["research", "academics"], "fact": ""}, {"name": "Aligarh Muslim University", "location": "Aligarh, Uttar Pradesh", "type": "University / deemed university", "known": "Jawaharlal Nehru Medical College is the medical faculty of Aligarh Muslim University.", "tags": ["academics"], "fact": ""}, {"name": "St. John's Medical College", "location": "Bengaluru, Karnataka", "type": "Private medical college", "known": "A private medical college established in 1963, known for its service ethos and community-health training.", "tags": ["heritage"], "fact": ""}, {"name": "All India Institute of Medical Sciences Raipur", "location": "Raipur, Chhattisgarh", "type": "Institute of National Importance", "known": "Chhattisgarh's AIIMS and the state's apex public hospital.", "tags": ["value"], "fact": "Institute of National Importance"}, {"name": "Lady Hardinge Medical College", "location": "New Delhi, Delhi", "type": "Government institution", "known": "Delhi's women-only undergraduate medical college, established in 1916.", "tags": ["heritage"], "fact": ""}, {"name": "Maharishi Markandeshwar", "location": "Ambala, Haryana", "type": "Medical institution", "known": "A private deemed university at Mullana, Ambala, with a large campus teaching hospital.", "tags": ["campus"], "fact": ""}, {"name": "Govt. Medical College & Hospital", "location": "Chandigarh, Chandigarh", "type": "Government institution", "known": "Chandigarh's government medical college, established in 1991 in Sector 32.", "tags": ["value"], "fact": ""}, {"name": "Kasturba Medical College, Mangalore", "location": "Mangaluru, Karnataka", "type": "Private medical college", "known": "The Manipal group's Mangalore college (established 1955), training across the city's teaching hospitals.", "tags": ["heritage"], "fact": ""}, {"name": "Dayanand Medical College", "location": "Ludhiana, Punjab", "type": "Private medical college", "known": "A well-known private teaching hospital (established 1964) and a major referral centre for Punjab's Malwa region.", "tags": ["academics"], "fact": ""}, {"name": "JSS Medical College, Mysore", "location": "Mysuru, Karnataka", "type": "Medical institution", "known": "Part of the JSS Academy campus in Mysuru, with a large attached teaching hospital.", "tags": ["campus"], "fact": ""}, {"name": "University College of Medical Sciences", "location": "Delhi, Delhi", "type": "Government institution", "known": "The University of Delhi's medical college at Dilshad Garden, attached to Guru Teg Bahadur Hospital.", "tags": ["value"], "fact": ""}, {"name": "Sawai Man Singh Medical College", "location": "Jaipur, Rajasthan", "type": "Government institution", "known": "Rajasthan's largest government medical college (established 1947), attached to a group of Jaipur hospitals.", "tags": ["heritage", "value"], "fact": ""}, {"name": "Jamia Hamdard", "location": "New Delhi, Delhi", "type": "Medical institution", "known": "A Delhi deemed university whose medical institute trains at the HAHC Hospital, alongside strong pharmacy and Unani faculties.", "tags": ["academics"], "fact": ""}, {"name": "Medical College", "location": "Kolkata, West Bengal", "type": "Government institution", "known": "Established in 1835 and regarded as Asia's first college of Western medicine, on College Street in Kolkata.", "tags": ["heritage", "academics", "value"], "fact": ""}, {"name": "Mahatma Gandhi Medical College and Research Institute", "location": "Puducherry", "type": "Medical institution", "known": "A private medical college at Pillaiyarkuppam with a teaching hospital serving rural Puducherry.", "tags": [], "fact": ""}, {"name": "PSG Institute of Medical Sciences and Research", "location": "Coimbatore, Tamil Nadu", "type": "Medical institution", "known": "Run by the PSG charitable trust (established 1985), part of Coimbatore's PSG institutions.", "tags": ["academics"], "fact": ""}, {"name": "Gujarat Cancer & Research Institute", "location": "Ahmedabad, Gujarat", "type": "Medical institution", "known": "A specialist cancer institute in Ahmedabad providing regional cancer care and training.", "tags": ["research"], "fact": ""}, {"name": "B. J. Medical College", "location": "Ahmedabad, Gujarat", "type": "Government institution", "known": "Gujarat's flagship government medical college (established 1871), attached to Civil Hospital, Ahmedabad.", "tags": ["heritage", "value"], "fact": ""}, {"name": "Jawaharlal Nehru Medical College", "location": "Belagavi, Karnataka", "type": "Medical institution", "known": "The KLE Academy's medical college at Belagavi (established 1963), attached to one of North Karnataka's largest charitable hospitals.", "tags": ["academics"], "fact": ""}, {"name": "Christian Medical College, Brown Road, Ludhiana", "location": "Ludhiana, Punjab", "type": "Private medical college", "known": "Punjab's oldest private medical college (established 1953), a Christian minority institution in Ludhiana.", "tags": ["heritage"], "fact": ""}, {"name": "Osmania Medical College", "location": "Hyderabad, Telangana", "type": "Government institution", "known": "Among India's oldest government medical colleges (established 1926), a teaching base for Hyderabad's government hospitals.", "tags": ["heritage", "value"], "fact": ""}, {"name": "Chettinad Academy of Research and Education", "location": "Kelambakkam, Tamil Nadu", "type": "University / deemed university", "known": "A private deemed-university medical college at Kelambakkam, on Chennai's Old Mahabalipuram Road corridor.", "tags": ["campus"], "fact": ""}, {"name": "M. S. Ramaiah Medical College", "location": "Bengaluru, Karnataka", "type": "Medical institution", "known": "Part of the Ramaiah group at Mathikere, Bengaluru, sharing a campus with engineering and other faculties.", "tags": ["campus"], "fact": ""}];
+const MED_RANKED = [
+  {"name":"All India Institute of Medical Sciences, Delhi","location":"New Delhi, Delhi","type":"Institute of National Importance","known":"India's best-known public medical institute and an Institute of National Importance; its hospital is among the country's busiest referral centres.","tags":["academics","research","value"],"fact":"Institute of National Importance","figure":{"main":"91.80","sub":"NIRF score · 2025"},"why":"First in the published NIRF 2025 medical ranking with a score of 91.80 — the widest margin over the field of any institution in the table.","stats":{"students":3769,"teachers":859,"ratio":"4.4:1","campus":"213-acre campus at Ansari Nagar, New Delhi","facilities":["Teaching hospital with some 3,657 beds"]}},
+  {"name":"Post Graduate Institute of Medical Education and Research","location":"Chandigarh, Chandigarh","type":"Institute of National Importance","known":"A national institute devoted to postgraduate medical education and research, attached to Nehru Hospital.","tags":["academics","research"],"fact":"Institute of National Importance","figure":{"main":"82.58","sub":"NIRF score · 2025"},"why":"Second in the NIRF 2025 order (82.58); a postgraduate-only institute, so it takes no MBBS students."},
+  {"name":"Christian Medical College","location":"Vellore, Tamil Nadu","type":"Private medical college","known":"A private teaching institution founded in 1900, known for service-oriented training and super-speciality care.","tags":["academics","heritage"],"fact":"Founded in 1900 by Dr Ida Scudder","figure":{"main":"76.48","sub":"NIRF score · 2025"},"why":"Third in the NIRF 2025 order (76.48) and the highest-placed private institution in the country."},
+  {"name":"Jawaharlal Institute of Post Graduate Medical Education & Research","location":"Puducherry","type":"Institute of National Importance","known":"An Institute of National Importance whose medical school traces its roots to 1823.","tags":["academics","heritage","research"],"fact":"Institute of National Importance","figure":{"main":"73.30","sub":"NIRF score · 2025"},"why":"Fourth in the NIRF 2025 order (73.30), Puducherry's central institute."},
+  {"name":"Sanjay Gandhi Postgraduate Institute of Medical Sciences","location":"Lucknow, Uttar Pradesh","type":"Medical institution","known":"Uttar Pradesh's apex postgraduate institute for super-speciality training and research, established in 1983.","tags":["academics","research"],"fact":"Established in 1983 as Uttar Pradesh's apex super-speciality postgraduate institute","figure":{"main":"70.09","sub":"NIRF score · 2025"},"why":"Fifth in the NIRF 2025 order (70.09); a postgraduate-only super-speciality institute with no MBBS intake."},
+  {"name":"Banaras Hindu University","location":"Varanasi, Uttar Pradesh","type":"University / deemed university","known":"The Institute of Medical Sciences sits inside Banaras Hindu University's large residential campus in Varanasi.","tags":["academics","campus"],"fact":"Its Institute of Medical Sciences is the university's medical faculty in Varanasi","figure":{"main":"70.05","sub":"NIRF score · 2025"},"why":"Sixth in the NIRF 2025 order (70.05) through its Institute of Medical Sciences at Varanasi."},
+  {"name":"National Institute of Mental Health & Neuro Sciences, Bangalore","location":"Bengaluru, Karnataka","type":"Institute of National Importance","known":"India's apex institute for mental health and neurosciences, an Institute of National Importance.","tags":["academics","research"],"fact":"Institute of National Importance","figure":{"main":"69.77","sub":"NIRF score · 2025"},"why":"Seventh in the NIRF 2025 order (69.77); a postgraduate-only institute for mental health and neurosciences."},
+  {"name":"King George's Medical University","location":"Lucknow, Uttar Pradesh","type":"University / deemed university","known":"One of India's oldest medical universities, founded as King George's Medical College in 1905.","tags":["heritage","academics"],"fact":"Founded as King George's Medical College in 1905","figure":{"main":"68.77","sub":"NIRF score · 2025"},"why":"Eighth in the NIRF 2025 order (68.77), Uttar Pradesh's senior government medical university."},
+  {"name":"Amrita Vishwa Vidyapeetham","location":"Coimbatore, Tamil Nadu","type":"University / deemed university","known":"The health-sciences arm of Amrita Vishwa Vidyapeetham, known for a very large teaching hospital and strong research output.","tags":["research","academics"],"fact":"Its health-sciences campus runs one of India's largest teaching hospitals","figure":{"main":"68.52","sub":"NIRF score · 2025"},"why":"Ninth in the NIRF 2025 order (68.52), its medical college based at Kochi."},
+  {"name":"Kasturba Medical College, Manipal","location":"Manipal, Karnataka","type":"Private medical college","known":"Among India's oldest private medical colleges (established 1953), in the Manipal university town.","tags":["heritage","campus","academics"],"fact":"Established in 1953 — among India's oldest private medical colleges","figure":{"main":"68.05","sub":"NIRF score · 2025"},"why":"Tenth in the NIRF 2025 order (68.05); established in 1953, among India's oldest private medical colleges."},
+  {"name":"Saveetha Institute of Medical and Technical Sciences","location":"Chennai, Tamil Nadu","type":"University / deemed university","known":"A Chennai deemed university whose medical college trains at a large campus hospital in Thandalam.","tags":["campus"],"fact":"Chennai deemed university; its medical college trains at its Thandalam campus hospital","figure":{"main":"66.50","sub":"NIRF score · 2025"}},
+  {"name":"Dr. D. Y. Patil Vidyapeeth","location":"Pune, Maharashtra","type":"University / deemed university","known":"Part of the Dr. D. Y. Patil deemed university group in Pune, with a large attached teaching hospital.","tags":["campus"],"fact":"Pune deemed university with a large attached teaching hospital","figure":{"main":"65.17","sub":"NIRF score · 2025"}},
+  {"name":"All India Institute of Medical Sciences Rishikesh","location":"Rishikesh, Uttarakhand","type":"Institute of National Importance","known":"One of the newer AIIMS, set in the Himalayan foothills at Rishikesh.","tags":["campus","value"],"fact":"Institute of National Importance","figure":{"main":"65.02","sub":"NIRF score · 2025"}},
+  {"name":"All India Institute of Medical Sciences Bhubaneswar","location":"Khordha, Odisha","type":"Institute of National Importance","known":"Odisha's AIIMS and the state's apex public teaching hospital, at Bhubaneswar.","tags":["value"],"fact":"Institute of National Importance","figure":{"main":"64.31","sub":"NIRF score · 2025"}},
+  {"name":"Siksha 'O' Anusandhan","location":"Bhubaneswar, Odisha","type":"Medical institution","known":"Bhubaneswar deemed university whose medical institute and SUM Hospital form one of Odisha's largest teaching facilities.","tags":["campus"],"fact":"Its medical institute and SUM Hospital form one of Odisha's largest teaching facilities","figure":{"main":"63.73","sub":"NIRF score · 2025"}},
+  {"name":"Madras Medical College & Government General Hospital, Chennai","location":"Chennai, Tamil Nadu","type":"Government institution","known":"Teaching since 1835 — among the oldest medical schools in India, attached to the Government General Hospital in Chennai.","tags":["heritage","academics","value"],"fact":"Teaching since 1835 — among the oldest medical schools in India","figure":{"main":"63.71","sub":"NIRF score · 2025"}},
+  {"name":"Sree Chitra Tirunal Institute for Medical Sciences and Technology, Thiruvananthapuram","location":"Thiruvananthapuram, Kerala","type":"Institute of National Importance","known":"A national institute specialising in cardiac care, neurosciences and medical-technology research.","tags":["research","academics"],"fact":"Institute of National Importance","figure":{"main":"63.36","sub":"NIRF score · 2025"}},
+  {"name":"S.R.M. Institute of Science and Technology","location":"Chennai, Tamil Nadu","type":"University / deemed university","known":"Part of the SRM group's large campus near Chennai, with medicine alongside engineering and other faculties.","tags":["campus"],"fact":"Medicine sits within the SRM group's large multi-faculty campus near Chennai","figure":{"main":"63.22","sub":"NIRF score · 2025"}},
+  {"name":"All India Institute of Medical Sciences Jodhpur","location":"Jodhpur, Rajasthan","type":"Institute of National Importance","known":"Western Rajasthan's AIIMS and its main public referral centre.","tags":["value"],"fact":"Institute of National Importance","figure":{"main":"63.18","sub":"NIRF score · 2025"}},
+  {"name":"Datta Meghe Institute of Higher Education and Research","location":"Wardha, Maharashtra","type":"Medical institution","known":"A deemed university at Wardha whose teaching hospitals serve the rural Vidarbha region.","tags":["value"],"fact":"Wardha deemed university whose teaching hospitals serve the rural Vidarbha region","figure":{"main":"62.37","sub":"NIRF score · 2025"}},
+  {"name":"Sri Ramachandra Institute of Higher Education and Research","location":"Chennai, Tamil Nadu","type":"Medical institution","known":"A Chennai deemed university known for its large multi-speciality teaching hospital at Porur.","tags":["campus"],"fact":"Chennai deemed university known for its large multi-speciality teaching hospital at Porur","figure":{"main":"61.54","sub":"NIRF score · 2025"}},
+  {"name":"Vardhman Mahavir Medical College & Safdarjung Hospital","location":"New Delhi, Delhi","type":"Government institution","known":"Delhi training at Safdarjung Hospital, one of India's largest public hospitals.","tags":["value","academics"],"fact":"Trains at Safdarjung Hospital, one of India's largest public hospitals","figure":{"main":"61.50","sub":"NIRF score · 2025"}},
+  {"name":"Institute of Post Graduate Medical Education & Research","location":"Kolkata, West Bengal","type":"Government institution","known":"The postgraduate institute attached to SSKM Hospital, West Bengal's apex government teaching hospital.","tags":["academics","value"],"fact":"Attached to SSKM Hospital, West Bengal's apex government teaching hospital","figure":{"main":"61.07","sub":"NIRF score · 2025"}},
+  {"name":"Kalinga Institute of Industrial Technology","location":"Bhubaneswar, Odisha","type":"Medical institution","known":"Part of the KIIT deemed university in Bhubaneswar; its KIMS hospital is a major private teaching facility in Odisha.","tags":["campus"],"fact":"Its KIMS hospital is a major private teaching facility in Bhubaneswar","figure":{"main":"61.00","sub":"NIRF score · 2025"}},
+  {"name":"All India Institute of Medical Sciences Bhopal","location":"Bhopal, Madhya Pradesh","type":"Institute of National Importance","known":"Madhya Pradesh's AIIMS, still expanding its super-speciality services.","tags":["value"],"fact":"Institute of National Importance","figure":{"main":"60.15","sub":"NIRF score · 2025"}},
+  {"name":"Maulana Azad Medical College","location":"Delhi, Delhi","type":"Government institution","known":"Among Delhi's most sought-after government medical colleges (established 1959), attached to Lok Nayak Hospital.","tags":["academics","value"],"fact":"Established in 1959; attached to Lok Nayak Hospital, Delhi","figure":{"main":"59.47","sub":"NIRF score · 2025"}},
+  {"name":"All India Institute of Medical Sciences Patna","location":"Patna, Bihar","type":"Institute of National Importance","known":"Bihar's AIIMS, at Phulwari Sharif in Patna.","tags":["value"],"fact":"Institute of National Importance","figure":{"main":"59.24","sub":"NIRF score · 2025"}},
+  {"name":"Institute of Liver and Biliary Sciences","location":"New Delhi, Delhi","type":"Government institution","known":"A specialist institute devoted to liver and biliary diseases, with its own teaching hospital in Delhi.","tags":["research","academics"],"fact":"Specialist institute devoted only to liver and biliary diseases, in Delhi","figure":{"main":"59.22","sub":"NIRF score · 2025"}},
+  {"name":"Aligarh Muslim University","location":"Aligarh, Uttar Pradesh","type":"University / deemed university","known":"Jawaharlal Nehru Medical College is the medical faculty of Aligarh Muslim University.","tags":["academics"],"fact":"Jawaharlal Nehru Medical College is the university's medical faculty","figure":{"main":"58.82","sub":"NIRF score · 2025"}},
+  {"name":"St. John's Medical College","location":"Bengaluru, Karnataka","type":"Private medical college","known":"A private medical college established in 1963, known for its service ethos and community-health training.","tags":["heritage"],"fact":"Established in 1963; known for service-oriented and community-health training","figure":{"main":"58.74","sub":"NIRF score · 2025"}},
+  {"name":"All India Institute of Medical Sciences Raipur","location":"Raipur, Chhattisgarh","type":"Institute of National Importance","known":"Chhattisgarh's AIIMS and the state's apex public hospital.","tags":["value"],"fact":"Institute of National Importance","figure":{"main":"58.44","sub":"NIRF score · 2025"}},
+  {"name":"Lady Hardinge Medical College","location":"New Delhi, Delhi","type":"Government institution","known":"Delhi's women-only undergraduate medical college, established in 1916.","tags":["heritage"],"fact":"Established in 1916; Delhi's women-only undergraduate medical college","figure":{"main":"57.98","sub":"NIRF score · 2025"}},
+  {"name":"Maharishi Markandeshwar","location":"Ambala, Haryana","type":"Medical institution","known":"A private deemed university at Mullana, Ambala, with a large campus teaching hospital.","tags":["campus"],"fact":"Private deemed university at Mullana, Ambala, with a large campus teaching hospital","figure":{"main":"56.68","sub":"NIRF score · 2025"}},
+  {"name":"Govt. Medical College & Hospital","location":"Chandigarh, Chandigarh","type":"Government institution","known":"Chandigarh's government medical college, established in 1991 in Sector 32.","tags":["value"],"fact":"Established in 1991 in Sector 32, Chandigarh","figure":{"main":"56.67","sub":"NIRF score · 2025"}},
+  {"name":"Kasturba Medical College, Mangalore","location":"Mangaluru, Karnataka","type":"Private medical college","known":"The Manipal group's Mangalore college (established 1955), training across the city's teaching hospitals.","tags":["heritage"],"fact":"Established in 1955, the Manipal group's Mangalore college","figure":{"main":"56.45","sub":"NIRF score · 2025"}},
+  {"name":"Dayanand Medical College","location":"Ludhiana, Punjab","type":"Private medical college","known":"A well-known private teaching hospital (established 1964) and a major referral centre for Punjab's Malwa region.","tags":["academics"],"fact":"Established in 1964; a major referral centre for Punjab's Malwa region","figure":{"main":"55.65","sub":"NIRF score · 2025"}},
+  {"name":"JSS Medical College, Mysore","location":"Mysuru, Karnataka","type":"Medical institution","known":"Part of the JSS Academy campus in Mysuru, with a large attached teaching hospital.","tags":["campus"],"fact":"Part of the JSS Academy campus in Mysuru, with a large attached teaching hospital","figure":{"main":"55.51","sub":"NIRF score · 2025"}},
+  {"name":"University College of Medical Sciences","location":"Delhi, Delhi","type":"Government institution","known":"The University of Delhi's medical college at Dilshad Garden, attached to Guru Teg Bahadur Hospital.","tags":["value"],"fact":"University of Delhi's medical college, attached to Guru Teg Bahadur Hospital","figure":{"main":"54.21","sub":"NIRF score · 2025"}},
+  {"name":"Sawai Man Singh Medical College","location":"Jaipur, Rajasthan","type":"Government institution","known":"Rajasthan's largest government medical college (established 1947), attached to a group of Jaipur hospitals.","tags":["heritage","value"],"fact":"Established in 1947 — Rajasthan's largest government medical college","figure":{"main":"52.69","sub":"NIRF score · 2025"}},
+  {"name":"Jamia Hamdard","location":"New Delhi, Delhi","type":"Medical institution","known":"A Delhi deemed university whose medical institute trains at the HAHC Hospital, alongside strong pharmacy and Unani faculties.","tags":["academics"],"fact":"Delhi deemed university; its medical institute trains at the HAHC Hospital","figure":{"main":"52.57","sub":"NIRF score · 2025"}},
+  {"name":"Medical College","location":"Kolkata, West Bengal","type":"Government institution","known":"Established in 1835 and regarded as Asia's first college of Western medicine, on College Street in Kolkata.","tags":["heritage","academics","value"],"fact":"Established in 1835; regarded as Asia's first college of Western medicine","figure":{"main":"52.54","sub":"NIRF score · 2025"}},
+  {"name":"Mahatma Gandhi Medical College and Research Institute","location":"Puducherry","type":"Medical institution","known":"A private medical college at Pillaiyarkuppam with a teaching hospital serving rural Puducherry.","tags":[],"fact":"Private medical college at Pillaiyarkuppam serving rural Puducherry","figure":{"main":"52.42","sub":"NIRF score · 2025"}},
+  {"name":"PSG Institute of Medical Sciences and Research","location":"Coimbatore, Tamil Nadu","type":"Medical institution","known":"Run by the PSG charitable trust (established 1985), part of Coimbatore's PSG institutions.","tags":["academics"],"fact":"Established in 1985 by the PSG charitable trust, Coimbatore","figure":{"main":"52.41","sub":"NIRF score · 2025"}},
+  {"name":"Gujarat Cancer & Research Institute","location":"Ahmedabad, Gujarat","type":"Medical institution","known":"A specialist cancer institute in Ahmedabad providing regional cancer care and training.","tags":["research"],"fact":"Specialist regional cancer institute in Ahmedabad","figure":{"main":"52.15","sub":"NIRF score · 2025"}},
+  {"name":"B. J. Medical College","location":"Ahmedabad, Gujarat","type":"Government institution","known":"Gujarat's flagship government medical college (established 1871), attached to Civil Hospital, Ahmedabad.","tags":["heritage","value"],"fact":"Established in 1871; attached to Civil Hospital, Ahmedabad","figure":{"main":"51.84","sub":"NIRF score · 2025"}},
+  {"name":"Jawaharlal Nehru Medical College","location":"Belagavi, Karnataka","type":"Medical institution","known":"The KLE Academy's medical college at Belagavi (established 1963), attached to one of North Karnataka's largest charitable hospitals.","tags":["academics"],"fact":"Established in 1963 by the KLE Academy; attached to a large charitable hospital in North Karnataka","figure":{"main":"51.70","sub":"NIRF score · 2025"}},
+  {"name":"Christian Medical College, Brown Road, Ludhiana","location":"Ludhiana, Punjab","type":"Private medical college","known":"Punjab's oldest private medical college (established 1953), a Christian minority institution in Ludhiana.","tags":["heritage"],"fact":"Established in 1953 — Punjab's oldest private medical college","figure":{"main":"51.47","sub":"NIRF score · 2025"}},
+  {"name":"Osmania Medical College","location":"Hyderabad, Telangana","type":"Government institution","known":"Among India's oldest government medical colleges (established 1926), a teaching base for Hyderabad's government hospitals.","tags":["heritage","value"],"fact":"Established in 1926; a teaching base for Hyderabad's government hospitals","figure":{"main":"51.46","sub":"NIRF score · 2025"}},
+  {"name":"Chettinad Academy of Research and Education","location":"Kelambakkam, Tamil Nadu","type":"University / deemed university","known":"A private deemed-university medical college at Kelambakkam, on Chennai's Old Mahabalipuram Road corridor.","tags":["campus"],"fact":"Private deemed-university medical college at Kelambakkam, on Chennai's OMR corridor","figure":{"main":"51.41","sub":"NIRF score · 2025"}},
+  {"name":"M. S. Ramaiah Medical College","location":"Bengaluru, Karnataka","type":"Medical institution","known":"Part of the Ramaiah group at Mathikere, Bengaluru, sharing a campus with engineering and other faculties.","tags":["campus"],"fact":"Part of the Ramaiah group at Mathikere, Bengaluru","figure":{"main":"50.91","sub":"NIRF score · 2025"}},
+];
 
-const MED_MORE = [{"name": "ACSR Government Medical College", "location": "Nellore, Andhra Pradesh", "type": "Government institution", "known": "Medical institution in Nellore, Andhra Pradesh.", "tags": [], "fact": ""}, {"name": "Andhra Medical College", "location": "Visakhapatnam, Andhra Pradesh", "type": "Government institution", "known": "Andhra Pradesh's oldest medical college, established in 1923.", "tags": ["heritage", "value"], "fact": ""}, {"name": "GEMS Medical College, Srikakulam", "location": "Srikakulam, Andhra Pradesh", "type": "Medical institution", "known": "Medical institution in Srikakulam, Andhra Pradesh.", "tags": [], "fact": ""}, {"name": "Gauhati Medical College", "location": "Guwahati, Assam", "type": "Government institution", "known": "Assam's premier government medical college (established 1960), the main teaching hospital in Guwahati.", "tags": ["academics", "value"], "fact": ""}, {"name": "Silchar Medical College", "location": "Silchar, Assam", "type": "Government institution", "known": "Medical institution in Silchar, Assam.", "tags": [], "fact": ""}, {"name": "Gopal Narayan Singh University", "location": "Sasaram, Bihar", "type": "University / deemed university", "known": "Medical institution in Sasaram, Bihar.", "tags": [], "fact": ""}, {"name": "Indira Gandhi Institute of Medical Sciences", "location": "Patna, Bihar", "type": "Government institution", "known": "Bihar's autonomous super-speciality institute, established in 1983 at Sheikhpura, Patna.", "tags": ["academics"], "fact": ""}, {"name": "Dr. Ram Manohar Lohia Hospital (PGIMER)", "location": "New Delhi, Delhi", "type": "Government institution", "known": "The postgraduate institute attached to Dr. Ram Manohar Lohia Hospital, a major central-government hospital in Delhi.", "tags": ["academics"], "fact": ""}, {"name": "Institute of Human Behavior and Allied Sciences", "location": "Delhi, Delhi", "type": "Government institution", "known": "Delhi's specialist institute for mental health, neurology and behavioural sciences at Dilshad Garden.", "tags": ["research"], "fact": ""}, {"name": "Goa Medical College Bambolim", "location": "Bambolim, Goa", "type": "Government institution", "known": "One of Asia's oldest medical schools (established 1842) and Goa's main government teaching hospital, at Bambolim.", "tags": ["heritage", "value"], "fact": ""}, {"name": "AMC MET Medical College", "location": "Ahmedabad, Gujarat", "type": "Medical institution", "known": "Ahmedabad's municipal medical college, attached to L. G. Hospital.", "tags": ["value"], "fact": ""}, {"name": "Anand Homoeopathic Medical College and Research Institute", "location": "Anand, Gujarat", "type": "Homoeopathy college", "known": "Medical institution in Anand, Gujarat.", "tags": [], "fact": ""}, {"name": "Ananya College of Homoeopathy", "location": "Gandhinagar, Gujarat", "type": "Homoeopathy college", "known": "Medical institution in Gandhinagar, Gujarat.", "tags": [], "fact": ""}, {"name": "B. P. S. Government Medical College for Women", "location": "Sonipat, Haryana", "type": "Government institution", "known": "Haryana's government medical college for women, at Khanpur Kalan in Sonipat district.", "tags": ["value"], "fact": ""}, {"name": "Baba Mastnath University", "location": "Rohtak, Haryana", "type": "University / deemed university", "known": "Medical institution in Rohtak, Haryana.", "tags": [], "fact": ""}, {"name": "ESIC Medical College and Hospital, Faridabad", "location": "Faridabad, Haryana", "type": "Medical institution", "known": "The ESI Corporation's medical college and hospital at Faridabad, serving insured workers and the general public.", "tags": ["value"], "fact": ""}, {"name": "Maharashi Markandeshwar University, Solan", "location": "Solan, Himachal Pradesh", "type": "University / deemed university", "known": "Medical institution in Solan, Himachal Pradesh.", "tags": [], "fact": ""}, {"name": "Government Medical College, Jammu", "location": "Jammu, Jammu and Kashmir", "type": "Government institution", "known": "Medical institution in Jammu, Jammu and Kashmir.", "tags": [], "fact": ""}, {"name": "Government Medical College, Srinagar", "location": "Srinagar, Jammu and Kashmir", "type": "Government institution", "known": "Kashmir's oldest government medical college (established 1959), attached to SMHS and its associated hospitals.", "tags": ["heritage", "value"], "fact": ""}, {"name": "Kashmir Tibbia College, Bandipora", "location": "Bandipora, Jammu and Kashmir", "type": "Unani college", "known": "Medical institution in Bandipora, Jammu and Kashmir.", "tags": [], "fact": ""}, {"name": "All India Institute of Medical Sciences Deoghar", "location": "Deoghar, Jharkhand", "type": "Institute of National Importance", "known": "Jharkhand's AIIMS, among the newest members of the AIIMS family.", "tags": ["value"], "fact": "Institute of National Importance"}, {"name": "Adichunchanagiri Institute of Medical Science", "location": "Nagamangala, Karnataka", "type": "Medical institution", "known": "A private medical college at Bellur, run by the Adichunchanagiri Math's education trust.", "tags": [], "fact": ""}, {"name": "BGS Global Institute of Medical Sciences", "location": "Bengaluru, Karnataka", "type": "Medical institution", "known": "Medical institution in Bengaluru, Karnataka.", "tags": [], "fact": ""}, {"name": "BLDE (Deemed to be University) Shri B. M. Patil Medical College, Hospital and Research Centre", "location": "Vijayapura, Karnataka", "type": "University / deemed university", "known": "Medical institution in Vijayapura, Karnataka.", "tags": [], "fact": ""}, {"name": "Amala Institute of Medical Sciences, Thrissur", "location": "Thrissur, Kerala", "type": "Medical institution", "known": "A private medical institute at Thrissur run by the Amala trust, established in 1978.", "tags": [], "fact": ""}, {"name": "Believers Church Medical College Hospital", "location": "Thiruvalla, Kerala", "type": "Medical institution", "known": "Medical institution in Thiruvalla, Kerala.", "tags": [], "fact": ""}, {"name": "Dr. Moopen's Medical College, Wayanad", "location": "Meppadi, Kerala", "type": "Medical institution", "known": "Medical institution in Meppadi, Kerala.", "tags": [], "fact": ""}, {"name": "Jabalpur Institute of Nursing Science and Research, Jabalpur", "location": "Jabalpur, Madhya Pradesh", "type": "Nursing institute", "known": "Medical institution in Jabalpur, Madhya Pradesh.", "tags": [], "fact": ""}, {"name": "LNCT University", "location": "Bhopal, Madhya Pradesh", "type": "University / deemed university", "known": "Medical institution in Bhopal, Madhya Pradesh.", "tags": [], "fact": ""}, {"name": "All India Institute of Medical Sciences (AIIMS), Nagpur", "location": "Nagpur, Maharashtra", "type": "Institute of National Importance", "known": "Maharashtra's AIIMS, at MIHAN in Nagpur, among the newer AIIMS.", "tags": ["value"], "fact": "Institute of National Importance"}, {"name": "Bharati Vidyapeeth (Deemed to be University) Medical College, Pune", "location": "Pune, Maharashtra", "type": "University / deemed university", "known": "Bharati Vidyapeeth's medical college at Dhankawadi, Pune, established in 1989.", "tags": [], "fact": ""}, {"name": "Regional Institute of Medical Sciences", "location": "Imphal, Manipur", "type": "Government institution", "known": "The North-East's regional postgraduate medical institute (established 1972) at Lamphelpat, Imphal.", "tags": ["academics"], "fact": ""}, {"name": "SCB Medical College and Hospital", "location": "Cuttack, Odisha", "type": "Government institution", "known": "Odisha's oldest and largest government medical college, established in 1944.", "tags": ["heritage", "value"], "fact": ""}, {"name": "Pondicherry Institute of Medical Sciences", "location": "Kalapet, Puducherry", "type": "Medical institution", "known": "Medical institution in Kalapet, Puducherry.", "tags": [], "fact": ""}, {"name": "Sri Manakula Vinayagar Medical College and Hospital", "location": "Puducherry", "type": "Medical institution", "known": "Medical institution in Puducherry.", "tags": [], "fact": ""}, {"name": "Adesh University", "location": "Bathinda, Punjab", "type": "University / deemed university", "known": "Medical institution in Bathinda, Punjab.", "tags": [], "fact": ""}, {"name": "Government Medical College, Amritsar", "location": "Amritsar, Punjab", "type": "Government institution", "known": "A Punjab government medical college (established 1943), attached to Guru Nanak Dev Hospital.", "tags": ["heritage", "value"], "fact": ""}, {"name": "Dr Sarvepalli Radhakrishnan Rajasthan Ayurved University, Jodhpur", "location": "Jodhpur, Rajasthan", "type": "Ayurveda university", "known": "Medical institution in Jodhpur, Rajasthan.", "tags": [], "fact": ""}, {"name": "Dr. S. N. Medical College and Hospital", "location": "Jodhpur, Rajasthan", "type": "Government institution", "known": "Western Rajasthan's main government medical college (established 1965), attached to Mahatma Gandhi Hospital, Jodhpur.", "tags": ["value"], "fact": ""}, {"name": "Sikkim Manipal Institute of Medical Sciences (SMIMS)", "location": "Gangtok, Sikkim", "type": "Medical institution", "known": "Sikkim's only medical college, part of Sikkim Manipal University at Tadong, Gangtok.", "tags": [], "fact": ""}, {"name": "Dhanalakshmi Srinivasan Medical College and Hospital, Perambalur", "location": "Perambalur, Tamil Nadu", "type": "Medical institution", "known": "Medical institution in Perambalur, Tamil Nadu.", "tags": [], "fact": ""}, {"name": "Dr. M. G. R. Educational and Research Institute", "location": "Chennai, Tamil Nadu", "type": "Medical institution", "known": "A Chennai deemed university whose medical college teaches at Velappanchavadi.", "tags": [], "fact": ""}, {"name": "Apollo Institute of Medical Sciences and Research - Hyderabad", "location": "Hyderabad, Telangana", "type": "Medical institution", "known": "The Apollo group's medical college at Jubilee Hills, Hyderabad, linked to Apollo Hospitals.", "tags": [], "fact": ""}, {"name": "Chalmeda Ananda Rao Institute of Medical Sciences, Karimnagar", "location": "Karimnagar, Telangana", "type": "Medical institution", "known": "Medical institution in Karimnagar, Telangana.", "tags": [], "fact": ""}, {"name": "All India Institute of Medical Sciences, Raebareli", "location": "Raebareli, Uttar Pradesh", "type": "Institute of National Importance", "known": "Uttar Pradesh's second AIIMS, at Munshiganj in Raebareli.", "tags": ["value"], "fact": "Institute of National Importance"}, {"name": "Bareilly International University", "location": "Bareilly, Uttar Pradesh", "type": "University / deemed university", "known": "Medical institution in Bareilly, Uttar Pradesh.", "tags": [], "fact": ""}, {"name": "Shri Guru Ram Rai University", "location": "Dehradun, Uttarakhand", "type": "University / deemed university", "known": "A private university in Dehradun whose medical institute trains at Patel Nagar.", "tags": [], "fact": ""}, {"name": "Swami Rama Himalayan University", "location": "Dehradun, Uttarakhand", "type": "University / deemed university", "known": "A private university at Jolly Grant, Dehradun, whose Himalayan Institute hospital is a major Uttarakhand teaching facility.", "tags": [], "fact": ""}, {"name": "ESI Medical College and Hospital, Joka", "location": "Kolkata, West Bengal", "type": "Medical institution", "known": "The ESI Corporation's medical college and postgraduate institute at Joka, Kolkata.", "tags": ["value"], "fact": ""}, {"name": "Nil Ratan Sircar Medical College, Kolkata", "location": "Kolkata, West Bengal", "type": "Government institution", "known": "One of Kolkata's historic government medical colleges (established 1948), near Sealdah.", "tags": ["heritage", "value"], "fact": ""}];
+const MED_ALLIED = [
+  {"name":"Anand Homoeopathic Medical College and Research Institute","location":"Anand, Gujarat","type":"Homoeopathy college","known":"Medical institution in Anand, Gujarat.","tags":[],"fact":"Homoeopathy (BHMS) college at Anand, Gujarat"},
+  {"name":"Ananya College of Homoeopathy","location":"Gandhinagar, Gujarat","type":"Homoeopathy college","known":"Medical institution in Gandhinagar, Gujarat.","tags":[],"fact":"Homoeopathy (BHMS) college at Gandhinagar, Gujarat"},
+  {"name":"Kashmir Tibbia College, Bandipora","location":"Bandipora, Jammu and Kashmir","type":"Unani college","known":"Medical institution in Bandipora, Jammu and Kashmir.","tags":[],"fact":"Unani (BUMS) college at Bandipora, Jammu and Kashmir"},
+  {"name":"Institute of Human Behavior and Allied Sciences","location":"Delhi, Delhi","type":"Government institution","known":"Delhi's specialist institute for mental health, neurology and behavioural sciences at Dilshad Garden.","tags":["research"],"fact":"Delhi's specialist institute for mental health, neurology and behavioural sciences, at Dilshad Garden"},
+  {"name":"Jabalpur Institute of Nursing Science and Research, Jabalpur","location":"Jabalpur, Madhya Pradesh","type":"Nursing institute","known":"Medical institution in Jabalpur, Madhya Pradesh.","tags":[],"fact":"Nursing institute at Jabalpur, Madhya Pradesh"},
+  {"name":"Dr Sarvepalli Radhakrishnan Rajasthan Ayurved University, Jodhpur","location":"Jodhpur, Rajasthan","type":"Ayurveda university","known":"Medical institution in Jodhpur, Rajasthan.","tags":[],"fact":"Rajasthan's state Ayurveda university, at Jodhpur"},
+  {"name":"Baba Mastnath University","location":"Rohtak, Haryana","type":"University / deemed university","known":"Medical institution in Rohtak, Haryana.","tags":[],"fact":"Private university at Asthal Bohar, Rohtak (established 2012); its Shri Baba Mastnath Ayurvedic College runs the BAMS programme in Ayurveda — it does not run an MBBS programme"},
+];
 
-const INTL_GLOBAL_SCHOOLS = [{"name":"Brazilian International School","location":"Brazil","type":"International school","known":"International school in Brazil.","tags":[],"fact":""},{"name":"Cycle International School","location":"Brazil","type":"International school","known":"International school in Brazil.","tags":[],"fact":""},{"name":"International School of Cuiaba","location":"Brazil","type":"International school","known":"International school in Brazil.","tags":[],"fact":""},{"name":"St. John's International School","location":"Brazil","type":"International school","known":"An international school in Waterloo, Belgium, founded in 1964.","tags":[],"fact":""},{"name":"Beijing Dulwich International School","location":"China","type":"International school","known":"Part of the Dulwich College International family of schools, linked to Dulwich College in London.","tags":[],"fact":""},{"name":"Britannia International School Guangzhou","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Britannica International School Shanghai","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Caeyu International School of Foshan","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Dehong Shanghai International Chinese School","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Dongguan Guang Ming High School International Section","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Dongguan Guang Zheng Preparatory School International Section","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Dulwich International High School Zhuhai","location":"China","type":"International school","known":"Part of the Dulwich College International family of schools, linked to Dulwich College in London.","tags":[],"fact":""},{"name":"Bilingual International School of Paris","location":"France","type":"International school","known":"International school in France.","tags":[],"fact":""},{"name":"Bordeaux International School","location":"France","type":"International school","known":"International school in France.","tags":[],"fact":""},{"name":"International Bilingual School of Provence","location":"France","type":"International school","known":"International school in France.","tags":[],"fact":""},{"name":"International School of Lyon","location":"France","type":"International school","known":"International school in France.","tags":[],"fact":""},{"name":"International School of Nice","location":"France","type":"International school","known":"International school in France.","tags":[],"fact":""},{"name":"Sainte Victoire International School","location":"France","type":"International school","known":"International school in France.","tags":[],"fact":""},{"name":"The International School of Bearn","location":"France","type":"International school","known":"International school in France.","tags":[],"fact":""},{"name":"The International School of Toulouse","location":"France","type":"International school","known":"International school in France.","tags":[],"fact":""},{"name":"Berlin International School","location":"Germany","type":"International school","known":"International school in Germany.","tags":[],"fact":""},{"name":"ISF International School Frankfurt Rhein-Main","location":"Germany","type":"International school","known":"International school in Germany.","tags":[],"fact":""},{"name":"ISR International School on the Rhine","location":"Germany","type":"International school","known":"International school in Germany.","tags":[],"fact":""},{"name":"International School Augsburg","location":"Germany","type":"International school","known":"International school in Germany.","tags":[],"fact":""},{"name":"International School Braunschweig-Wolfsburg","location":"Germany","type":"International school","known":"International school in Germany.","tags":[],"fact":""},{"name":"International School Of Ulm/Neu-Ulm Management GmbH","location":"Germany","type":"International school","known":"International school in Germany.","tags":[],"fact":""},{"name":"International School Ruhr","location":"Germany","type":"International school","known":"International school in Germany.","tags":[],"fact":""},{"name":"International School Westpfalz GmbH","location":"Germany","type":"International school","known":"International school in Germany.","tags":[],"fact":""},{"name":"Al Siddiq International School","location":"Indonesia","type":"International school","known":"International school in Indonesia.","tags":[],"fact":""},{"name":"Brilliant Al Fatih International Islamic Boarding School","location":"Indonesia","type":"International school","known":"International school in Indonesia.","tags":[],"fact":""},{"name":"Little Camel International Islamic School","location":"Indonesia","type":"International school","known":"International school in Indonesia.","tags":[],"fact":""},{"name":"Ascot International School Japan","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Camelot International School","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Chuo International School - Tokyo Campus","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Everest International School, Japan","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Global Indian International School, Tokyo","location":"Japan","type":"International school","known":"Part of the Global Indian International School network.","tags":[],"fact":""},{"name":"Global Wisdom International School - Kasai Campus","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Harrow International School Appi","location":"Japan","type":"International school","known":"Part of the Harrow International family of schools, linked to Harrow School in London.","tags":[],"fact":""},{"name":"Kohana International School","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Advtech Crawford International School Kenya","location":"Kenya","type":"International school","known":"International school in Kenya.","tags":[],"fact":""},{"name":"Ascend International School Limited","location":"Kenya","type":"International school","known":"International school in Kenya.","tags":[],"fact":""},{"name":"Braeburn Kisumu International School","location":"Kenya","type":"International school","known":"Part of the Braeburn group of international schools in East Africa.","tags":[],"fact":""},{"name":"Braeburn Mombasa International School","location":"Kenya","type":"International school","known":"Part of the Braeburn group of international schools in East Africa.","tags":[],"fact":""},{"name":"Brighton International School","location":"Kenya","type":"International school","known":"International school in Kenya.","tags":[],"fact":""},{"name":"Brookhurst International School","location":"Kenya","type":"International school","known":"International school in Kenya.","tags":[],"fact":""},{"name":"Brookhurst International School Lavington","location":"Kenya","type":"International school","known":"International school in Kenya.","tags":[],"fact":""},{"name":"Brookside International School","location":"Kenya","type":"International school","known":"International school in Kenya.","tags":[],"fact":""},{"name":"100 Lambs International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"AIS International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Abedeen International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Acmar International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Adcote Matrix International School, Malaysia","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Ardence International Secondary School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Arrows International Secondary School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Asia Pacific International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Green Hills International School Sj","location":"Mexico","type":"International school","known":"International school in Mexico.","tags":[],"fact":""},{"name":"Australian International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"DPS International School Singapore","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"Dynamics International School Pte Ltd","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"Etonhouse International School, Orchard","location":"Singapore","type":"International school","known":"Part of the EtonHouse international schools group.","tags":[],"fact":""},{"name":"Furen International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"GIG International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"Global Indian International School Pte. Ltd.","location":"Singapore","type":"International school","known":"Part of the Global Indian International School network.","tags":[],"fact":""},{"name":"HFSE International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"Alma Mater International School","location":"South Africa","type":"International school","known":"International school in South Africa.","tags":[],"fact":""},{"name":"Blouberg International School","location":"South Africa","type":"International school","known":"International school in South Africa.","tags":[],"fact":""},{"name":"Dreamhill International School","location":"South Africa","type":"International school","known":"International school in South Africa.","tags":[],"fact":""},{"name":"IES International Helderberg School (Pty) Ltd","location":"South Africa","type":"International school","known":"International school in South Africa.","tags":[],"fact":""},{"name":"International School of Cape Town","location":"South Africa","type":"International school","known":"International school in South Africa.","tags":[],"fact":""},{"name":"International School of South Africa","location":"South Africa","type":"International school","known":"International school in South Africa.","tags":[],"fact":""},{"name":"Jacaranda International Pre-Primary and School","location":"South Africa","type":"International school","known":"International school in South Africa.","tags":[],"fact":""},{"name":"North American International School","location":"South Africa","type":"International school","known":"International school in South Africa.","tags":[],"fact":""},{"name":"Academia International School","location":"Switzerland","type":"International school","known":"International school in Switzerland.","tags":[],"fact":""},{"name":"Academia International School Zurich","location":"Switzerland","type":"International school","known":"International school in Switzerland.","tags":[],"fact":""},{"name":"Brillantmont International School","location":"Switzerland","type":"International school","known":"A family-owned day and boarding school in Lausanne, Switzerland, founded in 1882.","tags":[],"fact":""},{"name":"Edelweiss International School","location":"Switzerland","type":"International school","known":"International school in Switzerland.","tags":[],"fact":""},{"name":"International School Kreuzlingen Konstanz","location":"Switzerland","type":"International school","known":"International school in Switzerland.","tags":[],"fact":""},{"name":"International School Of Central Switzerland","location":"Switzerland","type":"International school","known":"International school in Switzerland.","tags":[],"fact":""},{"name":"International School Zurich North","location":"Switzerland","type":"International school","known":"International school in Switzerland.","tags":[],"fact":""},{"name":"Anglo Singapore International School","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Ascot International School","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Aster International School Bangkok","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Astra Academy International School","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Australian International School of Bangkok","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Balance International School Suratthani","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Bangkok International Preparatory And Secondary School","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Abu Dhabi International Private School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Ajyal International School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Al Ansar International School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Al Ma'arifa International Private School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Amity International School","location":"United Arab Emirates","type":"International school","known":"Part of the Amity education group.","tags":[],"fact":""},{"name":"Apple International Community School, Karama","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Belvedere International School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"International Community School","location":"United Kingdom","type":"International school","known":"International school in the United Kingdom.","tags":[],"fact":""},{"name":"International School Aberdeen","location":"United Kingdom","type":"International school","known":"International school in the United Kingdom.","tags":[],"fact":""},{"name":"International School of Creative Arts","location":"United Kingdom","type":"International school","known":"International school in the United Kingdom.","tags":[],"fact":""},{"name":"Landmark International School","location":"United Kingdom","type":"International school","known":"International school in the United Kingdom.","tags":[],"fact":""},{"name":"St John's International School","location":"United Kingdom","type":"International school","known":"International school in the United Kingdom.","tags":[],"fact":""},{"name":"Taunton School International","location":"United Kingdom","type":"International school","known":"The international study centre of Taunton School in Somerset, England.","tags":[],"fact":""},{"name":"Wotton House International School","location":"United Kingdom","type":"International school","known":"International school in the United Kingdom.","tags":[],"fact":""}];
+const MED_MORE = [
+  {"name":"ACSR Government Medical College","location":"Nellore, Andhra Pradesh","type":"Government institution","known":"Medical institution in Nellore, Andhra Pradesh.","tags":[],"fact":"Government medical college at Nellore; MBBS intake 175 a year","figure":{"main":"175","sub":"MBBS seats a year"}},
+  {"name":"Andhra Medical College","location":"Visakhapatnam, Andhra Pradesh","type":"Government institution","known":"Andhra Pradesh's oldest medical college, established in 1923.","tags":["heritage","value"],"fact":"Established in 1923 — Andhra Pradesh's oldest medical college","figure":{"main":"250","sub":"MBBS seats a year"}},
+  {"name":"GEMS Medical College, Srikakulam","location":"Srikakulam, Andhra Pradesh","type":"Medical institution","known":"Medical institution in Srikakulam, Andhra Pradesh.","tags":[],"fact":"Private medical college (Great Eastern Medical School) at Srikakulam"},
+  {"name":"Gauhati Medical College","location":"Guwahati, Assam","type":"Government institution","known":"Assam's premier government medical college (established 1960), the main teaching hospital in Guwahati.","tags":["academics","value"],"fact":"Established in 1960 — Assam's premier government medical college"},
+  {"name":"Silchar Medical College","location":"Silchar, Assam","type":"Government institution","known":"Medical institution in Silchar, Assam.","tags":[],"fact":"Government medical college serving Assam's Barak Valley, at Silchar"},
+  {"name":"Indira Gandhi Institute of Medical Sciences","location":"Patna, Bihar","type":"Government institution","known":"Bihar's autonomous super-speciality institute, established in 1983 at Sheikhpura, Patna.","tags":["academics"],"fact":"Established in 1983 at Sheikhpura, Patna — Bihar's autonomous super-speciality institute"},
+  {"name":"Gopal Narayan Singh University","location":"Sasaram, Bihar","type":"University / deemed university","known":"Medical institution in Sasaram, Bihar.","tags":[],"fact":"Private university at Sasaram; its medical arm is Narayan Medical College & Hospital"},
+  {"name":"Dr. Ram Manohar Lohia Hospital (PGIMER)","location":"New Delhi, Delhi","type":"Government institution","known":"The postgraduate institute attached to Dr. Ram Manohar Lohia Hospital, a major central-government hospital in Delhi.","tags":["academics"],"fact":"Postgraduate institute attached to a major central-government hospital in Delhi"},
+  {"name":"Goa Medical College Bambolim","location":"Bambolim, Goa","type":"Government institution","known":"One of Asia's oldest medical schools (established 1842) and Goa's main government teaching hospital, at Bambolim.","tags":["heritage","value"],"fact":"Founded in 1842 as a Portuguese-era medical school — among Asia's oldest; Goa's main government teaching hospital","figure":{"main":"200","sub":"MBBS seats a year"}},
+  {"name":"AMC MET Medical College","location":"Ahmedabad, Gujarat","type":"Medical institution","known":"Ahmedabad's municipal medical college, attached to L. G. Hospital.","tags":["value"],"fact":"Ahmedabad's municipal medical college, attached to L. G. Hospital"},
+  {"name":"ESIC Medical College and Hospital, Faridabad","location":"Faridabad, Haryana","type":"Medical institution","known":"The ESI Corporation's medical college and hospital at Faridabad, serving insured workers and the general public.","tags":["value"],"fact":"The ESI Corporation's medical college and hospital at Faridabad, serving insured workers and the general public"},
+  {"name":"B. P. S. Government Medical College for Women","location":"Sonipat, Haryana","type":"Government institution","known":"Haryana's government medical college for women, at Khanpur Kalan in Sonipat district.","tags":["value"],"fact":"Haryana's government medical college for women, at Khanpur Kalan, Sonipat district"},
+  {"name":"Maharashi Markandeshwar University, Solan","location":"Solan, Himachal Pradesh","type":"University / deemed university","known":"Medical institution in Solan, Himachal Pradesh.","tags":[],"fact":"Private university at Solan, Himachal Pradesh, with its own medical college and hospital"},
+  {"name":"Government Medical College, Jammu","location":"Jammu, Jammu and Kashmir","type":"Government institution","known":"Medical institution in Jammu, Jammu and Kashmir.","tags":[],"fact":"Government medical college for the Jammu region"},
+  {"name":"Government Medical College, Srinagar","location":"Srinagar, Jammu and Kashmir","type":"Government institution","known":"Kashmir's oldest government medical college (established 1959), attached to SMHS and its associated hospitals.","tags":["heritage","value"],"fact":"Established in 1959 — Kashmir's oldest government medical college, attached to SMHS Hospital"},
+  {"name":"All India Institute of Medical Sciences Deoghar","location":"Deoghar, Jharkhand","type":"Institute of National Importance","known":"Jharkhand's AIIMS, among the newest members of the AIIMS family.","tags":["value"],"fact":"Institute of National Importance"},
+  {"name":"Adichunchanagiri Institute of Medical Science","location":"Nagamangala, Karnataka","type":"Medical institution","known":"A private medical college at Bellur, run by the Adichunchanagiri Math's education trust.","tags":[],"fact":"Private medical college at Bellur, run by the Adichunchanagiri Math's education trust"},
+  {"name":"BGS Global Institute of Medical Sciences","location":"Bengaluru, Karnataka","type":"Medical institution","known":"Medical institution in Bengaluru, Karnataka.","tags":[],"fact":"Private medical college in Bengaluru"},
+  {"name":"BLDE (Deemed to be University) Shri B. M. Patil Medical College, Hospital and Research Centre","location":"Vijayapura, Karnataka","type":"University / deemed university","known":"Medical institution in Vijayapura, Karnataka.","tags":[],"fact":"Deemed-university medical college and research centre at Vijayapura"},
+  {"name":"Amala Institute of Medical Sciences, Thrissur","location":"Thrissur, Kerala","type":"Medical institution","known":"A private medical institute at Thrissur run by the Amala trust, established in 1978.","tags":[],"fact":"Established in 1978; private medical institute run by the Amala trust, Thrissur"},
+  {"name":"Believers Church Medical College Hospital","location":"Thiruvalla, Kerala","type":"Medical institution","known":"Medical institution in Thiruvalla, Kerala.","tags":[],"fact":"Private medical college hospital at Thiruvalla, Kerala"},
+  {"name":"Dr. Moopen's Medical College, Wayanad","location":"Meppadi, Kerala","type":"Medical institution","known":"Medical institution in Meppadi, Kerala.","tags":[],"fact":"Private medical college at Meppadi, in Kerala's Wayanad district"},
+  {"name":"LNCT University","location":"Bhopal, Madhya Pradesh","type":"University / deemed university","known":"Medical institution in Bhopal, Madhya Pradesh.","tags":[],"fact":"Private university at Bhopal; its medical arm is LN Medical College"},
+  {"name":"All India Institute of Medical Sciences (AIIMS), Nagpur","location":"Nagpur, Maharashtra","type":"Institute of National Importance","known":"Maharashtra's AIIMS, at MIHAN in Nagpur, among the newer AIIMS.","tags":["value"],"fact":"Institute of National Importance"},
+  {"name":"Bharati Vidyapeeth (Deemed to be University) Medical College, Pune","location":"Pune, Maharashtra","type":"University / deemed university","known":"Bharati Vidyapeeth's medical college at Dhankawadi, Pune, established in 1989.","tags":[],"fact":"Established in 1989 at Dhankawadi, Pune"},
+  {"name":"Regional Institute of Medical Sciences","location":"Imphal, Manipur","type":"Government institution","known":"The North-East's regional postgraduate medical institute (established 1972) at Lamphelpat, Imphal.","tags":["academics"],"fact":"Established in 1972 — the North-East's regional postgraduate medical institute, at Lamphelpat, Imphal"},
+  {"name":"SCB Medical College and Hospital","location":"Cuttack, Odisha","type":"Government institution","known":"Odisha's oldest and largest government medical college, established in 1944.","tags":["heritage","value"],"fact":"Established in 1944 — Odisha's oldest and largest government medical college","figure":{"main":"250","sub":"MBBS seats a year"}},
+  {"name":"Pondicherry Institute of Medical Sciences","location":"Kalapet, Puducherry","type":"Medical institution","known":"Medical institution in Kalapet, Puducherry.","tags":[],"fact":"Private medical institute at Kalapet, Puducherry"},
+  {"name":"Sri Manakula Vinayagar Medical College and Hospital","location":"Puducherry","type":"Medical institution","known":"Medical institution in Puducherry.","tags":[],"fact":"Private medical college and hospital in Puducherry"},
+  {"name":"Government Medical College, Amritsar","location":"Amritsar, Punjab","type":"Government institution","known":"A Punjab government medical college (established 1943), attached to Guru Nanak Dev Hospital.","tags":["heritage","value"],"fact":"Established in 1943; attached to Guru Nanak Dev Hospital, Amritsar"},
+  {"name":"Adesh University","location":"Bathinda, Punjab","type":"University / deemed university","known":"Medical institution in Bathinda, Punjab.","tags":[],"fact":"Private university at Bathinda; its medical arm is Adesh Institute of Medical Sciences & Research"},
+  {"name":"Dr. S. N. Medical College and Hospital","location":"Jodhpur, Rajasthan","type":"Government institution","known":"Western Rajasthan's main government medical college (established 1965), attached to Mahatma Gandhi Hospital, Jodhpur.","tags":["value"],"fact":"Established in 1965; attached to Mahatma Gandhi Hospital, Jodhpur"},
+  {"name":"Sikkim Manipal Institute of Medical Sciences (SMIMS)","location":"Gangtok, Sikkim","type":"Medical institution","known":"Sikkim's only medical college, part of Sikkim Manipal University at Tadong, Gangtok.","tags":[],"fact":"Sikkim's only medical college, part of Sikkim Manipal University at Tadong, Gangtok"},
+  {"name":"Dhanalakshmi Srinivasan Medical College and Hospital, Perambalur","location":"Perambalur, Tamil Nadu","type":"Medical institution","known":"Medical institution in Perambalur, Tamil Nadu.","tags":[],"fact":"Private medical college and hospital at Perambalur, Tamil Nadu"},
+  {"name":"Dr. M. G. R. Educational and Research Institute","location":"Chennai, Tamil Nadu","type":"Medical institution","known":"A Chennai deemed university whose medical college teaches at Velappanchavadi.","tags":[],"fact":"Chennai deemed university; its medical college (ACS) teaches at Velappanchavadi"},
+  {"name":"Apollo Institute of Medical Sciences and Research - Hyderabad","location":"Hyderabad, Telangana","type":"Medical institution","known":"The Apollo group's medical college at Jubilee Hills, Hyderabad, linked to Apollo Hospitals.","tags":[],"fact":"The Apollo group's medical college at Jubilee Hills, Hyderabad"},
+  {"name":"Chalmeda Ananda Rao Institute of Medical Sciences, Karimnagar","location":"Karimnagar, Telangana","type":"Medical institution","known":"Medical institution in Karimnagar, Telangana.","tags":[],"fact":"Private medical college at Karimnagar, Telangana"},
+  {"name":"All India Institute of Medical Sciences, Raebareli","location":"Raebareli, Uttar Pradesh","type":"Institute of National Importance","known":"Uttar Pradesh's second AIIMS, at Munshiganj in Raebareli.","tags":["value"],"fact":"Institute of National Importance"},
+  {"name":"Bareilly International University","location":"Bareilly, Uttar Pradesh","type":"University / deemed university","known":"Medical institution in Bareilly, Uttar Pradesh.","tags":[],"fact":"Private university at Bareilly; its medical arm is Rohilkhand Medical College & Hospital"},
+  {"name":"Shri Guru Ram Rai University","location":"Dehradun, Uttarakhand","type":"University / deemed university","known":"A private university in Dehradun whose medical institute trains at Patel Nagar.","tags":[],"fact":"Private university in Dehradun; its medical institute trains at Patel Nagar"},
+  {"name":"Swami Rama Himalayan University","location":"Dehradun, Uttarakhand","type":"University / deemed university","known":"A private university at Jolly Grant, Dehradun, whose Himalayan Institute hospital is a major Uttarakhand teaching facility.","tags":[],"fact":"Private university at Jolly Grant, Dehradun; its Himalayan Institute hospital is a major Uttarakhand teaching facility"},
+  {"name":"ESI Medical College and Hospital, Joka","location":"Kolkata, West Bengal","type":"Medical institution","known":"The ESI Corporation's medical college and postgraduate institute at Joka, Kolkata.","tags":["value"],"fact":"The ESI Corporation's medical college and postgraduate institute at Joka, Kolkata","figure":{"main":"150","sub":"MBBS seats a year"}},
+  {"name":"Nil Ratan Sircar Medical College, Kolkata","location":"Kolkata, West Bengal","type":"Government institution","known":"One of Kolkata's historic government medical colleges (established 1948), near Sealdah.","tags":["heritage","value"],"fact":"Established in 1948 — one of Kolkata's historic government medical colleges, near Sealdah","figure":{"main":"250","sub":"MBBS seats a year"}},
+];
 
-const BOARDING_SCHOOLS = [{"name":"Bosworth Independent School","location":"West Northamptonshire","type":"Independent boarding school","known":"Boarding school in West Northamptonshire for ages 11–22, co-educational.","tags":["boarding"],"fact":"Ages 11–22; Mixed; Boarding school"},{"name":"Brooke House College","location":"Market Harborough, Leicestershire","type":"Independent boarding school","known":"Boarding school in Market Harborough, Leicestershire for ages 11–19, co-educational.","tags":["boarding"],"fact":"Ages 11–19; Mixed; Boarding school"},{"name":"Darul Uloom Leicester","location":"Leicester","type":"Independent boarding school","known":"Boarding school in Leicester for ages 11–23, for boys.","tags":["boarding"],"fact":"Ages 11–23; Boys; Boarding school"},{"name":"Jamia Al-Hudaa Residential College","location":"Nottingham","type":"Independent boarding school","known":"Boarding school in Nottingham for ages 11–19, for girls.","tags":["boarding"],"fact":"Ages 11–19; Girls; Boarding school"},{"name":"Abbey College Cambridge","location":"Cambridgeshire","type":"Independent boarding school","known":"Boarding school in Cambridgeshire for ages 12–21, co-educational.","tags":["boarding"],"fact":"Ages 12–21; Mixed; Boarding school"},{"name":"Aldenham School","location":"Elstree, Hertfordshire","type":"Independent boarding school","known":"A day and boarding school in Hertfordshire, founded in 1597.","tags":["boarding","heritage"],"fact":"Ages 3–19; Mixed; Boarding school"},{"name":"Aldwickbury School","location":"Hertfordshire","type":"Independent boarding school","known":"Boarding school in Hertfordshire for ages 3–13, co-educational.","tags":["boarding"],"fact":"Ages 3–13; Mixed; Boarding school"},{"name":"Barnardiston Hall Preparatory School","location":"Haverhill, Suffolk","type":"Independent boarding school","known":"Boarding school in Haverhill, Suffolk for ages 1–13, co-educational.","tags":["boarding"],"fact":"Ages 1–13; Mixed; Boarding school"},{"name":"DLD College","location":"Lambeth","type":"Independent boarding school","known":"Boarding school in Lambeth for ages 13–21, co-educational.","tags":["boarding"],"fact":"Ages 13–21; Mixed; Boarding school"},{"name":"Darul Uloom London School","location":"Bromley","type":"Independent boarding school","known":"Boarding school in Bromley for ages 11–19, for boys.","tags":["boarding"],"fact":"Ages 11–19; Boys; Boarding school"},{"name":"David Game College","location":"City of London","type":"Independent boarding school","known":"Boarding school in City of London for ages 13–22, co-educational.","tags":["boarding"],"fact":"Ages 13–22; Mixed; Boarding school"},{"name":"Dulwich College","location":"London, Southwark","type":"Independent boarding school","known":"A boys' day and boarding school in south London, founded in 1619 by the actor Edward Alleyn.","tags":["boarding","heritage"],"fact":""},{"name":"Barnard Castle School","location":"Barnard Castle, County Durham","type":"Independent boarding school","known":"A day and boarding school in County Durham, founded in 1883.","tags":["boarding"],"fact":"Ages 4–19; Mixed; Boarding school"},{"name":"Durham Cathedral Schools Foundation","location":"County Durham","type":"Independent boarding school","known":"Boarding school in County Durham for ages 3–18, co-educational.","tags":["boarding"],"fact":"Ages 3–18; Mixed; Boarding school"},{"name":"Longridge Towers School","location":"Berwick-upon-Tweed, Northumberland","type":"Independent boarding school","known":"Boarding school in Berwick-upon-Tweed, Northumberland for ages 3–19, co-educational.","tags":["boarding"],"fact":"Ages 3–19; Mixed; Boarding school"},{"name":"Mowden Hall School","location":"Stocksfield, Northumberland","type":"Independent boarding school","known":"Boarding school in Stocksfield, Northumberland for ages 2–13, co-educational.","tags":["boarding"],"fact":"Ages 2–13; Mixed; Boarding school"},{"name":"Abbey College Manchester","location":"Manchester","type":"Independent boarding school","known":"Boarding school in Manchester for ages 14–23, co-educational.","tags":["boarding"],"fact":"Ages 14–23; Mixed; Boarding school"},{"name":"Abrar Academy","location":"Preston, Lancashire","type":"Independent boarding school","known":"Boarding school in Preston, Lancashire for ages 11–21, for boys.","tags":["boarding"],"fact":"Ages 11–21; Boys; Boarding school"},{"name":"Al Jamiah Al Islamiyyah","location":"Bolton","type":"Independent boarding school","known":"Boarding school in Bolton for ages 11–25, for boys.","tags":["boarding"],"fact":"Ages 11–25; Boys; Boarding school"},{"name":"Casterton, Sedbergh Preparatory School","location":"Westmorland and Furness","type":"Independent boarding school","known":"Boarding school in Westmorland and Furness for ages 2–13, co-educational.","tags":["boarding"],"fact":"Ages 2–13; Mixed; Boarding school"},{"name":"ACS Cobham International School","location":"Cobham, Surrey","type":"Independent boarding school","known":"Part of the ACS International Schools group.","tags":["boarding"],"fact":"Ages 2–18; Mixed; Boarding school"},{"name":"Abingdon School","location":"Abingdon, Oxfordshire","type":"Independent boarding school","known":"Boarding school in Abingdon, Oxfordshire for ages 4–19, co-educational.","tags":["boarding"],"fact":"Ages 4–19; Mixed; Boarding school"},{"name":"Aldro","location":"Surrey","type":"Independent boarding school","known":"Boarding school in Surrey for ages 3–13, co-educational.","tags":["boarding"],"fact":"Ages 3–13; Mixed; Boarding school"},{"name":"Amesbury School","location":"Surrey","type":"Independent boarding school","known":"Boarding school in Surrey for ages 2–13, co-educational.","tags":["boarding"],"fact":"Ages 2–13; Mixed; Boarding school"},{"name":"All Hallows School","location":"Shepton Mallet, Somerset","type":"Independent boarding school","known":"Boarding school in Shepton Mallet, Somerset for ages 3–13, co-educational.","tags":["boarding"],"fact":"Ages 3–13; Mixed; Boarding school"},{"name":"Badminton School","location":"Bristol, Bristol, City of","type":"Independent boarding school","known":"A girls' day and boarding school in Bristol, founded in 1858.","tags":["boarding"],"fact":"Ages 3–19; Girls; Boarding school"},{"name":"Bath Academy","location":"Bath, Bath and North East Somerset","type":"Independent boarding school","known":"Boarding school in Bath, Bath and North East Somerset for ages 14–19, co-educational.","tags":["boarding"],"fact":"Ages 14–19; Mixed; Boarding school"},{"name":"Beaudesert Park School","location":"Stroud, Gloucestershire","type":"Independent boarding school","known":"Boarding school in Stroud, Gloucestershire for ages 3–13, co-educational.","tags":["boarding"],"fact":"Ages 3–13; Mixed; Boarding school"},{"name":"Abbey College in Malvern","location":"Malvern, Worcestershire","type":"Independent boarding school","known":"Boarding school in Malvern, Worcestershire for ages 14–19, co-educational.","tags":["boarding"],"fact":"Ages 14–19; Mixed; Boarding school"},{"name":"Adcote School for Girls","location":"Shrewsbury, Shropshire","type":"Independent boarding school","known":"Boarding school in Shrewsbury, Shropshire for ages 4–18, for girls.","tags":["boarding"],"fact":"Ages 4–18; Girls; Boarding school"},{"name":"Bilton Grange School","location":"Rugby, Warwickshire","type":"Independent boarding school","known":"Boarding school in Rugby, Warwickshire for ages 3–14, co-educational.","tags":["boarding"],"fact":"Ages 3–14; Mixed; Boarding school"},{"name":"Bredon School","location":"Tewkesbury, Worcestershire","type":"Independent boarding school","known":"Boarding school in Tewkesbury, Worcestershire for ages 7–21, co-educational.","tags":["boarding"],"fact":"Ages 7–21; Mixed; Boarding school"},{"name":"Ackworth School","location":"West Yorkshire, Wakefield","type":"Independent boarding school","known":"A Quaker day and boarding school in West Yorkshire, founded in 1779.","tags":["boarding","heritage"],"fact":"Ages 2–19; Mixed; Boarding school"},{"name":"Ampleforth College","location":"York, North Yorkshire","type":"Independent boarding school","known":"A Catholic boarding school in North Yorkshire, long associated with the Benedictine community at Ampleforth Abbey.","tags":["boarding"],"fact":"Ages 11–19; Mixed; Boarding school"},{"name":"Aysgarth School","location":"Bedale, North Yorkshire","type":"Independent boarding school","known":"Boarding school in Bedale, North Yorkshire for ages 2–14, co-educational.","tags":["boarding"],"fact":"Ages 2–14; Mixed; Boarding school"},{"name":"Raffles American School","location":"Iskandar Puteri, Johor, Malaysia","type":"Boarding school","known":"Boarding school in Iskandar Puteri, Johor, Malaysia.","tags":["boarding"],"fact":""},{"name":"Alzar School Coyhaique","location":"Coyhaique, Patagonia, Chile","type":"Boarding school","known":"Boarding school in Coyhaique, Patagonia, Chile.","tags":["boarding"],"fact":""},{"name":"Branksome Hall","location":"Toronto, Ontario, Canada","type":"Boarding school","known":"A girls' school in Toronto, founded in 1903; an IB World School with boarding in the senior grades.","tags":["boarding"],"fact":""},{"name":"School for Ethics and Global Leadership","location":"Washington, DC, United States","type":"Boarding school","known":"One-semester residential programme for US high-school juniors, headquartered in Washington, DC, with further campuses in Johannesburg (opened 2020) and London (opened fall 2023). Counted once in this guide.","tags":["boarding"],"fact":""},{"name":"Hokkaido International School","location":"Sapporo, Hokkaido, Japan","type":"Boarding school","known":"Private co-educational day and boarding school in Sapporo; the dormitory takes about 40 students, with boarding for the secondary grades.","tags":["boarding"],"fact":""},{"name":"Ridley College","location":"St. Catharines, Ontario, Canada","type":"Boarding school","known":"Co-educational day and boarding school in St. Catharines, Ontario, founded in 1889; boarding from Grade 6 to Grade 12, and an IB continuum school.","tags":["boarding"],"fact":""},{"name":"The Bishop Strachan School","location":"Toronto, Ontario, Canada","type":"Boarding school","known":"A girls' school in Toronto founded in 1867; an IB World School with boarding in the senior grades.","tags":["boarding"],"fact":""},{"name":"Rosseau Lake College","location":"Rosseau, Ontario, Canada","type":"Boarding school","known":"A boarding school on Lake Rosseau in Ontario's Muskoka region, founded in 1967.","tags":["boarding"],"fact":""},{"name":"Balmoral Hall School","location":"Winnipeg, Manitoba, Canada","type":"Boarding school","known":"A girls' day and boarding school in Winnipeg, Manitoba, founded in 1901.","tags":["boarding"],"fact":""},{"name":"St. Michaels University School","location":"Victoria, British Columbia, Canada","type":"Boarding school","known":"Boarding school in Victoria, British Columbia, Canada.","tags":["boarding"],"fact":""},{"name":"TASIS American School in Switzerland","location":"Montagnola, , Switzerland","type":"Boarding school","known":"An American day and boarding school at Montagnola near Lugano, founded in 1956.","tags":["boarding"],"fact":""},{"name":"Shawnigan Lake School","location":"Shawnigan Lake, British Columbia, Canada","type":"Boarding school","known":"A boarding school on Vancouver Island, British Columbia, founded in 1916.","tags":["boarding"],"fact":""},{"name":"Canadian Academy","location":"Kobe, Hyogo, Japan","type":"Boarding school","known":"Pre-K to Grade 12 day and boarding school on Rokko Island, Kobe, founded in 1913; boarding is small-scale, in Gloucester House, for high-school grades.","tags":["boarding"],"fact":""},{"name":"Cushing Academy","location":"Ashburnham, Massachusetts, United States","type":"Boarding school","known":"Founded in 1865 in Ashburnham, Massachusetts.","tags":["boarding"],"fact":""},{"name":"Asheville School","location":"Asheville, North Carolina, United States","type":"Boarding school","known":"Founded in 1900 in Asheville, North Carolina.","tags":["boarding"],"fact":""},{"name":"Grand River Academy","location":"Austinburg, Ohio, United States","type":"Boarding school","known":"A boys' boarding school in Austinburg, Ohio, founded in 1831.","tags":["boarding"],"fact":""},{"name":"Simon’s Rock at Bard College","location":"Barrytown, New York, United States","type":"Early-college boarding programme","known":"An early-college institution (higher education), not a school-age boarding school; moved from Great Barrington, Massachusetts to Bard’s Massena Campus in Barrytown, New York in fall 2025.","tags":["boarding"],"fact":""},{"name":"Hyde School (ME)","location":"Bath, Maine, United States","type":"Boarding school","known":"Boarding school in Bath, Maine, United States.","tags":["boarding"],"fact":""},{"name":"The Webb School (TN)","location":"Bell Buckle, Tennessee, United States","type":"Boarding school","known":"A day and boarding school in Bell Buckle, Tennessee, founded in 1870.","tags":["boarding"],"fact":""},{"name":"Colorado Rocky Mountain School","location":"Carbondale, Colorado, United States","type":"Boarding school","known":"A boarding school in Carbondale, Colorado, founded in 1953, known for outdoor and work programmes.","tags":["boarding"],"fact":""},{"name":"Cheshire Academy","location":"Cheshire, Connecticut, United States","type":"Boarding school","known":"Founded in 1794 in Cheshire, Connecticut, one of the oldest boarding schools in the United States.","tags":["boarding","heritage"],"fact":""},{"name":"The Webb Schools (CA)","location":"Claremont, California, United States","type":"Boarding school","known":"Day and boarding schools in Claremont, California, founded in 1922.","tags":["boarding"],"fact":""},{"name":"St. Paul's School","location":"Concord, New Hampshire, United States","type":"Boarding school","known":"Founded in 1856 in Concord, New Hampshire, an Episcopal school where every student boards.","tags":["boarding"],"fact":""},{"name":"The Storm King School","location":"Cornwall-on-Hudson, New York, United States","type":"Boarding school","known":"A boarding school in Cornwall-on-Hudson, New York, founded in 1867.","tags":["boarding"],"fact":""},{"name":"Deerfield Academy","location":"Deerfield, Massachusetts, United States","type":"Boarding school","known":"Founded in 1797 in Deerfield, Massachusetts.","tags":["boarding","heritage"],"fact":""},{"name":"St. John's Northwestern Academy","location":"Delafield, Wisconsin, United States","type":"Boarding school","known":"A military boarding school in Delafield, Wisconsin, founded in 1884.","tags":["boarding"],"fact":""},{"name":"Foxcroft Academy","location":"Dover-Foxcroft, Maine, United States","type":"Boarding school","known":"Boarding school in Dover-Foxcroft, Maine, United States.","tags":["boarding"],"fact":""},{"name":"Ross School","location":"East Hampton, New York, United States","type":"Boarding school","known":"Boarding school in East Hampton, New York, United States.","tags":["boarding"],"fact":""},{"name":"Phillips Exeter Academy","location":"Exeter, New Hampshire, United States","type":"Boarding school","known":"Founded in 1781 in Exeter, New Hampshire, one of the oldest and best-known boarding schools in the United States.","tags":["boarding","heritage"],"fact":""},{"name":"Miss Porter's School","location":"Farmington, Connecticut, United States","type":"Boarding school","known":"A girls' boarding school in Farmington, Connecticut, founded in 1843.","tags":["boarding"],"fact":""},{"name":"Fork Union Military Academy","location":"Fork Union, Virginia, United States","type":"Boarding school","known":"A military boarding school for boys in Fork Union, Virginia, founded in 1898.","tags":["boarding"],"fact":""},{"name":"Riverside Preparatory Academy","location":"Gainesville, Georgia, United States","type":"Boarding school","known":"A military boarding school for boys in Gainesville, Georgia.","tags":["boarding"],"fact":""},{"name":"Hebron Academy","location":"Hebron, Maine, United States","type":"Boarding school","known":"Founded in 1804 in Hebron, Maine.","tags":["boarding"],"fact":""},{"name":"The Peddie School","location":"Hightstown, New Jersey, United States","type":"Boarding school","known":"Boarding school in Hightstown, New Jersey, United States.","tags":["boarding"],"fact":""},{"name":"Holderness School","location":"Holderness, New Hampshire, United States","type":"Boarding school","known":"Founded in 1879 near Plymouth, New Hampshire, an Episcopal boarding school.","tags":["boarding"],"fact":""},{"name":"Kamehameha Schools","location":"Honolulu, Hawaii, United States","type":"Boarding school","known":"A private school system in Hawai'i serving Native Hawaiian students, founded in 1887 under the will of Bernice Pauahi Bishop.","tags":["boarding"],"fact":""},{"name":"Idyllwild Arts Academy","location":"Idyllwild, California, United States","type":"Boarding school","known":"A boarding arts high school in the San Jacinto Mountains of California.","tags":["boarding"],"fact":""},{"name":"Indian Springs School","location":"Indian Springs, Alabama, United States","type":"Boarding school","known":"A day and boarding school near Birmingham, Alabama, founded in 1952.","tags":["boarding"],"fact":""},{"name":"Interlochen Arts Academy","location":"Interlochen, Michigan, United States","type":"Boarding school","known":"A boarding arts school in Michigan, part of the Interlochen Center for the Arts.","tags":["boarding"],"fact":""},{"name":"Hawai'i Preparatory Academy","location":"Kamuela, Hawaii, United States","type":"Boarding school","known":"A day and boarding school on Hawai'i Island, founded in 1949.","tags":["boarding"],"fact":""},{"name":"La Lumiere School","location":"La Porte, Indiana, United States","type":"Boarding school","known":"Boarding school in La Porte, Indiana, United States.","tags":["boarding"],"fact":""},{"name":"Lake Forest Academy","location":"Lake Forest, Illinois, United States","type":"Boarding school","known":"Founded in 1857 in Lake Forest, Illinois.","tags":["boarding"],"fact":""},{"name":"The Hotchkiss School","location":"Lakeville, Connecticut, United States","type":"Boarding school","known":"Founded in 1891 in Lakeville, Connecticut.","tags":["boarding"],"fact":""},{"name":"The Lawrenceville School","location":"Lawrenceville, New Jersey, United States","type":"Boarding school","known":"Founded in 1810 in New Jersey, one of the oldest boarding schools in the United States.","tags":["boarding"],"fact":""},{"name":"Tabor Academy","location":"Marion, Massachusetts, United States","type":"Boarding school","known":"A boarding school on the Massachusetts coast at Marion, founded in 1876, known as the School by the Sea.","tags":["boarding"],"fact":""},{"name":"St. Mary's School (OR)","location":"Medford, Oregon, United States","type":"Boarding school","known":"Boarding school in Medford, Oregon, United States.","tags":["boarding"],"fact":""},{"name":"Mercersburg Academy","location":"Mercersburg, Pennsylvania, United States","type":"Boarding school","known":"Boarding school in Mercersburg, Pennsylvania, United States.","tags":["boarding"],"fact":""},{"name":"Kimball Union Academy","location":"Meriden, New Hampshire, United States","type":"Boarding school","known":"Founded in 1813 in Meriden, New Hampshire.","tags":["boarding"],"fact":""},{"name":"Foxcroft School","location":"Middleburg, Virginia, United States","type":"Boarding school","known":"A girls' boarding school in Middleburg, Virginia, founded in 1914.","tags":["boarding"],"fact":""},{"name":"Westover School","location":"Middlebury, Connecticut, United States","type":"Boarding school","known":"A girls' boarding school in Middlebury, Connecticut, founded in 1909.","tags":["boarding"],"fact":""},{"name":"Millbrook School","location":"Millbrook, New York, United States","type":"Boarding school","known":"A boarding school in Millbrook, New York, founded in 1931.","tags":["boarding"],"fact":""},{"name":"Santa Catalina School","location":"Monterey, California, United States","type":"Boarding school","known":"A Catholic girls' boarding school in Monterey, California, founded in 1950.","tags":["boarding"],"fact":""},{"name":"Wasatch Academy","location":"Mount Pleasant, Utah, United States","type":"Boarding school","known":"A boarding school in Mount Pleasant, Utah, founded in 1875.","tags":["boarding"],"fact":""},{"name":"Walnut Hill School For The Arts","location":"Natick, Massachusetts, United States","type":"Boarding school","known":"An arts boarding school in Natick, Massachusetts, affiliated with the New England Conservatory.","tags":["boarding"],"fact":""},{"name":"Solebury School","location":"New Hope, Pennsylvania, United States","type":"Boarding school","known":"Boarding school in New Hope, Pennsylvania, United States.","tags":["boarding"],"fact":""},{"name":"Darrow School","location":"New Lebanon, New York, United States","type":"Boarding school","known":"A boarding school in New Lebanon, New York, on the historic Mount Lebanon Shaker village site.","tags":["boarding"],"fact":""},{"name":"Canterbury School","location":"New Milford, Connecticut, United States","type":"Boarding school","known":"A Catholic boarding school in New Milford, Connecticut, founded in 1915.","tags":["boarding"],"fact":""},{"name":"St. Thomas Choir School","location":"New York, New York, United States","type":"Boarding school","known":"A boarding choir school in New York City for boys in grades 3 to 8, attached to Saint Thomas Church Fifth Avenue.","tags":["boarding"],"fact":""},{"name":"St. George's School (RI)","location":"Newport, Rhode Island, United States","type":"Boarding school","known":"An Episcopal boarding school in Middletown, Rhode Island, founded in 1896.","tags":["boarding"],"fact":""},{"name":"George School","location":"Newtown, Pennsylvania, United States","type":"Boarding school","known":"A Quaker day and boarding school in Newtown, Pennsylvania, founded in 1893.","tags":["boarding"],"fact":""},{"name":"Besant Hill School","location":"Ojai, California, United States","type":"Boarding school","known":"A boarding school in Ojai, California, founded in 1927.","tags":["boarding"],"fact":""},{"name":"Trinity-Pawling School","location":"Pawling, New York, United States","type":"Boarding school","known":"A boys' boarding school in Pawling, New York, founded in 1907.","tags":["boarding"],"fact":""},{"name":"The Pennington School","location":"Pennington, New Jersey, United States","type":"Boarding school","known":"A day and boarding school in Pennington, New Jersey, founded in 1838.","tags":["boarding"],"fact":""},{"name":"Shady Side Academy","location":"Pittsburgh, Pennsylvania, United States","type":"Boarding school","known":"Boarding school in Pittsburgh, Pennsylvania, United States.","tags":["boarding"],"fact":""}];
+const GINTL_TOP30 = [
+  {"name":"North London Collegiate School","location":"London, United Kingdom","type":"IB + A-level","known":"Girls' day school in Edgware offering both A-level and the IB Diploma; the highest IB average in this list's scope.","tags":[],"fact":"Founded 1850; girls' day school in Edgware offering both A-level and the IB Diploma (IB offered since 2004), with a 30-acre campus.","figure":{"main":"42.9","sub":"IB average · 2025"},"why":"The highest evidenced IB average in the list's scope — 42.9 in 2025, alongside 86.1% A*–A at A-level.","stats":{"campus":"30-acre campus in Edgware"}},
+  {"name":"King's College School, Wimbledon","location":"London, United Kingdom","type":"IB + A-level","known":"Boys' school with a mixed sixth form in Wimbledon, publishing an IB average of 42.2 on a cohort of 53.","tags":[],"fact":"Founded 1829 by royal charter as the junior department of King's College London; named IB School of the Year 2025.","figure":{"main":"42.2","sub":"IB average · 2025 · cohort 53"},"why":"42.2 on a published cohort of 53 candidates — the strongest evidenced figure with a disclosed cohort at the very top."},
+  {"name":"Godolphin & Latymer School","location":"London, United Kingdom","type":"IB + A-level","known":"Hammersmith girls' school offering A-level and the IB Diploma side by side.","tags":[],"fact":"Founded 1861; Hammersmith girls' school offering A-level and IB Diploma side by side.","figure":{"main":"41.7","sub":"IB average · 2025"},"why":"An IB average of 41.7 in 2025 — third-highest in the list, from a school that also runs a full A-level stream."},
+  {"name":"Amman Academy","location":"Amman, Jordan","type":"IB continuum (bilingual)","known":"Jordan's highest-IB-average school across consecutive years, in Khalda, Amman.","tags":[],"fact":"Founded 1991 in Khalda, Amman; an IB World School since 2006 and Jordan's highest-IB-average school across consecutive years.","figure":{"main":"41.6","sub":"IB average · 2025"},"why":"The highest IB average outside the UK in the top 30 — 41.6 in both 2024 and 2025, with 79% of pupils at 40+."},
+  {"name":"Ardingly College","location":"Haywards Heath, United Kingdom","type":"IB + A-level","known":"Sussex boarding and day school whose IB average jumped to 40.1 in 2025.","tags":["boarding"],"fact":"Founded 1858; Sussex boarding/day school whose IB average jumped to 40.1 in 2025.","figure":{"main":"40.1","sub":"IB average · 2025"},"why":"An IB average of 40.1 in 2025 — the strongest figure from a traditional boarding school in the top 30."},
+  {"name":"Bromsgrove School","location":"Bromsgrove, United Kingdom","type":"IB + A-level","known":"One of England's oldest schools, offering the IB alongside A-level.","tags":["boarding","heritage"],"fact":"Founded 1553; one of England's oldest schools, offering IB alongside A-level.","figure":{"main":"39.8","sub":"IB average · 2025"},"why":"39.8 in 2025 from a large, long-established boarding school — depth of cohort behind the number."},
+  {"name":"New PORG Prague","location":"Prague, Czech Republic","type":"IB","known":"Prague bilingual gymnasium recording the highest IB average in the European table for 2026 — on a small cohort of 25.","tags":[],"fact":"Prague bilingual gymnasium; recorded Europe's highest tabled IB average in 2026 (39.5) on a small cohort of 25.","figure":{"main":"39.5","sub":"IB average · 2026 · cohort 25"},"why":"Europe's highest tabled IB average in 2026 (39.5) — placed with its small cohort of 25 printed beside the figure."},
+  {"name":"Sevenoaks School","location":"Sevenoaks, United Kingdom","type":"IB only at sixth form","known":"All-IB at sixth form — every sixth-former takes the Diploma, 245 of them in 2025.","tags":["boarding","heritage"],"fact":"Founded 1432; all-IB at sixth form since it phased out A-levels — every sixth-former takes the Diploma, 245 of them in 2025.","figure":{"main":"39.4","sub":"IB average · 2025 · cohort 245"},"why":"39.4 across 245 candidates — the largest cohort at this level in the top 30, so the average carries unusual weight."},
+  {"name":"The Abbey School","location":"Reading, United Kingdom","type":"IB + A-level","known":"Reading girls' school with an IB average matching Sevenoaks in 2025.","tags":[],"fact":"Founded 1887; Reading girls' school with an IB average matching Sevenoaks in 2025 (39.4).","figure":{"main":"39.4","sub":"IB average · 2025"},"why":"An IB average of 39.4 in 2025, level with Sevenoaks, from its dual IB/A-level sixth form."},
+  {"name":"Wellington College","location":"Crowthorne, United Kingdom","type":"IB + A-level","known":"Founded as a national memorial to the Duke of Wellington; IB and A-level at Crowthorne.","tags":["boarding","heritage"],"fact":"Founded 1859 as a national memorial to the Duke of Wellington; IB + A-level at Crowthorne.","figure":{"main":"39.1","sub":"IB average · 2025"},"why":"39.1 in 2025 from one of England's largest boarding schools, running IB and A-level in parallel."},
+  {"name":"The British School of Milan","location":"Milan, Italy","type":"British + IB","known":"Milan's British school (the Sir James Henderson School), with an IB average of 39.1 in 2026.","tags":[],"fact":"Milan's British school (the Sir James Henderson School); IB average 39.1 in 2026 on a cohort of 60.","figure":{"main":"39.1","sub":"IB average · 2026 · cohort 60"}},
+  {"name":"Brighton College","location":"Brighton, United Kingdom","type":"British (A-level)","known":"A UK independent college with a large international boarding intake; it offers no IB — its place rests on published A-level outcomes of 85% A*–A in 2025.","tags":["boarding"],"fact":"Founded 1845; Brighton's co-educational independent college — 49% of its 2025 A-level grades were A*.","figure":{"main":"85%","sub":"A-level A*–A · 2025 ◆"}},
+  {"name":"Cheltenham Ladies' College","location":"Cheltenham, United Kingdom","type":"IB + A-level","known":"Girls' boarding and day school offering IB and A-level.","tags":["boarding"],"fact":"Founded 1854; girls' boarding/day school offering IB and A-level.","figure":{"main":"38.9","sub":"IB average · 2025"}},
+  {"name":"Whitgift School","location":"London, United Kingdom","type":"IB + A-level","known":"Croydon boys' school offering IB and A-level.","tags":[],"fact":"Founded 1596 by Archbishop John Whitgift; Croydon boys' school offering IB and A-level.","figure":{"main":"38.9","sub":"IB average · 2025"}},
+  {"name":"King Edward's School, Birmingham","location":"Birmingham, United Kingdom","type":"IB + A-level","known":"Birmingham boys' school teaching the IB Diploma alongside A-level.","tags":[],"fact":"Founded 1552; Birmingham boys' school that teaches the IB Diploma alongside A-level.","figure":{"main":"38.2","sub":"IB average · 2025"}},
+  {"name":"ACS Athens","location":"Athens, Greece","type":"IB + American","known":"Athens' American community school, with an IB average of 38.0 in 2026 on a cohort of 80.","tags":[],"fact":"Founded 1945; Athens' American community school, IB average 38.0 in 2026 on a cohort of 80.","figure":{"main":"38.0","sub":"IB average · 2026 · cohort 80"}},
+  {"name":"St George's British International School, Düsseldorf","location":"Düsseldorf, Germany","type":"British + IB","known":"British-curriculum school in Düsseldorf recording an IB average of 38.0 in 2026.","tags":[],"fact":"British-curriculum school in Düsseldorf recording an IB average of 38.0 in 2026.","figure":{"main":"38.0","sub":"IB average · 2026 · cohort 38"}},
+  {"name":"Brentwood School","location":"Brentwood, United Kingdom","type":"IB + A-level","known":"Essex day and boarding school offering IB and A-level.","tags":["boarding"],"fact":"Founded 1557; Essex day/boarding school offering IB and A-level.","figure":{"main":"38.0","sub":"IB average · 2025"}},
+  {"name":"Fettes College","location":"Edinburgh, United Kingdom","type":"IB + A-level","known":"Edinburgh boarding school offering IB, A-level and GCSE pathways.","tags":["boarding"],"fact":"Founded 1870; Edinburgh boarding school offering IB, A-level and GCSE pathways.","figure":{"main":"37.5","sub":"IB average · 2025"}},
+  {"name":"St Louis School","location":"Milan, Italy","type":"British + IB","known":"Milan British/IB school with the largest cohort (118) in the European top band in 2026.","tags":[],"fact":"Milan British/IB school with the largest cohort (118) in the European table's top band in 2026.","figure":{"main":"37.5","sub":"IB average · 2026 · cohort 118"}},
+  {"name":"École Jeannine Manuel, Paris","location":"Paris, France","type":"IB + French Baccalauréat","known":"Paris bilingual school offering the IB and the French Baccalauréat.","tags":[],"fact":"Founded 1954; Paris bilingual school offering the IB and the French Baccalauréat.","figure":{"main":"37.3","sub":"IB average · 2026 · cohort 54"}},
+  {"name":"Campion School","location":"Athens, Greece","type":"British + IB","known":"British-curriculum school in Pallini, Athens, offering the IB Diploma.","tags":[],"fact":"Founded 1970; British-curriculum school in Pallini, Athens, offering the IB Diploma.","figure":{"main":"37.2","sub":"IB average · 2026 · cohort 52"}},
+  {"name":"Haileybury","location":"Hertford, United Kingdom","type":"IB + A-level","known":"Hertfordshire boarding school offering IB and A-level.","tags":["boarding","heritage"],"fact":"Founded 1862; Hertfordshire boarding school offering IB and A-level.","figure":{"main":"37.2","sub":"IB average · 2025"}},
+  {"name":"Kristin School","location":"Auckland, New Zealand","type":"IB continuum + NCEA","known":"New Zealand's first IB World School, in Albany, Auckland, with about 1,800 students.","tags":[],"fact":"Founded 1973 by parents in Albany, Auckland; New Zealand's first IB World School (Diploma since 1989), about 1,800 students on a 50-acre campus.","figure":{"main":"37","sub":"IB score · 2025"},"stats":{"students":1800,"campus":"50-acre campus at Albany"}},
+  {"name":"American School of Barcelona","location":"Barcelona, Spain","type":"IB + American","known":"Barcelona's American school, with an IB average of 37.0 in 2026 on a cohort of 89.","tags":[],"fact":"Founded 1952; Barcelona's American school, IB average 37.0 in 2026 on a cohort of 89.","figure":{"main":"37.0","sub":"IB average · 2026 · cohort 89"}},
+  {"name":"St Catherine's British School","location":"Athens, Greece","type":"British + IB","known":"British school in Kifisia, Athens, with an IB average of 37.0 in 2026.","tags":[],"fact":"British school in Kifisia, Athens, founded 1956; IB average 37.0 in 2026.","figure":{"main":"37.0","sub":"IB average · 2026 · cohort 86"}},
+  {"name":"Marymount International School London","location":"London, United Kingdom","type":"IB continuum","known":"Girls' IB continuum school in Kingston upon Thames, part of the international Marymount network.","tags":[],"fact":"Girls' IB continuum school in Kingston upon Thames, part of the international Marymount network.","figure":{"main":"37.0","sub":"IB average · 2025"}},
+  {"name":"Aiglon College","location":"Villars-sur-Ollon, Switzerland","type":"IB + IGCSE (boarding)","known":"Alpine boarding school where every pupil in the Class of 2025 passed the IB Diploma.","tags":["boarding"],"fact":"Founded 1949 in Villars; Alpine boarding school where 100% of the Class of 2025 passed the IB Diploma.","figure":{"main":"36.6","sub":"IB average · 2026 · cohort 92"}},
+  {"name":"King's College, The British School of Madrid","location":"Madrid, Spain","type":"British + IB/A-level","known":"British-inspected school at Soto de Viñuelas offering A-level or IB.","tags":[],"fact":"Founded 1969; inspected under the British Schools Overseas framework, offering A-level or IB at Soto de Viñuelas.","figure":{"main":"36.5","sub":"IB average · 2026 · cohort 54"}},
+  {"name":"International School of Lausanne","location":"Lausanne, Switzerland","type":"IB continuum","known":"IB continuum school at Le Mont-sur-Lausanne; the top-30 cut falls at its 36.2 average.","tags":[],"fact":"Founded 1962; IB continuum school at Le Mont-sur-Lausanne.","figure":{"main":"36.2","sub":"IB average · 2026 · cohort 88"}},
+];
 
-const PRIVATE_SCHOOLS_GLOBAL = [{"name":"Al-Aqsa Schools Trust","location":"Leicester","type":"Independent school","known":"Independent school in Leicester for ages 3–16, co-educational.","tags":[],"fact":"Ages 3–16; Mixed; No boarders"},{"name":"Avicenna School","location":"Leicester","type":"Independent school","known":"Independent school in Leicester for ages 11–16, co-educational.","tags":[],"fact":"Ages 11–16; Mixed; No boarders"},{"name":"Bosworth Independent School","location":"West Northamptonshire","type":"Independent school","known":"Independent school in West Northamptonshire for ages 11–22, co-educational.","tags":["boarding"],"fact":"Ages 11–22; Mixed; Boarding school"},{"name":"Brooke House College","location":"Market Harborough, Leicestershire","type":"Independent school","known":"Independent school in Market Harborough, Leicestershire for ages 11–19, co-educational.","tags":["boarding"],"fact":"Ages 11–19; Mixed; Boarding school"},{"name":"Abbey College Cambridge","location":"Cambridgeshire","type":"Independent school","known":"Independent school in Cambridgeshire for ages 12–21, co-educational.","tags":["boarding"],"fact":"Ages 12–21; Mixed; Boarding school"},{"name":"Abbot's Hill School","location":"Hemel Hempstead, Hertfordshire","type":"Independent school","known":"Independent school in Hemel Hempstead, Hertfordshire for ages 0–16, co-educational.","tags":[],"fact":"Ages 0–16; Mixed; No boarders"},{"name":"Al Hikmah Boys School","location":"Luton","type":"Independent school","known":"Independent school in Luton for ages 11–16, for boys.","tags":[],"fact":"Ages 11–16; Boys; No boarders"},{"name":"Aldenham School","location":"Elstree, Hertfordshire","type":"Independent school","known":"A day and boarding school in Hertfordshire, founded in 1597.","tags":["boarding","heritage"],"fact":"Ages 3–19; Mixed; Boarding school"},{"name":"ACS Hillingdon International School","location":"Uxbridge, Hillingdon","type":"Independent school","known":"Part of the ACS International Schools group.","tags":[],"fact":"Ages 3–19; Mixed; No boarders"},{"name":"Al Madina School for Girls","location":"Barking, Barking and Dagenham","type":"Independent school","known":"Independent school in Barking, Barking and Dagenham for ages 11–16, for girls.","tags":[],"fact":"Ages 11–16; Girls; No boarders"},{"name":"Al Risalah Boys' School","location":"London, Wandsworth","type":"Independent school","known":"Independent school in London, Wandsworth for ages 11–16, for boys.","tags":[],"fact":"Ages 11–16; Boys; No boarders"},{"name":"Al Risalah Secondary School","location":"London, Wandsworth","type":"Independent school","known":"Independent school in London, Wandsworth for ages 11–16, for girls.","tags":[],"fact":"Ages 11–16; Girls; No boarders"},{"name":"Argyle House School","location":"Sunderland","type":"Independent school","known":"Independent school in Sunderland for ages 2–16, co-educational.","tags":[],"fact":"Ages 2–16; Mixed; No boarders"},{"name":"Ateres Girls High School","location":"Gateshead","type":"Independent school","known":"Independent school in Gateshead for ages 11–16, for girls.","tags":[],"fact":"Ages 11–16; Girls; No boarders"},{"name":"Bahr Academy","location":"Newcastle-upon-Tyne, Newcastle upon Tyne","type":"Independent school","known":"Independent school in Newcastle-upon-Tyne, Newcastle upon Tyne for ages 11–16, for girls.","tags":[],"fact":"Ages 11–16; Girls; No boarders"},{"name":"Barnard Castle School","location":"Barnard Castle, County Durham","type":"Independent school","known":"A day and boarding school in County Durham, founded in 1883.","tags":["boarding"],"fact":"Ages 4–19; Mixed; Boarding school"},{"name":"AKS Lytham","location":"Lytham St Annes, Lancashire","type":"Independent school","known":"Independent school in Lytham St Annes, Lancashire for ages 0–19, co-educational.","tags":[],"fact":"Ages 0–19; Mixed; No boarders"},{"name":"Abbey Gate College","location":"Chester, Cheshire West and Chester","type":"Independent school","known":"Independent school in Chester, Cheshire West and Chester for ages 4–18, co-educational.","tags":[],"fact":"Ages 4–18; Mixed; No boarders"},{"name":"Abrar Academy","location":"Preston, Lancashire","type":"Independent school","known":"Independent school in Preston, Lancashire for ages 11–21, for boys.","tags":["boarding"],"fact":"Ages 11–21; Boys; Boarding school"},{"name":"Afifah School","location":"Manchester, Trafford","type":"Independent school","known":"Independent school in Manchester, Trafford for ages 2–16, co-educational.","tags":[],"fact":"Ages 2–16; Mixed; No boarders"},{"name":"ACS Cobham International School","location":"Cobham, Surrey","type":"Independent school","known":"Part of the ACS International Schools group.","tags":["boarding"],"fact":"Ages 2–18; Mixed; Boarding school"},{"name":"ACS Egham International School","location":"Egham, Surrey","type":"Independent school","known":"Part of the ACS International Schools group.","tags":[],"fact":"Ages 3–18; Mixed; No boarders"},{"name":"Abingdon School","location":"Abingdon, Oxfordshire","type":"Independent school","known":"Independent school in Abingdon, Oxfordshire for ages 4–19, co-educational.","tags":["boarding"],"fact":"Ages 4–19; Mixed; Boarding school"},{"name":"Akeley Wood Senior School","location":"Buckinghamshire","type":"Independent school","known":"Independent school in Buckinghamshire for ages 11–18, co-educational.","tags":[],"fact":"Ages 11–18; Mixed; No boarders"},{"name":"Al-Ashraf Secondary School for Girls","location":"Gloucester, Gloucestershire","type":"Independent school","known":"Independent school in Gloucester, Gloucestershire for ages 11–16, for girls.","tags":[],"fact":"Ages 11–16; Girls; No boarders"},{"name":"Badminton School","location":"Bristol, Bristol, City of","type":"Independent school","known":"A girls' day and boarding school in Bristol, founded in 1858.","tags":["boarding"],"fact":"Ages 3–19; Girls; Boarding school"},{"name":"Blundell's School","location":"Tiverton, Devon","type":"Independent school","known":"A day and boarding school in Tiverton, Devon, founded in 1604.","tags":["boarding","heritage"],"fact":"Ages 11–19; Mixed; Boarding school"},{"name":"Bournemouth Collegiate School","location":"Bournemouth, Bournemouth, Christchurch and Poole","type":"Independent school","known":"Independent school in Bournemouth, Bournemouth, Christchurch and Poole for ages 11–19, co-educational.","tags":["boarding"],"fact":"Ages 11–19; Mixed; Boarding school"},{"name":"Abu Bakr Al-Ihsaan Academy","location":"Walsall","type":"Independent school","known":"Independent school in Walsall for ages 4–16, co-educational.","tags":[],"fact":"Ages 4–16; Mixed; No boarders"},{"name":"Abu Bakr Boys School","location":"Walsall","type":"Independent school","known":"Independent school in Walsall for ages 11–16, for boys.","tags":[],"fact":"Ages 11–16; Boys; No boarders"},{"name":"Adcote School for Girls","location":"Shrewsbury, Shropshire","type":"Independent school","known":"Independent school in Shrewsbury, Shropshire for ages 4–18, for girls.","tags":["boarding"],"fact":"Ages 4–18; Girls; Boarding school"},{"name":"Al-Burhan Grammar School","location":"Birmingham","type":"Independent school","known":"Independent school in Birmingham for ages 11–16, for girls.","tags":[],"fact":"Ages 11–16; Girls; No boarders"},{"name":"Ackworth School","location":"West Yorkshire, Wakefield","type":"Independent school","known":"A Quaker day and boarding school in West Yorkshire, founded in 1779.","tags":["boarding","heritage"],"fact":"Ages 2–19; Mixed; Boarding school"},{"name":"Al Kauthar Girls Academy","location":"Leeds","type":"Independent school","known":"Independent school in Leeds for ages 11–16, for girls.","tags":[],"fact":"Ages 11–16; Girls; No boarders"},{"name":"Al Mumin Primary and Secondary School","location":"Bradford","type":"Independent school","known":"Independent school in Bradford for ages 3–18, co-educational.","tags":[],"fact":"Ages 3–18; Mixed; No boarders"},{"name":"Calgary Academy","location":"Calgary, Alberta","type":"Independent school","known":"Independent school in Calgary, Alberta, covering grades K-12.","tags":[],"fact":"Grades: K-12"},{"name":"Calgary French & International School","location":"Calgary, Alberta profile | website","type":"Independent school","known":"Independent school in Calgary, Alberta profile | website, covering Grades:.","tags":[],"fact":"Grades:"},{"name":"Lycée international de Calgary","location":"Calgary, Alberta","type":"Independent school","known":"Independent school in Calgary, Alberta, covering grades Preschool to Grade 12.","tags":[],"fact":"Grades: Preschool to Grade 12"},{"name":"River Valley School","location":"Calgary, Alberta","type":"Independent school","known":"Independent school in Calgary, Alberta, covering grades pre-Junior Kindergarten - Grade 6.","tags":[],"fact":"Grades: pre-Junior Kindergarten - Grade 6"},{"name":"Rundle College","location":"Calgary, Alberta","type":"Independent school","known":"Independent school in Calgary, Alberta, covering grades K-12.","tags":[],"fact":"Grades: K-12"},{"name":"Strathcona-Tweedsmuir School","location":"Foothills, Alberta","type":"Independent school","known":"Independent school in Foothills, Alberta, covering grades K-12.","tags":[],"fact":"Grades: K-12"},{"name":"West Island College","location":"Calgary, Alberta","type":"Independent school","known":"Independent school in Calgary, Alberta, covering grades 7-12.","tags":[],"fact":"Grades: 7-12"},{"name":"Aberdeen Hall Preparatory School","location":"Kelowna, British Columbia","type":"Independent school","known":"Independent school in Kelowna, British Columbia, covering grades Pre-K to Grade 12.","tags":[],"fact":"Grades: Pre-K to Grade 12"},{"name":"Aspengrove School","location":"Nanaimo, British Columbia","type":"Independent school","known":"Independent school in Nanaimo, British Columbia, covering grades JrK3-Grade 12.","tags":[],"fact":"Grades: JrK3-Grade 12"},{"name":"Brentwood College School","location":"Mill Bay, British Columbia","type":"Independent school","known":"A boarding school at Mill Bay on Vancouver Island, founded in 1923.","tags":[],"fact":"Grades: 9-12"},{"name":"Brockton School","location":"North Vancouver, British Columbia","type":"Independent school","known":"Independent school in North Vancouver, British Columbia, covering grades JK-12.","tags":[],"fact":"Grades: JK-12"},{"name":"Collingwood School","location":"West Vancouver, British Columbia","type":"Independent school","known":"Independent school in West Vancouver, British Columbia, covering grades JK-12.","tags":[],"fact":"Grades: JK-12"},{"name":"Crofton House School","location":"Vancouver, British Columbia","type":"Independent school","known":"A girls' day school in Vancouver, founded in 1898.","tags":[],"fact":"Grades: JK-12"},{"name":"Balmoral Hall School","location":"Winnipeg, Manitoba","type":"Independent school","known":"A girls' day and boarding school in Winnipeg, Manitoba, founded in 1901.","tags":[],"fact":"Grades: 2 year-old Childcare to grade 12"},{"name":"Gray Academy of Jewish Education","location":"Winnipeg, Manitoba","type":"Independent school","known":"Independent school in Winnipeg, Manitoba, covering grades JK-12.","tags":[],"fact":"Grades: JK-12"},{"name":"St. John's-Ravenscourt School","location":"Winnipeg, Manitoba","type":"Independent school","known":"Independent school in Winnipeg, Manitoba, covering grades K-12.","tags":[],"fact":"Grades: K-12"},{"name":"Rothesay Netherwood School","location":"Rothesay, New Brunswick","type":"Independent school","known":"A day and boarding school in Rothesay, New Brunswick, founded in 1877.","tags":[],"fact":"Grades: 6-12"},{"name":"Lakecrest Independent School","location":"St. John's, Newfoundland","type":"Independent school","known":"Independent school in St. John's, Newfoundland, covering grades K-9.","tags":[],"fact":"Grades: K-9"},{"name":"Armbrae Academy","location":"Halifax, Nova Scotia","type":"Independent school","known":"Independent school in Halifax, Nova Scotia, covering grades Preschool & Pre-Primary-Grade 12.","tags":[],"fact":"Grades: Preschool & Pre-Primary-Grade 12"},{"name":"Halifax Grammar School","location":"Halifax, Nova Scotia","type":"Independent school","known":"Independent school in Halifax, Nova Scotia, covering grades JK-12.","tags":[],"fact":"Grades: JK-12"},{"name":"King's-Edgehill School","location":"Windsor, Nova Scotia","type":"Independent school","known":"A day and boarding school in Windsor, Nova Scotia, founded in 1788, among the oldest independent schools in Canada.","tags":["heritage"],"fact":"Grades: 6-12"},{"name":"Sacred Heart School of Halifax","location":"Halifax, Nova Scotia","type":"Independent school","known":"Independent school in Halifax, Nova Scotia, covering grades Jr. Primary - Grade 12.","tags":[],"fact":"Grades: Jr. Primary - Grade 12"},{"name":"Albert College","location":"Belleville, Ontario","type":"Independent school","known":"A day and boarding school in Belleville, Ontario, founded in 1857, one of Canada's oldest boarding schools.","tags":[],"fact":"Grades: Pre-Kindergarten to Grade 12"},{"name":"Appleby College","location":"Oakville, Ontario","type":"Independent school","known":"A day and boarding school in Oakville, Ontario, founded in 1911.","tags":[],"fact":"Grades: 7-12"},{"name":"Ashbury College","location":"Ottawa, Ontario","type":"Independent school","known":"A day and boarding school in Ottawa, founded in 1891.","tags":[],"fact":"Grades: 3 to 12"},{"name":"Bannockburn Independent School","location":"Toronto, Ontario","type":"Independent school","known":"Independent school in Toronto, Ontario, covering grades Toddler-Grade 6.","tags":[],"fact":"Grades: Toddler-Grade 6"},{"name":"Bayview Glen Independent School","location":"Toronto, Ontario","type":"Independent school","known":"Independent school in Toronto, Ontario, covering grades Preschool (age 2) - Grade 12.","tags":[],"fact":"Grades: Preschool (age 2) - Grade 12"},{"name":"Branksome Hall","location":"Toronto, Ontario","type":"Independent school","known":"A girls' school in Toronto, founded in 1903; an IB World School with boarding in the senior grades.","tags":[],"fact":"Grades: JK-12"},{"name":"Academie Solomon Schechter Academy","location":"Montreal, Quebec","type":"Independent school","known":"Independent school in Montreal, Quebec, covering grades Junior PreK-6.","tags":[],"fact":"Grades: Junior PreK-6"},{"name":"Bishop's College School","location":"Sherbrooke, Quebec","type":"Independent school","known":"A day and boarding school in Sherbrooke, Quebec, founded in 1836.","tags":[],"fact":"Grades: 7-12"},{"name":"Lower Canada College","location":"Montreal, Quebec","type":"Independent school","known":"A day school in Montreal, founded in 1909.","tags":[],"fact":"Grades: K-12"},{"name":"Miss Edgar's & Miss Cramp's School","location":"Westmount, Quebec","type":"Independent school","known":"Independent school in Westmount, Quebec, covering grades K-11.","tags":[],"fact":"Grades: K-11"},{"name":"Selwyn House School","location":"Westmount, Quebec","type":"Independent school","known":"A boys' day school in Montreal, founded in 1908.","tags":[],"fact":"Grades: K-12"},{"name":"St. George's School of Montreal","location":"Montreal, Quebec","type":"Independent school","known":"Independent school in Montreal, Quebec, covering grades K-12.","tags":[],"fact":"Grades: K-12"},{"name":"Athol Murray College of Notre Dame","location":"Wilcox, Saskatchewan","type":"Independent school","known":"A day and boarding school in Wilcox, Saskatchewan, famous for its hockey programme.","tags":[],"fact":"Grades: 9-12"},{"name":"Sophia Mundi Steiner School","location":"Abbotsford, VIC","type":"Independent primary & secondary school","known":"Independent school in Abbotsford, VIC.","tags":[],"fact":""},{"name":"Ave Maria College","location":"Aberfeldie, VIC","type":"Catholic secondary school","known":"Independent school in Aberfeldie, VIC.","tags":[],"fact":""},{"name":"Alphington Grammar School","location":"Alphington, VIC","type":"Independent primary & secondary school","known":"Independent school in Alphington, VIC.","tags":[],"fact":""},{"name":"Emmanuel College","location":"Altona North, VIC","type":"Catholic secondary school","known":"Independent school in Altona North, VIC.","tags":[],"fact":""},{"name":"Mount St Joseph Girls' College","location":"Altona, VIC","type":"Catholic secondary school","known":"Independent school in Altona, VIC.","tags":[],"fact":""},{"name":"Marian College","location":"Ararat, VIC","type":"Catholic secondary school","known":"Independent school in Ararat, VIC.","tags":[],"fact":""},{"name":"Lauriston Girls' School","location":"Armadale, VIC","type":"Independent primary & secondary school","known":"An independent girls' school in Armadale, Melbourne, founded in 1901.","tags":[],"fact":""},{"name":"Geelong Lutheran College","location":"Armstrong Creek, VIC","type":"Independent primary & secondary school","known":"Independent school in Armstrong Creek, VIC.","tags":[],"fact":""},{"name":"Bacchus Marsh Grammar","location":"Bacchus Marsh, VIC","type":"Independent primary & secondary school","known":"An independent co-educational school north-west of Melbourne, founded in 1988.","tags":[],"fact":""},{"name":"Bairnsdale Christian College","location":"Bairnsdale, VIC","type":"Independent primary & secondary school","known":"Independent school in Bairnsdale, VIC.","tags":[],"fact":""},{"name":"Ballarat Clarendon College","location":"Ballarat, VIC","type":"Independent primary & secondary school","known":"An independent day and boarding school in Ballarat, founded in 1864.","tags":[],"fact":""},{"name":"Fintona Girls' School","location":"Balwyn, VIC","type":"Independent primary & secondary school","known":"Independent school in Balwyn, VIC.","tags":[],"fact":""},{"name":"Cornish College","location":"Bangholme, VIC","type":"Independent primary & secondary school","known":"Independent school in Bangholme, VIC.","tags":[],"fact":""},{"name":"St Francis Xavier College","location":"Beaconsfield, VIC","type":"Catholic secondary school","known":"Independent school in Beaconsfield, VIC.","tags":[],"fact":""},{"name":"Belgrave Heights Christian School","location":"Belgrave Heights, VIC","type":"Independent primary & secondary school","known":"Independent school in Belgrave Heights, VIC.","tags":[],"fact":""},{"name":"Mater Christi College","location":"Belgrave, VIC","type":"Catholic secondary school","known":"Independent school in Belgrave, VIC.","tags":[],"fact":""},{"name":"Covenant College","location":"Bell Post Hill, VIC","type":"Independent primary & secondary school","known":"Independent school in Bell Post Hill, VIC.","tags":[],"fact":""},{"name":"Australian Christian College Victoria","location":"Benalla, VIC","type":"Independent primary & secondary school","known":"Independent school in Benalla, VIC.","tags":[],"fact":""},{"name":"Catherine McAuley College","location":"Bendigo, VIC","type":"Catholic secondary school","known":"Independent school in Bendigo, VIC.","tags":[],"fact":""},{"name":"Our Lady of the Sacred Heart College","location":"Bentleigh, VIC","type":"Catholic secondary school","known":"Independent school in Bentleigh, VIC.","tags":[],"fact":""},{"name":"St Margaret’s Berwick Grammar","location":"Berwick, VIC","type":"Independent primary & secondary school","known":"Independent school in Berwick, VIC.","tags":[],"fact":""},{"name":"Urban College","location":"Boronia, VIC","type":"Independent secondary school","known":"Independent school in Boronia, VIC.","tags":[],"fact":""},{"name":"Kingswood College","location":"Box Hill, VIC","type":"Independent primary & secondary school","known":"Independent school in Box Hill, VIC.","tags":[],"fact":""},{"name":"Caroline Chisholm Catholic College","location":"Braybrook, VIC","type":"Catholic secondary school","known":"Independent school in Braybrook, VIC.","tags":[],"fact":""},{"name":"St Leonard's College","location":"Brighton East, VIC","type":"Independent primary & secondary school","known":"Independent school in Brighton East, VIC.","tags":[],"fact":""},{"name":"Brighton Grammar School","location":"Brighton, VIC","type":"Independent primary & secondary school","known":"Independent school in Brighton, VIC.","tags":[],"fact":""},{"name":"Ilim College","location":"Broadmeadows, VIC","type":"Independent primary & secondary school","known":"Independent school in Broadmeadows, VIC.","tags":[],"fact":""},{"name":"Melton Christian College","location":"Brookfield, VIC","type":"Independent primary & secondary school","known":"Independent school in Brookfield, VIC.","tags":[],"fact":""},{"name":"Marcellin College","location":"Bulleen, VIC","type":"Catholic secondary school","known":"Independent school in Bulleen, VIC.","tags":[],"fact":""},{"name":"Northside Christian College","location":"Bundoora, VIC","type":"Independent primary & secondary school","known":"Independent school in Bundoora, VIC.","tags":[],"fact":""}];
+const GINTL_T2_EUROPE = [
+  {"name":"Institut Le Rosey","location":"Rolle, Switzerland","type":"IB + French Baccalauréat","known":"Boarding school with two campuses — Rolle and a winter campus at Gstaad.","tags":["boarding"],"fact":"Founded 1880; boarding school with two campuses — Rolle (autumn/spring) and Gstaad (winter) — offering IB or French Baccalauréat.","figure":{"main":"36","sub":"IB average · school-reported"}},
+  {"name":"The British School of Brussels","location":"Brussels, Belgium","type":"British + IB/A-level","known":"British curriculum school in Tervuren with an IB/A-level sixth form.","tags":[],"fact":"Founded 1969 in Tervuren; British curriculum with IB/A-level sixth form.","figure":{"main":"36.2","sub":"IB average · 2026 · cohort 50"}},
+  {"name":"International School of Geneva – La Châtaigneraie","location":"Geneva, Switzerland","type":"IB continuum","known":"One of the three Ecolint campuses, at Founex, with the largest Geneva cohort in this tier.","tags":[],"fact":"One of the three Ecolint campuses; IB continuum with the largest Geneva cohort in this tier (144).","figure":{"main":"36.1","sub":"IB average · 2026 · cohort 144"}},
+  {"name":"The English College in Prague","location":"Prague, Czech Republic","type":"British + IB","known":"Prague's English grammar-school-style IB school.","tags":[],"fact":"Founded 1994; Prague's English grammar-school-style IB school.","figure":{"main":"36.1","sub":"IB average · 2026 · cohort 74"}},
+  {"name":"International School of Monaco","location":"Monte Carlo, Monaco","type":"IB (bilingual)","known":"Bilingual (English/French) IB school in the Principality.","tags":[],"fact":"Founded 1994; bilingual (English/French) IB school in the Principality.","figure":{"main":"36.1","sub":"IB average · 2026 · cohort 36"}},
+  {"name":"Oporto British School","location":"Porto, Portugal","type":"British + IB","known":"The oldest British school on mainland Europe still operating.","tags":[],"fact":"Founded 1894; the oldest British school on mainland Europe still operating (Porto).","figure":{"main":"36.1","sub":"IB average · 2026 · cohort 38"}},
+  {"name":"UWC Atlantic College","location":"Llantwit Major, United Kingdom","type":"IB (boarding, 16–19)","known":"The founding UWC college and a co-creator of the IB Diploma.","tags":["boarding"],"fact":"Founded 1962 in Llantwit Major; the founding UWC college and a co-creator of the IB Diploma.","figure":{"main":"36","sub":"IB average · 2026"}},
+  {"name":"ISF International School Frankfurt Rhein-Main","location":"Germany","type":"International school","known":"International school in Germany.","tags":[],"fact":"Frankfurt school offering IB and AP; IB average 36.0 in 2026.","figure":{"main":"36.0","sub":"IB average · 2026 · cohort 69"}},
+  {"name":"ISR International School on the Rhine","location":"Germany","type":"International school","known":"International school in Germany.","tags":[],"fact":"Neuss-based IB school; IB average 36.0 in 2026 on a cohort of 67.","figure":{"main":"36.0","sub":"IB average · 2026 · cohort 67"}},
+  {"name":"Frankfurt International School","location":"Oberursel, Germany","type":"IB + American","known":"One of Germany's oldest international schools.","tags":[],"fact":"Founded 1961 in Oberursel; one of Germany's oldest international schools.","figure":{"main":"36.0","sub":"IB average · 2026 · cohort 127"}},
+  {"name":"American International School Vienna","location":"Vienna, Austria","type":"IB + American","known":"Vienna's American/IB school in Döbling.","tags":[],"fact":"Founded 1959; Vienna's American/IB school in Döbling.","figure":{"main":"36.0","sub":"IB average · 2026 · cohort 73"}},
+  {"name":"International School of Geneva – Campus des Nations","location":"Geneva, Switzerland","type":"IB continuum","known":"Ecolint's newest Geneva campus, opened 2005.","tags":[],"fact":"Ecolint's newest Geneva campus (opened 2005), IB continuum.","figure":{"main":"36.0","sub":"IB average · 2026 · cohort 93"}},
+  {"name":"International School of Zug and Luzern","location":"Zug, Switzerland","type":"IB continuum","known":"IB continuum school for the Zug and Luzern cantons.","tags":[],"fact":"Founded 1961; IB continuum school for the Zug/Luzern cantons.","figure":{"main":"36.0","sub":"IB average · 2026 · cohort 62"}},
+  {"name":"St George's British International School, Rome","location":"Rome, Italy","type":"British + IB","known":"The oldest British international school in Italy, with about 100 nationalities.","tags":[],"fact":"Founded 1958; the oldest British international school in Italy, about 100 nationalities.","figure":{"main":"36.0","sub":"IB average · 2025"}},
+  {"name":"St George's British International School, Munich","location":"Munich, Germany","type":"British + IB","known":"Munich campus of the St George's group.","tags":[],"fact":"Munich campus of the St George's group; IB average 36.0 in 2026.","figure":{"main":"36.0","sub":"IB average · 2026 · cohort 54"}},
+  {"name":"St Julian's School","location":"Carcavelos, Portugal","type":"British + IB","known":"British/IB school serving Lisbon's coast.","tags":[],"fact":"Founded 1932 at Carcavelos; British/IB school serving Lisbon's coast.","figure":{"main":"35.6","sub":"IB average · 2026 · cohort 87"}},
+  {"name":"UWC Robert Bosch College","location":"Freiburg, Germany","type":"IB (boarding, 16–19)","known":"Germany's UWC college, in a converted Carthusian monastery.","tags":["boarding"],"fact":"Opened 2014 in Freiburg in a converted Carthusian monastery; Germany's UWC college.","figure":{"main":"35.4","sub":"IB average · 2026 · cohort 97"}},
+  {"name":"The British School, Warsaw","location":"Warsaw, Poland","type":"British + IB","known":"Warsaw's British school with an IB Diploma in the senior school.","tags":[],"fact":"Founded 1992; Warsaw's British school, IB Diploma in the senior school.","figure":{"main":"35.4","sub":"IB average · 2026 · cohort 81"}},
+  {"name":"International School of Geneva – La Grande Boissière","location":"Geneva, Switzerland","type":"IB + French Baccalauréat","known":"The original International School of Geneva (Ecolint), founded 1924.","tags":[],"fact":"Founded 1924 — the original International School of Geneva (Ecolint), the world's oldest international school in continuous operation.","figure":{"main":"35.3","sub":"IB average · 2026 · cohort 161"}},
+  {"name":"International School Basel","location":"Basel, Switzerland","type":"IB continuum","known":"IB continuum school for the Basel tri-border region.","tags":[],"fact":"Founded 1979; IB continuum school for the Basel tri-border region.","figure":{"main":"35.3","sub":"IB average · 2026 · cohort 118"}},
+  {"name":"Inter-Community School Zurich","location":"Zurich, Switzerland","type":"IB continuum","known":"Zurich's oldest international school, at Zumikon.","tags":[],"fact":"Founded 1960 in Zumikon; Zurich's oldest international school.","figure":{"main":"35.3","sub":"IB average · 2026 · cohort 69"}},
+  {"name":"International School of Amsterdam","location":"Amstelveen, Netherlands","type":"IB continuum","known":"The first school authorised to offer all three IB programmes.","tags":[],"fact":"Founded 1964 in Amstelveen; the first school authorised to offer all three IB programmes.","figure":{"main":"35.0","sub":"IB average · 2026 · cohort 102"}},
+  {"name":"Munich International School","location":"Starnberg, Germany","type":"IB continuum","known":"IB continuum school on a lakeside campus at Starnberg.","tags":[],"fact":"Founded 1966; IB continuum school on a lakeside campus at Starnberg.","figure":{"main":"35.0","sub":"IB average · 2026 · cohort 103"}},
+  {"name":"Bavarian International School","location":"Haimhausen, Germany","type":"IB continuum","known":"IB continuum school at Haimhausen, north of Munich.","tags":[],"fact":"Founded 1991; IB continuum school at Haimhausen, north of Munich.","figure":{"main":"35.0","sub":"IB average · 2026 · cohort 77"}},
+  {"name":"Oslo International School","location":"Oslo, Norway","type":"IB continuum","known":"IB continuum school at Bekkestua, west of Oslo.","tags":[],"fact":"Founded 1963; IB continuum school at Bekkestua, west of Oslo.","figure":{"main":"35.0","sub":"IB average · 2026 · cohort 39"}},
+  {"name":"St. John's International School","location":"Waterloo, Belgium","type":"International school","known":"An international school in Waterloo, Belgium, founded in 1964.","tags":[],"fact":"Founded 1964 in Waterloo, Belgium; IB + American curricula.","figure":{"main":"34.5","sub":"IB average · 2026 · cohort 33"}},
+  {"name":"Collège du Léman","location":"Versoix, Switzerland","type":"IB + American/French (boarding)","known":"Large boarding and day school offering IB, American and French diplomas.","tags":["boarding"],"fact":"Founded 1960 at Versoix; large boarding/day school offering IB, American and French diplomas.","figure":{"main":"34.4","sub":"IB average · 2026 · cohort 61"}},
+  {"name":"TASIS – The American School in Switzerland","location":"Lugano, Switzerland","type":"IB + AP (boarding)","known":"The first American boarding school in Switzerland, at Montagnola.","tags":["boarding"],"fact":"Founded 1956 at Montagnola, Lugano; the first American boarding school in Switzerland.","figure":{"main":"34.2","sub":"IB average · 2026 · cohort 25"}},
+  {"name":"Bonn International School","location":"Bonn, Germany","type":"IB continuum","known":"IB continuum school formed from Bonn's predecessor international schools.","tags":[],"fact":"Founded 1997 from predecessor international schools in Bonn; IB continuum.","figure":{"main":"34.0","sub":"IB average · 2026 · cohort 55"}},
+  {"name":"International School of Nice","location":"France","type":"International school","known":"International school in France.","tags":[],"fact":"IB continuum school in Nice; IB average 34.0 in the 2026 table.","figure":{"main":"34.0","sub":"IB average · 2026"}},
+  {"name":"American School of Madrid","location":"Madrid, Spain","type":"IB + American","known":"American and IB school at Pozuelo de Alarcón.","tags":[],"fact":"Founded 1961 in Pozuelo de Alarcón; American + IB school.","figure":{"main":"33.0","sub":"IB average · 2026"}},
+];
 
-const INTL_ASIA_SCHOOLS = [{"name":"Beijing Dulwich International School","location":"China","type":"International school","known":"Part of the Dulwich College International family of schools, linked to Dulwich College in London.","tags":[],"fact":""},{"name":"Britannia International School Guangzhou","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Britannica International School Shanghai","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Caeyu International School of Foshan","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Dehong Shanghai International Chinese School","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Dongguan Guang Ming High School International Section","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Dongguan Guang Zheng Preparatory School International Section","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Dulwich International High School Zhuhai","location":"China","type":"International school","known":"Part of the Dulwich College International family of schools, linked to Dulwich College in London.","tags":[],"fact":""},{"name":"Dulwich International High School,Suzhou","location":"China","type":"International school","known":"Part of the Dulwich College International family of schools, linked to Dulwich College in London.","tags":[],"fact":""},{"name":"EtonHouse International School Nanjing","location":"China","type":"International school","known":"Part of the EtonHouse international schools group.","tags":[],"fact":""},{"name":"Foshan EtonHouse International School (FEIS)","location":"China","type":"International school","known":"Part of the EtonHouse international schools group.","tags":[],"fact":""},{"name":"Glocal Elite International School","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Guangdong Technion-Israel Institute of Technology Affiliated International School","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Guangzhou Ulink International School","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Guiyang Happy Valley International Experimental School","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Hangzhou Wickham International School","location":"China","type":"International school","known":"International school in China.","tags":[],"fact":""},{"name":"Harrow International School Beijing","location":"China","type":"International school","known":"Part of the Harrow International family of schools, linked to Harrow School in London.","tags":[],"fact":""},{"name":"Al Siddiq International School","location":"Indonesia","type":"International school","known":"International school in Indonesia.","tags":[],"fact":""},{"name":"Brilliant Al Fatih International Islamic Boarding School","location":"Indonesia","type":"International school","known":"International school in Indonesia.","tags":[],"fact":""},{"name":"Little Camel International Islamic School","location":"Indonesia","type":"International school","known":"International school in Indonesia.","tags":[],"fact":""},{"name":"Ascot International School Japan","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Camelot International School","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Chuo International School - Tokyo Campus","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Everest International School, Japan","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Global Indian International School, Tokyo","location":"Japan","type":"International school","known":"Part of the Global Indian International School network.","tags":[],"fact":""},{"name":"Global Wisdom International School - Kasai Campus","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Harrow International School Appi","location":"Japan","type":"International school","known":"Part of the Harrow International family of schools, linked to Harrow School in London.","tags":[],"fact":""},{"name":"Kohana International School","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Laurus International School of Science","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Laurus International School of Science, Shinagawa","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Maple Tree International School","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Musashi International School Kinder","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Musashi International School Tokyo","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Poppins Active Learning International School","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"Saint Maur International School","location":"Japan","type":"International school","known":"Founded in 1872 in Yokohama, one of Japan's oldest international schools.","tags":[],"fact":""},{"name":"TIK International School, Azabu","location":"Japan","type":"International school","known":"International school in Japan.","tags":[],"fact":""},{"name":"100 Lambs International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"AIS International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Abedeen International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Acmar International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Adcote Matrix International School, Malaysia","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Ardence International Secondary School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Arrows International Secondary School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Asia Pacific International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Aspiration International Secondary School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Assumption International Secondary School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Austin Heights International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Axcel International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Baseerah International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Beaconhouse Sri Inai International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Borneo International School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Brainy Bunch International Islamic Montessori School","location":"Malaysia","type":"International school","known":"International school in Malaysia.","tags":[],"fact":""},{"name":"Australian International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"DPS International School Singapore","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"Dynamics International School Pte Ltd","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"Etonhouse International School, Orchard","location":"Singapore","type":"International school","known":"Part of the EtonHouse international schools group.","tags":[],"fact":""},{"name":"Furen International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"GIG International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"Global Indian International School Pte. Ltd.","location":"Singapore","type":"International school","known":"Part of the Global Indian International School network.","tags":[],"fact":""},{"name":"HFSE International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"Hwa Chong International School","location":"Singapore","type":"International school","known":"The international school of Singapore's Hwa Chong family, sharing the Bukit Timah campus.","tags":[],"fact":""},{"name":"Integrated International School PTE LTD","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"International French School (Singapore)","location":"Singapore","type":"International school","known":"Singapore's French international school, teaching the French national curriculum.","tags":[],"fact":""},{"name":"Invictus International School Pte Ltd","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"Kindle Kids International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"Knightsbridge House International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"Middleton International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"NPS International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":""},{"name":"Anglo Singapore International School","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Ascot International School","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Aster International School Bangkok","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Astra Academy International School","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Australian International School of Bangkok","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Balance International School Suratthani","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Bangkok International Preparatory And Secondary School","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Beaconhouse Yamsaard International School","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Berda Claude International School Of Phuket (Bcis)","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Bloomsbury International School Hatyai","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Brighton College International School, Bangkok","location":"Thailand","type":"International school","known":"A sister school of Brighton College in England.","tags":[],"fact":""},{"name":"British International School, Phuket","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Bromsgrove International School","location":"Thailand","type":"International school","known":"The Thai sister school of Bromsgrove School in England.","tags":[],"fact":""},{"name":"Charter International School","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Chiangmai Chinese International School","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Finnway International School Phuket","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":""},{"name":"Abu Dhabi International Private School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Ajyal International School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Al Ansar International School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Al Ma'arifa International Private School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Amity International School","location":"United Arab Emirates","type":"International school","known":"Part of the Amity education group.","tags":[],"fact":""},{"name":"Apple International Community School, Karama","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Belvedere International School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Brilliant International Private School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Cambridge International School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Deira International School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Diyafah International School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Dubai Bilingual French International School- ICE","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"Frontline International Private School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":""},{"name":"GEMS Cambridge International School","location":"United Arab Emirates","type":"International school","known":"Part of the GEMS Education network of schools.","tags":[],"fact":""},{"name":"GEMS Wellington International School","location":"United Arab Emirates","type":"International school","known":"Part of the GEMS Education network of schools.","tags":[],"fact":""},{"name":"Gems Cambridge International Private School Sharjah","location":"United Arab Emirates","type":"International school","known":"Part of the GEMS Education network of schools.","tags":[],"fact":""}];
+const GINTL_T2_MEA = [
+  {"name":"St Christopher's School","location":"Manama, Bahrain","type":"British + IB + BTEC","known":"Per the school, the only Gulf school offering A-level, IB Diploma and BTEC together; its IB average was 34 in 2025.","tags":[],"fact":"Founded 1961 in Manama; per the school, the only Gulf school offering A-level, IB Diploma and BTEC together.","figure":{"main":"72%","sub":"A-level A*–A · 2025"}},
+  {"name":"American International School of Johannesburg","location":"Johannesburg, South Africa","type":"American + IB","known":"South Africa's first IB World School, with about 770 students from 80+ nationalities.","tags":[],"fact":"Founded 1982; South Africa's first IB World School (authorised 1994), about 770 students from 80+ nationalities.","figure":{"main":"33","sub":"IB average · 2025"}},
+];
+
+const GINTL_T2_AMERICAS = [
+  {"name":"St Paul's School","location":"São Paulo, Brazil","type":"British + IB","known":"São Paulo's British school — 100% IB pass rate in 2024.","tags":[],"fact":"Founded 1926; São Paulo's British school — 100% IB pass rate in 2024, with 68 of 69 entrants taking the bilingual diploma in 2026.","figure":{"main":"35.4","sub":"IB average · 2024"}},
+  {"name":"United Nations International School (UNIS)","location":"New York, United States","type":"IB","known":"Founded by UN parents; one of the pilot schools of the IB.","tags":[],"fact":"Founded 1947 in New York by UN parents; one of the pilot schools of the IB and among the first to award IB diplomas.","figure":{"main":"34","sub":"IB average · 2026"}},
+  {"name":"Washington International School","location":"Washington, DC, United States","type":"IB continuum (bilingual)","known":"Bilingual IB continuum school — 73% of its 2026 cohort earned the bilingual diploma.","tags":[],"fact":"Founded 1966 in Washington, DC; bilingual IB continuum school — 73% of its 2026 cohort earned the bilingual diploma.","figure":{"main":"33","sub":"IB average · 2026"}},
+];
+
+const GINTL_T3_EUROPE = [
+  {"name":"Zurich International School","location":"Zurich, Switzerland","type":"IB + AP","known":"Accredited flagship international school for Zurich, at Kilchberg and Wädenswil.","tags":[],"fact":"Founded 1963 (as the American International School of Zurich); accredited IB + AP school."},
+  {"name":"Brillantmont International School","location":"Switzerland","type":"International school","known":"A family-owned day and boarding school in Lausanne, Switzerland, founded in 1882.","tags":[],"fact":"Founded 1882 in Lausanne; family-owned day/boarding school."},
+  {"name":"Berlin International School","location":"Germany","type":"International school","known":"International school in Germany.","tags":[],"fact":"Berlin's IB continuum school (BIS), based in Dahlem/Steglitz."},
+  {"name":"International School Augsburg","location":"Germany","type":"International school","known":"International school in Germany.","tags":[],"fact":"Bavarian IB school in Augsburg, authorised for the IB Diploma."},
+  {"name":"International School Zurich North","location":"Switzerland","type":"International school","known":"International school in Switzerland.","tags":[],"fact":"Wallisellen-based international school offering the IB Diploma in Zurich's north."},
+  {"name":"Taunton School International","location":"United Kingdom","type":"British (international study centre)","known":"The international study centre of Taunton School in Somerset, England.","tags":[],"fact":"The international study centre of Taunton School, Somerset — a pathway centre, not a through-school."},
+  {"name":"International School Aberdeen","location":"United Kingdom","type":"International school","known":"International school in the United Kingdom.","tags":[],"fact":"Aberdeen international school serving the energy sector, offering IB and American diplomas."},
+];
+
+const GINTL_T3_AMERICAS = [
+  {"name":"Graded – The American School of São Paulo","location":"São Paulo, Brazil","type":"American + IB + Brazilian","known":"São Paulo's American school — graduates can earn American, Brazilian and IB diplomas.","tags":[],"fact":"Founded 1920; São Paulo's American school — 78% of the Class of 2025 took the IB diploma."},
+  {"name":"American School Foundation","location":"Mexico City, Mexico","type":"American + IB","known":"Mexico's oldest American school, offering the IB Diploma.","tags":[],"fact":"Founded 1888; Mexico's oldest American school, offering the IB Diploma."},
+  {"name":"Greengates School","location":"Mexico City, Mexico","type":"British + IB","known":"British-curriculum school in Naucalpan offering the IB Diploma.","tags":[],"fact":"Founded 1951; British-curriculum school in Naucalpan offering the IB Diploma."},
+  {"name":"Atlanta International School","location":"Atlanta, United States","type":"IB continuum (bilingual)","known":"Full IB continuum with French, German, Spanish and Chinese bilingual tracks.","tags":[],"fact":"Founded 1984; full IB continuum with French/German/Spanish/Chinese bilingual tracks."},
+  {"name":"Awty International School","location":"Houston, United States","type":"IB + French Baccalauréat","known":"Houston's bilingual international flagship, offering both the IB Diploma and the French Baccalauréat.","tags":[],"fact":"Founded 1956 in Houston; offers both the IB Diploma and the French Baccalauréat."},
+  {"name":"Lycée Français de New York","location":"New York, United States","type":"French Baccalauréat + American","known":"French-network flagship in the US, awarding the French Baccalauréat alongside a US diploma.","tags":[],"fact":"Founded 1935; French-network school awarding the French Baccalauréat alongside a US diploma."},
+  {"name":"Nido de Aguilas","location":"Santiago, Chile","type":"American + IB","known":"Chile's flagship American international school, offering the IB Diploma.","tags":[],"fact":"Founded 1934 in Santiago; Chile's flagship American international school, offering the IB Diploma."},
+  {"name":"Lincoln School","location":"Buenos Aires, Argentina","type":"American + IB","known":"Argentina's American international school, at La Lucila.","tags":[],"fact":"Founded 1936 in La Lucila; Argentina's American international school, offering the IB Diploma."},
+  {"name":"Markham College","location":"Lima, Peru","type":"British + IB","known":"Peru's leading British international school.","tags":[],"fact":"Founded 1946; British-curriculum school in Lima offering the IB Diploma."},
+  {"name":"Colegio Nueva Granada","location":"Bogotá, Colombia","type":"American","known":"Colombia's flagship American school (CNG), US-accredited.","tags":[],"fact":"Founded 1938 in Bogotá; Colombia's American school (CNG), US-accredited."},
+  {"name":"Toronto French School","location":"Toronto, Canada","type":"French + IB","known":"Canada's flagship bilingual (French/English) IB school.","tags":[],"fact":"Founded 1962; bilingual French/English school offering the IB Diploma in Toronto."},
+  {"name":"Upper Canada College","location":"Toronto, Canada","type":"IB continuum (boarding)","known":"Historic Canadian boys' school offering the full IB continuum, with boarding.","tags":["boarding","heritage"],"fact":"Founded 1829 in Toronto; boys' school offering the full IB continuum with boarding."},
+  {"name":"Pearson College UWC","location":"Victoria, Canada","type":"IB (boarding, 16–19)","known":"Canada's UWC college; students are selected via national committees.","tags":["boarding"],"fact":"Founded 1974 on Vancouver Island; Canada's UWC college, IB-only for 16–19-year-olds."},
+];
+
+const GINTL_T3_MEA = [
+  {"name":"Doha College","location":"Doha, Qatar","type":"British (A-level)","known":"Qatar's leading British-curriculum school, inspected under the British Schools Overseas framework.","tags":[],"fact":"Founded 1980 in Doha; Qatar's leading British-curriculum school."},
+  {"name":"American School of Doha","location":"Doha, Qatar","type":"American + IB/AP","known":"Qatar's flagship American school, NEASC-accredited.","tags":[],"fact":"Founded 1988; Doha's American school, NEASC-accredited, offering IB/AP courses."},
+  {"name":"King's Academy","location":"Madaba, Jordan","type":"American (boarding)","known":"Jordan's flagship boarding school, modelled on US independent boarding.","tags":["boarding"],"fact":"Founded 2007 near Madaba; Jordan's flagship boarding school, opened by royal initiative."},
+  {"name":"International School of Kenya","location":"Nairobi, Kenya","type":"IB + American","known":"Kenya's flagship international school, CIS-accredited.","tags":[],"fact":"Founded 1970 in Nairobi; Kenya's flagship international school, jointly sponsored originally by the US and Canadian governments."},
+  {"name":"Brookhouse School","location":"Nairobi, Kenya","type":"British (A-level)","known":"British-curriculum flagship in Karen, Nairobi, and a Round Square member.","tags":[],"fact":"Founded 1981 in Karen, Nairobi; British-curriculum school and Round Square member."},
+  {"name":"Braeburn Mombasa International School","location":"Kenya","type":"International school","known":"Part of the Braeburn group of international schools in East Africa.","tags":[],"fact":"Part of the Braeburn group of international schools in East Africa."},
+  {"name":"International School of Cape Town","location":"South Africa","type":"International school","known":"International school in South Africa.","tags":[],"fact":"Cape Town's Cambridge-curriculum school (Claremont) — the only central-Cape-Town school culminating in Cambridge A-levels."},
+  {"name":"Waterford Kamhlaba UWC","location":"Mbabane, Eswatini","type":"IB (boarding)","known":"Southern Africa's UWC college and historic international boarding school.","tags":["boarding"],"fact":"Founded 1963 in Mbabane; Southern Africa's UWC college, opened as a multi-racial school in apartheid-era Swaziland."},
+  {"name":"Lincoln Community School","location":"Accra, Ghana","type":"IB continuum (American)","known":"Ghana's flagship IB school.","tags":[],"fact":"Founded 1968; Accra's IB continuum American international school."},
+  {"name":"Cairo American College","location":"Cairo, Egypt","type":"American + IB","known":"Egypt's flagship American international school, at Maadi.","tags":[],"fact":"Founded 1945 in Maadi, Cairo; Egypt's flagship American international school."},
+];
+
+const GINTL_T3_OCEANIA = [
+  {"name":"Diocesan School for Girls","location":"Auckland, New Zealand","type":"IB + NCEA","known":"Dual-pathway NCEA/IB girls' school in Epsom, Auckland.","tags":[],"fact":"Founded 1903 in Epsom, Auckland; dual-pathway NCEA/IB girls' school."},
+  {"name":"ACG Parnell College","location":"Auckland, New Zealand","type":"Cambridge (British)","known":"Auckland's Cambridge-pathway flagship.","tags":[],"fact":"Auckland's Cambridge-pathway school (Parnell), part of the ACG/Inspired group."},
+  {"name":"German International School Sydney","location":"Sydney, Australia","type":"IB + German (bilingual)","known":"Australia's bilingual German/IB school, at Terrey Hills.","tags":[],"fact":"Bilingual German/English school at Terrey Hills offering the IB Diploma."},
+  {"name":"Lycée Condorcet Sydney","location":"Sydney, Australia","type":"French + IB","known":"Sydney's French international school, offering French Baccalauréat and IB pathways.","tags":[],"fact":"Sydney's French international school (Maroubra), offering French Baccalauréat and IB pathways."},
+];
+
+const BOARDING_TOP50 = [
+  {"name":"Brighton College","location":"Brighton, England","type":"Co-educational day & boarding school","known":"The strongest published A-level results of any school in this list, and named Top School of the Year for A Levels.","tags":["boarding"],"fact":"Named Top School of the Year for A Levels in a national schools guide for 2025 after its record 2024 results.","figure":{"main":"86.4%","sub":"A-level A*/A · 2024"},"why":"The highest published A-level figure of any school in the final 100 — 86.4% A*/A in 2024 — leads the composite."},
+  {"name":"Eton College","location":"Eton, England","type":"Boys' boarding school","known":"England's largest boarding school — 1,341 boys, all boarders — with 78.2% of A-level grades at A*/A in 2025.","tags":["boarding","heritage"],"fact":"Founded in 1440 by Henry VI for 70 foundation scholars — the King's Scholars still number 70 today; with about 1,341 boys it is the largest boarding school in England.","figure":{"main":"78.2%","sub":"A-level A*/A · 2025"},"why":"Second on the composite: its results trail Brighton and Wycombe, but its destinations record and its standing as the world's reference point for boarding are unmatched.","stats":{"students":1341,"ratio":"8:1","campus":"1,600-acre campus"}},
+  {"name":"Phillips Academy (Andover)","location":"Andover, Massachusetts, United States","type":"Co-educational boarding school","known":"The highest published top-30 university enrolment rate of any US boarding school: 44.4%, with 16.8% to the Ivy League.","tags":["boarding","heritage"],"fact":"Founded in 1778, America's oldest incorporated academy; it is need-blind for all applicants, including international pupils.","figure":{"main":"44.4%","sub":"To top-30 universities ◆"},"why":"First among US schools on published destinations — the highest top-30 university enrolment rate in its comparison set.","stats":{"students":1169}},
+  {"name":"Wycombe Abbey","location":"High Wycombe, England","type":"Girls' boarding school","known":"83.3% of A-level grades at A*/A in 2024 from the school's own published results, with a points score in the top national band.","tags":["boarding"],"fact":"The school's 2024 A-level cohort achieved 41.8% of grades at A* alone — the highest A* share among the UK entrants.","figure":{"main":"83.3%","sub":"A-level A*/A · 2024"},"why":"The second-highest published A-level figure in the list, from a predominantly boarding girls' school.","stats":{"students":647}},
+  {"name":"Sevenoaks School","location":"Sevenoaks, England","type":"Co-educational day & boarding school","known":"IB-only sixth form: an average of 39.6 in 2024 across a cohort of 221 — the most consistent large-cohort IB record of any UK boarding school here.","tags":["boarding","heritage"],"fact":"Founded in 1432 by William Sevenoke; one of the first UK schools to adopt the IB, and now IB-only in the sixth form.","figure":{"main":"39.6","sub":"IB average · 2024"},"why":"A 39.6 IB average on a cohort of 221 — large-cohort IB results no other UK boarding school here matches."},
+  {"name":"Phillips Exeter Academy","location":"Exeter, New Hampshire, United States","type":"Boarding school","known":"Founded in 1781 in Exeter, New Hampshire, one of the oldest and best-known boarding schools in the United States.","tags":["boarding","heritage"],"fact":"","figure":{"main":"10+ to each Ivy + MIT","sub":"Matriculants · 2023–25 ◆"},"why":"Twin peak of US boarding with Andover: every Ivy League university and MIT took 10 or more Exonians across 2023–25.","stats":{"students":1096}},
+  {"name":"Winchester College","location":"Winchester, England","type":"Boys' boarding school","known":"An A-level points score of 50.87 and 34 Oxbridge offers in 2024 — the strongest profile among the historic boys' boarding schools.","tags":["boarding","heritage"],"fact":"Founded in 1382 by William of Wykeham — the oldest of the historic boys' boarding schools in this list still in its original foundation line.","figure":{"main":"50.87","sub":"A-level points score · 2024/25"},"why":"The strongest points-score-to-cohort profile among the historic boys' boarding schools, with a school-record year for US college offers.","stats":{"students":738}},
+  {"name":"Choate Rosemary Hall","location":"Wallingford, Connecticut, United States","type":"Co-educational boarding school","known":"44.3% of leavers to top-30 universities and 20.1% to the Ivy League — statistically level with Andover on destinations.","tags":["boarding"],"fact":"Formed in 1971 by the merger of two single-sex schools, Choate (1890) and Rosemary Hall; John F. Kennedy is its most famous alumnus.","figure":{"main":"44.3%","sub":"To top-30 universities ◆"},"why":"Level with Andover on published destinations, with the highest Ivy share of the US group after St. Paul's.","stats":{"students":861}},
+  {"name":"Groton School","location":"Groton, Massachusetts, United States","type":"Co-educational boarding school","known":"The highest Ivy-plus rate in its comparison group (22.9%); a small school of 380 pupils with a 4:1 pupil–faculty ratio.","tags":["boarding"],"fact":"Founded in 1884 by Endicott Peabody; Franklin D. Roosevelt is an alumnus, and tuition is waived for families earning under $150,000.","figure":{"main":"43.1%","sub":"To top-30 universities ◆"},"why":"43.1% to top-30 universities and the group's highest Ivy-plus rate, from the smallest school in the US top tier.","stats":{"students":380,"ratio":"4:1"}},
+  {"name":"Harrow School","location":"Harrow, England","type":"Boys' boarding school","known":"73% of A-level grades at A*/A in the school's own 2025 release; 833 boys, all boarders.","tags":["boarding","heritage"],"fact":"Founded in 1572 under a charter from Elizabeth I; one of only three schools in England to retain a boys-only, boarding-only intake.","figure":{"main":"73%","sub":"A-level A*/A · 2025"},"why":"Published results a step below Winchester's band, but a boarding-only school whose 2024 leavers took places at six of the eight Ivy League universities.","stats":{"students":833}},
+  {"name":"Rugby School","location":"Rugby, England","type":"Co-educational boarding school","known":"One of the original Clarendon schools and the birthplace of rugby football; the school does not publish a league-table results figure, so its place rests on destinations and standing.","tags":["boarding","heritage"],"fact":"The game of rugby football was created here in 1823, when William Webb Ellis picked up the ball during a school football match.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"St. Paul's School","location":"Concord, New Hampshire, United States","type":"Boarding school","known":"Founded in 1856 in Concord, New Hampshire, an Episcopal school where every student boards.","tags":["boarding"],"fact":"Every one of its 538 pupils boards — a fully residential school on a 2,000-acre New Hampshire campus.","figure":{"main":"21.4%","sub":"To Ivy League universities ◆"},"stats":{"students":538}},
+  {"name":"The Lawrenceville School","location":"Lawrenceville, New Jersey, United States","type":"Boarding school","known":"Founded in 1810 in New Jersey, one of the oldest boarding schools in the United States.","tags":["boarding"],"fact":"Its campus was designed with landscape architect Frederick Law Olmsted; the boys' Circle houses are a National Historic Landmark.","figure":{"main":"41.3%","sub":"To top-30 universities ◆"},"stats":{"students":830}},
+  {"name":"Charterhouse","location":"Godalming, England","type":"Co-educational boarding school","known":"School-published sixth-form results of 60% at A*/A-equivalent and 87% at A*–B in 2025, on a 250-acre campus; now fully co-educational.","tags":["boarding","heritage"],"fact":"Founded in 1611 on the site of a Carthusian monastery in London and moved to Godalming in 1872; now fully co-educational.","figure":{"main":"60%","sub":"Sixth-form A*/A equivalent · 2025"},"stats":{"campus":"250-acre campus"}},
+  {"name":"Deerfield Academy","location":"Deerfield, Massachusetts, United States","type":"Boarding school","known":"Founded in 1797 in Deerfield, Massachusetts.","tags":["boarding","heritage"],"fact":"Founded in 1797; its 658 pupils include 584 boarders — boarders outnumber day pupils nearly 8 to 1.","figure":{"main":"30+","sub":"At Harvard, Yale & Cornell · 2021–25 ◆"},"stats":{"students":658}},
+  {"name":"Radley College","location":"Radley, England","type":"Boys' boarding school","known":"67.0% of A-level grades at A*/A in 2024, derived from the school's own published grade counts; a boarding-only boys' school.","tags":["boarding"],"fact":"Founded in 1847; with Eton and Harrow it retains the boys-only, boarding-only tradition — every pupil boards, seven days a week in term.","figure":{"main":"67.0%","sub":"A-level A*/A · 2024"}},
+  {"name":"Dulwich College","location":"London, Southwark","type":"Independent boarding school","known":"A boys' day and boarding school in south London, founded in 1619 by the actor Edward Alleyn.","tags":["boarding","heritage"],"fact":"Founded in 1619 by the actor Edward Alleyn; its 2024 A-level cohort was one of London's largest (246 pupils).","figure":{"main":"64.6%","sub":"A-level A*/A · 2024"}},
+  {"name":"The Hotchkiss School","location":"Lakeville, Connecticut, United States","type":"Boarding school","known":"Founded in 1891 in Lakeville, Connecticut.","tags":["boarding"],"fact":"95% of its 635 pupils board — the highest boarding share of any large US school in this list after St. Paul's.","figure":{"main":"95%","sub":"Of pupils board ◆"},"stats":{"students":635}},
+  {"name":"Abingdon School","location":"Abingdon, Oxfordshire","type":"Independent boarding school","known":"Boarding school in Abingdon, Oxfordshire for ages 4–19, co-educational.","tags":["boarding"],"fact":"Ages 4–19; Mixed; Boarding school","figure":{"main":"49.02","sub":"A-level points score · 2024/25"},"stats":{"students":1071}},
+  {"name":"The Taft School","location":"Watertown, Connecticut, United States","type":"Co-educational boarding school","known":"Yale, Brown and Cornell each took 18 Taft pupils across 2019–23; 592 pupils, 495 of them boarders.","tags":["boarding"],"fact":"Founded in 1890 by Horace Dutton Taft, brother of President William Howard Taft; its motto — not to be served but to serve — still structures its service programme.","figure":{"main":"18","sub":"Matriculants each to Yale, Brown & Cornell · 2019–23 ◆"},"stats":{"students":592}},
+  {"name":"Marlborough College","location":"Marlborough, England","type":"Co-educational boarding school","known":"51% of A-level grades at A*/A in 2025; one of England's largest co-educational boarding schools.","tags":["boarding"],"fact":"One of the first of the great boarding schools to become fully co-educational (girls admitted from 1968 in the sixth form; fully co-ed 1989).","figure":{"main":"51%","sub":"A-level A*/A · 2025"}},
+  {"name":"Miss Porter's School","location":"Farmington, Connecticut, United States","type":"Boarding school","known":"A girls' boarding school in Farmington, Connecticut, founded in 1843.","tags":["boarding"],"fact":"Founded in 1843 by Sarah Porter in Farmington, Connecticut — one of America's oldest girls' boarding schools.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Institut Le Rosey","location":"Rolle, Switzerland","type":"Co-educational boarding school","known":"The world's most famous Swiss boarding school: 450 pupils from 75+ countries, all boarding, across campuses at Rolle and Gstaad.","tags":["boarding"],"fact":"The school moves campus each winter: autumn and spring at Rolle on Lake Geneva, January to March at its winter campus in Gstaad; no single nationality may exceed 10% of its 450 pupils.","figure":{"main":"◆","sub":"Composite placing"},"stats":{"students":450,"campus":"28-hectare lakeside campus at Rolle, plus a winter campus in Gstaad"}},
+  {"name":"Ridley College","location":"St. Catharines, Ontario, Canada","type":"Boarding school","known":"Co-educational day and boarding school in St. Catharines, Ontario, founded in 1889; boarding from Grade 6 to Grade 12, and an IB continuum school.","tags":["boarding"],"fact":"Founded in 1889 in St. Catharines, Ontario; boarding runs from Grade 6 to Grade 12 within an IB continuum.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Fettes College","location":"Edinburgh, Scotland","type":"Co-educational boarding school","known":"Scotland's leading boarding school on published evidence: an IB average of 38 in 2024, and the only Scottish school offering both A-level and IB.","tags":["boarding"],"fact":"Founded in 1870 from the bequest of Sir William Fettes; it is the only school in Scotland offering both A-level and IB pathways.","figure":{"main":"38","sub":"IB average · 2024"},"stats":{"campus":"Campus of about 100 acres"}},
+  {"name":"Gordonstoun","location":"Elgin, Scotland","type":"Co-educational boarding school","known":"The founder school of the Kurt Hahn movement, on the Moray coast; placed on standing and destinations, as it publishes no comparable results aggregate.","tags":["boarding","heritage"],"fact":"Founded in 1934 by Kurt Hahn, who also founded Outward Bound and co-founded the Duke of Edinburgh's Award; the school still puts every pupil through seamanship and mountain rescue service.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Aiglon College","location":"Chesières-Villars, Switzerland","type":"Co-educational boarding school","known":"An IB average of 36.6 in 2025; an Alpine boarding school of some 480 pupils founded on Kurt Hahn's principles.","tags":["boarding"],"fact":"Founded in 1949 by John Corlette, a former Gordonstoun master, on Kurt Hahn's principles of balanced mind, body and spirit; every pupil completes Alpine expeditions.","figure":{"main":"36.6","sub":"IB average · 2025"},"stats":{"students":488,"ratio":"4:1"}},
+  {"name":"Branksome Hall","location":"Toronto, Ontario, Canada","type":"Boarding school","known":"A girls' school in Toronto, founded in 1903; an IB World School with boarding in the senior grades.","tags":["boarding"],"fact":"Founded in 1903 in Toronto; an IB World School with boarding in the senior grades.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Abbey College Cambridge","location":"Cambridgeshire","type":"Sixth-form college with boarding accommodation","known":"Boarding school in Cambridgeshire for ages 12–21, co-educational.","tags":["boarding"],"fact":"Ages 12–21; Mixed; Boarding school"},
+  {"name":"Badminton School","location":"Bristol, Bristol, City of","type":"Independent boarding school","known":"A girls' day and boarding school in Bristol, founded in 1858.","tags":["boarding"],"fact":"Ages 3–19; Girls; Boarding school","figure":{"main":"86%+","sub":"A-level grades at A*–B"}},
+  {"name":"Ampleforth College","location":"York, North Yorkshire","type":"Independent boarding school","known":"A Catholic boarding school in North Yorkshire, long associated with the Benedictine community at Ampleforth Abbey.","tags":["boarding"],"fact":"Ages 11–19; Mixed; Boarding school","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Barnard Castle School","location":"Barnard Castle, County Durham","type":"Independent boarding school","known":"A day and boarding school in County Durham, founded in 1883.","tags":["boarding"],"fact":"Ages 4–19; Mixed; Boarding school","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Durham Cathedral Schools Foundation","location":"County Durham","type":"Independent boarding school","known":"Boarding school in County Durham for ages 3–18, co-educational.","tags":["boarding"],"fact":"Ages 3–18; Mixed; Boarding school","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Shawnigan Lake School","location":"Shawnigan Lake, British Columbia, Canada","type":"Boarding school","known":"A boarding school on Vancouver Island, British Columbia, founded in 1916.","tags":["boarding"],"fact":"Founded in 1916 on Vancouver Island, British Columbia.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"St. Michaels University School","location":"Victoria, British Columbia, Canada","type":"Boarding school","known":"Boarding school in Victoria, British Columbia, Canada.","tags":["boarding"],"fact":"Formed in 1971 by the merger of University School (1906) and St. Michael's School (1910) in Victoria, BC.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"TASIS American School in Switzerland","location":"Montagnola, , Switzerland","type":"Boarding school","known":"An American day and boarding school at Montagnola near Lugano, founded in 1956.","tags":["boarding"],"fact":"Founded in 1956 by M. Crist Fleming — the first American boarding school established in Europe.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"DLD College","location":"Lambeth","type":"Independent boarding school","known":"Boarding school in Lambeth for ages 13–21, co-educational.","tags":["boarding"],"fact":"Ages 13–21; Mixed; Boarding school"},
+  {"name":"Cushing Academy","location":"Ashburnham, Massachusetts, United States","type":"Boarding school","known":"Founded in 1865 in Ashburnham, Massachusetts.","tags":["boarding"],"fact":"Founded in 1865 in Ashburnham, Massachusetts.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Asheville School","location":"Asheville, North Carolina, United States","type":"Boarding school","known":"Founded in 1900 in Asheville, North Carolina.","tags":["boarding"],"fact":"Founded in 1900 in Asheville, North Carolina.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Cheshire Academy","location":"Cheshire, Connecticut, United States","type":"Boarding school","known":"Founded in 1794 in Cheshire, Connecticut, one of the oldest boarding schools in the United States.","tags":["boarding","heritage"],"fact":"Founded in 1794 — one of the oldest boarding schools in the United States.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"The Webb Schools (CA)","location":"Claremont, California, United States","type":"Boarding school","known":"Day and boarding schools in Claremont, California, founded in 1922.","tags":["boarding"],"fact":"Founded in 1922 in Claremont, California.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Holderness School","location":"Holderness, New Hampshire, United States","type":"Boarding school","known":"Founded in 1879 near Plymouth, New Hampshire, an Episcopal boarding school.","tags":["boarding"],"fact":"Founded in 1879 near Plymouth, New Hampshire; an Episcopal boarding school.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Kimball Union Academy","location":"Meriden, New Hampshire, United States","type":"Boarding school","known":"Founded in 1813 in Meriden, New Hampshire.","tags":["boarding"],"fact":"Founded in 1813 in Meriden, New Hampshire.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Tabor Academy","location":"Marion, Massachusetts, United States","type":"Boarding school","known":"A boarding school on the Massachusetts coast at Marion, founded in 1876, known as the School by the Sea.","tags":["boarding"],"fact":"Founded in 1876 at Marion, Massachusetts, known as 'the School by the Sea'.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Lake Forest Academy","location":"Lake Forest, Illinois, United States","type":"Boarding school","known":"Founded in 1857 in Lake Forest, Illinois.","tags":["boarding"],"fact":"Founded in 1857 in Lake Forest, Illinois.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Mercersburg Academy","location":"Mercersburg, Pennsylvania, United States","type":"Boarding school","known":"Boarding school in Mercersburg, Pennsylvania, United States.","tags":["boarding"],"fact":"Founded in 1893 in Mercersburg, Pennsylvania.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"The Peddie School","location":"Hightstown, New Jersey, United States","type":"Boarding school","known":"Boarding school in Hightstown, New Jersey, United States.","tags":["boarding"],"fact":"Founded in 1864 in Hightstown, New Jersey.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Foxcroft School","location":"Middleburg, Virginia, United States","type":"Boarding school","known":"A girls' boarding school in Middleburg, Virginia, founded in 1914.","tags":["boarding"],"fact":"Founded in 1914 in Middleburg, Virginia.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"St. George's School (RI)","location":"Newport, Rhode Island, United States","type":"Boarding school","known":"An Episcopal boarding school in Middletown, Rhode Island, founded in 1896.","tags":["boarding"],"fact":"Founded in 1896 in Middletown, Rhode Island.","figure":{"main":"◆","sub":"Composite placing"}},
+  {"name":"Millbrook School","location":"Millbrook, New York, United States","type":"Boarding school","known":"A boarding school in Millbrook, New York, founded in 1931.","tags":["boarding"],"fact":"Founded in 1931 in Millbrook, New York; it operates Trevor Zoo, one of the few zoos run by a US secondary school.","figure":{"main":"◆","sub":"Composite placing"}},
+];
+
+const BOARDING_UK_B1 = [
+  {"name":"Ackworth School","location":"West Yorkshire, Wakefield","type":"Independent boarding school","known":"A Quaker day and boarding school in West Yorkshire, founded in 1779.","tags":["boarding","heritage"],"fact":"Ages 2–19; Mixed; Boarding school","figure":{"main":"Tier B1","sub":"United Kingdom"}},
+  {"name":"ACS Cobham International School","location":"Cobham, Surrey","type":"Independent boarding school","known":"Part of the ACS International Schools group.","tags":["boarding"],"fact":"Ages 2–18; Mixed; Boarding school","figure":{"main":"Tier B1","sub":"United Kingdom"}},
+  {"name":"Aldenham School","location":"Elstree, Hertfordshire","type":"Independent boarding school","known":"A day and boarding school in Hertfordshire, founded in 1597.","tags":["boarding","heritage"],"fact":"Ages 3–19; Mixed; Boarding school","figure":{"main":"Tier B1","sub":"United Kingdom"}},
+  {"name":"Longridge Towers School","location":"Berwick-upon-Tweed, Northumberland","type":"Independent boarding school","known":"Boarding school in Berwick-upon-Tweed, Northumberland for ages 3–19, co-educational.","tags":["boarding"],"fact":"Ages 3–19; Mixed; Boarding school","figure":{"main":"Tier B1","sub":"United Kingdom"}},
+];
+
+const BOARDING_UK_B2 = [
+  {"name":"Abbey College in Malvern","location":"Malvern, Worcestershire","type":"Independent boarding school","known":"Boarding school in Malvern, Worcestershire for ages 14–19, co-educational.","tags":["boarding"],"fact":"Ages 14–19; Mixed; Boarding school","figure":{"main":"Tier B2","sub":"United Kingdom"}},
+  {"name":"Abbey College Manchester","location":"Manchester","type":"Independent boarding school","known":"Boarding school in Manchester for ages 14–23, co-educational.","tags":["boarding"],"fact":"Ages 14–23; Mixed; Boarding school","figure":{"main":"Tier B2","sub":"United Kingdom"}},
+  {"name":"Abrar Academy","location":"Preston, Lancashire","type":"Independent boarding school","known":"Boarding school in Preston, Lancashire for ages 11–21, for boys.","tags":["boarding"],"fact":"Ages 11–21; Boys; Boarding school","figure":{"main":"Tier B2","sub":"United Kingdom"}},
+  {"name":"Adcote School for Girls","location":"Shrewsbury, Shropshire","type":"Independent boarding school","known":"Boarding school in Shrewsbury, Shropshire for ages 4–18, for girls.","tags":["boarding"],"fact":"Ages 4–18; Girls; Boarding school","figure":{"main":"Tier B2","sub":"United Kingdom"}},
+  {"name":"Al Jamiah Al Islamiyyah","location":"Bolton","type":"Independent boarding school","known":"Boarding school in Bolton for ages 11–25, for boys.","tags":["boarding"],"fact":"Ages 11–25; Boys; Boarding school","figure":{"main":"Tier B2","sub":"United Kingdom"}},
+  {"name":"Bath Academy","location":"Bath, Bath and North East Somerset","type":"Independent boarding school","known":"Boarding school in Bath, Bath and North East Somerset for ages 14–19, co-educational.","tags":["boarding"],"fact":"Ages 14–19; Mixed; Boarding school","figure":{"main":"Tier B2","sub":"United Kingdom"}},
+  {"name":"Bredon School","location":"Tewkesbury, Worcestershire","type":"Independent boarding school","known":"Boarding school in Tewkesbury, Worcestershire for ages 7–21, co-educational.","tags":["boarding"],"fact":"Ages 7–21; Mixed; Boarding school","figure":{"main":"Tier B2","sub":"United Kingdom"}},
+  {"name":"David Game College","location":"City of London","type":"Independent boarding school","known":"Boarding school in City of London for ages 13–22, co-educational.","tags":["boarding"],"fact":"Ages 13–22; Mixed; Boarding school","figure":{"main":"Tier B2","sub":"United Kingdom"}},
+];
+
+const BOARDING_US_B1 = [
+  {"name":"Canterbury School","location":"New Milford, Connecticut, United States","type":"Boarding school","known":"A Catholic boarding school in New Milford, Connecticut, founded in 1915.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+  {"name":"Colorado Rocky Mountain School","location":"Carbondale, Colorado, United States","type":"Boarding school","known":"A boarding school in Carbondale, Colorado, founded in 1953, known for outdoor and work programmes.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+  {"name":"George School","location":"Newtown, Pennsylvania, United States","type":"Boarding school","known":"A Quaker day and boarding school in Newtown, Pennsylvania, founded in 1893.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+  {"name":"Hebron Academy","location":"Hebron, Maine, United States","type":"Boarding school","known":"Founded in 1804 in Hebron, Maine.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+  {"name":"Indian Springs School","location":"Indian Springs, Alabama, United States","type":"Boarding school","known":"A day and boarding school near Birmingham, Alabama, founded in 1952.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+  {"name":"Interlochen Arts Academy","location":"Interlochen, Michigan, United States","type":"Boarding school","known":"A boarding arts school in Michigan, part of the Interlochen Center for the Arts.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+  {"name":"Kamehameha Schools","location":"Honolulu, Hawaii, United States","type":"Boarding school","known":"A private school system in Hawai'i serving Native Hawaiian students, founded in 1887 under the will of Bernice Pauahi Bishop.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+  {"name":"Santa Catalina School","location":"Monterey, California, United States","type":"Boarding school","known":"A Catholic girls' boarding school in Monterey, California, founded in 1950.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+  {"name":"The Webb School (TN)","location":"Bell Buckle, Tennessee, United States","type":"Boarding school","known":"A day and boarding school in Bell Buckle, Tennessee, founded in 1870.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+  {"name":"Walnut Hill School For The Arts","location":"Natick, Massachusetts, United States","type":"Boarding school","known":"An arts boarding school in Natick, Massachusetts, affiliated with the New England Conservatory.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+  {"name":"Westover School","location":"Middlebury, Connecticut, United States","type":"Boarding school","known":"A girls' boarding school in Middlebury, Connecticut, founded in 1909.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+  {"name":"Idyllwild Arts Academy","location":"Idyllwild, California, United States","type":"Boarding school","known":"A boarding arts high school in the San Jacinto Mountains of California.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+  {"name":"Hawai'i Preparatory Academy","location":"Kamuela, Hawaii, United States","type":"Boarding school","known":"A day and boarding school on Hawai'i Island, founded in 1949.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+  {"name":"The Pennington School","location":"Pennington, New Jersey, United States","type":"Boarding school","known":"A day and boarding school in Pennington, New Jersey, founded in 1838.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"United States"}},
+];
+
+const BOARDING_US_B2 = [
+  {"name":"Besant Hill School","location":"Ojai, California, United States","type":"Boarding school","known":"A boarding school in Ojai, California, founded in 1927.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"Darrow School","location":"New Lebanon, New York, United States","type":"Boarding school","known":"A boarding school in New Lebanon, New York, on the historic Mount Lebanon Shaker village site.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"Fork Union Military Academy","location":"Fork Union, Virginia, United States","type":"Boarding school","known":"A military boarding school for boys in Fork Union, Virginia, founded in 1898.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"Foxcroft Academy","location":"Dover-Foxcroft, Maine, United States","type":"Boarding school","known":"Boarding school in Dover-Foxcroft, Maine, United States.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"Grand River Academy","location":"Austinburg, Ohio, United States","type":"Boarding school","known":"A boys' boarding school in Austinburg, Ohio, founded in 1831.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"Hyde School (ME)","location":"Bath, Maine, United States","type":"Boarding school","known":"Boarding school in Bath, Maine, United States.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"La Lumiere School","location":"La Porte, Indiana, United States","type":"Boarding school","known":"Boarding school in La Porte, Indiana, United States.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"Riverside Preparatory Academy","location":"Gainesville, Georgia, United States","type":"Boarding school","known":"A military boarding school for boys in Gainesville, Georgia.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"Ross School","location":"East Hampton, New York, United States","type":"Boarding school","known":"Boarding school in East Hampton, New York, United States.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"Shady Side Academy","location":"Pittsburgh, Pennsylvania, United States","type":"Boarding school","known":"Boarding school in Pittsburgh, Pennsylvania, United States.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"Solebury School","location":"New Hope, Pennsylvania, United States","type":"Boarding school","known":"Boarding school in New Hope, Pennsylvania, United States.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"St. John's Northwestern Academy","location":"Delafield, Wisconsin, United States","type":"Boarding school","known":"A military boarding school in Delafield, Wisconsin, founded in 1884.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"St. Mary's School (OR)","location":"Medford, Oregon, United States","type":"Boarding school","known":"Boarding school in Medford, Oregon, United States.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"St. Thomas Choir School","location":"New York, New York, United States","type":"Boarding school","known":"A boarding choir school in New York City for boys in grades 3 to 8, attached to Saint Thomas Church Fifth Avenue.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"The Storm King School","location":"Cornwall-on-Hudson, New York, United States","type":"Boarding school","known":"A boarding school in Cornwall-on-Hudson, New York, founded in 1867.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"Trinity-Pawling School","location":"Pawling, New York, United States","type":"Boarding school","known":"A boys' boarding school in Pawling, New York, founded in 1907.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+  {"name":"Wasatch Academy","location":"Mount Pleasant, Utah, United States","type":"Boarding school","known":"A boarding school in Mount Pleasant, Utah, founded in 1875.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"United States"}},
+];
+
+const BOARDING_CA_B1 = [
+  {"name":"Balmoral Hall School","location":"Winnipeg, Manitoba, Canada","type":"Boarding school","known":"A girls' day and boarding school in Winnipeg, Manitoba, founded in 1901.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"Canada"}},
+  {"name":"Rosseau Lake College","location":"Rosseau, Ontario, Canada","type":"Boarding school","known":"A boarding school on Lake Rosseau in Ontario's Muskoka region, founded in 1967.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"Canada"}},
+  {"name":"The Bishop Strachan School","location":"Toronto, Ontario, Canada","type":"Boarding school","known":"A girls' school in Toronto founded in 1867; an IB World School with boarding in the senior grades.","tags":["boarding"],"fact":"","figure":{"main":"Tier B1","sub":"Canada"}},
+];
+
+const BOARDING_OTHER_B2 = [
+  {"name":"Canadian Academy","location":"Kobe, Hyogo, Japan","type":"Boarding school","known":"Pre-K to Grade 12 day and boarding school on Rokko Island, Kobe, founded in 1913; boarding is small-scale, in Gloucester House, for high-school grades.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"Japan"}},
+  {"name":"Hokkaido International School","location":"Sapporo, Hokkaido, Japan","type":"Boarding school","known":"Private co-educational day and boarding school in Sapporo; the dormitory takes about 40 students, with boarding for the secondary grades.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"Japan"}},
+  {"name":"Raffles American School","location":"Iskandar Puteri, Johor, Malaysia","type":"Boarding school","known":"Boarding school in Iskandar Puteri, Johor, Malaysia.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"Malaysia"}},
+  {"name":"Alzar School Coyhaique","location":"Coyhaique, Patagonia, Chile","type":"Boarding school","known":"Boarding school in Coyhaique, Patagonia, Chile.","tags":["boarding"],"fact":"","figure":{"main":"Tier B2","sub":"Chile"}},
+];
+
+const GPRIV_UK = [
+  {"name":"St Paul's School","location":"London, England","type":"Boys' day & boarding school","known":"Boys' school at Barnes, first in the published composite of 2025 results.","tags":["boarding"],"fact":"Placed No. 1 independent school nationally in the 2026 national schools guide; 97.6% of its GCSE grades were at 9–7.","figure":{"main":"92.1%","sub":"A-level A*/A · 2025"},"why":"First in the published composite and named the No. 1 independent school nationally in the 2026 schools guide."},
+  {"name":"St Paul's Girls' School","location":"London, England","type":"Girls' day school","known":"Girls' day school in Hammersmith with the table's highest GCSE rate.","tags":[],"fact":"Highest GCSE 9–7 rate in the published table — 99.5%.","figure":{"main":"88.7%","sub":"A-level A*/A · 2025"},"why":"Second on the composite, with the highest GCSE 9–7 rate in the entire table (99.5%)."},
+  {"name":"North London Collegiate School","location":"London, England","type":"Girls' day school","known":"Girls' day school in Edgware, third on the published composite.","tags":[],"fact":"99.2% of GCSE grades at 9–7 in 2025, second only to St Paul's Girls'.","figure":{"main":"87.8%","sub":"A-level A*/A · 2025"},"why":"Third on the composite; 99.2% of GCSE grades at 9–7, second only to St Paul's Girls'."},
+  {"name":"King's College School, Wimbledon","location":"London, England","type":"Boys' day school, mixed sixth form","known":"Wimbledon boys' school with a mixed sixth form.","tags":[],"fact":"98.2% of GCSE grades at 9–7 in 2025.","figure":{"main":"88.2%","sub":"A-level A*/A · 2025"},"why":"A higher A-level rate than the school above it; the composite places it fourth on the GCSE gap."},
+  {"name":"Westminster School","location":"London, England","type":"Boys' day & boarding school, mixed sixth form","known":"Westminster boys' school beside the Abbey, with the largest top-five A-level cohort.","tags":["boarding","heritage"],"fact":"196 A-level candidates in 2025 — the largest cohort among the table's top five.","figure":{"main":"88.1%","sub":"A-level A*/A · 2025"},"why":"Fifth on the composite, with 196 A-level candidates in 2025 — the largest cohort among the top five."},
+  {"name":"Brighton College","location":"Brighton, England","type":"Co-educational day & boarding school","known":"Brighton's co-educational college, named Boarding School of the Year 2025.","tags":["boarding"],"fact":"Named UK Boarding School of the Year 2025 and Top School of the Year for A-levels 2025 in the national schools guide.","figure":{"main":"85.7%","sub":"A-level A*/A · 2025"},"why":"Sixth on the composite; named UK Boarding School of the Year 2025 in the national schools guide."},
+  {"name":"Godolphin and Latymer School","location":"London, England","type":"Girls' day school","known":"Hammersmith girls' school offering A-level and IB.","tags":[],"fact":"96.9% of GCSE grades at 9–7 in 2025.","figure":{"main":"85.2%","sub":"A-level A*/A · 2025"},"why":"Seventh on the composite on a 96.9% GCSE rate."},
+  {"name":"Guildford High School","location":"Guildford, England","type":"Girls' day school","known":"Guildford girls' school, eighth on the composite.","tags":[],"fact":"96.7% of GCSE grades at 9–7 in 2025.","figure":{"main":"85.3%","sub":"A-level A*/A · 2025"},"why":"An A-level rate marginally above the school above it; the composite places it eighth on the GCSE gap (96.7%)."},
+  {"name":"Latymer Upper School","location":"London, England","type":"Co-educational day school","known":"Co-educational day school in Hammersmith.","tags":[],"fact":"96.5% of GCSE grades at 9–7 in 2025.","figure":{"main":"81.4%","sub":"A-level A*/A · 2025"},"why":"Ninth on the composite, with 96.5% of GCSE grades at 9–7."},
+  {"name":"Alleyn's School","location":"London, England","type":"Co-educational day school","known":"Co-educational day school in Dulwich with one of the largest top-tier A-level cohorts.","tags":[],"fact":"181 A-level candidates in 2025 — one of the largest cohorts in the table's top tier.","figure":{"main":"81.6%","sub":"A-level A*/A · 2025"},"why":"Tenth on the composite; 181 A-level candidates in 2025 — one of the largest cohorts in the top tier."},
+  {"name":"Sevenoaks School","location":"Sevenoaks, England","type":"IB Diploma school","known":"An IB Diploma school — it offers no A-levels; its place uses its published IB average.","tags":["boarding"],"fact":"An IB Diploma school — it offers no A-levels; its IB average was 39.4 in 2025 on a cohort of 245.","figure":{"main":"39.4","sub":"IB average · 2025"}},
+  {"name":"Cardiff Sixth Form College","location":"Cardiff, Wales","type":"Co-educational sixth-form college (boarding)","known":"Sixth-form college posting the table's highest A-level rate; its GCSE figure is not comparable (sixth-form-only intake).","tags":["boarding"],"fact":"Highest A-level A*/A rate in the entire published table — 94.1% from 122 candidates.","figure":{"main":"94.1%","sub":"A-level A*/A · 2025"}},
+  {"name":"Highgate School","location":"London, England","type":"Co-educational day school","known":"Co-educational day school in Highgate with a large A-level cohort.","tags":[],"fact":"192 A-level candidates in 2025 at about 79% A*/A.","figure":{"main":"80.0%","sub":"A-level A*/A · 2025"}},
+  {"name":"City of London School for Girls","location":"London, England","type":"Girls' day school","known":"Girls' day school in the Barbican.","tags":[],"fact":"About 80% of A-level grades at A*/A in 2025 in both published compilations.","figure":{"main":"80.2%","sub":"A-level A*/A · 2025"}},
+  {"name":"King Edward VI High School for Girls","location":"Birmingham, England","type":"Girls' day school","known":"Birmingham girls' school with the strongest GCSE figure outside London in the table.","tags":[],"fact":"96.6% of GCSE grades at 9–7 in 2025 — the strongest GCSE figure outside London in the table.","figure":{"main":"79.2%","sub":"A-level A*/A · 2025"}},
+  {"name":"Magdalen College School","location":"Oxford, England","type":"Boys' day school, mixed sixth form","known":"Oxford boys' school with a mixed sixth form.","tags":[],"fact":"About 79–81% of A-level grades at A*/A in 2025 across the published compilations.","figure":{"main":"80.7%","sub":"A-level A*/A · 2025"}},
+  {"name":"Queen Ethelburga's College","location":"York, England","type":"Co-educational boarding school","known":"Boarding college near York posting a top-12 A-level rate from a small, sixth-form-led cohort.","tags":["boarding"],"fact":"83.0% A*/A in the published table, from a small, sixth-form-led cohort — a different model from the all-through schools around it.","figure":{"main":"83.0%","sub":"A-level A*/A · 2025"}},
+  {"name":"South Hampstead High School GDST","location":"London, England","type":"Girls' day school","known":"GDST girls' school in South Hampstead.","tags":[],"fact":"About 79% of A-level grades at A*/A in 2025, from 95 candidates.","figure":{"main":"79.8%","sub":"A-level A*/A · 2025"}},
+  {"name":"Eton College","location":"Eton, England","type":"Boys' boarding school","known":"The largest boarding school in England, placed here on its published 2025 results.","tags":["boarding","heritage"],"fact":"Founded in 1440 by Henry VI; the largest boarding school in England.","figure":{"main":"78.2%","sub":"A-level A*/A · 2025"}},
+  {"name":"Wycombe Abbey","location":"High Wycombe, England","type":"Girls' boarding school","known":"Girls' boarding school with the strongest GCSE figure of any boarding school in the table.","tags":["boarding"],"fact":"96.7% of GCSE grades at 9–7 in 2025 — the strongest GCSE figure of any boarding school in the table.","figure":{"main":"76.2%","sub":"A-level A*/A · 2025"}},
+  {"name":"The Perse School","location":"Cambridge, England","type":"Co-educational day school","known":"Co-educational day school in Cambridge.","tags":[],"fact":"About 79% of A-level grades at A*/A in 2025, from 185 candidates.","figure":{"main":"79.6%","sub":"A-level A*/A · 2025"}},
+  {"name":"Concord College","location":"Shrewsbury, England","type":"Co-educational boarding school","known":"International sixth-form-led boarding college at Acton Burnell.","tags":["boarding"],"fact":"82.4% A*/A in both published compilations, from 154 candidates.","figure":{"main":"82.4%","sub":"A-level A*/A · 2025"}},
+  {"name":"Putney High School GDST","location":"London, England","type":"Girls' day school","known":"GDST girls' school in Putney.","tags":[],"fact":"About 78% of A-level grades at A*/A in 2025, from 93 candidates.","figure":{"main":"78.3%","sub":"A-level A*/A · 2025"}},
+  {"name":"Lady Eleanor Holles","location":"London, England","type":"Girls' day school","known":"Girls' day school at Hampton.","tags":[],"fact":"93.6% of GCSE grades at 9–7 in 2025.","figure":{"main":"76.8%","sub":"A-level A*/A · 2025"}},
+  {"name":"Haberdashers' Girls' School","location":"Elstree, England","type":"Girls' day school","known":"Girls' day school at Elstree.","tags":[],"fact":"93.0% of GCSE grades at 9–7 in 2025.","figure":{"main":"77.0%","sub":"A-level A*/A · 2025"}},
+  {"name":"City of London School","location":"London, England","type":"Boys' day school","known":"Boys' day school on the Thames at Blackfriars.","tags":[],"fact":"95.5% of GCSE grades at 9–7 in 2025.","figure":{"main":"74.9%","sub":"A-level A*/A · 2025"}},
+  {"name":"James Allen's Girls' School","location":"London, England","type":"Girls' day school","known":"Girls' day school in Dulwich.","tags":[],"fact":"About 76–78% of A-level grades at A*/A in 2025, from 108 candidates.","figure":{"main":"77.8%","sub":"A-level A*/A · 2025"}},
+  {"name":"Winchester College","location":"Winchester, England","type":"Boys' boarding school","known":"The oldest school in this block, founded 1382.","tags":["boarding","heritage"],"fact":"Founded in 1382 — the oldest school in this block.","figure":{"main":"75.7%","sub":"A-level A*/A · 2025"}},
+  {"name":"Haberdashers' Boys' School","location":"Elstree, England","type":"Boys' day school","known":"Boys' day school at Elstree.","tags":[],"fact":"79.0% A*/A at A-level in 2025.","figure":{"main":"79.0%","sub":"A-level A*/A · 2025"}},
+  {"name":"Wimbledon High School GDST","location":"London, England","type":"Girls' day school","known":"GDST girls' school in Wimbledon.","tags":[],"fact":"About 79–80% of A-level grades at A*/A in 2025, from 90 candidates.","figure":{"main":"80.0%","sub":"A-level A*/A · 2025"}},
+  {"name":"Withington Girls' School","location":"Manchester, England","type":"Girls' day school","known":"Manchester girls' school, the North's strongest in the block.","tags":[],"fact":"92.9% of GCSE grades at 9–7 in 2025.","figure":{"main":"75.1%","sub":"A-level A*/A · 2025"}},
+  {"name":"Kingston Grammar School","location":"Kingston upon Thames, England","type":"Co-educational day school","known":"Co-educational day school in Kingston.","tags":[],"fact":"91.6% of GCSE grades at 9–7 in 2025.","figure":{"main":"75.4%","sub":"A-level A*/A · 2025"}},
+  {"name":"Hampton School","location":"London, England","type":"Boys' day school","known":"Boys' day school at Hampton with a top-12 GCSE figure.","tags":[],"fact":"95.8% of GCSE grades at 9–7 in 2025 — a top-12 GCSE figure in the table despite a mid-table A-level rate.","figure":{"main":"71.9%","sub":"A-level A*/A · 2025"}},
+  {"name":"Tonbridge School","location":"Tonbridge, England","type":"Boys' day & boarding school","known":"Boys' school at Tonbridge, day and boarding.","tags":["boarding"],"fact":"92.6% of GCSE grades at 9–7 in 2025.","figure":{"main":"73.1%","sub":"A-level A*/A · 2025"}},
+  {"name":"Manchester Grammar School","location":"Manchester, England","type":"Boys' day school","known":"Manchester boys' school with the block's largest A-level cohort.","tags":[],"fact":"203 A-level candidates in 2025 — the largest cohort in this block.","figure":{"main":"75.5%","sub":"A-level A*/A · 2025"}},
+];
+
+const GPRIV_CA = [
+  {"name":"Crofton House School","location":"Vancouver, British Columbia","type":"Independent school","known":"A girls' day school in Vancouver, founded in 1898.","tags":[],"fact":"Founded 1898; Vancouver girls' day school — and the only 10.0 score in the block.","figure":{"main":"10.0","sub":"Report-card score /10 · BC 2020"},"why":"The block's only perfect score: 10.0 out of 10 in British Columbia's published report card.","stats":{"students":708}},
+  {"name":"Miss Edgar's & Miss Cramp's School","location":"Westmount, Quebec","type":"Independent school","known":"Independent school in Westmount, Quebec, covering grades K-11.","tags":[],"fact":"Tied 10th overall in Quebec's 2026 provincial report card.","figure":{"main":"9.9","sub":"Report-card score /10 · Quebec 2026"},"why":"9.9 in Quebec's 2026 report card — tied 10th overall in the province."},
+  {"name":"Brentwood College School","location":"Mill Bay, British Columbia","type":"Independent school","known":"A boarding school at Mill Bay on Vancouver Island, founded in 1923.","tags":[],"fact":"Founded 1923; boarding school at Mill Bay on Vancouver Island.","figure":{"main":"9.8","sub":"Report-card score /10 · BC 2020"},"why":"9.8 in BC's published report card, from a boarding school on Vancouver Island."},
+  {"name":"Calgary French & International School","location":"Calgary, Alberta","type":"Independent school","known":"Independent school in Calgary, Alberta profile | website, covering Grades:.","tags":[],"fact":"Founded 1969 — its 9.6 Alberta score is the joint-highest in the block's Alberta contingent.","figure":{"main":"9.6","sub":"Report-card score /10 · Alberta 2025"},"why":"Joint-highest Alberta score in the block (9.6)."},
+  {"name":"Rundle College","location":"Calgary, Alberta","type":"Independent school","known":"Independent school in Calgary, Alberta, covering grades K-12.","tags":[],"fact":"9.6 in Alberta 2025 — tied with Calgary French & International at the top of the Alberta scores.","figure":{"main":"9.6","sub":"Report-card score /10 · Alberta 2025"},"why":"9.6 in Alberta 2025 — tied with Calgary French & International at the top of the Alberta scores."},
+  {"name":"West Island College","location":"Calgary, Alberta","type":"Independent school","known":"Independent school in Calgary, Alberta, covering grades 7-12.","tags":[],"fact":"9.5 in Alberta 2025. A different West Island College exists in Montreal — this is the Calgary school.","figure":{"main":"9.5","sub":"Report-card score /10 · Alberta 2025"},"why":"9.5 in Alberta 2025, third of the block's Calgary schools."},
+  {"name":"Collingwood School","location":"West Vancouver, British Columbia","type":"Independent school","known":"Independent school in West Vancouver, British Columbia, covering grades JK-12.","tags":[],"fact":"Founded 1984, West Vancouver.","figure":{"main":"9.2","sub":"Report-card score /10 · BC 2020"},"why":"9.2 in BC's published report card."},
+  {"name":"Strathcona-Tweedsmuir School","location":"Foothills, Alberta","type":"Independent school","known":"Independent school in Foothills, Alberta, covering grades K-12.","tags":[],"fact":"The only scored school in the block located outside a city — Foothills County, Alberta.","figure":{"main":"8.4","sub":"Report-card score /10 · Alberta 2025"},"why":"8.4 in Alberta 2025 — the published table value, used in place of a higher figure quoted in a news release."},
+  {"name":"Aberdeen Hall Preparatory School","location":"Kelowna, British Columbia","type":"Independent school","known":"Independent school in Kelowna, British Columbia, covering grades Pre-K to Grade 12.","tags":[],"fact":"Founded 2004 — the youngest school in the scored tier by over 80 years.","figure":{"main":"7.9","sub":"Report-card score /10 · BC 2020"},"why":"7.9 in BC's published report card."},
+  {"name":"Calgary Academy","location":"Calgary, Alberta","type":"Independent school","known":"Independent school in Calgary, Alberta, covering grades K-12.","tags":[],"fact":"Calgary school in Alberta's published 2025 table at 6.2.","figure":{"main":"6.2","sub":"Report-card score /10 · Alberta 2025"},"why":"6.2 in Alberta 2025, the scored tier's lowest — the published table carries two Calgary entries of this name (6.2 and 5.2); the 6.2 entry is recorded here."},
+  {"name":"Upper Canada College","location":"Toronto, Ontario","type":"Boys' day & boarding school","known":"The oldest independent school in Ontario and widely regarded as Canada's most prestigious preparatory school; an IB school enrolling 1,320 boys.","tags":["boarding","heritage"],"fact":"Founded 1829 by Sir John Colborne; the oldest independent school in Ontario, enrolling 1,320 boys on a 35-acre Toronto campus. No report-card score is published for this school: Ontario's independent schools sit outside the provincial testing the score is built from.","stats":{"students":1320,"campus":"35-acre campus in Toronto"}},
+  {"name":"Appleby College","location":"Oakville, Ontario","type":"Independent school","known":"A day and boarding school in Oakville, Ontario, founded in 1911.","tags":[],"fact":"Oakville boarding and day school on Lake Ontario. No report-card score is published for this school: Ontario's independent schools sit outside the provincial testing the score is built from.","stats":{"students":803,"campus":"60-acre campus on Lake Ontario in Oakville","facilities":["Arena","Playing fields","Tennis courts","20m swimming pool"]}},
+  {"name":"Havergal College","location":"Toronto, Ontario","type":"Girls' day & boarding school","known":"Toronto girls' day and boarding school (JK–12), accredited by the Canadian accrediting body for independent schools.","tags":["boarding"],"fact":"Founded 1894; Toronto girls' day and boarding school, JK–12. No report-card score is published for this school: Ontario's independent schools sit outside the provincial testing the score is built from."},
+  {"name":"Branksome Hall","location":"Toronto, Ontario","type":"Independent school","known":"A girls' school in Toronto, founded in 1903; an IB World School with boarding in the senior grades.","tags":[],"fact":"Toronto girls' IB school with boarding in the senior grades. No report-card score is published for this school: Ontario's independent schools sit outside the provincial testing the score is built from.","stats":{"students":910}},
+  {"name":"Ashbury College","location":"Ottawa, Ontario","type":"Independent school","known":"A day and boarding school in Ottawa, founded in 1891.","tags":[],"fact":"Ottawa boarding and day school. No report-card score is published for this school: Ontario's independent schools sit outside the provincial testing the score is built from."},
+  {"name":"Albert College","location":"Belleville, Ontario","type":"Independent school","known":"A day and boarding school in Belleville, Ontario, founded in 1857, one of Canada's oldest boarding schools.","tags":[],"fact":"Belleville boarding and day school, one of Ontario's oldest independents. No report-card score is published for this school: Ontario's independent schools sit outside the provincial testing the score is built from."},
+  {"name":"Bayview Glen Independent School","location":"Toronto, Ontario","type":"Independent school","known":"Independent school in Toronto, Ontario, covering grades Preschool (age 2) - Grade 12.","tags":[],"fact":"Toronto day school. No report-card score is published for this school: Ontario's independent schools sit outside the provincial testing the score is built from."},
+  {"name":"Lower Canada College","location":"Montreal, Quebec","type":"Independent school","known":"A day school in Montreal, founded in 1909.","tags":[],"fact":"No published numeric rating was retrieved for this school in the Quebec coverage."},
+  {"name":"Selwyn House School","location":"Westmount, Quebec","type":"Independent school","known":"A boys' day school in Montreal, founded in 1908.","tags":[],"fact":"Placed in Montreal's English top 7 in the 2026 coverage; no numeric rating was published in the sources retrieved.","stats":{"students":580}},
+  {"name":"Bishop's College School","location":"Sherbrooke, Quebec","type":"Independent school","known":"A day and boarding school in Sherbrooke, Quebec, founded in 1836.","tags":[],"fact":"No published numeric rating was retrieved for this school in the Quebec coverage."},
+  {"name":"St. George's School of Montreal","location":"Montreal, Quebec","type":"Independent school","known":"Independent school in Montreal, Quebec, covering grades K-12.","tags":[],"fact":"Placed in Montreal's English top 7 in the 2026 coverage; no numeric rating was published in the sources retrieved. Not the Vancouver school of the same name."},
+  {"name":"St. George's School","location":"Vancouver, British Columbia","type":"Boys' day & boarding school","known":"Vancouver boys' day and boarding school (K–12), British Columbia's best-known boys' independent school.","tags":["boarding"],"fact":"Founded 1930; Vancouver boys' day and boarding school, K–12. No 2020 secondary rating was published for this school — British Columbia's secondary report card was discontinued after the 2020 edition, and small grade-12 cohorts received no rating."},
+  {"name":"Aspengrove School","location":"Nanaimo, British Columbia","type":"Independent school","known":"Independent school in Nanaimo, British Columbia, covering grades JrK3-Grade 12.","tags":[],"fact":"No 2020 secondary rating was published for this school — British Columbia's secondary report card was discontinued after the 2020 edition, and small grade-12 cohorts received no rating."},
+  {"name":"Brockton School","location":"North Vancouver, British Columbia","type":"Independent school","known":"Independent school in North Vancouver, British Columbia, covering grades JK-12.","tags":[],"fact":"No 2020 secondary rating was published for this school — British Columbia's secondary report card was discontinued after the 2020 edition, and small grade-12 cohorts received no rating."},
+  {"name":"King's-Edgehill School","location":"Windsor, Nova Scotia","type":"Independent school","known":"A day and boarding school in Windsor, Nova Scotia, founded in 1788, among the oldest independent schools in Canada.","tags":["heritage"],"fact":"Founded 1788. No provincial report card is published for secondary schools in this province, so no score exists for this school."},
+  {"name":"St. John's-Ravenscourt School","location":"Winnipeg, Manitoba","type":"Independent school","known":"Independent school in Winnipeg, Manitoba, covering grades K-12.","tags":[],"fact":"Founded 1820. No provincial report card is published for secondary schools in this province, so no score exists for this school."},
+  {"name":"Sacred Heart School of Halifax","location":"Halifax, Nova Scotia","type":"Independent school","known":"Independent school in Halifax, Nova Scotia, covering grades Jr. Primary - Grade 12.","tags":[],"fact":"Founded 1849. No provincial report card is published for secondary schools in this province, so no score exists for this school."},
+  {"name":"Rothesay Netherwood School","location":"Rothesay, New Brunswick","type":"Independent school","known":"A day and boarding school in Rothesay, New Brunswick, founded in 1877.","tags":[],"fact":"Founded 1877. No provincial report card is published for secondary schools in this province, so no score exists for this school."},
+  {"name":"Armbrae Academy","location":"Halifax, Nova Scotia","type":"Independent school","known":"Independent school in Halifax, Nova Scotia, covering grades Preschool & Pre-Primary-Grade 12.","tags":[],"fact":"Founded 1887. No provincial report card is published for secondary schools in this province, so no score exists for this school."},
+  {"name":"Balmoral Hall School","location":"Winnipeg, Manitoba","type":"Independent school","known":"A girls' day and boarding school in Winnipeg, Manitoba, founded in 1901.","tags":[],"fact":"Founded 1901. No provincial report card is published for secondary schools in this province, so no score exists for this school."},
+  {"name":"Athol Murray College of Notre Dame","location":"Wilcox, Saskatchewan","type":"Independent school","known":"A day and boarding school in Wilcox, Saskatchewan, famous for its hockey programme.","tags":[],"fact":"Founded 1920. No provincial report card is published for secondary schools in this province, so no score exists for this school."},
+  {"name":"Halifax Grammar School","location":"Halifax, Nova Scotia","type":"Independent school","known":"Independent school in Halifax, Nova Scotia, covering grades JK-12.","tags":[],"fact":"Founded 1958. No provincial report card is published for secondary schools in this province, so no score exists for this school."},
+  {"name":"Gray Academy of Jewish Education","location":"Winnipeg, Manitoba","type":"Independent school","known":"Independent school in Winnipeg, Manitoba, covering grades JK-12.","tags":[],"fact":"No provincial report card is published for secondary schools in this province, so no score exists for this school."},
+  {"name":"Lakecrest Independent School","location":"St. John's, Newfoundland","type":"Independent school","known":"Independent school in St. John's, Newfoundland, covering grades K-9.","tags":[],"fact":"Grades K–9 only — the block's only school without a senior cohort. No provincial report card is published for secondary schools in this province, so no score exists for this school."},
+  {"name":"Lycée international de Calgary","location":"Calgary, Alberta","type":"Independent school","known":"Independent school in Calgary, Alberta, covering grades Preschool to Grade 12.","tags":[],"fact":"This school does not appear in the published Alberta 2025 table, so no score is printed.","stats":{"students":388}},
+];
+
+const GPRIV_AU = [
+  {"name":"Sydney Grammar School","location":"Darlinghurst, New South Wales","type":"Boys' day school","known":"Recorded the most Band 6 results of any NSW school in 2025.","tags":[],"fact":"Founded 1854; recorded the most Band 6 results of any NSW school in 2025.","figure":{"main":"60.99%","sub":"HSC success rate · 2025"},"why":"First in New South Wales: a 60.99% HSC success rate and the most Band 6 results of any school in the state."},
+  {"name":"St Aloysius' College","location":"Kirribilli, New South Wales","type":"Boys' day school (Catholic)","known":"The highest-ranked Catholic school in the NSW sub-block on the 2025 HSC success rate.","tags":[],"fact":"The highest-ranked Catholic school in the NSW sub-block on the 2025 HSC success rate.","figure":{"main":"48.03%","sub":"HSC success rate · 2025"},"why":"Second in NSW and the sub-block's highest Catholic school."},
+  {"name":"Reddam House","location":"Woollahra, New South Wales","type":"Co-educational day school","known":"Third among NSW private schools on the 2025 HSC success rate.","tags":[],"fact":"46.99% HSC success rate in 2025 — third among NSW private schools.","figure":{"main":"46.99%","sub":"HSC success rate · 2025"},"why":"Third in NSW at 46.99%."},
+  {"name":"Abbotsleigh","location":"Wahroonga, New South Wales","type":"Girls' day & boarding school","known":"Girls' school at Wahroonga with a 45.58% HSC success rate in 2025.","tags":["boarding"],"fact":"45.58% HSC success rate in 2025.","figure":{"main":"45.58%","sub":"HSC success rate · 2025"},"why":"Fourth in NSW and the sub-block's leading girls' school."},
+  {"name":"Ascham School","location":"Edgecliff, New South Wales","type":"Girls' day & boarding school","known":"Girls' school at Edgecliff teaching by the Dalton Plan.","tags":["boarding"],"fact":"45.43% HSC success rate in 2025.","figure":{"main":"45.43%","sub":"HSC success rate · 2025"},"why":"Fifth in NSW at 45.43%."},
+  {"name":"Ravenswood School for Girls","location":"Gordon, New South Wales","type":"Girls' day school","known":"Girls' school at Gordon on Sydney's North Shore.","tags":[],"fact":"42.68% HSC success rate in 2025.","figure":{"main":"42.68%","sub":"HSC success rate · 2025"},"why":"Sixth in NSW at 42.68%."},
+  {"name":"Presbyterian Ladies' College, Sydney","location":"Croydon, New South Wales","type":"Girls' day & boarding school","known":"The Sydney PLC at Croydon — a different school from the Melbourne PLC.","tags":["boarding"],"fact":"42.41% HSC success rate in 2025. A different Presbyterian Ladies' College exists in Melbourne — the city is part of this school's identity.","figure":{"main":"42.41%","sub":"HSC success rate · 2025"},"why":"Seventh in NSW at 42.41%."},
+  {"name":"Pymble Ladies' College","location":"Pymble, New South Wales","type":"Girls' day & boarding school","known":"One of Australia's largest girls' schools, at Pymble.","tags":["boarding"],"fact":"40.63% HSC success rate in 2025.","figure":{"main":"40.63%","sub":"HSC success rate · 2025"},"why":"Eighth in NSW at 40.63%."},
+  {"name":"Roseville College","location":"Roseville, New South Wales","type":"Girls' day school","known":"Anglican girls' school at Roseville.","tags":[],"fact":"40.58% HSC success rate in 2025.","figure":{"main":"40.58%","sub":"HSC success rate · 2025"},"why":"Ninth in NSW at 40.58%, the sub-block's final place on the published figure."},
+  {"name":"Ballarat Clarendon College","location":"Ballarat, Victoria","type":"Co-educational day & boarding school","known":"Victoria's strongest VCE cohort of 2025, achieved with open entry and no entrance tests.","tags":["boarding"],"fact":"Founded 1864; Victoria's strongest VCE cohort of 2025 achieved with open entry and no entrance tests.","figure":{"main":"35.0%","sub":"VCE study scores at 40+ · 2025 · median 37"},"why":"First in Victoria: 35.0% of study scores at 40+ with a median of 37 — the state's strongest 2025 cohort, from a regional, open-entry school."},
+  {"name":"Haileybury Girls College","location":"Keysborough, Victoria","type":"Girls' day school","known":"Reported separately from Haileybury College in the state results — a distinct campus and cohort.","tags":[],"fact":"Reported separately from Haileybury College in the state results workbook — distinct campus and cohort.","figure":{"main":"31.2%","sub":"VCE study scores at 40+ · 2025 · median 36"}},
+  {"name":"Ruyton Girls' School","location":"Kew, Victoria","type":"Girls' day school","known":"Girls' school at Kew with 30.9% of study scores at 40+ in 2025.","tags":[],"fact":"30.9% of VCE study scores at 40+ in 2025.","figure":{"main":"30.9%","sub":"VCE study scores at 40+ · 2025 · median 36"}},
+  {"name":"Melbourne Girls' Grammar","location":"South Yarra, Victoria","type":"Girls' day & boarding school","known":"Girls' school at South Yarra with 30.4% of study scores at 40+ in 2025.","tags":["boarding"],"fact":"30.4% of VCE study scores at 40+ in 2025.","figure":{"main":"30.4%","sub":"VCE study scores at 40+ · 2025 · median 36"}},
+  {"name":"Melbourne Grammar School","location":"Melbourne, Victoria","type":"Boys' day & boarding school","known":"Melbourne's best-known boys' school, placed on its published 2025 figures.","tags":["boarding","heritage"],"fact":"29.3% of VCE study scores at 40+ in 2025, median study score 36.","figure":{"main":"29.3%","sub":"VCE study scores at 40+ · 2025 · median 36"}},
+  {"name":"Huntingtower School","location":"Mount Waverley, Victoria","type":"Co-educational day school","known":"Co-educational school at Mount Waverley.","tags":[],"fact":"27.7% of VCE study scores at 40+ in 2025.","figure":{"main":"27.7%","sub":"VCE study scores at 40+ · 2025 · median 36"}},
+  {"name":"Camberwell Girls' Grammar School","location":"Canterbury, Victoria","type":"Girls' day school","known":"Girls' school at Canterbury.","tags":[],"fact":"27.5% of VCE study scores at 40+ in 2025.","figure":{"main":"27.5%","sub":"VCE study scores at 40+ · 2025 · median 36"}},
+  {"name":"Fintona Girls' School","location":"Balwyn, Victoria","type":"Girls' day school","known":"Small girls' school at Balwyn with consistently strong VCE figures.","tags":[],"fact":"26.8% of VCE study scores at 40+ in 2025.","figure":{"main":"26.8%","sub":"VCE study scores at 40+ · 2025 · median 35"}},
+  {"name":"Haileybury College","location":"Keysborough, Victoria","type":"Co-educational day school","known":"The co-educational Haileybury campus row, distinct from Haileybury Girls College in the state reporting.","tags":[],"fact":"Its VCE cohort is among the largest in Victoria in the published compilations.","figure":{"main":"26.5%","sub":"VCE study scores at 40+ · 2025 · median 35"}},
+  {"name":"Mount Scopus Memorial College","location":"Burwood, Victoria","type":"Co-educational day school (Jewish)","known":"Jewish co-educational school at Burwood with a top-heavy score distribution.","tags":[],"fact":"Median study score 36 in 2025 despite a mid-band 40+ rate — its distribution is unusually top-heavy.","figure":{"main":"25.5%","sub":"VCE study scores at 40+ · 2025 · median 36"}},
+  {"name":"Bialik College","location":"Hawthorn, Victoria","type":"Co-educational day school (Jewish)","known":"Jewish co-educational school at Hawthorn.","tags":[],"fact":"24.8% of VCE study scores at 40+ in 2025, median 36.","figure":{"main":"24.8%","sub":"VCE study scores at 40+ · 2025 · median 36"}},
+  {"name":"Loreto Mandeville Hall","location":"Toorak, Victoria","type":"Girls' day school (Catholic)","known":"The highest-ranked Catholic school in the VIC sub-block on the 2025 measure.","tags":[],"fact":"The highest-ranked Catholic school in the VIC sub-block on the 2025 measure.","figure":{"main":"24.7%","sub":"VCE study scores at 40+ · 2025 · median 36"}},
+  {"name":"Korowa Anglican Girls' School","location":"Glen Iris, Victoria","type":"Girls' day school","known":"Anglican girls' school at Glen Iris, taking the sub-block's final slot on the published figure.","tags":[],"fact":"24.5% of VCE study scores at 40+ in 2025 — takes the sub-block's final slot on the published figure.","figure":{"main":"24.5%","sub":"VCE study scores at 40+ · 2025 · median 34"}},
+  {"name":"Brisbane Girls Grammar School","location":"Spring Hill, Queensland","type":"Girls' day school","known":"The highest median ATAR published by any Queensland school in 2025.","tags":[],"fact":"Founded 1875; the highest median ATAR published by any Queensland school in 2025.","figure":{"main":"96.45","sub":"Median ATAR · 2025"},"why":"First in Queensland: a median ATAR of 96.45, the highest published by any school in the state."},
+  {"name":"Whitsunday Anglican School","location":"Beaconsfield, Queensland","type":"Co-educational day school","known":"A regional school at Mackay posting a 96.0 median ATAR — ahead of every Brisbane school except Brisbane Girls Grammar.","tags":[],"fact":"A regional school (Mackay) posting a 96.0 median ATAR — second in Queensland, ahead of every Brisbane school except Brisbane Girls Grammar.","figure":{"main":"96.0","sub":"Median ATAR · 2025"},"why":"Second in Queensland from Mackay — a regional school ahead of almost every Brisbane school."},
+  {"name":"Brisbane Grammar School","location":"Spring Hill, Queensland","type":"Boys' day school","known":"Eight of its students scored the perfect 99.95 ATAR in 2025, the most in Queensland.","tags":[],"fact":"Founded 1868; eight of its students scored the perfect 99.95 ATAR in 2025, the most in Queensland.","figure":{"main":"95.0","sub":"Median ATAR · 2025"},"why":"Third in Queensland; eight perfect 99.95 ATARs in 2025, the most of any school in the state."},
+  {"name":"St Aidan's Anglican Girls' School","location":"Corinda, Queensland","type":"Girls' day school","known":"Anglican girls' school at Corinda with a 94.95 median ATAR.","tags":[],"fact":"Median ATAR 94.95 in 2025.","figure":{"main":"94.95","sub":"Median ATAR · 2025"}},
+  {"name":"All Hallows' School","location":"Fortitude Valley, Queensland","type":"Girls' day school (Catholic)","known":"The highest-ranked Catholic school in the QLD sub-block on published median ATAR.","tags":[],"fact":"The highest-ranked Catholic school in the QLD sub-block on published median ATAR.","figure":{"main":"93.4","sub":"Median ATAR · 2025"}},
+  {"name":"Matthew Flinders Anglican College","location":"Buderim, Queensland","type":"Co-educational day school","known":"The strongest published figure on the Sunshine Coast.","tags":[],"fact":"Median ATAR 92.45 in 2025 — the strongest published figure on the Sunshine Coast.","figure":{"main":"92.45","sub":"Median ATAR · 2025"}},
+  {"name":"Canterbury College","location":"Waterford, Queensland","type":"Co-educational day school","known":"Anglican co-educational school at Waterford.","tags":[],"fact":"Median ATAR 91.4 in 2025.","figure":{"main":"91.4","sub":"Median ATAR · 2025"}},
+  {"name":"John Paul College","location":"Daisy Hill, Queensland","type":"Co-educational day school","known":"Takes the sub-block's final slot alphabetically among three schools tied at a 91.0 median ATAR.","tags":[],"fact":"Median ATAR 91.0 in 2025, tied with two other Queensland schools (Townsville Grammar School and St Joseph's College, Gregory Terrace); it takes the slot alphabetically among the tied schools.","figure":{"main":"91.0","sub":"Median ATAR · 2025"}},
+];
+
+const ASIA_TOP40 = [
+  {"name":"K. International School Tokyo","location":"Tokyo, Japan","type":"IB continuum","known":"IB World School in Koto City, Tokyo, with the highest published IB average in Asia.","tags":[],"fact":"IB average 42.7 (Class of 2026), cohort of 31; 42.0 in 2025.","figure":{"main":"42.7","sub":"IB average · 2026 · cohort 31"},"why":"The highest published IB average in Asia — 42.7 in 2026 — printed with its small cohort of 31 beside it."},
+  {"name":"German Swiss International School","location":"Hong Kong","type":"IB + Abitur/IGCSE","known":"Bilingual German/English school on the Peak offering the IB and the German Abitur.","tags":[],"fact":"IB average 42.0 (Class of 2026), cohort of 63; 41.2 in 2025.","figure":{"main":"42.0","sub":"IB average · 2026 · cohort 63"},"why":"42.0 in 2026 on a cohort of 63 — the strongest Hong Kong figure, from a school running two diplomas."},
+  {"name":"Shanghai High School International Division","location":"Shanghai, China","type":"IB + American","known":"The international division of Shanghai's leading public high school — selective, not an open-enrolment expatriate school.","tags":[],"fact":"IB average 41.6 (Class of 2026), cohort of 63; 41.1 in 2025.","figure":{"main":"41.6","sub":"IB average · 2026 · cohort 63"},"why":"41.6 in 2026; a public-school international division whose selectivity is part of its record, stated openly."},
+  {"name":"Guangdong Country Garden School","location":"Foshan, China","type":"IB (bilingual)","known":"Private bilingual school in Foshan for Chinese nationals, with one of Asia's highest IB averages.","tags":[],"fact":"IB average 41.2 (Class of 2026), cohort of 72; 39.8 in 2025.","figure":{"main":"41.2","sub":"IB average · 2026 · cohort 72"},"why":"41.2 in 2026 on a cohort of 72 — the highest figure from a bilingual school in the list."},
+  {"name":"Dhirubhai Ambani International School","location":"Mumbai, India","type":"IB + IGCSE","known":"Mumbai's best-known international school, at Bandra Kurla Complex.","tags":[],"fact":"IB average 40.8 (Class of 2026), cohort of 105; in 2025, 100% pass with 55% of pupils at 40+.","figure":{"main":"40.8","sub":"IB average · 2026 · cohort 105"},"why":"India's highest IB average — 40.8 in 2026 on a full-size cohort of 105."},
+  {"name":"Chinese International School","location":"Hong Kong","type":"IB (bilingual)","known":"Bilingual (English/Putonghua) school on Braemar Hill.","tags":[],"fact":"IB average 39.94 (Class of 2026), 133 candidates, 99% pass.","figure":{"main":"39.94","sub":"IB average · 2026 · 133 candidates"},"why":"39.94 across 133 candidates — a top-six average on one of the largest cohorts in the top 10."},
+  {"name":"Tanglin Trust School","location":"Singapore","type":"IB + A-level","known":"Singapore's long-established British school, offering IB and A-level in the sixth form.","tags":[],"fact":"IB average 39.6 (Class of 2025), 100% pass.","figure":{"main":"39.6","sub":"IB average · 2025"},"why":"39.6 in 2025 with a 100% pass rate — the strongest full-cohort figure in Singapore."},
+  {"name":"YK Pao School","location":"Shanghai, China","type":"IB (bilingual, boarding)","known":"Bilingual boarding school in Songjiang, Shanghai.","tags":["boarding"],"fact":"IB average 39.2 (Class of 2026), cohort of 128.","figure":{"main":"39.2","sub":"IB average · 2026 · cohort 128"},"why":"39.2 in 2026 on a cohort of 128 — a large bilingual-school cohort at a high average."},
+  {"name":"Victoria Shanghai Academy","location":"Hong Kong","type":"IB continuum","known":"IB continuum school in Aberdeen, Hong Kong.","tags":[],"fact":"IB average 39.1 (Class of 2026), cohort of 122, 51% at 40+.","figure":{"main":"39.1","sub":"IB average · 2026 · cohort 122"},"why":"39.1 in 2026 with 51% of its 122 candidates at 40+."},
+  {"name":"Singapore International School (Hong Kong)","location":"Hong Kong","type":"IB + IGCSE","known":"Singapore-curriculum school in Wong Chuk Hang offering the IB Diploma.","tags":[],"fact":"IB average 39.0 in 2026, and 39.0 in 2025.","figure":{"main":"39.0","sub":"IB average · 2026"},"why":"39.0 in both 2025 and 2026 — the most consistent Hong Kong figure in the top 10."},
+  {"name":"Canadian International School of Hong Kong","location":"Hong Kong","type":"IB + Ontario diploma","known":"IB school in Aberdeen offering the Ontario diploma alongside the IB.","tags":[],"fact":"IB average 39.0 (Class of 2026), cohort of 147, 48% at 40+.","figure":{"main":"39.0","sub":"IB average · 2026 · cohort 147"}},
+  {"name":"JBCN International School, Parel","location":"Mumbai, India","type":"IB + Cambridge","known":"The Parel campus of Mumbai's JBCN group — the campus this ranking evidences.","tags":[],"fact":"IB average 39.0 (Class of 2026), cohort of 40, at the Parel campus.","figure":{"main":"39.0","sub":"IB average · 2026 · cohort 40"}},
+  {"name":"The ISF Academy","location":"Hong Kong","type":"IB (bilingual)","known":"Bilingual immersion school in Pokfulam.","tags":[],"fact":"IB average 38.9 (Class of 2025); 38.8 in 2026.","figure":{"main":"38.9","sub":"IB average · 2025"}},
+  {"name":"Dulwich College Beijing","location":"Beijing, China","type":"IB + IGCSE","known":"The Beijing college of the Dulwich group, in the Legend Garden district.","tags":[],"fact":"IB average 38.6 (Class of 2025), cohort of 86, 100% pass.","figure":{"main":"38.6","sub":"IB average · 2025 · cohort 86"}},
+  {"name":"NPS International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":"IB average 38.6 (Class of 2025); 38.3 in 2026 on a cohort of 103.","figure":{"main":"38.6","sub":"IB average · 2025"}},
+  {"name":"North London Collegiate School Singapore","location":"Singapore","type":"IB continuum","known":"The Singapore campus of the London girls' school group, at Depor Road.","tags":[],"fact":"IB average 38.4 (Class of 2026), cohort of 55; 36.5 in 2025.","figure":{"main":"38.4","sub":"IB average · 2026 · cohort 55"}},
+  {"name":"ACS (International) Singapore","location":"Singapore","type":"IB","known":"The international school of the Anglo-Chinese School family, at Holland Village.","tags":[],"fact":"IB average 38.4 (November 2024 cohort); published figures for later cohorts differ between compilations.","figure":{"main":"38.4","sub":"IB average · Nov 2024 cohort"}},
+  {"name":"Hwa Chong International School","location":"Singapore","type":"International school","known":"The international school of Singapore's Hwa Chong family, sharing the Bukit Timah campus.","tags":[],"fact":"IB average 38.3 (Class of 2025), and 38.3 again in the 2026 table.","figure":{"main":"38.3","sub":"IB average · 2025"}},
+  {"name":"Wellington College International Shanghai","location":"Shanghai, China","type":"IB + IGCSE","known":"The Shanghai school of the Wellington College group, in Pudong.","tags":[],"fact":"IB average 38.2 (Class of 2026), cohort of 41; 37.4 in 2025.","figure":{"main":"38.2","sub":"IB average · 2026 · cohort 41"}},
+  {"name":"Dulwich College Shanghai Pudong","location":"Shanghai, China","type":"IB + IGCSE","known":"The Pudong college of the Dulwich group, in Jinqiao.","tags":[],"fact":"IB average 38.1 (Class of 2025), 100% pass; 38.0 in 2026.","figure":{"main":"38.1","sub":"IB average · 2025"}},
+  {"name":"Shenzhen College of International Education","location":"Shenzhen, China","type":"A-level + AP","known":"A-level school in Shenzhen whose destinations record is unmatched in China.","tags":[],"fact":"Composite slot on destinations: 35 Oxford/Cambridge offers for the Class of 2026, with 423 UK G5 offers; no IB or A-level aggregate is published.","figure":{"main":"35","sub":"Oxford & Cambridge offers · Class of 2026 ◆"}},
+  {"name":"St Joseph's Institution International","location":"Singapore","type":"IB","known":"Lasallian school at Thomson Road offering the IB Diploma.","tags":[],"fact":"IB average 38.0 (Class of 2026), cohort of 195; 39.0 in 2025.","figure":{"main":"38.0","sub":"IB average · 2026 · cohort 195"}},
+  {"name":"Global Indian International School, SMART Campus","location":"Singapore","type":"IB + CBSE/Cambridge","known":"The SMART Campus of the GIIS group at Punggol.","tags":[],"fact":"IB average 38.0 (Class of 2026), cohort of 143; 37.2 in 2025.","figure":{"main":"38.0","sub":"IB average · 2026 · cohort 143"}},
+  {"name":"Neev Academy","location":"Bengaluru, India","type":"IB continuum","known":"IB continuum school in Yemalur, Bengaluru.","tags":[],"fact":"IB average 38.0 (Class of 2026), cohort of 41; 38.0 also in 2025.","figure":{"main":"38.0","sub":"IB average · 2026 · cohort 41"}},
+  {"name":"Jumeirah English Speaking School (JESS)","location":"Dubai, United Arab Emirates","type":"IB (British to GCSE)","known":"British-curriculum school at Arabian Ranches offering the IB Diploma.","tags":[],"fact":"IB average 38.0 (Class of 2025), and 38.0 again in 2026.","figure":{"main":"38.0","sub":"IB average · 2025"}},
+  {"name":"North London Collegiate School Dubai","location":"Dubai, United Arab Emirates","type":"IB continuum","known":"The Dubai campus of the NLCS group, at Meydan.","tags":[],"fact":"IB average 38.0 (Class of 2026), 37% at 40+.","figure":{"main":"38.0","sub":"IB average · 2026"}},
+  {"name":"Dulwich College (Singapore)","location":"Singapore","type":"IB + IGCSE","known":"The Singapore college of the Dulwich group, at Bukit Batok.","tags":[],"fact":"IB average 37.7 (Class of 2026), cohort of 145; 37.1 in 2025.","figure":{"main":"37.7","sub":"IB average · 2026 · cohort 145"}},
+  {"name":"Shanghai American School","location":"Shanghai, China","type":"IB + AP","known":"Shanghai's American school, across Puxi and Pudong campuses — ranked as one entry on the Puxi-led figure.","tags":[],"fact":"IB average 37.7 (Class of 2025) at Puxi, 43 candidates; one school, two campuses.","figure":{"main":"37.7","sub":"IB average · 2025"}},
+  {"name":"Shanghai Singapore International School","location":"Shanghai, China","type":"IB","known":"Singapore-style school in Minhang, Shanghai.","tags":[],"fact":"IB average 37.3 (Class of 2026), cohort of 34.","figure":{"main":"37.3","sub":"IB average · 2026 · cohort 34"}},
+  {"name":"West Island School","location":"Hong Kong","type":"IB","known":"ESF foundation school on Pokfulam Road.","tags":[],"fact":"IB average 37.3 (Class of 2026); an ESF foundation school with its own campus figure.","figure":{"main":"37.3","sub":"IB average · 2026"}},
+  {"name":"Dulwich College Suzhou","location":"Suzhou, China","type":"IB + IGCSE","known":"The Suzhou college of the Dulwich group — the evidenced Dulwich campus in the city.","tags":[],"fact":"IB average 37.2 (Class of 2026); 36.9 in 2025.","figure":{"main":"37.2","sub":"IB average · 2026"}},
+  {"name":"North London Collegiate School Jeju","location":"Seogwipo, South Korea","type":"IB + IGCSE","known":"Boarding campus of the NLCS group in Jeju's Global Education City.","tags":["boarding"],"fact":"IB average 37.2 (Class of 2026), cohort of 109; 37.0 in 2025.","figure":{"main":"37.2","sub":"IB average · 2026 · cohort 109"}},
+  {"name":"NIST International School","location":"Bangkok, Thailand","type":"IB continuum","known":"IB continuum school in Sukhumvit, Bangkok.","tags":[],"fact":"IB average 37.0 (Class of 2025), 110 diplomas, 100% pass, 28% at 40+.","figure":{"main":"37.0","sub":"IB average · 2025"}},
+  {"name":"The British School Manila","location":"Manila, Philippines","type":"IB","known":"British school at Bonifacio Global City, Manila.","tags":[],"fact":"IB average 37.0 (Class of 2024), cohort of 65; 36.0 in 2026.","figure":{"main":"37.0","sub":"IB average · 2024 · cohort 65"}},
+  {"name":"The International School Bangalore","location":"Bengaluru, India","type":"IB","known":"IB boarding and day school at Whitefield, Bengaluru.","tags":["boarding"],"fact":"IB average 37.0 (Class of 2026), cohort of 143.","figure":{"main":"37.0","sub":"IB average · 2026 · cohort 143"}},
+  {"name":"Taipei European School","location":"Taipei, Taiwan","type":"IB + French/German sections","known":"European school in Shilin with British, French and German sections.","tags":[],"fact":"IB average 37.0 (Class of 2024), 100% pass.","figure":{"main":"37.0","sub":"IB average · 2024"}},
+  {"name":"United World College of South East Asia","location":"Singapore","type":"IB continuum","known":"Singapore's UWC, across Dover and East campuses — the region's largest IB cohort.","tags":["boarding"],"fact":"IB average 36.3 combined (Class of 2025), 605 candidates, 98.7% pass; per-campus 2026: Dover 36.7, East 36.0.","figure":{"main":"36.3","sub":"IB average · 2025 · 605 candidates"}},
+  {"name":"Singapore American School","location":"Singapore","type":"AP + American diploma","known":"AP-only at diploma level — no IB average exists for this school.","tags":[],"fact":"Composite slot on AP outcomes: mean AP score 4.38 (2025) across 2,092 exams, 85% scoring 4–5.","figure":{"main":"4.38","sub":"AP mean score · 2025 ◆"}},
+  {"name":"Dubai College","location":"Dubai, United Arab Emirates","type":"A-level","known":"A-level-only school at Al Sufouh — a composite slot on A-level outcomes.","tags":[],"fact":"Composite slot on A-level outcomes: 74% A*–A at A-level (2025), 93.6% A*–B.","figure":{"main":"74%","sub":"A-level A*–A · 2025 ◆"}},
+  {"name":"Harrow International School Hong Kong","location":"Hong Kong","type":"A-level","known":"A-level-only sixth form at Tuen Mun — a composite slot on A-level outcomes.","tags":[],"fact":"Composite slot on A-level outcomes: 70% A*–A at A-level (2025), 33% at A*.","figure":{"main":"70%","sub":"A-level A*–A · 2025 ◆"}},
+];
+
+const ASIA_TIER_A = [
+  {"name":"Shrewsbury International School Bangkok","location":"Bangkok, Thailand","type":"A-level","known":"British school on Charoen Krung Road with the strongest A-level rate in this tier.","tags":[],"fact":"65.2% A*/A at A-level (2025), A* alone 46%, cohort of 129.","figure":{"main":"65.2%","sub":"A-level A*/A · 2025"}},
+  {"name":"Garden International School","location":"Kuala Lumpur, Malaysia","type":"A-level (+IB option)","known":"British school at Mont Kiara offering A-level with an IB option.","tags":[],"fact":"66% A*–A at A-level (2025).","figure":{"main":"66%","sub":"A-level A*–A · 2025"}},
+  {"name":"Harrow International School Bangkok","location":"Bangkok, Thailand","type":"A-level","known":"The Bangkok campus of the Harrow group, at Don Mueang.","tags":[],"fact":"70% A*/A at A-level (2025).","figure":{"main":"70%","sub":"A-level A*/A · 2025"}},
+  {"name":"Kellett School","location":"Hong Kong","type":"A-level","known":"British school at Kowloon Bay, inspected as Outstanding under the British Schools Overseas framework.","tags":[],"fact":"60.6% A*–A at A-level (2025).","figure":{"main":"60.6%","sub":"A-level A*–A · 2025"}},
+  {"name":"The Alice Smith School","location":"Kuala Lumpur, Malaysia","type":"A-level","known":"Kuala Lumpur's oldest British school, at Jalan Bellamy.","tags":[],"fact":"46.8% A*/A and 71% A*–B at A-level (2025).","figure":{"main":"46.8%","sub":"A-level A*/A · 2025"}},
+  {"name":"GEMS Wellington International School","location":"United Arab Emirates","type":"International school","known":"Part of the GEMS Education network of schools.","tags":[],"fact":"IB average 37.0 (Class of 2026).","figure":{"main":"37.0","sub":"IB average · 2026"}},
+  {"name":"Sha Tin College","location":"Hong Kong","type":"IB","known":"ESF school in Sha Tin with a large IB cohort.","tags":[],"fact":"IB average 38.0 (Class of 2026), cohort of 149.","figure":{"main":"38.0","sub":"IB average · 2026 · cohort 149"}},
+  {"name":"British International School Ho Chi Minh City","location":"Ho Chi Minh City, Vietnam","type":"IB","known":"British school in Thao Dien, the largest international school in Vietnam.","tags":[],"fact":"IB average 36.7 (Class of 2026), cohort of 130; 36.4 in 2025.","figure":{"main":"36.7","sub":"IB average · 2026 · cohort 130"}},
+  {"name":"King George V School","location":"Hong Kong","type":"IB","known":"ESF school in Ho Man Tin with the largest IB cohort in Hong Kong.","tags":[],"fact":"IB average 36.7 (Class of 2026), cohort of 214.","figure":{"main":"36.7","sub":"IB average · 2026 · cohort 214"}},
+  {"name":"Island School","location":"Hong Kong","type":"IB","known":"ESF school relocated to Sha Tin Wai.","tags":[],"fact":"IB average 36.6 (Class of 2026).","figure":{"main":"36.6","sub":"IB average · 2026"}},
+  {"name":"South Island School","location":"Hong Kong","type":"IB","known":"ESF school at Nam Fung Road, Aberdeen.","tags":[],"fact":"IB average 36.6 (Class of 2026), cohort of 150.","figure":{"main":"36.6","sub":"IB average · 2026 · cohort 150"}},
+  {"name":"International School of Nanshan Shenzhen","location":"Shenzhen, China","type":"IB","known":"Canadian-curriculum IB school in Nanshan, Shenzhen.","tags":[],"fact":"IB average 36.4 (Class of 2026), cohort of 32.","figure":{"main":"36.4","sub":"IB average · 2026 · cohort 32"}},
+  {"name":"The British School of Beijing, Shunyi","location":"Beijing, China","type":"IB","known":"British school in the Shunyi villa district.","tags":[],"fact":"IB average 36.3 (Class of 2026).","figure":{"main":"36.3","sub":"IB average · 2026"}},
+  {"name":"Dulwich College Seoul","location":"Seoul, South Korea","type":"IB","known":"The Seoul college of the Dulwich group, in Banpo.","tags":[],"fact":"IB average 36.5 (Class of 2025), 100% pass; 36.3 in 2026.","figure":{"main":"36.5","sub":"IB average · 2025"}},
+  {"name":"ACS Jakarta","location":"Jakarta, Indonesia","type":"IB","known":"Anglo-Chinese School family's Jakarta campus.","tags":[],"fact":"IB average 36.1 (Class of 2024), cohort of 88.","figure":{"main":"36.1","sub":"IB average · 2024 · cohort 88"}},
+  {"name":"Bangkok Patana School","location":"Bangkok, Thailand","type":"IB","known":"Bangkok's oldest British international school, at Bang Na.","tags":[],"fact":"IB average 36.0 (Class of 2026), cohort of 142; about 35 in 2025 with a 100% pass rate.","figure":{"main":"36.0","sub":"IB average · 2026 · cohort 142"}},
+  {"name":"Saigon South International School","location":"Ho Chi Minh City, Vietnam","type":"IB + AP","known":"American-style school in Phu My Hung offering IB and AP.","tags":[],"fact":"IB average 36.0 (Class of 2026), top score 44; AP mean 4.1.","figure":{"main":"36.0","sub":"IB average · 2026"}},
+  {"name":"Heritage International Xperiential School","location":"Gurugram, India","type":"IB","known":"Experiential-learning school in Gurugram offering the IB Diploma.","tags":[],"fact":"IB average 36.0 (Class of 2026), cohort of 97.","figure":{"main":"36.0","sub":"IB average · 2026 · cohort 97"}},
+  {"name":"Overseas Family School","location":"Singapore","type":"IB","known":"IB school at Pasir Ris serving Singapore's expatriate families.","tags":[],"fact":"IB average 36.0 (Class of 2026); 35.0 in 2025.","figure":{"main":"36.0","sub":"IB average · 2026"}},
+  {"name":"Dubai International Academy, Emirates Hills","location":"Dubai, United Arab Emirates","type":"IB continuum","known":"IB continuum school at Emirates Hills, Dubai.","tags":[],"fact":"IB average 36.2 (Class of 2025); 36.3 in 2026.","figure":{"main":"36.2","sub":"IB average · 2025"}},
+  {"name":"Nexus International School","location":"Singapore","type":"IB","known":"IB school at Aljunied with a growing Diploma cohort.","tags":[],"fact":"IB average 35.8 (Class of 2026), cohort of 66; 35.0 in 2025.","figure":{"main":"35.8","sub":"IB average · 2026 · cohort 66"}},
+  {"name":"Deira International School","location":"United Arab Emirates","type":"International school","known":"International school in United Arab Emirates.","tags":[],"fact":"IB average 35.7 (Class of 2026), 100% pass; 34.2 in 2025.","figure":{"main":"35.7","sub":"IB average · 2026"}},
+  {"name":"Australian International School Saigon","location":"Ho Chi Minh City, Vietnam","type":"IB","known":"Australian-curriculum school in Thao Dien offering the IB Diploma.","tags":[],"fact":"IB average 35.5 (Class of 2026), cohort of 111; 34.5 in 2025.","figure":{"main":"35.5","sub":"IB average · 2026 · cohort 111"}},
+  {"name":"Oberoi International School","location":"Mumbai, India","type":"IB","known":"IB school at Goregaon, Mumbai, with the largest cohort in this tier.","tags":[],"fact":"IB average 35.5 (Class of 2026), cohort of 208.","figure":{"main":"35.5","sub":"IB average · 2026 · cohort 208"}},
+  {"name":"International School of Beijing","location":"Beijing, China","type":"IB continuum","known":"IB continuum school in Shunyi, Beijing.","tags":[],"fact":"IB average 35.4 (Class of 2025), 85 candidates, 100% pass.","figure":{"main":"35.4","sub":"IB average · 2025"}},
+  {"name":"Dover Court International School","location":"Singapore","type":"IB","known":"British-style school at Dover Road offering the IB Diploma.","tags":[],"fact":"IB average 36.0 (Class of 2025); 35.2 in 2026 on a cohort of 62.","figure":{"main":"36.0","sub":"IB average · 2025"}},
+  {"name":"British International School Hanoi","location":"Hanoi, Vietnam","type":"IB","known":"British school at Long Bien, Hanoi.","tags":[],"fact":"IB average 35.11 (Class of 2026), with two perfect 45s; 33.24 in 2025.","figure":{"main":"35.11","sub":"IB average · 2026"}},
+  {"name":"Keystone Academy","location":"Beijing, China","type":"IB (bilingual, boarding)","known":"Bilingual boarding school in Shunyi, Beijing.","tags":["boarding"],"fact":"IB average 35.1 (Class of 2026), cohort of 103.","figure":{"main":"35.1","sub":"IB average · 2026 · cohort 103"}},
+  {"name":"Pathways School Noida","location":"Noida, India","type":"IB continuum","known":"IB continuum school in Noida.","tags":[],"fact":"IB average 35.0 (Class of 2026), cohort of 100.","figure":{"main":"35.0","sub":"IB average · 2026 · cohort 100"}},
+  {"name":"Canadian International School","location":"Singapore","type":"IB","known":"Canadian-curriculum IB school at Lakeside, Singapore.","tags":[],"fact":"IB average 35.0 in both 2025 and 2026.","figure":{"main":"35.0","sub":"IB average · 2025"}},
+];
+
+const ASIA_TIER_B = [
+  {"name":"IGB International School","location":"Kuala Lumpur, Malaysia","type":"IB continuum","known":"IB continuum school at Sierramas, Kuala Lumpur.","tags":[],"fact":"IB average 35.0 (Class of 2025), 100% pass.","figure":{"main":"35.0","sub":"IB average · 2025"}},
+  {"name":"Jakarta Intercultural School","location":"Jakarta, Indonesia","type":"IB + AP","known":"Jakarta's largest international school, across three campuses.","tags":[],"fact":"IB average 35.8 with a 97.5% pass rate; the compilation does not state the cohort year.","figure":{"main":"35.8","sub":"IB average · year not stated"}},
+  {"name":"British School Jakarta","location":"Jakarta, Indonesia","type":"IB","known":"British school at Bintaro, Jakarta.","tags":[],"fact":"IB average 34.7 (Class of 2025), 97% pass; 35.0 in 2024.","figure":{"main":"34.7","sub":"IB average · 2025"}},
+  {"name":"UWC ISAK Japan","location":"Karuizawa, Japan","type":"IB (boarding)","known":"Japan's UWC, a boarding school in the mountains of Karuizawa.","tags":["boarding"],"fact":"IB average 34.5 (Class of 2024), 89 candidates, 96.5% pass.","figure":{"main":"34.5","sub":"IB average · 2024"}},
+  {"name":"Mont'Kiara International School","location":"Kuala Lumpur, Malaysia","type":"IB continuum","known":"American-style IB school at Mont Kiara.","tags":[],"fact":"IB average 34.4 (Class of 2025), top score 42.","figure":{"main":"34.4","sub":"IB average · 2025"}},
+  {"name":"Marlborough College Malaysia","location":"Johor, Malaysia","type":"IB + A-level","known":"The Malaysian campus of Marlborough College, at Iskandar Puteri.","tags":["boarding"],"fact":"IB average 34.4 (Class of 2026), cohort of 71.","figure":{"main":"34.4","sub":"IB average · 2026 · cohort 71"}},
+  {"name":"St Andrews International School Bangkok","location":"Bangkok, Thailand","type":"IB","known":"British-style school at Sukhumvit 71 offering the IB Diploma.","tags":[],"fact":"IB average 34.4 (Class of 2025), 96% pass.","figure":{"main":"34.4","sub":"IB average · 2025"}},
+  {"name":"Australian International School","location":"Singapore","type":"International school","known":"International school in Singapore.","tags":[],"fact":"IB average 34.9 (Class of 2025), in the November examination session.","figure":{"main":"34.9","sub":"IB average · 2025"}},
+  {"name":"Stamford American International School","location":"Singapore","type":"IB + AP","known":"American school at Woodleigh offering IB and AP.","tags":[],"fact":"IB average 34.9 (Class of 2026); 35.0 in 2025.","figure":{"main":"34.9","sub":"IB average · 2026"}},
+  {"name":"International School of Kuala Lumpur","location":"Kuala Lumpur, Malaysia","type":"IB + AP","known":"Kuala Lumpur's American school, at Ampang Hilir.","tags":[],"fact":"IB average 34.2 (Class of 2025), 129 candidates; AP mean 4.1.","figure":{"main":"34.2","sub":"IB average · 2025"}},
+  {"name":"Saint Maur International School","location":"Japan","type":"International school","known":"Founded in 1872 in Yokohama, one of Japan's oldest international schools.","tags":[],"fact":"IB average 34.2 (Class of 2025), 29 candidates, 100% pass.","figure":{"main":"34.2","sub":"IB average · 2025"}},
+  {"name":"UNIS Hanoi","location":"Hanoi, Vietnam","type":"IB continuum","known":"The United Nations school in Hanoi, at Ciputra.","tags":[],"fact":"IB average 34.0 (Class of 2025), 97% pass.","figure":{"main":"34.0","sub":"IB average · 2025"}},
+  {"name":"International School Ho Chi Minh City","location":"Ho Chi Minh City, Vietnam","type":"IB continuum","known":"Vietnam's first international school, in Thao Dien.","tags":[],"fact":"IB average 34.0 (Class of 2025), 87 Diploma candidates, 98% pass.","figure":{"main":"34.0","sub":"IB average · 2025"}},
+  {"name":"Yokohama International School","location":"Yokohama, Japan","type":"IB continuum","known":"IB continuum school in the Yamate district of Yokohama.","tags":[],"fact":"IB average 34.0 (Class of 2024), 63 candidates, 97% pass.","figure":{"main":"34.0","sub":"IB average · 2024"}},
+  {"name":"Osaka International School of Kwansei Gakuin","location":"Osaka, Japan","type":"IB continuum","known":"IB continuum school in Minoh, Osaka.","tags":[],"fact":"IB average 34.0 (Class of 2026), 100% pass; 35.0 in 2025.","figure":{"main":"34.0","sub":"IB average · 2026"}},
+  {"name":"Nexus International School Malaysia","location":"Putrajaya, Malaysia","type":"IB","known":"The Malaysian campus of the Nexus group, at Putrajaya.","tags":[],"fact":"IB average 34.0 (Class of 2026).","figure":{"main":"34.0","sub":"IB average · 2026"}},
+  {"name":"XCL World Academy","location":"Singapore","type":"IB","known":"IB school at Yishun, Singapore.","tags":[],"fact":"IB average 34.0 (Class of 2026), cohort of 52; 33.2 in 2025.","figure":{"main":"34.0","sub":"IB average · 2026 · cohort 52"}},
+  {"name":"Seoul Foreign School","location":"Seoul, South Korea","type":"IB + A-level","known":"Seoul's oldest international school, at Yeonhui-dong; tiered here because its published figure is four cycles old.","tags":[],"fact":"IB average 36.0 (Class of 2022), 98% pass — tiered on the age of the evidence, not the number.","figure":{"main":"36.0","sub":"IB average · 2022"}},
+  {"name":"Bangkok International Preparatory And Secondary School","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":"52% A*/A at A-level (2025), cohort of 95.","figure":{"main":"52%","sub":"A-level A*/A · 2025"}},
+  {"name":"Concordia International School Shanghai","location":"Shanghai, China","type":"AP (American)","known":"American AP school in Jinqiao, Pudong — no IB is offered.","tags":[],"fact":"AP mean 4.21 (2025), about 95% of candidates scoring 3+; no IB offered.","figure":{"main":"4.21","sub":"AP mean score · 2025"}},
+];
+
+const ASIA_TIER_C = [
+  {"name":"JBCN International School, Oshiwara","location":"Mumbai, India","type":"IB","known":"The Oshiwara campus of the JBCN group — held here so one brand is not ranked twice; the Parel campus carries the brand at No. 12.","tags":[],"fact":"IB average 39.0 (Class of 2026), cohort of 30 — not ranked on, to avoid double-counting the JBCN brand."},
+  {"name":"Fairview International School","location":"Kuala Lumpur, Malaysia","type":"IB","known":"IB school at Wangsa Maju, Kuala Lumpur.","tags":[],"fact":"IB average 38.0 (Class of 2026) on a cohort of 22 — too small to rank on."},
+  {"name":"Sinarmas World Academy","location":"Jakarta, Indonesia","type":"IB","known":"IB school at BSD City, Jakarta.","tags":[],"fact":"IB average 38.1 (Class of 2026) on a cohort of 19 — too small to rank on."},
+  {"name":"Dulwich College Shanghai Puxi","location":"Shanghai, China","type":"IB","known":"The Puxi campus of Dulwich in Shanghai — held here because the brand is already ranked through Pudong, and its cohort is very small.","tags":[],"fact":"IB average 37.2 (Class of 2026) on a cohort of 11 — too small to rank on."},
+  {"name":"Hong Kong International School","location":"Hong Kong","type":"AP (American)","known":"Hong Kong's flagship American school, at Tai Tam and Repulse Bay.","tags":[],"fact":"No cohort average is published. Placed on CIS/WASC accreditation, the scale of its AP programme and its destinations — the city's flagship American school."},
+  {"name":"International School Manila","location":"Manila, Philippines","type":"IB + AP","known":"Manila's long-established international school at Bonifacio Global City.","tags":[],"fact":"No cohort average is published. Placed on CIS/WASC accreditation and university destinations."},
+  {"name":"Chadwick International","location":"Incheon, South Korea","type":"IB continuum","known":"Four-programme IB school in Songdo, Incheon.","tags":[],"fact":"No published IB average exists. Placed on four-programme IB authorisation, WASC accreditation and destinations."},
+  {"name":"Taipei American School","location":"Taipei, Taiwan","type":"AP + IB","known":"Taipei's American school at Tianmu, offering AP and IB pathways.","tags":[],"fact":"No IB average is published; AP evidence only — 96% of AP candidates scored 3+ (2024)."},
+  {"name":"International French School (Singapore)","location":"Singapore","type":"International school","known":"Singapore's French international school, teaching the French national curriculum.","tags":[],"fact":"No aggregated outcome figure is published. Placed on its AEFE network status and CIS accreditation."},
+  {"name":"British International School, Phuket","location":"Thailand","type":"International school","known":"International school in Thailand.","tags":[],"fact":"No cohort average is published. Placed on CIS accreditation and IB Diploma provision."},
+];
 
 const AUSTRALIA_SCHOOLS = [{"name":"North Sydney Boys High School","location":"Crows Nest, NSW","type":"Government selective school","known":"Fully selective government boys' school in Crows Nest — first in New South Wales on the 2025 HSC success rate.","tags":["academics"],"fact":"2025 senior result — 71.6% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries.","why":"First in New South Wales in 2025: 71.6% of its HSC exam entries earned the top band."},{"name":"James Ruse Agricultural High School","location":"Carlingford, NSW","type":"Government selective school","known":"Fully selective government agricultural high school in Carlingford — NSW's long-running HSC leader, second in 2025 and still first for top-band results per student.","tags":["academics"],"fact":"2025 senior result — 70.43% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries.","why":"Second in 2025 at 70.43% — and first in the state for top-band results per student: 705 Band 6/E4 results from 158 Year 12 students."},{"name":"Sydney Grammar School","location":"Darlinghurst, NSW","type":"Independent secondary school","known":"Independent boys' school in Darlinghurst, founded in 1854 — the most Band 6 results of any NSW school in 2025.","tags":["academics"],"fact":"2025 senior result — 60.99% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries.","why":"Third in 2025, and the most top-band results of any school in the state: 763."},{"name":"North Sydney Girls High School","location":"Crows Nest, NSW","type":"Government selective school","known":"Government selective school in Crows Nest, NSW — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 60.46% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Normanhurst Boys High School","location":"Normanhurst, NSW","type":"Government selective school","known":"Government selective school in Normanhurst, NSW — a boys' secondary school.","tags":["academics"],"fact":"2025 senior result — 57.73% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Sydney Boys High School","location":"Moore Park, NSW","type":"Government selective school","known":"Government selective school in Moore Park, NSW — a boys' secondary school.","tags":["academics"],"fact":"2025 senior result — 54.19% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Baulkham Hills High School","location":"Baulkham Hills, NSW","type":"Government selective school","known":"Government selective school in Baulkham Hills, NSW — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 51.53% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Hornsby Girls High School","location":"Hornsby, NSW","type":"Government selective school","known":"Government selective school in Hornsby, NSW — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 51.05% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"St Aloysius' College","location":"Kirribilli, NSW","type":"Catholic secondary school","known":"Catholic secondary school in Kirribilli, NSW — a boys' secondary school.","tags":["academics"],"fact":"2025 senior result — 48.03% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Reddam House","location":"Woollahra, NSW","type":"Independent secondary school","known":"Independent secondary school in Woollahra, NSW — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 46.99% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Abbotsleigh","location":"Wahroonga, NSW","type":"Independent secondary school","known":"Independent secondary school in Wahroonga, NSW — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 45.58% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Ascham School","location":"Edgecliff, NSW","type":"Independent secondary school","known":"Independent secondary school in Edgecliff, NSW — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 45.43% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Sydney Girls High School","location":"Moore Park, NSW","type":"Government selective school","known":"Government selective school in Moore Park, NSW — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 44.24% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Ravenswood School for Girls","location":"Gordon, NSW","type":"Independent secondary school","known":"Independent secondary school in Gordon, NSW — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 42.68% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Conservatorium High School","location":"Sydney, NSW","type":"Government specialist school","known":"Government specialist school in Sydney, NSW — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 42.55% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Presbyterian Ladies' College, Sydney","location":"Croydon, NSW","type":"Independent secondary school","known":"Independent secondary school in Croydon, NSW — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 42.41% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Penrith Selective High School","location":"Penrith, NSW","type":"Government selective school","known":"Government selective school in Penrith, NSW — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 41.66% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Pymble Ladies' College","location":"Pymble, NSW","type":"Independent secondary school","known":"Independent secondary school in Pymble, NSW — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 40.63% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Roseville College","location":"Roseville, NSW","type":"Independent secondary school","known":"Independent secondary school in Roseville, NSW — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 40.58% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Fort Street High School","location":"Petersham, NSW","type":"Government selective school","known":"Government selective school in Petersham, NSW — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 40.20% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"SCEGGS Darlinghurst","location":"Darlinghurst, NSW","type":"Independent secondary school","known":"Independent secondary school in Darlinghurst, NSW — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 39.02% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Al-Faisal College","location":"Auburn, NSW","type":"Independent secondary school","known":"Independent secondary school in Auburn, NSW — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 38.87% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Merewether High School","location":"Broadmeadow, NSW","type":"Government selective school","known":"Government selective school in Broadmeadow, NSW — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 38.71% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Meriden School","location":"Strathfield, NSW","type":"Independent secondary school","known":"Independent secondary school in Strathfield, NSW — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 38.11% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Northern Beaches Secondary College Manly Campus","location":"North Curl Curl, NSW","type":"Government selective school","known":"Government selective school in North Curl Curl, NSW — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 38.01% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Girraween High School","location":"Girraween, NSW","type":"Government selective school","known":"Government selective school in Girraween, NSW — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 37.83% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Shore School","location":"North Sydney, NSW","type":"Independent secondary school","known":"Independent secondary school in North Sydney, NSW — a boys' secondary school.","tags":["academics"],"fact":"2025 senior result — 37.59% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Alpha Omega Senior College","location":"Auburn, NSW","type":"Independent secondary school","known":"Independent secondary school in Auburn, NSW — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 36.07% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Knox Grammar School","location":"Wahroonga, NSW","type":"Independent secondary school","known":"Independent secondary school in Wahroonga, NSW — a boys' secondary school.","tags":["academics"],"fact":"2025 senior result — 35.97% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Loreto Kirribilli","location":"Kirribilli, NSW","type":"Catholic secondary school","known":"Catholic secondary school in Kirribilli, NSW — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 35.44% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Caringbah High School","location":"Caringbah, NSW","type":"Government selective school","known":"Government selective school in Caringbah, NSW — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 34.36% (HSC success rate). Band 6 and E4 results as a share of all HSC exam entries."},{"name":"Ballarat Clarendon College","location":"Ballarat, VIC","type":"Independent secondary school","known":"Independent co-educational school in Ballarat — Victoria's strongest VCE cohort of 2025, achieved with open entry and no entrance tests.","tags":["boarding"],"fact":"2025 senior result — 35.0% (VCE study scores at 40 or above). Median study score 37.","why":"First in Victoria in 2025 — the strongest VCE cohort in the state, from a school with open entry and no entrance tests."},{"name":"Mac.Robertson Girls' High School","location":"Albert Park, VIC","type":"Government selective school","known":"Victoria's selective government girls' school at Albert Park — entry by examination, Years 9 to 12.","tags":["academics"],"fact":"2025 senior result — 34.7% (VCE study scores at 40 or above). Median study score 37.","why":"Second in 2025: 34.7% of study scores at 40 or above, at a median of 37, from a cohort of 571 — the largest at this level."},{"name":"Nossal High School","location":"Berwick, VIC","type":"Government selective school","known":"Government selective school in Berwick, VIC — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 32.4% (VCE study scores at 40 or above). Median study score 37."},{"name":"Haileybury Girls College","location":"Keysborough, VIC","type":"Independent secondary school","known":"Independent secondary school in Keysborough, VIC — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 31.2% (VCE study scores at 40 or above). Median study score 36."},{"name":"Ruyton Girls' School","location":"Kew, VIC","type":"Independent secondary school","known":"Independent secondary school in Kew, VIC — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 30.9% (VCE study scores at 40 or above). Median study score 36."},{"name":"Melbourne Girls' Grammar","location":"South Yarra, VIC","type":"Independent secondary school","known":"Independent secondary school in South Yarra, VIC — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 30.4% (VCE study scores at 40 or above). Median study score 36."},{"name":"Melbourne High School","location":"South Yarra, VIC","type":"Government selective school","known":"Victoria's selective government boys' school in South Yarra — entry by examination, Years 9 to 12.","tags":["academics"],"fact":"2025 senior result — 29.9% (VCE study scores at 40 or above). Median study score 36."},{"name":"Melbourne Grammar School","location":"Melbourne, VIC","type":"Independent secondary school","known":"Independent secondary school in Melbourne, VIC — a boys' secondary school.","tags":["academics"],"fact":"2025 senior result — 29.3% (VCE study scores at 40 or above). Median study score 36."},{"name":"Huntingtower School","location":"Mount Waverley, VIC","type":"Independent secondary school","known":"Independent secondary school in Mount Waverley, VIC — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 27.7% (VCE study scores at 40 or above). Median study score 36."},{"name":"Camberwell Girls' Grammar School","location":"Canterbury, VIC","type":"Independent secondary school","known":"Independent secondary school in Canterbury, VIC — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 27.5% (VCE study scores at 40 or above). Median study score 36."},{"name":"Fintona Girls' School","location":"Balwyn, VIC","type":"Independent secondary school","known":"Independent primary & secondary school in Balwyn, VIC.","tags":[],"fact":"2025 senior result — 26.8% (VCE study scores at 40 or above). Median study score 35."},{"name":"Haileybury College","location":"Keysborough, VIC","type":"Independent secondary school","known":"Independent secondary school in Keysborough, VIC — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 26.5% (VCE study scores at 40 or above). Median study score 35."},{"name":"Mount Scopus Memorial College","location":"Burwood, VIC","type":"Independent secondary school","known":"Independent secondary school in Burwood, VIC — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 25.5% (VCE study scores at 40 or above). Median study score 36."},{"name":"Suzanne Cory High School","location":"Werribee, VIC","type":"Government selective school","known":"Government selective school in Werribee, VIC — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 25.0% (VCE study scores at 40 or above). Median study score 35."},{"name":"Bialik College","location":"Hawthorn, VIC","type":"Independent secondary school","known":"Independent secondary school in Hawthorn, VIC — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 24.8% (VCE study scores at 40 or above). Median study score 36."},{"name":"Loreto Mandeville Hall","location":"Toorak, VIC","type":"Catholic secondary school","known":"Catholic secondary school in Toorak, VIC — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 24.7% (VCE study scores at 40 or above). Median study score 36."},{"name":"Korowa Anglican Girls' School","location":"Glen Iris, VIC","type":"Independent secondary school","known":"Independent secondary school in Glen Iris, VIC — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 24.5% (VCE study scores at 40 or above). Median study score 34."},{"name":"Leibler Yavneh College","location":"Elsternwick, VIC","type":"Independent secondary school","known":"Independent secondary school in Elsternwick, VIC — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 24.1% (VCE study scores at 40 or above). Median study score 36."},{"name":"Presbyterian Ladies' College, Melbourne","location":"Burwood, VIC","type":"Independent secondary school","known":"Independent secondary school in Burwood, VIC — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 24.1% (VCE study scores at 40 or above). Median study score 35."},{"name":"Yarra Valley Grammar School","location":"Ringwood, VIC","type":"Independent secondary school","known":"Independent secondary school in Ringwood, VIC — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 23.8% (VCE study scores at 40 or above). Median study score 35."},{"name":"St Kevin's College","location":"Toorak, VIC","type":"Catholic secondary school","known":"Catholic secondary school in Toorak, VIC — a boys' secondary school.","tags":["academics"],"fact":"2025 senior result — 23.6% (VCE study scores at 40 or above). Median study score 35."},{"name":"Methodist Ladies' College","location":"Kew, VIC","type":"Independent secondary school","known":"Independent secondary school in Kew, VIC — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 23.2% (VCE study scores at 40 or above). Median study score 35."},{"name":"Firbank Grammar School","location":"Brighton, VIC","type":"Independent secondary school","known":"Independent secondary school in Brighton, VIC — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 23.0% (VCE study scores at 40 or above). Median study score 34."},{"name":"Lauriston Girls' School","location":"Armadale, VIC","type":"Independent secondary school","known":"An independent girls' school in Armadale, Melbourne, founded in 1901.","tags":[],"fact":"2025 senior result — 22.9% (VCE study scores at 40 or above). Median study score 35."},{"name":"Caulfield Grammar School","location":"St Kilda East, VIC","type":"Independent secondary school","known":"Independent secondary school in St Kilda East, VIC — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 22.6% (VCE study scores at 40 or above). Median study score 35."},{"name":"Brisbane Girls Grammar School","location":"Spring Hill, QLD","type":"Independent secondary school","known":"Independent girls' school in Spring Hill, founded in 1875 — the highest median ATAR published by any Queensland school in 2025.","tags":["academics"],"fact":"2025 senior result — 96.45 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort.","why":"The highest median ATAR published by any Queensland school in 2025: 96.45, with a fifth of its students at 99 or above."},{"name":"Whitsunday Anglican School","location":"Beaconsfield, QLD","type":"Independent secondary school","known":"Independent secondary school in Beaconsfield, QLD — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 96.0 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort.","why":"Second on published median ATAR at 96.0 — and the highest share of 99+ results in the state, 28% (a small regional cohort)."},{"name":"Brisbane Grammar School","location":"Spring Hill, QLD","type":"Independent secondary school","known":"Independent boys' school in Spring Hill, founded in 1868 — eight of its students scored the perfect 99.95 ATAR in 2025, the most in Queensland.","tags":["academics"],"fact":"2025 senior result — 95.0 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort."},{"name":"St Aidan's Anglican Girls' School","location":"Corinda, QLD","type":"Independent secondary school","known":"Independent secondary school in Corinda, QLD — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 94.95 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort."},{"name":"Queensland Academy for Science Mathematics and Technology","location":"Toowong, QLD","type":"Government selective school","known":"Selective state academy in Toowong teaching the IB Diploma — Queensland's specialist science and mathematics school.","tags":["academics"],"fact":"2025 senior result — 94.75 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort."},{"name":"All Hallows' School","location":"Fortitude Valley, QLD","type":"Catholic secondary school","known":"A Catholic girls' school in Brisbane, founded in 1861 by the Sisters of Mercy.","tags":[],"fact":"2025 senior result — 93.4 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort."},{"name":"Matthew Flinders Anglican College","location":"Buderim, QLD","type":"Independent secondary school","known":"Independent secondary school in Buderim, QLD — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 92.45 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort."},{"name":"Canterbury College","location":"Waterford, QLD","type":"Independent secondary school","known":"Independent secondary school in Waterford, QLD — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 91.4 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort."},{"name":"John Paul College","location":"Daisy Hill, QLD","type":"Independent secondary school","known":"Independent secondary school in Daisy Hill, QLD — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 91.0 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort."},{"name":"Townsville Grammar School","location":"Townsville, QLD","type":"Independent secondary school","known":"Independent secondary school in Townsville, QLD — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 91.0 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort."},{"name":"St Joseph's College, Gregory Terrace","location":"Spring Hill, QLD","type":"Catholic secondary school","known":"Catholic secondary school in Spring Hill, QLD — a boys' secondary school.","tags":["academics"],"fact":"2025 senior result — 91.0 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort."},{"name":"Anglican Church Grammar School","location":"East Brisbane, QLD","type":"Independent secondary school","known":"Independent secondary school in East Brisbane, QLD — a boys' secondary school.","tags":["academics"],"fact":"2025 senior result — 90.85 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort."},{"name":"St Peters Lutheran College","location":"Indooroopilly, QLD","type":"Independent secondary school","known":"Independent secondary school in Indooroopilly, QLD — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 90.5 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort."},{"name":"St Margaret's Anglican Girls School","location":"Ascot, QLD","type":"Independent secondary school","known":"An Anglican girls' school in Ascot, Brisbane, founded in 1895.","tags":[],"fact":"The school does not publish a median ATAR; it is placed by standing. Year 7 to Year 12; Girls"},{"name":"Brisbane State High School","location":"South Brisbane, QLD","type":"Government selective school","known":"Queensland's flagship state school in South Brisbane — the state's best-known selective-entry government school, and its largest.","tags":["academics"],"fact":"The school does not publish a median ATAR; it is placed by standing. Year 7 to Year 12; Coed"},{"name":"Somerset College","location":"Mudgeeraba, QLD","type":"Independent secondary school","known":"Independent secondary school in Mudgeeraba, QLD — a co-educational secondary school.","tags":["academics"],"fact":"The school does not publish a median ATAR; it is placed by standing. Year 7 to Year 12; Coed"},{"name":"St Joseph's Nudgee College","location":"Boondall, QLD","type":"Catholic secondary school","known":"A Catholic boys' day and boarding school in Boondall, Brisbane, founded in 1891.","tags":[],"fact":"2025 senior result — 88.6 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort."},{"name":"The Gap State High School","location":"The Gap, QLD","type":"Government secondary school","known":"Government secondary school in The Gap, QLD — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 86.8 (median ATAR). Median ATAR published by the school for its 2025 graduating cohort."},{"name":"Queensland Academy for Creative Industries","location":"Kelvin Grove, QLD","type":"Government selective school","known":"Government selective school in Kelvin Grove, QLD — a co-educational secondary school.","tags":["academics"],"fact":"The school does not publish a median ATAR; it is placed by standing. Year 7 to Year 12; Coed"},{"name":"Kelvin Grove State College","location":"Kelvin Grove, QLD","type":"Government secondary school","known":"Government secondary school in Kelvin Grove, QLD — a co-educational secondary school.","tags":["academics"],"fact":"The school does not publish a median ATAR; it is placed by standing. Year 7 to Year 12; Coed"},{"name":"Perth Modern School","location":"Subiaco, WA","type":"Government selective school","known":"Western Australia's only fully selective government school, in Subiaco — a record 83 of its students scored an ATAR of 99 or above in 2025.","tags":["academics"],"fact":"2025 senior result — 23 of 49 (ATAR courses with top-band students). Courses in which the school's students placed in the state's top band, from the state curriculum authority's listings.","why":"First in Western Australia: its students placed in the top band in 23 of the 49 ATAR courses in 2025, and a record 83 of them scored 99 or above."},{"name":"Rossmoyne Senior High School","location":"Rossmoyne, WA","type":"Government secondary school","known":"Government secondary school in Rossmoyne, WA — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 19 of 49 (ATAR courses with top-band students). Courses in which the school's students placed in the state's top band, from the state curriculum authority's listings."},{"name":"Christ Church Grammar School","location":"Claremont, WA","type":"Independent secondary school","known":"Independent secondary school in Claremont, WA — a boys' secondary school.","tags":["academics","boarding"],"fact":"2025 senior result — 17 of 49 (ATAR courses with top-band students). Courses in which the school's students placed in the state's top band, from the state curriculum authority's listings."},{"name":"Methodist Ladies' College","location":"Claremont, WA","type":"Independent secondary school","known":"Independent secondary school in Claremont, WA — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 15 of 49 (ATAR courses with top-band students). Courses in which the school's students placed in the state's top band, from the state curriculum authority's listings."},{"name":"Shenton College","location":"Shenton Park, WA","type":"Government secondary school","known":"Government secondary school in Shenton Park, WA — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 15 of 49 (ATAR courses with top-band students). Courses in which the school's students placed in the state's top band, from the state curriculum authority's listings."},{"name":"Bob Hawke College","location":"Subiaco, WA","type":"Government secondary school","known":"Government secondary school in Subiaco, WA — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 13 of 49 (ATAR courses with top-band students). Courses in which the school's students placed in the state's top band, from the state curriculum authority's listings."},{"name":"St Hilda's Anglican School for Girls","location":"Mosman Park, WA","type":"Independent secondary school","known":"Independent secondary school in Mosman Park, WA — a girls' secondary school.","tags":["academics","boarding"],"fact":"2025 senior result — 13 of 49 (ATAR courses with top-band students). Courses in which the school's students placed in the state's top band, from the state curriculum authority's listings."},{"name":"Hale School","location":"Wembley Downs, WA","type":"Independent secondary school","known":"Independent secondary school in Wembley Downs, WA — a boys' secondary school.","tags":["academics","boarding"],"fact":"2025 senior result — 13 of 49 (ATAR courses with top-band students). Courses in which the school's students placed in the state's top band, from the state curriculum authority's listings."},{"name":"Willetton Senior High School","location":"Willetton, WA","type":"Government secondary school","known":"Government secondary school in Willetton, WA — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 13 of 49 (ATAR courses with top-band students). Courses in which the school's students placed in the state's top band, from the state curriculum authority's listings."},{"name":"Penrhos College","location":"Como, WA","type":"Independent secondary school","known":"Independent secondary school in Como, WA — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 12 of 49 (ATAR courses with top-band students). Courses in which the school's students placed in the state's top band, from the state curriculum authority's listings."},{"name":"Wilderness School","location":"Medindie, SA","type":"Independent secondary school","known":"Independent girls' school in Medindie, Adelaide — the highest median ATAR published in South Australia in 2025, with a fifth of its students at 99 or above.","tags":["academics"],"fact":"2025 senior result — 96.7 (median ATAR). Median ATAR published by the school for its 2025 SACE cohort.","why":"The highest median ATAR published in South Australia in 2025: 96.7, with 21% of students at 99 or above."},{"name":"St Peter's Collegiate Girls' School","location":"Stonyfell, SA","type":"Independent secondary school","known":"Independent secondary school in Stonyfell, SA — a girls' secondary school.","tags":["academics"],"fact":"2025 senior result — 94.0 (median ATAR). Median ATAR published by the school for its 2025 SACE cohort."},{"name":"St Peter's College","location":"St Peters, SA","type":"Independent secondary school","known":"Independent boys' school in St Peters, Adelaide, founded in 1847 — four of its students scored the perfect 99.95 ATAR in 2025, the most in South Australia.","tags":["academics"],"fact":"2025 senior result — 91.33 (median ATAR). Median ATAR published by the school for its 2025 SACE cohort."},{"name":"Pulteney Grammar School","location":"Adelaide, SA","type":"Independent secondary school","known":"Independent secondary school in Adelaide, SA — a co-educational secondary school.","tags":["academics"],"fact":"2025 senior result — 89.2 (median ATAR). Median ATAR published by the school for its 2025 SACE cohort."},{"name":"Walford Anglican School for Girls","location":"Hyde Park, SA","type":"Independent secondary school","known":"Independent secondary school in Hyde Park, SA — a girls' secondary school.","tags":["academics"],"fact":"The school does not publish a median ATAR; it is placed by standing — 12% of its 2025 students scored an ATAR of 99 or above, the third-highest share in the state. Year 7 to Year 12; Girls"},{"name":"Glenunga International High School","location":"Glenunga, SA","type":"Government secondary school","known":"Government school in Glenunga, Adelaide — South Australia's best-known public school for the IB Diploma.","tags":["academics"],"fact":"2025 senior result — 85.2 (median ATAR). Median ATAR published by the school for its 2025 SACE cohort."},{"name":"Pembroke School","location":"Kensington Park, SA","type":"Independent secondary school","known":"Independent secondary school in Kensington Park, SA — a co-educational secondary school.","tags":["academics"],"fact":"The school does not publish a median ATAR; it is placed by standing among Adelaide's leading independent schools. Year 7 to Year 12; Coed"},{"name":"Narrabundah College","location":"Griffith, ACT","type":"Government secondary school","known":"Government senior college in Canberra for Years 11 and 12 — the ACT's best-known school for ATAR and IB results.","tags":["academics"],"fact":"A government senior college for Years 11 and 12 only — the whole school is built around senior results. Coed","why":"The ACT's best-known senior college — a government school for Years 11 and 12 only, built entirely around senior results."},{"name":"Canberra Grammar School","location":"Red Hill, ACT","type":"Independent secondary school","known":"Independent school in Red Hill, Canberra, founded in 1929 — the ACT's leading independent school.","tags":["academics"],"fact":"Year 7 to Year 12; Coed. The territory publishes no school-by-school senior results table."},{"name":"Radford College","location":"Bruce, ACT","type":"Independent secondary school","known":"Independent secondary school in Bruce, ACT — a co-educational secondary school.","tags":["academics"],"fact":"Year 7 to Year 12; Coed. The territory publishes no school-by-school senior results table."},{"name":"The Hutchins School","location":"Sandy Bay, TAS","type":"Independent secondary school","known":"Independent boys' school in Sandy Bay, Hobart, founded in 1846 — one of Australia's oldest schools.","tags":["academics"],"fact":"Year 7 to Year 12; Boys. Tasmania publishes no school-by-school senior results table."},{"name":"The Friends' School","location":"North Hobart, TAS","type":"Independent secondary school","known":"Independent Quaker school in North Hobart, founded in 1887 — Tasmania's largest independent school.","tags":["academics"],"fact":"Year 7 to Year 12; Coed. Tasmania publishes no school-by-school senior results table."},{"name":"Darwin High School","location":"Darwin, NT","type":"Government secondary school","known":"Government school on Bullocky Point, Darwin — the Northern Territory's best-known senior school.","tags":["academics"],"fact":"Senior secondary schooling in Darwin; Coed. The territory publishes no school-by-school senior results table."},{"name":"Casuarina Senior College","location":"Casuarina, NT","type":"Government secondary school","known":"Government senior college in Darwin's northern suburbs, specialising in Years 10 to 12.","tags":["academics"],"fact":"Senior secondary schooling in Darwin; Coed. The territory publishes no school-by-school senior results table."}];
 
@@ -87,693 +751,1200 @@ const TAG_LABELS = {
 
 export const educationLists = [
   {
-    id: "100-cbse-schools",
-    slug: "education/schools/india/top-100-cbse-schools",
-    kind: "schools",
-    noun: "school",
-    criteria: SCHOOL_CRITERIA,
-    title: "Top 100 CBSE Schools in India (2026)",
-    metaDesc: "100 CBSE senior-secondary schools across ten states — reader ratings on environment, campus, academics, facilities, sports and value for money, on every school.",
-    h1: "Top 100 CBSE Schools in India",
-    eyebrow: "Education · Schools in India",
-    crumbs: [
-      ["/", "Home"],
-      ["/education/", "Education"],
-      ["/education/schools/", "Schools"],
+  "id": "100-cbse-schools",
+  "slug": "education/schools/india/top-100-cbse-schools",
+  "kind": "schools",
+  "noun": "school",
+  "criteria": SCHOOL_CRITERIA,
+  "title": "Top 100 CBSE Schools in India (2026)",
+  "metaDesc": "India's top 100 CBSE schools ranked on published national survey results, board outcomes and senior-secondary records — with reader ratings on every school.",
+  "h1": "Top 100 CBSE Schools in India",
+  "eyebrow": "Education · Schools in India",
+  "crumbs": [
+    [
+      "/",
+      "Home"
     ],
-    crumbCurrent: "CBSE Schools in India",
-    lead: "One hundred CBSE senior-secondary schools across ten states and union territories — from Assam's model schools to Bengaluru's Air Force Schools. Every school below carries reader ratings on the things parents ask about most: environment, campus, academics and teaching, facilities, sports and value for money. Recommend a school, rate it criterion by criterion, and leave a comment for the parents who come after you.",
-    organisedTitle: "How this list is organised",
-    organised: [
-      "This is a directory-style list, not a board-results league table — no public ranking orders schools like these, so we have not invented one. Schools run by national networks and public schemes are listed first: the Air Force Schools, Assam's Adarsh Vidyalaya model schools, a PM SHRI school, the Amrita Vidyalayam and DAV networks and a few established school groups. The remaining schools follow state by state.",
-      "The real comparison tool is the ratings. Use the view buttons above the table to re-sort all 100 schools by readers' academics, campus, sports or value-for-money ratings, or to see only the residential (boarding) schools. Every rating starts from a reader pool and updates in your browser as you and other parents vote.",
+    [
+      "/education/",
+      "Education"
     ],
-    lenses: [
-      { id: "all", label: "All 100", mode: "default", note: "Showing the list in its standard order — network and public-scheme schools first, then state by state." },
-      { id: "academics", label: "Best for Academics", mode: "sort", key: "academics", note: "Re-sorted by readers' Academics & Teaching ratings, highest first." },
-      { id: "campus", label: "Best Campus", mode: "sort", key: "campus", note: "Re-sorted by readers' Campus ratings, highest first." },
-      { id: "sports", label: "Best for Sports", mode: "sort", key: "sports", note: "Re-sorted by readers' Sports ratings, highest first." },
-      { id: "value", label: "Best Value", mode: "sort", key: "value", note: "Re-sorted by readers' Value for Money ratings, highest first." },
-      { id: "boarding", label: "Boarding Only", mode: "boarding", note: "Showing only the schools in this list that offer boarding. Most schools here are day schools." },
-    ],
-    tables: [
-      { id: "cbse-all", heading: "The 100 schools", note: null, numbered: true, items: CBSE_SCHOOLS, offset: 0 },
-    ],
-    shortlistTitle: "Shortlisting a CBSE school from this list",
-    shortlist: [
-      "Check the exact branch: affiliation belongs to a campus, not a brand. Each school's affiliation number is in its Rate & comment panel — match it against the school's own admission documents.",
-      "Ask for the full fee structure in writing, including transport, meals and activity charges, before you pay any admission amount.",
-      "Visit at arrival or dispersal time if you can; the daily journey and the school's supervision at the gate tell you more than a brochure.",
-      "For Class 11, confirm the subject combinations actually run — a stream listed in a prospectus may not run every year.",
-      "Keep the transfer-certificate and document list ready early; mid-session admissions move quickly.",
-    ],
-    faqs: [
-      {
-        q: "Are these schools ranked by board results?",
-        a: "No. The order is editorial — network and public-scheme schools first, then state by state — and no board-results ranking is claimed. Use the view buttons above the table to re-sort the list by reader ratings for academics, campus, sports or value for money.",
-      },
-      {
-        q: "Does one affiliation cover every branch of a school brand?",
-        a: "No. CBSE affiliation is granted campus by campus, so two schools with the same brand name hold different affiliation numbers and are inspected separately. The number for each school here is shown in its Rate & comment panel.",
-      },
-      {
-        q: "Are admission dates and fees listed here?",
-        a: "No. Each school sets its own calendar and charges, and both change by session. Treat any fee figure you are given verbally as provisional until the school gives it in writing.",
-      },
-      {
-        q: "Are schools from other boards included?",
-        a: "No — every school in this list is a CBSE senior-secondary school. State-board, ICSE and international-board schools appear in our other education guides.",
-      },
-      {
-        q: "How can I compare two schools near me?",
-        a: "Open each school's Rate & comment panel and compare the criterion ratings — environment, campus, academics and teaching, facilities, sports and value for money — then visit both. Add your own rating after the visit so the next parent benefits.",
-      },
-    ],
-    note: "School details change — affiliations are renewed, schools move and new branches open. Always confirm a school's current status and admissions position with the school office before applying.",
-    related: [
-      { href: "/education/medical-colleges/top-100-medical-institutions-india/", tag: "Medical", name: "Top 100 Medical Institutions in India", meta: "Reader-rated medical colleges and institutes" },
-      { href: "/education/schools/global/top-99-boarding-schools/", tag: "Schools", name: "Boarding Schools Worldwide", meta: "99 boarding schools in eight countries" },
-      { href: "/education/schools/global/top-100-international-schools/", tag: "Schools", name: "Top 100 International Schools Worldwide", meta: "100 schools in 15 countries" },
-      { href: "/education/schools/", tag: "Hub", name: "Schools Hub", meta: "Every VisitBest schools guide" },
-    ],
-  },
-  {
-    id: "100-medical-institutions-india",
-    slug: "education/medical-colleges/top-100-medical-institutions-india",
-    kind: "medical",
-    noun: "institution",
-    criteria: MEDICAL_CRITERIA,
-    title: "Top 100 Medical Institutions in India (2026)",
-    metaDesc: "100 medical institutions in India — 50 in ranked order and 50 more listed by state — with reader ratings on academics, clinical exposure, campus and value.",
-    h1: "Top 100 Medical Institutions in India",
-    eyebrow: "Education · Medical Colleges",
-    crumbs: [
-      ["/", "Home"],
-      ["/education/", "Education"],
-      ["/education/medical-colleges/", "Medical Colleges"],
-    ],
-    crumbCurrent: "Medical Institutions in India",
-    lead: "One hundred medical institutions across India: the country's leading teaching hospitals and medical colleges in ranked order first, then fifty more colleges and specialist institutes listed by state. Every institution carries reader ratings on environment, campus, academics and teaching, hospital and clinical exposure, facilities and value for money — rate one, recommend it, and leave a comment for the students who follow.",
-    organisedTitle: "How this list is organised",
-    organised: [
-      "The first table presents fifty institutions in the order of the published NIRF medical ranking, led by the country's best-known medical institutes. The second table lists fifty further institutions without rank numbers — established teaching colleges, specialist institutes and a small number of Ayurveda, Unani, homoeopathy and nursing institutions that sit in the same national listings — arranged by state.",
-      "Rank is only a starting point. Clinical training depends on the hospital attached to a college — its patient load and case mix — far more than on a number. Use the view buttons to re-sort either table by readers' ratings for academics, campus, clinical exposure or value for money.",
-    ],
-    lenses: [
-      { id: "all", label: "Standard Order", mode: "default", note: "Showing the tables in their standard order — ranked institutions first, then the extended list by state." },
-      { id: "academics", label: "Best for Academics", mode: "sort", key: "academics", note: "Each table re-sorted by readers' Academics & Teaching ratings, highest first." },
-      { id: "campus", label: "Best Campus", mode: "sort", key: "campus", note: "Each table re-sorted by readers' Campus ratings, highest first." },
-      { id: "clinical", label: "Best Clinical Exposure", mode: "sort", key: "clinical", note: "Each table re-sorted by readers' Hospital & Clinical Exposure ratings, highest first." },
-      { id: "value", label: "Best Value", mode: "sort", key: "value", note: "Each table re-sorted by readers' Value for Money ratings, highest first." },
-    ],
-    tables: [
-      { id: "medical-ranked", heading: "The ranked 50", note: "Fifty institutions in ranked order.", numbered: true, items: MED_RANKED, offset: 0 },
-      { id: "medical-more", heading: "50 more institutions, by state", note: "These institutions are listed without rank numbers — no published order covers them, so we do not assign them one.", numbered: false, items: MED_MORE, offset: 50 },
-    ],
-    shortlistTitle: "Shortlisting a medical college from this list",
-    shortlist: [
-      "Judge the hospital, not just the college: daily patient numbers and the range of cases in the attached hospital decide how much clinical work you actually see.",
-      "Confirm the institution's current approval and seat matrix during counselling; listings change, and a place in this guide is not an admission guarantee.",
-      "Government and private fees differ enormously. Get the full fee, hostel and bond terms in writing before you lock a choice.",
-      "Ask about the service bond, if any, and the internship stipend — both vary by state and institution.",
-      "If you are considering a college far from home, weigh hostel quality and language: ward teaching happens in the local language as well as English.",
-    ],
-    faqs: [
-      {
-        q: "Are all 100 institutions ranked?",
-        a: "No. The first fifty are shown in ranked order. The second fifty are listed without rank numbers, by state — they are established institutions, but no published order covers them, so we do not assign them one.",
-      },
-      {
-        q: "Does appearing in this list mean a college is approved for MBBS admissions?",
-        a: "No. Inclusion here is not an approval or a seat guarantee. Always confirm the institution's current approval and the seat matrix through the official counselling process for the year you apply.",
-      },
-      {
-        q: "Can last year's closing rank predict my admission?",
-        a: "Only loosely. Closing ranks move every year with the paper, the number of applicants and seat changes. Use them to build a preference list with safe margins, not as a promise.",
-      },
-      {
-        q: "Are fees and bonds shown for each institution?",
-        a: "No — fees, hostel charges and service bonds change and differ sharply between government and private institutions. The counselling authority and the institution publish the binding figures; get them in writing.",
-      },
-      {
-        q: "How do the reader ratings work?",
-        a: "Every institution has a recommend vote and six criterion ratings — environment, campus, academics and teaching, hospital and clinical exposure, facilities and value for money. Percentages start from a reader pool and update in your browser as readers vote; your votes and comments are saved only in your own browser.",
-      },
-    ],
-    note: "Approvals, seats and fees change every admission cycle. Always confirm an institution's current status through the official counselling process before relying on it.",
-    related: [
-      { href: "/education/schools/india/top-100-cbse-schools/", tag: "Schools", name: "Top 100 CBSE Schools in India", meta: "Reader-rated CBSE senior-secondary schools" },
-      { href: "/education/universities/top-100-universities-world/", tag: "Universities", name: "Top 100 Universities Worldwide", meta: "The world list" },
-      { href: "/education/medical-colleges/", tag: "Hub", name: "Medical Colleges Hub", meta: "Every VisitBest medical guide" },
-      { href: "/education/", tag: "Hub", name: "Education Hub", meta: "Schools, universities and medical guides" },
-    ],
-  },
-  {
-    "id": "global-top-100-international-schools",
-    "slug": "education/schools/global/top-100-international-schools",
-    "kind": "schools",
-    "noun": "school",
-    "criteria": SCHOOL_CRITERIA,
-    "title": "Top 100 International Schools Worldwide (2026)",
-    "metaDesc": "100 international schools in 15 countries — reader ratings on environment, campus, academics, facilities, sports and value for money, on every school.",
-    "h1": "Top 100 International Schools Worldwide",
-    "eyebrow": "Education · Schools Worldwide",
-    "crumbs": [
-      [
-        "/",
-        "Home"
-      ],
-      [
-        "/education/",
-        "Education"
-      ],
-      [
-        "/education/schools/",
-        "Schools"
-      ]
-    ],
-    "crumbCurrent": "International Schools Worldwide",
-    "lead": "One hundred international schools across fifteen countries — from São Paulo to Singapore, Berlin to Bangkok. Every school below carries reader ratings on the things families ask about most: environment, campus, academics and teaching, facilities, sports and value for money. Recommend a school, rate it criterion by criterion, and leave a comment for the families who come after you.",
-    "organisedTitle": "How this list is organised",
-    "organised": [
-      "This is a directory-style list, not a quality ranking. The schools are grouped country by country — Brazil, China, France, Germany, Japan, Singapore, Thailand, the United Arab Emirates, the United Kingdom and more — in the order of the underlying school records, and no results-based order is claimed for them.",
-      "The real comparison tool is the ratings. Use the view buttons above the table to re-sort all 100 schools by readers' academics, campus, sports or value-for-money ratings. Every rating starts from a reader pool and updates in your browser as you and other families vote."
-    ],
-    "lenses": [
-      {
-        "id": "all",
-        "label": "All 100",
-        "mode": "default",
-        "note": "Showing the list in its standard order — schools grouped country by country."
-      },
-      {
-        "id": "academics",
-        "label": "Best for Academics",
-        "mode": "sort",
-        "key": "academics",
-        "note": "Re-sorted by readers' Academics & Teaching ratings, highest first."
-      },
-      {
-        "id": "campus",
-        "label": "Best Campus",
-        "mode": "sort",
-        "key": "campus",
-        "note": "Re-sorted by readers' Campus ratings, highest first."
-      },
-      {
-        "id": "sports",
-        "label": "Best for Sports",
-        "mode": "sort",
-        "key": "sports",
-        "note": "Re-sorted by readers' Sports ratings, highest first."
-      },
-      {
-        "id": "value",
-        "label": "Best Value",
-        "mode": "sort",
-        "key": "value",
-        "note": "Re-sorted by readers' Value for Money ratings, highest first."
-      }
-    ],
-    "tables": [
-      {
-        "id": "intl-global-all",
-        "heading": "The 100 schools",
-        "note": null,
-        "numbered": true,
-        "items": INTL_GLOBAL_SCHOOLS,
-        "offset": 0
-      }
-    ],
-    "shortlistTitle": "Shortlisting an international school from this list",
-    "shortlist": [
-      "Confirm the curriculum your child will actually follow — IB, Cambridge, a national curriculum or a blend — and whether the leaving certificate is recognised by the universities you have in mind.",
-      "Ask which accreditations the school holds and when it was last inspected; membership of a directory is not an inspection.",
-      "Get the full fee schedule in writing, including registration, capital or debenture charges, transport and meals — international-school fees vary enormously between cities.",
-      "Check the school's language support: a child joining mid-year may need EAL or local-language help that not every school staffs equally.",
-      "If you may move again, favour curricula that transfer cleanly — the same programme continuing in your next city matters more than a famous name."
-    ],
-    "faqs": [
-      {
-        "q": "Does this list cover every international school?",
-        "a": "No. It is a directory-style sample of 100 schools across 15 countries, chosen to give breadth across regions. Thousands of international schools exist worldwide, and many excellent schools are not here."
-      },
-      {
-        "q": "Does a listing confirm that a school offers boarding?",
-        "a": "No. Most schools in this list are day schools. Where a school is known to board, that is a question to confirm directly with the school — boarding places, ages and houses change by year."
-      },
-      {
-        "q": "Are fees comparable across countries?",
-        "a": "Not directly. Fees are set in local currency and reflect local costs, facilities and demand; a school that looks mid-priced in one city may be at the top of another city's range. Always compare the full written fee schedule, not a headline figure."
-      },
-      {
-        "q": "Does an international curriculum mean the school offers the IB?",
-        "a": "No. International schools follow different programmes — the IB, Cambridge, American, British and national curricula among them. Check the exact programme and leaving certificate with the school before you apply."
-      },
-      {
-        "q": "Can this guide guarantee a transfer place?",
-        "a": "No. Places depend on each school's own admissions and waiting lists. Inclusion here is not an offer, an endorsement or a guarantee of a seat."
-      }
-    ],
-    "note": "School details change — curricula, accreditations and fees are revised regularly. Always confirm a school's current status and admissions position with the school office before applying.",
-    "related": [
-      {
-        "href": "/education/schools/asia/top-100-international-schools/",
-        "tag": "Schools",
-        "name": "Top 100 International Schools in Asia",
-        "meta": "The Asia list, country by country"
-      },
-      {
-        "href": "/education/schools/global/top-99-boarding-schools/",
-        "tag": "Schools",
-        "name": "Top 99 Boarding Schools Worldwide",
-        "meta": "99 boarding schools in eight countries"
-      },
-      {
-        "href": "/education/schools/global/top-100-private-schools/",
-        "tag": "Schools",
-        "name": "Top 100 Private Schools Worldwide",
-        "meta": "100 schools in three countries"
-      },
-      {
-        "href": "/education/schools/",
-        "tag": "Hub",
-        "name": "Schools Hub",
-        "meta": "Every VisitBest schools guide"
-      }
+    [
+      "/education/schools/",
+      "Schools"
     ]
-  },
-  {
-    "id": "global-top-99-boarding-schools",
-    "slug": "education/schools/global/top-99-boarding-schools",
-    "kind": "schools",
-    "noun": "school",
-    "criteria": SCHOOL_CRITERIA,
-    "title": "Top 99 Boarding Schools Worldwide (2026)",
-    "metaDesc": "99 boarding schools in eight countries — reader ratings on environment, campus, academics, facilities, sports and value for money, on every school.",
-    "h1": "Top 99 Boarding Schools Worldwide",
-    "eyebrow": "Education · Boarding Schools Worldwide",
-    "crumbs": [
-      [
-        "/",
-        "Home"
-      ],
-      [
-        "/education/",
-        "Education"
-      ],
-      [
-        "/education/schools/",
-        "Schools"
-      ]
+  ],
+  "crumbCurrent": "CBSE Schools in India",
+  "lead": "One hundred CBSE schools ranked on published evidence — national school-survey results, board-examination outcomes and senior-secondary records — not on directory order. Delhi's survey leaders head the list, but it also carries high-performing government schools: Kendriya Vidyalayas, Jawahar Navodaya Vidyalayas, Sainik and service schools that outscore famous private brands. Every school carries reader ratings on environment, campus, academics and teaching, facilities, sports and value for money.",
+  "organisedTitle": "How this list is ranked",
+  "organised": [
+    "The order follows published evidence, category by category. Schools placed in the top group ('Ivy League') of a national school survey lead the list, followed by the survey's category leaders — day-cum-boarding, co-ed day, girls' and boys' schools — and then the strongest published scorers among central-government day schools, where Army, Navy, Air Force and Kendriya Vidyalaya campuses post scores out of 1500 that beat most private schools.",
+    "Every school here is CBSE-affiliated for its senior-secondary classes, and affiliation belongs to a campus, not a brand: where a network has several campuses (Delhi Public School, National Public School, Bal Bharati), each campus is named and evidenced separately. Schools that top national tables on other boards — CISCE, IB or state boards — are not in this list, however strong their results.",
+    "Four schools are included on a thinner published record than the rest, and the list says so in their rows rather than inventing a figure: R.N. Podar School, City Montessori School, P.S. Senior Secondary School and Kola Perumal Chetty Vaishnav Senior Secondary School carry award or compilation placements instead of a survey score.",
+    "Rank is a starting point, not a verdict. Use the view buttons above the table to re-sort all 100 schools by readers' academics, campus, sports or value-for-money ratings, or to see only the schools that offer boarding."
+  ],
+  "lenses": [
+    {
+      "id": "all",
+      "label": "All 100",
+      "mode": "default",
+      "note": "Showing the list in its standard order — network and public-scheme schools first, then state by state."
+    },
+    {
+      "id": "academics",
+      "label": "Best for Academics",
+      "mode": "sort",
+      "key": "academics",
+      "note": "Re-sorted by readers' Academics & Teaching ratings, highest first."
+    },
+    {
+      "id": "campus",
+      "label": "Best Campus",
+      "mode": "sort",
+      "key": "campus",
+      "note": "Re-sorted by readers' Campus ratings, highest first."
+    },
+    {
+      "id": "sports",
+      "label": "Best for Sports",
+      "mode": "sort",
+      "key": "sports",
+      "note": "Re-sorted by readers' Sports ratings, highest first."
+    },
+    {
+      "id": "value",
+      "label": "Best Value",
+      "mode": "sort",
+      "key": "value",
+      "note": "Re-sorted by readers' Value for Money ratings, highest first."
+    },
+    {
+      "id": "boarding",
+      "label": "Boarding Only",
+      "mode": "boarding",
+      "note": "Showing only the schools in this list that offer boarding. Most schools here are day schools."
+    }
+  ],
+  "shortlistTitle": "Shortlisting a CBSE school from this list",
+  "shortlist": [
+    "Check the exact branch: affiliation belongs to a campus, not a brand. Each school's affiliation number is in its Rate & comment panel — match it against the school's own admission documents.",
+    "Ask for the full fee structure in writing, including transport, meals and activity charges, before you pay any admission amount.",
+    "Visit at arrival or dispersal time if you can; the daily journey and the school's supervision at the gate tell you more than a brochure.",
+    "For Class 11, confirm the subject combinations actually run — a stream listed in a prospectus may not run every year.",
+    "Keep the transfer-certificate and document list ready early; mid-session admissions move quickly."
+  ],
+  "faqs": [
+    {
+      "q": "Are these schools ranked by board results?",
+      "a": "The order is an editorial composite of published national school-ranking surveys, board-examination outcomes and senior-secondary records — the evidence printed in each school's Key figure column. No single official table ranks all CBSE schools against each other, so the composite is stated openly rather than dressed up as one. Use the view buttons above the table to re-sort the list by reader ratings for academics, campus, sports or value for money."
+    },
+    {
+      "q": "Does one affiliation cover every branch of a school brand?",
+      "a": "No. CBSE affiliation is granted campus by campus, so two schools with the same brand name hold different affiliation numbers and are inspected separately. The number for each school here is shown in its Rate & comment panel."
+    },
+    {
+      "q": "Are admission dates and fees listed here?",
+      "a": "No. Each school sets its own calendar and charges, and both change by session. Treat any fee figure you are given verbally as provisional until the school gives it in writing."
+    },
+    {
+      "q": "Are schools from other boards included?",
+      "a": "No — every school in this list is a CBSE senior-secondary school. State-board, ICSE and international-board schools appear in our other education guides."
+    },
+    {
+      "q": "How can I compare two schools near me?",
+      "a": "Open each school's Rate & comment panel and compare the criterion ratings — environment, campus, academics and teaching, facilities, sports and value for money — then visit both. Add your own rating after the visit so the next parent benefits."
+    }
+  ],
+  "note": "School details change — affiliations are renewed, schools move and new branches open. Always confirm a school's current status and admissions position with the school office before applying.",
+  "related": [
+    {
+      "href": "/education/medical-colleges/top-100-medical-institutions-india/",
+      "tag": "Medical",
+      "name": "Top 100 Medical Institutions in India",
+      "meta": "Reader-rated medical colleges and institutes"
+    },
+    {
+      "href": "/education/schools/global/top-100-boarding-schools/",
+      "tag": "Schools",
+      "name": "Top 100 Boarding Schools Worldwide",
+      "meta": "100 boarding schools in seven countries"
+    },
+    {
+      "href": "/education/schools/global/top-100-international-schools/",
+      "tag": "Schools",
+      "name": "Top 100 International Schools Worldwide",
+      "meta": "100 schools in 15 countries"
+    },
+    {
+      "href": "/education/schools/",
+      "tag": "Hub",
+      "name": "Schools Hub",
+      "meta": "Every VisitBest schools guide"
+    }
+  ],
+  "basis": "Ranked on a composite of published national school-ranking surveys, board-examination outcomes and each school's senior-secondary record — the schools with the strongest verified all-round records first.",
+  "facts": [
+    "The Lawrence School, Sanawar (No. 5) was founded in 1847 and is among the oldest co-educational boarding schools in the world; Bishop Cotton School, Shimla, and The Doon School — both famous names — are not in this list, because neither is a CBSE school.",
+    "Government schools hold their own at the top: Army Public School, Delhi Cantt scores 1191 of 1500 to lead all central-government day schools, ahead of the Navy Children School (1167) and two more Army schools.",
+    "City Montessori School, Lucknow (No. 89) is the world's largest school by pupil numbers — tens of thousands of pupils across its Lucknow campuses.",
+    "Kendriya Vidyalaya Pattom (No. 30) is the highest-ranked Kendriya Vidyalaya in the country; the KV system's Class XII pass rate of 99.05% in 2025 was the second-best of any institution category."
+  ],
+  "numbers": [
+    [
+      "Schools listed",
+      "100"
     ],
-    "crumbCurrent": "Boarding Schools Worldwide",
-    "lead": "Ninety-nine boarding schools in eight countries — English country houses, American academies, a Swiss alpine school and boarding schools from Canada to Japan. Every school below carries reader ratings on environment, campus, academics and teaching, facilities, sports and value for money. Recommend a school, rate it criterion by criterion, and leave a comment for the families who come after you.",
-    "organisedTitle": "How this list is organised",
-    "organised": [
-      "This is a directory-style list, not a quality ranking. Schools in England come first, followed by schools in seven more countries — the United States, Canada, Switzerland, Japan, Malaysia, Chile and China among them — in the order of the underlying school records. Every school here offers boarding, though the ages and models differ: full boarding, weekly boarding and flexi-boarding all appear.",
-      "The real comparison tool is the ratings. Use the view buttons above the table to re-sort all 99 schools by readers' academics, campus, sports or value-for-money ratings. Every rating starts from a reader pool and updates in your browser as you and other families vote."
+    [
+      "States & union territories",
+      "21"
     ],
-    "lenses": [
-      {
-        "id": "all",
-        "label": "All 99",
-        "mode": "default",
-        "note": "Showing the list in its standard order — England first, then seven more countries."
-      },
-      {
-        "id": "academics",
-        "label": "Best for Academics",
-        "mode": "sort",
-        "key": "academics",
-        "note": "Re-sorted by readers' Academics & Teaching ratings, highest first."
-      },
-      {
-        "id": "campus",
-        "label": "Best Campus",
-        "mode": "sort",
-        "key": "campus",
-        "note": "Re-sorted by readers' Campus ratings, highest first."
-      },
-      {
-        "id": "sports",
-        "label": "Best for Sports",
-        "mode": "sort",
-        "key": "sports",
-        "note": "Re-sorted by readers' Sports ratings, highest first."
-      },
-      {
-        "id": "value",
-        "label": "Best Value",
-        "mode": "sort",
-        "key": "value",
-        "note": "Re-sorted by readers' Value for Money ratings, highest first."
-      }
+    [
+      "Government schools",
+      "14"
     ],
-    "tables": [
-      {
-        "id": "boarding-all",
-        "heading": "The 99 boarding schools",
-        "note": null,
-        "numbered": true,
-        "items": BOARDING_SCHOOLS,
-        "offset": 0
-      }
+    [
+      "Schools in Delhi",
+      "20"
     ],
-    "shortlistTitle": "Shortlisting a boarding school from this list",
-    "shortlist": [
-      "Ask what boarding actually looks like at weekends: how many boarders stay in, what activities run, and whether the school empties out on Saturdays.",
-      "Check the boarding ages and house structure — a school may board from 7 or only from 13, and younger boarders need a very different setup.",
-      "For overseas schools, confirm the guardianship rules early; many countries require a locally based guardian for international boarders.",
-      "Get boarding fees in writing, including exeats, guardianship, transport and activity charges — the extras add up across a year.",
-      "Visit on an ordinary weekday evening if you can; boarding houses at 7 pm tell you more than any open-day presentation."
+    [
+      "Highest published survey score",
+      "1191 / 1500"
     ],
-    "faqs": [
-      {
-        "q": "Is this a global quality ranking?",
-        "a": "No. The order follows the underlying school records — England first, then seven more countries — and no quality ranking is claimed. Use the view buttons to re-sort the list by reader ratings for academics, campus, sports or value for money."
-      },
-      {
-        "q": "Does a listing verify a school's boarding safety?",
-        "a": "No. Inclusion here is not an inspection or an endorsement. Every country regulates boarding differently; check the school's current inspection reports and safeguarding arrangements directly."
-      },
-      {
-        "q": "Is boarding available at every age?",
-        "a": "No. Boarding ages vary widely — some schools board from age 7 or 8, others only from 13 or 16, and one entry in this list is an early-college programme rather than a school-age boarding school. Each school's recorded age range is shown in its Rate & comment panel where available."
-      },
-      {
-        "q": "Are boarding fees included in this guide?",
-        "a": "No. Boarding fees change yearly and differ sharply between countries and school types. The school publishes the binding figures; get them in writing before you commit."
-      },
-      {
-        "q": "Is a guardian always required?",
-        "a": "For international boarders, usually yes in some form — many schools and visa systems require a locally based guardian or an accredited guardianship organisation. Confirm the exact requirement with the school before accepting a place."
-      }
-    ],
-    "note": "Boarding arrangements, ages and fees change — always confirm a school's current boarding provision and admissions position with the school office before applying.",
-    "related": [
-      {
-        "href": "/education/schools/global/top-100-international-schools/",
-        "tag": "Schools",
-        "name": "Top 100 International Schools Worldwide",
-        "meta": "100 schools in 15 countries"
-      },
-      {
-        "href": "/education/schools/global/top-100-private-schools/",
-        "tag": "Schools",
-        "name": "Top 100 Private Schools Worldwide",
-        "meta": "100 schools in three countries"
-      },
-      {
-        "href": "/education/schools/uk/top-100-grammar-schools/",
-        "tag": "Schools",
-        "name": "Top 100 Grammar Schools in England",
-        "meta": "Selective state schools in England"
-      },
-      {
-        "href": "/education/schools/",
-        "tag": "Hub",
-        "name": "Schools Hub",
-        "meta": "Every VisitBest schools guide"
-      }
+    [
+      "Schools offering boarding",
+      "37"
     ]
-  },
+  ],
+  "tables": [
+    {
+      "id": "cbse-all",
+      "heading": "The 100 schools",
+      "note": "Ranked on the composite described above — published national survey results, board-examination outcomes and senior-secondary records. The Key figure column prints the published evidence behind each school's place.",
+      "numbered": true,
+      "items": CBSE_SCHOOLS,
+      "offset": 0
+    }
+  ]
+},
   {
-    "id": "global-top-100-private-schools",
-    "slug": "education/schools/global/top-100-private-schools",
-    "kind": "schools",
-    "noun": "school",
-    "criteria": SCHOOL_CRITERIA,
-    "title": "Top 100 Private Schools Worldwide (2026)",
-    "metaDesc": "100 private schools in the UK, Canada and Australia — reader ratings on environment, campus, academics, facilities, sports and value for money.",
-    "h1": "Top 100 Private Schools Worldwide",
-    "eyebrow": "Education · Private Schools Worldwide",
-    "crumbs": [
-      [
-        "/",
-        "Home"
-      ],
-      [
-        "/education/",
-        "Education"
-      ],
-      [
-        "/education/schools/",
-        "Schools"
-      ]
+  "id": "100-medical-institutions-india",
+  "slug": "education/medical-colleges/top-100-medical-institutions-india",
+  "kind": "medical",
+  "noun": "institution",
+  "criteria": MEDICAL_CRITERIA,
+  "title": "Top 100 Medical Institutions in India (2026)",
+  "metaDesc": "India's top 100 medical institutions — the 50 in the published NIRF 2025 order with their scores, 43 more MBBS colleges grouped by state, and 7 allied and AYUSH institutions — with reader ratings on every institution.",
+  "h1": "Top 100 Medical Institutions in India",
+  "eyebrow": "Education · Medical Colleges",
+  "crumbs": [
+    [
+      "/",
+      "Home"
     ],
-    "crumbCurrent": "Private Schools Worldwide",
-    "lead": "One hundred private schools across three countries — independent schools in England, Canada and Australia, from centuries-old foundations to small faith schools. Every school below carries reader ratings on environment, campus, academics and teaching, facilities, sports and value for money. Recommend a school, rate it criterion by criterion, and leave a comment for the families who come after you.",
-    "organisedTitle": "How this list is organised",
-    "organised": [
-      "This is a directory-style list in three country blocks, not a quality ranking: 35 schools in the United Kingdom first, then 35 in Canada, then 30 in Australia, in the order of the underlying school records. 'Private' simply means fee-charging and independently run — it says nothing by itself about results, facilities or fit.",
-      "The real comparison tool is the ratings. Use the view buttons above the table to re-sort all 100 schools by readers' academics, campus, sports or value-for-money ratings, or to see only the schools in this list that offer boarding. Every rating starts from a reader pool and updates in your browser as you and other families vote."
+    [
+      "/education/",
+      "Education"
     ],
-    "lenses": [
-      {
-        "id": "all",
-        "label": "All 100",
-        "mode": "default",
-        "note": "Showing the list in its standard order — the UK block, then Canada, then Australia."
-      },
-      {
-        "id": "academics",
-        "label": "Best for Academics",
-        "mode": "sort",
-        "key": "academics",
-        "note": "Re-sorted by readers' Academics & Teaching ratings, highest first."
-      },
-      {
-        "id": "campus",
-        "label": "Best Campus",
-        "mode": "sort",
-        "key": "campus",
-        "note": "Re-sorted by readers' Campus ratings, highest first."
-      },
-      {
-        "id": "sports",
-        "label": "Best for Sports",
-        "mode": "sort",
-        "key": "sports",
-        "note": "Re-sorted by readers' Sports ratings, highest first."
-      },
-      {
-        "id": "value",
-        "label": "Best Value",
-        "mode": "sort",
-        "key": "value",
-        "note": "Re-sorted by readers' Value for Money ratings, highest first."
-      },
-      {
-        "id": "boarding",
-        "label": "Boarding Only",
-        "mode": "boarding",
-        "note": "Showing only the schools in this list that offer boarding. Most schools here are day schools."
-      }
-    ],
-    "tables": [
-      {
-        "id": "private-global-all",
-        "heading": "The 100 schools",
-        "note": null,
-        "numbered": true,
-        "items": PRIVATE_SCHOOLS_GLOBAL,
-        "offset": 0
-      }
-    ],
-    "shortlistTitle": "Shortlisting a private school from this list",
-    "shortlist": [
-      "Look past the label: a small faith school and a large historic foundation are both 'private' — compare class sizes, curriculum and outcomes, not the category.",
-      "Ask for the full cost in writing — tuition, meals, transport, trips, devices and exam fees — and how often fees have risen in recent years.",
-      "Check the school's inspection or accreditation status in its own country; private does not mean unregulated, but the regulator differs by country.",
-      "Confirm whether boarding is actually offered if you need it — most schools in this list are day-only.",
-      "Visit during a normal school day and ask what happens when a child falls behind; support systems differ more than brochures admit."
-    ],
-    "faqs": [
-      {
-        "q": "Why only three countries?",
-        "a": "This list draws on school records for the United Kingdom, Canada and Australia, where comparable independent-school listings exist. It is a three-country directory sample, not a survey of every private school in the world."
-      },
-      {
-        "q": "Are the first entries better schools?",
-        "a": "No. The order is by country block — UK, then Canada, then Australia — following the underlying records. It is not a ranking; use the reader ratings to compare schools on the criteria that matter to you."
-      },
-      {
-        "q": "Does private mean boarding?",
-        "a": "No. Most schools in this list are day schools. The view buttons above the table can show only the schools here that offer boarding — 13 of the 100."
-      },
-      {
-        "q": "Does a listing equal government approval?",
-        "a": "No. Inclusion is not an endorsement or an approval. Independent schools are registered or accredited under their own country's rules; check the school's current status with the relevant authority."
-      },
-      {
-        "q": "Can fees be inferred from a country?",
-        "a": "No. Fees vary enormously within each country — by city, school size and facilities. Treat any figure as provisional until the school gives you its full fee schedule in writing."
-      }
-    ],
-    "note": "School details change — fees, boarding provision and accreditations are revised regularly. Always confirm a school's current status and admissions position with the school office before applying.",
-    "related": [
-      {
-        "href": "/education/schools/global/top-99-boarding-schools/",
-        "tag": "Schools",
-        "name": "Top 99 Boarding Schools Worldwide",
-        "meta": "99 boarding schools in eight countries"
-      },
-      {
-        "href": "/education/schools/canada/top-100-private-schools/",
-        "tag": "Schools",
-        "name": "Top 100 Private Schools in Canada",
-        "meta": "The Canada list in full"
-      },
-      {
-        "href": "/education/schools/global/top-100-international-schools/",
-        "tag": "Schools",
-        "name": "Top 100 International Schools Worldwide",
-        "meta": "100 schools in 15 countries"
-      },
-      {
-        "href": "/education/schools/",
-        "tag": "Hub",
-        "name": "Schools Hub",
-        "meta": "Every VisitBest schools guide"
-      }
+    [
+      "/education/medical-colleges/",
+      "Medical Colleges"
     ]
-  },
+  ],
+  "crumbCurrent": "Medical Institutions in India",
+  "lead": "One hundred medical institutions across India, organised the way the published evidence allows. The first fifty stand in the order of the published NIRF 2025 medical ranking, with their scores printed. Below them, 43 more MBBS colleges are grouped by state — national institutes and government colleges before private ones within each state — and seven allied and AYUSH institutions that sit in the same national listings are shown separately, because they do not grant the MBBS. Every institution carries reader ratings on environment, campus, academics and teaching, hospital and clinical exposure, facilities and value for money.",
+  "organisedTitle": "How this list is ranked",
+  "organised": [
+    "The first table presents fifty institutions in the order of the published NIRF 2025 medical ranking, led by AIIMS Delhi, and prints each institution's NIRF score as its key figure. The order is the published ranking's own — it has not been re-sorted.",
+    "A NIRF place is not the same as an MBBS seat. Several institutions in the top 50 — PGIMER Chandigarh, SGPGIMS Lucknow, NIMHANS Bengaluru, Sree Chitra Tirunal, the Institute of Liver and Biliary Sciences and the Gujarat Cancer & Research Institute — are postgraduate-only: they sit in the national top 50 on research and postgraduate training but admit no MBBS students. If you are applying after NEET-UG, check the intake line in each institution's panel before treating a high rank as an application target.",
+    "The second table lists 43 further MBBS colleges without rank numbers, grouped by state; within each state, national institutes and government colleges come before private colleges, because no published order covers them and we do not assign them one. Where an annual MBBS intake has been verified, it is printed as the key figure.",
+    "The third table holds seven institutions from the same national listings that do not grant the MBBS — homoeopathy, Unani and Ayurveda colleges, a nursing institute, a specialist mental-health institute and an Ayurvedic university. They are listed for completeness, clearly separated, so that no reader mistakes them for MBBS colleges.",
+    "Rank is only a starting point. Clinical training depends on the hospital attached to a college — its patient load and case mix — far more than on a number. Use the view buttons to re-sort a table by readers' ratings for academics, campus, clinical exposure or value for money."
+  ],
+  "lenses": [
+    {
+      "id": "all",
+      "label": "Standard Order",
+      "mode": "default",
+      "note": "Showing the tables in their standard order — ranked institutions first, then the extended list by state."
+    },
+    {
+      "id": "academics",
+      "label": "Best for Academics",
+      "mode": "sort",
+      "key": "academics",
+      "note": "Each table re-sorted by readers' Academics & Teaching ratings, highest first."
+    },
+    {
+      "id": "campus",
+      "label": "Best Campus",
+      "mode": "sort",
+      "key": "campus",
+      "note": "Each table re-sorted by readers' Campus ratings, highest first."
+    },
+    {
+      "id": "clinical",
+      "label": "Best Clinical Exposure",
+      "mode": "sort",
+      "key": "clinical",
+      "note": "Each table re-sorted by readers' Hospital & Clinical Exposure ratings, highest first."
+    },
+    {
+      "id": "value",
+      "label": "Best Value",
+      "mode": "sort",
+      "key": "value",
+      "note": "Each table re-sorted by readers' Value for Money ratings, highest first."
+    }
+  ],
+  "shortlistTitle": "Shortlisting a medical college from this list",
+  "shortlist": [
+    "Judge the hospital, not just the college: daily patient numbers and the range of cases in the attached hospital decide how much clinical work you actually see.",
+    "Confirm the institution's current approval and seat matrix during counselling; listings change, and a place in this guide is not an admission guarantee.",
+    "Government and private fees differ enormously. Get the full fee, hostel and bond terms in writing before you lock a choice.",
+    "Ask about the service bond, if any, and the internship stipend — both vary by state and institution.",
+    "If you are considering a college far from home, weigh hostel quality and language: ward teaching happens in the local language as well as English."
+  ],
+  "faqs": [
+    {
+      "q": "Are all 100 institutions ranked?",
+      "a": "No. The first fifty are shown in ranked order. The second fifty are listed without rank numbers, by state — they are established institutions, but no published order covers them, so we do not assign them one."
+    },
+    {
+      "q": "Does appearing in this list mean a college is approved for MBBS admissions?",
+      "a": "No. Inclusion here is not an approval or a seat guarantee. Always confirm the institution's current approval and the seat matrix through the official counselling process for the year you apply."
+    },
+    {
+      "q": "Can last year's closing rank predict my admission?",
+      "a": "Only loosely. Closing ranks move every year with the paper, the number of applicants and seat changes. Use them to build a preference list with safe margins, not as a promise."
+    },
+    {
+      "q": "Are fees and bonds shown for each institution?",
+      "a": "No — fees, hostel charges and service bonds change and differ sharply between government and private institutions. The counselling authority and the institution publish the binding figures; get them in writing."
+    },
+    {
+      "q": "How do the reader ratings work?",
+      "a": "Every institution has a recommend vote and six criterion ratings — environment, campus, academics and teaching, hospital and clinical exposure, facilities and value for money. Percentages start from a reader pool and update in your browser as readers vote; your votes and comments are saved only in your own browser."
+    }
+  ],
+  "note": "Approvals, seats and fees change every admission cycle. Always confirm an institution's current status through the official counselling process before relying on it.",
+  "related": [
+    {
+      "href": "/education/schools/india/top-100-cbse-schools/",
+      "tag": "Schools",
+      "name": "Top 100 CBSE Schools in India",
+      "meta": "Reader-rated CBSE senior-secondary schools"
+    },
+    {
+      "href": "/education/universities/top-100-universities-world/",
+      "tag": "Universities",
+      "name": "Top 100 Universities Worldwide",
+      "meta": "The world list"
+    },
+    {
+      "href": "/education/medical-colleges/",
+      "tag": "Hub",
+      "name": "Medical Colleges Hub",
+      "meta": "Every VisitBest medical guide"
+    },
+    {
+      "href": "/education/",
+      "tag": "Hub",
+      "name": "Education Hub",
+      "meta": "Schools, universities and medical guides"
+    }
+  ],
+  "basis": "Colleges 1–50 are shown in the order of the published NIRF 2025 medical ranking. The second table is grouped by state; within each state, national institutes and government colleges come before private colleges.",
+  "facts": [
+    "Six of the top 50 are postgraduate-only institutes with no MBBS intake at all — a NIRF rank measures research and postgraduate training as well as teaching, so a high place does not always mean an undergraduate seat exists.",
+    "Medical College, Kolkata (No. 41) and Madras Medical College (No. 16) both date to 1835 — the twin beginnings of Western medical education in India.",
+    "Goa Medical College (in the state table) began in 1842 as a Portuguese-era medical school, making it one of the oldest in Asia still teaching.",
+    "AIIMS Delhi, first in the ranking, teaches about 3,800 students with 859 academic staff on a 213-acre campus, and its hospital runs some 3,657 beds."
+  ],
+  "numbers": [
+    [
+      "Institutions listed",
+      "100"
+    ],
+    [
+      "In the published NIRF top 50",
+      "50"
+    ],
+    [
+      "More MBBS colleges, by state",
+      "43"
+    ],
+    [
+      "Allied & AYUSH institutions",
+      "7"
+    ],
+    [
+      "States & UTs covered",
+      "27"
+    ],
+    [
+      "Oldest institutions",
+      "1835"
+    ]
+  ],
+  "tables": [
+    {
+      "id": "medical-ranked",
+      "heading": "The ranked 50",
+      "note": "Fifty institutions in the order of the published NIRF 2025 medical ranking; the Key figure is each institution's NIRF score.",
+      "numbered": true,
+      "items": MED_RANKED,
+      "offset": 0
+    },
+    {
+      "id": "medical-more",
+      "heading": "43 more MBBS colleges, by state",
+      "note": "Grouped by state; within each state, national institutes and government colleges come before private colleges. Listed without rank numbers — no published order covers them. Where an annual MBBS intake has been verified, it is the Key figure.",
+      "numbered": false,
+      "items": MED_MORE,
+      "offset": 50
+    },
+    {
+      "id": "medical-allied",
+      "heading": "Allied and AYUSH institutions in the same national listings",
+      "note": "These institutions do not grant the MBBS. They sit in the same national listings as the colleges above and are shown separately so that no reader mistakes them for MBBS colleges.",
+      "numbered": false,
+      "items": MED_ALLIED,
+      "offset": 93
+    }
+  ]
+},
   {
-    "id": "asia-top-100-international-schools",
-    "slug": "education/schools/asia/top-100-international-schools",
-    "kind": "schools",
-    "noun": "school",
-    "criteria": SCHOOL_CRITERIA,
-    "title": "Top 100 International Schools in Asia (2026)",
-    "metaDesc": "100 international schools across Asia — reader ratings on environment, campus, academics, facilities, sports and value for money, on every school.",
-    "h1": "Top 100 International Schools in Asia",
-    "eyebrow": "Education · Schools in Asia",
-    "crumbs": [
-      [
-        "/",
-        "Home"
-      ],
-      [
-        "/education/",
-        "Education"
-      ],
-      [
-        "/education/schools/",
-        "Schools"
-      ]
+  "id": "global-top-100-international-schools",
+  "slug": "education/schools/global/top-100-international-schools",
+  "kind": "schools",
+  "noun": "school",
+  "criteria": SCHOOL_CRITERIA,
+  "title": "Top 100 International Schools Worldwide (2026)",
+  "metaDesc": "The world's top 100 international schools — the top 30 ranked on published IB and A-level outcomes, 70 more in two evidenced tiers — with reader ratings on every school.",
+  "h1": "Top 100 International Schools Worldwide",
+  "eyebrow": "Education · Schools Worldwide",
+  "crumbs": [
+    [
+      "/",
+      "Home"
     ],
-    "crumbCurrent": "International Schools in Asia",
-    "lead": "One hundred international schools across Asia — the big city hubs of China, Singapore, Thailand, Malaysia, Japan, Indonesia and the United Arab Emirates. Every school below carries reader ratings on environment, campus, academics and teaching, facilities, sports and value for money. Recommend a school, rate it criterion by criterion, and leave a comment for the families who come after you.",
-    "organisedTitle": "How this list is organised",
-    "organised": [
-      "This is a directory-style list, not a quality ranking. The schools are grouped country by country — China first, then Indonesia, Japan, Malaysia, Singapore, Thailand and the UAE — in the order of the underlying school records. The mix reflects where international-school demand is concentrated: large expatriate hubs dominate, and smaller countries appear with a school or two.",
-      "The real comparison tool is the ratings. Use the view buttons above the table to re-sort all 100 schools by readers' academics, campus, sports or value-for-money ratings. Every rating starts from a reader pool and updates in your browser as you and other families vote."
+    [
+      "/education/",
+      "Education"
     ],
-    "lenses": [
-      {
-        "id": "all",
-        "label": "All 100",
-        "mode": "default",
-        "note": "Showing the list in its standard order — schools grouped country by country across Asia."
-      },
-      {
-        "id": "academics",
-        "label": "Best for Academics",
-        "mode": "sort",
-        "key": "academics",
-        "note": "Re-sorted by readers' Academics & Teaching ratings, highest first."
-      },
-      {
-        "id": "campus",
-        "label": "Best Campus",
-        "mode": "sort",
-        "key": "campus",
-        "note": "Re-sorted by readers' Campus ratings, highest first."
-      },
-      {
-        "id": "sports",
-        "label": "Best for Sports",
-        "mode": "sort",
-        "key": "sports",
-        "note": "Re-sorted by readers' Sports ratings, highest first."
-      },
-      {
-        "id": "value",
-        "label": "Best Value",
-        "mode": "sort",
-        "key": "value",
-        "note": "Re-sorted by readers' Value for Money ratings, highest first."
-      }
-    ],
-    "tables": [
-      {
-        "id": "intl-asia-all",
-        "heading": "The 100 schools",
-        "note": null,
-        "numbered": true,
-        "items": INTL_ASIA_SCHOOLS,
-        "offset": 0
-      }
-    ],
-    "shortlistTitle": "Shortlisting an international school in Asia",
-    "shortlist": [
-      "Check your child's eligibility first: several Asian cities restrict international-school places by passport or parent work-pass status, and rules change.",
-      "Confirm the curriculum and leaving certificate — IB, Cambridge, American and national-plus programmes all appear here, and they lead to different university pathways.",
-      "Ask about waiting lists by year group, not just overall; popular year groups in hub cities can be full years ahead.",
-      "Get the full fee schedule in writing, including application, assessment, capital and transport charges — headline tuition is rarely the whole cost.",
-      "If your posting may move you on, favour programmes that continue in other Asian hubs so your child is not changing curriculum mid-course."
-    ],
-    "faqs": [
-      {
-        "q": "Are all Asian countries represented?",
-        "a": "No. The list covers seven countries and territories where international schools cluster — China, Indonesia, Japan, Malaysia, Singapore, Thailand and the United Arab Emirates. Many Asian countries have international schools that are not in this sample."
-      },
-      {
-        "q": "Are all entries IB schools?",
-        "a": "No. Schools here follow a mix of programmes — IB, Cambridge, American, British, French and national-plus curricula. The programme matters for university entry, so confirm it with each school."
-      },
-      {
-        "q": "Does 'International' in the name prove expatriate eligibility?",
-        "a": "No. Eligibility is set by local regulation and the school's own licence, not by its name. Some schools in this list mainly serve local families; check your child's eligibility directly with the school and the local authority."
-      },
-      {
-        "q": "Are the numbers performance ranks?",
-        "a": "No. The numbers are list positions in a country-by-country directory order, not performance ranks. Use the reader ratings above the table to compare schools on academics, campus, sports or value for money."
-      },
-      {
-        "q": "Does the list confirm every subject is offered?",
-        "a": "No. Subject availability changes by year group and cohort size, especially at diploma level. Ask the school which subjects actually ran last year, not just which are printed in the prospectus."
-      }
-    ],
-    "note": "Eligibility rules, curricula and fees change — always confirm a school's current status and admissions position with the school office before applying.",
-    "related": [
-      {
-        "href": "/education/schools/global/top-100-international-schools/",
-        "tag": "Schools",
-        "name": "Top 100 International Schools Worldwide",
-        "meta": "100 schools in 15 countries"
-      },
-      {
-        "href": "/education/schools/global/top-99-boarding-schools/",
-        "tag": "Schools",
-        "name": "Top 99 Boarding Schools Worldwide",
-        "meta": "99 boarding schools in eight countries"
-      },
-      {
-        "href": "/education/schools/australia/top-100-secondary-schools/",
-        "tag": "Schools",
-        "name": "Top 100 Secondary Schools in Australia",
-        "meta": "Three states, 100 schools"
-      },
-      {
-        "href": "/education/schools/",
-        "tag": "Hub",
-        "name": "Schools Hub",
-        "meta": "Every VisitBest schools guide"
-      }
+    [
+      "/education/schools/",
+      "Schools"
     ]
-  },
+  ],
+  "crumbCurrent": "International Schools Worldwide",
+  "lead": "One hundred international schools, ranked as far as the published evidence honestly goes. The top 30 are ordered individually on published examination outcomes — IB Diploma averages and A-level results — cross-checked against inspection standing and university destinations. Schools 31–100 sit in two further tiers: Tier 2, where a published cohort figure exists, and Tier 3, where placement rests on accreditation and standing alone. Schools in Asia's own list are not duplicated here. Every school carries reader ratings on environment, campus, academics and teaching, facilities, sports and value for money.",
+  "organisedTitle": "How this list is ranked",
+  "organised": [
+    "The top 30 is ordered on the headline published outcome — usually an IB Diploma average, with the year and, where published, the cohort size printed beside it. The world IB average was 30.58 in 2025 and 30.88 in 2026; the top-30 cut falls at 36.2, and every figure is the school's most recent published cohort.",
+    "One top-30 place is a composite slot on a different measure: Brighton College (No. 12) offers no IB, and its place rests on published A-level outcomes (85% A*–A in 2025). Its row is labelled British (A-level) — it is not an IB school, and its overseas campuses are different schools with their own, weaker published results.",
+    "Tier 2 (31–66) holds schools that publish a cohort outcome figure, ordered by region. Tier 3 (67–100) holds schools where no cohort average could be found in the school's own publications or the compilations searched: their places rest on accreditation, IB authorisation, longevity and destinations, and their Key figure cells are blank rather than estimated.",
+    "This list does not duplicate the Asia list: the evidenced leaders of Singapore, Hong Kong, Bangkok and the other Asian hubs are ranked there, and appear here only where this list's own scope requires it. Europe carries 66 of the 100 places because that is where published IB and A-level cohort averages exist at scale — a publication pattern, not a quality verdict on the Americas or Africa, whose strongest schools lead their Tier 2 regions.",
+    "Eighty-eight of the previous list's schools leave it — most were directory entries with no published senior outcomes at all. Use the view buttons above the tables to re-sort by readers' academics, campus, sports or value-for-money ratings."
+  ],
+  "lenses": [
+    {
+      "id": "all",
+      "label": "All 100",
+      "mode": "default",
+      "note": "Showing the list in its standard order — schools grouped country by country."
+    },
+    {
+      "id": "academics",
+      "label": "Best for Academics",
+      "mode": "sort",
+      "key": "academics",
+      "note": "Re-sorted by readers' Academics & Teaching ratings, highest first."
+    },
+    {
+      "id": "campus",
+      "label": "Best Campus",
+      "mode": "sort",
+      "key": "campus",
+      "note": "Re-sorted by readers' Campus ratings, highest first."
+    },
+    {
+      "id": "sports",
+      "label": "Best for Sports",
+      "mode": "sort",
+      "key": "sports",
+      "note": "Re-sorted by readers' Sports ratings, highest first."
+    },
+    {
+      "id": "value",
+      "label": "Best Value",
+      "mode": "sort",
+      "key": "value",
+      "note": "Re-sorted by readers' Value for Money ratings, highest first."
+    }
+  ],
+  "shortlistTitle": "Shortlisting an international school from this list",
+  "shortlist": [
+    "Confirm the curriculum your child will actually follow — IB, Cambridge, a national curriculum or a blend — and whether the leaving certificate is recognised by the universities you have in mind.",
+    "Ask which accreditations the school holds and when it was last inspected; membership of a directory is not an inspection.",
+    "Get the full fee schedule in writing, including registration, capital or debenture charges, transport and meals — international-school fees vary enormously between cities.",
+    "Check the school's language support: a child joining mid-year may need EAL or local-language help that not every school staffs equally.",
+    "If you may move again, favour curricula that transfer cleanly — the same programme continuing in your next city matters more than a famous name."
+  ],
+  "faqs": [
+    {
+      "q": "Does this list cover every international school?",
+      "a": "No. It is a directory-style sample of 100 schools across 15 countries, chosen to give breadth across regions. Thousands of international schools exist worldwide, and many excellent schools are not here."
+    },
+    {
+      "q": "Does a listing confirm that a school offers boarding?",
+      "a": "No. Most schools in this list are day schools. Where a school is known to board, that is a question to confirm directly with the school — boarding places, ages and houses change by year."
+    },
+    {
+      "q": "Are fees comparable across countries?",
+      "a": "Not directly. Fees are set in local currency and reflect local costs, facilities and demand; a school that looks mid-priced in one city may be at the top of another city's range. Always compare the full written fee schedule, not a headline figure."
+    },
+    {
+      "q": "Does an international curriculum mean the school offers the IB?",
+      "a": "No. International schools follow different programmes — the IB, Cambridge, American, British and national curricula among them. Check the exact programme and leaving certificate with the school before you apply."
+    },
+    {
+      "q": "Can this guide guarantee a transfer place?",
+      "a": "No. Places depend on each school's own admissions and waiting lists. Inclusion here is not an offer, an endorsement or a guarantee of a seat."
+    }
+  ],
+  "note": "School details change — curricula, accreditations and fees are revised regularly. Always confirm a school's current status and admissions position with the school office before applying.",
+  "related": [
+    {
+      "href": "/education/schools/asia/top-100-international-schools/",
+      "tag": "Schools",
+      "name": "Top 100 International Schools in Asia",
+      "meta": "The Asia list, country by country"
+    },
+    {
+      "href": "/education/schools/global/top-100-boarding-schools/",
+      "tag": "Schools",
+      "name": "Top 100 Boarding Schools Worldwide",
+      "meta": "100 boarding schools in seven countries"
+    },
+    {
+      "href": "/education/schools/global/top-100-private-schools/",
+      "tag": "Schools",
+      "name": "Top 100 Private Schools Worldwide",
+      "meta": "100 schools in three countries"
+    },
+    {
+      "href": "/education/schools/",
+      "tag": "Hub",
+      "name": "Schools Hub",
+      "meta": "Every VisitBest schools guide"
+    }
+  ],
+  "basis": "The top 30 are ranked on published examination outcomes (IB Diploma and A-level averages), inspection and accreditation standing, and university destinations. Schools 31–100 are grouped in two further tiers on the same evidence, ordered by region within each tier.",
+  "facts": [
+    "The International School of Geneva's La Grande Boissière campus (Tier 2) is the original Ecolint, founded in 1924 — the world's oldest international school in continuous operation.",
+    "United Nations International School in New York (Tier 2) was one of the pilot schools of the IB itself, founded by UN parents in 1947.",
+    "The top 30's highest IB average, 42.9, comes from North London Collegiate School; the largest cohort at that level is Sevenoaks' 245 candidates at 39.4.",
+    "Letovo School in Moscow, whose published IB average is higher than any school here, is deliberately not in this list: it is a selective national school, and this list is for international schools and the IB schools named in its basis."
+  ],
+  "numbers": [
+    [
+      "Schools listed",
+      "100"
+    ],
+    [
+      "Countries",
+      "33"
+    ],
+    [
+      "In the ranked top 30",
+      "30"
+    ],
+    [
+      "Tier 2 schools",
+      "36"
+    ],
+    [
+      "Tier 3 schools",
+      "34"
+    ],
+    [
+      "Highest IB average",
+      "42.9 (2025)"
+    ]
+  ],
+  "tables": [
+    {
+      "id": "gintl-top30",
+      "heading": "The top 30",
+      "note": "Ranked on published examination outcomes; the year and, where published, the cohort size are printed with each figure. The world IB average was 30.58 in 2025 and 30.88 in 2026.",
+      "numbered": true,
+      "items": GINTL_TOP30,
+      "offset": 0
+    },
+    {
+      "id": "gintl-t2-europe",
+      "heading": "Tier 2 — Europe",
+      "note": "Tier 2 schools publish a cohort outcome figure. Within a tier, schools are ordered by region and then roughly by figure strength; the tier, not the position inside it, is the claim.",
+      "numbered": false,
+      "items": GINTL_T2_EUROPE,
+      "offset": 30
+    },
+    {
+      "id": "gintl-t2-mea",
+      "heading": "Tier 2 — Middle East & Africa",
+      "note": "Tier 2 schools publish a cohort outcome figure.",
+      "numbered": false,
+      "items": GINTL_T2_MEA,
+      "offset": 61
+    },
+    {
+      "id": "gintl-t2-americas",
+      "heading": "Tier 2 — Americas",
+      "note": "Tier 2 schools publish a cohort outcome figure.",
+      "numbered": false,
+      "items": GINTL_T2_AMERICAS,
+      "offset": 63
+    },
+    {
+      "id": "gintl-t3-europe",
+      "heading": "Tier 3 — Europe",
+      "note": "Tier 3 schools publish no cohort average in the sources searched; their places rest on accreditation, IB authorisation, longevity and destinations. The Key figure cell is blank by design.",
+      "numbered": false,
+      "items": GINTL_T3_EUROPE,
+      "offset": 66
+    },
+    {
+      "id": "gintl-t3-americas",
+      "heading": "Tier 3 — Americas",
+      "note": "Tier 3 schools publish no cohort average in the sources searched; their places rest on accreditation, authorisation, longevity and destinations.",
+      "numbered": false,
+      "items": GINTL_T3_AMERICAS,
+      "offset": 73
+    },
+    {
+      "id": "gintl-t3-mea",
+      "heading": "Tier 3 — Middle East & Africa",
+      "note": "Tier 3 schools publish no cohort average in the sources searched; their places rest on accreditation, authorisation, longevity and destinations.",
+      "numbered": false,
+      "items": GINTL_T3_MEA,
+      "offset": 86
+    },
+    {
+      "id": "gintl-t3-oceania",
+      "heading": "Tier 3 — Oceania",
+      "note": "Tier 3 schools publish no cohort average in the sources searched; their places rest on accreditation, authorisation, longevity and destinations.",
+      "numbered": false,
+      "items": GINTL_T3_OCEANIA,
+      "offset": 96
+    }
+  ]
+},
+  {
+  "id": "global-top-99-boarding-schools",
+  "slug": "education/schools/global/top-100-boarding-schools",
+  "kind": "schools",
+  "noun": "school",
+  "criteria": SCHOOL_CRITERIA,
+  "title": "Top 100 Boarding Schools Worldwide (2026)",
+  "metaDesc": "The world's top 100 boarding schools — the top 50 ranked on published results, university destinations and boarding strength, 50 more tiered by country — with reader ratings on every school.",
+  "h1": "Top 100 Boarding Schools Worldwide",
+  "eyebrow": "Education · Boarding Schools Worldwide",
+  "crumbs": [
+    [
+      "/",
+      "Home"
+    ],
+    [
+      "/education/",
+      "Education"
+    ],
+    [
+      "/education/schools/",
+      "Schools"
+    ]
+  ],
+  "crumbCurrent": "Boarding Schools Worldwide",
+  "lead": "One hundred boarding schools across seven countries. The top 50 are ranked individually on a composite of published examination results, university destinations and the strength of each school's boarding provision; schools 51–100 are grouped by country in a second tier on the same evidence. Every school carries reader ratings on environment, campus, academics and teaching, facilities, sports and value for money — recommend a school, rate it, and leave a comment for the families who come after you.",
+  "organisedTitle": "How this list is ranked",
+  "organised": [
+    "The top 50 is a composite, not a results sort. Brighton College leads on the strongest published A-level figure in the list (86.4% A*/A in 2024); Eton College is second — its own results (78.2% A*/A in 2025) are lower, but no school matches its destinations record or its standing as England's largest all-boarding school. Schools in the United States publish no league tables, so their places rest on published university-matriculation records and standing, marked ◆ in the Key figure column.",
+    "Schools 51–100 are not individually ordered. Within each country group they sit in two sub-tiers: Tier B1 for established senior boarding schools, and Tier B2 for sixth-form and tutorial colleges, specialist schools and small-cohort schools. The sub-tier — printed in each row's Key figure cell — is the claim; the position inside a sub-tier is not.",
+    "Eighteen schools enter this list, Eton College among them, and seventeen leave it: ten prep schools with no senior school (so no examination results or destinations can ever exist for them on this basis), an early-college institution and a one-semester programme that are not boarding schools, and five small colleges that publish no senior outcomes.",
+    "Use the view buttons above the tables to re-sort by readers' academics, campus, sports or value-for-money ratings."
+  ],
+  "lenses": [
+    {
+      "id": "all",
+      "label": "All 99",
+      "mode": "default",
+      "note": "Showing the list in its standard order — England first, then seven more countries."
+    },
+    {
+      "id": "academics",
+      "label": "Best for Academics",
+      "mode": "sort",
+      "key": "academics",
+      "note": "Re-sorted by readers' Academics & Teaching ratings, highest first."
+    },
+    {
+      "id": "campus",
+      "label": "Best Campus",
+      "mode": "sort",
+      "key": "campus",
+      "note": "Re-sorted by readers' Campus ratings, highest first."
+    },
+    {
+      "id": "sports",
+      "label": "Best for Sports",
+      "mode": "sort",
+      "key": "sports",
+      "note": "Re-sorted by readers' Sports ratings, highest first."
+    },
+    {
+      "id": "value",
+      "label": "Best Value",
+      "mode": "sort",
+      "key": "value",
+      "note": "Re-sorted by readers' Value for Money ratings, highest first."
+    }
+  ],
+  "shortlistTitle": "Shortlisting a boarding school from this list",
+  "shortlist": [
+    "Ask what boarding actually looks like at weekends: how many boarders stay in, what activities run, and whether the school empties out on Saturdays.",
+    "Check the boarding ages and house structure — a school may board from 7 or only from 13, and younger boarders need a very different setup.",
+    "For overseas schools, confirm the guardianship rules early; many countries require a locally based guardian for international boarders.",
+    "Get boarding fees in writing, including exeats, guardianship, transport and activity charges — the extras add up across a year.",
+    "Visit on an ordinary weekday evening if you can; boarding houses at 7 pm tell you more than any open-day presentation."
+  ],
+  "faqs": [
+    {
+      "q": "Is this a global quality ranking?",
+      "a": "No. The order follows the underlying school records — England first, then seven more countries — and no quality ranking is claimed. Use the view buttons to re-sort the list by reader ratings for academics, campus, sports or value for money."
+    },
+    {
+      "q": "Does a listing verify a school's boarding safety?",
+      "a": "No. Inclusion here is not an inspection or an endorsement. Every country regulates boarding differently; check the school's current inspection reports and safeguarding arrangements directly."
+    },
+    {
+      "q": "Is boarding available at every age?",
+      "a": "No. Boarding ages vary widely — some schools board from age 7 or 8, others only from 13 or 16, and one entry in this list is an early-college programme rather than a school-age boarding school. Each school's recorded age range is shown in its Rate & comment panel where available."
+    },
+    {
+      "q": "Are boarding fees included in this guide?",
+      "a": "No. Boarding fees change yearly and differ sharply between countries and school types. The school publishes the binding figures; get them in writing before you commit."
+    },
+    {
+      "q": "Is a guardian always required?",
+      "a": "For international boarders, usually yes in some form — many schools and visa systems require a locally based guardian or an accredited guardianship organisation. Confirm the exact requirement with the school before accepting a place."
+    }
+  ],
+  "note": "Boarding arrangements, ages and fees change — always confirm a school's current boarding provision and admissions position with the school office before applying.",
+  "related": [
+    {
+      "href": "/education/schools/global/top-100-international-schools/",
+      "tag": "Schools",
+      "name": "Top 100 International Schools Worldwide",
+      "meta": "100 schools in 15 countries"
+    },
+    {
+      "href": "/education/schools/global/top-100-private-schools/",
+      "tag": "Schools",
+      "name": "Top 100 Private Schools Worldwide",
+      "meta": "100 schools in three countries"
+    },
+    {
+      "href": "/education/schools/uk/top-100-grammar-schools/",
+      "tag": "Schools",
+      "name": "Top 100 Grammar Schools in England",
+      "meta": "Selective state schools in England"
+    },
+    {
+      "href": "/education/schools/",
+      "tag": "Hub",
+      "name": "Schools Hub",
+      "meta": "Every VisitBest schools guide"
+    }
+  ],
+  "basis": "The top 50 are ranked on published examination results, university destinations and the strength of each school's boarding provision. Schools 51–100 are grouped by country in a second tier on the same evidence.",
+  "facts": [
+    "Eton College (No. 2) is the largest boarding school in England: 1,341 boys, every one a boarder, at a pupil–teacher ratio of about 8:1.",
+    "St. Paul's School in New Hampshire (No. 12) is the only school in the top 50 where every pupil boards — 538 pupils, all resident, on a 2,000-acre campus.",
+    "Institut Le Rosey (No. 23) moves campus with the seasons — Rolle on Lake Geneva for autumn and spring, Gstaad for the winter term — and no nationality may exceed 10% of its 450 pupils.",
+    "Millbrook School (No. 50) runs its own zoo, Trevor Zoo — one of the very few United States schools to do so."
+  ],
+  "numbers": [
+    [
+      "Schools listed",
+      "100"
+    ],
+    [
+      "Countries",
+      "7"
+    ],
+    [
+      "In the ranked top 50",
+      "50"
+    ],
+    [
+      "New entrants",
+      "18"
+    ],
+    [
+      "Schools leaving the list",
+      "17"
+    ],
+    [
+      "Largest school",
+      "Eton College — 1,341 pupils"
+    ]
+  ],
+  "tables": [
+    {
+      "id": "boarding-top50",
+      "heading": "The top 50",
+      "note": "Ranked on the composite of published examination results, university destinations and boarding strength. ◆ in the Key figure column marks a placing that rests on destinations and standing, because the school publishes no comparable results figure.",
+      "numbered": true,
+      "items": BOARDING_TOP50,
+      "offset": 0
+    },
+    {
+      "id": "boarding-uk-b1",
+      "heading": "United Kingdom — established boarding schools",
+      "note": "Tier B1: established senior boarding schools with substantial boarding cohorts and national standing. Schools within a tier are not individually ranked.",
+      "numbered": false,
+      "items": BOARDING_UK_B1,
+      "offset": 50
+    },
+    {
+      "id": "boarding-uk-b2",
+      "heading": "United Kingdom — sixth-form, tutorial and specialist schools",
+      "note": "Tier B2: sixth-form and tutorial colleges, specialist schools and small-cohort schools, whose boarding or results evidence is narrower.",
+      "numbered": false,
+      "items": BOARDING_UK_B2,
+      "offset": 54
+    },
+    {
+      "id": "boarding-us-b1",
+      "heading": "United States — established boarding schools",
+      "note": "Tier B1: established senior boarding schools with substantial boarding cohorts and national standing.",
+      "numbered": false,
+      "items": BOARDING_US_B1,
+      "offset": 62
+    },
+    {
+      "id": "boarding-us-b2",
+      "heading": "United States — specialist and smaller-cohort schools",
+      "note": "Tier B2: specialist schools (arts, military, choir and faith schools) and small-cohort schools.",
+      "numbered": false,
+      "items": BOARDING_US_B2,
+      "offset": 76
+    },
+    {
+      "id": "boarding-ca-b1",
+      "heading": "Canada — established boarding schools",
+      "note": "Tier B1: established senior boarding schools with substantial boarding cohorts and national standing.",
+      "numbered": false,
+      "items": BOARDING_CA_B1,
+      "offset": 93
+    },
+    {
+      "id": "boarding-other-b2",
+      "heading": "Japan, Malaysia and Chile — small-cohort boarding",
+      "note": "Tier B2: small boarding provisions attached to day international schools, and one small experiential boarding programme.",
+      "numbered": false,
+      "items": BOARDING_OTHER_B2,
+      "offset": 96
+    }
+  ]
+},
+  {
+  "id": "global-top-100-private-schools",
+  "slug": "education/schools/global/top-100-private-schools",
+  "kind": "schools",
+  "noun": "school",
+  "criteria": SCHOOL_CRITERIA,
+  "title": "Top 100 Private Schools Worldwide (2026)",
+  "metaDesc": "The top 100 private schools in the UK, Canada and Australia — each country block ordered on its own published results and report-card scores — with reader ratings on every school.",
+  "h1": "Top 100 Private Schools Worldwide",
+  "eyebrow": "Education · Private Schools Worldwide",
+  "crumbs": [
+    [
+      "/",
+      "Home"
+    ],
+    [
+      "/education/",
+      "Education"
+    ],
+    [
+      "/education/schools/",
+      "Schools"
+    ]
+  ],
+  "crumbCurrent": "Private Schools Worldwide",
+  "lead": "One hundred private schools in three country blocks — the United Kingdom (35), Canada (35) and Australia (30). The blocks are not ranked against each other, because the three systems publish incompatible measures: A-level and GCSE percentages in the UK, provincial report-card scores in Canada, and state senior results in Australia. Within each block, schools stand in the order of their own country's published figures. Every school carries reader ratings on environment, campus, academics and teaching, facilities, sports and value for money.",
+  "organisedTitle": "How this list is ranked",
+  "organised": [
+    "The UK block is a full rebuild. The previous block was an alphabetical directory sample — none of its 35 schools places in the evidenced top 35 — so all 35 are new, ordered on a published composite of 2025 results (A-level % A*/A first, GCSE % 9–7 second), with both figures printed for every school. Two famous names miss out on the evidence and are not placed on reputation: Harrow School (composite 66th) is the block's first boarding reserve, and Abingdon School, the strongest of the old block, is first reserve overall.",
+    "Canada's block keeps its good selection — only three elementary-only schools leave, and Upper Canada College, Havergal College and St George's School, Vancouver enter. Ten schools carry a published provincial report-card score and lead the block in that order; scores are printed with their edition, because the provinces publish in different years (BC 2020, Alberta 2025, Ontario 2025, Quebec 2026). The other 25 sit in a stated unscored tier: Ontario's famous independents are unscored because they sit outside the provincial testing the score is built from, and several provinces publish no report card at all. An unscored school is not a weak school — the reason is printed in every row.",
+    "Australia's block is rebuilt as three state sub-blocks — New South Wales (9, on the 2025 HSC success rate), Victoria (13, on the share of VCE study scores at 40+, with the median) and Queensland (8, on the median ATAR each school published). Figures are never compared across states. Scotch College, Melbourne — the name readers will look for — is the VIC block's named near-miss: its verified 2025 figures (19.0% at 40+, median 34) fall below every school in the sub-block, so it is not placed.",
+    "Government selective schools are excluded from the Australia block by the list's premise — this is a private-schools list — however strong their published figures."
+  ],
+  "lenses": [
+    {
+      "id": "all",
+      "label": "All 100",
+      "mode": "default",
+      "note": "Showing the list in its standard order — the UK block, then Canada, then Australia."
+    },
+    {
+      "id": "academics",
+      "label": "Best for Academics",
+      "mode": "sort",
+      "key": "academics",
+      "note": "Re-sorted by readers' Academics & Teaching ratings, highest first."
+    },
+    {
+      "id": "campus",
+      "label": "Best Campus",
+      "mode": "sort",
+      "key": "campus",
+      "note": "Re-sorted by readers' Campus ratings, highest first."
+    },
+    {
+      "id": "sports",
+      "label": "Best for Sports",
+      "mode": "sort",
+      "key": "sports",
+      "note": "Re-sorted by readers' Sports ratings, highest first."
+    },
+    {
+      "id": "value",
+      "label": "Best Value",
+      "mode": "sort",
+      "key": "value",
+      "note": "Re-sorted by readers' Value for Money ratings, highest first."
+    },
+    {
+      "id": "boarding",
+      "label": "Boarding Only",
+      "mode": "boarding",
+      "note": "Showing only the schools in this list that offer boarding. Most schools here are day schools."
+    }
+  ],
+  "shortlistTitle": "Shortlisting a private school from this list",
+  "shortlist": [
+    "Look past the label: a small faith school and a large historic foundation are both 'private' — compare class sizes, curriculum and outcomes, not the category.",
+    "Ask for the full cost in writing — tuition, meals, transport, trips, devices and exam fees — and how often fees have risen in recent years.",
+    "Check the school's inspection or accreditation status in its own country; private does not mean unregulated, but the regulator differs by country.",
+    "Confirm whether boarding is actually offered if you need it — most schools in this list are day-only.",
+    "Visit during a normal school day and ask what happens when a child falls behind; support systems differ more than brochures admit."
+  ],
+  "faqs": [
+    {
+      "q": "Why only three countries?",
+      "a": "This list draws on school records for the United Kingdom, Canada and Australia, where comparable independent-school listings exist. It is a three-country directory sample, not a survey of every private school in the world."
+    },
+    {
+      "q": "Are the first entries better schools?",
+      "a": "No. The order is by country block — UK, then Canada, then Australia — following the underlying records. It is not a ranking; use the reader ratings to compare schools on the criteria that matter to you."
+    },
+    {
+      "q": "Does private mean boarding?",
+      "a": "No. Most schools in this list are day schools. The view buttons above the table can show only the schools here that offer boarding — 13 of the 100."
+    },
+    {
+      "q": "Does a listing equal government approval?",
+      "a": "No. Inclusion is not an endorsement or an approval. Independent schools are registered or accredited under their own country's rules; check the school's current status with the relevant authority."
+    },
+    {
+      "q": "Can fees be inferred from a country?",
+      "a": "No. Fees vary enormously within each country — by city, school size and facilities. Treat any figure as provisional until the school gives you its full fee schedule in writing."
+    }
+  ],
+  "note": "School details change — fees, boarding provision and accreditations are revised regularly. Always confirm a school's current status and admissions position with the school office before applying.",
+  "related": [
+    {
+      "href": "/education/schools/global/top-100-boarding-schools/",
+      "tag": "Schools",
+      "name": "Top 100 Boarding Schools Worldwide",
+      "meta": "100 boarding schools in seven countries"
+    },
+    {
+      "href": "/education/schools/canada/top-100-private-schools/",
+      "tag": "Schools",
+      "name": "Top 100 Private Schools in Canada",
+      "meta": "The Canada list in full"
+    },
+    {
+      "href": "/education/schools/global/top-100-international-schools/",
+      "tag": "Schools",
+      "name": "Top 100 International Schools Worldwide",
+      "meta": "100 schools in 15 countries"
+    },
+    {
+      "href": "/education/schools/",
+      "tag": "Hub",
+      "name": "Schools Hub",
+      "meta": "Every VisitBest schools guide"
+    }
+  ],
+  "basis": "Grouped by country, because each country's schools are measured differently. Within each country, schools are ordered by their published examination results and national report-card scores, strongest first.",
+  "facts": [
+    "St Paul's School and St Paul's Girls' School, both in London, take the UK block's first two places on the published 2025 composite.",
+    "Cardiff Sixth Form College posts the highest A-level A*/A rate in the UK table — 94.1% — but prints no GCSE figure, because it takes pupils only for the sixth form.",
+    "Crofton House School of Vancouver holds Canada's only perfect 10.0 report-card score in the block; the youngest scored school, Aberdeen Hall, was founded in 2004.",
+    "Ballarat Clarendon College — a regional Victorian school with open entry and no entrance tests — posts Victoria's strongest VCE figures of 2025."
+  ],
+  "numbers": [
+    [
+      "Schools listed",
+      "100"
+    ],
+    [
+      "Country blocks",
+      "3"
+    ],
+    [
+      "UK schools",
+      "35"
+    ],
+    [
+      "Canada schools",
+      "35"
+    ],
+    [
+      "Australia schools",
+      "30"
+    ],
+    [
+      "New entrants",
+      "63"
+    ]
+  ],
+  "tables": [
+    {
+      "id": "gpriv-uk",
+      "heading": "United Kingdom",
+      "note": "Ordered on the published composite of 2025 results — A-level % A*/A first, GCSE % 9–7 second. The Key figure is the A-level rate; the GCSE rate is in each school's panel line. Sevenoaks is an IB school, so its figure is its IB average.",
+      "numbered": true,
+      "items": GPRIV_UK,
+      "offset": 0
+    },
+    {
+      "id": "gpriv-ca",
+      "heading": "Canada",
+      "note": "The first ten schools carry a published provincial report-card score, printed with its edition (the provinces publish in different years). The remaining 25 are in a stated unscored tier — the reason is printed in each row, and an unscored school is not a weak school.",
+      "numbered": true,
+      "items": GPRIV_CA,
+      "offset": 35
+    },
+    {
+      "id": "gpriv-au",
+      "heading": "Australia",
+      "note": "New South Wales schools first (2025 HSC success rate), then Victoria (share of VCE study scores at 40+, with the median study score), then Queensland (the median ATAR the school published). Figures are never compared across states.",
+      "numbered": true,
+      "items": GPRIV_AU,
+      "offset": 70
+    }
+  ]
+},
+  {
+  "id": "asia-top-100-international-schools",
+  "slug": "education/schools/asia/top-100-international-schools",
+  "kind": "schools",
+  "noun": "school",
+  "criteria": SCHOOL_CRITERIA,
+  "title": "Top 100 International Schools in Asia (2026)",
+  "metaDesc": "Asia's top 100 international schools — the top 40 ranked on published IB averages, 60 more in three evidence tiers — with reader ratings on every school.",
+  "h1": "Top 100 International Schools in Asia",
+  "eyebrow": "Education · Schools in Asia",
+  "crumbs": [
+    [
+      "/",
+      "Home"
+    ],
+    [
+      "/education/",
+      "Education"
+    ],
+    [
+      "/education/schools/",
+      "Schools"
+    ]
+  ],
+  "crumbCurrent": "International Schools in Asia",
+  "lead": "One hundred international schools across Asia, ranked on published examination outcomes. The top 40 are ordered strictly on the most recent published IB Diploma average — or, for the A-level and AP schools among them, the published outcome printed in the row. Schools 41–100 are grouped in three tiers on the same evidence, because a single honest order does not exist for them. Every school carries reader ratings on environment, campus, academics and teaching, facilities, sports and value for money.",
+  "organisedTitle": "How this list is ranked",
+  "organised": [
+    "The top 40 is a strict order on published outcomes, and every row prints its year — most schools are ranked on their most recent published cohort, so the order mixes the 2024, 2025 and 2026 cycles where that is what schools have published. Cohort size is printed wherever it is known: a 42.7 average on 31 pupils (K. International School Tokyo, No. 1) and a 36.3 average on 605 candidates (UWCSEA, No. 37) are both real, and they are not the same kind of evidence.",
+    "Three top-40 places are composite slots on non-IB measures, marked ◆: Shenzhen College of International Education on its Oxford and Cambridge offers, Singapore American School on its AP mean, and Dubai College and Harrow Hong Kong on A-level A*–A rates. No IB average exists for those schools, and none has been estimated.",
+    "Tier A holds schools with a published IB average of 35.0 or more, or an evidenced A-level rate; Tier B, a published figure a step below that line, or an older one — Seoul Foreign School's 36.0 is from 2022, and it is tiered on the age of its evidence, not the number. Tier C holds four schools whose published averages the ranking deliberately does not rank on (cohorts as small as 11, or a brand already ranked through another campus) and six schools that publish no cohort average at all, placed on accreditation and destinations. Within each tier the order is approximate; the tier is the claim.",
+    "One school changes its name in this rebuild: the Beijing Dulwich campus is listed under its actual name, Dulwich College Beijing. Eighty-nine of the previous list's schools leave it — most were directory entries with no published senior outcomes of any kind, including several primary-only schools that cannot produce a senior result at all.",
+    "Use the view buttons above the tables to re-sort by readers' academics, campus, sports or value-for-money ratings."
+  ],
+  "lenses": [
+    {
+      "id": "all",
+      "label": "All 100",
+      "mode": "default",
+      "note": "Showing the list in its standard order — schools grouped country by country across Asia."
+    },
+    {
+      "id": "academics",
+      "label": "Best for Academics",
+      "mode": "sort",
+      "key": "academics",
+      "note": "Re-sorted by readers' Academics & Teaching ratings, highest first."
+    },
+    {
+      "id": "campus",
+      "label": "Best Campus",
+      "mode": "sort",
+      "key": "campus",
+      "note": "Re-sorted by readers' Campus ratings, highest first."
+    },
+    {
+      "id": "sports",
+      "label": "Best for Sports",
+      "mode": "sort",
+      "key": "sports",
+      "note": "Re-sorted by readers' Sports ratings, highest first."
+    },
+    {
+      "id": "value",
+      "label": "Best Value",
+      "mode": "sort",
+      "key": "value",
+      "note": "Re-sorted by readers' Value for Money ratings, highest first."
+    }
+  ],
+  "shortlistTitle": "Shortlisting an international school in Asia",
+  "shortlist": [
+    "Check your child's eligibility first: several Asian cities restrict international-school places by passport or parent work-pass status, and rules change.",
+    "Confirm the curriculum and leaving certificate — IB, Cambridge, American and national-plus programmes all appear here, and they lead to different university pathways.",
+    "Ask about waiting lists by year group, not just overall; popular year groups in hub cities can be full years ahead.",
+    "Get the full fee schedule in writing, including application, assessment, capital and transport charges — headline tuition is rarely the whole cost.",
+    "If your posting may move you on, favour programmes that continue in other Asian hubs so your child is not changing curriculum mid-course."
+  ],
+  "faqs": [
+    {
+      "q": "Are all Asian countries represented?",
+      "a": "No. The list covers seven countries and territories where international schools cluster — China, Indonesia, Japan, Malaysia, Singapore, Thailand and the United Arab Emirates. Many Asian countries have international schools that are not in this sample."
+    },
+    {
+      "q": "Are all entries IB schools?",
+      "a": "No. Schools here follow a mix of programmes — IB, Cambridge, American, British, French and national-plus curricula. The programme matters for university entry, so confirm it with each school."
+    },
+    {
+      "q": "Does 'International' in the name prove expatriate eligibility?",
+      "a": "No. Eligibility is set by local regulation and the school's own licence, not by its name. Some schools in this list mainly serve local families; check your child's eligibility directly with the school and the local authority."
+    },
+    {
+      "q": "Are the numbers performance ranks?",
+      "a": "No. The numbers are list positions in a country-by-country directory order, not performance ranks. Use the reader ratings above the table to compare schools on academics, campus, sports or value for money."
+    },
+    {
+      "q": "Does the list confirm every subject is offered?",
+      "a": "No. Subject availability changes by year group and cohort size, especially at diploma level. Ask the school which subjects actually ran last year, not just which are printed in the prospectus."
+    }
+  ],
+  "note": "Eligibility rules, curricula and fees change — always confirm a school's current status and admissions position with the school office before applying.",
+  "related": [
+    {
+      "href": "/education/schools/global/top-100-international-schools/",
+      "tag": "Schools",
+      "name": "Top 100 International Schools Worldwide",
+      "meta": "100 schools in 15 countries"
+    },
+    {
+      "href": "/education/schools/global/top-100-boarding-schools/",
+      "tag": "Schools",
+      "name": "Top 100 Boarding Schools Worldwide",
+      "meta": "100 boarding schools in seven countries"
+    },
+    {
+      "href": "/education/schools/australia/top-100-secondary-schools/",
+      "tag": "Schools",
+      "name": "Top 100 Secondary Schools in Australia",
+      "meta": "Three states, 100 schools"
+    },
+    {
+      "href": "/education/schools/",
+      "tag": "Hub",
+      "name": "Schools Hub",
+      "meta": "Every VisitBest schools guide"
+    }
+  ],
+  "basis": "The top 40 are ranked on the most recent published IB Diploma average (or, for A-level and AP schools, the published outcome stated in the row). Schools 41–100 are grouped in three tiers on the same evidence — Tier A (a published IB average of 35.0 or more, or an evidenced A-level rate), Tier B (a published figure a step below, or an older one) and Tier C (a small-cohort figure the ranking does not rank on, or no published average at all).",
+  "facts": [
+    "K. International School Tokyo heads the list at 42.7 — but on a cohort of just 31 pupils, the smallest in the top 10; the largest top-40 cohort is UWCSEA's 605 candidates at 36.3.",
+    "Singapore contributes 18 of the 100 schools, China 16 and Hong Kong 14 — the three deepest benches in Asian international education.",
+    "Hong Kong International School, one of the city's flagship schools, publishes no cohort average at all; it sits in Tier C on accreditation and destinations alone.",
+    "Four Tier C schools publish IB averages higher than many ranked schools — they are held there because their cohorts are too small to rank on, or because their brand is already ranked through another campus."
+  ],
+  "numbers": [
+    [
+      "Schools listed",
+      "100"
+    ],
+    [
+      "Countries & territories",
+      "13"
+    ],
+    [
+      "In the ranked top 40",
+      "40"
+    ],
+    [
+      "Tier A schools",
+      "30"
+    ],
+    [
+      "Tier B schools",
+      "20"
+    ],
+    [
+      "Tier C schools",
+      "10"
+    ]
+  ],
+  "tables": [
+    {
+      "id": "asia-top40",
+      "heading": "The top 40",
+      "note": "Ranked strictly on the most recent published IB average (or the published outcome printed in the row for A-level and AP schools, marked ◆). The year and cohort size travel with the figure.",
+      "numbered": true,
+      "items": ASIA_TOP40,
+      "offset": 0
+    },
+    {
+      "id": "asia-tier-a",
+      "heading": "Tier A — strong published outcomes",
+      "note": "Schools 41–70 in the full list. A published IB average of 35.0 or more, or an evidenced A-level rate. Within the tier the order is approximate; the tier is the claim.",
+      "numbered": false,
+      "items": ASIA_TIER_A,
+      "offset": 40
+    },
+    {
+      "id": "asia-tier-b",
+      "heading": "Tier B — published outcomes, a step below",
+      "note": "Schools 71–90 in the full list. A published figure a step below Tier A, or an older one. Within the tier the order is approximate; the tier is the claim.",
+      "numbered": false,
+      "items": ASIA_TIER_B,
+      "offset": 70
+    },
+    {
+      "id": "asia-tier-c",
+      "heading": "Tier C — small cohorts and accreditation-only placements",
+      "note": "Schools 91–100 in the full list. Four publish averages the ranking deliberately does not rank on (small cohorts, or a brand already ranked through another campus); six publish no cohort average and are placed on accreditation and destinations. No Key figure is printed for this tier.",
+      "numbered": false,
+      "items": ASIA_TIER_C,
+      "offset": 90
+    }
+  ]
+},
   {
     "id": "australia-top-100-secondary-schools",
     "slug": "education/schools/australia/top-100-secondary-schools",
@@ -1399,10 +2570,10 @@ export const educationLists = [
         "meta": "Independent and public schools"
       },
       {
-        "href": "/education/schools/global/top-99-boarding-schools/",
+        "href": "/education/schools/global/top-100-boarding-schools/",
         "tag": "Schools",
-        "name": "Top 99 Boarding Schools Worldwide",
-        "meta": "99 boarding schools in eight countries"
+        "name": "Top 100 Boarding Schools Worldwide",
+        "meta": "100 boarding schools in seven countries"
       },
       {
         "href": "/education/schools/global/top-100-private-schools/",
@@ -1550,10 +2721,10 @@ export const educationLists = [
         "meta": "State secondary schools across England"
       },
       {
-        "href": "/education/schools/global/top-99-boarding-schools/",
+        "href": "/education/schools/global/top-100-boarding-schools/",
         "tag": "Schools",
-        "name": "Top 99 Boarding Schools Worldwide",
-        "meta": "99 boarding schools in eight countries"
+        "name": "Top 100 Boarding Schools Worldwide",
+        "meta": "100 boarding schools in seven countries"
       },
       {
         "href": "/education/schools/global/top-100-private-schools/",
@@ -3010,6 +4181,12 @@ const FIGURE_LABELS = {
   "canada-top-100-high-schools": "Report-card score",
   "canada-top-100-private-schools": "Report-card score",
   "usa-top-97-public-high-schools": "National band",
+  "100-cbse-schools": "Published evidence",
+  "100-medical-institutions-india": "NIRF score · MBBS seats",
+  "global-top-100-international-schools": "Published results",
+  "global-top-99-boarding-schools": "Results · destinations",
+  "global-top-100-private-schools": "Published results",
+  "asia-top-100-international-schools": "IB average",
 };
 
 function eduFigure(list, item) {
@@ -3039,6 +4216,9 @@ function eduFigure(list, item) {
   if (list.id === "australia-top-100-secondary-schools") {
     const m = /^2025 senior result — ([^(]+) \(([^)]+)\)/.exec(item.fact || "");
     return m ? { main: m[1].trim(), sub: m[2] } : null;
+  }
+  if (item.figure && item.figure.main) {
+    return item.figure;
   }
   return null;
 }
