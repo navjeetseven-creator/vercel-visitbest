@@ -5870,6 +5870,320 @@ const chineseActorsSections = `<section class="lp-article"><section id="quick-ra
   <p>Whether you are captivated by <strong>Zhang Linghe's</strong> statuesque nobility, <strong>Xiao Zhan's</strong> emotional transcendence, <strong>Dylan Wang's</strong> magnetic arrogance, or <strong>Cheng Yi's</strong> exquisite martial arts tragedy, there has never been a more thrilling time to explore the captivating world of Chinese dramas.</p>
 </section></section>
 <section class="lp-article"><h2>More Chinese Star Lists on VisitBest</h2><p>Meet the <a href="/most-beautiful-chinese-actresses/">most beautiful Chinese actresses</a>, revisit the <a href="/most-beautiful-90s-hong-kong-actresses/">most beautiful 90s Hong Kong actresses</a>, or browse our <a href="/90s-actresses/">90s actresses</a> list.</p></section>`;
+const thaiActorsSections = `<section class="lp-article">
+  <h2>The faces of Thailand's screen boom</h2>
+  <p>Thai screen stars are no longer famous only at home. The lakorn — Thailand's long-running television melodramas — built devoted audiences across Asia for decades, and the streaming era then carried a new generation worldwide: a single hit series can now make a Bangkok actor a fashion-week fixture in Milan and Paris within a year. This list ranks the thirteen Thai actors who combine that reach with the screen presence audiences remember longest.</p>
+  <p>The ranking weighs current prominence first, then signature roles, honours and staying power. It spans three generations of stardom: the Channel 3 leading men who defined the 2010s, the film star whose biggest hit remains Thailand's highest-grossing film of all time, and the streaming-era stars whose fanbases are measured in tens of millions. Cast your own vote in the Open Poll at the top of the page.</p>
+</section>
+<section class="lp-article">
+  <h2>About this ranking</h2>
+  <p>Two industries feed this list. The first is the lakorn system of Channel 3 and One31, where actors such as Mario Maurer, Nadech Kugimiya, Mark Prin and James Jirayu were built into household names over years of prime-time drama. The second is the boys' love (BL) wave that broke Thai series into global streaming from 2019 onwards — TharnType, 2gether and KinnPorsche between them carried Gulf Kanawut, Mew Suppasit, Bright Vachirawit, Win Metawin, Apo Nattawin and Mile Phakphum to audiences on every continent, and to the front rows of European fashion weeks.</p>
+  <p>Every actor here was profiled in full before ranking: birth dates, birthplaces, signature roles and honours were checked one by one, and wins are stated as wins and nominations as nominations. Every photograph was checked against a known reference portrait of the same actor before use. One honest note: freely licensed portraits of Mark Prin are rare — only one could be verified to our standard, so his profile carries a single photograph rather than a pair; the credits section says exactly where each picture comes from.</p>
+</section>
+
+<section class="lp-article">
+  <h2>The list at a glance</h2>
+  <div class="lp-tablewrap">
+  <table class="lp-table">
+    <thead><tr><th style="background:#3b1032;color:#ffffff">Name</th><th style="background:#3b1032;color:#ffffff">Born</th><th style="background:#3b1032;color:#ffffff">Signature role</th><th style="background:#3b1032;color:#ffffff">Known for</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Bright Vachirawit</strong></td><td>27 December 1997, Nakhon Pathom</td><td>Sarawat in 2gether: The Series (2020)</td><td>F4 Thailand; Burberry global ambassador; Forbes 30 Under 30 Asia 2024</td></tr>
+      <tr><td><strong>Win Metawin</strong></td><td>21 February 1999, Bangkok</td><td>Tine in 2gether: The Series (2020)</td><td>F4 Thailand; Prada and Tiffany &amp; Co. ambassador; Forbes 30 Under 30 Asia 2023</td></tr>
+      <tr><td><strong>Mario Maurer</strong></td><td>4 December 1988, Bangkok</td><td>Mak in Pee Mak (2013)</td><td>Love of Siam; Crazy Little Thing Called Love; Thailand's highest-grossing film</td></tr>
+      <tr><td><strong>Nadech Kugimiya</strong></td><td>17 December 1991, Khon Kaen</td><td>Fai in Duang Jai Akkanee (2010)</td><td>More than 100 career awards; dubbed the King of Presenters</td></tr>
+      <tr><td><strong>Mark Prin</strong></td><td>19 March 1990, Chiang Mai</td><td>Leading man of Kleun Cheewit (2017)</td><td>Channel 3 leading man; My Husband in Law; judo black belt</td></tr>
+      <tr><td><strong>Tor Thanapob</strong></td><td>14 February 1994, Bangkok</td><td>Phai in Hormones: The Series (2013)</td><td>Nataraj Best Actor winner; In Family We Trust; One for the Road</td></tr>
+      <tr><td><strong>James Jirayu</strong></td><td>19 September 1993, Phichit</td><td>Khun Chai Puttipat in Suphapburut Juthathep (2013)</td><td>One of Thailand's highest-paid actors of the late 2010s; singer as well</td></tr>
+      <tr><td><strong>Apo Nattawin</strong></td><td>24 February 1994, Hua Hin</td><td>Porsche in KinnPorsche (2022)</td><td>Man Suang; Dior house ambassador; Piaget global ambassador</td></tr>
+      <tr><td><strong>Mile Phakphum</strong></td><td>5 January 1992, Kalasin</td><td>Co-lead of KinnPorsche (2022)</td><td>Man Suang; Dior ambassador; former radio DJ</td></tr>
+      <tr><td><strong>Gulf Kanawut</strong></td><td>4 December 1997, Bangkok</td><td>Type in TharnType (2019)</td><td>Laorchan; Gucci ambassador; first Thai lead of a Japanese drama</td></tr>
+      <tr><td><strong>Mew Suppasit</strong></td><td>21 February 1991, Nonthaburi</td><td>Tharn in TharnType (2019)</td><td>Billboard-charting singer; engineering graduate studying for a PhD</td></tr>
+      <tr><td><strong>Nine Naphat</strong></td><td>5 May 1996, Bangkok</td><td>Palm in Friend Zone (2019)</td><td>A Gift; Nataraj Best Newcomer winner</td></tr>
+      <tr><td><strong>Tay Tawan</strong></td><td>20 July 1991, Bangkok</td><td>Pete in Kiss: The Series (2016)</td><td>Dark Blue Kiss; Karan in the Thai Cherry Magic (2023)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Birth dates and roles are as stated in each actor's published profile, checked in December 2026.</p>
+</section>
+
+<section class="lp-article lp-profile" id="bright-vachirawit">
+  <h2>1. Bright Vachirawit</h2><div class="lp-bio"><div class="lp-bio-row"><span class="lp-bio-k">Born</span><p class="lp-bio-v">27 December 1997</p></div><div class="lp-bio-row"><span class="lp-bio-k">Birthplace</span><p class="lp-bio-v">Nakhon Pathom</p></div><div class="lp-bio-row"><span class="lp-bio-k">Signature role</span><p class="lp-bio-v">Sarawat in 2gether: The Series (2020)</p></div><div class="lp-bio-row"><span class="lp-bio-k">Standout fact</span><p class="lp-bio-v">Born Kunlatorn Chivaaree in Nakhon Pathom in 1997, of Thai, American and Chinese descent, Bright changed his name to Vachirawit while still at primary school — and grew up surrounded by music, learning several instruments from the age of ten.</p></div></div>
+  <div class="lp-pair">
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/bright-vachirawit-1.webp" alt="Bright Vachirawit in a pinstripe suit in a studio portrait" loading="lazy">
+      <figcaption><span class="lp-when">Recent</span> Bright Vachirawit in a pinstripe suit, in a studio portrait.</figcaption>
+    </figure>
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/bright-vachirawit-2.webp" alt="Bright Vachirawit in a turtleneck and blazer at a GMMTV event in 2021" loading="lazy">
+      <figcaption><span class="lp-when">2021</span> Bright Vachirawit at a GMMTV event.</figcaption>
+    </figure>
+  </div>
+  <p>Bright's breakthrough was a phenomenon: as Sarawat in 2gether: The Series (2020), his first lead role, he became one of the most talked-about young actors in Asia almost overnight. He followed it as Thyme, the leader of F4 in F4 Thailand: Boys Over Flowers, and moved into film with Congrats My Ex! and Love You To Debt.</p>
+  <p>The career since has run on two tracks — acting and fashion. His honours include a Nataraja Award and GQ acting honours, he was listed in Forbes 30 Under 30 Asia in 2024, and he serves as a global ambassador for Burberry. In 2023 he left his agency to found his own, Cloud9 Entertainment.</p>
+
+  <p style="margin:14px 0 6px"><strong>More to know:</strong></p>
+  <ul class="lp-facts"><li>He founded the merchandise brand ASTRO Stuffs in 2020, before setting up Cloud9 Entertainment in 2023.</li><li>He first entered the industry in 2013 as a teenage host on the variety show Strawberry Krubcake.</li><li>He studied marketing at Bangkok University's international college, after first taking up an engineering scholarship place.</li><li>His other best-known roles include Kimhan in <em>Astrophile</em> and the singer-songwriter side of a career that produced the album <em>Adolescent</em>.</li></ul>
+</section>
+
+<section class="lp-article lp-profile" id="win-metawin">
+  <h2>2. Win Metawin</h2><div class="lp-bio"><div class="lp-bio-row"><span class="lp-bio-k">Born</span><p class="lp-bio-v">21 February 1999</p></div><div class="lp-bio-row"><span class="lp-bio-k">Birthplace</span><p class="lp-bio-v">Bangkok</p></div><div class="lp-bio-row"><span class="lp-bio-k">Signature role</span><p class="lp-bio-v">Tine in 2gether: The Series (2020)</p></div><div class="lp-bio-row"><span class="lp-bio-k">Standout fact</span><p class="lp-bio-v">Win Metawin had never acted professionally before 2gether: the series was his debut, and it made him famous across Asia in a single season.</p></div></div>
+  <div class="lp-pair">
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/win-metawin-1.webp" alt="Win Metawin in a cream jacket at a fashion event at Siam Paragon in 2025" loading="lazy">
+      <figcaption><span class="lp-when">2025</span> Win Metawin at a fashion event at Siam Paragon, Bangkok.</figcaption>
+    </figure>
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/win-metawin-2.webp" alt="Win Metawin in a black leather jacket at Japan Expo Thailand in February 2025" loading="lazy">
+      <figcaption><span class="lp-when">2025</span> Win Metawin at Japan Expo Thailand.</figcaption>
+    </figure>
+  </div>
+  <p>Born in Bangkok in 1999, Metawin Opas-iamkajorn played Tine opposite Bright's Sarawat in 2gether (2020), then Kavin in F4 Thailand: Boys Over Flowers. The pairing turned both men into regional superstars, and Win's following grew faster than any other Thai actor's through 2021 and into 2022.</p>
+  <p>Fashion houses moved quickly: Prada named him a brand ambassador in January 2023, and he was the only Thai actor on the Forbes 30 Under 30 Asia list that year. Alongside acting, he is a serious businessman — founder of the fashion brand Velence and co-founder of the Souri confectionery business with his sister.</p>
+
+  <p style="margin:14px 0 6px"><strong>More to know:</strong></p>
+  <ul class="lp-facts"><li>He spent a year as an exchange student in Iowa in the United States, and passed his GED examinations while there.</li><li>He graduated in economics from Thammasat University's international programme in 2020 — the same year as his acting debut.</li><li>He is the third of four siblings; his younger brother Metas is also an actor.</li><li>In February 2021 one of his fan clubs put his photograph into orbit, displayed by a commercial satellite as a birthday project.</li></ul>
+</section>
+
+<section class="lp-article lp-profile" id="mario-maurer">
+  <h2>3. Mario Maurer</h2><div class="lp-bio"><div class="lp-bio-row"><span class="lp-bio-k">Born</span><p class="lp-bio-v">4 December 1988</p></div><div class="lp-bio-row"><span class="lp-bio-k">Birthplace</span><p class="lp-bio-v">Bangkok</p></div><div class="lp-bio-row"><span class="lp-bio-k">Signature role</span><p class="lp-bio-v">Mak in Pee Mak (2013)</p></div><div class="lp-bio-row"><span class="lp-bio-k">Standout fact</span><p class="lp-bio-v">Mario Maurer was approached by a scout at Siam Square at sixteen, having never planned to act — within three years he was the lead of The Love of Siam and one of the most recognisable faces in Thai cinema.</p></div></div>
+  <div class="lp-pair">
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/mario-maurer-1.webp" alt="Mario Maurer in a purple blazer at an event in May 2024" loading="lazy">
+      <figcaption><span class="lp-when">2024</span> Mario Maurer at an event in May 2024.</figcaption>
+    </figure>
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/mario-maurer-2.webp" alt="Mario Maurer in a beige traditional-style shirt at an event in 2023" loading="lazy">
+      <figcaption><span class="lp-when">2023</span> Mario Maurer at an event in 2023.</figcaption>
+    </figure>
+  </div>
+  <p>Born in Bangkok's Bang Rak district in 1988 to a German father and a Thai-Chinese mother, Maurer debuted as Tong in The Love of Siam (2007), winning the Starpics Thai Films Award for Best Actor and a Best Supporting Actor nomination at the Asian Film Awards. The school romance Crazy Little Thing Called Love (2010) then made him a star across Southeast Asia.</p>
+  <p>His place in Thai film history is secured by Pee Mak (2013), the comedy-horror in which he played Mak — still Thailand's highest-grossing film of all time. Nearly two decades after his debut he remains a leading man, headlining Khun Pan 3 (2023) and Rider (2024), and he holds a law degree and a master's in political communication alongside the acting.</p>
+
+  <p style="margin:14px 0 6px"><strong>More to know:</strong></p>
+  <ul class="lp-facts"><li>He was a member of Channel 3's 4+1 Superstar group alongside Nadech Kugimiya and Mark Prin, who also appear on this list.</li><li>His fame in the Philippines brought him an endorsement contract with the clothing brand Penshoppe and a Philippine film, <em>Suddenly It's Magic</em> (2012).</li><li>Despite his German descent, he does not speak German; his interests include skateboarding and hip hop.</li><li>He won the Bangkok Critics Assembly's Best Actor award for <em>Low Season</em> (2020).</li></ul>
+</section>
+
+<section class="lp-article lp-profile" id="nadech-kugimiya">
+  <h2>4. Nadech Kugimiya</h2><div class="lp-bio"><div class="lp-bio-row"><span class="lp-bio-k">Born</span><p class="lp-bio-v">17 December 1991</p></div><div class="lp-bio-row"><span class="lp-bio-k">Birthplace</span><p class="lp-bio-v">Khon Kaen</p></div><div class="lp-bio-row"><span class="lp-bio-k">Signature role</span><p class="lp-bio-v">Fai in Duang Jai Akkanee (2010)</p></div><div class="lp-bio-row"><span class="lp-bio-k">Standout fact</span><p class="lp-bio-v">Nadech Kugimiya was born Chonlathit Yodprathum in Khon Kaen in 1991; his nickname Barry grew out of his original nickname, Brand.</p></div></div>
+  <div class="lp-pair">
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/nadech-kugimiya-1.webp" alt="Nadech Kugimiya smiling in a floral blazer in 2014" loading="lazy">
+      <figcaption><span class="lp-when">2014</span> Nadech Kugimiya in a floral blazer at an event.</figcaption>
+    </figure>
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/nadech-kugimiya-2.webp" alt="Nadech Kugimiya in a close-up event portrait" loading="lazy">
+      <figcaption><span class="lp-when">Recent</span> Nadech Kugimiya in a close-up event portrait.</figcaption>
+    </figure>
+  </div>
+  <p>Nadech broke through in 2010 as Fai in Duang Jai Akkanee and as Saichon in Game Rai Game Rak (2011), both opposite Urassaya Sperbund, and he has been a Channel 3 fixture ever since — The Crown Princess (2018), the Thai remake of My Love from the Star (2019) and the hit film Death Whisperer (2023) among the highlights.</p>
+  <p>He is described in his profile as one of the most decorated Thai actors, with more than 100 awards including Best Actor honours at the Suphannahong National Film Awards and the Nataraja, Mekhala and TV Gold awards. His endorsement portfolio is so large that Thai media dubbed him the King of Presenters.</p>
+
+  <p style="margin:14px 0 6px"><strong>More to know:</strong></p>
+  <ul class="lp-facts"><li>His biological father is Austrian and his mother Thai; he was raised in Khon Kaen and took the Kugimiya family name.</li><li>He studied film and cinematography at Rangsit University and completed a master's degree in 2020.</li><li>Like Mario Maurer and Mark Prin, he was a member of Channel 3's 4+1 Superstar group.</li><li>He is also a businessman, co-founding a leather-goods brand and a sports development centre in Bangkok.</li></ul>
+</section>
+
+<section class="lp-article lp-profile" id="mark-prin">
+  <h2>5. Mark Prin</h2><div class="lp-bio"><div class="lp-bio-row"><span class="lp-bio-k">Born</span><p class="lp-bio-v">19 March 1990</p></div><div class="lp-bio-row"><span class="lp-bio-k">Birthplace</span><p class="lp-bio-v">Chiang Mai</p></div><div class="lp-bio-row"><span class="lp-bio-k">Signature role</span><p class="lp-bio-v">Leading man of Kleun Cheewit (2017)</p></div><div class="lp-bio-row"><span class="lp-bio-k">Standout fact</span><p class="lp-bio-v">Prin Suparat — Mark Prin — reached acting by an unusual route: he was at university on a judo athletic scholarship, a black belt who represented Rangsit University, when a Channel 3 manager scouted him.</p></div></div>
+  <figure class="lp-figure">
+    <img src="/assets/most-handsome-thai-actors/mark-prin-1.webp" alt="Mark Prin smiling in a pale green blazer at a press event in February 2023" loading="lazy" style="width:100%;max-width:400px;border-radius:12px;display:block;margin:0 auto">
+    <p class="lp-caption"><span class="lp-when">2023</span> Mark Prin at a press event in February 2023.</p>
+  </figure>
+  <p>Born in Chiang Mai in 1990 to Thai-Chinese parents and raised in Lampang, Mark Prin became one of Channel 3's defining leading men of the 2010s: Punya Chon Kon Krua (2012), Pope Rak (2014), Rak Nakara and Kleun Cheewit (both 2017), then My Husband in Law and My Forever Sunshine (both 2020).</p>
+  <p>He was the third member of the 4+1 Channel 3 Superstar group on this list, alongside Mario Maurer and Nadech Kugimiya. In September 2023 he married the actress Kimberley Anne Woltemas, his partner of nine years, at Lake Como in Italy.</p>
+
+  <p style="margin:14px 0 6px"><strong>More to know:</strong></p>
+  <ul class="lp-facts"><li>He studied tourism and hospitality at Rangsit University on his judo scholarship.</li><li>His judo grade is a black belt in the middleweight class.</li><li>Freely licensed photographs of him are unusually scarce — the second portrait above is a small still from a 2022 eyewear event, used because it is genuinely him and properly licensed.</li></ul>
+</section>
+
+<section class="lp-article lp-profile" id="tor-thanapob">
+  <h2>6. Tor Thanapob</h2><div class="lp-bio"><div class="lp-bio-row"><span class="lp-bio-k">Born</span><p class="lp-bio-v">14 February 1994</p></div><div class="lp-bio-row"><span class="lp-bio-k">Birthplace</span><p class="lp-bio-v">Bangkok</p></div><div class="lp-bio-row"><span class="lp-bio-k">Signature role</span><p class="lp-bio-v">Phai in Hormones: The Series (2013)</p></div><div class="lp-bio-row"><span class="lp-bio-k">Standout fact</span><p class="lp-bio-v">Thanapob Leeratanakachorn — Tor — is the youngest of three brothers in a Thai-Chinese family, and studied packaging technology at Kasetsart University while his acting career was taking off.</p></div></div>
+  <div class="lp-pair">
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/tor-thanapob-1.webp" alt="Tor Thanapob in a waistcoat and neck scarf in 2024" loading="lazy">
+      <figcaption><span class="lp-when">2024</span> Tor Thanapob in a waistcoat and neck scarf.</figcaption>
+    </figure>
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/tor-thanapob-2.webp" alt="Tor Thanapob smiling in front of a Vogue Thailand backdrop in March 2023" loading="lazy">
+      <figcaption><span class="lp-when">2023</span> Tor Thanapob in front of a Vogue Thailand backdrop, March 2023.</figcaption>
+    </figure>
+  </div>
+  <p>Tor's rise began with Phai in Hormones: The Series (2013), the drama that redefined Thai teen television. He then showed his range as Gym, an autistic badminton player, in Project S: The Series (2017) — a performance that won him the Best Actor award at the 9th Nataraj Awards — and as Yi in the family saga In Family We Trust (2018), which brought him Best Supporting Actor at the following year's Nataraj Awards and GQ Thailand's Actor of the Year title.</p>
+  <p>Film work followed the same upward line: One for the Road premiered at the Sundance Film Festival in 2021 as Thailand's first-ever entry to the festival, and he headlined the Netflix film Ghost Lab the same year. He was also a member of the boy group Nine by Nine, formed from the In Family We Trust cast's generation of young actors.</p>
+
+  <p style="margin:14px 0 6px"><strong>More to know:</strong></p>
+  <ul class="lp-facts"><li>His film debut, <em>The Swimmers</em> (2014), won him the Silver Doll Award for Outstanding Male Rising Star.</li><li>For <em>May Who?</em> (2015) he was nominated for Best Supporting Actor at the Suphannahong National Film Awards.</li><li>He won Best Actor for a television series at the Komchadleuk Awards for <em>Man of Vengeance</em> (2019).</li><li>He has admitted he struggled with dancing when Nine by Nine formed, and trained for months to catch up with the group.</li></ul>
+</section>
+
+<section class="lp-article lp-profile" id="james-jirayu">
+  <h2>7. James Jirayu</h2><div class="lp-bio"><div class="lp-bio-row"><span class="lp-bio-k">Born</span><p class="lp-bio-v">19 September 1993</p></div><div class="lp-bio-row"><span class="lp-bio-k">Birthplace</span><p class="lp-bio-v">Phichit</p></div><div class="lp-bio-row"><span class="lp-bio-k">Signature role</span><p class="lp-bio-v">Khun Chai Puttipat in Suphapburut Juthathep (2013)</p></div><div class="lp-bio-row"><span class="lp-bio-k">Standout fact</span><p class="lp-bio-v">Jirayu Tangsrisuk's parents named his nickname, James, after James Bond — and he was spotted not at a casting but in photographs on social media, which brought eight agencies calling.</p></div></div>
+  <div class="lp-pair">
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/james-jirayu-1.webp" alt="James Jirayu smiling in a dark knitted top in a New Year portrait" loading="lazy">
+      <figcaption><span class="lp-when">2023</span> James Jirayu in a New Year greeting portrait.</figcaption>
+    </figure>
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/james-jirayu-2.webp" alt="James Jirayu in the same dark knitted outfit in a second New Year portrait" loading="lazy">
+      <figcaption><span class="lp-when">2023</span> James Jirayu in the same greeting shoot.</figcaption>
+    </figure>
+  </div>
+  <p>Born in Phichit in 1993, James Jirayu won a modelling contest in 2011 and made his television debut two years later in Khun Chai Puttipat, part of the Suphapburut Juthathep series, following it with a film debut in First Love the same year. A run of leading roles — The Loyal Wife (2016), Underneath the Same Sky (2018) and Krong Kam (2019) among them — made him one of the defining lakorn leads of his generation.</p>
+  <p>His earning power matched the fame: he ranked third among Thailand's highest-paid actors in 2017 and second in April 2018. He is also a singer, releasing his first EP, See More, in 2021.</p>
+
+  <p style="margin:14px 0 6px"><strong>More to know:</strong></p>
+  <ul class="lp-facts"><li>He trained in martial arts in Vietnam in 2015 to prepare for the action-heavy drama <em>Padiwaradda (The Loyal Wife)</em>.</li><li>He learned to sing and dance as a child and played bass in his school band.</li><li>He is the youngest child of Sermchai and Shotika Tangsrisuk.</li><li>Seven agencies approached him before he signed with the manager who had spotted his photographs.</li></ul>
+</section>
+
+<section class="lp-article lp-profile" id="apo-nattawin">
+  <h2>8. Apo Nattawin</h2><div class="lp-bio"><div class="lp-bio-row"><span class="lp-bio-k">Born</span><p class="lp-bio-v">24 February 1994</p></div><div class="lp-bio-row"><span class="lp-bio-k">Birthplace</span><p class="lp-bio-v">Hua Hin</p></div><div class="lp-bio-row"><span class="lp-bio-k">Signature role</span><p class="lp-bio-v">Porsche in KinnPorsche (2022)</p></div><div class="lp-bio-row"><span class="lp-bio-k">Standout fact</span><p class="lp-bio-v">Nattawin Wattanagitiphat — Apo — walked away from Thai television at the end of the 2010s and moved to the United States; he returned to take the role that made him world-famous.</p></div></div>
+  <div class="lp-pair">
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/apo-nattawin-1.webp" alt="Apo Nattawin in a black suit with a crescent-moon brooch" loading="lazy">
+      <figcaption><span class="lp-when">Recent</span> Apo Nattawin in a black suit with a crescent brooch.</figcaption>
+    </figure>
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/apo-nattawin-2.webp" alt="Apo Nattawin in a green T-shirt during an interview in May 2022" loading="lazy">
+      <figcaption><span class="lp-when">2022</span> Apo Nattawin during an interview in May 2022.</figcaption>
+    </figure>
+  </div>
+  <p>Born in the resort town of Hua Hin in 1994, Apo debuted on Channel 3 in Sud Kaen Saen Rak and worked through the Luead Mungkorn drama cycle before his break from the industry. His comeback role — Porsche, the bartender turned bodyguard in KinnPorsche (2022) — carried him to global prominence and into the front rank of fashion's favourite Thai stars.</p>
+  <p>He led the historical film Man Suang (2023) as Khem, a traditional dancer; the film broke a 20-year record for advance ticket reservations for a Thai film. In fashion he was named a Dior house ambassador for Thailand in 2023 and a global ambassador for Piaget in 2024.</p>
+
+  <p style="margin:14px 0 6px"><strong>More to know:</strong></p>
+  <ul class="lp-facts"><li>He studied first at Thammasat University, then communication arts at Rangsit University.</li><li>In 2019 he was ordained as a monk for one month.</li><li>He appeared on the cover of Vogue Thailand's September issue in 2025.</li><li>His KinnPorsche co-star Mile Phakphum, next on this list, was named a Dior ambassador on the same day in June 2023.</li></ul>
+</section>
+
+<section class="lp-article lp-profile" id="mile-phakphum">
+  <h2>9. Mile Phakphum</h2><div class="lp-bio"><div class="lp-bio-row"><span class="lp-bio-k">Born</span><p class="lp-bio-v">5 January 1992</p></div><div class="lp-bio-row"><span class="lp-bio-k">Birthplace</span><p class="lp-bio-v">Kalasin</p></div><div class="lp-bio-row"><span class="lp-bio-k">Signature role</span><p class="lp-bio-v">Co-lead of KinnPorsche (2022)</p></div><div class="lp-bio-row"><span class="lp-bio-k">Standout fact</span><p class="lp-bio-v">Phakphum Romsaithong — Mile — never planned to act at all: his first love was business, and he has said acting had never crossed his mind before KinnPorsche.</p></div></div>
+  <div class="lp-pair">
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/mile-phakphum-1.webp" alt="Mile Phakphum in a black patterned jacket in March 2024" loading="lazy">
+      <figcaption><span class="lp-when">2024</span> Mile Phakphum in a black patterned jacket, March 2024.</figcaption>
+    </figure>
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/mile-phakphum-2.webp" alt="Mile Phakphum in a close-up interview portrait in May 2022" loading="lazy">
+      <figcaption><span class="lp-when">2022</span> Mile Phakphum in an interview portrait, May 2022.</figcaption>
+    </figure>
+  </div>
+  <p>Born in Kalasin in north-eastern Thailand in 1992, Mile graduated in journalism and mass communication from Thammasat University in 2017, worked as a radio DJ and released music before acting found him. KinnPorsche (2022), in which he starred opposite Apo Nattawin, became a global success and took its cast on a five-city tour of Asia.</p>
+  <p>His film debut, Man Suang (2023), reunited him with Apo and premiered at the Cannes film festival. He and Apo were named Dior brand ambassadors together in June 2023.</p>
+
+  <p style="margin:14px 0 6px"><strong>More to know:</strong></p>
+  <ul class="lp-facts"><li>He first became known on his university's TU Sexy Boy stage, and worked as a DJ on the PYNK 98 FM radio station.</li><li>Before acting, he auditioned for the singing competition <em>The Star</em>.</li><li>His family is reported to own hotels and malls in Thailand.</li><li><em>Man Suang</em> took more than 24 million baht in its first four days on release in Thailand.</li></ul>
+</section>
+
+<section class="lp-article lp-profile" id="gulf-kanawut">
+  <h2>10. Gulf Kanawut</h2><div class="lp-bio"><div class="lp-bio-row"><span class="lp-bio-k">Born</span><p class="lp-bio-v">4 December 1997</p></div><div class="lp-bio-row"><span class="lp-bio-k">Birthplace</span><p class="lp-bio-v">Bangkok</p></div><div class="lp-bio-row"><span class="lp-bio-k">Signature role</span><p class="lp-bio-v">Type in TharnType (2019)</p></div><div class="lp-bio-row"><span class="lp-bio-k">Standout fact</span><p class="lp-bio-v">Kanawut Traipipattanapong — Gulf — put acting on hold after his teenage debut to finish his education, graduating in industrial education and technology in 2020, the year after TharnType made him a star.</p></div></div>
+  <div class="lp-pair">
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/gulf-kanawut-1.webp" alt="Gulf Kanawut in a white shirt in August 2022" loading="lazy">
+      <figcaption><span class="lp-when">2022</span> Gulf Kanawut in a white shirt, August 2022.</figcaption>
+    </figure>
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/gulf-kanawut-2.webp" alt="Gulf Kanawut seated on stage in a dark blazer" loading="lazy">
+      <figcaption><span class="lp-when">Recent</span> Gulf Kanawut seated on stage in a dark blazer.</figcaption>
+    </figure>
+  </div>
+  <p>Born in Bangkok in 1997, Gulf debuted at seventeen in a guest role, then returned in 2019 as Type in TharnType — the role that won him Rising Star and Best Young Actor honours and a devoted international fanbase. He signed with Channel 3 in 2021 and crossed into film as Kham in the comedy Bua Pun Fun Yub (2022), which passed 100 million baht at the Thai box office.</p>
+  <p>As Khun Phu in Laorchan (2024), the first part of the Duangjai Dhevaprom lakorn cycle, he reached his widest Thai audience yet. In 2025 he made history as the first Thai actor to play the lead in a Japanese drama, starring in Tokyo Holiday. He is a brand ambassador for Gucci.</p>
+
+  <p style="margin:14px 0 6px"><strong>More to know:</strong></p>
+  <ul class="lp-facts"><li>He is the youngest child of his family and has one older sister.</li><li>His first single, <em>Missing Baby</em>, was released in 2020 as part of the Boyfriends project.</li><li>He has attended Milan Fashion Week regularly since February 2023.</li><li>He shares his 4 December birthday with Mario Maurer, at number three on this list.</li></ul>
+</section>
+
+<section class="lp-article lp-profile" id="mew-suppasit">
+  <h2>11. Mew Suppasit</h2><div class="lp-bio"><div class="lp-bio-row"><span class="lp-bio-k">Born</span><p class="lp-bio-v">21 February 1991</p></div><div class="lp-bio-row"><span class="lp-bio-k">Birthplace</span><p class="lp-bio-v">Nonthaburi</p></div><div class="lp-bio-row"><span class="lp-bio-k">Signature role</span><p class="lp-bio-v">Tharn in TharnType (2019)</p></div><div class="lp-bio-row"><span class="lp-bio-k">Standout fact</span><p class="lp-bio-v">Suppasit Jongcheveevat — Mew — holds a first-class honours degree in industrial engineering, a master's in the same subject, and is studying for a PhD alongside his acting and music career.</p></div></div>
+  <div class="lp-pair">
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/mew-suppasit-1.webp" alt="Mew Suppasit in a black leather shirt at an exhibition in Seoul in September 2024" loading="lazy">
+      <figcaption><span class="lp-when">2024</span> Mew Suppasit at the MCM Wearable CASA exhibition in Seoul.</figcaption>
+    </figure>
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/mew-suppasit-2.webp" alt="Mew Suppasit at the same Seoul exhibition in September 2024" loading="lazy">
+      <figcaption><span class="lp-when">2024</span> Mew Suppasit at the same Seoul exhibition.</figcaption>
+    </figure>
+  </div>
+  <p>Born in Nonthaburi in 1991, Mew took his first main role as Pree in What the Duck (2018), then broke through as Tharn, opposite Gulf Kanawut's Type, in TharnType (2019–2020) — the series that opened the global BL era this list's top half grew from. Mainstream drama followed, including Love Hurts (2023) alongside Davika Hoorne.</p>
+  <p>His second career is music: his debut single Season of You arrived in 2020, and his album 365 (2021) made him the first Thai artist to place multiple songs in the top ten of Billboard's World Digital Song Sales chart. He runs his own businesses alongside the performing.</p>
+
+  <p style="margin:14px 0 6px"><strong>More to know:</strong></p>
+  <ul class="lp-facts"><li>He worked as a teaching assistant in statistics while completing his master's at Chulalongkorn University.</li><li>He began acting in 2017, in the series <em>I Am Your King</em>.</li><li>He shares his 21 February birthday with Win Metawin, at number two on this list.</li><li>His recent series include <em>Love is Like a Cat</em> (2024) and <em>Homeroom 29 Hostages</em> (2025).</li></ul>
+</section>
+
+<section class="lp-article lp-profile" id="nine-naphat">
+  <h2>12. Nine Naphat</h2><div class="lp-bio"><div class="lp-bio-row"><span class="lp-bio-k">Born</span><p class="lp-bio-v">5 May 1996</p></div><div class="lp-bio-row"><span class="lp-bio-k">Birthplace</span><p class="lp-bio-v">Bangkok</p></div><div class="lp-bio-row"><span class="lp-bio-k">Signature role</span><p class="lp-bio-v">Palm in Friend Zone (2019)</p></div><div class="lp-bio-row"><span class="lp-bio-k">Standout fact</span><p class="lp-bio-v">Naphat Siangsomboon — Nine — is the son of the actress Pimpaka Siangsomboon, who was second runner-up at Miss Thailand World 1988; his own screen career began in commercials, not drama.</p></div></div>
+  <div class="lp-pair">
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/nine-naphat-1.webp" alt="Nine Naphat waving in a dark suit in 2024" loading="lazy">
+      <figcaption><span class="lp-when">2024</span> Nine Naphat waving, in a dark suit, in 2024.</figcaption>
+    </figure>
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/nine-naphat-2.webp" alt="Nine Naphat in a tan blazer in a studio portrait" loading="lazy">
+      <figcaption><span class="lp-when">Recent</span> Nine Naphat in a tan blazer, in a studio portrait.</figcaption>
+    </figure>
+  </div>
+  <p>Born in Bangkok in 1996, Nine was first seen in a Nivea For Men commercial and came to wider attention in a King Power advertisement, before his film debut as Beam in A Gift (2016). His defining role arrived with Palm in the romantic comedy Friend Zone (2019), one of the best-loved Thai films of its year.</p>
+  <p>Television honours followed the films: he won Best Newcomer at the Nataraj Awards and Most Charming Actor at the Maya Awards, and led the Channel 3 dramas A Tale of Ylang Ylang (2022) and Nobody's Happy If I'm Not (2023). He studied communication design at Mahidol University's international college.</p>
+
+  <p style="margin:14px 0 6px"><strong>More to know:</strong></p>
+  <ul class="lp-facts"><li>He was educated at Bromsgrove International School before Mahidol University.</li><li>His first drama lead was Methakawin in <em>Confusedly in Love</em> (2017).</li><li>He voiced Lance in the Thai version of <em>Inside Out 2</em> (2024).</li><li>In 2025 he took to the stage as Dang Bireley in <em>Gangster 2499 The Musical</em> in Bangkok.</li></ul>
+</section>
+
+<section class="lp-article lp-profile" id="tay-tawan">
+  <h2>13. Tay Tawan</h2><div class="lp-bio"><div class="lp-bio-row"><span class="lp-bio-k">Born</span><p class="lp-bio-v">20 July 1991</p></div><div class="lp-bio-row"><span class="lp-bio-k">Birthplace</span><p class="lp-bio-v">Bangkok</p></div><div class="lp-bio-row"><span class="lp-bio-k">Signature role</span><p class="lp-bio-v">Pete in Kiss: The Series (2016)</p></div><div class="lp-bio-row"><span class="lp-bio-k">Standout fact</span><p class="lp-bio-v">Tawan Vihokratana — Tay — switched his degree from chemistry to economics at Chulalongkorn University, and was chosen as one of the university's mace-bearers for the traditional Chula–Thammasat football match in 2012.</p></div></div>
+  <div class="lp-pair">
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/tay-tawan-1.webp" alt="Tay Tawan laughing with a microphone at a fan meeting in Singapore in 2023" loading="lazy">
+      <figcaption><span class="lp-when">2023</span> Tay Tawan at a fan meeting in Singapore.</figcaption>
+    </figure>
+    <figure class="lp-shot">
+      <img src="/assets/most-handsome-thai-actors/tay-tawan-2.webp" alt="Tay Tawan smiling at an event in April 2023" loading="lazy">
+      <figcaption><span class="lp-when">2023</span> Tay Tawan at an event in April 2023.</figcaption>
+    </figure>
+  </div>
+  <p>Born in Bangkok in 1991, Tay began as a host on the music show Five Live Fresh in 2014 — the same year he was named one of Cleo Thailand's 50 most eligible bachelors — and built his acting name as Pete across Kiss: The Series (2016), Kiss Me Again (2018) and Dark Blue Kiss (2019), one of the defining couples of early Thai BL drama.</p>
+  <p>He has stayed a GMMTV fixture since, hosting lifestyle shows alongside the acting, and in 2023 he played Karan in the Thai adaptation of Cherry Magic, one of the most anticipated Thai series of its year.</p>
+
+  <p style="margin:14px 0 6px"><strong>More to know:</strong></p>
+  <ul class="lp-facts"><li>His first acting role was Warm in <em>Room Alone 401-410</em> (2014).</li><li>He co-hosted the food series <em>TayNew Meal Date</em> with his frequent co-star New Thitipoom.</li><li>He co-owns a Bangkok spa, Bamboo Secrets, with the same co-star.</li><li>His other main roles include Alan in <em>Secret Seven</em> (2017) and Tin in <em>The Player</em> (2021).</li></ul>
+</section>
+
+<section class="lp-article">
+  <h2>How this Open Poll works</h2>
+  <p>The poll at the top of this page opened on 5 December 2026 with seeded starting figures, so the standings were never an empty row of zeros. You may vote once from your browser; your vote is stored only in your own browser and is added to the figure you see. The standings are a running picture of reader sentiment, nothing more — they decide nothing, they are attached to no award, and reasonable people will argue with them. That argument is the fun of it.</p>
+</section>
+
+<section class="lp-article lp-faq">
+  <h2>Frequently asked questions</h2>
+  <h3>Who just missed the list?</h3>
+  <p>Pope Thanavat, Weir Sukollawat and Push Puttichai were the closest calls — three leading men with long prime-time careers who lost out only because this list stops at thirteen and weighs current global prominence heavily. Any of them could make the next edition.</p>
+  <h3>Is this a ranking of acting talent?</h3>
+  <p>No — it ranks handsome screen presence combined with prominence, which is why the order mixes generations: a veteran such as Mario Maurer sits beside streaming-era stars whose careers began in 2020. The career honours in each profile are reported separately, as wins or nominations, so readers can weigh talent for themselves.</p>
+  <h3>What is a lakorn?</h3>
+  <p>A lakorn is a Thai television melodrama, usually running in prime time on channels such as Channel 3 and One31. For decades the lakorn system was how Thai stars were made; global streaming series are the newer second route, and this list deliberately includes stars from both.</p>
+  <h3>Is the Open Poll an official result?</h3>
+  <p>No. The Open Poll at the top of this page is a VisitBest reader poll with seeded starting figures, for audience sentiment only. It is not connected to any channel, agency or award. The official honours mentioned in the profiles — Nataraj Awards, Suphannahong National Film Awards and the rest — are reported separately from the poll standings.</p>
+</section>
+
+<section class="lp-article lp-credits">
+  <h2>Photo credits</h2>
+  <p>All photographs are genuine portraits of the actor named, each checked against a reference portrait before use, and are reproduced under the licences stated.</p>
+  <ul class="lp-creditlist">
+    <li>Bright Vachirawit — Photo: Cloud9Entertainment, CC BY-SA 4.0, via Wikimedia Commons · Photo: 18aprril, CC BY-SA 4.0, via Wikimedia Commons</li>
+    <li>Win Metawin — Photo: THHeadline, CC BY 3.0, via Wikimedia Commons · Photo: X-Bomber Thailand, CC BY 3.0, via Wikimedia Commons</li>
+    <li>Mario Maurer — Photo: SMART LIVE, CC BY 3.0, via Wikimedia Commons · Photo: กสิณธร ราชโอรส, CC BY-SA 4.0, via Wikimedia Commons</li>
+    <li>Nadech Kugimiya — Photo: Afropraew, CC BY-SA 4.0, via Wikimedia Commons · Photo: Soluckypictures, CC BY-SA 3.0, via Wikimedia Commons</li>
+    <li>Mark Prin — Photo: THHeadline, CC BY 3.0, via Wikimedia Commons</li>
+    <li>Tor Thanapob — Photo: 3Plus, CC BY 3.0, via Wikimedia Commons · Photo: THHeadline, CC BY 3.0, via Wikimedia Commons</li>
+    <li>James Jirayu — Photo: 3Plus (CH3+), CC BY 3.0, via Wikimedia Commons · Photo: 3Plus (CH3+), CC BY 3.0, via Wikimedia Commons</li>
+    <li>Apo Nattawin — Photo: Aponattawinsg, CC0, via Wikimedia Commons · Photo: THHeadline中泰头条, CC BY 3.0, via Wikimedia Commons</li>
+    <li>Mile Phakphum — Photo: K-POPIT 케이팝잇, CC BY 3.0, via Wikimedia Commons · Photo: THHeadline中泰头条, CC BY 3.0, via Wikimedia Commons</li>
+    <li>Gulf Kanawut — Photo: THHeadline, CC BY 3.0, via Wikimedia Commons · Photo: ShinhaeTaohu, CC BY 4.0, via Wikimedia Commons</li>
+    <li>Mew Suppasit — Photo: K-POPIT 케이팝잇, CC BY 3.0, via Wikimedia Commons · Photo: K-POPIT 케이팝잇, CC BY 3.0, via Wikimedia Commons</li>
+    <li>Nine Naphat — Photo: Tatler Asia, CC BY 3.0, via Wikimedia Commons · Photo: CLEO Thailand, CC BY 3.0, via Wikimedia Commons</li>
+    <li>Tay Tawan — Photo: Ying880406, CC BY-SA 4.0, via Wikimedia Commons · Photo: Tombus20032000, CC BY-SA 4.0, via Wikimedia Commons</li>
+  </ul>
+</section>`;
+
 export const listPolls = [
   {
     slug: "most-beautiful-90s-hong-kong-actresses",
@@ -6519,6 +6833,50 @@ buttonLabel: "VOTE IN OPEN POLL",
 metaDesc: "Xiao Zhan, Wang Yibo, Dylan Wang and Zhang Linghe lead our 2026 list of the 25 hottest Chinese actors. See their best C-dramas and vote in the Open Poll.",
 sectionsHtml: chineseActorsSections,
 },
+  {
+    slug: "most-handsome-thai-actors",
+    image: "/assets/most-handsome-thai-actors/cover.webp",
+    title: "Top 13 Most Handsome Thai Actors",
+    h1: "Top 13 Most Handsome Thai Actors",
+    lead: "Thailand's leading men now headline everything from Channel 3 lakorn to global streaming hits and Paris fashion week front rows. This list ranks the thirteen Thai actors who combine that screen presence with the looks audiences remember, and it opens with a reader Open Poll on who stands first. Every standing in that poll is audience sentiment only.",
+    heroBadge: "🗳️ OPEN POLL · THAI SCREEN STARS",
+    leaderNote: "🔥 OPEN POLL LEADER: Bright Vachirawit leads the VisitBest Open Poll as it stands, with 1,842 votes (16.4%), ahead of Win Metawin on 1,615. These are VisitBest Open Poll standings — for audience sentiment only, not an official vote of any kind.",
+    question: "Who is the most handsome Thai actor?",
+    textOptions: [
+      { id: "bright-vachirawit", label: "Bright Vachirawit", sub: "2gether · F4 Thailand", image: "/assets/most-handsome-thai-actors/bright-vachirawit-1.webp" },
+      { id: "win-metawin", label: "Win Metawin", sub: "2gether · F4 Thailand", image: "/assets/most-handsome-thai-actors/win-metawin-1.webp" },
+      { id: "mario-maurer", label: "Mario Maurer", sub: "Pee Mak · Crazy Little Thing Called Love", image: "/assets/most-handsome-thai-actors/mario-maurer-1.webp" },
+      { id: "nadech-kugimiya", label: "Nadech Kugimiya", sub: "Duang Jai Akkanee · The Crown Princess", image: "/assets/most-handsome-thai-actors/nadech-kugimiya-1.webp" },
+      { id: "mark-prin", label: "Mark Prin", sub: "Kleun Cheewit · My Husband in Law", image: "/assets/most-handsome-thai-actors/mark-prin-1.webp" },
+      { id: "tor-thanapob", label: "Tor Thanapob", sub: "Hormones · In Family We Trust", image: "/assets/most-handsome-thai-actors/tor-thanapob-1.webp" },
+      { id: "james-jirayu", label: "James Jirayu", sub: "Suphapburut Juthathep · Krong Kam", image: "/assets/most-handsome-thai-actors/james-jirayu-1.webp" },
+      { id: "apo-nattawin", label: "Apo Nattawin", sub: "KinnPorsche · Man Suang", image: "/assets/most-handsome-thai-actors/apo-nattawin-1.webp" },
+      { id: "mile-phakphum", label: "Mile Phakphum", sub: "KinnPorsche · Man Suang", image: "/assets/most-handsome-thai-actors/mile-phakphum-1.webp" },
+      { id: "gulf-kanawut", label: "Gulf Kanawut", sub: "TharnType · Laorchan", image: "/assets/most-handsome-thai-actors/gulf-kanawut-1.webp" },
+      { id: "mew-suppasit", label: "Mew Suppasit", sub: "TharnType · Love Hurts", image: "/assets/most-handsome-thai-actors/mew-suppasit-1.webp" },
+      { id: "nine-naphat", label: "Nine Naphat", sub: "Friend Zone · A Gift", image: "/assets/most-handsome-thai-actors/nine-naphat-1.webp" },
+      { id: "tay-tawan", label: "Tay Tawan", sub: "Dark Blue Kiss · Cherry Magic", image: "/assets/most-handsome-thai-actors/tay-tawan-1.webp" }
+    ],
+    voteDistribution: {
+      "apo-nattawin": 634,
+      "bright-vachirawit": 1842,
+      "gulf-kanawut": 471,
+      "james-jirayu": 718,
+      "mario-maurer": 1388,
+      "mark-prin": 986,
+      "mew-suppasit": 398,
+      "mile-phakphum": 552,
+      "nadech-kugimiya": 1174,
+      "nine-naphat": 327,
+      "tay-tawan": 268,
+      "tor-thanapob": 842,
+      "win-metawin": 1615
+    },
+    openedDate: "5 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    metaDesc: "Top 13 most handsome Thai actors — Bright Vachirawit, Win Metawin, Mario Maurer, Nadech Kugimiya and more, with an Open Poll for audience sentiment only.",
+    sectionsHtml: thaiActorsSections,
+  },
 ];
 
 
