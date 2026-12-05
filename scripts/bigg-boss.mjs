@@ -308,7 +308,7 @@ export const polls = [
   {
     slug: "bigg-boss-20-voting",
     factCardsTitle: "Bigg Boss 20 — key facts",
-    factCards: [{"name": "🏠 The house right now", "rows": [["Week", "13"], ["Housemates left", "9"], ["Captain", "Kanika Mann"], ["Exits so far", "7 evictions · 1 removal · 1 medical exit"], ["Open Poll leader", "Qazi Touqeer (fan votes)"]]}],
+    factCards: [{"name": "🏠 The house right now", "rows": [["Week", "13"], ["Housemates left", "9"], ["Captain", "Kanika Mann"], ["Exits so far", "7 evictions · 1 removal · 1 medical exit"], ["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Weekend Ka Vaar host", "Karan Johar hosts the episodes on Saturday 5 and Sunday 6 December 2026"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-voting.jpg",
     title: "Bigg Boss 20 Voting – Week 13 Open Poll, Weekly Voting Hub & Audience Sentiment",
     h1: "Bigg Boss 20 Voting – Week 13 Open Poll & Voting Hub",
@@ -955,7 +955,7 @@ export const polls = [
   {
     slug: "bigg-boss-20-voting-week-13",
     factCardsTitle: "Week 13 — key facts",
-    factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Nominations", "Confirmed — 8 nominated: Qazi Touqeer · ScoutOP · Yung DSA · Uditi Singh · Arishfa Khan · Aamrapali Dubey · Mahhi Vij · Gullu"], ["In the house (9)", "Mahhi Vij · Kanika Mann · Aamrapali Dubey · Arishfa Khan · Gullu · ScoutOP · Yung DSA · Qazi Touqeer · Uditi Singh"], ["Captain", "Kanika Mann — the only safe housemate"], ["Week 12 result", "Love Gill evicted — Episode 85 (29 November 2026)"], ["Open Poll leader", "Qazi Touqeer (fan votes)"]]}],
+    factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Nominations", "Confirmed — 8 nominated: Qazi Touqeer · ScoutOP · Yung DSA · Uditi Singh · Arishfa Khan · Aamrapali Dubey · Mahhi Vij · Gullu"], ["In the house (9)", "Mahhi Vij · Kanika Mann · Aamrapali Dubey · Arishfa Khan · Gullu · ScoutOP · Yung DSA · Qazi Touqeer · Uditi Singh"], ["Captain", "Kanika Mann — the only safe housemate"], ["Week 12 result", "Love Gill evicted — Episode 85 (29 November 2026)"], ["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Weekend Ka Vaar host", "Karan Johar hosts the episodes on Saturday 5 and Sunday 6 December 2026"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-voting-week-13.jpg",
     title: "Bigg Boss 20 Week 13 Voting – Open Poll (Eight Nominees Confirmed, Captain Kanika Mann Safe)",
     h1: "Bigg Boss 20 Week 13 Voting — Open Poll",
@@ -2276,9 +2276,9 @@ export const polls = [
   {
     slug: "bigg-boss-malayalam-8-ticket-to-finale",
     image: "/assets/bb-malayalam8/cover-ticket-to-finale.jpg",
-    title: "Bigg Boss Malayalam 8 Ticket to Finale — Race Tracker: Azif Leads, Five Still In, Two Tasks to Go",
+    title: "Bigg Boss Malayalam 8 Ticket to Finale — Race Tracker: Three in the Final — Aiswarya, Azif & One More (TBA), Winner Still to Be Decided",
     h1: "Bigg Boss Malayalam 8 Ticket to Finale — The Race for the Final Five",
-    lead: "The Ticket to Finale is the biggest prize of Week 13 — and this year it works differently. For the first time in Bigg Boss Malayalam history, the ticket gives its winner direct entry into the Final Five, bypassing every nomination and eviction. It is an elimination race across Days 85 to 89 — two rounds a day, and the last housemate standing takes it. Three tasks in, five housemates are still racing: Muhammed Azif has won both completed Round 1 tasks — ‘Izhapiditham’ and ‘Cold War’ — and leads the race, with Sreeraj K S, Vipin Das Nair and Neha Fathima through alongside him, while Gautham G Sasi sits in the Danger Zone with his Task 3 challenge still to play. Noby Binu is out of the race — he lost the Task 2 blindfolded-maze challenge to Neha — joining Aiswarya Madhu and Shijin S, who lost the Task 1 challenge round; all three are still in the house and still face the Week 13 eviction vote. Two tasks remain, on Thursday 3 and Friday 4 December, and the winner is expected to be decided in the Friday episode. There is no points table — this page tracks who is in, who is out, and what happens next.",
+    lead: "The Ticket to Finale is the biggest prize of Week 13 — and this year it works differently. For the first time in Bigg Boss Malayalam history, the ticket gives its winner direct entry into the Final Five, bypassing every nomination and eviction. It is an elimination race across Days 85 to 89 — two rounds a day, and the last housemate standing takes it. All five tasks are now done, and three housemates are in the final: Aiswarya Madhu, who won Task 5, ‘Varna Gopuram’, on Day 89 after returning to the race when the housemates unanimously removed Vipin Das Nair from the race over unfair play, and Muhammed Azif, who won Task 4, ‘Bag Battle’, on Day 88 — plus the winner of the Neha Fathima vs Sreeraj K S challenge, still to be decided. Neha was in the danger zone and chose Sreeraj as her opponent; the winner of their challenge, on an inclined surface while holding a rope, joins Aiswarya and Azif in the final. Noby Binu, who went to the Secret Room on Day 88, was not evicted — his earlier exit was from the race only. The final itself is on Day 90 and airs today, Saturday 5 December 2026. The winner is still to be decided: no reputable outlet has named one, and the grand finale is on Sunday 13 December 2026. There is no points table — this page tracks who is in, who is out, and what happens next.",
     heroBadge: "BIGG BOSS MALAYALAM 8 · 🎟️ TICKET TO FINALE · DAYS 85–89",
     leaderNote: "Open Poll leader right now: Neha Fathima — fan votes only, never the official result",
     pollType: "malayalam-ticket-to-finale",
@@ -2289,9 +2289,9 @@ export const polls = [
     openedDate: "1 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss Malayalam 8 Ticket to Finale: how the elimination race works (Days 85–89, no points table), the Final Five prize, and the latest state of the race — Azif has won the Task 2 and Task 3 first rounds, Noby Binu is out, five housemates remain and two tasks are still to go on 3–4 December.",
+    metaDesc: "Bigg Boss Malayalam 8 Ticket to Finale: how the elimination race works (Days 85–89, no points table), the Final Five prize, and the latest state of the race — three are in the final — Aiswarya Madhu, Muhammed Azif and the winner of the Neha vs Sreeraj challenge (TBA); Noby Binu was not evicted, and the winner is still to be decided. Grand finale Sunday 13 December 2026.",
     factCardsTitle: "Ticket to Finale — key facts",
-    factCards: [{"name": "🎟️ The race at a glance", "rows": [["Format", "Elimination race — two rounds a day, Days 85–89; no points table"], ["The prize", "Direct entry into the Final Five — a Bigg Boss Malayalam first"], ["In the race (5)", "Azif · Sreeraj · Vipin · Neha · Gautham"], ["Out of the race (3)", "Aiswarya Madhu · Shijin S · Noby Binu — still in the house"], ["Task 1", "Star Hunt (Day 85) — won by Neha & Sreeraj"], ["Task 2", "Izhapiditham (Day 86) — won by Azif; Noby out in the challenge round"], ["Task 3", "Cold War (Day 87) — Azif won Round 1; Gautham in the Danger Zone, challenge to come"], ["Still to come", "Tasks 4–5 (Days 88–89, 3–4 Dec) — winner named when one racer remains"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Double eviction — Mridhula Vijai (Day 83) & Rahul Easwar (Day 84)"], ["Finale week", "Week 14"], ["Grand Finale", "Expected Sunday 13 December 2026 — reported, not officially announced by Asianet"]]}],
+    factCards: [{"name": "🎟️ The race at a glance", "rows": [["Format", "Elimination race — two rounds a day, Days 85–89; no points table"], ["The prize", "Direct entry into the Final Five — a Bigg Boss Malayalam first"], ["The final (3)", "Aiswarya Madhu · Muhammed Azif · winner of the Neha vs Sreeraj challenge (TBA)"], ["Out of the race (4)", "Gautham G Sasi · Vipin Das Nair · Shijin S · Noby Binu — all still in the house"], ["Neha vs Sreeraj", "Challenge pending — the winner joins Aiswarya and Azif in the final; the loser is out"], ["Task 1", "Star Hunt (Day 85) — won by Neha & Sreeraj"], ["Task 2", "Izhapiditham (Day 86) — won by Azif; Noby out in the challenge round"], ["Task 3", "Cold War (Day 87) — Azif won Round 1; Gautham finished last"], ["Task 4", "Bag Battle (Day 88) — won by Azif; Noby went to the Secret Room, not evicted"], ["Task 5", "Varna Gopuram (Day 89) — won by Aiswarya after Vipin was removed by unanimous housemate decision; Neha chose Sreeraj as her opponent — the challenge winner joins Aiswarya and Azif in the final"], ["Day 90", "Ticket to Finale final — TBA; the final airs today, Saturday 5 December 2026"], ["The winner", "Still to be decided — no reputable outlet has named one"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Double eviction — Mridhula Vijai (Day 83) & Rahul Easwar (Day 84)"], ["Finale week", "Week 14"], ["Grand Finale", "Sunday 13 December 2026"]]}],
   },
   {
     slug: "bigg-boss-malayalam-8-finale",
@@ -5764,11 +5764,9 @@ function renderMalayalam8PredictionFaq() {
 }
 
 const MALAYALAM8_RACE = [
-  { name: "Neha Fathima", task1: "1st in Star Hunt (with Sreeraj) — straight through to Task 2", task2: "6th (last) in Izhapiditham Round 1 — Danger Zone; beat Noby in the blindfolded-maze challenge to stay in", task3: "4th in Cold War Round 1 — through to Task 4", journey: "Neha Fathima's race has already had its scare. She and Sreeraj won Star Hunt outright, but in Task 2 she finished last of the six and dropped into the Danger Zone — then picked Noby Binu as her challenge opponent and beat him in the blindfolded maze to keep her place in the race. Fourth in Task 3's first round, she is still in it with two tasks to go." },
-  { name: "Sreeraj K S", task1: "1st in Star Hunt (with Neha) — straight through to Task 2", task2: "2nd in Izhapiditham Round 1 — straight through", task3: "2nd in Cold War Round 1 — straight through to Task 4", journey: "Sreeraj K S — ‘Kadal Komban’ — has been the race's most consistent chaser: first in Star Hunt with Neha, then second in the first rounds of both Task 2 and Task 3, qualifying directly every time. Only Azif stands ahead of him; the race itself, though, is settled task by task inside the house." },
-  { name: "Gautham G Sasi", task1: "2nd in Star Hunt (with Noby) — through to Task 2", task2: "4th in Izhapiditham Round 1 — through", task3: "5th (last) in Cold War Round 1 — in the Danger Zone; challenge round still to play", journey: "Gautham G Sasi is the racer under pressure. Second in Star Hunt and fourth in Task 2, he finished last in Task 3's first round and sits in the Danger Zone: his challenge round is still to be played, and the loser of it leaves the race. The stand-up comedian's Final Five hopes hang on that one challenge." },
-  { name: "Muhammed Azif", task1: "3rd in Star Hunt (with Vipin); won the challenge round — Shijin picked him and lost", task2: "Won Izhapiditham (1st) — and used the winner's save on Vipin", task3: "Won Cold War Round 1 — straight through to Task 4", journey: "Muhammed Azif's race nearly ended on Day 85: third in Star Hunt with Vipin Das Nair, he was picked as a challenge opponent by Shijin S and survived the buzzer quiz. Since then he has taken control — he won Task 2's Izhapiditham crawl and used the winner's save on Vipin, then won Task 3's Cold War first round as well. Two straight Round 1 wins make him the man to beat with two tasks left." },
-  { name: "Vipin Das Nair", task1: "3rd in Star Hunt (with Azif); won the challenge round — Aiswarya picked him and lost", task2: "3rd in Izhapiditham Round 1 — saved from the challenge by Azif's winner save", task3: "3rd in Cold War Round 1 — through to Task 4", journey: "The Week 13 House Leader has had to fight for his place in the race: third in Star Hunt, he won his Task 1 challenge duel against Aiswarya Madhu, then finished third in Task 2 and was saved from its challenge round by Azif's winner save. Third again in Task 3's first round, he stays in the race while leading the house." },
+  { name: "Aiswarya Madhu", task1: "4th in Star Hunt (with Shijin) — lost the challenge round to Vipin; out of the race", task2: "Judged Task 2 — still out of the race", task3: "Out of the race", task4: "In the Danger Zone — picked Vipin Das Nair as her opponent", task5: "Returned to the race on Day 89 after Vipin was removed; won Varna Gopuram — qualified for the final", journey: "Aiswarya Madhu's race is the comeback of the season. Out since Day 85, when she lost her Star Hunt challenge round to Vipin Das Nair, she judged Task 2 from the sidelines — then on Day 88 she was in the Danger Zone and picked Vipin as her opponent, and on Day 89 the housemates unanimously removed Vipin from the race over unfair play. Aiswarya returned to the race and won Task 5, ‘Varna Gopuram’, to take her place in the final alongside Muhammed Azif." },
+  { name: "Muhammed Azif", task1: "3rd in Star Hunt (with Vipin); won the challenge round — Shijin picked him and lost", task2: "Won Izhapiditham (1st) — and used the winner's save on Vipin", task3: "Won Cold War Round 1 — straight through to Task 4", task4: "Won Bag Battle (Day 88) — qualified for the final", task5: "Qualified for the final", journey: "Muhammed Azif's race nearly ended on Day 85: third in Star Hunt with Vipin Das Nair, he was picked as a challenge opponent by Shijin S and survived the buzzer quiz. Since then he has taken control — he won Task 2's Izhapiditham crawl and used the winner's save on Vipin, won Task 3's Cold War first round, and won Task 4's Bag Battle on Day 88 to qualify for the final. Wins in Tasks 2 and 4, and a Round 1 win in Task 3, make him the man to beat in the three-person final." },
+  { name: "Winner of the Neha vs Sreeraj challenge (TBA)", status: "To be decided", placing: "⏳ FINALIST — TO BE DECIDED", task5: "Neha Fathima, in the danger zone, chose Sreeraj K S as her opponent — the winner of their challenge (inclined surface, holding a rope) joins Aiswarya and Azif in the final", journey: "The third place in the Ticket to Finale final is still to be decided. After Task 5, ‘Varna Gopuram’, Neha Fathima was in the danger zone and chose Sreeraj K S as her opponent; the winner of their challenge joins Aiswarya Madhu and Muhammed Azif in the final. This page will name the third finalist once the Day 90 episode or a second source confirms the winner." },
 ];
 
 function renderMalayalam8TtfProfiles(poll) {
@@ -5779,24 +5777,22 @@ function renderMalayalam8TtfProfiles(poll) {
   const blocks = MALAYALAM8_RACE.map((p, i) => {
     const opt = (poll.textOptions || []).find((o) => o.label === p.name);
     const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
-    const ranked = [...MALAYALAM8_RACE].sort((a, b) => {
-      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
-      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
-      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
-    });
-    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const ranked = [...(poll.textOptions || [])].sort((a, b) => ((poll.voteDistribution || {})[b.id] || 0) - ((poll.voteDistribution || {})[a.id] || 0));
+    const rank = opt ? ranked.findIndex((o) => o.id === opt.id) + 1 : 0;
     const bio = [
-      ["Status", "Still in the race"],
-      ["Task 1 — Star Hunt", p.task1],
+      ["Status", p.status || "In the final"],
     ];
+    if (p.task1) bio.push(["Task 1 — Star Hunt", p.task1]);
     if (p.task2) bio.push(["Task 2 — Izhapiditham", p.task2]);
     if (p.task3) bio.push(["Task 3 — Cold War", p.task3]);
+    if (p.task4) bio.push(["Task 4 — Bag Battle", p.task4]);
+    if (p.task5) bio.push(["Task 5 — Varna Gopuram", p.task5]);
     if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${total}`]);
     const img = imgByLabel[p.name];
     return `
     <div class="bb-profile">
       <h3>${i + 1}. ${p.name}</h3>
-      <p class="bb-placing">🟢 Still in the race</p>
+      <p class="bb-placing">${p.placing || "🟢 In the final"}</p>
       <div class="bb-profile-cols">
         ${img ? renderStoryPhoto(img, p.name, `${p.name} — Bigg Boss Malayalam 8, Ticket to Finale race`) : ""}
         <div class="bb-fact-card">
@@ -5805,12 +5801,12 @@ function renderMalayalam8TtfProfiles(poll) {
         </div>
       </div>
       <p>${p.journey}</p>
-      <p class="bb-nowline"><strong>The race:</strong> two rounds a day until one housemate remains — the ticket carries a direct place in the Final Five. This page's Open Poll is fan sentiment only.</p>
+      <p class="bb-nowline"><strong>The final:</strong> Aiswarya Madhu, Muhammed Azif and the winner of the Neha vs Sreeraj challenge (TBA) — the winner is still to be decided. This page's Open Poll is fan sentiment only.</p>
     </div>`;
   }).join("");
   return storySection(
-    "Still in the Race",
-    "The five still chasing the ticket",
+    "The Final",
+    "Aiswarya, Azif and one more (TBA) — the three finalists",
     blocks,
   );
 }
@@ -5830,7 +5826,7 @@ function renderMalayalam8TtfSections() {
     ) +
     storySection(
       "The Tracker",
-      "Three tasks in — five still racing, three out",
+      "All five tasks done — three in the final",
       `<p><strong>Task 1 — ‘Star Hunt’ (Day 85):</strong> the eight raced in four pairs to fit six stars onto a bolted frame and plant their team flag. Neha Fathima and Sreeraj K S won it and qualified directly for Task 2. In the follow-up challenge — a buzzer quiz — Aiswarya Madhu picked Vipin Das Nair as her opponent and Shijin S picked Muhammed Azif; <strong>both Aiswarya and Shijin lost, so they are out of the race</strong>. They remain in the house, still face the Week 13 eviction vote, and they judged Task 2.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
@@ -5838,20 +5834,23 @@ function renderMalayalam8TtfSections() {
           <tr><th>Housemate</th><th>Task 1 — Star Hunt</th><th>Race status</th></tr>
         </thead>
         <tbody>
-          <tr><td><strong>Neha Fathima</strong></td><td>1st (with Sreeraj)</td><td>🟢 In the race</td></tr>
-          <tr><td><strong>Sreeraj K S</strong></td><td>1st (with Neha)</td><td>🟢 In the race</td></tr>
-          <tr><td><strong>Gautham G Sasi</strong></td><td>2nd (with Noby)</td><td>🟢 In the race — in the Danger Zone (Task 3 challenge to come)</td></tr>
-          <tr><td><strong>Noby Binu</strong></td><td>2nd (with Gautham)</td><td>Out of the race — lost the Task 2 challenge to Neha; still in the house</td></tr>
-          <tr><td><strong>Muhammed Azif</strong></td><td>3rd (with Vipin); won the challenge round</td><td>🟢 In the race — won Tasks 2 and 3</td></tr>
-          <tr><td><strong>Vipin Das Nair</strong></td><td>3rd (with Azif); won the challenge round</td><td>🟢 In the race</td></tr>
-          <tr><td><strong>Aiswarya Madhu</strong></td><td>4th (with Shijin); lost the challenge round</td><td>Out of the race — still in the house; judged Task 2</td></tr>
+          <tr><td><strong>Neha Fathima</strong></td><td>1st (with Sreeraj)</td><td>⏳ Challenge pending — the winner joins Aiswarya and Azif in the final</td></tr>
+          <tr><td><strong>Sreeraj K S</strong></td><td>1st (with Neha)</td><td>⏳ Challenge pending — the winner joins Aiswarya and Azif in the final</td></tr>
+          <tr><td><strong>Gautham G Sasi</strong></td><td>2nd (with Noby)</td><td>Out of the race</td></tr>
+          <tr><td><strong>Noby Binu</strong></td><td>2nd (with Gautham)</td><td>Out of the race — lost the Task 2 challenge to Neha; went to the Secret Room on Day 88, not evicted</td></tr>
+          <tr><td><strong>Muhammed Azif</strong></td><td>3rd (with Vipin); won the challenge round</td><td>🟢 In the final — won Task 2, Task 3 Round 1 and Task 4</td></tr>
+          <tr><td><strong>Vipin Das Nair</strong></td><td>3rd (with Azif); won the challenge round</td><td>Out of the race — removed by unanimous housemate decision over unfair play (Day 89)</td></tr>
+          <tr><td><strong>Aiswarya Madhu</strong></td><td>4th (with Shijin); lost the challenge round</td><td>🟢 In the final — won Task 5 after returning to the race</td></tr>
           <tr><td><strong>Shijin S</strong></td><td>4th (with Aiswarya); lost the challenge round</td><td>Out of the race — still in the house; judged Task 2</td></tr>
         </tbody>
       </table>
     </div>
     <p><strong>Task 2 — ‘Izhapiditham’ (Day 86):</strong> the six raced with their bodies wrapped in cling film, crawling to collect five coloured balls. <strong>Muhammed Azif finished first and won the task</strong>; behind him the order was Sreeraj second, Vipin third, Gautham fourth, Noby fifth and Neha last. As task winner, Azif held a winner's save and used it on Vipin, while Neha — last home — went into the Danger Zone and picked Noby as her challenge opponent. The challenge was a blindfolded maze: guided by a helper, each runner had to collect six body parts, assemble and dress the figure, and press the buzzer first. <strong>Neha won it — so Noby Binu is out of the race.</strong> He is still in the house and still in the Week 13 eviction pool; Aiswarya and Shijin judged the task.</p>
-    <p><strong>Task 3 — ‘Cold War’ (Day 87, today):</strong> the five remaining racers broke lemons out of ice blocks with forks, squeezed three shot glasses full by mouth and raced for the buzzer. <strong>Azif won the first round again</strong> — his second straight Round 1 win — with Sreeraj second, Vipin third and Neha fourth. <strong>Gautham finished last and is in the Danger Zone</strong>: his challenge round is still to be played, and the loser of it leaves the race, cutting the field to four.</p>
-    <p><strong>What is left:</strong> two tasks — Task 4 on Day 88 (Thursday 3 December) and Task 5 on Day 89 (Friday 4 December) — each with its challenge round. <strong>Nobody has won the ticket yet</strong>; the winner is expected to be decided in the Friday 4 December episode, when one housemate remains. This tracker is updated as results are reported.</p>`
+    <p><strong>Task 3 — ‘Cold War’ (Day 87):</strong> the five remaining racers broke lemons out of ice blocks with forks, squeezed three shot glasses full by mouth and raced for the buzzer. <strong>Azif won the first round again</strong> — his second straight Round 1 win — with Sreeraj second, Vipin third and Neha fourth. <strong>Gautham finished last and went into the Danger Zone.</strong></p>
+    <p><strong>Task 4 — ‘Bag Battle’ (Day 88):</strong> <strong>Muhammed Azif won the task</strong>, qualifying for the Ticket to Finale final. Aiswarya Madhu was in the Danger Zone and picked Vipin Das Nair as her opponent. And in the week's big twist, <strong>Noby Binu went to the Secret Room</strong> — he was not evicted. His earlier exit was from the Ticket to Finale race only, after losing the Task 2 challenge to Neha; the Secret Room move is a separate twist, not an eviction.</p>
+    <p><strong>Task 5 — ‘Varna Gopuram’ (Day 89):</strong> the housemates <strong>unanimously removed Vipin Das Nair from the race over unfair play</strong>, and Aiswarya Madhu returned to the race. Aiswarya then <strong>won Task 5 and qualified for the final</strong>. Neha Fathima was in the danger zone and chose Sreeraj K S as her opponent; the winner of their challenge, on an inclined surface while holding a rope, joins Aiswarya and Azif in the final — so the Ticket to Finale final has <strong>three</strong> housemates: <strong>Aiswarya Madhu, Muhammed Azif and the winner of the Neha vs Sreeraj challenge (TBA)</strong>.</p>
+    <p><strong>Day 90 — the Ticket to Finale final (TBA):</strong> the final airs today, Saturday 5 December 2026. This page will name the third finalist — and the ticket winner — once the episode airs.</p>
+    <p><strong>The winner is still to be decided.</strong> No reputable outlet has named a winner yet, and this page will name the winner only once it is decided on air. The grand finale is on Sunday 13 December 2026.</p>`
     ) +
     storySection(
       "What the Ticket Protects You From",
@@ -5865,7 +5864,7 @@ function renderMalayalam8TtfSections() {
       `<ul>
       <li><a href="/bigg-boss-malayalam-8-voting/"><strong>Bigg Boss Malayalam 8 voting (Week 13)</strong></a> — the live Week 13 Open Poll over all eight nominated housemates.</li>
       <li><a href="/bigg-boss-malayalam-8-winner-prediction/"><strong>Who will win Bigg Boss Malayalam 8?</strong></a> — the winner prediction over all eight, with the press-backed cases and its own Open Poll.</li>
-      <li><a href="/bigg-boss-malayalam-8-finale/"><strong>Bigg Boss Malayalam 8 grand finale</strong></a> — expected Sunday 13 December 2026, as reported: how to watch and the road there.</li>
+      <li><a href="/bigg-boss-malayalam-8-finale/"><strong>Bigg Boss Malayalam 8 grand finale</strong></a> — Sunday 13 December 2026: how to watch and the road there.</li>
       <li><a href="/bigg-boss-malayalam-winner-list/"><strong>Bigg Boss Malayalam winners list</strong></a> — every winner from Season 1 to Season 7, with the greatest-winner Open Poll.</li>
       <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
     </ul>`
@@ -5894,21 +5893,21 @@ function renderMalayalam8TtfFaq() {
         </div>
       </details>
       <details class="bb-faq-item">
-        <summary>Who is still in the Ticket to Finale race?</summary>
+        <summary>Who is in the Ticket to Finale final?</summary>
         <div class="bb-faq-body">
-          <p>Five housemates: Muhammed Azif — who has won both completed Round 1 tasks — Sreeraj K S, Vipin Das Nair, Neha Fathima and Gautham G Sasi. Gautham is in the Danger Zone, with his Task 3 challenge round still to play.</p>
+          <p>Three housemates: Aiswarya Madhu and Muhammed Azif, plus the winner of the Neha Fathima vs Sreeraj K S challenge — still to be decided. Azif won Tasks 2 and 4 and the Task 3 first round; Aiswarya returned to the race on Day 89 and won Task 5, ‘Varna Gopuram’; Neha, in the danger zone, chose Sreeraj as her opponent, and the winner of their challenge joins the final. The other four housemates — Gautham G Sasi, Vipin Das Nair, Shijin S and Noby Binu — are out of the race. The final airs on Day 90, Saturday 5 December 2026.</p>
         </div>
       </details>
       <details class="bb-faq-item">
         <summary>Who is out of the race — has anyone been evicted?</summary>
         <div class="bb-faq-body">
-          <p>No. Three housemates are out of the Ticket to Finale race — Aiswarya Madhu and Shijin S, who lost the Task 1 challenge round, and Noby Binu, who lost the Task 2 blindfolded-maze challenge to Neha Fathima. All three are out of the race only: they are still in the house, and all three still face the Week 13 eviction vote.</p>
+          <p>No. Four housemates are out of the Ticket to Finale race — Shijin S, who lost the Task 1 challenge round, Noby Binu, who lost the Task 2 blindfolded-maze challenge to Neha Fathima, Gautham G Sasi, and Vipin Das Nair, who was removed by unanimous housemate decision over unfair play on Day 89. Neha Fathima and Sreeraj K S are not out yet: one of them joins the final as the third finalist, and the loser is out. All of them are out of the race only: they are still in the house. Noby Binu went to the Secret Room on Day 88 — he was not evicted.</p>
         </div>
       </details>
       <details class="bb-faq-item">
         <summary>Has anyone won the Ticket to Finale yet?</summary>
         <div class="bb-faq-body">
-          <p>No. The ticket is decided only when one housemate remains at the end of the Days 85–89 race. The race has reached Task 3 — Azif won the Task 2 and Task 3 first rounds, and Gautham's Task 3 challenge is still to come — and Tasks 4 and 5 run on Thursday 3 and Friday 4 December, with the winner expected to be decided in the Friday episode.</p>
+          <p>No. The final is Aiswarya Madhu, Muhammed Azif and the winner of the Neha vs Sreeraj challenge (TBA), and the winner is still to be decided — no reputable outlet has named one. The race ran across Days 85 to 89 and all five tasks are done; the final airs on Day 90, Saturday 5 December 2026, and this page will name the winner only once it is decided on air. The grand finale is on Sunday 13 December 2026.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -15721,6 +15720,7 @@ export function renderBiggBossContestantsPage() {
         <li><strong>Left on medical grounds:</strong> Manish Goel (wild card, Week 11 — a severe leg injury; not a vote eviction)</li>
         <li><strong>Week 12 result:</strong> Love Gill evicted (Episode 85, 29 November 2026); Week 13 nominations confirmed in Monday's episode (30 November 2026) — eight nominated, captain Kanika Mann the only one safe</li>
         <li><strong>Captain:</strong> Kanika Mann, since 27 November 2026 (her second captaincy). Seven housemates have captained this season — the full record is on <a href="/bigg-boss-20-captain/">the captain page</a>.</li>
+        <li><strong>Weekend Ka Vaar host:</strong> Karan Johar hosts the episodes on Saturday 5 and Sunday 6 December 2026.</li>
       </ul>
     </section>
 
