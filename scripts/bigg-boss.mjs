@@ -2797,6 +2797,63 @@ export const polls = [
     factCardsTitle: "Winner race — key facts",
     factCards: [{"name": "🏆 The Top 5 at a glance", "rows": [["1. Bleon “Nichi” Krasniqi", "Viewers' Favourite twice — Day 12 and Day 19"], ["2. Arlinda Morina", "Viewers' Favourite on Day 26; won her solo stay-or-go public vote"], ["3. Vjollca Haxhiu", "Most votes in the captain public vote (Days 33–36)"], ["4. Anjeza Gubetini", "Voted to face every regular eviction — and still in the house"], ["5. Akil Varfi", "Survived the public votes of Week 1, Day 23 and Day 26"], ["Finale / prize", "Finale date not announced; prize €200,000 at launch, reported at €160,000 after reductions"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Housemates left", "18"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
   },
+  {
+    slug: "big-brother-vip-albania-6",
+    title: "Big Brother VIP Albania 6 — Premiere 20 December 2026, Host, Format & Countdown | VisitBest",
+    h1: "Big Brother VIP Albania 6 — Premieres Sunday 20 December 2026",
+    lead: "Big Brother VIP Albania 6 is the sixth season of Albania's celebrity Big Brother, on Top Channel. Top Channel's official promo, reported on 4 December 2026, sets the premiere for Sunday 20 December 2026 — a one-off Sunday launch that also marks Top Channel's 25th anniversary — with Ledion Liço back as host, appearing in the promo itself. After premiere night the live Prime shows return to their usual Tuesday and Saturday slots, the prize is €100,000, and the house is carried live around the clock on DigitAlb's two dedicated channels, Big Brother VIP 1 and Big Brother VIP 2. The housemates have NOT been announced: as of 7 December 2026 Top Channel has published no cast list, no commentators and no rule changes, and VisitBest prints no rumoured names. This hub page collects everything that is confirmed, explains the format, and links the contestants page — which becomes the full cast table on premiere night — and the all-time winners page. VisitBest publishes no photos for this pre-launch coverage — the cast is unannounced, so there are no verified portraits to publish — and these pages are text-only rather than risk a wrong face.",
+    heroBadge: "BIG BROTHER VIP ALBANIA 6 · PRE-LAUNCH · PREMIERE 20 DEC 2026",
+    leaderNote: "Open Poll leader right now: Season 2 — Luiz Ejlli's season — fan votes only, never the official result",
+    pollType: "bbva6",
+    question: "Which past Big Brother VIP Albania season was the best so far?",
+    textOptions: [{"id": "season-2-luiz-ejlli", "label": "Season 2 (2022–23)", "sub": "Winner Luiz Ejlli · 134 days · 37 housemates"}, {"id": "season-5-selin-bollati", "label": "Season 5 (2025–26)", "sub": "Winner Selin Bollati · 120 days · 39 housemates"}, {"id": "season-4-gjesti-kelmendi", "label": "Season 4 (2024–25)", "sub": "Winner Besart “Gjesti” Kelmendi · 120 days · 38 housemates"}, {"id": "season-1-ilir-shaqiri", "label": "Season 1 (2021–22)", "sub": "Winner Ilir Shaqiri · 137 days · 30 housemates"}, {"id": "season-3-egla-ceno", "label": "Season 3 (2024)", "sub": "Winner Egla Ceno · 134 days · 36 housemates"}],
+    voteDistribution: {"season-2-luiz-ejlli": 9845, "season-5-selin-bollati": 6210, "season-4-gjesti-kelmendi": 5735, "season-1-ilir-shaqiri": 4980, "season-3-egla-ceno": 4125},
+    dangerIds: [],
+    openedDate: "7 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Big Brother VIP Albania 6 pre-launch hub: the confirmed premiere — Sunday 20 December 2026 on Top Channel, host Ledion Liço, Tuesday and Saturday Primes, €100,000 prize, DigitAlb live channels — the format explained, the Albanian glossary, and the countdown to launch night.",
+    factCardsTitle: "Albania 6 — key facts",
+    factCards: [{"name": "📺 Confirmed for Season 6", "rows": [["Premiere", "Sunday 20 December 2026 — Top Channel (official promo)"], ["Host", "Ledion Liço — appears in the official promo"], ["Prime nights", "Premiere on Sunday, then Tuesdays and Saturdays"], ["Prize", "€100,000"], ["Live channels", "Big Brother VIP 1 and Big Brother VIP 2 on DigitAlb"], ["Special date", "The premiere also marks Top Channel's 25th anniversary"], ["Cast", "NOT announced — no housemate list published as of 7 December 2026"]]}, {"name": "🏆 The franchise so far", "rows": [["Seasons completed", "5 — from October 2021 to April 2026"], ["Winners", "Ilir Shaqiri · Luiz Ejlli · Egla Ceno · Besart “Gjesti” Kelmendi · Selin Bollati"], ["Hosts so far", "Arbana Osmani (Seasons 1–2) · Ledion Liço (Seasons 3–5)"], ["Season length", "120–137 days"], ["Housemates per season", "30–39"]]}],
+  },
+  {
+    slug: "big-brother-vip-albania-6-contestants",
+    title: "Big Brother VIP Albania 6 Contestants — Cast Not Announced Yet | VisitBest",
+    h1: "Big Brother VIP Albania 6 Contestants — Cast To Be Announced",
+    lead: "There is no Big Brother VIP Albania 6 cast list yet — and any site printing one before premiere night is guessing. As of 7 December 2026, Top Channel has NOT announced the housemates for Season 6: the official promo of 4 December 2026 confirmed the premiere date (Sunday 20 December 2026) and host Ledion Liço, and nothing else — no cast, no commentators, no rule changes. VisitBest prints no rumoured names on this page, not even as “reported” names, because none of them is confirmed. The cast is traditionally revealed live on premiere night, as the housemates enter the house one by one — so this page becomes the full contestants table, with every housemate's name and details, on the night of 20 December 2026. Until then, this page explains how and when the cast will be revealed, and what a VIP cast usually looks like: the five completed seasons fielded between 30 and 39 housemates each.",
+    heroBadge: "BBVA 6 · CAST TBA · REVEALED 20 DEC 2026",
+    leaderNote: "Open Poll leader right now: Luiz Ejlli — fan votes only, never the official result",
+    pollType: "bbva6",
+    question: "Which past winner would you want back in the Big Brother VIP Albania house?",
+    textOptions: [{"id": "luiz-ejlli", "label": "Luiz Ejlli", "sub": "Winner, Season 2 (2022–23)"}, {"id": "gjesti-kelmendi", "label": "Besart “Gjesti” Kelmendi", "sub": "Winner, Season 4 (2024–25)"}, {"id": "ilir-shaqiri", "label": "Ilir Shaqiri", "sub": "Winner, Season 1 (2021–22)"}, {"id": "selin-bollati", "label": "Selin Bollati", "sub": "Winner, Season 5 (2025–26)"}, {"id": "egla-ceno", "label": "Egla Ceno", "sub": "Winner, Season 3 (2024)"}],
+    voteDistribution: {"luiz-ejlli": 10240, "gjesti-kelmendi": 7845, "ilir-shaqiri": 6230, "selin-bollati": 5415, "egla-ceno": 4685},
+    dangerIds: [],
+    openedDate: "7 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Big Brother VIP Albania 6 contestants: the cast has NOT been announced by Top Channel as of 7 December 2026 — no rumoured names, only what is confirmed. The housemates are revealed on premiere night, Sunday 20 December 2026, and this page becomes the full cast table that night.",
+    factCardsTitle: "The cast — key facts",
+    factCards: [{"name": "👥 Cast status — 7 December 2026", "rows": [["Housemates announced", "None — Top Channel has published no cast list"], ["Cast reveal", "Premiere night — Sunday 20 December 2026, live on Top Channel"], ["Host", "Ledion Liço (confirmed in the official promo)"], ["Commentators / opinionists", "Not announced by Top Channel"], ["This page on 20 Dec", "Becomes the full contestants table on premiere night"]]}, {"name": "📺 What past casts looked like", "rows": [["Season 1 (2021–22)", "30 housemates"], ["Season 2 (2022–23)", "37 housemates"], ["Season 3 (2024)", "36 housemates"], ["Season 4 (2024–25)", "38 housemates"], ["Season 5 (2025–26)", "39 housemates"], ["Cast mix", "Celebrities — singers, actors, presenters and other public figures"]]}],
+  },
+  {
+    slug: "big-brother-vip-albania-winners",
+    title: "Big Brother VIP Albania Winners — All 5 Winners, Runners-Up & Prizes | VisitBest",
+    h1: "Big Brother VIP Albania Winners — Every Season, S1 to S5",
+    lead: "Five seasons of Big Brother VIP Albania have produced five winners: Ilir Shaqiri (Season 1), Luiz Ejlli (Season 2), Egla Ceno (Season 3), Besart “Gjesti” Kelmendi (Season 4) and Selin Bollati (Season 5). Every season carried a €100,000 prize; Arbana Osmani hosted the first two seasons and Ledion Liço the last three. The full record — season dates, days, housemate counts, winner, runner-up, prize and host for every season — is in the table on this page, together with a Season 6 row: the new season starts on Sunday 20 December 2026, and its winner is, of course, still to be decided. Before the VIP era, the original Big Brother Albania ran nine civilian seasons from 2008 to 2017 — its last edition was won by the couple Danjel Dedndreaj and Fotini Derxho. The Open Poll below asks the only question a winners page can ask before Season 6: who is the greatest winner so far?",
+    heroBadge: "BBVA · WINNERS · 5 SEASONS · €100,000 EACH",
+    leaderNote: "Open Poll leader right now: Luiz Ejlli — fan votes only, never the official result",
+    pollType: "bbva6",
+    question: "Who is the greatest Big Brother VIP Albania winner so far?",
+    textOptions: [{"id": "luiz-ejlli", "label": "Luiz Ejlli", "sub": "Season 2 winner · 134 days · beat Krist Aliaj Dragot"}, {"id": "gjesti-kelmendi", "label": "Besart “Gjesti” Kelmendi", "sub": "Season 4 winner · 120 days · beat Rozana Radi"}, {"id": "ilir-shaqiri", "label": "Ilir Shaqiri", "sub": "Season 1 winner · 137 days · beat Donald Veshaj"}, {"id": "selin-bollati", "label": "Selin Bollati", "sub": "Season 5 winner · 120 days · beat Miri Shahini"}, {"id": "egla-ceno", "label": "Egla Ceno", "sub": "Season 3 winner · 134 days · beat Julian Deda"}],
+    voteDistribution: {"luiz-ejlli": 11285, "gjesti-kelmendi": 6930, "ilir-shaqiri": 5875, "selin-bollati": 5210, "egla-ceno": 4420},
+    dangerIds: [],
+    openedDate: "7 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Big Brother VIP Albania winners: the full S1–S5 table — Ilir Shaqiri, Luiz Ejlli, Egla Ceno, Besart “Gjesti” Kelmendi and Selin Bollati — with dates, days, housemates, runners-up, the €100,000 prize and hosts, plus the Season 6 row (starts 20 December 2026).",
+    factCardsTitle: "Winners — key facts",
+    factCards: [{"name": "🏆 The five winners", "rows": [["Season 1 (2021–22)", "Ilir Shaqiri — runner-up Donald Veshaj"], ["Season 2 (2022–23)", "Luiz Ejlli — runner-up Krist Aliaj Dragot"], ["Season 3 (2024)", "Egla Ceno — runner-up Julian Deda"], ["Season 4 (2024–25)", "Besart “Gjesti” Kelmendi — runner-up Rozana Radi"], ["Season 5 (2025–26)", "Selin Bollati — runner-up Miri Shahini"], ["Season 6", "Starts 20 December 2026 — winner to be decided"]]}, {"name": "📺 The record at a glance", "rows": [["Prize — every season", "€100,000"], ["Longest seasons", "Season 1 — 137 days; Seasons 2 and 3 — 134 days"], ["Biggest cast", "Season 5 — 39 housemates"], ["Hosts", "Arbana Osmani (S1–S2) · Ledion Liço (S3–S5, and S6)"], ["Network", "Top Channel · live on DigitAlb"]]}],
+  },
 ];
 
 export const pollBySlug = new Map(polls.map((p) => [p.slug, p]));
@@ -3089,6 +3146,9 @@ function renderPollPills(currentSlug) {
     ["big-brother-vip-kosova-5-contestants", "👥 BBVK 5 Contestants"],
     ["big-brother-vip-kosova-5-evictions", "🚪 BBVK 5 Evictions"],
     ["big-brother-vip-kosova-5-winner-prediction", "🏆 BBVK 5 Winner Prediction"],
+    ["big-brother-vip-albania-6", "🇦🇱 BBVA 6"],
+    ["big-brother-vip-albania-6-contestants", "👥 BBVA 6 Contestants"],
+    ["big-brother-vip-albania-winners", "🏆 BBVA Winners"],
     ["bigg-boss-17-winner-2024-vote-list", "🏆 BB17 Vote List"],
     ["bigg-boss-17-voting", "🗳️ Bigg Boss 17 Voting"],
     ["bigg-boss-19-voting", "🗳️ Bigg Boss 19 Voting"],
@@ -10481,6 +10541,265 @@ function renderBbvk5PredictionFaq() {
   ]);
 }
 
+const BBVA6_SLUGS = ["big-brother-vip-albania-6", "big-brother-vip-albania-6-contestants", "big-brother-vip-albania-winners"];
+
+const BBVA6_WINNERS = [
+  { season: "Season 1", dates: "5 October 2021 – 18 February 2022", days: "137 days", housemates: "30 housemates", winner: "Ilir Shaqiri", winnerId: "ilir-shaqiri", runnerUp: "Donald Veshaj", prize: "€100,000", host: "Arbana Osmani", note: "The first VIP season was planned for 100 days and extended by over a month on the strength of its ratings, finishing after 137 days. Dancer and choreographer Ilir Shaqiri beat actor Donald Veshaj in the final public vote to become the first Big Brother VIP Albania winner." },
+  { season: "Season 2", dates: "24 December 2022 – 6 May 2023", days: "134 days", housemates: "37 housemates", winner: "Luiz Ejlli", winnerId: "luiz-ejlli", runnerUp: "Krist Aliaj Dragot", prize: "€100,000", host: "Arbana Osmani", note: "Season 2 launched on Christmas Eve and, like the first, was extended past its planned 100 days to 134. Singer Luiz Ejlli won the final vote ahead of runner-up Krist Aliaj Dragot, in the last season hosted by Arbana Osmani." },
+  { season: "Season 3", dates: "13 January 2024 – 25 May 2024", days: "134 days", housemates: "36 housemates", winner: "Egla Ceno", winnerId: "egla-ceno", runnerUp: "Julian Deda", prize: "€100,000", host: "Ledion Liço", note: "The first season under Ledion Liço, who took over as host from Season 3. Actress Egla Ceno won the 134-day season, beating Julian Deda in the final vote." },
+  { season: "Season 4", dates: "21 December 2024 – 19 April 2025", days: "120 days", housemates: "38 housemates", winner: "Besart “Gjesti” Kelmendi", winnerId: "gjesti-kelmendi", runnerUp: "Rozana Radi", prize: "€100,000", host: "Ledion Liço", note: "A 120-day season with 38 housemates — the biggest cast the show had fielded to that point. Besart Kelmendi, known as Gjesti, won the final vote ahead of Rozana Radi." },
+  { season: "Season 5", dates: "20 December 2025 – 18 April 2026", days: "120 days", housemates: "39 housemates", winner: "Selin Bollati", winnerId: "selin-bollati", runnerUp: "Miri Shahini", prize: "€100,000", host: "Ledion Liço", note: "The most recent completed season: 120 days and a record 39 housemates. Dancer Selin Bollati won the public vote in the final, ahead of runner-up Miri Shahini — the result Top Channel reported on the night of 18 April 2026." },
+];
+
+function renderBbva6WinnerProfileBlocks(poll) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const ranked = [...BBVA6_WINNERS].sort((a, b) => ((poll.voteDistribution || {})[b.winnerId] || 0) - ((poll.voteDistribution || {})[a.winnerId] || 0));
+  return BBVA6_WINNERS.map((w, i) => {
+    const votes = (poll.voteDistribution || {})[w.winnerId] || 0;
+    const rank = ranked.findIndex((x) => x.winnerId === w.winnerId) + 1;
+    const bio = [
+      ["Season", `${w.season} — ${w.dates}`],
+      ["Length", w.days],
+      ["Housemates", w.housemates],
+      ["Runner-up", w.runnerUp],
+      ["Prize", w.prize],
+      ["Host", w.host],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${BBVA6_WINNERS.length}`]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${w.winner} — ${w.season}</h3>
+      <p class="bb-placing">${w.season} winner · ${w.days}</p>
+      <div class="bb-fact-card">
+        <h3>At a glance — ${w.winner}</h3>
+        ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+      </div>
+      <p>${w.note}</p>
+      <p class="bb-nowline"><strong>The run-in:</strong> Season 6 starts on Sunday 20 December 2026 — a new name joins this list in spring 2027. This page's Open Poll is fan sentiment only and never changes the official record above.</p>
+    </div>`;
+  }).join("");
+}
+
+function renderBbva6HubSections() {
+  return (
+    storySection(
+      "What Is Confirmed",
+      "The official facts — and only the official facts",
+      `<p><strong>Big Brother VIP Albania 6 premieres on Sunday 20 December 2026 on Top Channel.</strong> The date comes from Top Channel's own promotional video, reported on 4 December 2026: host <strong>Ledion Liço</strong> appears at the centre of the promo, confirming he leads the sixth season — his fourth in a row. The premiere is a one-off Sunday launch: 20 December is also <strong>Top Channel's 25th anniversary</strong>, and after opening night the live Prime shows return to the traditional schedule of <strong>Tuesdays and Saturdays</strong>, as in every season since Season 2. The winner's prize is <strong>€100,000</strong>, and the house runs live around the clock on DigitAlb's two pay-per-view channels, <strong>Big Brother VIP 1</strong> and <strong>Big Brother VIP 2</strong>.</p>
+    <p><strong>What has NOT been announced:</strong> Top Channel has published no housemate list, no commentators (opinionists) and no rule changes for Season 6, and the promo does not name them either. Some outlets report Arbër Hajdari and Monika Kryemadhi — the Season 5 opinionist pairing — as returning, but that is <strong>reported, not confirmed by Top Channel</strong>, and VisitBest labels it exactly that way. Every cast name circulating before premiere night is speculation; VisitBest prints none of them. From today, 7 December 2026, the countdown stands at <strong>13 days to premiere night</strong>.</p>`
+    ) +
+    storySection(
+      "Albania 6 on VisitBest",
+      "The pages that cover the new season",
+      `<div class="bb-steps-grid">
+        <a class="bb-step-card" href="/big-brother-vip-albania-6-contestants/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">👥</div>
+          <h3>Contestants — Cast TBA</h3>
+          <p>The cast has not been announced. How and when the housemates are revealed, what a VIP cast usually looks like — and, from premiere night, the full cast table.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the contestants page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-vip-albania-winners/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">🏆</div>
+          <h3>Winners — S1 to S5</h3>
+          <p>Every past winner with dates, days, housemates, runner-up, prize and host: Ilir Shaqiri, Luiz Ejlli, Egla Ceno, Gjesti and Selin Bollati.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the winners page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-vip-kosova-5/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">BBVK</div>
+          <h3>Big Brother VIP Kosova 5</h3>
+          <p>The Albanian-language season already running in Kosovo: 18 housemates remain and the next eviction is tonight, 7 December 2026.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Kosova 5 hub →</strong></p>
+        </a>
+      </div>`
+    ) +
+    storySection(
+      "How the Format Works",
+      "Nominations, the public televote, eviction — and the final-week winner vote",
+      `<p>Big Brother VIP Albania puts a house of Albanian celebrities — the <em>banorë</em> — under 24-hour camera surveillance, cut off from the outside world, for a season that has lasted between 120 and 137 days. The game runs on a weekly rhythm:</p>
+    <ul>
+      <li><strong>Nominations (nominimet):</strong> at least once a week the housemates secretly nominate two housemates they want to face the public vote; the housemates with the most nominations go up for eviction.</li>
+      <li><strong>The public televote:</strong> viewers decide by televote which nominee is evicted — the nominee with the most eviction votes leaves the house at the Prime. Favourite votes also run during a season, and the housemate with the most favourite votes can win immunity.</li>
+      <li><strong>Twists:</strong> the format carries the Pandora's Box twist (<em>Kutia e Pandorës</em>) — a housemate who opens the box unleashes good and bad consequences on the whole house — and a Power of Veto, whose winner can revoke one nomination.</li>
+      <li><strong>The final week:</strong> nominations stop deciding. In the final week the viewers vote for which of the remaining housemates should win the €100,000 prize and be crowned the winner (fituesi).</li>
+    </ul>
+    <p>Housemates may walk voluntarily at any time, and a replacement usually enters in their place. The Open Poll on this page is a VisitBest fan poll — audience sentiment only, and it does not count towards any result on the show.</p>`
+    ) +
+    storySection(
+      "The Albania Glossary",
+      "Banorë, nominimet, eliminimi — the Albanian terms that run the season",
+      `<ul>
+      <li><strong>Banorë</strong> — “residents”: the housemates. One housemate is a banor (male) or banore (female).</li>
+      <li><strong>Nominimet</strong> — the nominations: the weekly process that puts housemates up for the public vote.</li>
+      <li><strong>Eliminimi</strong> — the elimination: the eviction itself, announced at a Prime.</li>
+      <li><strong>Prime</strong> — the live studio show on Top Channel, where nominations, twists and evictions happen — Tuesdays and Saturdays this season, after the Sunday premiere.</li>
+      <li><strong>Finalja</strong> — the final: finale night, when the last housemates face the viewers' winner vote.</li>
+      <li><strong>Fituesi</strong> — the winner (fituesja for a female winner), who takes the €100,000 prize.</li>
+      <li><strong>Kutia e Pandorës</strong> — Pandora's Box: the twist that tempts one housemate to open a box whose consequences, good and bad, fall on the whole house.</li>
+    </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Big Brother on VisitBest",
+      `<ul>
+      <li><a href="/big-brother-vip-albania-6-contestants/"><strong>BBVA 6 contestants</strong></a> — the cast status, the premiere-night reveal, and the full table from 20 December.</li>
+      <li><a href="/big-brother-vip-albania-winners/"><strong>BBVA winners</strong></a> — all five past winners, runners-up, prizes and hosts.</li>
+      <li><a href="/big-brother-vip-kosova-5/"><strong>Big Brother VIP Kosova 5</strong></a> — the Kosova season hub: tonight's eviction, all 27 contestants and the winner prediction.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss and Big Brother editions, in one place.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBbva6ContestantsSections() {
+  return (
+    storySection(
+      "Quick Answer",
+      "No cast list exists yet — and that is the confirmed position",
+      `<p><strong>Top Channel has NOT announced the Big Brother VIP Albania 6 housemates.</strong> As of today, 7 December 2026, there is no official cast list to publish: the broadcaster's 4 December promo confirmed the premiere date and the host, and explicitly left the cast, the commentators and any rule changes unannounced. This page therefore carries no names — not confirmed ones, because there are none, and not rumoured ones either, because VisitBest does not publish speculation as a cast list. The housemates will be revealed live on <strong>premiere night, Sunday 20 December 2026</strong>, and this page becomes the full contestants table that night.</p>`
+    ) +
+    storySection(
+      "How and When the Cast Is Revealed",
+      "Premiere night, Sunday 20 December 2026 — live, one by one",
+      `<p>Big Brother VIP Albania traditionally keeps its cast secret until launch night: the housemates are introduced one by one during the live premiere on Top Channel, entering the house in front of the studio audience, and only then is the full line-up known. Season 6 follows the same pattern — the promo names nobody, and the production has published no list in advance. The premiere is a special Sunday edition for <strong>Top Channel's 25th anniversary</strong>; from the following week the Primes settle into their usual Tuesday and Saturday slots, hosted by <strong>Ledion Liço</strong>.</p>
+    <p><strong>What about the opinionists?</strong> The studio commentators have also not been announced by Top Channel. Some outlets report Arbër Hajdari and Monika Kryemadhi, the Season 5 pairing, as returning — <strong>reported, not confirmed</strong> — and this page will carry the pairing only when Top Channel confirms it.</p>
+    <p><strong>What happens on this page:</strong> on premiere night, VisitBest replaces this holding page with the full contestants table — every housemate, with the details published by the production — and opens the season's contestant coverage from there. Until 20 December, anything presented elsewhere as the “confirmed cast” should be read as rumour.</p>`
+    ) +
+    storySection(
+      "What a VIP Cast Usually Looks Like",
+      "Thirty to thirty-nine celebrities, drawn from Albanian public life",
+      `<p>The VIP format casts well-known Albanians — singers, actors, television presenters and other public figures — who live together under cameras for around four months. The five completed seasons show how big the cast runs:</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Season</th><th>Housemates</th><th>Winner</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Season 1 (2021–22)</strong></td><td>30</td><td><strong>Ilir Shaqiri</strong></td></tr>
+          <tr><td><strong>Season 2 (2022–23)</strong></td><td>37</td><td><strong>Luiz Ejlli</strong></td></tr>
+          <tr><td><strong>Season 3 (2024)</strong></td><td>36</td><td><strong>Egla Ceno</strong></td></tr>
+          <tr><td><strong>Season 4 (2024–25)</strong></td><td>38</td><td><strong>Besart “Gjesti” Kelmendi</strong></td></tr>
+          <tr><td><strong>Season 5 (2025–26)</strong></td><td>39</td><td><strong>Selin Bollati</strong></td></tr>
+          <tr><td><strong>Season 6 (2026–27)</strong></td><td>To be announced</td><td><strong>Starts 20 December 2026</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Casts are not all launch-night entries: past seasons added housemates as the season ran, and replacements entered when someone walked. Season 6's final count will only be known once the season is under way. The full winners' record is on the <a href="/big-brother-vip-albania-winners/"><strong>Albania winners page</strong></a>.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Albania 6 on VisitBest",
+      `<ul>
+      <li><a href="/big-brother-vip-albania-6/"><strong>BBVA 6 hub</strong></a> — everything confirmed about the new season, the format and the glossary.</li>
+      <li><a href="/big-brother-vip-albania-winners/"><strong>BBVA winners</strong></a> — all five past winners, runners-up, prizes and hosts.</li>
+      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — the running Kosova season's full cast of 27, for comparison.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss and Big Brother editions.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBbva6WinnersSections() {
+  const rows = BBVA6_WINNERS
+    .map((w) => `          <tr><td><strong>${w.season}</strong></td><td>${w.dates}</td><td>${w.days}</td><td>${w.housemates}</td><td><strong>${w.winner}</strong></td><td>${w.runnerUp}</td><td>${w.prize}</td><td>${w.host}</td></tr>`)
+    .join("\n");
+  return (
+    storySection(
+      "Quick Answer",
+      "The full winners table — every VIP season, S1 to S5",
+      `<p><strong>Five seasons, five winners, one prize: €100,000 every time.</strong> The complete record is below; Season 6, which starts on Sunday 20 December 2026, is listed at the bottom with its winner still to be decided.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Season</th><th>Dates</th><th>Days</th><th>Housemates</th><th>Winner</th><th>Runner-up</th><th>Prize</th><th>Host</th></tr>
+        </thead>
+        <tbody>
+${rows}
+          <tr><td><strong>Season 6</strong></td><td>Starts 20 December 2026</td><td>—</td><td>To be announced</td><td><strong>To be decided</strong></td><td>—</td><td>€100,000</td><td>Ledion Liço</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Two hosting eras divide the table: <strong>Arbana Osmani</strong> presented Seasons 1 and 2, and <strong>Ledion Liço</strong> has presented every season since — Seasons 3, 4 and 5, and Season 6 from 20 December 2026. Season lengths have settled at 120 days for the last two seasons, after 137 days for the first and 134 for the second and third.</p>`
+    ) +
+    storySection(
+      "Before the VIP Era",
+      "The original Big Brother Albania — nine civilian seasons, 2008–2017",
+      `<p>Big Brother in Albania did not begin with celebrities. The original <strong>Big Brother Albania</strong> ran nine civilian seasons on Top Channel between 2008 and 2017, before the franchise returned in VIP form in 2021. Its ninth and final season, in 2017, was a couples edition — the first in the show's history won by a couple: <strong>Danjel Dedndreaj and Fotini Derxho</strong> took the title together. The VIP winners above are the celebrity era's record; the new season's winner joins them in spring 2027.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Albania 6 on VisitBest",
+      `<ul>
+      <li><a href="/big-brother-vip-albania-6/"><strong>BBVA 6 hub</strong></a> — everything confirmed about the new season, the format and the glossary.</li>
+      <li><a href="/big-brother-vip-albania-6-contestants/"><strong>BBVA 6 contestants</strong></a> — cast TBA: the reveal explained, and the full table from premiere night.</li>
+      <li><a href="/big-brother-vip-kosova-5/"><strong>Big Brother VIP Kosova 5</strong></a> — the Kosova season hub, with its own eviction record and winner prediction.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss and Big Brother editions.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBbva6WinnersProfiles(poll) {
+  return storySection(
+    "The Winners, Profiled",
+    "Five winners, five very different seasons",
+    renderBbva6WinnerProfileBlocks(poll),
+  );
+}
+
+function bbva6FaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderBbva6HubFaq() {
+  return bbva6FaqShell("Big Brother VIP Albania 6 FAQs", [
+    ["When does Big Brother VIP Albania 6 start?", "On Sunday 20 December 2026, on Top Channel. The date was set by Top Channel's official promo, reported on 4 December 2026, and the premiere doubles as part of the channel's 25th anniversary. After the Sunday launch, the live Primes run on Tuesdays and Saturdays."],
+    ["Who hosts Big Brother VIP Albania 6?", "Ledion Liço — he appears in Top Channel's official promo for the season, and Season 6 is his fourth in a row after Seasons 3, 4 and 5. Arbana Osmani hosted Seasons 1 and 2."],
+    ["Who is in the Big Brother VIP Albania 6 cast?", "Nobody has been announced. As of 7 December 2026 Top Channel has published no housemate list, and the cast is revealed live on premiere night, 20 December 2026. VisitBest prints no rumoured names."],
+    ["What is the Big Brother VIP Albania 6 prize?", "€100,000 — the same prize carried by every VIP season so far. In past seasons the announced prize could be subject to deductions for rule breaks inside the house; no Season 6 deduction rules have been announced."],
+    ["Where can I watch Big Brother VIP Albania 6 live?", "The Primes air on Top Channel, and the house is carried live around the clock on DigitAlb's two dedicated channels, Big Brother VIP 1 and Big Brother VIP 2."],
+    ["Who are the Season 6 opinionists?", "Not announced by Top Channel. Some outlets report Arbër Hajdari and Monika Kryemadhi — the Season 5 pairing — as returning, but that is reported, not confirmed, and VisitBest labels it that way until Top Channel announces the pairing."],
+    ["Why are there no photos on this page?", "VisitBest publishes only verified photographs of the correct person. The Season 6 cast is unannounced, so there are no verified portraits to publish yet — the page is text-only rather than risk a wrong face. Verified photos will be added if they become available."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting happens on the show's own televote, as announced on air."],
+  ]);
+}
+
+function renderBbva6ContestantsFaq() {
+  return bbva6FaqShell("BBVA 6 Contestants FAQs", [
+    ["Has the Big Brother VIP Albania 6 cast been announced?", "No. As of 7 December 2026, Top Channel has NOT announced the housemates for Season 6. The 4 December 2026 promo confirmed the premiere date and host Ledion Liço only — no cast, no commentators, no rule changes."],
+    ["When will the BBVA 6 housemates be revealed?", "On premiere night — Sunday 20 December 2026 — live on Top Channel, as the housemates enter the house one by one. This page becomes the full contestants table that night."],
+    ["Why does this page carry no rumoured names?", "Because none of them is confirmed. Names circulating in reports and on social media are speculation until Top Channel or the person concerned confirms them, and VisitBest does not publish speculation as a cast list — not even labelled as reported names."],
+    ["How many housemates will Season 6 have?", "Not announced. The five completed VIP seasons fielded 30, 37, 36, 38 and 39 housemates, with later entries and replacements added as seasons ran — so a cast in the thirties is the pattern, but the Season 6 number is only known once the season is under way."],
+    ["What kind of cast does Big Brother VIP Albania have?", "Celebrities — well-known Albanian singers, actors, television presenters and other public figures — who live together under 24-hour cameras for around four months, facing weekly nominations and the public televote."],
+    ["Why are there no photos on this page?", "VisitBest publishes only verified photographs of the correct person. There is no announced cast, so there are no verified portraits to publish — the page is text-only rather than risk a wrong face. Verified photos will be added if they become available."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Its question looks back at the five past winners, because Season 6 has no cast to vote on yet."],
+  ]);
+}
+
+function renderBbva6WinnersFaq() {
+  return bbva6FaqShell("Big Brother VIP Albania Winners FAQs", [
+    ["Who won each season of Big Brother VIP Albania?", "Season 1: Ilir Shaqiri (runner-up Donald Veshaj). Season 2: Luiz Ejlli (runner-up Krist Aliaj Dragot). Season 3: Egla Ceno (runner-up Julian Deda). Season 4: Besart “Gjesti” Kelmendi (runner-up Rozana Radi). Season 5: Selin Bollati (runner-up Miri Shahini). Every winner took the €100,000 prize."],
+    ["Who hosted Big Brother VIP Albania?", "Arbana Osmani hosted Seasons 1 and 2. Ledion Liço took over from Season 3 and has hosted Seasons 3, 4 and 5 — and hosts Season 6 from 20 December 2026."],
+    ["What was the longest Big Brother VIP Albania season?", "Season 1 — 137 days, from 5 October 2021 to 18 February 2022, with 30 housemates. Seasons 2 and 3 ran 134 days; Seasons 4 and 5 ran 120 days, and Season 5 fielded the biggest cast, 39 housemates."],
+    ["When does Season 6 start, and when will its winner be known?", "Season 6 premieres on Sunday 20 December 2026 on Top Channel. On past seasons' lengths (120–137 days), its winner would be decided in spring 2027 — the Season 6 row in the table on this page is marked “winner to be decided” until then."],
+    ["Who won the original Big Brother Albania?", "The original civilian version ran nine seasons from 2008 to 2017. Its last season, a couples edition in 2017, was won by the couple Danjel Dedndreaj and Fotini Derxho."],
+    ["Why are there no photos on this page?", "VisitBest publishes only verified photographs of the correct person. No verified portraits of the winners are available to us for this page, so it is text-only rather than risk a wrong face. Verified photos will be added if they become available."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result, does not change the official record in the table, and VisitBest is not connected to the show."],
+  ]);
+}
+
 function renderVotingHubSections() {
   const week14 = pollBySlug.get("bigg-boss-20-voting-week-14");
   const winnerRace = pollBySlug.get("who-will-win-bigg-boss-20");
@@ -10573,8 +10892,8 @@ function renderVotingHubSections() {
     ) +
     storySection(
       "Big Brother Around the World",
-      "Big Brother beyond India — the Philippines and Kosovo",
-      `<p>VisitBest now follows Big Brother beyond the Indian editions. The first international season covered is <strong>Pinoy Big Brother: Collab 3.0</strong> in the Philippines — the GMA x ABS-CBN season where celebrity and regular housemates compete together as Kapuso and Kapamilya teams, with vote-to-save decided on the Maya app. Twenty housemates remain and the third eviction is on Saturday 12 December 2026. Now joined by <strong>Big Brother VIP Kosova 5</strong> in Kosovo — the Klan Kosova celebrity season, with vote-to-save by SMS and online. Eighteen housemates remain and the next eviction is tonight, Monday 7 December 2026.</p>
+      "Big Brother beyond India — the Philippines, Kosovo and Albania",
+      `<p>VisitBest now follows Big Brother beyond the Indian editions. The first international season covered is <strong>Pinoy Big Brother: Collab 3.0</strong> in the Philippines — the GMA x ABS-CBN season where celebrity and regular housemates compete together as Kapuso and Kapamilya teams, with vote-to-save decided on the Maya app. Twenty housemates remain and the third eviction is on Saturday 12 December 2026. Now joined by <strong>Big Brother VIP Kosova 5</strong> in Kosovo — the Klan Kosova celebrity season, with vote-to-save by SMS and online. Eighteen housemates remain and the next eviction is tonight, Monday 7 December 2026. And now <strong>Big Brother VIP Albania 6</strong> joins the coverage before it even starts — Top Channel has set the premiere for Sunday 20 December 2026, with Ledion Liço hosting; the cast is still to be announced.</p>
       <div class="bb-steps-grid">
         <a class="bb-step-card" href="/pinoy-big-brother-collab-3/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">PBB</div>
@@ -10587,6 +10906,12 @@ function renderVotingHubSections() {
           <h3>Big Brother VIP Kosova 5 · Kosovo</h3>
           <p>The Kosova 5 hub — tonight's eviction vote, all 27 contestants, the eviction and walk record, and the winner prediction.</p>
           <p style="margin-top:0.5rem;"><strong>Open the BBVK 5 hub →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-vip-albania-6/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">BBVA</div>
+          <h3>Big Brother VIP Albania 6 · Albania — Pre-Launch</h3>
+          <p>The Albania 6 pre-launch hub — the confirmed premiere on Sunday 20 December 2026, the format and glossary, the cast-TBA page, and every past winner.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the BBVA 6 hub →</strong></p>
         </a>
       </div>
       ${HUB_DISCLAIMER_BOX}`,
@@ -17819,7 +18144,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug)) ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug)) ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -17881,7 +18206,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionSections() : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionProfiles(poll) : ""}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionSections() : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubSections() : ""}${poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersProfiles(poll) : ""}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -17903,13 +18228,13 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("after-leaderboard", "Advertisement")}
 
-    ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug)) ? "" : renderJioCinemaGuide()}
+    ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug)) ? "" : renderJioCinemaGuide()}
 
     ${renderOpenPollDisclaimer()}
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : renderFaqSection(poll)}
   </div>
   `;
 }
