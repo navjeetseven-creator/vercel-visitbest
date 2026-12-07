@@ -2702,6 +2702,101 @@ export const polls = [
     factCardsTitle: "Winner race — key facts",
     factCards: [{"name": "🏆 The Top 5 at a glance", "rows": [["1. Nathan Garcia (Kapamilya)", "Topped the official Kapamilya save vote twice — 54.6% and 54.93%"], ["2. Primo Alterado (Kapamilya)", "Second in both official tallies — 43.8% and 41.08%"], ["3. Mikee Quintos (Kapuso)", "Topped the Kapuso tally in Eviction 1 — 40.7%"], ["4. Raheel Bhyria (Kapuso)", "Topped the Kapuso tally in Eviction 2 — 39.65%"], ["5. Winwyn Marquez (Kapuso)", "Never nominated in the first three rounds"], ["Finale / prize", "Neither the finale date nor the Big Winner prize has been announced"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Housemates left", "20"], ["Official vote", "Vote to save — Maya app only"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"]]}],
   },
+  {
+    slug: "big-brother-vip-kosova-5",
+    title: "Big Brother VIP Kosova 5 — Voting, Contestants, Evictions & Winner Prediction | VisitBest",
+    h1: "Big Brother VIP Kosova 5 — Voting, Contestants, Evictions & Updates",
+    lead: "Big Brother VIP Kosova 5 is the fifth season of Kosovo's celebrity Big Brother, on Klan Kosova with hosts Alaudin Hamiti and Jonida Vokshi. The season premiered on Friday 30 October 2026 at 21:00 — the house itself opened a day earlier, on 29 October — with live Prime shows every Monday and Friday at 21:00 and the companion show Big Talk Kosova. Twenty-one housemates entered at the launch and six more have joined since, 27 in total; six have been evicted and three have walked, so 18 remain. Tonight, Monday 7 December (Day 40), Anjeza Gubetini, Sharr Braina and Shqiponja Mustafaj face the public vote. Official voting is vote-to-save, by SMS and online at vote.klankosova.tv. This hub page links VisitBest's Kosova 5 coverage: the voting page for tonight's eviction, the full contestants list, the eviction and walk record, and the winner prediction. VisitBest publishes no photos of this season's housemates — no verified portraits are available to us — so these pages are text-only rather than risk a wrong face.",
+    heroBadge: "BIG BROTHER VIP KOSOVA 5 · 18 HOUSEMATES REMAIN",
+    leaderNote: "Open Poll leader right now: Nichi — fan votes only, never the official result",
+    pollType: "bbvk5",
+    question: "Who is your early favourite to win Big Brother VIP Kosova 5?",
+    textOptions: [{"id": "nichi", "label": "Bleon “Nichi” Krasniqi", "sub": "Rapper · Viewers' Favourite twice"}, {"id": "arlinda-morina", "label": "Arlinda Morina", "sub": "Film director · Viewers' Favourite on Day 26"}, {"id": "vjollca-haxhiu", "label": "Vjollca Haxhiu", "sub": "Singer · Won the captain public vote"}, {"id": "anjeza-gubetini", "label": "Anjeza Gubetini", "sub": "TV presenter · Survived every public vote so far"}, {"id": "akil-varfi", "label": "Akil Varfi", "sub": "Actor & comedian · Survived three public votes"}],
+    voteDistribution: {"nichi": 8124, "arlinda-morina": 6945, "vjollca-haxhiu": 5730, "anjeza-gubetini": 4812, "akil-varfi": 3564},
+    dangerIds: [],
+    openedDate: "7 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Big Brother VIP Kosova 5 hub: voting, contestants, evictions and winner prediction for the Klan Kosova season — 27 housemates, 18 remain, Anjeza, Sharr and Shqiponja face tonight's vote-to-save, primes Mondays and Fridays at 21:00.",
+    factCardsTitle: "Kosova 5 — key facts",
+    factCards: [{"name": "🗳️ The season right now", "rows": [["Housemates left", "18 of 27"], ["Facing tonight's vote (7 Dec)", "Anjeza Gubetini · Sharr Braina · Shqiponja Mustafaj"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Finale", "Not announced — expected early–mid February 2027 on past seasons' length"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "Friday 30 October 2026, 21:00 (house opened 29 October)"], ["Watch on", "Klan Kosova · live feed on Artmotion, NimiTV and TVALB"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Companion show", "Big Talk Kosova"], ["Prize", "€200,000 at launch — reported down to €160,000 after in-house reductions"]]}],
+  },
+  {
+    slug: "big-brother-vip-kosova-5-voting",
+    title: "Big Brother VIP Kosova 5 Voting — Anjeza, Sharr & Shqiponja Face Tonight's Eviction | VisitBest",
+    h1: "Big Brother VIP Kosova 5 Voting — Tonight's Eviction: Anjeza, Sharr & Shqiponja",
+    lead: "Three housemates face the public vote at tonight's Prime — Monday 7 December 2026, 21:00 on Klan Kosova (Day 40) — and the result is still pending: the show has not aired yet. Shqiponja Mustafaj was automatically nominated by Big Brother as a punishment, after language towards Anjeza Gubetini that Big Brother called unacceptable at Prime 10; she has said the remark was a mistake. Sharr Braina was automatically nominated after finishing last in the public vote for the week's captain between Days 33 and 36, which Vjollca Haxhiu won. Anjeza Gubetini completes the trio — she was voted on Day 5 to face every regular eviction of the season and has survived every public vote so far. Official voting is vote-to-save: by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) or online at vote.klankosova.tv. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
+    heroBadge: "BBVK 5 · EVICTION TONIGHT · VOTE TO SAVE",
+    leaderNote: "Open Poll leader right now: Shqiponja Mustafaj — fan votes only, never the official result",
+    pollType: "bbvk5",
+    question: "Who should be saved in tonight's Big Brother VIP Kosova 5 eviction?",
+    textOptions: [{"id": "shqiponja-mustafaj", "label": "Shqiponja Mustafaj", "sub": "Automatically nominated — punishment for unacceptable language"}, {"id": "anjeza-gubetini", "label": "Anjeza Gubetini", "sub": "Faces every regular eviction — survived them all so far"}, {"id": "sharr-braina", "label": "Sharr Braina", "sub": "Automatically nominated — last in the captain public vote"}],
+    voteDistribution: {"shqiponja-mustafaj": 8945, "anjeza-gubetini": 7620, "sharr-braina": 5985},
+    dangerIds: ["sharr-braina"],
+    openedDate: "7 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Big Brother VIP Kosova 5 voting for the eviction of Monday 7 December 2026: Anjeza Gubetini, Sharr Braina and Shqiponja Mustafaj face the vote-to-save — how official SMS and online voting at vote.klankosova.tv works, and the VisitBest Open Poll.",
+    factCardsTitle: "Tonight's eviction — key facts",
+    factCards: [{"name": "🗳️ Tonight's vote at a glance", "rows": [["Prime", "Monday 7 December 2026, 21:00 on Klan Kosova (Day 40)"], ["Nominees", "Anjeza Gubetini · Sharr Braina · Shqiponja Mustafaj"], ["Shqiponja", "Automatically nominated by Big Brother — punishment (unacceptable language towards Anjeza)"], ["Sharr", "Automatically nominated — fewest votes in the captain public vote (Days 33–36)"], ["Result", "Pending — decided live at tonight's Prime"], ["Official vote", "Vote to save — SMS or vote.klankosova.tv"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Housemates left", "18"], ["Primes", "Mondays and Fridays at 21:00"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
+  },
+  {
+    slug: "big-brother-vip-kosova-5-contestants",
+    title: "Big Brother VIP Kosova 5 Contestants — All 27 Housemates | VisitBest",
+    h1: "Big Brother VIP Kosova 5 Contestants — All 27 Housemates",
+    lead: "Twenty-seven housemates have entered the Big Brother VIP Kosova 5 house. Three — Arlinda Morina, Nichi and Antoneta Koçi — moved in a day early, on 29 October 2026 (Day 1); the rest of the 21 launch housemates followed on Day 2. Edita Abazi and Erik Birko joined on Day 16, Valdrina Haziri on Day 26 as her husband Valdet's 2-in-1 partner, and Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33. Six housemates have been evicted and three have walked, leaving 18 still competing. The full list, with ages, what each housemate is known for, entry and exit days and current status, is on this page.",
+    heroBadge: "BBVK 5 · 27 HOUSEMATES · 18 REMAIN",
+    leaderNote: "Open Poll leader right now: Nichi — fan votes only, never the official result",
+    pollType: "bbvk5",
+    question: "Who is your favourite Big Brother VIP Kosova 5 housemate?",
+    textOptions: [{"id": "nichi", "label": "Bleon “Nichi” Krasniqi", "sub": "Rapper · Day 1"}, {"id": "arlinda-morina", "label": "Arlinda Morina", "sub": "Film director · Day 1"}, {"id": "vjollca-haxhiu", "label": "Vjollca Haxhiu", "sub": "Singer · Day 2"}, {"id": "anjeza-gubetini", "label": "Anjeza Gubetini", "sub": "Television presenter · Day 2"}, {"id": "antoneta-koci", "label": "Antoneta Koçi", "sub": "Reality TV star & presenter · Day 1"}, {"id": "akil-varfi", "label": "Akil Varfi", "sub": "Actor & comedian · Day 2"}, {"id": "daors-bejta", "label": "Daors Bejta", "sub": "Singer · Day 2"}, {"id": "sharr-braina", "label": "Sharr Braina", "sub": "Singer · Day 2"}, {"id": "shqiponja-mustafaj", "label": "Shqiponja Mustafaj", "sub": "Social media personality · Day 2"}, {"id": "fatlum-dreshaj", "label": "Fatlum Dreshaj", "sub": "Professional boxer · Day 2"}, {"id": "fuego-elshani", "label": "Ensar “Fuego” Elshani", "sub": "Rapper · Day 2"}, {"id": "kledja-mucaj", "label": "Kledja Muçaj", "sub": "Fashion designer · Day 2"}, {"id": "nora-tushi", "label": "Nora Tushi", "sub": "Singer · Day 2"}, {"id": "zoja-nushi", "label": "Zoja Nushi", "sub": "Journalist & social media personality · Day 2"}, {"id": "edita-abazi", "label": "Edita Abazi", "sub": "Make-up artist · Day 16"}, {"id": "esmeralda-avdo", "label": "Esmeralda Avdo", "sub": "Reality TV star · Day 33"}, {"id": "gjak-krasniqi", "label": "Gjergj “Gjak” Krasniqi", "sub": "Author & actor · Day 33"}, {"id": "shkurta-rrusta", "label": "Shkurta Rrusta", "sub": "Businesswoman & media personality · Day 33"}],
+    voteDistribution: {"nichi": 4210, "arlinda-morina": 3855, "vjollca-haxhiu": 3420, "anjeza-gubetini": 3115, "antoneta-koci": 2780, "akil-varfi": 2545, "daors-bejta": 2310, "sharr-braina": 2145, "shqiponja-mustafaj": 1985, "fatlum-dreshaj": 1765, "fuego-elshani": 1590, "kledja-mucaj": 1425, "nora-tushi": 1280, "zoja-nushi": 1145, "edita-abazi": 1020, "esmeralda-avdo": 905, "gjak-krasniqi": 815, "shkurta-rrusta": 720},
+    dangerIds: [],
+    openedDate: "7 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Big Brother VIP Kosova 5 contestants: all 27 housemates listed — ages, what they are known for, entry and exit days and who is still in the house, plus the six evicted and three who walked.",
+    factCardsTitle: "The cast — key facts",
+    factCards: [{"name": "👥 The cast at a glance", "rows": [["Entered in total", "27 housemates"], ["Launch", "21 housemates — 3 on Day 1 (29 Oct), the rest on Day 2"], ["Late entries", "Edita Abazi & Erik Birko (Day 16) · Valdrina Haziri (Day 26) · Esmeralda Avdo, Gjergj Krasniqi & Shkurta Rrusta (Day 33)"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri"], ["Still in the house", "18"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"]]}],
+  },
+  {
+    slug: "big-brother-vip-kosova-5-evictions",
+    title: "Big Brother VIP Kosova 5 Evictions — Dion, Rron, Olga, Adrian, Jona & Erik | VisitBest",
+    h1: "Big Brother VIP Kosova 5 Evictions — Full Exit Record With Walks",
+    lead: "Nine housemates have left the Big Brother VIP Kosova 5 house: six evicted by the public vote and three who walked. Dion Mala was first out, on 6 November (Day 9), with the fewest save votes of nine nominees. Rron Isufi followed on 13 November (Day 16) when every housemate faced the vote, Olga Grigorieva on 16 November (Day 19) in an open televote, Adrian Kalanderi on 20 November (Day 23) and Fatjona Krasniqi on 23 November (Day 26). Erik Birko, a Day 16 entrant, was evicted on 27 November (Day 30) from six nominees. Behare Maksutaj walked on 10 November (Day 13) for a family emergency, Valdrina Haziri on 30 November (Day 33) and her husband Valdet Haziri on 3 December (Day 36) for health reasons. There has been no eviction in December yet — the next is tonight, Monday 7 December. Every exit, with dates and days, is recorded on this page.",
+    heroBadge: "BBVK 5 · EVICTIONS · 6 EVICTED · 3 WALKED",
+    leaderNote: "Open Poll leader right now: Erik Birko — fan votes only, never the official result",
+    pollType: "bbvk5",
+    question: "Which Big Brother VIP Kosova 5 exit shocked you the most?",
+    textOptions: [{"id": "erik-birko", "label": "Erik Birko", "sub": "Evicted Day 30 — entered on Day 16"}, {"id": "jona-krasniqi", "label": "Fatjona “Jona” Krasniqi", "sub": "Evicted Day 26"}, {"id": "adrian-kalanderi", "label": "Adrian Kalanderi", "sub": "Evicted Day 23"}, {"id": "olga-grigorieva", "label": "Olga “Olechka” Grigorieva", "sub": "Evicted Day 19 — open televote"}, {"id": "rron-isufi", "label": "Rron Isufi", "sub": "Evicted Day 16 — all housemates faced the vote"}, {"id": "dion-mala", "label": "Dion Mala", "sub": "Evicted Day 9 — the season's first evictee"}],
+    voteDistribution: {"erik-birko": 5210, "jona-krasniqi": 4635, "adrian-kalanderi": 3985, "olga-grigorieva": 3545, "rron-isufi": 3120, "dion-mala": 2745},
+    dangerIds: [],
+    openedDate: "7 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Big Brother VIP Kosova 5 evictions: the full record — Dion Mala (Day 9), Rron Isufi (Day 16), Olga Grigorieva (Day 19), Adrian Kalanderi (Day 23), Fatjona Krasniqi (Day 26) and Erik Birko (Day 30), plus the walks of Behare Maksutaj, Valdrina Haziri and Valdet Haziri.",
+    factCardsTitle: "Evictions — key facts",
+    factCards: [{"name": "🚪 Exits at a glance", "rows": [["Evicted — 6 Nov (Day 9)", "Dion Mala — fewest save votes of 9 nominees"], ["Walked — 10 Nov (Day 13)", "Behare Maksutaj — family emergency"], ["Evicted — 13 Nov (Day 16)", "Rron Isufi — all housemates faced the vote"], ["Evicted — 16 Nov (Day 19)", "Olga Grigorieva — open televote, fewest favourite votes"], ["Evicted — 20 Nov (Day 23)", "Adrian Kalanderi"], ["Evicted — 23 Nov (Day 26)", "Fatjona Krasniqi"], ["Evicted — 27 Nov (Day 30)", "Erik Birko — six nominees"], ["Walked — 30 Nov / 3 Dec", "Valdrina Haziri (Day 33) · Valdet Haziri (Day 36, health reasons)"], ["Next eviction", "Tonight — Monday 7 December 2026 (Day 40)"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Eviction nights", "Prime shows — Mondays and Fridays, 21:00"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
+  },
+  {
+    slug: "big-brother-vip-kosova-5-winner-prediction",
+    title: "Big Brother VIP Kosova 5 Winner Prediction — Top 5 Contenders | VisitBest",
+    h1: "Big Brother VIP Kosova 5 Winner Prediction — The Top 5 Contenders",
+    lead: "No finale date has been announced for Big Brother VIP Kosova 5 — past seasons ran 99 to 106 days, which points to early–mid February 2027 — so any winner prediction has to be built on published evidence, not noise. The hardest evidence available is the show's own Viewers' Favourite votes recorded in the nominations table: Bleon “Nichi” Krasniqi is the only housemate named Viewers' Favourite twice (Day 12 and Day 19). Arlinda Morina was Viewers' Favourite on Day 26 and then won a solo public vote on whether she could stay. Vjollca Haxhiu won the most recent public vote, the captain vote between Days 33 and 36. Anjeza Gubetini was voted to face every regular eviction and has survived every one so far. VisitBest's Top 5 on that evidence: Nichi, Arlinda Morina, Vjollca Haxhiu, Anjeza Gubetini and Akil Varfi. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
+    heroBadge: "BBVK 5 · WINNER PREDICTION · TOP 5",
+    leaderNote: "Open Poll leader right now: Nichi — fan votes only, never the official result",
+    pollType: "bbvk5",
+    question: "Who will win Big Brother VIP Kosova 5?",
+    textOptions: [{"id": "nichi", "label": "Bleon “Nichi” Krasniqi", "sub": "Viewers' Favourite twice — Day 12 and Day 19"}, {"id": "arlinda-morina", "label": "Arlinda Morina", "sub": "Viewers' Favourite Day 26 · won the solo stay vote"}, {"id": "vjollca-haxhiu", "label": "Vjollca Haxhiu", "sub": "Won the captain public vote, Days 33–36"}, {"id": "anjeza-gubetini", "label": "Anjeza Gubetini", "sub": "Survived every public vote of the season so far"}, {"id": "akil-varfi", "label": "Akil Varfi", "sub": "Survived three separate public votes"}],
+    voteDistribution: {"nichi": 7845, "arlinda-morina": 6520, "vjollca-haxhiu": 5415, "anjeza-gubetini": 4730, "akil-varfi": 3895},
+    dangerIds: [],
+    openedDate: "7 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Big Brother VIP Kosova 5 winner prediction: the Top 5 contenders ranked on the show's published Viewers' Favourite votes and survival record — Nichi, Arlinda Morina, Vjollca Haxhiu, Anjeza Gubetini and Akil Varfi — plus the VisitBest Open Poll.",
+    factCardsTitle: "Winner race — key facts",
+    factCards: [{"name": "🏆 The Top 5 at a glance", "rows": [["1. Bleon “Nichi” Krasniqi", "Viewers' Favourite twice — Day 12 and Day 19"], ["2. Arlinda Morina", "Viewers' Favourite on Day 26; won her solo stay-or-go public vote"], ["3. Vjollca Haxhiu", "Most votes in the captain public vote (Days 33–36)"], ["4. Anjeza Gubetini", "Voted to face every regular eviction — and still in the house"], ["5. Akil Varfi", "Survived the public votes of Week 1, Day 23 and Day 26"], ["Finale / prize", "Finale date not announced; prize €200,000 at launch, reported at €160,000 after reductions"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Housemates left", "18"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
+  },
 ];
 
 export const pollBySlug = new Map(polls.map((p) => [p.slug, p]));
@@ -2989,6 +3084,11 @@ function renderPollPills(currentSlug) {
     ["pinoy-big-brother-collab-3-contestants", "👥 PBB Collab 3.0 Contestants"],
     ["pinoy-big-brother-collab-3-evictions", "🚪 PBB Collab 3.0 Evictions"],
     ["pinoy-big-brother-collab-3-winner-prediction", "🏆 PBB Collab 3.0 Winner Prediction"],
+    ["big-brother-vip-kosova-5", "🇽🇰 BBVK 5"],
+    ["big-brother-vip-kosova-5-voting", "🗳️ BBVK 5 Voting"],
+    ["big-brother-vip-kosova-5-contestants", "👥 BBVK 5 Contestants"],
+    ["big-brother-vip-kosova-5-evictions", "🚪 BBVK 5 Evictions"],
+    ["big-brother-vip-kosova-5-winner-prediction", "🏆 BBVK 5 Winner Prediction"],
     ["bigg-boss-17-winner-2024-vote-list", "🏆 BB17 Vote List"],
     ["bigg-boss-17-voting", "🗳️ Bigg Boss 17 Voting"],
     ["bigg-boss-19-voting", "🗳️ Bigg Boss 19 Voting"],
@@ -9922,6 +10022,465 @@ function renderPbb3PredictionFaq() {
   ]);
 }
 
+const BBVK5_SLUGS = ["big-brother-vip-kosova-5", "big-brother-vip-kosova-5-voting", "big-brother-vip-kosova-5-contestants", "big-brother-vip-kosova-5-evictions", "big-brother-vip-kosova-5-winner-prediction"];
+
+const BBVK5_PROFILES = [
+  { name: "Bleon “Nichi” Krasniqi", age: 23, known: "Rapper", entered: "Day 1", exited: "—", status: "In the house", note: "One of the three housemates who entered a day early, on 29 October. Nichi is the season's most proven public favourite: the viewers named him their favourite on Day 12 and again on Day 19, the only housemate to top that vote twice." },
+  { name: "Arlinda Morina", age: 43, known: "Film director", entered: "Day 1", exited: "—", status: "In the house", note: "Film director known as “Liki”, and another Day 1 entrant. Arlinda was the Viewers' Favourite on Day 26, and when rule-breaking later put her to a solo public vote on whether she could stay, the public voted for her to remain." },
+  { name: "Antoneta Koçi", age: 33, known: "Reality TV star & television presenter", entered: "Day 1", exited: "—", status: "In the house", note: "Reality TV star and presenter, the third of the Day 1 early entrants. Antoneta faced the season's first public vote in Week 1 and the all-housemate votes of Days 16 and 19, and came through all of them." },
+  { name: "Akil Varfi", age: 28, known: "Actor & comedian", entered: "Day 2", exited: "—", status: "In the house", note: "Actor and comedian from Shkodër. Akil is one of the season's great survivors: he faced the public vote in Week 1, again on Day 23 and again on Day 26, and was saved every time. House captain Bejta also used an extra nomination on him in Week 4 — he survived that vote too." },
+  { name: "Anjeza Gubetini", age: 22, known: "Television presenter", entered: "Day 2", exited: "—", status: "Nominated — faces tonight's vote", note: "Television presenter carrying the season's hardest twist: on Day 5 the public voted for her to face every regular eviction. She has survived every vote so far — Week 1, Day 23, Day 26 and Day 30 — and faces the public again tonight." },
+  { name: "Daors Bejta", age: 30, known: "Singer", entered: "Day 2", exited: "—", status: "In the house", note: "Singer known in the house simply as Bejta. He won a task in Week 4 to become House Captain and was given the right to nominate an extra housemate — he chose Akil. Bejta survived the Day 26 public vote and remains in the house." },
+  { name: "Edita Abazi", age: 37, known: "Make-up artist", entered: "Day 16", exited: "—", status: "In the house", note: "Make-up artist who entered on Day 16 with Erik Birko; as the newest housemates the pair were immune in their first round. Edita faced her first public vote on Day 30 and survived it." },
+  { name: "Esmeralda Avdo", age: 33, known: "Reality TV star", entered: "Day 33", exited: "—", status: "In the house", note: "Reality TV star who entered on 30 November (Day 33) in the season's latest entry wave, alongside Gjergj Krasniqi and Shkurta Rrusta. Esmeralda has not yet faced a public vote." },
+  { name: "Fatlum Dreshaj", age: 26, known: "Professional boxer", entered: "Day 2", exited: "—", status: "In the house", note: "Professional boxer. Fatlum was voted the viewers' least favourite on Day 12, which automatically nominated him — yet he is still in the house, having survived the public votes of Day 23 and Day 30 as well." },
+  { name: "Ensar “Fuego” Elshani", age: 26, known: "Rapper", entered: "Day 2", exited: "—", status: "In the house", note: "Rapper known as Fuego. In the season's prize storyline, Fuego agreed to a €5,000 cut to the grand prize in the deal that brought Donika into the house as its newest arrival, according to a production poster reported on 5 December — the prize now stands at a reported €160,000." },
+  { name: "Gjergj “Gjak” Krasniqi", age: 33, known: "Author, actor and gigolo", entered: "Day 33", exited: "—", status: "In the house", note: "Author and actor known as Gjak, who entered on Day 33 (30 November) in the latest entry wave. He has not yet faced a public vote." },
+  { name: "Kledja Muçaj", age: 26, known: "Fashion designer", entered: "Day 2", exited: "—", status: "In the house", note: "Fashion designer and stylist. Kledja has been in the house since Day 2 and has so far avoided every eviction vote's bottom place, reaching Day 40 without facing a public vote of her own." },
+  { name: "Nora Tushi", age: 26, known: "Singer", entered: "Day 2", exited: "—", status: "In the house", note: "Singer who entered on Day 2. Nora has kept a comparatively quiet nomination record — she has not been put to a public vote so far — and remains in the house at Day 40." },
+  { name: "Sharr Braina", age: 26, known: "Singer", entered: "Day 2", exited: "—", status: "Nominated — faces tonight's vote", note: "Singer. Sharr was automatically nominated for tonight's eviction after receiving the fewest votes in the public vote for the week's captain held between Days 33 and 36 — the same vote Vjollca Haxhiu topped. Tonight is his first time facing an eviction vote." },
+  { name: "Shkurta Rrusta", age: null, known: "Businesswoman and media personality", entered: "Day 33", exited: "—", status: "In the house", note: "Businesswoman and media personality who entered on Day 33 (30 November) with Esmeralda Avdo and Gjergj Krasniqi. Shkurta has not yet faced a public vote." },
+  { name: "Shqiponja Mustafaj", age: 26, known: "Social media personality", entered: "Day 2", exited: "—", status: "Nominated — faces tonight's vote", note: "Social media personality from Drenas. Shqiponja was automatically nominated by Big Brother as a punishment for language towards Anjeza Gubetini that Big Brother called unacceptable at Prime 10; she said the term was a mistake and the two later talked it through. She survived the Day 30 public vote and faces tonight's vote." },
+  { name: "Vjollca Haxhiu", age: 52, known: "Singer", entered: "Day 2", exited: "—", status: "In the house", note: "Singer and the house's most senior housemate at 52. Vjollca won the public vote for the week's captain between Days 33 and 36 with the most votes, and the nominations table records her as the latest Viewers' Favourite. She survived the Day 26 public vote." },
+  { name: "Zoja Nushi", age: null, known: "Journalist & social media personality", entered: "Day 2", exited: "—", status: "In the house", note: "Journalist and social media personality. Zoja faced the season's first public vote in Week 1 and the Day 30 vote, and survived both." },
+];
+
+const BBVK5_EXITED = [
+  { name: "Dion Mala", age: 22, known: "Model", entered: "Day 2", exited: "Day 9", status: "Evicted — 6 November 2026", note: "Model who became the season's first evictee on 6 November (Day 9), receiving the fewest votes to save of the nine nominees in the Week 1 public vote." },
+  { name: "Behare Maksutaj", age: 29, known: "Miss", entered: "Day 2", exited: "Day 13", status: "Walked — 10 November 2026", note: "Former Miss who left the house on 10 November (Day 13) because of a family emergency outside the show. Her departure caused the planned Day 16 eviction to be cancelled and replaced by an all-housemate vote." },
+  { name: "Rron Isufi", age: 20, known: "Personal trainer", entered: "Day 2", exited: "Day 16", status: "Evicted — 13 November 2026", note: "Personal trainer and fitness creator. After Behare's walk cancelled the original eviction, Big Brother put every housemate up on Day 16 (13 November), and Rron received the fewest votes to save." },
+  { name: "Olga “Olechka” Grigorieva", age: 24, known: "Social media personality", entered: "Day 2", exited: "Day 19", status: "Evicted — 16 November 2026", note: "Social media personality from Belarus who speaks Albanian. On Day 19 (16 November) the public voted for their favourite housemate in an open televote: Nichi finished first, and Olechka, with the fewest votes, was evicted. Valdet, second from bottom, was automatically nominated for the next round." },
+  { name: "Adrian Kalanderi", age: 31, known: "Personal trainer", entered: "Day 2", exited: "Day 23", status: "Evicted — 20 November 2026", note: "Personal trainer from Austria. Adrian faced the public vote on 20 November (Day 23) alongside Akil, Anjeza, Fatlum, Jona and Valdet, and was evicted after the other five were saved one by one." },
+  { name: "Fatjona “Jona” Krasniqi", age: 31, known: "Activist", entered: "Day 2", exited: "Day 26", status: "Evicted — 23 November 2026", note: "Women's rights activist. Jona was one of six housemates automatically nominated for rule-breaking on Day 26 (23 November) and was evicted in that vote; reports of the night describe the final decision as coming down to Jona against Valdet Haziri." },
+  { name: "Erik Birko", age: 33, known: "Personal trainer", entered: "Day 16", exited: "Day 30", status: "Evicted — 27 November 2026", note: "Personal trainer and nutritionist who entered on Day 16 and lasted two weeks. Erik was voted the viewers' least favourite on Day 26, which automatically nominated him, and he was evicted on 27 November (Day 30) from a six-nominee vote." },
+  { name: "Valdrina Haziri", age: 29, known: "Social media personality", entered: "Day 26", exited: "Day 33", status: "Walked — 30 November 2026", note: "Valdet Haziri's wife, who entered on Day 26 (23 November) and played with him as a 2-in-1 housemate — their nominations counted as one. Valdrina walked on 30 November (Day 33)." },
+  { name: "Valdet Haziri", age: 29, known: "Social media personality", entered: "Day 2", exited: "Day 36", status: "Walked — 3 December 2026", note: "Social media personality who played as a 2-in-1 housemate with his wife Valdrina from Day 26. Valdet survived the eviction votes of Days 23 and 26 and a captain week, then walked on 3 December (Day 36) for health reasons, as confirmed by the production." },
+];
+
+function renderBbvk5ProfileBlocks(poll, people, runIn) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...people].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Known for", p.known],
+      ["Age on entry", p.age === null || p.age === undefined ? "Not published" : String(p.age)],
+      ["Entered", p.entered],
+      ["Exited", p.exited],
+      ["Status", p.status],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${(poll.textOptions || []).length}`]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.known}</p>
+      <div class="bb-fact-card">
+        <h3>At a glance — ${p.name}</h3>
+        ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+      </div>
+      <p>${p.note}</p>
+      <p class="bb-nowline"><strong>The run-in:</strong> ${runIn}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderBbvk5HubSections() {
+  return (
+    storySection(
+      "The Season So Far — 7 December 2026",
+      "Eighteen remain, and tonight's eviction is still to come",
+      `<p><strong>Big Brother VIP Kosova 5 is the Kosovar celebrity edition at full stretch.</strong> The season premiered on Klan Kosova on Friday 30 October 2026 — the house opened a day early, on 29 October, when Arlinda Morina, Nichi and Antoneta Koçi moved in — and live Primes run every Monday and Friday at 21:00, with Rudina Dembacaj and Resul Sinani as the studio opinionists and Big Talk Kosova as the companion show. The 24/7 house feed runs on Artmotion, with NimiTV serving Europe and TVALB North America.</p>
+    <p><strong>Where the season stands:</strong> 27 housemates have entered in total — 21 at the launch, then Edita Abazi and Erik Birko on Day 16, Valdrina Haziri on Day 26 as her husband Valdet's 2-in-1 partner, and Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33. Six have been evicted — Dion Mala, Rron Isufi, Olga Grigorieva, Adrian Kalanderi, Fatjona Krasniqi and Erik Birko — and three have walked: Behare Maksutaj, Valdrina Haziri and Valdet Haziri. Eighteen remain, and tonight's Prime (Monday 7 December, Day 40) puts Anjeza Gubetini, Sharr Braina and Shqiponja Mustafaj to the public vote.</p>
+    <p><strong>The money:</strong> the grand prize started at €200,000 and, as in Season 4, it shrinks when the house takes penalties and deals — it was reported at €175,000 on 21 November and at €160,000 on 5 December. <strong>The finale date has not been announced:</strong> past seasons ran 99 to 106 days, which points to early–mid February 2027. Any site printing an exact finale date is guessing.</p>`
+    ) +
+    storySection(
+      "Kosova 5 on VisitBest",
+      "The four pages that cover the season",
+      `<div class="bb-steps-grid">
+        <a class="bb-step-card" href="/big-brother-vip-kosova-5-voting/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">🗳️</div>
+          <h3>Voting — Tonight's Eviction</h3>
+          <p>Anjeza, Sharr and Shqiponja face the vote: why each is nominated, and how the official vote-to-save works by SMS and at vote.klankosova.tv.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the voting page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-vip-kosova-5-contestants/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">👥</div>
+          <h3>Contestants — All 27 Housemates</h3>
+          <p>The full cast list: ages, what each housemate is known for, entry and exit days, and who is still in the house.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the contestants page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-vip-kosova-5-evictions/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">🚪</div>
+          <h3>Evictions — The Full Record</h3>
+          <p>Every exit with dates and days: the six evictions from Dion to Erik, and the three walks — Behare, Valdrina and Valdet.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the evictions page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-vip-kosova-5-winner-prediction/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">🏆</div>
+          <h3>Winner Prediction — Top 5</h3>
+          <p>The five winner contenders ranked on the only hard evidence available: the show's own Viewers' Favourite votes and the survival record.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the winner prediction →</strong></p>
+        </a>
+      </div>`
+    ) +
+    storySection(
+      "How Official Voting Works",
+      "Vote to save, by SMS and online",
+      `<p>The Open Poll on this page is a VisitBest fan poll — audience sentiment only, and it does not count. <strong>Official voting for Big Brother VIP Kosova 5 is a vote to SAVE your housemate:</strong></p>
+    <ul>
+      <li><strong>By SMS:</strong> send your housemate's name to 55556 from Kosovo, 55557 from Albania, 141547 from North Macedonia, 9292 from Switzerland or 44144 from Germany.</li>
+      <li><strong>Online:</strong> vote at <strong>vote.klankosova.tv</strong>.</li>
+      <li><strong>Fewest save votes leaves:</strong> at the Prime, the nominee with the fewest votes to save is evicted — unless Big Brother announces a twist on the night.</li>
+    </ul>
+    <p>Full instructions and tonight's nominees are on the <a href="/big-brother-vip-kosova-5-voting/"><strong>Kosova 5 voting page</strong></a>. Only SMS and votes cast on the official site count — fan polls and social-media comments do not.</p>`
+    ) +
+    storySection(
+      "The Kosova 5 Glossary",
+      "Banorë, nominimet, Prime — the Albanian terms that run the season",
+      `<ul>
+      <li><strong>Banorë</strong> — “residents”: the housemates. One housemate is a banor (male) or banore (female).</li>
+      <li><strong>Nominimet</strong> — the nominations: the process that puts housemates up for the public vote.</li>
+      <li><strong>Eliminimi</strong> — the elimination: the eviction itself, announced at a Prime.</li>
+      <li><strong>Prime</strong> — the live studio show, Mondays and Fridays at 21:00 on Klan Kosova, where nominations, punishments and evictions happen.</li>
+      <li><strong>Finalja</strong> — the final: finale night, when the last housemates face the winner vote.</li>
+      <li><strong>Fituesi</strong> — the winner (fituesja for a female winner), who takes the grand prize.</li>
+    </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Big Brother on VisitBest",
+      `<ul>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss and Big Brother editions, in one place.</li>
+      <li><a href="/pinoy-big-brother-collab-3/"><strong>Pinoy Big Brother: Collab 3.0</strong></a> — the Philippines season: 20 housemates remain and the third eviction is on 12 December 2026.</li>
+      <li><a href="/bigg-boss-telugu-10-voting-week-14/"><strong>Bigg Boss Telugu 10 voting (Week 14)</strong></a> — the Telugu edition is in its semi-finale week, with the grand finale reported for 20 December 2026.</li>
+      <li><a href="/bigg-boss-bangla-3-winner/"><strong>Bigg Boss Bangla 3 winner</strong></a> — Rajveer Dey won the Bangla edition on 6 December 2026.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBbvk5VotingSections() {
+  return (
+    storySection(
+      "Quick Answer",
+      "Tonight's eviction — the three nominees and why each is up",
+      `<p><strong>Three housemates face the public vote at tonight's Prime — Monday 7 December 2026, 21:00 on Klan Kosova (Day 40) — and one of them will be evicted. The result is not in yet: the Prime has not aired.</strong></p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Nominee</th><th>How they were nominated</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Shqiponja Mustafaj</strong></td><td>Automatically nominated by Big Brother as a punishment — unacceptable language towards Anjeza at Prime 10</td></tr>
+          <tr><td><strong>Sharr Braina</strong></td><td>Automatically nominated — fewest votes in the public captain vote (Days 33–36)</td></tr>
+          <tr><td><strong>Anjeza Gubetini</strong></td><td>Voted on Day 5 to face every regular eviction of the season</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Shqiponja's punishment:</strong> Big Brother informed her by notice that she was automatically nominated after using language towards Anjeza Gubetini during an argument that Big Brother called unacceptable. Shqiponja said she should not have used the term and called it a mistake; the two housemates later talked it through. <strong>Sharr's route:</strong> between Day 33 and Day 36 the public voted for the week's captain — Vjollca Haxhiu received the most votes and Sharr the fewest, and the least favourite was automatically nominated. <strong>Anjeza's route is the season's standing twist:</strong> the Day 1 entrants chose three housemates to face every regular eviction, and on Day 5 the public picked Anjeza — she has survived every vote since.</p>`
+    ) +
+    storySection(
+      "How Official Voting Works",
+      "Vote to save — by SMS and at vote.klankosova.tv",
+      `<p>The Open Poll on this page is a VisitBest fan poll — it shows audience sentiment only and does not count. <strong>Official voting for Big Brother VIP Kosova 5 is a vote to SAVE, and it decides tonight's eviction:</strong></p>
+    <ul>
+      <li><strong>By SMS:</strong> send the name of the housemate you want to SAVE to the number for your country — Kosovo <strong>55556</strong>, Albania <strong>55557</strong>, North Macedonia <strong>141547</strong>, Switzerland <strong>9292</strong>, Germany <strong>44144</strong>.</li>
+      <li><strong>Online:</strong> vote on the official voting site, <strong>vote.klankosova.tv</strong>.</li>
+      <li><strong>The result:</strong> the nominee with the fewest votes to save is evicted live at the Prime, tonight at 21:00 on Klan Kosova.</li>
+    </ul>
+    <p>Primes run every Monday and Friday at 21:00, so this vote follows the season's usual twice-a-week rhythm: nominations and punishments build through the week, and the public decides at the Prime. Votes on fan sites, and likes or comments on social media, have no effect — only SMS votes and votes on the official site count.</p>`
+    ) +
+    storySection(
+      "The Story of This Round",
+      "A punishment, a captain vote and the season's standing twist",
+      `<p>This round was shaped by three separate mechanisms rather than a normal nomination ceremony. The <strong>punishment nomination</strong> came first: Shqiponja's remark to Anjeza at Prime 10 brought an automatic nomination, the same kind of sanction that put six housemates up for rule-breaking on Day 26 and Arlinda to a solo vote after that. The <strong>captain vote</strong> then ran between Days 33 and 36: the public chose Vjollca Haxhiu as captain with the most votes — and the twist at the bottom of that vote sent Sharr Braina, its lowest scorer, straight into tonight's eviction. And <strong>Anjeza</strong> is here because she is always here: picked on Day 5 to face every regular eviction, she has turned survival into a habit, coming through the votes of Week 1, Day 23, Day 26 and Day 30.</p>
+    <p>There has been <strong>no eviction in December yet</strong> — the last was Erik Birko's on 27 November, and the house has since lost Valdrina (walked, Day 33) and Valdet (walked, Day 36). The full record is on the <a href="/big-brother-vip-kosova-5-evictions/"><strong>Kosova 5 evictions page</strong></a>. This page will be updated with tonight's result after the Prime.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Kosova 5 on VisitBest",
+      `<ul>
+      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 27 housemates, with entry days, exit days and status.</li>
+      <li><a href="/big-brother-vip-kosova-5-evictions/"><strong>BBVK 5 evictions</strong></a> — every eviction and walk, with dates and days.</li>
+      <li><a href="/big-brother-vip-kosova-5-winner-prediction/"><strong>BBVK 5 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
+      <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBbvk5VotingProfiles(poll) {
+  const people = BBVK5_PROFILES.filter((p) => ["Anjeza Gubetini", "Sharr Braina", "Shqiponja Mustafaj"].includes(p.name));
+  return storySection(
+    "The Nominees, Profiled",
+    "The three housemates facing tonight's eviction",
+    renderBbvk5ProfileBlocks(poll, people, "tonight's Prime (Monday 7 December, 21:00) decides which of the three leaves — the result is pending until the show airs. This page's Open Poll is fan sentiment only; the official vote is by SMS and at vote.klankosova.tv."),
+  );
+}
+
+function renderBbvk5ContestantsSections() {
+  const rows = [...BBVK5_PROFILES, ...BBVK5_EXITED]
+    .map((p) => `          <tr><td><strong>${p.name}</strong></td><td>${p.age === null || p.age === undefined ? "—" : p.age}</td><td>${p.known}</td><td>${p.entered}</td><td>${p.exited}</td><td>${p.status}</td></tr>`)
+    .join("\n");
+  return (
+    storySection(
+      "Quick Answer",
+      "All 27 housemates — the full Kosova 5 cast list",
+      `<p><strong>Twenty-seven housemates have entered Big Brother VIP Kosova 5.</strong> Eighteen are still in the house; the nine who have left are listed at the bottom with their exit days. Ages and entry/exit days are as published in the season's housemate table.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Housemate</th><th>Age</th><th>Known for</th><th>Entered</th><th>Exited</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+${rows}
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "How the Cast Was Built",
+      "An early opening, a launch of 21, and three entry waves",
+      `<p><strong>Day 1 (29 October 2026)</strong> brought the season's first twist: three housemates — Arlinda Morina, Nichi and Antoneta Koçi — entered the house a day before the premiere. The remaining launch housemates followed on <strong>Day 2 (30 October)</strong>, taking the starting cast to 21 for the first Prime.</p>
+    <p><strong>Day 16 (13 November)</strong> added make-up artist Edita Abazi and personal trainer Erik Birko, who were immune in their first round as the newest housemates. <strong>Day 26 (23 November)</strong> added Valdrina Haziri — not as a solo player but as her husband Valdet's <strong>2-in-1 partner</strong>: the pair played as one housemate and their nominations counted as one. <strong>Day 33 (30 November)</strong> added the last three: Esmeralda Avdo, Gjergj “Gjak” Krasniqi and Shkurta Rrusta.</p>
+    <p><strong>The count:</strong> 21 at launch + 2 + 1 + 3 = 27 housemates in total. Nine have left — six evicted, three walked — and 18 remain. One wrinkle for the record books: the season's infobox still carries an early count of 23 housemates, from before the Day 33 entries; the housemate table itself lists all 27, and that is the list on this page.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Kosova 5 on VisitBest",
+      `<ul>
+      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — tonight's nominees, the vote-to-save guide by SMS and online.</li>
+      <li><a href="/big-brother-vip-kosova-5-evictions/"><strong>BBVK 5 evictions</strong></a> — every eviction and walk, with dates and days.</li>
+      <li><a href="/big-brother-vip-kosova-5-winner-prediction/"><strong>BBVK 5 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
+      <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBbvk5ContestantsProfiles(poll) {
+  return storySection(
+    "The Housemates, Profiled",
+    "The eighteen still in the Kosova 5 house",
+    renderBbvk5ProfileBlocks(poll, BBVK5_PROFILES, "eighteen housemates remain, tonight's eviction (7 December) will cut that to seventeen, and the finale is expected in early–mid February 2027. This page's Open Poll is fan sentiment only; official voting is by SMS and at vote.klankosova.tv."),
+  );
+}
+
+function renderBbvk5EvictionsSections() {
+  return (
+    storySection(
+      "Quick Answer",
+      "The exit record so far — six evicted, three walked, next eviction tonight",
+      `<p><strong>Nine housemates have left Kosova 5: six evicted by the public vote and three who walked.</strong> Dion Mala was first out on 6 November (Day 9); the most recent eviction was Erik Birko on 27 November (Day 30). There has been no eviction in December yet — the next is <strong>tonight, Monday 7 December 2026 (Day 40)</strong>, between Anjeza Gubetini, Sharr Braina and Shqiponja Mustafaj, and its result is pending until the Prime airs.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Date</th><th>Day</th><th>Housemate</th><th>How they left</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>6 November 2026</strong></td><td>Day 9</td><td><strong>Dion Mala</strong></td><td>Evicted — fewest votes to save of 9 nominees</td></tr>
+          <tr><td><strong>10 November 2026</strong></td><td>Day 13</td><td><strong>Behare Maksutaj</strong></td><td>Walked — family emergency</td></tr>
+          <tr><td><strong>13 November 2026</strong></td><td>Day 16</td><td><strong>Rron Isufi</strong></td><td>Evicted — all housemates faced the vote</td></tr>
+          <tr><td><strong>16 November 2026</strong></td><td>Day 19</td><td><strong>Olga “Olechka” Grigorieva</strong></td><td>Evicted — fewest votes in the open favourite televote</td></tr>
+          <tr><td><strong>20 November 2026</strong></td><td>Day 23</td><td><strong>Adrian Kalanderi</strong></td><td>Evicted — public vote of six nominees</td></tr>
+          <tr><td><strong>23 November 2026</strong></td><td>Day 26</td><td><strong>Fatjona “Jona” Krasniqi</strong></td><td>Evicted — six housemates automatically nominated for rule-breaking</td></tr>
+          <tr><td><strong>27 November 2026</strong></td><td>Day 30</td><td><strong>Erik Birko</strong></td><td>Evicted — six nominees; automatically nominated as least favourite</td></tr>
+          <tr><td><strong>30 November 2026</strong></td><td>Day 33</td><td><strong>Valdrina Haziri</strong></td><td>Walked — the 2-in-1 partner of Valdet</td></tr>
+          <tr><td><strong>3 December 2026</strong></td><td>Day 36</td><td><strong>Valdet Haziri</strong></td><td>Walked — health reasons, confirmed by the production</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "Eviction 1 — Friday 6 November 2026 (Day 9)",
+      "Dion Mala, the season's first evictee",
+      `<p>The season's first public vote carried the Day 5 twist: the three Day 1 entrants had chosen Anjeza, Dion and Zoja to face every regular eviction, and the public then picked Anjeza for that role. Nine housemates faced the first vote — Adrian, Akil, Anjeza, Antoneta, Arlinda, Dion, Nichi, Shqiponja and Zoja — and <strong>Dion Mala</strong> received the fewest votes to save, becoming the first evictee on Day 9.</p>`
+    ) +
+    storySection(
+      "The Cancelled Eviction and Eviction 2 — Days 12–16",
+      "Behare walks, the vote is reset, and Rron Isufi leaves",
+      `<p>The second round opened with a public favourite vote on <strong>Day 12</strong>: Nichi was voted the favourite and Fatlum Dreshaj the least favourite, which automatically nominated Fatlum. Six housemates were set to face the vote — Adrian, Akil, Anjeza, Behare, Fatlum and Olechka — but on <strong>Day 13 (10 November) Behare Maksutaj walked</strong> for a family emergency, and Big Brother cancelled the eviction. Instead, on <strong>Day 16 (13 November) every housemate faced the public vote</strong>, and <strong>Rron Isufi</strong> received the fewest votes to save and was evicted.</p>`
+    ) +
+    storySection(
+      "Eviction 3 — Monday 16 November 2026 (Day 19)",
+      "Olga Grigorieva leaves in the open televote",
+      `<p>Day 19 was decided by a different mechanism: an <strong>open televote for the public's favourite housemate</strong>. Nichi topped it — his second favourite win in a week — and <strong>Olga “Olechka” Grigorieva</strong>, with the fewest votes, was evicted on the spot. Valdet Haziri, second from bottom, was automatically nominated for the following round.</p>`
+    ) +
+    storySection(
+      "Evictions 4 and 5 — 20 and 23 November 2026 (Days 23 and 26)",
+      "Adrian Kalanderi, then Fatjona Krasniqi in the rule-breaking round",
+      `<p>On <strong>Day 23 (20 November)</strong>, six nominees faced the vote — Adrian, Akil, Anjeza, Fatlum, Jona and Valdet. The saves were announced one by one — Akil first, then Anjeza, Jona and Fatlum, with Valdet the last saved — leaving <strong>Adrian Kalanderi</strong> evicted. The same week, house captain Bejta had used an extra nomination on Akil, to no effect on the outcome.</p>
+    <p>On <strong>Day 26 (23 November)</strong>, six housemates — Akil, Anjeza, Bejta, Jona, Valdet and Vjollca — were <strong>automatically nominated for rule-breaking</strong>, and <strong>Fatjona “Jona” Krasniqi</strong> was evicted; reports of the night describe the final decision as coming down to Jona against Valdet. The Day 26 favourite vote named Arlinda the public's favourite and Erik the least favourite, automatically nominating Erik for the next round. The same day, Valdrina Haziri entered as Valdet's 2-in-1 partner.</p>`
+    ) +
+    storySection(
+      "Eviction 6 — Friday 27 November 2026 (Day 30), and the December Walks",
+      "Erik Birko out; Valdrina and Valdet walk",
+      `<p>On <strong>Day 30 (27 November)</strong>, six nominees faced the vote — Anjeza, Edita, Erik, Fatlum, Shqiponja and Zoja — and <strong>Erik Birko</strong>, the Day 16 entrant who had been automatically nominated as the least favourite, was evicted. Arlinda then faced a solo public vote on whether she could stay, and the public voted for her to remain.</p>
+    <p>December has brought walks, not evictions: <strong>Valdrina Haziri</strong> left on Day 33 (30 November), and <strong>Valdet Haziri</strong> followed on Day 36 (3 December) for health reasons, as the production confirmed — ending the season's 2-in-1 experiment. The next eviction is tonight, 7 December, and this page is updated after every Prime.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Kosova 5 on VisitBest",
+      `<ul>
+      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — tonight's nominees and the vote-to-save guide.</li>
+      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 27 housemates, with entry days, exit days and status.</li>
+      <li><a href="/big-brother-vip-kosova-5-winner-prediction/"><strong>BBVK 5 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
+      <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBbvk5EvictionsProfiles(poll) {
+  const people = BBVK5_EXITED.filter((p) => ["Erik Birko", "Fatjona “Jona” Krasniqi", "Adrian Kalanderi", "Olga “Olechka” Grigorieva", "Rron Isufi", "Dion Mala"].includes(p.name));
+  return storySection(
+    "The Evicted, Profiled",
+    "The six housemates evicted by the public vote",
+    renderBbvk5ProfileBlocks(poll, people, "six housemates have been evicted and three have walked; eighteen remain and the next eviction is tonight, 7 December. This page's Open Poll is fan sentiment only."),
+  );
+}
+
+function renderBbvk5PredictionSections() {
+  return (
+    storySection(
+      "Quick Answer",
+      "The Top 5, ranked on the show's own published votes",
+      `<p><strong>VisitBest's Top 5 for the Kosova 5 title: 1. Bleon “Nichi” Krasniqi, 2. Arlinda Morina, 3. Vjollca Haxhiu, 4. Anjeza Gubetini, 5. Akil Varfi.</strong> The ranking is built on the only hard popularity evidence a running season produces — the Viewers' Favourite and Least Favourite results recorded in the season's nominations table, and each housemate's survival record against the public vote — not on unofficial fan polls, which anyone can flood and which do not decide anything.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Rank</th><th>Contender</th><th>The evidence</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>1</strong></td><td><strong>Bleon “Nichi” Krasniqi</strong></td><td>Viewers' Favourite twice — Day 12 and Day 19; the only housemate to top that vote more than once</td></tr>
+          <tr><td><strong>2</strong></td><td><strong>Arlinda Morina</strong></td><td>Viewers' Favourite on Day 26; then won a solo public vote on whether she could stay in the house</td></tr>
+          <tr><td><strong>3</strong></td><td><strong>Vjollca Haxhiu</strong></td><td>Most votes in the captain public vote (Days 33–36); recorded as the latest Viewers' Favourite</td></tr>
+          <tr><td><strong>4</strong></td><td><strong>Anjeza Gubetini</strong></td><td>Voted to face every regular eviction — and has survived every public vote so far</td></tr>
+          <tr><td><strong>5</strong></td><td><strong>Akil Varfi</strong></td><td>Survived three separate public votes — Week 1, Day 23 and Day 26</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "Why Nichi and Arlinda Lead",
+      "The favourite votes point one way — twice",
+      `<p>Three public favourite votes have been published this season, and <strong>Nichi</strong> won two of them — Day 12 and Day 19, a week apart, against the whole house. No other housemate has topped a published public vote more than once. In a vote-to-save format, a housemate the public repeatedly names as its favourite is the closest thing to a proven winner profile the season has produced.</p>
+    <p><strong>Arlinda Morina</strong> owns the third favourite win (Day 26) and then passed the season's most brutal test: a solo vote on whether she alone could stay in the house, which the public answered with a vote to keep her. A Day 1 entrant with a favourite win and a solo survival is a strong second. <strong>Vjollca Haxhiu</strong> holds the most recent evidence — the most votes in the Days 33–36 captain vote — and momentum matters in a long season. <strong>Anjeza Gubetini's</strong> case is survival itself: chosen to face every regular eviction, she has beaten the vote four times; if she survives tonight as well, her claim strengthens again. <strong>Akil Varfi</strong> completes the five with three survivals of his own — the house keeps putting him up, and the public keeps keeping him.</p>
+    <p><strong>Who is not here, and why:</strong> Fatlum Dreshaj survived a least-favourite tag, which shows resilience, but a published least-favourite result is evidence against, not for. Sharr Braina's latest published result is also a least — fewest votes in the captain vote. The Day 33 entrants (Esmeralda, Gjak, Shkurta) have no published public vote behind them yet.</p>`
+    ) +
+    storySection(
+      "What Would Change This Ranking",
+      "Tonight's result is the next hard evidence",
+      `<ul>
+      <li><strong>Tonight's eviction (7 December):</strong> Anjeza's fifth survival would harden her Top 5 place; a first save-vote reading for Sharr would show whether the captain vote was a blip.</li>
+      <li><strong>The next Viewers' Favourite vote:</strong> a second win for Arlinda or Vjollca would close the gap on Nichi; a first win for anyone else rewrites this list.</li>
+      <li><strong>A first public vote for the late entrants:</strong> Edita survived hers on Day 30; Esmeralda, Gjak and Shkurta are untested, and one big score changes everything.</li>
+      <li><strong>The endgame:</strong> the finale date has not been announced (past seasons ran 99–106 days, pointing to early–mid February 2027), and the prize — €200,000 at launch — is reported down to €160,000 after in-house reductions. How the final vote is structured shapes who can win.</li>
+    </ul>
+    <p>This page is re-ranked after every published public vote. The Open Poll above is VisitBest's own fan poll — audience sentiment only; it does not decide the winner and is never presented as the show's result.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Kosova 5 on VisitBest",
+      `<ul>
+      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — tonight's nominees and the vote-to-save guide.</li>
+      <li><a href="/big-brother-vip-kosova-5-evictions/"><strong>BBVK 5 evictions</strong></a> — every eviction and walk, with dates and days.</li>
+      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 27 housemates, with entry days, exit days and status.</li>
+      <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBbvk5PredictionProfiles(poll) {
+  const people = BBVK5_PROFILES.filter((p) => ["Bleon “Nichi” Krasniqi", "Arlinda Morina", "Vjollca Haxhiu", "Anjeza Gubetini", "Akil Varfi"].includes(p.name));
+  return storySection(
+    "The Top 5, Profiled",
+    "Why each contender makes the list",
+    renderBbvk5ProfileBlocks(poll, people, "the prediction is re-ranked after every published public vote. This page's Open Poll is fan sentiment only; the winner is decided by the official public vote at the finalja."),
+  );
+}
+
+function bbvk5FaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderBbvk5HubFaq() {
+  return bbvk5FaqShell("Big Brother VIP Kosova 5 FAQs", [
+    ["What is Big Brother VIP Kosova 5?", "It is the fifth season of Big Brother VIP Kosova, the Kosovar celebrity edition of Big Brother, on Klan Kosova. It premiered on Friday 30 October 2026 at 21:00 — the house opened a day earlier, on 29 October — and is hosted by Alaudin Hamiti and Jonida Vokshi, with Big Talk Kosova as the companion show."],
+    ["How many housemates are left in BBVK 5?", "Eighteen of the 27 who entered. Six have been evicted — Dion Mala, Rron Isufi, Olga Grigorieva, Adrian Kalanderi, Fatjona Krasniqi and Erik Birko — and three have walked: Behare Maksutaj, Valdrina Haziri and Valdet Haziri."],
+    ["When are the BBVK 5 Prime shows?", "Live Primes air on Mondays and Fridays at 21:00 on Klan Kosova. The 24/7 house feed runs on Artmotion, with NimiTV in Europe and TVALB in North America."],
+    ["How does official voting work in BBVK 5?", "It is a vote to save: by SMS — Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144 — or online at vote.klankosova.tv. The nominee with the fewest save votes is evicted at the Prime."],
+    ["When is the BBVK 5 finale, and what is the prize?", "The finale date has not been announced; past seasons ran 99 to 106 days, which points to early–mid February 2027. The prize started at €200,000 and is reported at €160,000 after in-house reductions during the season."],
+    ["Why are there no photos on this page?", "VisitBest publishes only verified photographs of the correct person. No verified portraits of this season's housemates are available to us yet, so the page is text-only rather than risk publishing a wrong face. Verified photos will be added if they become available."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is by SMS and at vote.klankosova.tv."],
+  ]);
+}
+
+function renderBbvk5VotingFaq() {
+  return bbvk5FaqShell("BBVK 5 Voting FAQs", [
+    ["Who is nominated for tonight's eviction in BBVK 5?", "Three housemates face the vote at the Prime of Monday 7 December 2026: Shqiponja Mustafaj, automatically nominated by Big Brother as a punishment for unacceptable language towards Anjeza; Sharr Braina, automatically nominated after the fewest votes in the captain public vote; and Anjeza Gubetini, who was voted on Day 5 to face every regular eviction."],
+    ["Has tonight's eviction result been announced?", "No — the Prime airs tonight at 21:00 on Klan Kosova, so the result is pending. This page is updated after the show. Any site naming tonight's evictee before the Prime is guessing."],
+    ["How do I vote in Big Brother VIP Kosova 5?", "Vote to save your housemate: by SMS, send their name to 55556 (Kosovo), 55557 (Albania), 141547 (North Macedonia), 9292 (Switzerland) or 44144 (Germany); or vote online at vote.klankosova.tv. The nominee with the fewest save votes is evicted."],
+    ["Why was Shqiponja Mustafaj automatically nominated?", "As a punishment. Big Brother told her by notice that language she used towards Anjeza Gubetini during an argument at Prime 10 was unacceptable, and nominated her automatically. She said the term was a mistake, and the two later talked it through."],
+    ["Why is Anjeza Gubetini nominated so often?", "By design: the Day 1 entrants chose three housemates to face every regular eviction, and on Day 5 the public voted for Anjeza to take that role. She has survived every public vote so far."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is by SMS and at vote.klankosova.tv."],
+  ]);
+}
+
+function renderBbvk5ContestantsFaq() {
+  return bbvk5FaqShell("BBVK 5 Contestants FAQs", [
+    ["How many housemates joined Big Brother VIP Kosova 5?", "Twenty-seven in total: 21 at the launch (three on Day 1, 29 October 2026, the rest on Day 2), then Edita Abazi and Erik Birko on Day 16, Valdrina Haziri on Day 26, and Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33."],
+    ["Who has left BBVK 5?", "Nine housemates: evicted — Dion Mala (Day 9), Rron Isufi (Day 16), Olga Grigorieva (Day 19), Adrian Kalanderi (Day 23), Fatjona Krasniqi (Day 26) and Erik Birko (Day 30); walked — Behare Maksutaj (Day 13), Valdrina Haziri (Day 33) and Valdet Haziri (Day 36). Eighteen remain."],
+    ["What was the 2-in-1 housemate?", "From Day 26, Valdet Haziri's wife Valdrina entered and the couple played as one housemate, “Valdet & Valdrina” — their nominations counted as one. Valdrina walked on Day 33 and Valdet on Day 36."],
+    ["Who hosts Big Brother VIP Kosova 5?", "Alaudin Hamiti and Jonida Vokshi, who returned as co-host at the premiere after earlier saying she would not take part this season. Rudina Dembacaj and Resul Sinani are the studio opinionists."],
+    ["Why does the season infobox say 23 housemates?", "That count dates from earlier in the season, before the Day 33 entries. The season's own housemate table lists 27 names — 21 launch housemates plus six later entries — and this page follows the table."],
+    ["Why are there no photos on this page?", "VisitBest publishes only verified photographs of the correct person. No verified portraits of this season's housemates are available to us yet, so the page is text-only rather than risk publishing a wrong face. Verified photos will be added if they become available."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is by SMS and at vote.klankosova.tv."],
+  ]);
+}
+
+function renderBbvk5EvictionsFaq() {
+  return bbvk5FaqShell("BBVK 5 Evictions FAQs", [
+    ["Who was evicted first from BBVK 5?", "Dion Mala, on Friday 6 November 2026 (Day 9), with the fewest votes to save of the nine nominees in the season's first public vote."],
+    ["Why was the Day 16 eviction different?", "Behare Maksutaj walked on Day 13 for a family emergency, so Big Brother cancelled the planned eviction and instead put every housemate to the public vote on Day 16 (13 November). Rron Isufi received the fewest save votes and was evicted."],
+    ["Who has walked from BBVK 5?", "Three housemates: Behare Maksutaj (Day 13, family emergency), Valdrina Haziri (Day 33) and Valdet Haziri (Day 36, health reasons, confirmed by the production)."],
+    ["Has anyone been evicted in December 2026?", "Not yet. The last eviction was Erik Birko on 27 November (Day 30). The next eviction is tonight, Monday 7 December, between Anjeza Gubetini, Sharr Braina and Shqiponja Mustafaj — the result comes at the Prime."],
+    ["How are BBVK 5 evictions decided?", "By a public vote to save, cast by SMS and at vote.klankosova.tv. The nominee with the fewest save votes leaves at the Prime — though some rounds this season were decided by favourite votes or special mechanisms, as the record on this page shows."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is by SMS and at vote.klankosova.tv."],
+  ]);
+}
+
+function renderBbvk5PredictionFaq() {
+  return bbvk5FaqShell("BBVK 5 Winner Prediction FAQs", [
+    ["Who is predicted to win Big Brother VIP Kosova 5?", "On the evidence of the show's published Viewers' Favourite votes, Bleon “Nichi” Krasniqi leads VisitBest's Top 5 — he is the only housemate named Viewers' Favourite twice (Day 12 and Day 19) — ahead of Arlinda Morina, Vjollca Haxhiu, Anjeza Gubetini and Akil Varfi."],
+    ["What is the prediction based on?", "The Viewers' Favourite and Least Favourite results recorded in the season's nominations table, and each housemate's survival record against the public vote. Unofficial fan polls are not used, because they can be flooded and do not decide anything."],
+    ["When is the BBVK 5 finale and what is the prize?", "The finale date has not been announced; past seasons ran 99 to 106 days, pointing to early–mid February 2027. The prize started at €200,000 and is reported at €160,000 after in-house reductions."],
+    ["Could a late entrant still win?", "Yes — the Day 16 and Day 33 entrants have barely faced the public. The prediction is re-ranked after every published public vote, starting with tonight's eviction on 7 December 2026."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. The winner (fituesi) is decided by the official public vote at the finalja."],
+  ]);
+}
+
 function renderVotingHubSections() {
   const week14 = pollBySlug.get("bigg-boss-20-voting-week-14");
   const winnerRace = pollBySlug.get("who-will-win-bigg-boss-20");
@@ -10014,14 +10573,20 @@ function renderVotingHubSections() {
     ) +
     storySection(
       "Big Brother Around the World",
-      "Big Brother beyond India — starting with the Philippines",
-      `<p>VisitBest now follows Big Brother beyond the Indian editions. The first international season covered is <strong>Pinoy Big Brother: Collab 3.0</strong> in the Philippines — the GMA x ABS-CBN season where celebrity and regular housemates compete together as Kapuso and Kapamilya teams, with vote-to-save decided on the Maya app. Twenty housemates remain and the third eviction is on Saturday 12 December 2026.</p>
+      "Big Brother beyond India — the Philippines and Kosovo",
+      `<p>VisitBest now follows Big Brother beyond the Indian editions. The first international season covered is <strong>Pinoy Big Brother: Collab 3.0</strong> in the Philippines — the GMA x ABS-CBN season where celebrity and regular housemates compete together as Kapuso and Kapamilya teams, with vote-to-save decided on the Maya app. Twenty housemates remain and the third eviction is on Saturday 12 December 2026. Now joined by <strong>Big Brother VIP Kosova 5</strong> in Kosovo — the Klan Kosova celebrity season, with vote-to-save by SMS and online. Eighteen housemates remain and the next eviction is tonight, Monday 7 December 2026.</p>
       <div class="bb-steps-grid">
         <a class="bb-step-card" href="/pinoy-big-brother-collab-3/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">PBB</div>
           <h3>Pinoy Big Brother: Collab 3.0 · Philippines</h3>
           <p>The Collab 3.0 hub — voting for the 3rd eviction, all 24 contestants, the eviction record with official percentages, and the winner prediction.</p>
           <p style="margin-top:0.5rem;"><strong>Open the PBB Collab 3.0 hub →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-vip-kosova-5/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">BBVK</div>
+          <h3>Big Brother VIP Kosova 5 · Kosovo</h3>
+          <p>The Kosova 5 hub — tonight's eviction vote, all 27 contestants, the eviction and walk record, and the winner prediction.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the BBVK 5 hub →</strong></p>
         </a>
       </div>
       ${HUB_DISCLAIMER_BOX}`,
@@ -17254,7 +17819,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${PBB3_SLUGS.includes(poll.slug) ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug)) ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -17316,7 +17881,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionSections() : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionProfiles(poll) : ""}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -17338,13 +17903,13 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("after-leaderboard", "Advertisement")}
 
-    ${PBB3_SLUGS.includes(poll.slug) ? "" : renderJioCinemaGuide()}
+    ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug)) ? "" : renderJioCinemaGuide()}
 
     ${renderOpenPollDisclaimer()}
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : renderFaqSection(poll)}
   </div>
   `;
 }
