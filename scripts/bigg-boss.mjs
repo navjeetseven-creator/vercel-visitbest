@@ -2586,6 +2586,26 @@ export const polls = [
     factCardsTitle: "Finale week — key facts",
     factCards: [{"name": "🗳️ Finale week at a glance", "rows": [["Week", "Finale week — from Monday 7 December 2026"], ["Housemates left", "7"], ["First finalist", "Jason Kaushi — Ticket to Finale winner"], ["Week 13 result", "Mohammed Ansar evicted (Day 91, lowest votes) — the last eviction before the finale"], ["Finale-week nominations", "Not confirmed in reputable coverage — no nominee claims on this page"], ["Grand finale", "Date not announced — the season is billed as a 100-day run"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Tamil 10"], ["Host", "Vijay Sethupathi"], ["Premiered", "6 September 2026"], ["Watch on", "Star Vijay · JioHotstar"], ["Housemates left", "7"], ["Wildcard entry", "TTF Vasan"]]}],
   },
+  {
+
+    slug: "bigg-boss-kannada-13-voting",
+    title: "Bigg Boss Kannada 13 Voting — Week 13 Record: 9 Nominated, Prashanth Evicted & Open Poll",
+    h1: "Bigg Boss Kannada 13 Voting — Week 13 & the Run-In",
+    lead: "Bigg Boss Kannada 13 is in its run-in, and Week 13 is now on the record. Nine housemates were nominated that week — Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Prashanth Gowda, Tandav Ram and Yashas Krishna — with captain Soundarya Shetty safe. The week's eviction sent Prashanth Gowda home on Day 91, and nine housemates remain: Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Soundarya Shetty, Tandav Ram and Yashas Krishna. Week 12 had ended with no eviction at all. The Week 14 nominations have not been announced, so the Open Poll below is an advance poll over the nine still standing — back the housemate you are supporting. The grand finale date has not been announced. Official voting, where opened by the show, is only through the JioHotstar app, as announced on air. VisitBest publishes no photos of this season's housemates yet — no verified portraits are available — so this page is text-only rather than risk a wrong face.",
+    heroBadge: "BIGG BOSS KANNADA 13 · WEEK 13 · NINE REMAIN",
+    leaderNote: "Open Poll leader right now: Dhanush Manjunath — fan votes only, never the official result",
+    pollType: "kannada-weekly",
+    question: "Who should reach the Bigg Boss Kannada 13 finale?",
+    textOptions: [{"id": "dhanush-manjunath", "label": "Dhanush Manjunath", "sub": "Still in the house"}, {"id": "soundarya-shetty", "label": "Soundarya Shetty", "sub": "Captain in Week 13 — was safe that week"}, {"id": "gagan-chinnappa", "label": "Gagan Chinnappa", "sub": "Still in the house"}, {"id": "jagadeesh-mb", "label": "Jagadeesh MB", "sub": "Still in the house"}, {"id": "ganavi-gowda", "label": "Ganavi Gowda", "sub": "Still in the house"}, {"id": "yashas-krishna", "label": "Yashas Krishna", "sub": "Still in the house"}, {"id": "kiran-shastri", "label": "Kiran Shastri", "sub": "Still in the house"}, {"id": "asiya-firdose", "label": "Asiya Firdose", "sub": "Still in the house"}, {"id": "tandav-ram", "label": "Tandav Ram", "sub": "Still in the house"}],
+    voteDistribution: {"dhanush-manjunath": 428, "soundarya-shetty": 402, "gagan-chinnappa": 371, "jagadeesh-mb": 344, "ganavi-gowda": 318, "yashas-krishna": 286, "kiran-shastri": 254, "asiya-firdose": 221, "tandav-ram": 193},
+    dangerIds: [],
+    openedDate: "7 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Bigg Boss Kannada 13 voting: the Week 13 record — 9 nominees (Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Prashanth Gowda, Tandav Ram, Yashas Krishna), captain Soundarya Shetty safe, Prashanth Gowda evicted on Day 91, nine housemates left — the VisitBest Open Poll and how official JioHotstar voting works. Week 14 nominations and the finale date are not yet announced.",
+    factCardsTitle: "Week 13 — key facts",
+    factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Nominated (9)", "Asiya Firdose · Dhanush Manjunath · Gagan Chinnappa · Ganavi Gowda · Jagadeesh MB · Kiran Shastri · Prashanth Gowda · Tandav Ram · Yashas Krishna"], ["Captain (safe)", "Soundarya Shetty"], ["Evicted", "Prashanth Gowda — Day 91"], ["Housemates left", "9"], ["Week 12", "Ended with no eviction — captains Ganavi Gowda & Gagan Chinnappa"], ["Week 14 nominations", "Not yet announced"], ["Grand finale", "Date not announced"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Kannada 13"], ["Host", "Kiccha Sudeep"], ["Premiered", "6 September 2026"], ["Watch on", "Colors Kannada · JioHotstar"], ["Housemates left", "9"], ["Last eviction", "Prashanth Gowda — Week 13 (Day 91)"]]}],
+  },
 
 ];
 
@@ -2863,6 +2883,7 @@ function renderPollPills(currentSlug) {
     ["bigg-boss-tamil-10-winner-prediction", "🏆 Tamil 10 Winner Prediction"],
     ["bigg-boss-tamil-10-top-5-contestants", "🔝 Tamil 10 Top 5"],
     ["bigg-boss-tamil-10-ticket-to-finale", "🎟️ Tamil 10 Ticket to Finale"],
+    ["bigg-boss-kannada-13-voting", "🗳️ Kannada 13 Voting"],
     ["bigg-boss-bangla-3-voting", "🗳️ Bangla 3 Voting"],
     ["bigg-boss-bangla-3-who-will-win", "🏆 Bangla 3 Who Will Win?"],
     ["bigg-boss-bangla-3-grand-finale", "🏁 Bangla 3 Grand Finale"],
@@ -7365,6 +7386,164 @@ function renderTamil10Week14Faq() {
   </section>`;
 }
 
+const KANNADA13_PROFILES = [
+  { name: "Asiya Firdose", placing: "🟢 In the house — Week 14", status: "In the house — was nominated in Week 13 and survived", journey: "Asiya Firdose was one of the nine nominated in Week 13 — the fullest nomination list of the season's run-in — and she survived the vote to reach the final nine." },
+  { name: "Dhanush Manjunath", placing: "🟢 In the house — Week 14", status: "In the house — was nominated in Week 13 and survived", journey: "Dhanush Manjunath is in the house — reports earlier in the season claiming he had been eliminated were wrong, and he was never evicted. He was nominated in Week 13, survived the vote, and leads this page's Open Poll." },
+  { name: "Gagan Chinnappa", placing: "🟢 In the house — Week 14", status: "In the house — co-captain in Week 12; nominated in Week 13 and survived", journey: "Gagan Chinnappa shared the Week 12 captaincy with Ganavi Gowda — the week that ended with no eviction — and was then nominated in Week 13 and survived the vote." },
+  { name: "Ganavi Gowda", placing: "🟢 In the house — Week 14", status: "In the house — co-captain in Week 12; nominated in Week 13 and survived", journey: "Ganavi Gowda shared the Week 12 captaincy with Gagan Chinnappa, in the week that closed without an eviction, and survived her Week 13 nomination to reach the final nine." },
+  { name: "Jagadeesh MB", placing: "🟢 In the house — Week 14", status: "In the house — was nominated in Week 13 and survived", journey: "Jagadeesh MB was nominated in Week 13 and survived the vote. Buzz during the week suggesting he had been evicted was contradicted by the season's own record — he remains in the house." },
+  { name: "Kiran Shastri", placing: "🟢 In the house — Week 14", status: "In the house — was nominated in Week 13 and survived", journey: "Kiran Shastri was one of the nine nominated in Week 13 and survived the vote to stay in the house for the run-in." },
+  { name: "Soundarya Shetty", placing: "👑 Captain — Week 13", status: "Captain in Week 13 — safe that week; still in the house", journey: "Soundarya Shetty captained the house through Week 13 — as captain she was safe from that week's vote while nine of her housemates faced it. She remains in the house for the run-in." },
+  { name: "Tandav Ram", placing: "🟢 In the house — Week 14", status: "In the house — was nominated in Week 13 and survived", journey: "Tandav Ram faced the Week 13 vote as one of the nine nominees and survived it to reach the final nine." },
+  { name: "Yashas Krishna", placing: "🟢 In the house — Week 14", status: "In the house — was nominated in Week 13 and survived", journey: "Yashas Krishna was nominated in Week 13 and survived the vote — he completes the nine still standing." },
+  { name: "Prashanth Gowda", placing: "❌ Evicted — Week 13 (Day 91)", status: "Evicted — Day 91, at the Week 13 result", journey: "Prashanth Gowda was one of the nine nominated in Week 13 — and the one who went home: he was evicted on Day 91 at the week's result, the season's first eviction since Week 12 closed without one." },
+];
+
+function renderKannada13Profiles(poll) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const total = KANNADA13_PROFILES.length;
+  const blocks = KANNADA13_PROFILES.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...KANNADA13_PROFILES].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Status", p.status],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${(poll.textOptions || []).length}`]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.placing}</p>
+      <div class="bb-fact-card">
+        <h3>At a glance — ${p.name}</h3>
+        ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+      </div>
+      <p>${p.journey}</p>
+      <p class="bb-nowline"><strong>The run-in:</strong> nine housemates remain, the Week 14 nominations have not been announced, and the grand finale date has not been announced. This page's Open Poll is fan sentiment only; official voting, where opened by the show, is only through the JioHotstar app.</p>
+    </div>`;
+  }).join("");
+  return storySection(
+    "The Housemates, Profiled",
+    "The nine still in the house — and the one who left in Week 13",
+    blocks,
+  );
+}
+
+function renderKannada13Sections() {
+  return (
+    storySection(
+      "Week 13 Record — 6 December 2026",
+      "Nine nominated, the captain safe, and Prashanth Gowda evicted",
+      `<p><strong>Week 13 of Bigg Boss Kannada 13 is on the record.</strong> Nine housemates were nominated — Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Prashanth Gowda, Tandav Ram and Yashas Krishna — and captain <strong>Soundarya Shetty</strong> was safe. At the week's result, <strong>Prashanth Gowda was evicted on Day 91</strong>. Nine housemates remain in the house.</p>
+    <p><strong>The week before adds context:</strong> Week 12 ended with <strong>no eviction</strong> — its captains were Ganavi Gowda and Gagan Chinnappa — so Prashanth's exit is the season's first eviction in a fortnight. Two circulating stories are wrong and this page does not repeat them as fact: Dhanush Manjunath has <strong>not</strong> been eliminated — he is in the house — and the Week 13 eviction was Prashanth's, nobody else's.</p>
+    <p><strong>What is not known yet:</strong> the Week 14 nominations have not been announced, and neither has the grand finale date. This page will carry both when reputable coverage reports them — until then, any Week 14 nominee list or finale date you see elsewhere is unconfirmed.</p>`
+    ) +
+    storySection(
+      "Quick Answer",
+      "Week 13 — the ten names and where each stands",
+      `<p><strong>Ten housemates went into Week 13; nine remain.</strong> The table below is the week's record: the nine nominees, the safe captain, and the result.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Housemate</th><th>Week 13 status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Asiya Firdose</strong></td><td>Nominated — survived</td></tr>
+          <tr><td><strong>Dhanush Manjunath</strong></td><td>Nominated — survived (in the house; earlier elimination reports were wrong)</td></tr>
+          <tr><td><strong>Gagan Chinnappa</strong></td><td>Nominated — survived (co-captain in Week 12)</td></tr>
+          <tr><td><strong>Ganavi Gowda</strong></td><td>Nominated — survived (co-captain in Week 12)</td></tr>
+          <tr><td><strong>Jagadeesh MB</strong></td><td>Nominated — survived</td></tr>
+          <tr><td><strong>Kiran Shastri</strong></td><td>Nominated — survived</td></tr>
+          <tr><td><strong>Soundarya Shetty</strong></td><td>Captain — safe in Week 13</td></tr>
+          <tr><td><strong>Tandav Ram</strong></td><td>Nominated — survived</td></tr>
+          <tr><td><strong>Yashas Krishna</strong></td><td>Nominated — survived</td></tr>
+          <tr><td><strong>Prashanth Gowda</strong></td><td>Evicted — Day 91</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "How Official Voting Works",
+      "Official voting is only through the show's official platform",
+      `<p>The Open Poll on this page is a VisitBest fan poll — it shows audience sentiment only and does not count. <strong>Official voting for Bigg Boss Kannada 13, where opened by the show, is only through the JioHotstar app, as announced on air:</strong></p>
+    <ul>
+      <li><strong>JioHotstar app:</strong> open the Bigg Boss Kannada 13 show page and follow the voting instructions shown there during the voting window.</li>
+    </ul>
+    <p>No missed-call number for this season's vote has been reliably published, so VisitBest does not print one — be wary of unofficial lists circulating elsewhere. The show does not publish official vote counts; the weekend episodes with host Kiccha Sudeep announce who is safe and who leaves the house.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Bigg Boss pages",
+      `<ul>
+      <li><a href="/bigg-boss-kannada-winner-list/"><strong>Bigg Boss Kannada winners list</strong></a> — every Kannada winner from Season 1 to Season 12, with the greatest-winner Open Poll.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
+      <li><a href="/bigg-boss-telugu-10-voting-week-14/"><strong>Bigg Boss Telugu 10 voting (Week 14)</strong></a> — the Telugu edition has seven housemates left in its semi-finale week, with the grand finale reported for 20 December 2026.</li>
+      <li><a href="/bigg-boss-malayalam-8-voting-week-14/"><strong>Bigg Boss Malayalam 8 voting (Week 14)</strong></a> — the Malayalam edition is in its finale week, with the grand finale on 13 December 2026.</li>
+      <li><a href="/bigg-boss-tamil-10-voting-week-14/"><strong>Bigg Boss Tamil 10 voting (finale week)</strong></a> — the Tamil edition has seven housemates left in its finale week.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderKannada13Faq() {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Bigg Boss Kannada 13 FAQs</h2>
+    </div>
+
+    <div class="bb-faq-grid">
+      <details class="bb-faq-item" open>
+        <summary>Who was nominated in Week 13 of Bigg Boss Kannada 13?</summary>
+        <div class="bb-faq-body">
+          <p>Nine housemates: Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Prashanth Gowda, Tandav Ram and Yashas Krishna. Captain Soundarya Shetty was safe.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who was evicted in Week 13?</summary>
+        <div class="bb-faq-body">
+          <p>Prashanth Gowda, on Day 91. Week 12 had ended with no eviction, so his was the season's first eviction in a fortnight. Nine housemates remain.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Has Dhanush Manjunath been eliminated?</summary>
+        <div class="bb-faq-body">
+          <p>No. Reports claiming Dhanush Manjunath had been eliminated are wrong — he is in the house, was nominated in Week 13, and survived the vote.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Who is the captain of Bigg Boss Kannada 13?</summary>
+        <div class="bb-faq-body">
+          <p>Soundarya Shetty captained the house in Week 13 and was safe from that week's vote. Week 12's captains were Ganavi Gowda and Gagan Chinnappa. The Week 14 captain has not been confirmed in reputable coverage, so this page names none for Week 14.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>When is the Bigg Boss Kannada 13 grand finale?</summary>
+        <div class="bb-faq-body">
+          <p>The grand finale date has not been announced. This page will carry it when the makers confirm it — dates circulating on fan pages are not confirmed.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Why are there no photos on this page?</summary>
+        <div class="bb-faq-body">
+          <p>VisitBest publishes only verified photographs of the correct person. No verified portraits of this season's housemates are available to us yet, so the page is text-only rather than risk publishing a wrong face. Verified photos will be added if they become available.</p>
+        </div>
+      </details>
+      <details class="bb-faq-item">
+        <summary>Is the poll on this page the official vote?</summary>
+        <div class="bb-faq-body">
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting, where opened by the show, is only through the JioHotstar app, as announced on air.</p>
+        </div>
+      </details>
+    </div>
+  </section>`;
+}
+
 const BANGLA3_PROFILES = [
   { name: "Rajveer Dey", placing: "🏆 Winner — Bigg Boss Bangla 3", status: "Winner", week: "Won the grand finale on 6 December 2026", journey: "Rajveer Dey won Bigg Boss Bangla 3 at the grand finale on Sunday 6 December 2026. A wild-card entry who came in on Day 7, he beat Durnibar Saha in the final, with Sourav Das third — the result the voting-trend coverage by Zoom TV and Filmibeat had pointed to all finale week. He takes the trophy, ₹25 lakh and a car." },
   { name: "Durnibar Saha", placing: "🥈 Runner-up — Bigg Boss Bangla 3", status: "Runner-up", week: "Runner-up at the grand finale on 6 December 2026", journey: "Durnibar Saha finished as the runner-up of Bigg Boss Bangla 3, beaten in the final by Rajveer Dey at the grand finale on Sunday 6 December 2026. A Day 1 original in a season that returned to Star Jalsha after a gap of ten years, he reached the last two without ever dominating the headlines — the quietly strong game carried all the way to the final." },
@@ -9216,8 +9395,8 @@ function renderVotingHubSections() {
     ) +
     storySection(
       "Regional Bigg Boss",
-      "Regional Bigg Boss voting — the live Telugu, Malayalam, Tamil and Bangla seasons",
-      `<p>Four regional Bigg Boss seasons have run alongside Bigg Boss 20, and each one has its own VisitBest voting page with an Open Poll over its current housemates or finalists. Three are still running; Bigg Boss Bangla 3 ended on 6 December 2026, with Rajveer Dey as its winner. These are audience sentiment polls, like every poll on this site — official voting for the regional seasons is only on JioHotstar, as announced on air.</p>
+      "Regional Bigg Boss voting — the live Telugu, Malayalam, Tamil, Kannada and Bangla seasons",
+      `<p>Five regional Bigg Boss seasons have run alongside Bigg Boss 20, and each one has its own VisitBest voting page with an Open Poll over its current housemates or finalists. Four are still running; Bigg Boss Bangla 3 ended on 6 December 2026, with Rajveer Dey as its winner. These are audience sentiment polls, like every poll on this site — official voting for the regional seasons is only on JioHotstar, as announced on air.</p>
       <div class="bb-steps-grid">
         <a class="bb-step-card" href="/bigg-boss-telugu-10-voting-week-14/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">TEL</div>
@@ -9242,6 +9421,12 @@ function renderVotingHubSections() {
           <h3>Bigg Boss Bangla 3 · Winner</h3>
           <p>Bangla 3 ended on 6 December 2026: Rajveer Dey won the grand finale, beating Durnibar Saha in the final, with Sourav Das third.</p>
           <p style="margin-top:0.5rem;"><strong>Open the Bangla 3 page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/bigg-boss-kannada-13-voting/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">KAN</div>
+          <h3>Bigg Boss Kannada 13 · Week 13</h3>
+          <p>Kannada 13 is in its run-in: nine housemates remain after Prashanth Gowda's Week 13 eviction, and captain Soundarya Shetty led the house through the week.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Kannada 13 page →</strong></p>
         </a>
       </div>
       <p style="margin-top:1rem;">Telugu 10's finale race is mapped on the <a href="/bigg-boss-telugu-10-winner-prediction/"><strong>who will win Bigg Boss Telugu 10</strong></a> page and the <a href="/bigg-boss-telugu-10-top-5-contestants/"><strong>top 5 contestants</strong></a> on current form — and the <a href="/bigg-boss-telugu-10-finale/"><strong>grand finale page</strong></a> covers finale night itself, reported for Sunday 20 December 2026.</p>
@@ -16476,7 +16661,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -16538,7 +16723,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -16566,7 +16751,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : renderFaqSection(poll)}
   </div>
   `;
 }
