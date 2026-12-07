@@ -6184,6 +6184,323 @@ const thaiActorsSections = `<section class="lp-article">
   </ul>
 </section>`;
 
+const speakersSections = `<section class="lp-article">
+<h2>Why these thirteen speakers</h2>
+<p>Motivational speaking is easy to mock and hard to do well. The thirteen people on this list have each built something that lasted: a book that never left print, a talk watched hundreds of millions of times, a seminar business measured in decades, or an audience that treats their words as a daily habit. Between them they cover the whole map of the craft, the arena evangelists of the 1970s and 1980s, the TED-era thinkers, the monk-turned-podcaster, and the Indian seminar star who gives his biggest sessions away free.</p>
+<p>This is an editorial list, not an official ranking. The Open Poll above is where the argument gets settled, at least among VisitBest readers: vote for the one speaker whose words genuinely changed a decision in your life.</p>
+</section>
+<section class="lp-article">
+<h2>The 13 at a glance</h2>
+<div class="lp-tablewrap"><table class="lp-table">
+<thead><tr><th>#</th><th>Speaker</th><th>Base</th><th>Known for</th><th>Signature work</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><strong>Tony Robbins</strong></td><td>United States</td><td>Arena seminars and peak-performance coaching</td><td>Awaken the Giant Within</td></tr>
+<tr><td>2</td><td><strong>Sandeep Maheshwari</strong></td><td>India</td><td>Free life-changing seminars and a huge online following</td><td>ImagesBazaar and his seminar sessions</td></tr>
+<tr><td>3</td><td><strong>Jay Shetty</strong></td><td>United Kingdom</td><td>Monk wisdom retold for the social media age</td><td>Think Like a Monk</td></tr>
+<tr><td>4</td><td><strong>Nick Vujicic</strong></td><td>Australia</td><td>Speaking on hope and perseverance, born without limbs</td><td>Life Without Limits</td></tr>
+<tr><td>5</td><td><strong>Les Brown</strong></td><td>United States</td><td>One of the great orators of the speaking circuit</td><td>Live Your Dreams</td></tr>
+<tr><td>6</td><td><strong>Simon Sinek</strong></td><td>United Kingdom</td><td>The Golden Circle and purpose-led leadership</td><td>Start With Why</td></tr>
+<tr><td>7</td><td><strong>Brené Brown</strong></td><td>United States</td><td>Research on vulnerability, courage and shame</td><td>The Power of Vulnerability (talk)</td></tr>
+<tr><td>8</td><td><strong>Robin Sharma</strong></td><td>Canada</td><td>Leadership fables and the 5 AM Club</td><td>The Monk Who Sold His Ferrari</td></tr>
+<tr><td>9</td><td><strong>Gary Vaynerchuk</strong></td><td>United States</td><td>Hustle, personal branding and social media</td><td>Crush It!</td></tr>
+<tr><td>10</td><td><strong>Eric Thomas</strong></td><td>United States</td><td>High-energy hip-hop preaching to students and athletes</td><td>The Secret to Success</td></tr>
+<tr><td>11</td><td><strong>Brian Tracy</strong></td><td>Canada</td><td>Sales, goals and time management</td><td>Eat That Frog!</td></tr>
+<tr><td>12</td><td><strong>Jim Rohn</strong></td><td>United States</td><td>The mentor of a generation of speakers</td><td>The Art of Exceptional Living</td></tr>
+<tr><td>13</td><td><strong>Zig Ziglar</strong></td><td>United States</td><td>Salesmanship and positive attitude</td><td>See You at the Top</td></tr>
+</tbody>
+</table></div>
+</section>
+<section class="lp-article lp-profile">
+<h2>1. Tony Robbins</h2>
+<div class="lp-bio">
+<p><span>Born</span>29 February 1960</p>
+<p><span>Birthplace</span>Glendora, California, United States</p>
+<p><span>Signature work</span>Awaken the Giant Within; Unleash the Power Within seminars</p>
+<p><span>Standout fact</span>As a teenager he promoted seminars for Jim Rohn, number 12 on this list, before building his own empire.</p>
+</div>
+<div class="lp-pair">
+<figure class="lp-shot"><img loading="lazy" decoding="async" src="/assets/best-motivational-speakers-in-the-world/tony-robbins.webp" alt="Tony Robbins speaking on stage"/><figcaption>Tony Robbins on stage. <span class="lp-when">Photo: Randy Stewart, CC BY-SA 2.0, via Wikimedia Commons.</span></figcaption></figure>
+</div>
+<p>Robbins turned personal-development speaking into stadium spectacle: four-day events, firewalks, and a 6 ft 7 in frame pacing the stage for twelve hours at a stretch. His books Unlimited Power and Awaken the Giant Within have stayed in print for decades, and his client list runs from presidents to Grand Slam champions.</p>
+<p>What separates Robbins from imitators is stamina and system: his methods are rehearsed to the minute, and he has been filling arenas for over forty years, longer than most of his rivals have been alive.</p>
+<h3>More to know</h3>
+<ul class="lp-facts">
+<li>Born Anthony Mahavoric; he took the surname Robbins from a stepfather.</li>
+<li>Left a difficult home at 17 and worked as a janitor while breaking into seminar promotion.</li>
+<li>His Date with Destiny and Business Mastery events are among the highest-priced tickets in the industry.</li>
+</ul>
+</section>
+<section class="lp-article lp-profile">
+<h2>2. Sandeep Maheshwari</h2>
+<div class="lp-bio">
+<p><span>Born</span>28 September 1980</p>
+<p><span>Birthplace</span>New Delhi, India</p>
+<p><span>Signature work</span>Founder of ImagesBazaar; his free seminar sessions online</p>
+<p><span>Standout fact</span>His motivational sessions are famously free of charge, and his channel is among the most-followed of any Indian motivational speaker.</p>
+</div>
+<p>Maheshwari's story is the one his audience of students and strivers wants to hear: a college dropout who failed as a model and in early businesses, then built ImagesBazaar into one of the world's largest collections of Indian stock photography. His recorded seminars, delivered in simple Hinglish and released free, turned that credibility into one of the biggest motivational audiences on Earth.</p>
+<p>His signature line, "Aasaan hai" (it is easy), captures the pitch: success presented not as genius but as clarity about what you actually want.</p>
+<h3>More to know</h3>
+<ul class="lp-facts">
+<li>Started his career as a model before moving behind the camera as a photographer.</li>
+<li>Set a world record in photography early in his career by shooting thousands of models in a single marathon session.</li>
+<li>Has consistently refused to charge for his motivational sessions.</li>
+</ul>
+</section>
+<section class="lp-article lp-profile">
+<h2>3. Jay Shetty</h2>
+<div class="lp-bio">
+<p><span>Born</span>6 September 1987</p>
+<p><span>Birthplace</span>London, United Kingdom</p>
+<p><span>Signature work</span>Think Like a Monk; the On Purpose podcast</p>
+<p><span>Standout fact</span>After graduating, he spent about three years living as a monk in India before returning to London.</p>
+</div>
+<div class="lp-pair">
+<figure class="lp-shot"><img loading="lazy" decoding="async" src="/assets/best-motivational-speakers-in-the-world/jay-shetty.webp" alt="Jay Shetty portrait"/><figcaption>Jay Shetty. <span class="lp-when">Photo: Steven Erle, CC BY-SA 4.0, via Wikimedia Commons.</span></figcaption></figure>
+</div>
+<p>Shetty repackaged ashram wisdom as 60-second videos and became, for a generation, the face of motivational content online. Think Like a Monk turned the videos into a bestselling programme of detachment, gratitude and purpose, and his On Purpose podcast regularly tops interview charts.</p>
+<p>Traditionalists debate his monk credentials; his audience, numbering in the tens of millions, is not much bothered. He is the clearest example on this list of motivation rebuilt for the phone screen.</p>
+<h3>More to know</h3>
+<ul class="lp-facts">
+<li>Studied behavioural science at Cass Business School in London.</li>
+<li>His wedding-video-turned-viral clips for a media company launched his online career.</li>
+<li>8 Rules of Love, his second book, applied the same method to relationships.</li>
+</ul>
+</section>
+<section class="lp-article lp-profile">
+<h2>4. Nick Vujicic</h2>
+<div class="lp-bio">
+<p><span>Born</span>4 December 1982</p>
+<p><span>Birthplace</span>Melbourne, Australia</p>
+<p><span>Signature work</span>Life Without Limits; founder of Life Without Limbs</p>
+<p><span>Standout fact</span>Born with tetra-amelia syndrome, without arms or legs, he has spoken in dozens of countries to audiences of millions.</p>
+</div>
+<div class="lp-pair">
+<figure class="lp-shot"><img loading="lazy" decoding="async" src="/assets/best-motivational-speakers-in-the-world/nick-vujicic.webp" alt="Nick Vujicic speaking on stage"/><figcaption>Nick Vujicic on stage. <span class="lp-when">Photo: Gage Skidmore, CC BY-SA 2.0, via Wikimedia Commons.</span></figcaption></figure>
+</div>
+<p>Vujicic's message is his biography. Born without limbs, bullied at school and despairing as a child, he rebuilt his outlook around faith and purpose, and began speaking at 17. School assemblies became stadiums; he has addressed parliaments, presidents and some of the largest live audiences ever gathered for a motivational talk.</p>
+<p>His short film role in The Butterfly Circus and his books, beginning with Life Without Limits, carried the same message worldwide: circumstances are real, and they are not the verdict.</p>
+<h3>More to know</h3>
+<ul class="lp-facts">
+<li>He has a small foot with two toes, which he uses to type, write and swim.</li>
+<li>Founded the non-profit Life Without Limbs in 2005.</li>
+<li>His school talks focus heavily on bullying and teen suicide prevention.</li>
+</ul>
+</section>
+<section class="lp-article lp-profile">
+<h2>5. Les Brown</h2>
+<div class="lp-bio">
+<p><span>Born</span>17 February 1945</p>
+<p><span>Birthplace</span>Miami, Florida, United States</p>
+<p><span>Signature work</span>Live Your Dreams; the line "It's not over until I win"</p>
+<p><span>Standout fact</span>Labelled "educable mentally retarded" by his school, he went on to serve in the Ohio House of Representatives and become one of the world's top-paid speakers.</p>
+</div>
+<div class="lp-pair">
+<figure class="lp-shot"><img loading="lazy" decoding="async" src="/assets/best-motivational-speakers-in-the-world/les-brown.webp" alt="Les Brown speaking in Atlanta"/><figcaption>Les Brown speaking in Atlanta. <span class="lp-when">Photo: Dominick Brady, CC BY 2.0, via Wikimedia Commons.</span></figcaption></figure>
+</div>
+<p>If this list were ranked on pure oratory, Brown might top it. Adopted as an infant, written off at school, he talked his way into radio, then politics, then the speaking circuit, where his booming, musical delivery made him the speakers' speaker, the man other motivators quote.</p>
+<p>His core teaching is stubbornness with a smile: you do not need the pedigree, you need the hunger, and, as he puts it, it is not over until you win.</p>
+<h3>More to know</h3>
+<ul class="lp-facts">
+<li>He and his twin brother Wesley were adopted at six weeks old.</li>
+<li>Worked as a radio DJ and programme director before politics.</li>
+<li>His daughter Ona Brown is also a motivational speaker.</li>
+</ul>
+</section>
+<section class="lp-article lp-profile">
+<h2>6. Simon Sinek</h2>
+<div class="lp-bio">
+<p><span>Born</span>9 October 1973</p>
+<p><span>Birthplace</span>Wimbledon, London, United Kingdom</p>
+<p><span>Signature work</span>Start With Why and the Golden Circle</p>
+<p><span>Standout fact</span>His 2009 TED talk is one of the most-watched TED talks of all time.</p>
+</div>
+<div class="lp-pair">
+<figure class="lp-shot"><img loading="lazy" decoding="async" src="/assets/best-motivational-speakers-in-the-world/simon-sinek.webp" alt="Simon Sinek speaking"/><figcaption>Simon Sinek. <span class="lp-when">Photo: Shannon Smith, public domain, via Wikimedia Commons.</span></figcaption></figure>
+</div>
+<p>Sinek gave business a three-word operating system: start with why. His Golden Circle, why, how, what, explained why some brands and leaders inspire loyalty while others merely sell, and his talk on the subject became a founding document of the purpose era in management.</p>
+<p>Later books, Leaders Eat Last and The Infinite Game, extended the argument from marketing to leadership itself, and his talks to military audiences made him a fixture in discussions of trust and service.</p>
+<h3>More to know</h3>
+<ul class="lp-facts">
+<li>Trained as an ethnographer and worked in advertising before speaking.</li>
+<li>His "Millennials in the workplace" interview clip became one of the most shared leadership videos ever posted.</li>
+<li>Founded The Optimism Company to run his courses and talks.</li>
+</ul>
+</section>
+<section class="lp-article lp-profile">
+<h2>7. Brené Brown</h2>
+<div class="lp-bio">
+<p><span>Born</span>18 November 1965</p>
+<p><span>Birthplace</span>San Antonio, Texas, United States</p>
+<p><span>Signature work</span>The Gifts of Imperfection; Daring Greatly</p>
+<p><span>Standout fact</span>Her TED talk The Power of Vulnerability is among the most-viewed TED talks in history.</p>
+</div>
+<div class="lp-pair">
+<figure class="lp-shot"><img loading="lazy" decoding="async" src="/assets/best-motivational-speakers-in-the-world/brene-brown.webp" alt="Brené Brown speaking on stage"/><figcaption>Brené Brown on stage. <span class="lp-when">Photo: Dell Inc., CC BY 2.0, via Wikimedia Commons.</span></figcaption></figure>
+</div>
+<p>Brown is the academic on this list: a research professor at the University of Houston who spent two decades interviewing people about shame, courage and connection, then translated the data into talks and books that boardrooms actually read. Her argument, that vulnerability is not weakness but the birthplace of courage, reframed leadership training worldwide.</p>
+<p>She insists she is a researcher and storyteller rather than a motivational speaker, which may be exactly why her motivation works.</p>
+<h3>More to know</h3>
+<ul class="lp-facts">
+<li>Has published multiple number-one New York Times bestsellers, including Atlas of the Heart.</li>
+<li>Her Netflix special The Call to Courage was the platform's first of its kind for a speaker.</li>
+<li>Her work began with a PhD in social work and grounded-theory research.</li>
+</ul>
+</section>
+<section class="lp-article lp-profile">
+<h2>8. Robin Sharma</h2>
+<div class="lp-bio">
+<p><span>Born</span>16 June 1964</p>
+<p><span>Birthplace</span>Port Hawkesbury, Nova Scotia, Canada</p>
+<p><span>Signature work</span>The Monk Who Sold His Ferrari; The 5 AM Club</p>
+<p><span>Standout fact</span>The first edition of The Monk Who Sold His Ferrari was self-published and printed at a copy shop before a major publisher took it worldwide.</p>
+</div>
+<div class="lp-pair">
+<figure class="lp-shot"><img loading="lazy" decoding="async" src="/assets/best-motivational-speakers-in-the-world/robin-sharma.webp" alt="Robin Sharma portrait"/><figcaption>Robin Sharma. <span class="lp-when">Photo: Sharma Leadership International, CC BY-SA 3.0, via Wikimedia Commons.</span></figcaption></figure>
+</div>
+<p>Sharma left a litigation career to write a fable about a lawyer who does the same, and The Monk Who Sold His Ferrari became one of the best-selling motivational books ever written, translated across the world. His formula, story first, system second, runs through The Leader Who Had No Title and The 5 AM Club, whose dawn-rising doctrine built a global tribe.</p>
+<p>Of Indian heritage and based in Canada, he is a genuinely global speaker, as likely to fill a hall in Mumbai or Dubai as in Toronto.</p>
+<h3>More to know</h3>
+<ul class="lp-facts">
+<li>Worked as a litigation lawyer before writing full-time.</li>
+<li>The 5 AM Club's 20/20/20 formula splits the first hour into exercise, reflection and learning.</li>
+<li>His books have sold in the tens of millions worldwide.</li>
+</ul>
+</section>
+<section class="lp-article lp-profile">
+<h2>9. Gary Vaynerchuk</h2>
+<div class="lp-bio">
+<p><span>Born</span>14 November 1975</p>
+<p><span>Birthplace</span>Babruysk, Belarus (then in the Soviet Union)</p>
+<p><span>Signature work</span>Crush It!; Wine Library TV; VaynerMedia</p>
+<p><span>Standout fact</span>He grew his family's wine shop from about 3 million dollars a year in sales to about 60 million, largely through early e-commerce and video.</p>
+</div>
+<div class="lp-pair">
+<figure class="lp-shot"><img loading="lazy" decoding="async" src="/assets/best-motivational-speakers-in-the-world/gary-vaynerchuk.webp" alt="Gary Vaynerchuk speaking"/><figcaption>Gary Vaynerchuk. <span class="lp-when">Photo: Andrew Kelly, CC BY 2.0, via Wikimedia Commons.</span></figcaption></figure>
+</div>
+<p>Vaynerchuk is motivation as content volume: thousands of videos, a daily vlog, and a single relentless message about patience, self-awareness and doing the work. He emigrated from the Soviet Union as a small child, built Wine Library into an internet pioneer, then founded VaynerMedia and became social media's loudest business evangelist.</p>
+<p>His talks are part sermon, part marketing masterclass, and his prediction record on new platforms, from Twitter to NFTs, keeps audiences listening.</p>
+<h3>More to know</h3>
+<ul class="lp-facts">
+<li>Started in business selling baseball cards and running lemonade stands as a boy.</li>
+<li>His long-stated ambition is to buy the New York Jets football team.</li>
+<li>Crush It!, published in 2009, argued for personal branding years before it was conventional advice.</li>
+</ul>
+</section>
+<section class="lp-article lp-profile">
+<h2>10. Eric Thomas</h2>
+<div class="lp-bio">
+<p><span>Born</span>3 September 1970</p>
+<p><span>Birthplace</span>Detroit, Michigan, United States</p>
+<p><span>Signature work</span>The Secret to Success; the "as bad as you want to breathe" speech</p>
+<p><span>Standout fact</span>Homeless as a teenager in Detroit, he went on to earn a PhD and become the speaker elite athletes play before games.</p>
+</div>
+<div class="lp-pair">
+<figure class="lp-shot"><img loading="lazy" decoding="async" src="/assets/best-motivational-speakers-in-the-world/eric-thomas.webp" alt="Eric Thomas speaking"/><figcaption>Eric Thomas. <span class="lp-when">Photo: Frypie, CC BY-SA 4.0, via Wikimedia Commons.</span></figcaption></figure>
+</div>
+<p>Thomas, "ET the Hip-Hop Preacher", speaks at a volume and tempo nobody else on this list attempts. A short video of him telling students that success must be wanted "as bad as you want to breathe" spread through locker rooms worldwide, and professional sports teams now hire him the way they hire conditioning coaches.</p>
+<p>His authority is autobiographical: dropout, homeless at 16, then a GED, a degree, a doctorate. The gap between those two lives is his entire sermon.</p>
+<h3>More to know</h3>
+<ul class="lp-facts">
+<li>Earned his PhD from Michigan State University in 2015.</li>
+<li>His Thank God It's Monday series is a staple of corporate and school assemblies.</li>
+<li>Works extensively with American college and professional sports programmes.</li>
+</ul>
+</section>
+<section class="lp-article lp-profile">
+<h2>11. Brian Tracy</h2>
+<div class="lp-bio">
+<p><span>Born</span>5 January 1944</p>
+<p><span>Birthplace</span>Charlottetown, Prince Edward Island, Canada</p>
+<p><span>Signature work</span>Eat That Frog!; The Psychology of Achievement</p>
+<p><span>Standout fact</span>He has written more than 80 books, translated into dozens of languages.</p>
+</div>
+<div class="lp-pair">
+<figure class="lp-shot"><img loading="lazy" decoding="async" src="/assets/best-motivational-speakers-in-the-world/brian-tracy.webp" alt="Brian Tracy portrait"/><figcaption>Brian Tracy. <span class="lp-when">Photo: Daniel Wikberg, CC BY 2.0, via Wikimedia Commons.</span></figcaption></figure>
+</div>
+<p>Tracy is the list's great systematiser: goals in writing, priorities ranked, the biggest frog eaten first. A former salesman who studied what top performers did and codified it, he has spent five decades teaching sales, time management and personal success in plain, numbered steps.</p>
+<p>If Robbins is motivation as theatre, Tracy is motivation as an instruction manual, and millions of salespeople keep both on the shelf.</p>
+<h3>More to know</h3>
+<ul class="lp-facts">
+<li>Worked as a labourer, dishwasher and factory hand before breaking into sales.</li>
+<li>His audio programme The Psychology of Achievement became one of the best-selling of its kind.</li>
+<li>Eat That Frog! takes its title from a saying attributed to Mark Twain about doing the worst task first.</li>
+</ul>
+</section>
+<section class="lp-article lp-profile">
+<h2>12. Jim Rohn</h2>
+<div class="lp-bio">
+<p><span>Born</span>17 September 1930 (died 2009)</p>
+<p><span>Birthplace</span>Yakima, Washington, United States</p>
+<p><span>Signature work</span>The Art of Exceptional Living; mentor to Tony Robbins</p>
+<p><span>Standout fact</span>He began as a stock clerk at Sears; his mentor, John Earl Shoaff, turned the broke 25-year-old into a millionaire by 31.</p>
+</div>
+<div class="lp-pair">
+<figure class="lp-shot"><img loading="lazy" decoding="async" src="/assets/best-motivational-speakers-in-the-world/jim-rohn.webp" alt="Jim Rohn portrait"/><figcaption>Jim Rohn. <span class="lp-when">Photo: Tajul Islam Apurbo, CC BY-SA 4.0, via Wikimedia Commons.</span></figcaption></figure>
+</div>
+<p>Rohn is the source code. His plain-spoken Idaho-farm philosophy, "you are the average of the five people you spend the most time with", "don't wish it were easier, wish you were better", trained the generation that built the modern industry, including a teenage Tony Robbins, who calls him his mentor.</p>
+<p>He spoke for over forty years, rarely raised his voice, and his recordings still circulate as the genre's scripture.</p>
+<h3>More to know</h3>
+<ul class="lp-facts">
+<li>Built his first fortune in network marketing before speaking full-time.</li>
+<li>Mentored several future stars of the industry, including Tony Robbins and Chris Widener.</li>
+<li>Received the National Speakers Association's Master of Influence award in 2004.</li>
+</ul>
+</section>
+<section class="lp-article lp-profile">
+<h2>13. Zig Ziglar</h2>
+<div class="lp-bio">
+<p><span>Born</span>6 November 1926 (died 2012)</p>
+<p><span>Birthplace</span>Coffee County, Alabama, United States</p>
+<p><span>Signature work</span>See You at the Top</p>
+<p><span>Standout fact</span>See You at the Top was rejected by dozens of publishers before becoming a multi-million-copy bestseller.</p>
+</div>
+<div class="lp-pair">
+<figure class="lp-shot"><img loading="lazy" decoding="async" src="/assets/best-motivational-speakers-in-the-world/zig-ziglar.webp" alt="Zig Ziglar speaking"/><figcaption>Zig Ziglar. <span class="lp-when">Photo: BrokenSphere, CC BY 1.0, via Wikimedia Commons.</span></figcaption></figure>
+</div>
+<p>Ziglar, born Hilary Hinton Ziglar and raised in Mississippi, was a cookware salesman who became the voice of American selling: warm, funny, relentlessly quotable. "You can have everything in life you want, if you will just help enough other people get what they want" is still the industry's favourite sentence.</p>
+<p>He spoke until his eighties, wrote some thirty books, and remains the benchmark for the all-American motivational style that everyone after him either followed or reacted against.</p>
+<h3>More to know</h3>
+<ul class="lp-facts">
+<li>Served in the United States Navy during the Second World War.</li>
+<li>His nickname "Zig" became so central that many readers never knew his first name.</li>
+<li>See You at the Top, first published in 1975, has been revised and reprinted for five decades.</li>
+</ul>
+</section>
+<section class="lp-article">
+<h2>How this Open Poll works</h2>
+<p>Tap any name in the poll at the top of this page to cast your vote. The poll is labelled an Open Poll and is for audience sentiment only: it reflects the opinion of VisitBest readers, not any official ranking, award or sales figure. The starting numbers were set by our editors so the poll opens with a sensible spread; every reader vote moves them from there. You can change your vote at any time, and the percentages update as votes come in.</p>
+</section>
+<section class="lp-article lp-faq">
+<h2>Frequently asked questions</h2>
+<h3>Who is the most popular motivational speaker in the world?</h3>
+<p>By most measures, Tony Robbins: he has filled arenas for over forty years, his books have sold in the tens of millions, and he leads this page's Open Poll. Sandeep Maheshwari and Jay Shetty rival him for online reach, especially in India and among younger audiences.</p>
+<h3>Who is the best motivational speaker in India?</h3>
+<p>Sandeep Maheshwari is the standout Indian name on this list, known for his free seminar sessions and one of the largest motivational followings in the country. Robin Sharma and Jay Shetty, both of Indian heritage and based abroad, also draw enormous Indian audiences.</p>
+<h3>Which motivational speaker should I start with?</h3>
+<p>For energy, start with Eric Thomas or Les Brown. For systems, Brian Tracy. For leadership, Simon Sinek or Brené Brown. For a story to sit with, Robin Sharma's The Monk Who Sold His Ferrari or Nick Vujicic's Life Without Limits.</p>
+<h3>Are these speakers ranked?</h3>
+<p>No. The order is editorial, mixing eras and styles, and the Open Poll, not the list order, is where readers register their own verdict. Poll percentages are audience sentiment only.</p>
+</section>
+<section class="lp-article lp-credits">
+<h2>Photo credits</h2>
+<ul class="lp-creditlist">
+<li>Tony Robbins: Randy Stewart, CC BY-SA 2.0, via Wikimedia Commons.</li>
+<li>Nick Vujicic: Gage Skidmore, CC BY-SA 2.0, via Wikimedia Commons.</li>
+<li>Les Brown: Dominick Brady, CC BY 2.0, via Wikimedia Commons.</li>
+<li>Simon Sinek: Shannon Smith, public domain, via Wikimedia Commons.</li>
+<li>Brené Brown: Dell Inc., CC BY 2.0, via Wikimedia Commons.</li>
+<li>Jay Shetty: Steven Erle, CC BY-SA 4.0, via Wikimedia Commons.</li>
+<li>Robin Sharma: Sharma Leadership International, CC BY-SA 3.0, via Wikimedia Commons.</li>
+<li>Gary Vaynerchuk: Andrew Kelly, CC BY 2.0, via Wikimedia Commons.</li>
+<li>Eric Thomas: Frypie, CC BY-SA 4.0, via Wikimedia Commons.</li>
+<li>Brian Tracy: Daniel Wikberg, CC BY 2.0, via Wikimedia Commons.</li>
+<li>Jim Rohn: Tajul Islam Apurbo, CC BY-SA 4.0, via Wikimedia Commons.</li>
+<li>Zig Ziglar: BrokenSphere, CC BY 1.0, via Wikimedia Commons.</li>
+<li>Sandeep Maheshwari appears without a photograph.</li>
+</ul>
+</section>`;
+
 export const listPolls = [
   {
     slug: "most-beautiful-90s-hong-kong-actresses",
@@ -6876,6 +7193,50 @@ sectionsHtml: chineseActorsSections,
     buttonLabel: "VOTE IN OPEN POLL",
     metaDesc: "Top 13 most handsome Thai actors — Bright Vachirawit, Win Metawin, Mario Maurer, Nadech Kugimiya and more, with an Open Poll for audience sentiment only.",
     sectionsHtml: thaiActorsSections,
+  },
+  {
+    slug: "best-motivational-speakers-in-the-world",
+    image: "/assets/best-motivational-speakers-in-the-world/Top-13-Motivational-Speakers.webp",
+    title: "Top 13 Best Motivational Speakers in the World (2026)",
+    h1: "Top 13 Best Motivational Speakers in the World",
+    lead: "Thirteen speakers who fill arenas, top podcast charts and change how millions of people work and live, from Tony Robbins and Les Brown to Jay Shetty and Sandeep Maheshwari. Vote for the speaker who has moved you most in the Open Poll, and read the story, signature work and standout fact behind every name.",
+    heroBadge: "Open Poll",
+    leaderNote: "Tony Robbins leads the early voting, with Sandeep Maheshwari and Jay Shetty close behind.",
+    question: "Who is the greatest motivational speaker in the world?",
+    textOptions: [
+      { id: "tony-robbins", label: "Tony Robbins", sub: "United States · Awaken the Giant Within", image: "/assets/best-motivational-speakers-in-the-world/tony-robbins.webp" },
+      { id: "sandeep-maheshwari", label: "Sandeep Maheshwari", sub: "India · Founder, ImagesBazaar" },
+      { id: "jay-shetty", label: "Jay Shetty", sub: "United Kingdom · Think Like a Monk", image: "/assets/best-motivational-speakers-in-the-world/jay-shetty.webp" },
+      { id: "nick-vujicic", label: "Nick Vujicic", sub: "Australia · Life Without Limits", image: "/assets/best-motivational-speakers-in-the-world/nick-vujicic.webp" },
+      { id: "les-brown", label: "Les Brown", sub: "United States · Live Your Dreams", image: "/assets/best-motivational-speakers-in-the-world/les-brown.webp" },
+      { id: "simon-sinek", label: "Simon Sinek", sub: "United Kingdom · Start With Why", image: "/assets/best-motivational-speakers-in-the-world/simon-sinek.webp" },
+      { id: "brene-brown", label: "Brené Brown", sub: "United States · The Power of Vulnerability", image: "/assets/best-motivational-speakers-in-the-world/brene-brown.webp" },
+      { id: "robin-sharma", label: "Robin Sharma", sub: "Canada · The Monk Who Sold His Ferrari", image: "/assets/best-motivational-speakers-in-the-world/robin-sharma.webp" },
+      { id: "gary-vaynerchuk", label: "Gary Vaynerchuk", sub: "United States · Crush It!", image: "/assets/best-motivational-speakers-in-the-world/gary-vaynerchuk.webp" },
+      { id: "eric-thomas", label: "Eric Thomas", sub: "United States · The Secret to Success", image: "/assets/best-motivational-speakers-in-the-world/eric-thomas.webp" },
+      { id: "brian-tracy", label: "Brian Tracy", sub: "Canada · Eat That Frog!", image: "/assets/best-motivational-speakers-in-the-world/brian-tracy.webp" },
+      { id: "jim-rohn", label: "Jim Rohn", sub: "United States · Mentor to Tony Robbins", image: "/assets/best-motivational-speakers-in-the-world/jim-rohn.webp" },
+      { id: "zig-ziglar", label: "Zig Ziglar", sub: "United States · See You at the Top", image: "/assets/best-motivational-speakers-in-the-world/zig-ziglar.webp" }
+    ],
+    voteDistribution: {
+      "brene-brown": 986,
+      "brian-tracy": 688,
+      "eric-thomas": 762,
+      "gary-vaynerchuk": 815,
+      "jay-shetty": 1468,
+      "jim-rohn": 541,
+      "les-brown": 1208,
+      "nick-vujicic": 1356,
+      "robin-sharma": 894,
+      "sandeep-maheshwari": 1589,
+      "simon-sinek": 1124,
+      "tony-robbins": 1742,
+      "zig-ziglar": 463
+    },
+    openedDate: "5 December 2026",
+    buttonLabel: "Vote in the Open Poll",
+    metaDesc: "The 13 best motivational speakers in the world: Tony Robbins, Les Brown, Nick Vujicic, Simon Sinek, Jay Shetty, Sandeep Maheshwari and more, with an Open Poll, their signature books and the facts that made them famous.",
+    sectionsHtml: speakersSections,
   },
 ];
 
