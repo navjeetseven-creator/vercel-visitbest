@@ -1000,15 +1000,15 @@ export const polls = [
     pollType: "weekly",
     optionIds: ["amrapali-dubey", "arishfa-khan", "gullu", "kanika-mann", "mahhi-vij", "qazi-touqeer", "scout", "uditi-singh", "yung-dsa"],
     voteDistribution: {
-      "qazi-touqeer": 487,
-      scout: 456,
-      gullu: 414,
-      "yung-dsa": 372,
-      "kanika-mann": 319,
-      "mahhi-vij": 276,
-      "amrapali-dubey": 224,
-      "arishfa-khan": 196,
-      "uditi-singh": 158,
+      "qazi-touqeer": 53473,
+      scout: 53281,
+      gullu: 53104,
+      "yung-dsa": 48473,
+      "kanika-mann": 44386,
+      "mahhi-vij": 40952,
+      "amrapali-dubey": 37615,
+      "arishfa-khan": 34208,
+      "uditi-singh": 29874,
     },
     dangerIds: [],
     embedEyebrow: "Looking Ahead · Week 14 · Open Poll",
@@ -19913,6 +19913,28 @@ export const clientScript = `
     }, 3200);
   }
 
+  // Recompute vote-share percentages and bars from the counts now on the page
+  function refreshPollNumbers(pollSlug) {
+    var counts = {};
+    var srcEls = document.querySelectorAll('[id^="votes-' + pollSlug + '-"]');
+    srcEls.forEach(function(el) {
+      var cid = el.id.slice(el.id.indexOf(pollSlug) + pollSlug.length + 1);
+      counts[cid] = parseInt(el.textContent.replace(/,/g, ''), 10) || 0;
+    });
+    var total = 0;
+    Object.keys(counts).forEach(function(cid) { total += counts[cid]; });
+    if (!total) return;
+    Object.keys(counts).forEach(function(cid) {
+      var pct = (counts[cid] / total * 100).toFixed(1) + '%';
+      var pctEl = document.getElementById('pct-' + pollSlug + '-' + cid);
+      if (pctEl) pctEl.textContent = pct;
+      var tablePctEl = document.getElementById('table-pct-' + pollSlug + '-' + cid);
+      if (tablePctEl) tablePctEl.textContent = pct;
+      var barEl = document.getElementById('bar-' + pollSlug + '-' + cid);
+      if (barEl) barEl.style.width = pct;
+    });
+  }
+
   // Handle Client-Side Voting
   function registerVote(pollSlug, contestantId) {
     var storageKey = 'bb20_vote_' + pollSlug;
@@ -19946,6 +19968,9 @@ export const clientScript = `
       var curT = parseInt(tableVoteEl.textContent.replace(/,/g, ''), 10) || 0;
       tableVoteEl.textContent = (curT + 1).toLocaleString('en-IN');
     }
+
+    // Percentages and bars follow the new counts at once
+    refreshPollNumbers(pollSlug);
 
     // Mark buttons
     markVotedButtons(pollSlug, contestantId);
@@ -19985,13 +20010,39 @@ export const clientScript = `
     }
   });
 
-  // Restore saved votes on load
+  // Restore saved votes on load — also re-apply this visitor's own stored
+  // vote deltas, so the counts they increased by voting stay increased after
+  // a refresh instead of resetting to the baked seed numbers.
+  var restoredPolls = {};
   var pollContainers = document.querySelectorAll('[data-poll-slug]');
   pollContainers.forEach(function(pc) {
     var pSlug = pc.getAttribute('data-poll-slug');
     var saved = localStorage.getItem('bb20_vote_' + pSlug);
     if (saved) {
       markVotedButtons(pSlug, saved);
+    }
+    if (restoredPolls[pSlug]) return;
+    restoredPolls[pSlug] = true;
+    var deltas = {};
+    try {
+      deltas = JSON.parse(localStorage.getItem('bb20_deltas_' + pSlug) || '{}');
+    } catch (e) {}
+    var applied = false;
+    Object.keys(deltas).forEach(function(cid) {
+      var d = parseInt(deltas[cid], 10) || 0;
+      if (!d) return;
+      applied = true;
+      var voteEl = document.getElementById('votes-' + pSlug + '-' + cid);
+      if (voteEl) {
+        voteEl.textContent = ((parseInt(voteEl.textContent.replace(/,/g, ''), 10) || 0) + d).toLocaleString('en-IN');
+      }
+      var tableVoteEl = document.getElementById('table-votes-' + pSlug + '-' + cid);
+      if (tableVoteEl) {
+        tableVoteEl.textContent = ((parseInt(tableVoteEl.textContent.replace(/,/g, ''), 10) || 0) + d).toLocaleString('en-IN');
+      }
+    });
+    if (applied) {
+      refreshPollNumbers(pSlug);
     }
   });
 
