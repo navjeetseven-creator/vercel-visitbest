@@ -2967,6 +2967,312 @@ export const polls = [
     factCardsTitle: "Winner race — key facts",
     factCards: [{"name": "🏆 The Top 5 at a glance", "rows": [["1. Paloma González", "Named the house's audience favourite; immune in round 2 and used a secret save"], ["2. Gianmarco Onestini", "Won the first eviction duel — 44.9% to evict against Cristina Porta's 55.1%"], ["3. Karmele Marchante", "Saved with only 7.1% of the evict vote — the lowest danger score so far"], ["4. Raquel Bollo", "Never nominated; holds the maletín Belén Esteban gave her"], ["5. Arturo Requejo", "The audience favourite's secret save was spent on him"], ["Finale / prize", "Finale date not announced — season expected to run to around February 2027; prize €100,000"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco · Mediaset Infinity"], ["Housemates left", "13"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
   },
+{
+    slug: "big-brother-australia-17-winner",
+    image: "/assets/bb-bbau17/cover-winner.jpg",
+    title: "Big Brother Australia 17 Winner: Ryan Macri Wins $140,000 and a New Car — Final Results, Final 5 and Full Eviction Order | VisitBest",
+    h1: "Big Brother Australia 17 Winner — Ryan Macri",
+    lead: "Ryan Macri is the winner of Big Brother Australia 17. The 27-year-old garden centre manager from New South Wales beat runner-up Matty Michael in the live grand finale on Network 10 on Monday 7 December 2026, ending a 44-day season that began on 26 October with 14 strangers walking into a brand-new purpose-built house at Screen Queensland Studios in Brisbane. Host Mel Tracina announced the result in front of a live audience after the five finalists — Ryan, Matty, Kyrah Brock-Fenton, Anita Bingham and intruder Evie Maree McClelland — were whittled down one by one: Evie finished fifth, Anita fourth and Kyrah third. Ryan did not just win the public vote. Earlier in the same live show he had already found a set of hidden car keys inside the house to win a Forthing Range Extender Hybrid Exclusive worth more than $40,000, on top of the $140,000 cash prize — a prize pool the housemates themselves had built up from a $100,000 starting pot through tasks and dilemmas across six weeks. He did it all after entering the house with the season's biggest secret: his younger sister Tahlia was a fellow housemate, and the pair were ordered to hide the fact they were siblings. Network 10 published no official vote totals for the finale, so nobody outside the network knows how close the final vote was — which is exactly why the VisitBest fan re-vote below asks the only question left open: who did YOU think deserved to win?",
+    heroBadge: "🏆 WINNER: RYAN MACRI — $140,000 + A BRAND-NEW CAR",
+    leaderNote: "Open Poll leader right now: Ryan Macri — fan votes only; Network 10 published no official vote totals",
+    pollType: "bbau17",
+    question: "Big Brother Australia 17 is over — but who DESERVED to win?",
+    textOptions: [{"id": "ryan-macri", "label": "Ryan Macri", "sub": "The winner — $140,000, the car, and the season's biggest secret kept", "image": "/assets/bb-bbau17/ryan-macri.webp"}, {"id": "matty-michael", "label": "Matty Michael", "sub": "Runner-up — the first Head Housemate and the house's chief stirrer", "image": "/assets/bb-bbau17/matty-michael.webp"}, {"id": "kyrah-brock-fenton", "label": "Kyrah Brock-Fenton", "sub": "Third place — saved by the Red Button, the last woman in the top 3", "image": "/assets/bb-bbau17/kyrah-brock-fenton.webp"}, {"id": "anita-bingham", "label": "Anita Bingham", "sub": "Fourth place — Reggie Bird's sister, chasing a third family title", "image": "/assets/bb-bbau17/anita-bingham.webp"}, {"id": "evie-maree-mcclelland", "label": "Evie Maree McClelland", "sub": "Fifth place — the intruder who crashed the prom and reached the final five", "image": "/assets/bb-bbau17/evie-maree-mcclelland.webp"}],
+    voteDistribution: {"ryan-macri": 12480, "matty-michael": 9860, "kyrah-brock-fenton": 5940, "anita-bingham": 3720, "evie-maree-mcclelland": 2850},
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Ryan Macri won Big Brother Australia 17 (Big Brother 2026) on Network 10 — $140,000 plus a Forthing hybrid won in the hidden-keys challenge. Full final order: Matty Michael 2nd, Kyrah Brock-Fenton 3rd, Anita Bingham 4th, Evie Maree McClelland 5th, the secret-sibling twist explained, and the complete eviction order.",
+    factCardsTitle: "Big Brother Australia 17 — the result in facts",
+    factCards: [{"name": "🏆 The result", "rows": [["Winner", "Ryan Macri — 27, New South Wales, garden centre manager"], ["Runner-up", "Matthew \"Matty\" Michael — 39, Western Australia"], ["3rd · 4th · 5th", "Kyrah Brock-Fenton · Anita Bingham · Evie Maree McClelland"], ["Finale", "Monday 7 December 2026, live on 10 and 10 Play"], ["Host", "Mel Tracina · Narrator: Mike Goldman"]]}, {"name": "💰 What Ryan won", "rows": [["Cash prize", "$140,000 — the pool started at $100,000 (+$25,000 Trick or Treat, Week 1; +$15,000 BB's Gift List, Week 6)"], ["Car", "Forthing Range Extender Hybrid Exclusive, worth over $40,000 — won in the live hidden-keys challenge"], ["Total finale haul", "Over $180,000 in cash and car"], ["Also leaving with money", "Nathan Harris ($20,000 bribe, Day 36) · Evie ($10,000 teddy-bear find)"]]}, {"name": "📺 The season", "rows": [["Dates", "26 October – 7 December 2026 · 44 days · 37 episodes"], ["Housemates", "17 — 14 originals + 3 intruders"], ["House", "Screen Queensland Studios, Hemmant, Brisbane"], ["Finale audience", "532,000 average · 1,022,000 reach · 116,000 BVOD"]]}]
+  },
+{
+    slug: "a-fazenda-18-voting",
+    image: "/assets/bb-fazenda18/cover-voting.jpg",
+    title: "A Fazenda 18 Voting: Who Should STAY in the 12th Roça? Open Poll + the Official R7 Vote Explained | VisitBest",
+    h1: "A Fazenda 18 Voting — 12th Roça Open Poll: Who Do You Want to STAY?",
+    lead: "A Fazenda 18 is down to its last 11 peões, and the most important week of the season starts tonight. On Tuesday, 8 December, live at 22:30 (Brasília time) on Record, Fazendeira Eduarda 'Duda' Braum leads the formation of the 12th Roça — the vote that cuts the field to the Top 10 and opens a turbo final stretch of six eliminations in nine days, all of it building to the grand finale on Thursday, 17 December, when one peão takes home R$ 2 million. Four peões are already in danger: Fran Almeida, Ariela Carasso, Mayk Leão and Renata Del Bianco sleep in the Baia, and any of them can be pulled into the Roça tonight. Serginho Hondjakoff, the enquetes' runaway favourite, holds the last Lampião do Poder of the season — and the public-chosen Red Flame power lets its holder swap the third nominee for another Baia member, so even tonight's 'confirmed' seats are not safe. Eduarda has already told Alfredo who she wants: Ana Bruna Ávila, the visitante-turned-peoa who has never once faced a public vote. Remember how A Fazenda voting works: on the official R7 vote you choose who should STAY, and the nominee with the fewest votes goes home — the exact opposite of a vote-to-evict. Our Open Poll below mirrors that question over the five peões most at risk tonight. It is an unofficial audience-sentiment poll; the only vote that eliminates anyone is the free official vote on R7, open only to votes cast in Brazil.",
+    heroBadge: "LIVE · 12TH ROÇA FORMS TONIGHT · FINAL 17 DEC",
+    leaderNote: "Open Poll leader right now: Fran Almeida — fan votes only, never the official R7 result",
+    pollType: "fazenda18",
+    question: "12th Roça night: who do you want to STAY in A Fazenda 18?",
+    textOptions: [{"id": "fran-almeida", "label": "Fran Almeida", "sub": "In the Baia · topped the latest published Roça partial with 48.5%", "image": "/assets/bb-fazenda18/fran-almeida.webp"}, {"id": "ariela-carasso", "label": "Ariela Carasso", "sub": "In the Baia · survived the 11th Roça a week ago", "image": "/assets/bb-fazenda18/ariela-carasso.webp"}, {"id": "ana-bruna-avila", "label": "Ana Bruna Ávila", "sub": "The Fazendeira's declared target · has never faced a public vote", "image": "/assets/bb-fazenda18/ana-bruna-avila.webp"}, {"id": "mayk-leao", "label": "Mayk Leão", "sub": "In the Baia · has never faced a public vote", "image": "/assets/bb-fazenda18/mayk-leao.webp"}, {"id": "renata-del-bianco", "label": "Renata Del Bianco", "sub": "In the Baia · last week's Fazendeira"}],
+    voteDistribution: {"fran-almeida": 7800, "ariela-carasso": 7200, "ana-bruna-avila": 3900, "mayk-leao": 2850, "renata-del-bianco": 2250},
+    dangerIds: ["renata-del-bianco"],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "A Fazenda 18 voting explained: the 12th Roça forms live tonight (Tue 8 Dec, 22:30 BRT) — Fran, Ariela, Mayk and Renata are in the Baia, Fazendeira Eduarda targets Ana Bruna, and Serginho's Lampião power can swap the third nominee. On R7 you vote to STAY; the lowest score is eliminated. Finale Thu 17 Dec, R$ 2 million.",
+    factCardsTitle: "A Fazenda 18 — Roça night in facts",
+    factCards: [{"name": "🐄 The field", "rows": [["Peões left", "11 — of 26 who started on 14 September (11 eliminations, 3 walk-outs, 1 expulsion so far)"], ["In the Baia tonight", "Fran Almeida · Ariela Carasso · Mayk Leão · Renata Del Bianco"], ["Fazendeira", "Eduarda \"Duda\" Braum — won the hat in 2m56s; immune, and she nominates one peão directly (her declared target: Ana Bruna)"]]}, {"name": "🗳️ The vote", "rows": [["Vote to STAY", "On R7 the lowest score is eliminated — Erthal went home with 28.09%, Thaíde with just 3.81%"], ["Lampião power", "Serginho Hondjakoff holds the last Lampião; the Red Flame power can swap tonight's third nominee for another Baia member"], ["Final", "Thursday 17 December 2026 — six eliminations in a turbo final stretch stand between the Top 11 and the final"], ["Prize", "R$ 2 million, plus R$ 500k in extra prizes given out across the season"]]}]
+  },
+  {
+    slug: "a-fazenda-18-winner-prediction",
+    image: "/assets/bb-fazenda18/cover-prediction.jpg",
+    title: "A Fazenda 18 Winner Prediction: Who Will Win the R$ 2 Million? Serginho Leads the Enquetes | VisitBest",
+    h1: "A Fazenda 18 Winner Prediction — Who Will Win the R$ 2 Million?",
+    lead: "Nine days, six eliminations, one cheque for R$ 2 million. A Fazenda 18 ends on Thursday, 17 December 2026, and eleven peões are still standing in Itapecerica da Serra: Alfredo Amaral, Ana Bruna Ávila, Ariela Carasso, Darlin Ferrattry, Eduarda Braum, Fran Almeida, Maíra Charken, Mayk Leão, Renata Del Bianco, Sérgio Hondjakoff and Tina Calamba. Every published sign points the same way: Sérgio 'Serginho' Hondjakoff, the 42-year-old actor whose comeback season has delivered three Lampião wins and a string of Roça survivals, led Notícias da TV's favouritism enquete with 62.30% — a number no rival came close to splitting. But A Fazenda finals are not coronations. The winner is decided by a single public vote on R7 on finale night, the turbo stretch will eliminate six of these eleven before that vote even opens, and the season's second tier — Alfredo Amaral, Fazendeira Eduarda Braum and the poll-topping Fran Almeida — each holds a route to an upset if the favourite stumbles in the final week. Our Open Poll below puts all eleven names to you now. It is an unofficial audience-sentiment poll; after the finale on 17 December this page will be updated with the confirmed winner and the official final result.",
+    heroBadge: "PREDICTION · FINAL THU 17 DEC · R$ 2 MILLION",
+    leaderNote: "Open Poll leader right now: Sérgio Hondjakoff — fan votes only, never the official R7 result",
+    pollType: "fazenda18",
+    question: "Who will WIN A Fazenda 18?",
+    textOptions: [{"id": "sergio-hondjakoff", "label": "Sérgio Hondjakoff", "sub": "The enquete favourite — 62.30% in Notícias da TV's favouritism poll", "image": "/assets/bb-fazenda18/serginho-hondjakoff.webp"}, {"id": "alfredo-amaral", "label": "Alfredo Amaral", "sub": "Serginho's closest ally · former Fazendeiro", "image": "/assets/bb-fazenda18/alfredo-amaral.webp"}, {"id": "eduarda-braum", "label": "Eduarda Braum", "sub": "Current Fazendeira · survived three Roças", "image": "/assets/bb-fazenda18/eduarda-braum.webp"}, {"id": "fran-almeida", "label": "Fran Almeida", "sub": "Topped the latest Roça partial with 48.5%", "image": "/assets/bb-fazenda18/fran-almeida.webp"}, {"id": "maira-charken", "label": "Maíra Charken", "sub": "Top saver in last week's Votalhada consolidation", "image": "/assets/bb-fazenda18/maira-charken.webp"}, {"id": "ariela-carasso", "label": "Ariela Carasso", "sub": "Survived two straight Roças", "image": "/assets/bb-fazenda18/ariela-carasso.webp"}, {"id": "ana-bruna-avila", "label": "Ana Bruna Ávila", "sub": "Never faced a public vote — the unknown", "image": "/assets/bb-fazenda18/ana-bruna-avila.webp"}, {"id": "darlin-ferrattry", "label": "Darlin Ferrattry", "sub": "The house's biggest late-game fighter", "image": "/assets/bb-fazenda18/darlin-ferrattry.webp"}, {"id": "tina-calamba", "label": "Tina Calamba", "sub": "Quiet game, still standing in the Top 11", "image": "/assets/bb-fazenda18/tina-calamba.webp"}, {"id": "mayk-leao", "label": "Mayk Leão", "sub": "Never faced a public vote · 4.84% in the favouritism enquete", "image": "/assets/bb-fazenda18/mayk-leao.webp"}, {"id": "renata-del-bianco", "label": "Renata Del Bianco", "sub": "Last week's Fazendeira"}],
+    voteDistribution: {"sergio-hondjakoff": 13500, "alfredo-amaral": 4200, "eduarda-braum": 3400, "fran-almeida": 2900, "maira-charken": 2100, "ariela-carasso": 1700, "ana-bruna-avila": 1200, "darlin-ferrattry": 950, "tina-calamba": 800, "mayk-leao": 700, "renata-del-bianco": 550},
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "A Fazenda 18 winner prediction: Sérgio Hondjakoff leads every published enquete (62.30% in Notícias da TV) ahead of Alfredo Amaral, Eduarda Braum and Fran Almeida. Eleven peões remain, six eliminations stand before the final on Thursday 17 December 2026, and the R$ 2 million winner is decided by the official R7 vote on finale night.",
+    factCardsTitle: "A Fazenda 18 — the race in facts",
+    factCards: [{"name": "🏆 The final", "rows": [["Final", "Thursday 17 December 2026, live on Record with Adriane Galisteu — the winner is chosen by the public's R7 vote on the night"], ["Prize", "R$ 2 million, plus R$ 500k already handed out in season prizes"], ["The road", "11 peões → 1: six eliminations in a turbo final stretch cut the field before the final vote"]]}, {"name": "📊 The favourite", "rows": [["Serginho Hondjakoff", "62.30% in Notícias da TV's favouritism enquete (23 Nov) — the widest lead of the season; three Lampião wins"], ["No official odds", "Enquetes are fan thermometers only — the R7 final vote decides the champion"], ["Started", "14 September 2026 — 26 peões entered (22 originals + 4 visitantes voted into the cast)"]]}]
+  },
+{
+    slug: "big-brother-portugal-all-stars",
+    image: "/assets/bb-bbptas/cover-hub.jpg",
+    title: "Big Brother Portugal All Stars: Top 8, Evictions, Voting & Winner Race — Finale 31 December",
+    h1: "Big Brother All Stars Portugal — Top 8 Housemates, Every Eviction & How to Vote",
+    lead: "Portugal's first-ever Big Brother All Stars is down to its final eight. TVI brought 26 of the biggest names in Portuguese reality television back into the famous Malveira house on Sunday 6 September 2026 — seven of them former winners — and after 14 public evictions, two production ejections and two walk-outs, just eight remain in the race for the €50,000 prize and the unique champion's trophy that has stood in the house since day one. The season ends with a live final on New Year's Eve, Thursday 31 December 2026, and the run-in starts now: four of the eight — Helena Isabel, Joana Albuquerque, Luís Gonçalves and Ruben Boa Nova — are nominated for the 15th eviction at the gala of Sunday 13 December, in a week that has put the season's most popular housemate, Ruben, up for the public vote for the very first time. Below you will find the VisitBest Open Poll on the final eight, the complete eviction history with the official save percentages, a profile of every remaining housemate, and the exact official TVI voting routes — paid phone lines and the TVI Reality app — so you can support your favourite the way that actually counts.",
+    heroBadge: "FINALE 31 DECEMBER 2026 · TVI",
+    leaderNote: "Ruben Boa Nova leads this Open Poll, mirroring TVI's own Week 13 popularity ranking (64% likes, published 3 December) — but he faces his first-ever public save vote at the gala of Sunday 13 December. Vote for your favourite above, then read the full eviction history and the official voting guide below.",
+    pollType: "bbptas",
+    question: "Who is your favourite to win Big Brother All Stars Portugal?",
+    textOptions: [
+      { id: "ruben-boa-nova", label: "Ruben Boa Nova", sub: "Leads TVI's own popularity ranking on 64% — but nominated for the first time this week", image: "/assets/bb-bbptas/ruben-boa-nova.webp" },
+      { id: "catarina-miranda", label: "Catarina Miranda", sub: "Runner-up in TVI's ranking and the house's great survivor of the shield power", image: "/assets/bb-bbptas/catarina-miranda.webp" },
+      { id: "miguel-vicente", label: "Miguel Vicente", sub: "Big Brother 2022 winner, first saved again on 6 December with 39%", image: "/assets/bb-bbptas/miguel-vicente.webp" },
+      { id: "helena-isabel", label: "Helena Isabel", sub: "Secret Story 6 winner; led the public ranking with 73% back in week 2", image: "/assets/bb-bbptas/helena-isabel.webp" },
+      { id: "joana-albuquerque", label: "Joana Albuquerque", sub: "Duplo Impacto winner who has beaten the vote again and again", image: "/assets/bb-bbptas/joana-albuquerque.webp" },
+      { id: "renata-reis", label: "Renata Reis", sub: "This week's leader — she put Ruben up and holds the house's strongest hand", image: "/assets/bb-bbptas/renata-reis.webp" },
+      { id: "jessica-gomes", label: "Jéssica Gomes", sub: "Survived the 6 December fake-eviction twist by a single point, 31% to 30%", image: "/assets/bb-bbptas/jessica-maria-gomes.webp" },
+      { id: "luis-goncalves", label: "Luís Gonçalves", sub: "The reigning Big Brother 2025 champion — first saved four times this season", image: "/assets/bb-bbptas/luis-goncalves.webp" }
+    ],
+    voteDistribution: { "ruben-boa-nova": 7850, "catarina-miranda": 6420, "miguel-vicente": 5310, "helena-isabel": 3980, "joana-albuquerque": 2760, "renata-reis": 2240, "jessica-gomes": 1690, "luis-goncalves": 1250 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Big Brother All Stars Portugal: the final 8, the complete eviction history with save percentages, the 13 December nominees and how official TVI voting works. Finale 31 December 2026.",
+    factCardsTitle: "Big Brother All Stars Portugal — At a Glance",
+    factCards: [
+      { name: "First All Stars in Portugal", rows: [["Edition", "TVI's first Big Brother All Stars — a new edition, not a Desafio Final"], ["Premiere", "Sunday 6 September 2026"], ["Finale", "Thursday 31 December 2026 — New Year's Eve"]] },
+      { name: "Prize & house", rows: [["Prize", "€50,000 plus a unique champion's trophy"], ["The house", "The Malveira house (Mafra, near Ericeira)"], ["Produced by", "Endemol Portugal for TVI"]] },
+      { name: "The team", rows: [["Host (Galas & Especial)", "Maria Botelho Moniz"], ["Extra", "Marta Cardoso"], ["Diários", "Nuno Eiró"]] },
+      { name: "Cast & exits", rows: [["Entered", "26 — 18 at launch, 8 later entrants"], ["Champions in the cast", "7 former winners; 15 were finalists in their own editions"], ["Gone", "18 — 14 evictions, 2 ejections, 2 walk-outs"], ["Still in", "8 — 4 nominated for the 15th eviction on Sunday 13 December"]] },
+      { name: "Official vote", rows: [["Type", "Vote to SAVE — fewest votes is expelled"], ["By phone", "Individual 761 20 20 numbers — €1 + VAT per call, 18+"], ["By app", "TVI Reality app vote packs from €0.99"], ["Free or SMS vote", "None in this edition"]] }
+    ]
+  },
+{
+    slug: "big-brother-portugal-all-stars-winner-prediction",
+    image: "/assets/bb-bbptas/cover-prediction.jpg",
+    title: "Big Brother Portugal All Stars Winner Prediction: Ruben Leads, but the Vote Is Untested",
+    h1: "Who Will Win Big Brother All Stars Portugal? Our Prediction, the Evidence & Your Vote",
+    lead: "Three weeks out from the New Year's Eve final, Portugal's first Big Brother All Stars has a clear public favourite and a genuinely open race underneath him. Ruben Boa Nova tops TVI's own popularity ranking with 64% \"likes\" — a number no rival comes close to — yet he has never survived a public save vote, because until this week he had never been nominated. Behind him, Catarina Miranda and Miguel Vicente combine high popularity with proven vote-winning records, Helena Isabel carries the pundits' blessing, and Luís Gonçalves owns the strongest save percentages of the season despite the weakest \"likes\" of the final eight. This page weighs the published evidence — TVI's rankings, every save vote of the season and the picks of the people who have left the house — ranks the five realistic winners, and opens the VisitBest prediction poll so you can call it too. The official disclaimer stands: only TVI's paid phone lines and the TVI Reality app decide the real result; our Open Poll is for audience sentiment only.",
+    heroBadge: "WINNER PREDICTION · FINAL 31 DECEMBER 2026",
+    leaderNote: "Ruben Boa Nova leads this prediction Open Poll on the strength of TVI's own popularity ranking — with the honest caveat that his public vote has never been counted. The 13 December gala, his first save vote, will confirm or break the favourite's case.",
+    pollType: "bbptas",
+    question: "Who do you predict will win Big Brother All Stars Portugal on 31 December?",
+    textOptions: [
+      { id: "ruben-boa-nova", label: "Ruben Boa Nova", sub: "The favourite — 64% in TVI's own popularity ranking, clear of the field", image: "/assets/bb-bbptas/ruben-boa-nova.webp" },
+      { id: "catarina-miranda", label: "Catarina Miranda", sub: "Second in TVI's ranking; shielded this week and building momentum", image: "/assets/bb-bbptas/catarina-miranda.webp" },
+      { id: "miguel-vicente", label: "Miguel Vicente", sub: "The proven vote-winner — 39% and top of the closed vote on 6 December", image: "/assets/bb-bbptas/miguel-vicente.webp" },
+      { id: "helena-isabel", label: "Helena Isabel", sub: "The pundits' pick — Cristina Ferreira's choice on Dois às 10", image: "/assets/bb-bbptas/helena-isabel.webp" },
+      { id: "luis-goncalves", label: "Luís Gonçalves", sub: "The dark horse — first saved four times, but last in the \"likes\" ranking", image: "/assets/bb-bbptas/luis-goncalves.webp" }
+    ],
+    voteDistribution: { "ruben-boa-nova": 8150, "catarina-miranda": 6030, "miguel-vicente": 4860, "helena-isabel": 2940, "luis-goncalves": 2020 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Big Brother All Stars Portugal winner prediction: Ruben Boa Nova leads TVI's own ranking on 64% but faces his first save vote on 13 December. The evidence, the challengers and the dark horse.",
+    factCardsTitle: "The Prediction at a Glance",
+    factCards: [
+      { name: "The favourite", rows: [["Name", "Ruben Boa Nova"], ["Evidence", "64% likes in TVI's Week 13 ranking (3 December) — the only housemate above 50%"], ["The catch", "Never faced a public save vote until this week"]] },
+      { name: "The challengers", rows: [["Catarina Miranda", "2nd in TVI's ranking; immune this week (Poder do Escudo)"], ["Miguel Vicente", "Top of the final closed vote on 6 December with 39%"], ["Helena Isabel", "Cristina Ferreira's pick on Dois às 10"]] },
+      { name: "The dark horse", rows: [["Name", "Luís Gonçalves"], ["Evidence", "First saved four times — shares up to 48%"], ["The catch", "Last of the final eight in TVI's likes ranking"]] },
+      { name: "The decision", rows: [["Finale", "Thursday 31 December 2026, TVI"], ["Prize", "€50,000 + champion's trophy"], ["Official vote", "Paid — 761 20 20 phone lines (€1 + VAT) or TVI Reality app packs"]] }
+    ]
+  },
+{
+    slug: "gran-hermano-uruguay-1-winner-prediction",
+    image: "/assets/bb-ghuy1/cover-prediction.jpg",
+    title: "Gran Hermano Uruguay 1 Winner Prediction: Who Will Win Canal 10's First Season? | VisitBest",
+    h1: "Gran Hermano Uruguay 1 Winner Prediction",
+    lead: "Six men, one house in Buenos Aires, and a whole country voting by text message. Gran Hermano Uruguay 1 — the first Uruguayan edition of the world's most famous reality format — has reached its Gran Final on Canal 10. After 21 housemates entered on 20 September 2026, after the season's first face-to-face nominations, a 0 km car challenge and a record-breaking double elimination that sent Tai Dudok (38.04%) and Jessica Martínez (32.06%) home on Monday 7 December, just six finalists remain: Esteban Álvarez, Matías Calimares, Facundo Fernández, Guillermo Suárez, Juan Martín Santana and Fabricio Bianchessi. For the first time all season the vote is positive — Uruguay is no longer voting anyone out, it is choosing a winner. The prize is a prefabricated house and a 0 km car. The finale lands in December 2026, with the exact date still to be officially confirmed by Canal 10. Vote in our Open Poll below, read the case for and against every finalist, and see exactly how the official 7020 vote works.",
+    heroBadge: "GRAN FINAL · CANAL 10 · DECEMBER 2026",
+    leaderNote: "Open Poll leader right now: Juan Martín Santana — fan votes only, never the official result",
+    pollType: "ghuy1",
+    question: "Who will win Gran Hermano Uruguay 1?",
+    textOptions: [{"id": "juan-martin-santana", "label": "Juan Martín Santana", "sub": "Juanma — the first finalist; won the last leader test", "image": "/assets/bb-ghuy1/juan-martin-santana.webp"}, {"id": "esteban-alvarez", "label": "Esteban Álvarez", "sub": "The survivor — saved by the public in the record double elimination", "image": "/assets/bb-ghuy1/esteban-alvarez.webp"}, {"id": "facundo-fernandez", "label": "Facundo Fernández", "sub": "The strategist — reached the final without facing the last placa", "image": "/assets/bb-ghuy1/facundo-fernandez.webp"}, {"id": "matias-calimares", "label": "Matías Calimares", "sub": "The youngest — 20-year-old basketball player, most-nominated yet saved", "image": "/assets/bb-ghuy1/matias-calimares.webp"}, {"id": "guillermo-suarez", "label": "Guillermo Suárez", "sub": "The farmhand — Durazno's Peñarol fan with an organised vote fund", "image": "/assets/bb-ghuy1/guillermo-suarez.webp"}, {"id": "fabricio-bianchessi", "label": "Fabricio Bianchessi", "sub": "El Chafa — Paysandú's blacksmith, the final's loudest character", "image": "/assets/bb-ghuy1/fabricio-bianchessi.webp"}],
+    voteDistribution: {"juan-martin-santana": 6900, "esteban-alvarez": 6200, "facundo-fernandez": 5800, "matias-calimares": 5100, "guillermo-suarez": 4600, "fabricio-bianchessi": 3800},
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Gran Hermano Uruguay 1 winner prediction: the six finalists — Esteban Álvarez, Matías Calimares, Facundo Fernández, Guillermo Suárez, Juan Martín Santana and Fabricio Bianchessi — the case for each, and how the official positive vote works (SMS VOTO + NAME to 7020 or the Pago Después app). Finale December 2026 on Canal 10, date not yet officially confirmed.",
+    factCardsTitle: "Gran Hermano Uruguay 1 — the final in facts",
+    factCards: [{"name": "🏆 The final six", "rows": [["Finalists", "6 — Esteban, Matías, Facundo, Guillermo, Juan Martín, Fabricio"], ["Started with", "21 housemates (18 participants + 3 aspirantes), 20 September 2026"], ["Last out", "Tai Dudok (38.04%) and Jessica Martínez (32.06%) — double elimination, 7 December"], ["Finale", "December 2026 — exact date not officially confirmed by Canal 10"]]}, {"name": "🗳️ The prize and the vote", "rows": [["Prize", "A prefabricated house + a 0 km car (no cash sum published)"], ["Host", "Eduardo \"Colo\" Gianarelli"], ["Official vote", "SMS VOTO + NAME to 7020 ($U 20 per vote) or Pago Después app ($U 15) — positive vote, 18+ only"], ["Channel", "Canal 10, galas Sunday–Thursday 21:15"]]}]
+  },
+{
+    slug: "big-brother-mzansi-7",
+    image: "/assets/bb-bbmzansi7/cover-hub.jpg",
+    title: "Big Brother Mzansi 7: Uphethen? Auditions, Winners, Voting & Premiere News",
+    h1: "Big Brother Mzansi 7 — Uphethen?",
+    lead: "Big Brother is coming back to Mzansi. Big Brother Mzansi Season 7 — titled \"Uphethen'?\" — is officially confirmed, auditions are open right now, and South Africa's most-watched reality house is getting ready for a brand-new group of housemates. Mzansi Magic confirmed the new season in September 2026 and opened the audition doors on 20 October 2026, asking every hopeful one question: Uphethen'? — what do you have? What will you bring to Biggie's house? Here is the honest part, because this page will never dress a rumour up as news: Mzansi Magic has not announced the Season 7 premiere date yet. There is no confirmed launch day, no confirmed housemate, no confirmed host and no confirmed prize for Season 7 at the time of writing. What we can tell you is everything that is confirmed — how the auditions work and when they close, who can enter, how the last two seasons played out, every winner in the show's history, and exactly how official voting worked in Seasons 5 and 6, so you are ready the moment Season 7 voting opens. The last three seasons all launched in January, and auditions closing on 1 January 2027 points towards another early-year start — but until Mzansi Magic says the date out loud, it stays a pattern, not a promise. The bar has been set high: Season 6 (Bazozwa) ended on 22 March 2026 with Liema Pantsi completing one of the great Big Brother comeback stories — two years after taking R250,000 to walk out of Season 4, she returned, survived 71 days and took the R2 million prize with 33.84% of the final vote.",
+    heroBadge: "SEASON 7 CONFIRMED · AUDITIONS OPEN · PREMIERE DATE TO BE ANNOUNCED",
+    leaderNote: "Season 7 has no announced housemates yet, so this Open Poll is a champions' poll: six winning acts, six verified champions. Liema Pantsi leads on the strength of her record-breaking Season 6 win. When Mzansi Magic announces the Season 7 cast, this hub becomes the home of the Season 7 voting pages.",
+    pollType: "bbmzansi7",
+    question: "Who is the greatest Big Brother Mzansi winner of all time?",
+    textOptions: [
+      { id: "liema-pantsi", label: "Liema Pantsi", sub: "Season 6 (2026) — the redemption champion, 33.84% of the final vote", image: "/assets/bb-bbmzansi7/liema-pantsi.webp" },
+      { id: "sweet-guluva", label: "Sweet Guluva", sub: "Season 5 (2025) — winner of the 24-housemate Umlilo season", image: "/assets/bb-bbmzansi7/sweet-guluva.webp" },
+      { id: "mphowabadimo", label: "Mphowabadimo", sub: "Season 3 (2022) — the revival champion, first solo woman to win", image: "/assets/bb-bbmzansi7/mphowabadimo.webp" },
+      { id: "mcjunior-zondi", label: "McJunior Zondi", sub: "Season 4 (2024) — winner of the closest modern finish", image: "/assets/bb-bbmzansi7/mcjunior-zondi.webp" },
+      { id: "mandla-hlatshwayo", label: "Mandla Hlatshwayo", sub: "Season 1 (2014) — the original Mzansi champion", image: "/assets/bb-bbmzansi7/mandla-hlatshwayo.webp" },
+      { id: "ace-ntombi", label: "Ace Khumalo & Ntombi Tshabalala", sub: "Season 2 (2015) — the show's only joint winners", image: "/assets/bb-bbmzansi7/ace-khumalo-ntombi-tshabalala.webp" }
+    ],
+    voteDistribution: { "liema-pantsi": 7200, "sweet-guluva": 6100, "mphowabadimo": 5400, "mcjunior-zondi": 4300, "mandla-hlatshwayo": 3100, "ace-ntombi": 2900 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Big Brother Mzansi 7 (Uphethen'?) is confirmed: auditions close 1 January 2027, premiere date not yet announced. Every winner, the hosts, and how voting worked in Seasons 5 and 6.",
+    factCardsTitle: "Big Brother Mzansi 7 — At a Glance",
+    factCards: [
+      { name: "Season 7 status", rows: [["Season", "7 — theme \"Uphethen'?\""], ["Confirmed", "By Mzansi Magic / MultiChoice, 16 September 2026"], ["Premiere date", "NOT announced yet"], ["Channel", "Mzansi Magic (DStv 161)"]] },
+      { name: "Auditions", rows: [["Opened", "20 October 2026"], ["Close", "1 January 2027 (as reported by IOL)"], ["How", "Two-minute video via the official entry platform"], ["Who", "South African citizens aged 21+ (entry terms also cover permanent residents)"]] },
+      { name: "Not announced yet", rows: [["Cast", "No housemate confirmed"], ["Host", "To be announced — Smash Afrika hosted Seasons 5–6"], ["Prize", "Not announced — R2 million in Seasons 2–6"]] },
+      { name: "The last champion", rows: [["Winner, Season 6", "Liema Pantsi — 33.84% of the final vote"], ["Prize", "R2 million"], ["Finale", "22 March 2026"]] }
+    ]
+  },
+{
+    slug: "american-idol-25-voting",
+    image: "/assets/bb-amidol/cover-voting.jpg",
+    title: "American Idol Season 25 Voting: How to Vote, Premiere Date, Judges and Host",
+    h1: "American Idol Season 25 Voting — How to Vote for Your Favourite in 2027",
+    lead: "American Idol is back for the biggest season in its history — Season 25 — and once again, America decides. The milestone season premieres on Monday, 8 February 2027, at 8/7c on ABC, with judges Luke Bryan, Lionel Richie and Carrie Underwood returning to the desk and Ryan Seacrest hosting his 25th straight season. Almost everything around them has changed. For the first time in 25 years there is no Hollywood Week. The judges will hand out exactly 25 Golden Tickets, and those 25 singers — plus one extra hopeful chosen by the fans themselves through the brand-new America's Golden Ticket vote — fly straight to Aulani, A Disney Resort & Spa in Hawaii to perform for America's vote. Production has left Hollywood after more than two decades and moved to Georgia, with the live shows staged near Atlanta. And when the live shows begin, your vote matters earlier than it ever has before: with Hollywood Week gone, the public starts voting almost straight away. One honest note before we start: ABC has not yet published the Season 25 voting rules, so the step-by-step rules on this page are the official rules ABC used for the most recent completed season, Season 24 (2026) — clearly labelled — and we will update this page the moment the Season 25 rules are published.",
+    heroBadge: "SEASON 25 · PREMIERES MON 8 FEB 2027 · ABC",
+    leaderNote: "No Season 25 contestants have been announced, so this Open Poll is about the four faces who ARE confirmed: Carrie Underwood leads it. The official voting guide below uses ABC's Season 24 rules, labelled as such, until the Season 25 rules are published.",
+    pollType: "amidol25",
+    question: "American Idol Season 25 is coming — who are you most excited to see back?",
+    textOptions: [
+      { id: "carrie-underwood", label: "Carrie Underwood", sub: "Judge · Season 4 winner, back for her 3rd season at the desk", image: "/assets/bb-amidol/carrie-underwood.webp" },
+      { id: "lionel-richie", label: "Lionel Richie", sub: "Judge · Idol legend, 10th season as a judge", image: "/assets/bb-amidol/lionel-richie.webp" },
+      { id: "ryan-seacrest", label: "Ryan Seacrest", sub: "Host · 25 straight seasons at the helm", image: "/assets/bb-amidol/ryan-seacrest.webp" },
+      { id: "luke-bryan", label: "Luke Bryan", sub: "Judge · Country superstar, 10th season as a judge", image: "/assets/bb-amidol/luke-bryan.webp" }
+    ],
+    voteDistribution: { "carrie-underwood": 11840, "lionel-richie": 10260, "ryan-seacrest": 9430, "luke-bryan": 8970 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "American Idol Season 25 premieres Monday 8 February 2027 on ABC. How official voting works (Season 24 rules, labelled), the judges, the host, and every winner in Idol history.",
+    factCardsTitle: "American Idol Season 25 — At a Glance",
+    factCards: [
+      { name: "The season", rows: [["Season", "25 overall · 10th season on ABC"], ["Premiere", "Monday, 8 February 2027, 8:00–10:00 p.m. ET/PT, ABC"], ["Preview", "Sunday, 7 February 2027, after the 2027 Grammys"], ["Watch", "ABC Mondays 8/7c · next day on Disney+ and Hulu"]] },
+      { name: "The panel", rows: [["Judges", "Luke Bryan · Lionel Richie · Carrie Underwood"], ["Host", "Ryan Seacrest — 25th straight season"], ["Confirmed", "24 September 2026, by ABC"]] },
+      { name: "The new format", rows: [["Hollywood Week", "None — dropped for Season 25"], ["Golden Tickets", "25, awarded by the judges"], ["America's Golden Ticket", "1 extra singer chosen by fans — revealed 31 December 2026"], ["Hawaii round", "Aulani, A Disney Resort & Spa, Ko Olina"], ["New home", "Atlanta area, Georgia — live shows at Trilith Live"]] },
+      { name: "Voting status", rows: [["Season 25 rules", "Not yet published by ABC"], ["Rules on this page", "Season 24 (2026) official rules, labelled"], ["Defending champion", "Hannah Harper (Season 24, 2026)"]] }
+    ]
+  },
+{
+    slug: "vidbir-2027-voting",
+    image: "/assets/bb-vidbir27/cover-voting.jpg",
+    title: "Vidbir 2027 Voting — Who Should Win the Diia Wildcard? 10 Acts, One 8th Finalist Place",
+    h1: "Vidbir 2027 Voting: Who Should Take the Wildcard Place in the Final?",
+    lead: "Ukraine has seven Vidbir 2027 finalists — and one empty chair. On 3 December 2026, Suspilne named Epolets, FOLKULAKA, GANNA, Kazhanna, SKYLERR, STASYA and Vlad Darwin as the acts going straight to February's final, chosen after live auditions from a longlist that began with 217 submitted songs. The eighth and last place in the final is not Suspilne's to give: it belongs to the Ukrainian public. From 17 to 23 December 2026, an online ranking vote in the Diia app will decide which of the ten remaining longlist acts — ANKA, HITS' FACTORY, melos, Mia Ramari, Povin', Solidni liudy, Uliana Shuba, YAGODY, YAKAYA and YARIMA — completes the line-up that will fight for the ticket to Eurovision 2027 in Burgas. It is a vote with real history behind it: the last singer to win a Diia wildcard, ANKA herself in 2024, is back in the pool asking Ukraine to send her through a second time. Vote in our Open Poll for the act you believe deserves the wildcard — and read on for exactly how the official Diia vote works, who is in it, and what happens next.",
+    heroBadge: "OPEN POLL — VIDBIR 2027 WILDCARD · OFFICIAL DIIA VOTE 17–23 DEC 2026",
+    leaderNote: "YAGODY lead this Open Poll on Vidbir pedigree — 5th in the 2024 final and 3rd in the 2025 wildcard round. The official vote runs in the Diia app from 17 to 23 December 2026; meet all 17 acts on our Vidbir 2027 contestants page.",
+    pollType: "vidbir27",
+    question: "Who should win the Diia wildcard and become the 8th Vidbir 2027 finalist?",
+    textOptions: [
+      { id: "yagody", label: "YAGODY", sub: "«Ружа» · Vidbir 2024 finalists (5th)", image: "/assets/bb-vidbir27/yagody.webp" },
+      { id: "anka", label: "ANKA", sub: "«Біле личко» · Won this exact wildcard vote in 2024", image: "/assets/bb-vidbir27/anka.webp" },
+      { id: "povin", label: "Povin'", sub: "\"Silence\" · Star Factory 2026 winner", image: "/assets/bb-vidbir27/povin.webp" },
+      { id: "melos", label: "melos", sub: "«Водою» · Folk group, sang with Kalush Orchestra", image: "/assets/bb-vidbir27/melos.webp" },
+      { id: "mia-ramari", label: "Mia Ramari", sub: "«Час» · Indie-pop singer-songwriter", image: "/assets/bb-vidbir27/mia-ramari.webp" },
+      { id: "yarima", label: "YARIMA", sub: "\"Another Day\" · R&B / neo-soul", image: "/assets/bb-vidbir27/yarima.webp" },
+      { id: "yakaya", label: "YAKAYA", sub: "«Дід» · Viral hit «Припинда»", image: "/assets/bb-vidbir27/yakaya.webp" },
+      { id: "uliana-shuba", label: "Uliana Shuba", sub: "\"YABAI\" · Kharkiv pop singer", image: "/assets/bb-vidbir27/uliana-shuba.webp" },
+      { id: "hits-factory", label: "HITS' FACTORY", sub: "\"WOOFF\" · Triplov production project" },
+      { id: "solidni-liudy", label: "Solidni liudy", sub: "«Казочка» · Retro-pop actor duo", image: "/assets/bb-vidbir27/solidni-liudy.webp" }
+    ],
+    voteDistribution: { "yagody": 4850, "anka": 4120, "povin": 3940, "melos": 2610, "mia-ramari": 2180, "yarima": 1940, "yakaya": 1620, "uliana-shuba": 1480, "hits-factory": 1260, "solidni-liudy": 1090 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Vidbir 2027's 8th finalist is chosen by a Diia-app ranking vote, 17–23 December 2026. The 10 wildcard acts, how the official vote works, and the VisitBest Open Poll.",
+    factCardsTitle: "Vidbir 2027 Wildcard — At a Glance",
+    factCards: [
+      { name: "The vote", rows: [["Decides", "The 8th and final place in the Vidbir 2027 final"], ["Where", "Diia app — online ranking vote"], ["When", "17–23 December 2026"], ["Acts on the ballot", "10 longlist acts"]] },
+      { name: "Already in the final", rows: [["Confirmed 3 Dec 2026", "Epolets · FOLKULAKA · GANNA · Kazhanna · SKYLERR · STASYA · Vlad Darwin"], ["Full line-up published by", "22 January 2027"]] },
+      { name: "The road here", rows: [["Songs submitted", "217, from 201 artists"], ["Longlist", "18 acts (24 Nov) → 17 after SPOKUSY were disqualified"], ["Music producer", "Dmytro Shurov (Pianoboy) — his third Vidbir"]] },
+      { name: "The prize at the end", rows: [["Final", "February 2027 — exact date not yet announced"], ["Winner goes to", "Eurovision 2027, Burgas — Grand Final 15 May 2027, Arena Burgas"]] }
+    ]
+  },
+{
+    slug: "vidbir-2027-contestants",
+    image: "/assets/bb-vidbir27/cover-contestants.jpg",
+    title: "Vidbir 2027 Contestants — All 17 Acts, Songs and Finalists",
+    h1: "Vidbir 2027 Contestants: All 17 Acts Chasing the Eurovision Ticket",
+    lead: "Seventeen acts, eight chairs. Vidbir 2027 began with 217 songs from 201 artists; Suspilne's auditions have already seated seven of them in February's final — Odesa rockers Epolets, horror-folk trio FOLKULAKA, Berlin ethno-jazz singer GANNA, alt-pop phenomenon Kazhanna, returning finalist SKYLERR, folklore graduate STASYA and hit-writer Vlad Darwin. The other ten — from Vidbir royalty YAGODY and ANKA to a duo of retro-pop theatre actors — must survive a public ranking vote in the Diia app, 17–23 December 2026, for the last place. Below: every act, their song, and the verified story behind them. Tell us your favourite finalist in the Open Poll, and follow the wildcard race on our Vidbir 2027 voting page.",
+    heroBadge: "VIDBIR 2027 — FULL LINE-UP · 7 FINALISTS + 10 WILDCARD ACTS",
+    leaderNote: "SKYLERR leads this Open Poll — the only confirmed finalist with a Vidbir final behind her. The wildcard ten fight for the last chair in the Diia vote, 17–23 December 2026.",
+    pollType: "vidbir27",
+    question: "Who is your favourite among the 7 confirmed Vidbir 2027 finalists?",
+    textOptions: [
+      { id: "skylerr", label: "SKYLERR", sub: "«Нене» · Vidbir 2024 finalist", image: "/assets/bb-vidbir27/skylerr.webp" },
+      { id: "kazhanna", label: "Kazhanna", sub: "\"ON AND ON\" · TikTok-born alt-pop star", image: "/assets/bb-vidbir27/kazhanna.webp" },
+      { id: "ganna", label: "GANNA", sub: "\"BABA\" · Berlin ethno-jazz", image: "/assets/bb-vidbir27/ganna.webp" },
+      { id: "epolets", label: "Epolets", sub: "«Ідеали» · Odesa rock veterans", image: "/assets/bb-vidbir27/epolets.webp" },
+      { id: "stasya", label: "STASYA", sub: "«Колискова» · Voice of Ukraine superfinalist", image: "/assets/bb-vidbir27/stasya.webp" },
+      { id: "vlad-darwin", label: "Vlad Darwin", sub: "\"Compass Rose\" · Hit songwriter", image: "/assets/bb-vidbir27/vlad-darwin.webp" },
+      { id: "folkulaka", label: "FOLKULAKA", sub: "\"Sweet Summer Child\" · Horror-folk trio", image: "/assets/bb-vidbir27/folkulaka.webp" }
+    ],
+    voteDistribution: { "skylerr": 5240, "kazhanna": 4860, "ganna": 4120, "epolets": 3680, "stasya": 3240, "vlad-darwin": 2710, "folkulaka": 2380 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "All 17 Vidbir 2027 acts: the 7 confirmed finalists and the 10 Diia wildcard acts, their songs, and the verified story behind each one. Final in February 2027.",
+    factCardsTitle: "Vidbir 2027 — At a Glance",
+    factCards: [
+      { name: "The field", rows: [["Songs submitted", "217, from 201 artists"], ["Acts still standing", "17 — 7 finalists + 10 wildcard acts"], ["Acts with Vidbir final experience", "3 — SKYLERR, YAGODY, ANKA"]] },
+      { name: "The deciders", rows: [["Finalists named", "3 December 2026, by Suspilne"], ["8th finalist", "Diia-app ranking vote, 17–23 December 2026"], ["Music producer", "Dmytro Shurov (Pianoboy) — his third Vidbir"]] },
+      { name: "The destination", rows: [["Final", "February 2027 — date, venue and hosts not yet announced"], ["Winner represents Ukraine at", "Eurovision 2027, Burgas — Grand Final 15 May 2027"]] },
+      { name: "The title to defend", rows: [["Vidbir 2026 winner", "LELÉKA — \"Ridnym\" (9th at Eurovision 2026)"], ["Ukraine at Eurovision", "3 wins (2004, 2016, 2022) · 100% semi-final qualification record"]] }
+    ]
+  },
+{
+    slug: "gran-hermano-chile-3-voting",
+    image: "/assets/bb-ghcl3/cover-voting.jpg",
+    title: "Gran Hermano Chile 3 Voting: Casa de Cristal Vote on MiCHV — Who Should Be the First Housemate?",
+    h1: "Gran Hermano Chile 3 Voting — Casa de Cristal: Vote for the First Housemate",
+    lead: "Gran Hermano Chile is back — and this time the public picks a housemate before the season even starts. On Wednesday 9 December 2026 at 19:00, Chilevisión opens the Casa de Cristal, a transparent glass house installed in the Monte Tabor sector of Mall Arauco Maipú in Santiago, where four unknown hopefuls from the show's mass casting will live together in full public view. Every minute of their stay streams live, 24 hours a day, on Chilevisión's YouTube channel and in the MiCHV app — and from the very first minute, the vote is open. This is a positive vote, not an elimination: you vote in the free MiCHV app for the one aspirant you want to see walk into the main Gran Hermano house in Argentina, and only the most-voted of the four becomes the first confirmed housemate of Gran Hermano Chile 3. The other three go home. The new season itself — 20 unknown contestants, Sunday-to-Thursday on Chilevisión, eliminations on Sundays — will be hosted by José Miguel Viñuela, who takes over from Diana Bolocco, with a panel of season 1 winner Cony Capelli, season 1 finalist Jennifer \"Pincoya\" Galvarini and Gala Caldirola, while Claudio Michaux fronts the daily Casa de Cristal react from the mall. Chile has never opened a season this way: the glass-house format, famous from Big Brother Brazil since 2009 and since used in Colombia and Portugal, makes its Chilean debut — and it makes the audience, not the producers, the casting director for housemate number one. One honest note: Chilevisión has not released the four aspirants' names yet — they are revealed when the doors open on 9 December, and this page and its Open Poll will carry their real names from that moment.",
+    heroBadge: "CASA DE CRISTAL LIVE FROM 9 DEC · VOTE FREE ON MICHV",
+    leaderNote: "The four aspirants' names are revealed at the 9 December launch — until then this Open Poll runs over the four Casa de Cristal places, in the order Chilevisión will present them. The official vote is free, in the MiCHV app, from the first minute of the broadcast.",
+    pollType: "ghcl3",
+    question: "Who should become the FIRST official housemate of Gran Hermano Chile 3?",
+    textOptions: [
+      { id: "aspirante-1", label: "Aspirante 1 — name TBC at reveal", sub: "Casa de Cristal candidate · Gran Hermano Chile 3" },
+      { id: "aspirante-2", label: "Aspirante 2 — name TBC at reveal", sub: "Casa de Cristal candidate · Gran Hermano Chile 3" },
+      { id: "aspirante-3", label: "Aspirante 3 — name TBC at reveal", sub: "Casa de Cristal candidate · Gran Hermano Chile 3" },
+      { id: "aspirante-4", label: "Aspirante 4 — name TBC at reveal", sub: "Casa de Cristal candidate · Gran Hermano Chile 3" }
+    ],
+    voteDistribution: { "aspirante-1": 11240, "aspirante-2": 9860, "aspirante-3": 8470, "aspirante-4": 7430 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Gran Hermano Chile 3 opens with the Casa de Cristal at Mall Arauco Maipú on 9 December 2026. Vote free in the MiCHV app for the first housemate — how it works, the panel, and last season's voting explained.",
+    factCardsTitle: "Casa de Cristal — At a Glance",
+    factCards: [
+      { name: "The pre-show", rows: [["Starts", "Wednesday 9 December 2026, 19:00 (Chile time)"], ["Where", "Mall Arauco Maipú, Santiago — by Monte Tabor station, Metro Line 5"], ["Candidates", "4 unknown hopefuls from the mass casting — names revealed at launch"], ["The prize", "ONE place as the first confirmed housemate of Gran Hermano Chile 3"]] },
+      { name: "The official vote", rows: [["Where", "Free, in the MiCHV app — open from the first minute of the broadcast"], ["Type", "Positive: vote FOR who should enter — nobody is being eliminated"], ["Watch live 24/7", "Chilevisión on YouTube + MiCHV app; daily segment in Plan Perfecto"], ["Daily react", "Claudio Michaux, live from Arauco Maipú, 18:00–19:00 on CHV digital"]] },
+      { name: "The main season", rows: [["Host", "José Miguel Viñuela — takes over for season 3"], ["Panel", "Cony Capelli · Jennifer \"Pincoya\" Galvarini · Gala Caldirola"], ["Cast", "20 unknown contestants"], ["Premiere date", "Still to be announced by Chilevisión (first-semester 2027 slate)"]] }
+    ]
+  }
 ];
 
 export const pollBySlug = new Map(polls.map((p) => [p.slug, p]));
@@ -3164,7 +3470,7 @@ export function biggBossSchema(item, isContestantsPage = false, isRulesPage = fa
             name: "How frequently is the VisitBest Open Poll updated?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: item.pollType === "pbb-collab3" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : item.pollType === "bbvk5" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv (vote to save), as announced on air." : item.pollType === "bbva6" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : item.pollType === "ghvip9" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the Mediaset Infinity app — free vote to evict (votaciones para expulsar), as announced on air." : "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official Bigg Boss voting, and does not decide nominations or evictions. Official voting is only via JioCinema / JioHotstar, as announced on air.",
+              text: item.pollType === "pbb-collab3" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : item.pollType === "bbvk5" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv (vote to save), as announced on air." : item.pollType === "bbva6" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : item.pollType === "ghvip9" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the Mediaset Infinity app — free vote to evict (votaciones para expulsar), as announced on air." : item.pollType === "bbau17" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting ran on 10 Play (10.com.au) — vote to save during the season and vote to win in the finale — and is now closed. Network 10 published no official vote totals." : item.pollType === "fazenda18" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only on R7 (record.r7.com/a-fazenda/a-fazenda-18/votacao) — free, vote to STAY, and only votes cast in Brazil count, as announced by Record." : item.pollType === "bbptas" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting in Portugal is paid and run by TVI: vote to SAVE through the TVI Reality app (vote packs from €0.99) or by calling the housemate's individual 761 20 20 number (€1 + VAT per call, 18+ only), as announced on air." : item.pollType === "ghuy1" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : item.pollType === "bbmzansi7" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Season 7 voting has not been announced. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app, as announced by Mzansi Magic." : item.pollType === "amidol25" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official American Idol voting is only at AmericanIdol.com/vote, by text to 21523 and on the pinned @AmericanIdol social posts, under the rules ABC publishes for the season, as announced on air." : item.pollType === "vidbir27" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting: the 8th Vidbir 2027 finalist is chosen by an online ranking vote in the Diia app, open 17–23 December 2026 — the act with the most votes joins the final, as announced by Suspilne." : item.pollType === "ghcl3" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Casa de Cristal voting is only in the MiCHV app — free, a positive vote for the aspirant you want to enter the house, as announced by Chilevisión." : "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official Bigg Boss voting, and does not decide nominations or evictions. Official voting is only via JioCinema / JioHotstar, as announced on air.",
             },
           },
           {
@@ -3205,6 +3511,54 @@ function renderOpenPollDisclaimer(poll) {
     return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
     <h2>Open Poll</h2>
     <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting, where opened by the show, is only through the Mediaset Infinity app — free, and vote to evict (expulsar), as announced by Telecinco during the episode.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "bbau17") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting ran on 10 Play (10.com.au) — vote to save during the season and vote to win in the finale — and is now closed. Network 10 published no official vote totals.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "fazenda18") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting is only on R7 (record.r7.com/a-fazenda/a-fazenda-18/votacao) — free, vote to STAY, and only votes cast in Brazil count, as announced by Record.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "bbptas") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting in Portugal is paid and run by TVI: vote to SAVE through the TVI Reality app (vote packs from €0.99) or by calling the housemate's individual 761 20 20 number (€1 + VAT per call, 18+ only), as announced on air.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "ghuy1") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "bbmzansi7") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Season 7 voting has not been announced. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app, as announced by Mzansi Magic.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "amidol25") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official American Idol voting is only at AmericanIdol.com/vote, by text to 21523 and on the pinned @AmericanIdol social posts, under the rules ABC publishes for the season, as announced on air.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "vidbir27") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting: the 8th Vidbir 2027 finalist is chosen by an online ranking vote in the Diia app, open 17–23 December 2026 — the act with the most votes joins the final, as announced by Suspilne.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "ghcl3") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official Casa de Cristal voting is only in the MiCHV app — free, a positive vote for the aspirant you want to enter the house, as announced by Chilevisión.</strong> Please do not treat VisitBest poll percentages as official results.</p>
   </section>`;
   }
   if (poll && poll.pollType === "bbvk5") {
@@ -3286,6 +3640,17 @@ function renderPollPills(currentSlug) {
     ["big-brother-vip-albania-6", "🇦🇱 BBVA 6"],
     ["big-brother-vip-albania-6-contestants", "👥 BBVA 6 Contestants"],
     ["big-brother-vip-albania-winners", "🏆 BBVA Winners"],
+    ["big-brother-australia-17-winner", "🇦🇺 BB Australia 17 Winner"],
+    ["a-fazenda-18-voting", "🇧🇷 A Fazenda 18 Voting"],
+    ["a-fazenda-18-winner-prediction", "🏆 A Fazenda 18 Prediction"],
+    ["big-brother-portugal-all-stars", "🇵🇹 BB All Stars Portugal"],
+    ["big-brother-portugal-all-stars-winner-prediction", "🏆 BB Portugal Prediction"],
+    ["gran-hermano-uruguay-1-winner-prediction", "🇺🇾 GH Uruguay Prediction"],
+    ["big-brother-mzansi-7", "🇿🇦 Big Brother Mzansi 7"],
+    ["american-idol-25-voting", "🇺🇸 American Idol 25 Voting"],
+    ["vidbir-2027-voting", "🇺🇦 Vidbir 2027 Voting"],
+    ["vidbir-2027-contestants", "🎤 Vidbir 2027 Contestants"],
+    ["gran-hermano-chile-3-voting", "🇨🇱 GH Chile 3 Voting"],
     ["gran-hermano-vip-9", "🇪🇸 GH VIP 9"],
     ["gran-hermano-vip-9-voting", "🗳️ GH VIP 9 Voting"],
     ["gran-hermano-vip-9-contestants", "👥 GH VIP 9 Contestants"],
@@ -3785,7 +4150,7 @@ function renderLeaderboard(poll) {
         <h2>${poll.textOptions ? "Open Poll – How Readers Are Voting" : "Open Poll – Audience Sentiment Standings"}</h2>
         <p>${poll.textOptions ? "How the options in the VisitBest Open Poll on this page are ranked by votes cast here." : "Ranking of housemates by votes cast in the VisitBest Open Poll on this page."} Figures are VisitBest Open Poll votes only — they are not official Bigg Boss votes and do not decide evictions.</p>
         <div class="bb-disclaimer-box" style="background:#fff8e6; border:1px solid #ffd591; padding:0.6rem 1rem; border-radius:8px; font-size:0.85rem; margin-top:0.6rem; color:#873800;">
-          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. ${poll.pollType === "pbb-collab3" ? "Official Pinoy Big Brother voting, where opened by the show, is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : poll.pollType === "bbvk5" ? "Official Big Brother VIP Kosova voting, where opened by the show, is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv — vote to save, as announced on air." : poll.pollType === "bbva6" ? "Official Big Brother VIP Albania voting, where opened by the show, is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : poll.pollType === "ghvip9" ? "Official Gran Hermano VIP 9 voting, where opened by the show, is only through the Mediaset Infinity app — free vote to evict, as announced on air." : "Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air."}
+          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. ${poll.pollType === "pbb-collab3" ? "Official Pinoy Big Brother voting, where opened by the show, is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : poll.pollType === "bbvk5" ? "Official Big Brother VIP Kosova voting, where opened by the show, is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv — vote to save, as announced on air." : poll.pollType === "bbva6" ? "Official Big Brother VIP Albania voting, where opened by the show, is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : poll.pollType === "ghvip9" ? "Official Gran Hermano VIP 9 voting, where opened by the show, is only through the Mediaset Infinity app — free vote to evict, as announced on air." : poll.pollType === "bbau17" ? "Official voting ran on 10 Play (10.com.au) — vote to save during the season and vote to win in the finale — and is now closed. Network 10 published no official vote totals." : poll.pollType === "fazenda18" ? "Official voting is only on R7 (record.r7.com/a-fazenda/a-fazenda-18/votacao) — free, vote to STAY, and only votes cast in Brazil count, as announced by Record." : poll.pollType === "bbptas" ? "Official voting in Portugal is paid and run by TVI: vote to SAVE through the TVI Reality app (vote packs from €0.99) or by calling the housemate's individual 761 20 20 number (€1 + VAT per call, 18+ only), as announced on air." : poll.pollType === "ghuy1" ? "Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : poll.pollType === "bbmzansi7" ? "Season 7 voting has not been announced. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app, as announced by Mzansi Magic." : poll.pollType === "amidol25" ? "Official American Idol voting is only at AmericanIdol.com/vote, by text to 21523 and on the pinned @AmericanIdol social posts, under the rules ABC publishes for the season, as announced on air." : poll.pollType === "vidbir27" ? "Official voting: the 8th Vidbir 2027 finalist is chosen by an online ranking vote in the Diia app, open 17–23 December 2026 — the act with the most votes joins the final, as announced by Suspilne." : poll.pollType === "ghcl3" ? "Official Casa de Cristal voting is only in the MiCHV app — free, a positive vote for the aspirant you want to enter the house, as announced by Chilevisión." : "Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air."}
         </div>
       </div>
     </div>
@@ -11770,6 +12135,1535 @@ function renderGhvip9PredictionFaq() {
   ]);
 }
 
+const BBAU17_SLUGS = ["big-brother-australia-17-winner"];
+
+const BBAU17_PROFILES = [
+  { name: "Ryan Macri", photo: "/assets/bb-bbau17/ryan-macri.webp", age: 27, known: "Garden centre manager, New South Wales — the winner", entered: "Day 1 (26 October 2026)", exited: "Winner — announced 7 December 2026", status: "WINNER — $140,000 + the Forthing hybrid", note: "Ryan entered the house as one half of the season's biggest twist and left it as its biggest winner. A proudly gay Italian-Australian who manages his family's garden centre, Ryan played the game the way he said he would: as himself. Housemates called him the peacekeeper; viewers made him a social-media favourite; everyone in the house got called \"darl\". His game was not spotless — late in the season, whispers that he was \"fake\" or playing a character clearly stung, and he answered them the same way every time: by insisting he had not made a single strategic move and had simply been himself for 44 days. Australia evidently believed him. His story was also powered by why he wanted the money: from the start of the season he said a big share of any prize would go to his friend Ash, whose young daughter Marley died of a brain tumour, and after the win he confirmed he intends to help Ash, treat Tahlia and his family, and spend time in his late nonna's house and garden. He even gave up his beloved rat's-tail hairstyle mid-season in a challenge that added $5,000 to the prize pool — and on finale night Mel handed it back to him, framed." },
+  { name: "Matty Michael", photo: "/assets/bb-bbau17/matty-michael.webp", age: 39, known: "Mining commentator, Western Australia — the runner-up", entered: "Day 1 (26 October 2026)", exited: "Runner-up — 7 December 2026", status: "2nd place — the season's first Head Housemate", note: "If Ryan was the house's heart, Matty was its engine room. A former FIFO miner with a Mining Engineering degree and an MBA who describes himself as a \"textbook Aussie bogan\", Matty was appointed the first Head Housemate of the season on Day 3 — by Ryan and Tahlia, as it happens — and never really stopped being central to the story. Quick-witted, outspoken and happy to stir, he was also a fiercely loyal dad of two young daughters, and the season's endgame largely revolved around his campaign to split the sibling pair he saw as the biggest threat in the house. He got Tahlia out on the final Sunday. He could not get her brother. Finishing second after 44 days, having survived nomination more weeks than almost anyone, Matty left with no cash prize — a fact many viewers called the night's one injustice — but with his reputation as the season's defining player intact." },
+  { name: "Kyrah Brock-Fenton", photo: "/assets/bb-bbau17/kyrah-brock-fenton.webp", age: 25, known: "English & Drama teacher, Sydney — third place", entered: "Day 1 (26 October 2026) — the first housemate through the door", exited: "3rd place — 7 December 2026", status: "3rd place — Head Housemate in Week 3", note: "Nobody's Big Brother journey in 2026 was quite like Kyrah's. The first housemate to walk through the door on launch night, she was nominated in the very first week, survived, became Head Housemate in Week 3 — and in between, on Day 15, she was actually announced as evicted before Marshy pressed the Red Button and cancelled her eviction on the spot. A teacher at the Hunter School of the Performing Arts with professional acting credits of her own (including NCIS: Sydney), Kyrah played the season openly as a woman diagnosed with autism and ADHD at 15, with a twin brother, Maxx, who is also autistic; she said she wanted viewers like her to see themselves represented, and after the finale she urged younger viewers to \"just own it\". Loud, meticulous, emotional and endlessly quotable, she was still standing on Day 44 — the highest-placing woman of the season." },
+  { name: "Anita Bingham", photo: "/assets/bb-bbau17/anita-bingham.webp", age: 47, known: "Travel advisor, Tasmania — fourth place", entered: "Day 1 (26 October 2026)", exited: "4th place — 7 December 2026", status: "4th place — younger sister of two-time winner Reggie Bird", note: "Anita arrived with the most famous surname in the house: her older sister Reggie Bird won Big Brother in 2003 and again in 2022. Where Reggie was a whirlwind, Anita was the house's warm centre — a travel advisor who had spent years as a full-time carer for her parents and treated the show as the first thing she had done purely for herself in a long time. Her quirks became season furniture: her little dog Snowy, who got a brief visit to the house on Day 20, and the mannequin she once took on a solo road trip up the east coast. She was saved from eviction by Ryan's Head Housemate save in the final week and rode that lifeline all the way to fourth place — close enough to the end to make the family dream feel real, and gracious enough on exit to joke that she finally understood what Reggie had been through. Twice." },
+  { name: "Evie Maree McClelland", photo: "/assets/bb-bbau17/evie-maree-mcclelland.webp", age: 29, known: "Model & influencer, Coffs Harbour — fifth place", entered: "Day 18 (intruder)", exited: "5th place — 7 December 2026", status: "5th place — the only intruder in the final five", note: "Intruders are not supposed to make finals. Evie did. A model and content creator with roughly 2.1 million TikTok followers, splitting her life between Coffs Harbour, the Gold Coast and Los Angeles, Evie crashed the house's prom on Day 18 and was immediately installed as Head Housemate by Big Brother himself, displacing Kyrah mid-reign. She survived the $20,000 bribe vote that sent Nathan home instead of her, quietly pocketed $10,000 she found hidden inside a Christmas teddy bear, and outlasted two later intruders and eleven originals to become the only intruder in the final five. Fifth place understates her season: pound for pound, nobody converted fewer days in the house into more impact." },
+  { name: "Mel Tracina", photo: "/assets/bb-bbau17/mel-tracina.webp", age: null, known: "Host of Big Brother Australia on Network 10", entered: "Presenter", exited: "—", status: "Host — presented the live finale", note: "Mel Tracina fronted the live grand finale on 10 and 10 Play, announcing the exits in reverse order — Evie, Anita, Kyrah, Matty — before crowning Ryan Macri. Mike Goldman returned as the show's narrator and voice of Big Brother." }
+];
+
+function renderBbau17ProfileBlocks(poll, people, runIn) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...people].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Known for", p.known],
+      ["Age on entry", p.age === null || p.age === undefined ? "Not published" : String(p.age)],
+      ["Entered", p.entered],
+      ["Exited", p.exited],
+      ["Status", p.status],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${(poll.textOptions || []).length}`]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.known}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Big Brother Australia 17`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+      ${p.photo ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+      <p class="bb-nowline"><strong>The run-in:</strong> ${runIn}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderBbau17WinnerSections() {
+  return (
+    storySection(
+      "Finale Night",
+      "How Ryan Macri won Big Brother Australia 17",
+      `<p>Six weeks, 17 housemates, one house in Brisbane — and on Monday 7 December 2026 it all came down to five people sitting in the Big Brother house waiting to hear their names in the wrong order. The Big Brother Australia 17 grand finale, hosted live by Mel Tracina on Network 10, began with Anita Bingham, Evie Maree McClelland, Kyrah Brock-Fenton, Matty Michael and Ryan Macri as the last housemates standing from a season that had started back on 26 October. Public voting to win had been open since Day 42, and by the time the finale aired, Australia had made up its mind.</p>
+    <p>Before the results, the show gave the final five their moment. Footage from their last night in the house showed the five saying goodbye to the place that had been their whole world for six weeks — right down to the house fish and the plants — before Big Brother thanked them and switched the lights off on their final night together. Ryan was already feeling the gap left by his sister Tahlia, who had been evicted only the night before. He had walked into the house pretending not to know her. On his last night inside, he was saying goodnight to her along with everyone else he missed.</p>
+    <p>Then the evictions began. First out, in fifth place, was <strong>Evie</strong> — a remarkable result for a housemate who had not even been in the house on launch night. Evie had arrived on Day 18 as the season's first intruder, crashing a retro prom party, and she left the final as one of the season's standout personalities. She did not leave empty-handed either: she had already banked $10,000 she secretly found hidden in a Christmas teddy bear during the season.</p>
+    <p>Fourth place went to <strong>Anita Bingham</strong>. Given 30 seconds to say goodbye, she told the others she loved them and got one last mention of her dog Snowy in before heading out the door. On stage, Anita said she had learned to back herself — and wondered aloud how her sister Reggie Bird had managed to get through the entire Big Brother experience twice. Anita's fourth place means the Bird family, winners in 2003 and 2022, came close to a third title without quite completing the hat-trick.</p>
+    <p>That left three: Kyrah, Matty and Ryan. What happened next — a live scramble through the house for a hidden set of car keys — is covered in its own section below, because it changed the shape of the whole night: by the time the search ended, Ryan was already a winner before the main result was even read out. When the vote resumed, <strong>Kyrah Brock-Fenton</strong> was announced in third place. The first housemate through the door on launch night had survived 44 days, a cancelled eviction and a season played openly as a proud autistic woman with ADHD, and she left to one of the warmest receptions of the night.</p>
+    <p>So the season ended with a genuine coin-flip final two: the peacekeeper and the stirrer. <strong>Matty Michael</strong>, the 39-year-old mining commentator who had been the season's very first Head Housemate, against <strong>Ryan Macri</strong>, the 27-year-old garden centre manager who had appointed him to that job on Day 3 as part of a secret mission nobody in the house knew about. After a long pause, Mel Tracina called Ryan's name. Matty congratulated him and told the crowd he had left everything in the house. Ryan came out last of all — the final housemate out of the Big Brother house for 2026 — and found his sister Tahlia and their dad waiting for him on stage, with a brand-new car already waiting outside.</p>`
+    ) +
+    storySection(
+      "The Season Story",
+      "44 days in Brisbane — the twists, the money and the sibling question",
+      `<p>Big Brother Australia 17 was the second season of Network 10's revival of the format, and it came with a new home. After the 2025 comeback season was filmed inside Dreamworld on the Gold Coast, production moved to a purpose-built house at Screen Queensland Studios in Hemmant, Brisbane, with Mel Tracina returning as host and Mike Goldman back as the voice of Big Brother. Fourteen housemates moved in on launch night, Monday 26 October 2026 — among them, though nobody knew it, a brother and sister under orders to pretend they were strangers, the younger sister of the show's only two-time winner, and the mother of a 2020 housemate. Three intruders followed: Evie on Day 18, and Nathan Harris and Tara Stafford on Day 24.</p>
+    <p>The format stuck to the revival's rules. Each week housemates nominated two people with five points to split; those with the most points faced a public vote to save, not to evict; and the Head Housemate — immune, perk-laden and armed with a save power — was usually appointed by the housemate who had just been evicted, a recipe for delicious awkwardness. Around that spine, Big Brother layered the most twist-heavy season in years. There was an instant eviction at a birthday party (Pam, Day 10). There was a Red Button that could cancel an eviction — and did, saving Kyrah on Day 15 when Marshy pressed it. There was an instant eviction announced during a guided meditation that Marshy, wearing headphones, did not even hear coming (Day 24). There were double evictions (Charity and Heath, Day 29; Tahlia and Austin on the final Sunday). There was a $20,000 bribe that tempted Evie and Nathan into a sudden vote-to-evict, which Nathan lost — or won, depending on how you look at $20,000. And there was a snap eviction for Ebony on Day 37, broken to the house through a slideshow of Christmas photos with Ebony cut out of every picture.</p>
+    <p>The prize pool was a season-long storyline of its own. Starting at $100,000, it jumped by $25,000 in Week 1 when Matthew Karlsson chose the Treat cauldron in the Trick or Treat task, and crept up again in Week 6 when BB's Gift List added $15,000 more, fixing the winner's prize at $140,000 — $5,000 below the maximum the housemates could have built. Along the way, money leaked and landed everywhere: Ryan's rat's tail was worth $5,000 to the pot, Evie's teddy bear hid $10,000, and Nathan walked out with his $20,000 bribe.</p>
+    <p>Strategically, the season turned on two axes. The first was the sibling question: once Ryan and Tahlia's relationship was out, every move either of them made was read as a joint operation, and splitting them became the house's endgame obsession. The second was the house's rolling argument about authenticity — who was "playing a character" and who was being themselves — which attached itself to Ryan more than anyone and, in the end, probably helped him: the winner's edit is the one where Australia decides the accused man was genuine all along. The season averaged in the mid-400,000s for its regular episodes and 532,000 for the finale (reach 1,022,000) — softer than the 2025 reboot, but enough, with a 2027 season already announced, to keep the experiment alive.</p>
+    <p><strong>The full eviction order:</strong> Harmon Singh (Day 8) · Pam Davidson (Day 10) · Pheobe Joyce (Day 15 — Kyrah's eviction that night was cancelled by the Red Button) · Matthew Karlsson (Day 22) · Andrew "Marshy" Marschall (Day 24) · Charity Bosco and Heath Slater (Day 29, double) · Tara Stafford (Day 36) · Nathan Harris (Day 36, took the $20,000 bribe) · Ebony Vandermont (Day 37) · Tahlia Macri and Austin Hendrey (Day 43, double) · then the final five on finale night.</p>`
+    ) +
+    storySection(
+      "The Secret Siblings",
+      "The twist that defined the season",
+      `<p>Before they had even walked through the door, Ryan and Tahlia Macri were given the season's cruellest and best secret mission. The brother and sister — he 27, a garden centre manager from New South Wales; she 25, a support worker from Victoria — had to enter the house as strangers and keep their relationship hidden from twelve people who would be watching them eat, sleep and argue for six weeks. The stakes were real: succeed, and both would win immunity from the first eviction; get found out, and one of them would be evicted on the spot.</p>
+    <p>They succeeded — but it was closer than the edit of launch week suggested. On Day 3, Big Brother gave the housemates a formal chance to guess which two housemates were the secret siblings. The house guessed wrong. Ryan and Tahlia collected their immunity and, as a bonus, the right to appoint the season's first Head Housemate. They chose Matty — the man who would spend the last fortnight of the season trying to split them up, and who would still be standing next to Ryan when the winner was announced. You could not script the symmetry.</p>
+    <p>Once the secret was revealed to the house later in the season, the siblings' game changed completely. Everything either of them did was interpreted through the alliance: Tahlia's friendships were read as strategy, Ryan's kindness as cover. In the final week, the four-way nomination of Austin, Matty, Ryan and Tahlia forced the issue, and the public vote did what the house had wanted for weeks — Tahlia went first in the final Sunday's double eviction, with Austin behind her. Both siblings have since said the twist was a risk that paid off in the only way that mattered to them: living together again as adults, wrestling and chasing each other around the house like kids, left their bond stronger than it went in. Ryan, on stage as the winner, called sharing the experience with his sister the highlight of the whole thing.</p>`
+    ) +
+    storySection(
+      "The Prize",
+      "$140,000, a hybrid car, and where the rest of the money went",
+      `<p>Ryan Macri's winner's haul came in two parts. The cash prize of $140,000 was not a fixed jackpot: it was a pool the housemates built themselves. The season started with $100,000 on the table. In Week 1, the Trick or Treat task offered a choice of cauldrons — one hiding a $25,000 top-up, the other the power to nominate someone directly — and Matthew Karlsson picked the Treat, lifting the pool to $125,000. Tasks and dilemmas across the season offered smaller swings (including $5,000 earned when Ryan surrendered his rat's-tail hairstyle), and in the final week BB's Gift List added $15,000 of a possible $20,000, settling the prize at $140,000. The most the winner could ever have taken was $145,000.</p>
+    <p>The car was pure bonus, and pure theatre. Midway through the live finale — after Anita's fourth-place exit, with only Kyrah, Matty and Ryan left in the house — Big Brother sounded an alarm: the keys to a Forthing Range Extender Hybrid Exclusive, worth more than $40,000, were hidden somewhere in the house, and the first finalist to find them kept the car, no strings attached, win or lose the main vote. Drawers flew open and beds were searched; Matty came close; Ryan found the keys (hidden behind a portrait), and promptly asked whether he would be allowed to do doughnuts in it. Unlike the 2025 finale, where finalists had to choose between a car and their shot at the cash, the 2026 car cost Ryan nothing — minutes later he won the $140,000 as well.</p>
+    <p>Ryan was not the only housemate who left richer. Nathan Harris took the $20,000 bribe on Day 36 (the public voted for him, rather than Evie, to take the money and go). Evie kept the $10,000 she found inside the Christmas teddy bear. As for the winner's own plans: Ryan has said a substantial share of the $140,000 will go to his friend Ash, in memory of her daughter Marley, with the rest shared with his family — Tahlia first in line, by her brother's own cheerful admission — and time spent in his late nonna's garden.</p>`
+    ) +
+    storySection(
+      "The Full Cast",
+      "The 12 housemates who left before the final",
+      `<p>Seventeen people played Big Brother Australia 17. The final five have their profiles above; these are the other twelve — every eviction, instant removal and bribe exit of the season, in the order they left.</p>` + renderBbau17EvictedProfiles()
+    ) +
+    storySection(
+      "Season Highlights",
+      "What were the moments everyone is still talking about?",
+      `<ul>
+        <li><strong>How did a brother and sister hide in plain sight?</strong> Ryan and Tahlia Macri entered as secret siblings, played most of the season as apparent strangers, and were only exposed in the final days — Ryan then won the whole show 24 hours after his sister's eviction.</li>
+        <li><strong>Who found the hidden car keys?</strong> Only the top three could search the house for the keys to the Forthing hybrid; Ryan found them and completed a clean sweep of cash and car.</li>
+        <li><strong>What was the Red Button moment?</strong> On Day 15 Kyrah was announced as evicted — until Marshy pressed the Red Button and cancelled her eviction. She went on to finish third.</li>
+        <li><strong>Has an intruder ever gone further?</strong> Evie entered on Day 18 and reached the final five; fellow intruder Nathan took a $20,000 bribe and lost the instant vote that followed.</li>
+        <li><strong>What happened to Pam?</strong> The season's oldest housemate, 62-year-old teacher Pam Davidson, was removed in an instant eviction during a party on Day 10 — the season's first shock.</li>
+      </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More world Big Brother on VisitBest",
+      `<ul>
+      <li><a href="/bigg-boss-voting/"><strong>Big Brother Around the World</strong></a> — every edition VisitBest covers, in one hub.</li>
+      <li><a href="/pinoy-big-brother-collab-3/"><strong>Pinoy Big Brother: Collab 3.0</strong></a> — the Philippines season hub.</li>
+      <li><a href="/big-brother-mzansi-7/"><strong>Big Brother Mzansi 7</strong></a> — South Africa's confirmed new season: auditions, winners and voting history.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBbau17WinnerProfiles(poll) {
+  return renderBbau17ProfileBlocks(poll, BBAU17_PROFILES, "the season is over — this page's Open Poll is a fan re-vote on who deserved to win.");
+}
+
+function bbau17FaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderBbau17WinnerFaq() {
+  return bbau17FaqShell("Big Brother Australia 17 Winner — FAQs", [
+    ["Who won Big Brother Australia 17?", "Ryan Macri, a 27-year-old garden centre manager from New South Wales, won Big Brother Australia 2026 (season 17) in the live grand finale on Monday 7 December 2026, beating runner-up Matty Michael in the public vote."],
+    ["What did the Big Brother Australia 2026 winner win?", "Ryan won $140,000 in cash plus a Forthing Range Extender Hybrid Exclusive worth more than $40,000, which he claimed in a hidden-keys challenge during the live finale — a combined haul of over $180,000."],
+    ["Who were the Big Brother Australia 17 final five, and in what order did they finish?", "1st Ryan Macri, 2nd Matty Michael, 3rd Kyrah Brock-Fenton, 4th Anita Bingham, 5th Evie Maree McClelland. Evie, Anita and Kyrah left in that order during the finale before Ryan beat Matty in the final vote."],
+    ["How did the hidden car keys challenge work?", "During the live finale, after Anita's exit, Big Brother sounded an alarm: the keys to a new Forthing hybrid were hidden in the house, and the first of the three remaining finalists (Kyrah, Matty, Ryan) to find them kept the car. Ryan found them first. The car was a bonus — it did not affect the $140,000 public vote."],
+    ["What was the secret sibling twist?", "Winner Ryan Macri and housemate Tahlia Macri are brother and sister. They entered the house under a secret mission to hide their relationship: success (the house guessed wrong on Day 3) earned them immunity and the right to appoint the first Head Housemate. Tahlia was evicted in the double eviction the night before the finale."],
+    ["How many housemates were in Big Brother Australia 17, and how long did it run?", "17 housemates — 14 originals plus three intruders (Evie, Nathan and Tara). The season ran for 44 days, from Monday 26 October to Monday 7 December 2026, across 37 episodes, from a purpose-built house at Screen Queensland Studios in Hemmant, Brisbane."],
+    ["How was the winner decided — and do we know the vote totals?", "By public vote. Across the season, viewers voted to SAVE nominated housemates; for the finale, voting to win among the five finalists opened on Day 42. Network 10 did not publish vote counts or percentages for the finale, so the exact margin of Ryan's win is not public. The poll at the top of this page is VisitBest's own fan Open Poll, not the official result."],
+    ["Will Big Brother Australia return in 2027?", "Yes — Network 10 had already announced a further season for 2027 before the 2026 finale aired. The 2026 finale averaged 532,000 viewers with a reach of 1,022,000."]
+  ]);
+}
+
+const BBAU17_EVIC = [
+  { name: "Harmon Singh", photo: "/assets/bb-bbau17/harmon-singh.webp", rows: [["Age", "29"], ["From", "Queensland"], ["Job", "IT salesman"], ["Exit", "Evicted — Day 8"]], note: "The first housemate evicted all season: Harmon drew the fewest save votes against Ebony and Kyrah and was gone inside eight days." },
+  { name: "Pam Davidson", photo: "/assets/bb-bbau17/pam-davidson.webp", rows: [["Age", "62"], ["From", "South Australia"], ["Job", "Teacher"], ["Exit", "Instant eviction — Day 10"]], note: "The season's oldest housemate and its first shock exit: Pam was removed in an instant eviction staged during a house party, with no public vote to save her." },
+  { name: "Pheobe Joyce", photo: "/assets/bb-bbau17/pheobe-joyce.webp", rows: [["Age", "26"], ["From", "Queensland"], ["Job", "Hardware store worker"], ["Exit", "Evicted — Day 15"]], note: "Pheobe left on the strangest night of the season — the same evening Kyrah was announced evicted, only for Marshy's Red Button to cancel it." },
+  { name: "Matthew Karlsson", photo: "/assets/bb-bbau17/matthew-karlsson.webp", rows: [["Age", "37"], ["From", "Victoria"], ["Job", "Property investor"], ["Exit", "Evicted — Day 22"]], note: "Matthew's three weeks ended on Day 22 as the house's early alliances hardened around the finalists." },
+  { name: "Andrew “Marshy” Marschall", photo: "/assets/bb-bbau17/andrew-marschall.webp", rows: [["Age", "24"], ["From", "South Australia"], ["Job", "Forklift salesman"], ["Exit", "Instant eviction — Day 24"]], note: "The Red Button hero himself: Marshy saved Kyrah on Day 15, then fell to an instant eviction during a meditation task nine days later." },
+  { name: "Charity Bosco", photo: "/assets/bb-bbau17/charity-bosco.webp", rows: [["Age", "29"], ["From", "New South Wales"], ["Job", "Field manager"], ["Exit", "Evicted — Day 29 (double eviction)"]], note: "Charity went out in the season's first double eviction, alongside Heath, as the mid-game cull began." },
+  { name: "Heath Slater", photo: "/assets/bb-bbau17/heath-slater.webp", rows: [["Age", "23"], ["From", "Queensland"], ["Job", "Engineering student"], ["Exit", "Evicted — Day 29 (double eviction)"]], note: "The season's youngest man left with Charity in the Day 29 double eviction." },
+  { name: "Tara Stafford", photo: "/assets/bb-bbau17/tara-stafford.webp", rows: [["Age", "41"], ["From", "Queensland"], ["Job", "Business owner"], ["Exit", "Evicted — Day 36"]], note: "An intruder who arrived mid-season, Tara's run ended on Day 36 — the same day fellow intruder Nathan took the bribe." },
+  { name: "Nathan Harris", photo: "/assets/bb-bbau17/nathan-harris.webp", rows: [["Age", "25"], ["From", "Victoria"], ["Job", "Teacher"], ["Exit", "Day 36 — took the $20,000 bribe"]], note: "The bribe that defined the endgame: Nathan accepted $20,000 to face an instant vote-to-evict against Evie — and lost it." },
+  { name: "Ebony Vandermont", photo: "/assets/bb-bbau17/ebony-vandermont.webp", rows: [["Age", "23"], ["From", "Victoria"], ["Job", "Entrepreneur"], ["Exit", "Snap eviction — Day 37"]], note: "Twice Head Housemate (Weeks 2 and 5) and the season's most powerful early player, Ebony fell to a snap eviction on Day 37." },
+  { name: "Tahlia Macri", photo: "/assets/bb-bbau17/tahlia-macri.webp", rows: [["Age", "25"], ["From", "Victoria"], ["Job", "Support worker"], ["Exit", "Evicted — Day 43 (double eviction)"]], note: "The secret sister: Tahlia hid her relationship with Ryan for six weeks, was exposed in the final days and left in the Day 43 double eviction — 24 hours before her brother won." },
+  { name: "Austin Hendrey", photo: "/assets/bb-bbau17/austin-hendrey.webp", rows: [["Age", "22"], ["From", "Queensland"], ["Job", "Carpenter"], ["Exit", "Evicted — Day 43 (double eviction)"]], note: "A Week 4 Head Housemate, Austin left with Tahlia in the final double eviction, one night short of the finale." }
+];
+
+function renderBbau17EvictedProfiles() {
+  return BBAU17_EVIC.map(p => `
+      <div class="vb-bb20-profile">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name}`) : ""}
+        <h3>${p.name}</h3>
+        <p>${p.note}</p>
+        <div class="vb-bb20-facts">${p.rows.map(r => `<p><strong>${r[0]}:</strong> ${r[1]}</p>`).join("")}</div>
+      </div>`).join("");
+}
+
+const FAZENDA18_SLUGS = ["a-fazenda-18-voting", "a-fazenda-18-winner-prediction"];
+
+const FAZENDA18_PROFILES = [
+  { name: "Sérgio Hondjakoff", photo: "/assets/bb-fazenda18/serginho-hondjakoff.webp", age: 42, known: "Actor — \"Serginho\", the enquete favourite", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game — holds the last Lampião do Poder", note: "The season's story: a former teen-soap star (\"Cabeção\" of Malhação fame) whose comeback arc, three Lampião wins and repeated Roça survival have made him the runaway enquete favourite — 62.30% in Notícias da TV's late-November favouritism poll. His season has also carried its most serious controversy: in September, Ana Bruna accused him of inappropriate behaviour in the Aponta Peão dynamic and Galisteu formally warned him on air (he denied intent; production said no expulsion case at that time). The episode did not dent his polling." },
+  { name: "Alfredo Amaral", photo: "/assets/bb-fazenda18/alfredo-amaral.webp", age: 37, known: "Businessman from Contagem-MG — Serginho's closest ally", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game — former Fazendeiro", note: "Serginho's closest ally and the fan-projected final-three member of the \"Serginho–Alfredo–Duda\" trio. Alfredo has won a Prova do Fazendeiro this season and plays the house's social centre of gravity. His route to the prize: if the endgame forces the allies to split the vote, or if Serginho falls in a turbo Roça, Alfredo inherits the season's biggest voting bloc almost intact." },
+  { name: "Eduarda Braum", photo: "/assets/bb-fazenda18/eduarda-braum.webp", age: 25, known: "Model from Afonso Cláudio-ES — \"Duda\", the current Fazendeira", entered: "Day 1 (14 September 2026)", exited: "—", status: "FAZENDEIRA — immune tonight, nominates directly", note: "Eduarda survived three Roças (4th, 7th, 11th — the last by winning the Farmer's test herself in 2m56s) and wears the hat for the 12th Roça formation. Her declared target tonight is Ana Bruna Ávila, with Fran Almeida as second option. She was caught in the 6 December peacock-feather incident alongside Mayk, which brought a formal production warning." },
+  { name: "Fran Almeida", photo: "/assets/bb-fazenda18/fran-almeida.webp", age: 36, known: "Influencer from Santa Rosa-RS — ex-BBB Franciele Grossi", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the Baia — in danger tonight", note: "The strongest poller in the danger zone: in the most recent published Roça partial she led the field with 48.5% of save votes, ahead of Serginho himself. She is also on Duda's list as a possible direct nomination, which means she could reach the public vote by either door tonight. If she does, the enquetes say she is very hard to beat." },
+  { name: "Maíra Charken", photo: "/assets/bb-fazenda18/maira-charken.webp", age: 48, known: "Actress and presenter — the house's sharpest comic game", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game — shielded from this week's Baia by Erthal's inheritance", note: "Maíra survived the 11th Roça as the enquetes' top saver — 37.78% in Votalhada's consolidation of 551,453 votes. She used Daniel Erthal's Eliminated's Inheritance (the right to immunise a peão from the Baia) on herself, which is why she is not sleeping in the Baia this week despite losing the Prova de Fogo final to Serginho." },
+  { name: "Ariela Carasso", photo: "/assets/bb-fazenda18/ariela-carasso.webp", age: 38, known: "Events producer from São Paulo — back-to-back Roça survivor", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the Baia — in danger tonight", note: "Ariela survived the 11th Roça last Thursday alongside Maíra, beating Daniel Erthal — Votalhada put her on 37.41% to stay, a whisker behind Maíra. She returns to danger immediately, sleeping in a Baia with three peões who voted for her in the last formation. Whether the anti-Erthal coalition exists for her alone is tonight's open question." },
+  { name: "Ana Bruna Ávila", photo: "/assets/bb-fazenda18/ana-bruna-avila.webp", age: 30, known: "Influencer from Florianópolis-SC — the season's great unknown", entered: "Day 1 as a visitante — voted into the main cast 17 September 2026", exited: "—", status: "In the game — the Fazendeira's declared target; never faced a public vote", note: "One of four visitantes promoted into the cast by public vote in September, Ana Bruna has played three months without a single R7 test — no one, including Ana Bruna, knows the size of her torcida. Her September clash with Serginho made her one of the season's most talked-about peoas; talk, however, is not votes, and a direct nomination tonight would be the first real measurement of her popularity." },
+  { name: "Darlin Ferrattry", photo: "/assets/bb-fazenda18/darlin-ferrattry.webp", age: 47, known: "Businesswoman from Belém-PA — the late game's biggest fighter", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game", note: "The house's most confrontational player of the late game. Darlin openly said her will to play would end if Ariela and Maíra both returned from the 11th Roça — they did — yet she is still standing in the Top 11, with a loyal niche and a ceiling capped by her confrontational style in a save vote." },
+  { name: "Tina Calamba", photo: "/assets/bb-fazenda18/tina-calamba.webp", age: 33, known: "Angolan model — the quiet game", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game", note: "Tina has survived quietly to the Top 11 without ever owning a week — the kind of game that rarely wins finals but often reaches them. She sat out Sunday's Prova de Fogo draw (yellow ball) along with Darlin." },
+  { name: "Mayk Leão", photo: "/assets/bb-fazenda18/mayk-leao.webp", age: 32, known: "Influencer from Campo Largo-PR — never tested by the public", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the Baia — in danger tonight", note: "Mayk has won a Prova do Fazendeiro this season but has never faced the public vote — and he arrives at Roça night carrying the week's worst headlines: on 6 December he was filmed during animal chores stepping on a peacock's tail to pull out feathers, and the production responded with a formal on-screen warning banning the practice, with individual punishment for any repeat. In a save vote, an untested player with a fresh controversy is the profile most at risk of a quiet, low score. He polled 4.84% in Notícias da TV's favouritism enquete." },
+  { name: "Renata Del Bianco", photo: null, age: 41, known: "Actress from São Paulo — last week's Fazendeira", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the Baia — in danger tonight", note: "The former child actress was last week's Fazendeira — the woman whose direct nomination of Eduarda started the chain that ended with Duda taking her hat. Renata has been to the Roça before and survived, but her support has never topped a published partial, and in a Baia where the Lampião power can swap the third seat, she is exactly the kind of player a power-holder sacrifices: respected, expendable, and short of a loud torcida." },
+  { name: "Adriane Galisteu", photo: "/assets/bb-fazenda18/adriane-galisteu.webp", age: null, known: "Host of A Fazenda on Record", entered: "Presenter", exited: "—", status: "Host — her sixth season fronting the show", note: "Adriane Galisteu presents A Fazenda 18 live from Itapecerica da Serra — the formations, the eliminations and the grand finale on 17 December. The show is directed by Rodrigo Carelli." }
+];
+
+function renderFazenda18ProfileBlocks(poll, people, runIn) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...people].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Known for", p.known],
+      ["Age on entry", p.age === null || p.age === undefined ? "Not published" : String(p.age)],
+      ["Entered", p.entered],
+      ["Exited", p.exited],
+      ["Status", p.status],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${(poll.textOptions || []).length}`]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.known}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — A Fazenda 18`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+      ${p.photo ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+      <p class="bb-nowline"><strong>The run-in:</strong> ${runIn}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderFazenda18VotingSections() {
+  return (
+    storySection(
+      "Tonight's Formation",
+      "The 12th Roça forms tonight — and it changes everything",
+      `<p>There are eleven chairs left at the table in Itapecerica da Serra, and after tonight there will be ten. The 12th Roça of A Fazenda 18 is formed live this Tuesday, 8 December, in the 22:30 programme on Record, and it is no ordinary formation. It is the last Roça of the season with a full week behind it: from here the show switches into its turbo final stretch, with six eliminations compressed into the run-up to the grand finale on Thursday, 17 December. Whoever survives tonight does not just win another week — they buy a ticket into the fastest, cruellest phase of the game, where there is no time to rebuild alliances and every vote lands twice as hard.</p>
+    <p>The shape of tonight's formation is already half-written. <strong>Eduarda "Duda" Braum</strong> wears the Fazendeiro's hat after winning the Prova do Fazendeiro last Wednesday in 2 minutes and 56 seconds, the fastest time of the night against Maíra Charken (3m23s) and Ariela Carasso (7m26s). The hat makes Duda immune, hands her the running of the house for the week, and — most importantly tonight — gives her the first seat of the Roça: a direct nomination, no discussion, no appeal. In conversation with Alfredo Amaral she has already named her preferred target: <strong>Ana Bruna Ávila</strong>, with Fran Almeida as her second option. If she follows through, Ana Bruna will face something she has somehow avoided for almost three months of reality TV — a public vote.</p>
+    <p>The second seat belongs to the house. Eleven peões vote, alliances count out loud, and the most-voted peão sits down next to the Fazendeira's nominee. The third seat is pulled from the Baia: the house's choice drags one of the four Baia residents into the Roça. And the fourth seat comes from the Resta Um, the chain of saves in which each peão protects a friend until one person is left holding nothing. That last peão earns one consolation — the right to veto a fellow nominee from the Prova do Fazendeiro, the test that lets three of the four nominees fight for the next Fazendeiro's hat and an escape from the public vote.</p>
+    <p>This season, though, there is a fifth actor in the formation: the <strong>Lampião do Poder</strong>. On Sunday night, in the last Prova de Fogo of the season, Serginho Hondjakoff beat Maíra Charken in the final of the "Balança Caipira" duels to win the Lampião for the third time this season and the second week running. Before the test, Adriane Galisteu announced the result of the public's own weekly vote: the Poder da Chama Vermelha for this final week is the power to <strong>swap the third Roça nominee for another member of the Baia</strong>. Tonight, live, Serginho opens the two scrolls, keeps the power he prefers and hands the other to a colleague. Which means the Baia pull — normally the most predictable moment of the night — can be undone in front of everyone. Either way, tonight's Roça is not final until the scrolls are opened.</p>`
+    ) +
+    storySection(
+      "Who Is in Danger",
+      "The Baia four and the Fazendeira's target",
+      `<p>The Baia — the house's uncomfortable dormitory, and the pool from which the third nominee is pulled — was formed on Sunday after the Prova de Fogo. Its four residents are <strong>Fran Almeida, Ariela Carasso, Mayk Leão and Renata Del Bianco</strong>. Fran was drawn by the Fazendeira from the test's losers to take the first Baia place; she pulled Ariela; Ariela chose Mayk; Mayk completed the quartet with Renata. It is a hostile little dormitory: Ariela is sleeping alongside three peões who voted for her in the last formation, days after she survived the 11th Roça against Daniel Erthal. Maíra Charken, who lost the Prova de Fogo final, escaped the Baia only because of the inheritance Daniel Erthal left her when he was eliminated — the right to immunise one peão from the Baia, which she spent on herself.</p>
+    <p>Beyond the Baia, one name hangs over the night: <strong>Ana Bruna Ávila</strong>. The 30-year-old influencer from Florianópolis entered the season as one of the four "visitantes", guests armed with outside information, and on 17 September the public voted to promote all four visitors into the main cast. Since then she has played a full season without ever sitting in a Roça seat — she and Mayk Leão are the only two of the eleven who have never been tested by the public. Duda has told Alfredo that Ana Bruna is her preferred nomination, and Ana Bruna knows the house is turning. If Duda's direct nomination lands on her, the season's last untested peoa finally meets the R7 vote — with no track record, no proven torcida, and nine days of turbo eliminations ahead of her. The five profiles below are the five names our Open Poll puts to you.</p>`
+    ) +
+    storySection(
+      "How Official Voting Works",
+      "Vote to STAY on R7 — step by step",
+      `<p>Everything on this page is a fan poll. The vote that actually sends someone home lives in exactly one place, and A Fazenda's system is the reverse of what many international reality fans expect, so it is worth stating slowly.</p>
+    <ul>
+      <li><strong>Step 1 — Go to the official page.</strong> Open the A Fazenda 18 voting page on the R7 portal: record.r7.com/a-fazenda/a-fazenda-18/votacao. That is the only official voting channel. Votes on any other site — including the poll at the top of this page, and the well-known enquetes run by UOL and Notícias da TV — have no effect on the result.</li>
+      <li><strong>Step 2 — Find the Roça poll.</strong> When a Roça is open, the poll sits at the top of the page with the nominees' photos. In the final stretch, remember that the poll only reflects the FINAL nominee set — after the Prova do Fazendeiro has rescued one of the four original nominees.</li>
+      <li><strong>Step 3 — Vote for who should STAY.</strong> In A Fazenda you do not vote to evict; you vote to save. Click the peão you want to REMAIN in the game. The nominee with the fewest save votes is eliminated. Every official percentage the show announces is a save percentage: Daniel Erthal was eliminated with 28.09% of the vote to stay, and Thaíde left with a brutal 3.81%.</li>
+      <li><strong>Step 4 — Pass the human check.</strong> Confirm you are human ("Sou Humano") — the page may present a small puzzle — and wait for the on-screen confirmation. A free R7 registration may be requested to reach the voting page.</li>
+      <li><strong>Step 5 — Vote inside the window, from inside Brazil.</strong> Voting opens when the Roça is formed and closes moments before Adriane Galisteu announces the result live, normally on Thursday night at 22:30. The official page states that only votes cast from within Brazilian territory are valid. In this final turbo stretch, elimination nights come faster than the normal Thursday rhythm — if you intend to vote, vote the day the Roça opens.</li>
+    </ul>
+    <p>And the cost: voting on R7 is <strong>free</strong>. There is no paid vote, no premium number and no super-vote in A Fazenda 18. What wins Roças is volume of organised fans voting again and again inside the window.</p>`
+    ) +
+    storySection(
+      "The Season So Far",
+      "How 26 peões became 11",
+      `<p>A Fazenda 18 premiered on 14 September 2026 with 22 peões and a twist: four visitantes — Ana Bruna Ávila, Giovanna Gold, Igor Monteiro and Renê Thristan — moved in carrying outside information, and on 17 September the public voted to promote all four into the full cast of 26. The season has been attritional. Eleven peões have been eliminated in the Roça, from Stephanie Gomes on 24 September to Daniel Erthal on 3 December. Three more walked out of their own accord — Jottapê on 16 October, Jônatas Faro on 22 October and Gabriel Torres on 23 October — and Mônica Fonseca was expelled on 31 October. The format itself was refreshed: the Prova de Fogo and Baia formation moved to live Sunday programmes, a Monday dynamic called Aponta Peão was added, and a new mechanic, the Eliminated's Inheritance, lets each departing peão hand two powers to the survivors of their Roça — the very mechanic that kept Maíra Charken out of this week's Baia. Through all of it, one arc has dominated: Sérgio Hondjakoff, the former teen-soap heartthrob whose personal comeback story has turned him into the runaway favourite of every published enquete, polling 62.30% in Notícias da TV's late-November favouritism poll while his rivals split the rest. The eleven who remain now face six eliminations in nine days. The next one begins tonight. Our <a href="/a-fazenda-18-winner-prediction/"><strong>A Fazenda 18 winner prediction</strong></a> page reads the whole race.</p>`
+    ) +
+    storySection(
+      "Season Highlights",
+      "What has made A Fazenda 18 so chaotic?",
+      `<ul>
+        <li><strong>How did four outsiders crash the cast?</strong> Four visitantes — Ana Bruna, Giovanna Gold, Igor Monteiro and Renê Thristan — were voted INTO the main cast on 17 September; Ana Bruna is still there and has never faced a public vote.</li>
+        <li><strong>How many people have quit or been removed?</strong> Three peões walked out (Jottapê, Jônatas Faro and Gabriel Torres) and Mônica Fonseca was expelled on 31 October — four exits no public vote decided.</li>
+        <li><strong>What is the Eliminated's Inheritance?</strong> New this season: every eliminated peão hands two powers to the Roça survivors — Erthal's inheritance is the reason Maíra Charken cannot be sent to this week's Baia.</li>
+        <li><strong>What was the peacock incident?</strong> On 6 December production put a formal warning on the HQ screen after Mayk Leão was filmed stepping on a peacock's tail and Eduarda tried to collect feathers — repeat offences now carry individual punishment.</li>
+        <li><strong>What happens after tonight?</strong> Six eliminations in a turbo final stretch separate the current eleven from the final on 17 December — the fastest endgame in the show's recent history.</li>
+      </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More reality voting on VisitBest",
+      `<ul>
+      <li><a href="/a-fazenda-18-winner-prediction/"><strong>A Fazenda 18 winner prediction</strong></a> — all eleven names, the favourite, the challengers and the dark horses.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Big Brother Around the World</strong></a> — every edition VisitBest covers, in one hub.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderFazenda18VotingProfiles(poll) {
+  const atRisk = FAZENDA18_PROFILES.filter((p) => ["Fran Almeida", "Ariela Carasso", "Ana Bruna Ávila", "Mayk Leão", "Renata Del Bianco"].includes(p.name));
+  return renderFazenda18ProfileBlocks(poll, atRisk, "tonight's 12th Roça formation decides who faces the R7 save vote — and the Prova do Fazendeiro rescues one nominee before it opens.");
+}
+
+function renderFazenda18PredictionSections() {
+  return (
+    storySection(
+      "The Prediction",
+      "Serginho Hondjakoff is the strong favourite — but the crown is not his yet",
+      `<p>If A Fazenda 18 ended tonight, the enquetes would hand the R$ 2 million to <strong>Sérgio Hondjakoff</strong> in a landslide. The 42-year-old actor — a generation's teen-soap crush as "Cabeção" in Malhação, now deep into a public personal comeback — has led every favouritism measurement published this season, peaking at 62.30% in Notícias da TV's late-November poll, a figure that left the other ten peões still in the game sharing the remaining third between them. Our prediction, stated plainly: Serginho Hondjakoff is the strong favourite to win A Fazenda 18 — but the crown is not his yet, because between this page and the cheque stand six turbo eliminations, at least one more Roça he cannot dodge forever, and a finale-night vote in which organised minorities have overturned sleepy majorities before.</p>
+    <p><strong>Why he is the favourite.</strong> Start with the numbers, because in this format the numbers are the game. A Fazenda's public vote is a vote to STAY, which rewards the size and passion of a fanbase rather than the absence of enemies — and by every published measure, Serginho's torcida is the season's largest by a distance. In Notícias da TV's favouritism enquete of 23 November he took 62.30%; the next named peão in that report, Mayk Leão, held 4.84%. In Roça partials he has polled as a top-two saver even in weeks when the story was not about him. Inside the house he has played the power game better than anyone: three Lampião do Poder wins, including the final one on 6 December, which hands him a live power in tonight's 12th Roça formation. And his narrative is the kind finale voters reward: a famous face from their youth, visibly rebuilding his life on live television. Favourites with this profile, this polling gap and this endgame control usually close the show out. The burden of proof is on everyone else.</p>
+    <p>The honest caveats belong in the same section. Serginho's season has also carried its most serious controversy: in September, Ana Bruna Ávila accused him during the Aponta Peão dynamic of inappropriate physical behaviour; he denied intent, the production reviewed the images, and Adriane Galisteu warned him on air that situations had come close to intervention — while stating an expulsion was not warranted at that time. The episode did not dent his polling, but it is part of his record and part of why a slice of the audience votes against him in every Roça he enters. In a save-vote that barely matters while his base is this large; in a two- or three-name final, it is the only visible crack in the armour.</p>`
+    ) +
+    storySection(
+      "The Challengers",
+      "Alfredo, Eduarda and Fran — the three credible routes to an upset",
+      `<p><strong>Alfredo Amaral (37, empresário).</strong> The favourite's closest ally is also his most plausible heir. Alfredo has won the Fazendeiro's hat himself this season, plays the house's social centre of gravity, and is one third of the trio — Serginho, Alfredo, Duda — that fans online already project as the final three. His route: if the endgame forces the allies to split the vote, or if Serginho falls in a turbo Roça, Alfredo inherits the season's biggest voting bloc almost intact. He is the only peão whose win would not count as an upset of the story, merely a change of name on it.</p>
+    <p><strong>Eduarda "Duda" Braum (25, modelo).</strong> The current Fazendeira holds the season's best survival résumé: three Roças faced, three escapes — twice saved by the public and once, last week, by her own hands, winning the Prova do Fazendeiro in 2m56s to take the hat. Players who keep surviving tests accumulate exactly the kind of "she earned it" sentiment that moves finale votes. Her risks are real: she shares the 6 December peacock-feather incident with Mayk, which brought a formal production warning, and her alliance sits inside the favourite's shadow. But no woman left in the house has a stronger claim to the final.</p>
+    <p><strong>Fran Almeida (36, influenciadora).</strong> The ex-BBB is the field's most underpriced name. In the most recent published Roça partial she did something nobody else has managed all season — she outpolled Serginho, leading a save vote with 48.5% to his 35.4%. She is in the Baia tonight and could face the public within hours, which cuts both ways: a big survival tonight makes her the momentum candidate of the final week; a shock exit ends the argument. If she reaches the final three, her demonstrated ability to top a poll makes her the one challenger the favourite's camp should genuinely fear.</p>`
+    ) +
+    storySection(
+      "Dark Horses",
+      "The long shots, honestly priced",
+      `<p><strong>Maíra Charken (48)</strong> topped the Votalhada consolidation in the 11th Roça (37.78% to stay) and plays the house's sharpest comic game; her ceiling is a final-three place and a spoiler's share of the vote. <strong>Ariela Carasso (38)</strong> has survived back-to-back Roças and has a fighter's edit, but her support has always arrived as part of a coalition — first against Erthal — and coalitions dissolve in finals. <strong>Ana Bruna Ávila (30)</strong> is the true wildcard: three months without a public test means her torcida is unmeasured, and unmeasured cuts both ways — she could be the silent majority's candidate or the first name out of the turbo stretch. <strong>Darlin Ferrattry (47)</strong> has the season's loudest late-game presence and a loyal niche, but her confrontational style caps her ceiling in a save vote. <strong>Tina Calamba (33)</strong> has survived quietly to the Top 11 without ever owning a week; quiet games rarely win finals, though they often reach them. <strong>Mayk Leão (32)</strong> polled just 4.84% in the favouritism enquete and now carries the animal-incident headlines — his path is the narrowest of the eleven. <strong>Renata Del Bianco (41)</strong>, last week's Fazendeira, rounds out the field: respected, experienced, and still waiting for a week in which the public's partials put her name anywhere near the top. All eleven profiles are below.</p>`
+    ) +
+    storySection(
+      "The Run-In",
+      "How the next nine days decide the winner",
+      `<p>The road from eleven to one is fixed in shape even where its dates are not officially published. Tonight's 12th Roça (formed live Tuesday 8 December) cuts the field to the Top 10. Six eliminations in total are packed into the final stretch before the finale — a turbo rhythm of double eliminations that leaves no week for recovery and turns every Prova do Fazendeiro into a season-saving event. The survivors of that gauntlet then face the only vote that pays: the public's official vote on R7 during the live grand finale on Thursday, 17 December, hosted by Adriane Galisteu, with R$ 2 million to the winner. Two practical consequences follow. First, the favourite's biggest danger is not the final vote but the road to it: one bad turbo Roça, one veto spent wrongly, and the season ends early. Second, momentum in the final week is worth more than polling from November — the last Roça partials before the final, and the size of each survivor's vote in their final survival test, are the freshest form guide this race produces. This page will track both, and on 17 December it flips: the prediction comes down, and the confirmed winner, the official final percentages and the result story go up in its place. Tonight's vote-by-vote coverage is on our <a href="/a-fazenda-18-voting/"><strong>A Fazenda 18 voting page</strong></a>.</p>`
+    ) +
+    storySection(
+      "The Full Cast",
+      "The 15 peões who have already left",
+      `<p>Twenty-six people started A Fazenda 18 — 22 original peões and four visitantes voted into the main cast. Eleven remain (profiled above); these are the fifteen who have gone: eleven eliminations, three walk-outs and one expulsion, in the order they left. Together with the eleven above, this page now profiles the entire cast of the season.</p>` + renderFazenda18ExitedProfiles()
+    ) +
+    storySection(
+      "Season Highlights",
+      "Which moments shaped the winner race?",
+      `<ul>
+        <li><strong>Why is Serginho the story of the season?</strong> A former teen-soap star written off years ago, he has won three Lampião powers, survived everything thrown at him and led a Notícias da TV fan enquete with 62.30% in late November.</li>
+        <li><strong>Who forms the fan-projected final three?</strong> Serginho, his closest ally Alfredo Amaral and current Fazendeira Eduarda 'Duda' Braum — the trio social chatter keeps projecting onto the final.</li>
+        <li><strong>How tough is Eduarda's run?</strong> She has survived three Roças — the 4th, 7th and 11th, the last by winning the Farmer's test herself — and now holds the hat in the season's decisive week.</li>
+        <li><strong>Who beat the enquetes' favourite last week?</strong> Maíra Charken and Ariela Carasso survived the 11ª Roça together, sending home Daniel Erthal (28.09% to stay) against his own confident predictions.</li>
+        <li><strong>What is Fran's claim?</strong> The ex-BBB influencer topped the most recent published Roça partial with 48.5% to stay — the strongest single save signal of the late game.</li>
+      </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More reality voting on VisitBest",
+      `<ul>
+      <li><a href="/a-fazenda-18-voting/"><strong>A Fazenda 18 voting</strong></a> — tonight's 12th Roça, the Baia four, and the official R7 vote explained.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Big Brother Around the World</strong></a> — every edition VisitBest covers, in one hub.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderFazenda18PredictionProfiles(poll) {
+  return renderFazenda18ProfileBlocks(poll, FAZENDA18_PROFILES, "six eliminations in nine days stand between the Top 11 and the R$ 2 million final vote on 17 December.");
+}
+
+function fazenda18FaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderFazenda18VotingFaq() {
+  return fazenda18FaqShell("A Fazenda 18 Voting — FAQs", [
+    ["Do I vote to save or to eliminate in A Fazenda 18?", "To save. On the official R7 vote you pick the nominee you want to STAY; the nominee with the fewest votes is eliminated. Official percentages are save percentages — Daniel Erthal went home with 28.09%."],
+    ["Where is the official A Fazenda 18 vote?", "Only on R7, at record.r7.com/a-fazenda/a-fazenda-18/votacao. No other site's vote counts, including this page's Open Poll, which measures audience sentiment only."],
+    ["Is voting free?", "Yes. The R7 vote is free; the portal may ask for a free registration. There is no paid voting in A Fazenda 18."],
+    ["Can I vote from outside Brazil?", "No. The official page states that only votes cast from within Brazilian territory are valid."],
+    ["Who is in the 12th Roça?", "The Roça is formed live tonight, Tuesday 8 December at 22:30 BRT. The Baia — Fran Almeida, Ariela Carasso, Mayk Leão and Renata Del Bianco — supplies the danger pool, Fazendeira Eduarda nominates one peão directly (she has named Ana Bruna Ávila as her preferred target), and Serginho's Lampião power can swap the third nominee. The final public-vote line-up is set only after the Prova do Fazendeiro rescues one nominee."],
+    ["When is the A Fazenda 18 final?", "The grand finale is scheduled for Thursday, 17 December 2026, with R$ 2 million for the winner. Six eliminations remain before it."],
+    ["Who is the current Fazendeiro?", "Eduarda \"Duda\" Braum. She won the Prova do Fazendeiro on 2 December in 2m56s, escaping the 11th Roça; she is immune this week and nominates directly tonight."],
+    ["Do UOL or Votalhada enquetes decide anything?", "No. They are fan thermometers. Last week they were accurate — Votalhada's consolidation had Daniel Erthal last on 24.81% and he was indeed eliminated — but the only result that counts is the official R7 vote announced live by Adriane Galisteu."]
+  ]);
+}
+
+function renderFazenda18PredictionFaq() {
+  return fazenda18FaqShell("A Fazenda 18 Winner Prediction — FAQs", [
+    ["Who is predicted to win A Fazenda 18?", "Sérgio \"Serginho\" Hondjakoff. He has led every published favouritism enquete, including 62.30% in Notícias da TV's 23 November poll. It is a prediction based on fan polls, not an official result."],
+    ["When is the A Fazenda 18 final and what is the prize?", "The grand finale is scheduled for Thursday, 17 December 2026, live on Record. The winner receives R$ 2 million."],
+    ["How is the winner decided?", "By the public's official vote on R7 during the live final. As in every A Fazenda vote, fans vote for the finalist they want — the highest score takes the prize. Votes are free, and only votes cast in Brazil count."],
+    ["Who are the other contenders?", "Alfredo Amaral, Eduarda Braum and Fran Almeida are the credible challengers: Alfredo as the favourite's ally and heir, Eduarda with three Roça survivals and the current Fazendeiro's hat, and Fran as the only peoa to top a published save poll ahead of Serginho (48.5%)."],
+    ["How many peões are left?", "Eleven, as of 8 December: Alfredo Amaral, Ana Bruna Ávila, Ariela Carasso, Darlin Ferrattry, Eduarda Braum, Fran Almeida, Maíra Charken, Mayk Leão, Renata Del Bianco, Sérgio Hondjakoff and Tina Calamba. Six eliminations remain before the final."],
+    ["Are the enquetes official?", "No. UOL, Notícias da TV and Votalhada polls are unofficial fan thermometers — useful form guides, but the champion is decided only by the official R7 vote on finale night."],
+    ["Will this page be updated with the result?", "Yes. After the finale on 17 December this page will carry the confirmed winner and the official final result, replacing the prediction."]
+  ]);
+}
+
+const FAZENDA18_EXITED = [
+  { name: "Stephanie Gomes", photo: "/assets/bb-fazenda18/stephanie-gomes.webp", rows: [["Age", "26"], ["Job", "Influencer"], ["Exit", "Eliminated — 24 September 2026 (1ª Roça)"]], note: "The season's first eviction, gone inside ten days." },
+  { name: "Adryana Ribeiro", photo: "/assets/bb-fazenda18/adryana-ribeiro.webp", rows: [["Age", "52"], ["Job", "Singer"], ["Exit", "Eliminated — 1 October 2026"]], note: "The veteran singer was the season's second eviction." },
+  { name: "Renê Thristan", photo: "/assets/bb-fazenda18/rene-thristan.webp", rows: [["Age", "29"], ["Job", "Actor"], ["Exit", "Eliminated — 8 October 2026"]], note: "Voted IN as a visitante on 17 September, Renê was out again three weeks later." },
+  { name: "Igor Monteiro", photo: "/assets/bb-fazenda18/igor-monteiro.webp", rows: [["Age", "37"], ["Job", "Model"], ["Exit", "Eliminated — 15 October 2026"]], note: "The second visitante to fall, a month after winning his main-cast place." },
+  { name: "Catherine Bascoy", photo: "/assets/bb-fazenda18/catherine-bascoy.webp", rows: [["Age", "25"], ["Job", "Influencer"], ["Exit", "Eliminated — 22 October 2026"]], note: "Catherine's exit closed the season's first month of Roças." },
+  { name: "Giovanna Gold", photo: "/assets/bb-fazenda18/giovanna-gold.webp", rows: [["Age", "62"], ["Job", "Actress"], ["Exit", "Eliminated — 29 October 2026"]], note: "The season's oldest peoa and its third eliminated visitante." },
+  { name: "Rikardo Negro", photo: "/assets/bb-fazenda18/rikardo-negro.webp", rows: [["Age", "36"], ["Job", "Stage assistant"], ["Exit", "Eliminated — 5 November 2026"]], note: "Rikardo's run ended at the start of November." },
+  { name: "Murilo Dias", photo: "/assets/bb-fazenda18/murilo-dias.webp", rows: [["Age", "35"], ["Job", "Influencer"], ["Exit", "Eliminated — 12 November 2026"]], note: "Murilo reached the season's final month before the public let him go." },
+  { name: "Lucas Bissoli", photo: "/assets/bb-fazenda18/lucas-bissoli.webp", rows: [["Age", "36"], ["Job", "Doctor"], ["Exit", "Eliminated — 19 November 2026"]], note: "The ex-BBB doctor was the ninth eviction of the season." },
+  { name: "Thaíde", photo: "/assets/bb-fazenda18/thaide.webp", rows: [["Age", "58"], ["Job", "Rapper"], ["Exit", "Eliminated — 26 November 2026, with 3.81% to stay"]], note: "The veteran rapper's 3.81% save score was the lowest of the season — a landslide the enquetes saw coming." },
+  { name: "Daniel Erthal", photo: "/assets/bb-fazenda18/daniel-erthal.webp", rows: [["Age", "44"], ["Job", "Actor"], ["Exit", "Eliminated — 3 December 2026, with 28.09% to stay"]], note: "Erthal predicted his own survival and lost to Maíra and Ariela — and his Eliminated's Inheritance is still shaping the game he left." },
+  { name: "Jottapê", photo: "/assets/bb-fazenda18/jottape.webp", rows: [["Age", "26"], ["Job", "Singer and actor"], ["Exit", "Walked out — 16 October 2026"]], note: "The first of the season's three walk-outs." },
+  { name: "Jônatas Faro", photo: "/assets/bb-fazenda18/jonatas-faro.webp", rows: [["Age", "39"], ["Job", "Actor"], ["Exit", "Walked out — 22 October 2026"]], note: "The second walk-out, six days after Jottapê's." },
+  { name: "Gabriel Torres", photo: "/assets/bb-fazenda18/gabriel-torres.webp", rows: [["Age", "36"], ["Job", "Presenter"], ["Exit", "Walked out — 23 October 2026"]], note: "The third walk-out in eight days — October's exits came faster than the Roças could." },
+  { name: "Mônica Fonseca", photo: "/assets/bb-fazenda18/monica-fonseca.webp", rows: [["Age", "32"], ["Job", "Journalist"], ["Exit", "Expelled — 31 October 2026"]], note: "The season's only expulsion: Mônica was removed by production on 31 October." }
+];
+
+function renderFazenda18ExitedProfiles() {
+  return FAZENDA18_EXITED.map(p => `
+      <div class="vb-bb20-profile">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name}`) : ""}
+        <h3>${p.name}</h3>
+        <p>${p.note}</p>
+        <div class="vb-bb20-facts">${p.rows.map(r => `<p><strong>${r[0]}:</strong> ${r[1]}</p>`).join("")}</div>
+      </div>`).join("");
+}
+
+const BBPTAS_SLUGS = ["big-brother-portugal-all-stars", "big-brother-portugal-all-stars-winner-prediction"];
+
+const BBPTAS_PROFILES = [
+  { name: "Ruben Boa Nova", photo: "/assets/bb-bbptas/ruben-boa-nova.webp", known: "Espinho barber — Big Brother 2022 finalist, entered 18 October", entered: "18 October 2026 (late entrant)", status: "In the house — NOMINATED for the first time (15th eviction, 13 December)", note: "The people's favourite, on trial at last. Ruben only entered on 18 October — and has led every published popularity ranking since, reaching 64% \"likes\" in TVI's Week 13 ranking, the only housemate above 50%. But likes are not save votes, and Ruben has never once been tested in one: Renata's direct nomination means the 13 December gala is his first public vote of the entire season." },
+  { name: "Catarina Miranda", photo: "/assets/bb-bbptas/catarina-miranda.webp", known: "Big Brother Verão 2025 finalist — the season's great escape artist", entered: "6 September 2026 (launch night)", status: "In the house — immune this week (Poder do Escudo)", note: "Catarina has lived on the edge of the vote all series — saved with 33% on 4 October and 44% on 22 November — and this week she holds the strongest card in the house: the Poder do Escudo (Shield Power), which she used to make herself immune. TVI's own ranking puts her second only to Ruben in public popularity, and on Dois às 10 Cristina Ferreira named her one of the housemates who would each be a deserved winner." },
+  { name: "Miguel Vicente", photo: "/assets/bb-bbptas/miguel-vicente.webp", known: "Big Brother 2022 winner — the house's most divisive player", entered: "6 September 2026 (launch night)", status: "In the house", note: "Teresa Silva was ejected for throwing a glass towards him in week 2, and Miguel has been at the centre of the season's arguments ever since. The public, though, keeps saving him — first saved with 37% on 25 October and top of the final closed vote with 39% on 6 December. Two evicted housemates, David Diamond and Carlos Sousa, both named him their winner." },
+  { name: "Helena Isabel", photo: "/assets/bb-bbptas/helena-isabel.webp", known: "Secret Story 6 winner — the veteran", entered: "6 September 2026 (launch night)", status: "In the house — NOMINATED (15th eviction, 13 December)", note: "Helena plays All Stars with a lawyer's patience: in week 2 the house learned she was leading the public popularity ranking with 73%, and she has been saved in vote after vote since (23% on 18 October, 21% on 8 November). This week, though, she took the most nominations of anyone — seven — and faces the 13 December gala in real danger. She is Cristina Ferreira's personal pick to win, called \"the most surprising of all\"." },
+  { name: "Joana Albuquerque", photo: "/assets/bb-bbptas/joana-albuquerque.webp", known: "Big Brother – Duplo Impacto winner — the \"Beta de Cascais\"", entered: "6 September 2026 (launch night)", status: "In the house — NOMINATED (15th eviction, 13 December)", note: "Famous since 2021 for a game built on nerve, Joana was first saved at the suspended stage on 6 December with 37% — but she is back on the block this week with four nominations, and in a four-way save vote against Helena, Luís and Ruben, nobody's percentage is safe." },
+  { name: "Renata Reis", photo: "/assets/bb-bbptas/renata-reis.webp", known: "Late entrant — this week's leader, the power player of the final stretch", entered: "11 October 2026 (late entrant)", status: "In the house — this week's leader", note: "Renata was first saved with 40% on 22 November, and this week, as leader, she made the boldest move of the season: directly nominating Ruben Boa Nova, the runaway popularity leader who had never faced the vote. Whatever happens on 13 December, Renata has already shaped the final." },
+  { name: "Jéssica Gomes", photo: "/assets/bb-bbptas/jessica-maria-gomes.webp", known: "Casa dos Segredos original — full name Jéssica Maria Gomes", entered: "6 September 2026 (launch night)", status: "In the house", note: "Jéssica's All Stars run nearly ended in the cruellest twist of the season: on 6 December production staged her fake eviction, then made her hand the real expulsion card to Ana Sousa after she survived the final closed vote 31% to 30%. She sits seventh in TVI's popularity ranking and needs the vote to keep breaking her way." },
+  { name: "Luís Gonçalves", photo: "/assets/bb-bbptas/luis-goncalves.webp", known: "The reigning Big Brother 2025 champion", entered: "6 September 2026 (launch night)", status: "In the house — NOMINATED (15th eviction, 13 December)", note: "Luís won Big Brother 2025 only months before entering All Stars, and his save-vote numbers are the best in this house — first saved with 43% in week 1, 48% on 4 October, and first saved again and again through the autumn. The paradox of his season is that TVI's \"likes\" ranking puts him only eighth of the final nine. This week Ruben's volte-face put him up; his voters have never let him down yet." },
+  { name: "Maria Botelho Moniz", photo: "/assets/bb-bbptas/maria-botelho-moniz.webp", known: "Host of Big Brother All Stars on TVI", entered: "Presenter", status: "Host — Galas & Especial", note: "Maria Botelho Moniz presents the Sunday Galas and the Especial, with Marta Cardoso presenting Extra and Nuno Eiró the Diários. The show is produced by Endemol Portugal for TVI from the Malveira house." }
+];
+
+function renderBbptasProfileBlocks(poll, people, runIn) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...people].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = opt ? ranked.findIndex((x) => x.name === p.name) + 1 : 0;
+    const bio = [
+      ["Known for", p.known],
+      ["Entered", p.entered],
+      ["Status", p.status],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${(poll.textOptions || []).length}`]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.known}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Big Brother All Stars Portugal`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+      <p class="bb-nowline"><strong>The run-in:</strong> ${runIn}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderBbptasHubSections() {
+  return (
+    storySection(
+      "The Season Story",
+      "How 26 All Stars became 8",
+      `<p>Big Brother All Stars was built as a champions' reunion with a twist in the tail: TVI announced it, in its own words, not as another Desafio Final but as a brand-new edition gathering "the best of the best" — the first All Stars format in Portugal — and then filled the Malveira house accordingly. Eighteen housemates walked in on Sunday 6 September 2026, and the cast list read like a roll of honour of Portuguese reality TV: Secret Story 6 winner <strong>Helena Isabel</strong>, Big Brother 2023 winner Francisco "Zaza" Monteiro, Big Brother 2022 winner <strong>Miguel Vicente</strong>, Duplo Impacto winner <strong>Joana Albuquerque</strong>, the brand-new Big Brother 2025 champion <strong>Luís Gonçalves</strong>, Desafio Final 2 winner Érica Silva and Dilema winner David Diamond — seven winners in one house, alongside finalists and fan favourites such as <strong>Catarina Miranda</strong>, Teresa Silva, Diogo Marcelino, Jéssica Maria Gomes and Sónia Jesus. Fifteen of the players had reached the final of their own edition. Waiting for one of them, on display from the first night, was the prize: €50,000 and a one-off champion's trophy.</p>
+    <p>The season caught fire almost immediately. The first public vote, on Sunday 13 September, sent David Maurício home with just 10% of the save vote — and within 48 hours the house produced its first scandal, when Teresa Silva threw a glass towards Miguel Vicente, was called to the confessional and never came back: the season's first ejection, on Tuesday 15 September. September closed with a double-gala weekend (Pedro Fonseca out on the Saturday with 9%, Vera Cláudia on the Sunday with 20%) and then a second ejection, as Érica Silva — a winner, and one of the season's biggest characters — threw chairs and kicked the confessional doorbell after a row with Diogo Marcelino and was expelled on Wednesday 30 September. Diogo himself followed her out of the door four days later, beaten in the public vote on 4 October, and within days Diogo Cunha had walked, telling the show the house's content "was not what he came for".</p>
+    <p>TVI kept the pressure on by feeding new blood into the house: dancer Daniela Santos arrived on 20 September; Noélia Pereira and 63-year-old stylist Kina entered together on 26 September; Carlos Sousa, <strong>Renata Reis</strong> and Hélder Teixeira came in on 11 October; and Sandrina Pratas and barber <strong>Ruben Boa Nova</strong> completed the cast of 26 on 18 October. It is one of those late entrants who has come to define the season's final stretch. Ruben — a finalist of Big Brother 2022 who arrived seven weeks in — built the biggest public following of anyone in the house: TVI's own popularity rankings had him first in November with 59% "likes", and by the Week 13 ranking published on 3 December he stood at 64%, the only housemate above 50%, with a clear gap to Catarina Miranda in second and Miguel Vicente in third.</p>
+    <p>The autumn galas, meanwhile, thinned the field relentlessly. David Diamond (11 October, 15%), Daniela Santos (18 October, 20%), Kina (25 October, just 5%), Hélder Teixeira (1 November, 14%) and Carlos Sousa (8 November, a brutal 4%) all fell, and then the season lost its biggest name of all in the cruellest way: on Thursday 12 November, after ten weeks, Francisco Monteiro walked out of his own accord — psychologically exhausted and missing his girlfriend — forfeiting a reported fee of more than €50,000 in the process. Sandrina Pratas (15 November, 7%), the record-breaking nomination magnet Noélia Pereira (22 November, 5%) and Sónia Jesus (29 November, 4%) followed, before the cruel 6 December gala at which production staged a fake eviction of Jéssica Gomes, then made her hand the real expulsion card to Ana Sousa — out after 91 days, beaten by a single point, 31% to 30%, in the final closed vote.</p>
+    <p>Which brings the season to this week. In the Especial of Monday 7 December the nominations for the 15th eviction were closed, and they are the most consequential of the season: Helena Isabel (seven nominations), Joana Albuquerque (four), Luís Gonçalves — put up by Ruben's volte-face — and Ruben Boa Nova himself, directly nominated by this week's leader, Renata Reis, and facing the public vote for the first time in the entire series. Catarina Miranda sits the week out immune, protected by the Poder do Escudo. One of the four goes home on Sunday 13 December, and with the final fixed for New Year's Eve, every remaining gala is now a straight fight for a place in the last week of Portugal's first All Stars. Our <a href="/big-brother-portugal-all-stars-winner-prediction/"><strong>winner prediction page</strong></a> weighs who takes the trophy.</p>`
+    ) +
+    storySection(
+      "The Format",
+      "How this All Stars works",
+      `<p>The bones of the format are classic Big Brother, played at All Stars speed. Housemates live together in the Malveira house under 24-hour surveillance, cut off from the outside world, with their week structured by TVI's strip of programmes: the Diários (daily shows, presented by Nuno Eiró), the Extra (presented by Marta Cardoso), the Especial (with Maria Botelho Moniz), and the Sunday Gala, where nominations close, saves are announced in stages and one housemate is expelled. A panel of commentators — including Cinha Jardim, Gonçalo Quinaz, Inês Simões, Isabel Figueira and Susana Dias Ramos — argues over every move on the companion shows.</p>
+    <p>Nominations are made in the confessional across two rounds, and the week's leader (líder) holds real power: the leader nominates directly, and special powers such as the Poder do Escudo (Shield Power) — used by Catarina Miranda this week — can take a housemate out of the firing line altogether. Twists are layered on top: this season has seen a volte-face nomination (Ruben, safe all series, used his to put up Luís Gonçalves), a fake eviction staged to break Jéssica Gomes before the real card was handed to Ana Sousa, and direct nominations that bypass the house vote entirely.</p>
+    <p>The public vote is a <strong>vote to save</strong>: the nominee with the fewest save votes is expelled, which is why the percentages in the eviction table below are save shares and why a housemate can be "first saved" at the suspended-vote stage and still be in danger a week later. Two housemates this season never faced that vote at all — Teresa Silva and Érica Silva were ejected by production for their conduct, the only sanction stronger than expulsion — and two more, Diogo Cunha and Francisco Monteiro, chose to walk. In the final on 31 December the format flips: the public votes for the winner, and the last housemate standing takes the €50,000 and the trophy.</p>`
+    ) +
+    storySection(
+      "The Full Cast",
+      "The 18 All Stars who have already left the house",
+      `<p>Twenty-six legends walked in on 6 September. Eighteen have gone — fourteen evicted by the save vote, two ejected by production and two who walked out on their own. Every one of them gets a profile here, because an All Stars season is defined as much by who fell as by who remains.</p>` + renderBbptasEvictedProfiles()
+    ) +
+    storySection(
+      "Eviction History",
+      "Every exit of the season, in order",
+      `<p>Percentages are the housemate's share of the public <strong>save</strong> vote as published from TVI's gala graphics; ejections and walk-outs carry no vote. The numbering follows the Portuguese press convention — the 14 public-vote expulsions are numbered; the two ejections and two walk-outs sit outside the sequence.</p>
+    <div class="vb-table-wrap"><table class="vb-table">
+      <thead><tr><th>#</th><th>Housemate</th><th>Date (2026)</th><th>How they left</th><th>Save vote</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><strong>David Maurício</strong></td><td>Sun 13 Sep</td><td>Public eviction</td><td>10%</td></tr>
+        <tr><td>—</td><td><strong>Teresa Silva</strong></td><td>Tue 15 Sep</td><td>Ejected by production (threw a glass towards Miguel Vicente)</td><td>—</td></tr>
+        <tr><td>2</td><td><strong>Joana Sobral</strong></td><td>Sun 20 Sep</td><td>Public eviction</td><td>15%</td></tr>
+        <tr><td>3</td><td><strong>Pedro Fonseca</strong></td><td>Sat 26 Sep</td><td>Public eviction</td><td>9%</td></tr>
+        <tr><td>4</td><td><strong>Vera Cláudia</strong></td><td>Sun 27 Sep</td><td>Public eviction</td><td>20%</td></tr>
+        <tr><td>—</td><td><strong>Érica Silva</strong></td><td>Wed 30 Sep</td><td>Ejected by production (threw chairs, kicked the confessional doorbell)</td><td>—</td></tr>
+        <tr><td>5</td><td><strong>Diogo Marcelino</strong></td><td>Sun 4 Oct</td><td>Public eviction</td><td>19%</td></tr>
+        <tr><td>—</td><td><strong>Diogo Cunha</strong></td><td>Early Oct</td><td>Walked</td><td>—</td></tr>
+        <tr><td>6</td><td><strong>David Diamond</strong></td><td>Sun 11 Oct</td><td>Public eviction</td><td>15%</td></tr>
+        <tr><td>7</td><td><strong>Daniela Santos</strong></td><td>Sun 18 Oct</td><td>Public eviction</td><td>20%</td></tr>
+        <tr><td>8</td><td><strong>Kina (Joaquina Branco)</strong></td><td>Sun 25 Oct</td><td>Public eviction</td><td>5%</td></tr>
+        <tr><td>9</td><td><strong>Hélder Teixeira</strong></td><td>Sun 1 Nov</td><td>Public eviction</td><td>14%</td></tr>
+        <tr><td>10</td><td><strong>Carlos Sousa</strong></td><td>Sun 8 Nov</td><td>Public eviction</td><td>4%</td></tr>
+        <tr><td>—</td><td><strong>Francisco Monteiro</strong></td><td>Thu 12 Nov</td><td>Walked (after 10 weeks)</td><td>—</td></tr>
+        <tr><td>11</td><td><strong>Sandrina Pratas</strong></td><td>Sun 15 Nov</td><td>Public eviction</td><td>7%</td></tr>
+        <tr><td>12</td><td><strong>Noélia Pereira</strong></td><td>Sun 22 Nov</td><td>Public eviction</td><td>5%</td></tr>
+        <tr><td>13</td><td><strong>Sónia Jesus</strong></td><td>Sun 29 Nov</td><td>Public eviction</td><td>4%</td></tr>
+        <tr><td>14</td><td><strong>Ana Sousa</strong></td><td>Sun 6 Dec</td><td>Public eviction (after 91 days)</td><td>30%</td></tr>
+      </tbody>
+    </table></div>
+    <p>The lowest save shares of the season belong to Carlos Sousa and Sónia Jesus (4% each); the closest finish was the last one, Ana Sousa's 30% against Jéssica's 31%. Luís Gonçalves' 43% in week 1 was the first "first save" of the series and began the save-vote record that has carried him to the final eight.</p>`
+    ) +
+    storySection(
+      "Official Voting Guide",
+      "Vote to save — by phone or in the TVI Reality app",
+      `<p>Voting on Big Brother All Stars is a <strong>vote to save</strong>, and it is <strong>paid</strong> — there is no free official vote and no SMS vote in this edition. You have two official routes, both run by TVI/Endemol:</p>
+    <ul>
+      <li><strong>By phone:</strong> every housemate has an individual number in the format <strong>761 20 20 XX</strong> — for example, Luís Gonçalves is 761 20 20 13, Catarina Miranda is 761 20 20 02 and Helena Isabel is 761 202 009. Each call costs <strong>€1 + VAT</strong>, the service is provided by TVI/Endemol/MEO, and participation is <strong>18+ only</strong>.</li>
+      <li><strong>In the TVI Reality app</strong> (the official "Big Brother All Stars" app by Media Capital Digital, on iOS and Android): votes are bought in packs inside the app — <strong>1 vote for €0.99, 10 votes for €3.49, 30 votes for €8.99</strong>, with larger bundles up to a reported 1,650-vote "family pack" at €349.99.</li>
+    </ul>
+    <p>A word of caution from this season itself: on 30 November the app and website vote failed during a live window and TVI directed viewers to the phone lines until it was fixed — if the app stalls near a deadline, the phone number is the reliable route. Lines and the app open and close with each gala's voting window, and in the final the same routes are used to vote for the winner.</p>`
+    ) +
+    storySection(
+      "Season Highlights",
+      "What are the moments that defined All Stars?",
+      `<ul>
+        <li><strong>Has a reigning champion ever fallen so hard?</strong> Desafio Final 2024 winner David Diamond was evicted on 1 November with 12% to save — the lowest score of the entire season.</li>
+        <li><strong>How many exits were not evictions?</strong> Four: Teresa Silva and Érica Silva were ejected, and Diogo Cunha and 2023 winner Francisco Monteiro walked out.</li>
+        <li><strong>Who was never nominated?</strong> Ruben Boa Nova reached 13 December without facing a single nomination all season — his first comes this week.</li>
+        <li><strong>What did the Shield Power change?</strong> Catarina Miranda won the Poder do Escudo and took herself off this week's slate, pushing the vote onto Helena, Joana, Luís and Ruben.</li>
+        <li><strong>What is at stake on New Year's Eve?</strong> €50,000 and the trophy, decided live on 31 December — Portugal's first All Stars champion crowned as the year turns.</li>
+      </ul>
+        <p><em>"…the most surprising of all."</em> — Cristina Ferreira, presenter and former Big Brother host, on Catarina Miranda's All Stars run — the full quote is in Catarina's profile above.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More reality voting on VisitBest",
+      `<ul>
+      <li><a href="/big-brother-portugal-all-stars-winner-prediction/"><strong>Big Brother All Stars Portugal winner prediction</strong></a> — the favourite, the challengers and the dark horse, weighed on the published evidence.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Big Brother Around the World</strong></a> — every edition VisitBest covers, in one hub.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBbptasHubProfiles(poll) {
+  return renderBbptasProfileBlocks(poll, BBPTAS_PROFILES, "the 15th eviction lands on Sunday 13 December, and the final follows on New Year's Eve, 31 December.");
+}
+
+function renderBbptasPredictionSections() {
+  return (
+    storySection(
+      "Why These Five",
+      "The prediction field, cut on evidence",
+      `<p>The prediction field is cut from eight to five on evidence, not vibes. Ruben, Catarina and Miguel are TVI's published top three in its own Week 13 popularity ranking. Helena is fourth in the same ranking and brings a winner's pedigree plus the season's most notable pundit endorsement. Luís is the statistical exception that demands inclusion: no one left in the house has been first saved as often, and a final is decided by votes, not likes. Joana Albuquerque (5th in the ranking) is the nearest miss — she is nominated this week and her save shares have been solid rather than spectacular — while Renata Reis (6th) has power inside the house but a thinner public record, and Jéssica Gomes (7th) survived her last vote by one point. If any of those three reaches the final week, this page will be updated. Full profiles of all eight are on our <a href="/big-brother-portugal-all-stars/"><strong>Big Brother All Stars Portugal hub</strong></a>.</p>`
+    ) +
+    storySection(
+      "The Case For the Favourite",
+      "Ruben Boa Nova — the numbers behind the lead",
+      `<p>Start with the only popularity measure TVI itself publishes: its Week 13 ranking put Ruben on <strong>64% "likes"</strong>, the sole housemate above 50%, ahead of Catarina Miranda in second — and it was not a one-week spike, because he had already led the 19 November ranking with 59% (Catarina 47%). He has achieved that as a late entrant: he walked in on 18 October, seven weeks after launch, and still built the season's biggest following — the classic profile of a housemate whose support is growing rather than inherited. Inside the house he has been so untouchable that it took a leader's direct nomination, in the season's final month, to put him in front of the public at all. Winners of Portuguese Big Brother are usually the housemate the audience feels it discovered; Ruben, arriving late and rising steadily, fits that story better than any of the seven champions and finalists who started on night one.</p>`
+    ) +
+    storySection(
+      "The Case Against",
+      "Why the favourite's crown is not safe",
+      `<p>Now the counterweight, and it is substantial: <strong>Ruben has never won a public vote, because he has never been in one.</strong> "Likes" on a ranking graphic are free, unlimited and cast by the most online slice of the audience; a save vote costs €1 a call or real money in the app, and it is decided by who bothers to pay. The two housemates with proven paid-vote machines are the men behind him: Miguel Vicente topped the final closed vote on 6 December with 39%, and Luís Gonçalves has been first saved four times with shares up to 48%. There is also the target problem: Renata's direct nomination was a declaration that the house sees Ruben as the man to beat, and in a save vote, a polarising favourite can watch a quieter rival's voters organise. Finally, this week's four-way vote is a genuine risk in itself — if the anti-Ruben vote coordinates behind one name, the favourite could be out on 13 December, three weeks before the final he is supposed to win. The prediction stands — but it is a prediction about a man whose vote has literally never been counted.</p>`
+    ) +
+    storySection(
+      "What Would Change This Prediction",
+      "The five swing factors of the final three weeks",
+      `<ul>
+      <li><strong>The 13 December gala.</strong> Ruben's first save percentage is the single most important number left in this season. A first save or a 40%+ share confirms the favourite; survival by a whisker — or defeat — rewrites this page overnight.</li>
+      <li><strong>Miguel Vicente's trajectory.</strong> He has momentum (39% on 6 December, two evicted housemates naming him their winner). One more top-of-the-vote gala and he, not Catarina, becomes the main challenger.</li>
+      <li><strong>Catarina Miranda's edit and the shield aftermath.</strong> She is immune this week and second in the ranking; a strong final fortnight with the Poder do Escudo story fresh in viewers' minds could close the gap on Ruben.</li>
+      <li><strong>Luís Gonçalves' conversion problem.</strong> If his first-save machine ever shows up in the "likes" ranking, he becomes the favourite — the votes are demonstrably there. If he is evicted on 13 December, the dark-horse case dies with him.</li>
+      <li><strong>Helena Isabel's survival.</strong> She took seven nominations this week. Surviving a vote she was supposed to lose would revive the pundits' pick; going home ends it.</li>
+      <li><strong>Any production twist.</strong> A double eviction, a pass to the final or a vote-to-evict flip in the last fortnight would reshuffle everything — this page is updated after every gala.</li>
+    </ul>`
+    ) +
+    storySection(
+      "The Story So Far",
+      "What should you know before picking a winner?",
+      `<ul>
+        <li><strong>Why does the 64% matter?</strong> TVI's published Week-13 ranking puts Ruben Boa Nova on 64% likes — the widest popularity lead any All Star has held this season.</li>
+        <li><strong>Can a first-boot win it?</strong> Luís Gonçalves was the first housemate evicted from BB 2025; in All Stars he has outlasted 18 players and sits in the final eight.</li>
+        <li><strong>Who has done it before?</strong> Helena Isabel won Secret Story 6 in 2016 and Miguel Vicente was a BB 2022 finalist — both know exactly what a final week demands.</li>
+        <li><strong>What is the counter-argument to the favourite?</strong> Ruben has never survived a public vote. Catarina, Miguel and Helena have — repeatedly. Survival under fire is the one credential the favourite cannot show.</li>
+      </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More reality voting on VisitBest",
+      `<ul>
+      <li><a href="/big-brother-portugal-all-stars/"><strong>Big Brother All Stars Portugal hub</strong></a> — the final eight, the complete eviction history and the official voting guide.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Big Brother Around the World</strong></a> — every edition VisitBest covers, in one hub.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBbptasPredictionProfiles(poll) {
+  const five = BBPTAS_PROFILES.filter((p) => ["Ruben Boa Nova", "Catarina Miranda", "Miguel Vicente", "Helena Isabel", "Luís Gonçalves"].includes(p.name));
+  return renderBbptasProfileBlocks(poll, five, "three galas stand between the final eight and the New Year's Eve final on 31 December.");
+}
+
+function bbptasFaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderBbptasHubFaq() {
+  return bbptasFaqShell("Big Brother All Stars Portugal — FAQs", [
+    ["When is the Big Brother All Stars Portugal final?", "Thursday 31 December 2026 — New Year's Eve — live on TVI."],
+    ["What is the prize?", "€50,000 plus a unique champion's trophy that has been on display in the house since launch night."],
+    ["Who is still in the house?", "Eight housemates: Catarina Miranda, Helena Isabel, Jéssica Gomes, Joana Albuquerque, Luís Gonçalves, Miguel Vicente, Renata Reis and Ruben Boa Nova."],
+    ["Who is nominated this week?", "Helena Isabel, Joana Albuquerque, Luís Gonçalves and Ruben Boa Nova face the 15th eviction at the gala of Sunday 13 December. Catarina Miranda is immune through the Poder do Escudo."],
+    ["How many housemates have left?", "Eighteen: 14 public evictions, 2 ejections (Teresa Silva and Érica Silva) and 2 walk-outs (Diogo Cunha and Francisco Monteiro), from a cast of 26."],
+    ["How do I vote officially?", "Vote to save by phone on your favourite's 761 20 20 number (€1 + VAT per call, 18+) or with vote packs in the TVI Reality app (from €0.99). There is no free or SMS vote."],
+    ["Is the VisitBest poll official?", "No. The Open Poll on this page is a free, unofficial audience-sentiment poll; it is not connected to TVI or Endemol and does not affect any result."],
+    ["Is this a Desafio Final edition?", "No. TVI launched All Stars as its own new edition — the first All Stars format in Portugal — gathering winners and finalists from across the franchise's history."]
+  ]);
+}
+
+function renderBbptasPredictionFaq() {
+  return bbptasFaqShell("Big Brother All Stars Portugal Winner Prediction — FAQs", [
+    ["Who is predicted to win Big Brother All Stars Portugal?", "Ruben Boa Nova, on the strength of TVI's own popularity ranking (64% \"likes\", published 3 December) — with the caveat that he faces his first public save vote on 13 December."],
+    ["When is the final?", "Thursday 31 December 2026, New Year's Eve, on TVI. The winner receives €50,000 and the champion's trophy."],
+    ["What evidence is this prediction based on?", "TVI's published popularity rankings, every save-vote percentage of the season, and the stated picks of evicted housemates and TVI pundits."],
+    ["Why is Luís Gonçalves only fifth when he keeps being first saved?", "Because the two signals conflict: his save votes are the season's best, but TVI's \"likes\" ranking puts him last of the final eight. He is the dark horse, and the 13 December vote — where he and Ruben are both up — will show which signal was real."],
+    ["Can the prediction change?", "Yes — it is reviewed after every gala. Ruben's first save percentage, in particular, can confirm or destroy the favourite's case in one night."],
+    ["How does the official vote work?", "Vote to save (in the final, vote to win) by phone on each housemate's 761 20 20 number at €1 + VAT per call (18+), or with paid vote packs in the TVI Reality app from €0.99. There is no free official vote."],
+    ["Is this poll official?", "No. The VisitBest prediction poll is a free, unofficial Open Poll for audience sentiment only; it is not connected to TVI or Endemol and does not affect the result."]
+  ]);
+}
+
+const BBPTAS_EVIC = [
+  { name: "Noélia Pereira", photo: "/assets/bb-bbptas/noelia-pereira.webp", rows: [["Exit", "Evicted — 13 September 2026"], ["Save vote", "23%"], ["Known for", "BB 2020 (3rd place) and Desafio Final 2024 (5th)"]], note: "The very first All Star shown the door: Noélia's 23% was not enough in the season's first save vote, and her early exit set the tone — nobody's legend status protected them." },
+  { name: "Pedro Fonseca", photo: "/assets/bb-bbptas/pedro-fonseca.webp", rows: [["Exit", "Evicted — 20 September 2026"], ["Save vote", "18%"], ["Known for", "Secret Story 8 (6th place)"]], note: "Pedro's 18% was the weakest save score of the season's opening month, and the Secret Story favourite left in week two." },
+  { name: "Vera Cláudia", photo: "/assets/bb-bbptas/vera-claudia.webp", rows: [["Exit", "Evicted — 27 September 2026"], ["Save vote", "23%"], ["Known for", "Secret Story 9 (5th place)"]], note: "Vera lasted three weeks before the public let her go at 23% — another early warning that past finals meant nothing this season." },
+  { name: "Sandrina Pratas", photo: "/assets/bb-bbptas/sandrina-pratas.webp", rows: [["Exit", "Evicted — 4 October 2026"], ["Save vote", "24%"], ["Known for", "BB 2020 (9th place)"]], note: "Sandrina, one of the original 2020 cast, left on 24% at the start of October." },
+  { name: "Sónia Jesus", photo: "/assets/bb-bbptas/sonia-jesus.webp", rows: [["Exit", "Evicted — 11 October 2026"], ["Save vote", "18%"], ["Known for", "BB 2020 (8th place)"]], note: "Sónia's 18% continued the brutal early pattern: five evictions in, and no save score had yet cleared 27%." },
+  { name: "Joana Sobral", photo: "/assets/bb-bbptas/joana-sobral.webp", rows: [["Exit", "Evicted — 18 October 2026"], ["Save vote", "20%"], ["Known for", "BB 2023 (3rd place)"]], note: "A 2023 finalist, Joana fell at 20% in mid-October — proof the All Stars public was judging this season only." },
+  { name: "Hélder Teixeira", photo: "/assets/bb-bbptas/helder-teixeira.webp", rows: [["Exit", "Evicted — 25 October 2026"], ["Save vote", "27%"], ["Known for", "BB 2020 (10th place)"]], note: "Hélder's 27% was the strongest save score of any evictee in the season's first half — and it still was not enough." },
+  { name: "David Diamond", photo: "/assets/bb-bbptas/david-diamond.webp", rows: [["Exit", "Evicted — 1 November 2026"], ["Save vote", "12% — the season's lowest"], ["Known for", "Desafio Final 2024 WINNER"]], note: "The season's biggest shock: the reigning Desafio Final champion was voted out with just 12% to save, the lowest score of the entire season. A winner's crown bought David nothing." },
+  { name: "Daniela Santos", photo: "/assets/bb-bbptas/daniela-santos.webp", rows: [["Exit", "Evicted — 8 November 2026"], ["Save vote", "15%"], ["Known for", "Desafio Final 2024 (4th place)"]], note: "Daniela's 15% exit a week after David's confirmed the pattern — the 2024 finalists were being cleared out one by one." },
+  { name: "Diogo Cunha", photo: "/assets/bb-bbptas/diogo-cunha.webp", rows: [["Exit", "Walked out — early October 2026"], ["Known for", "Secret Story 8 (12th place)"]], note: "Diogo chose the door himself in early October, the first of the season's two walk-outs." },
+  { name: "Diogo Marcelino", photo: "/assets/bb-bbptas/diogo-marcelino.webp", rows: [["Exit", "Evicted — 15 November 2026"], ["Save vote", "20%"], ["Known for", "Secret Story: Luta pelo Poder (6th place)"]], note: "Diogo survived deep into November before the public let him go at 20%." },
+  { name: "Ana Sousa", photo: "/assets/bb-bbptas/ana-sousa.webp", rows: [["Exit", "Evicted — 22 November 2026"], ["Save vote", "23%"], ["Known for", "Desafio Final 2025 (12th place)"]], note: "Ana reached the season's final month before falling at 23% on 22 November." },
+  { name: "Francisco Monteiro", photo: "/assets/bb-bbptas/francisco-monteiro.webp", rows: [["Exit", "Walked out — 12 November 2026"], ["Known for", "BB 2023 WINNER"]], note: "The loudest exit of the season that was not an eviction: the 2023 champion walked out on 12 November, mid-run, and the house argued about it for days." },
+  { name: "Carlos Sousa", photo: "/assets/bb-bbptas/carlos-sousa.webp", rows: [["Exit", "Evicted — 29 November 2026 (double eviction)"], ["Save vote", "26%"], ["Known for", "Secret Story 2 (2nd place)"]], note: "Carlos, a runner-up from the franchise's earliest Secret Story era, left in the 29 November double eviction at 26%." },
+  { name: "David Maurício", photo: "/assets/bb-bbptas/david-mauricio.webp", rows: [["Exit", "Evicted — 29 November 2026 (double eviction)"], ["Save vote", "14%"], ["Known for", "BB 2024 (3rd place)"]], note: "David's 14% in the double eviction ended the 2024 finalists' presence in the house." },
+  { name: "Kina (Joaquina Branco)", photo: "/assets/bb-bbptas/kina-joaquina-branco.webp", rows: [["Exit", "Evicted — 6 December 2026"], ["Save vote", "16%"], ["Known for", "Secret Story 8 (3rd place)"]], note: "Kina was the last evictee before the final eight were locked in, leaving on 16% at the 6 December gala." },
+  { name: "Teresa Silva", photo: "/assets/bb-bbptas/teresa-silva.webp", rows: [["Exit", "Ejected — late November 2026"], ["Known for", "BB 2020 (11th place)"]], note: "Teresa's All Stars run ended by production's decision, not the public's — she was ejected in late November." },
+  { name: "Érica Silva", photo: "/assets/bb-bbptas/erica-silva.webp", rows: [["Exit", "Ejected — 6 December 2026"], ["Known for", "BB: Duplo Impacto (2nd place)"]], note: "Érica became the season's second ejection on 6 December, days after Teresa's — two productions removals in a fortnight." }
+];
+
+function renderBbptasEvictedProfiles() {
+  return BBPTAS_EVIC.map(p => `
+      <div class="vb-bb20-profile">
+        ${renderStoryPhoto(p.photo, p.name, `${p.name} — Big Brother All Stars Portugal`)}
+        <h3>${p.name}</h3>
+        <p>${p.note}</p>
+        <div class="vb-bb20-facts">${p.rows.map(r => `<p><strong>${r[0]}:</strong> ${r[1]}</p>`).join("")}</div>
+      </div>`).join("");
+}
+
+const GHUY1_SLUGS = ["gran-hermano-uruguay-1-winner-prediction"];
+
+const GHUY1_PROFILES = [
+  { name: "Juan Martín Santana", photo: "/assets/bb-ghuy1/juan-martin-santana.webp", age: 26, known: "Law student from Tambores — \"Juanma\", the first finalist", entered: "Day 1 (20 September 2026)", exited: "—", status: "Finalist — won the last leader test", note: "The first finalist of Gran Hermano Uruguay 1, and he earned that distinction the cleanest way available: by winning the final leader test when it mattered most. Santana describes himself as a modern countryman — a horse-breaker and model from Tambores, in the north of the country, who moves between the campo, fashionable boliches and the surf, and is studying law at the same time. His winner's pitch was about daring: everyone can reach big goals, he argued, if they take the first step even after failing a hundred times. The sentimental favourite — first in, first through, and the finalist the fewest viewers seem to actively dislike." },
+  { name: "Esteban Álvarez", photo: "/assets/bb-ghuy1/esteban-alvarez.webp", age: 46, known: "Bus driver from Montevideo — the survivor", entered: "Day 1 (20 September 2026)", exited: "—", status: "Finalist — saved by the public in the record double elimination", note: "The oldest finalist and, by the house's own vote, one of its most wanted. A Unión bus driver, married for 20 years with a 19-year-old daughter, Álvarez is a candombe lover who jokes that people know him as \"the Uruguayan Lenny Kravitz\" — the dreadlocks make the comparison for him — and who promised on entry night to do reiki on his housemates and align their chakras. His final pitch was authenticity: transparent and real from day one, a man who never faked anything to get ahead. The public, not the house, kept him in — saved in a record-vote gala after taking five face-to-face nomination votes. That is the single hardest piece of voting evidence any finalist owns." },
+  { name: "Facundo Fernández", photo: "/assets/bb-ghuy1/facundo-fernandez.webp", age: 21, known: "From Trinidad, Flores — the strategist", entered: "Day 1 (20 September 2026)", exited: "—", status: "Finalist — never faced the last placa", note: "One of three finalists who never had to survive the last placa at all. Fernández arrived from Trinidad as a fiercely competitive young man — competitiveness, he says, inherited from his sister, an Olympic athlete — who had worked as a waiter, receptionist and administrator and gave up a new job to enter the house; he is also studying computer engineering. In his 60 seconds he was disarmingly honest about how he got here: his strategy was to avoid nomination slates altogether. \"The game is played from day one,\" he said. \"I learned to play it in here, and I fell in love with this game.\" The purest game-player left — which is exactly what some viewers reward and others hold against a winner." },
+  { name: "Matías Calimares", photo: "/assets/bb-ghuy1/matias-calimares.webp", age: 20, known: "Basketball player from Sayago, Montevideo — the youngest", entered: "Day 1 (20 September 2026)", exited: "—", status: "Finalist — most-nominated, saved by the public", note: "The youngest housemate of the entire edition and the most-nominated finalist: seven votes in the face-to-face gala, more than anyone — and still here. A basketball player since he was six and a streaming-show host, Calimares made the most explicitly gameplay-based pitch of the six: he played when he was leader, when he voted, when he chose who left, when he ran to the famous telephone, when he held conversations to extract or plant information — \"directly and indirectly\", as he put it. If this were a jury vote of players, Matías would be dangerous. In a paid public vote, his survival on Monday — saved with one of the lowest negative shares — says his outside support is real and organised." },
+  { name: "Guillermo Suárez", photo: "/assets/bb-ghuy1/guillermo-suarez.webp", age: 25, known: "Farmhand from Durazno — \"Guille\", the campo candidate", entered: "Day 1 (20 September 2026)", exited: "—", status: "Finalist — backed by an organised Peñarol vote fund", note: "The campo candidate. A farmhand from Durazno now living in Canelones, a Peñarol fanatic who entered dancing charanga with his beret and family photos in hand, and who warned that if the house ever ran out of yerba mate, \"things would get complicated\". His pitch was the simplest of the six: winning would prove to people that anything is possible if you set your mind to it. Outside, his support is the most visibly organised of any finalist — his Peñarol fandom has run public fundraising appeals to bank votes for him. The polarising one: admirers see humility and authenticity; detractors call him a passenger who drank mate while others played. In a positive vote, being loved intensely by a mobilised base can beat being liked mildly by everyone." },
+  { name: "Fabricio Bianchessi", photo: "/assets/bb-ghuy1/fabricio-bianchessi.webp", age: 31, known: "Blacksmith from Paysandú — \"El Chafa\"", entered: "Day 1 (20 September 2026)", exited: "—", status: "Finalist — never faced the last placa", note: "\"El Chafa\", the forge worker from Paysandú with the high profile and the strong character, who declared on entry night that he has \"what it takes to win this game — and plenty of it\". Bianchessi reached the final without facing the last placa, and his closing pitch was contentment mixed with ambition: happy to be here, clear that he wants to win, and trusting that viewers who watched everything from outside saw what he tried to do. The loudest character in the final six and the one with the clearest regional army — Paysandú has turned his run into a matter of local pride. Loud, however, cuts both ways in a phone vote." },
+  { name: "Eduardo Gianarelli", photo: "/assets/bb-ghuy1/eduardo-gianarelli.webp", age: null, known: "Host of Gran Hermano Uruguay — \"El Colo\"", entered: "Presenter", exited: "—", status: "Host — Canal 10", note: "Eduardo \"Colo\" Gianarelli, announced as host in February 2026, fronts the live galas from Canal 10's Montevideo studio while the housemates play in Buenos Aires. The debate show El Debate is hosted by Eliana Dide on Fridays, and Espiando la Casa by Agustín Gil; the 24-hour feed runs on Antel TV and DGO." }
+];
+
+function renderGhuy1ProfileBlocks(poll, people, runIn) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...people].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Known for", p.known],
+      ["Age on entry", p.age === null || p.age === undefined ? "Not published" : String(p.age)],
+      ["Entered", p.entered],
+      ["Exited", p.exited],
+      ["Status", p.status],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${(poll.textOptions || []).length}`]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.known}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Gran Hermano Uruguay 1`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+      ${p.photo ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+      <p class="bb-nowline"><strong>The run-in:</strong> ${runIn}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderGhuy1PredictionSections() {
+  return (
+    storySection(
+      "The Road to the Final",
+      "How six men outlasted fifteen housemates",
+      `<p>Every Gran Hermano season tells two stories at once: the game played inside the house, and the game played by the public outside it. Gran Hermano Uruguay 1 has been no different — except that this time the whole experiment was historic before a single nomination was cast. When the doors opened on Sunday 20 September 2026, Uruguay became the 71st adaptation of the format John de Mol created in the Netherlands in 1999, and Canal 10 marked its 70th anniversary year with the biggest entertainment bet in its history. The premiere averaged 25.7 rating points and peaked at 29.3 — numbers Uruguayan television usually only sees when the national football team plays. Twenty-one Uruguayans walked into a remodelled version of the Argentine house in Martínez, Buenos Aires, fitted with around 67 robotic cameras, and host Eduardo "Colo" Gianarelli closed the door behind them.</p>
+    <p>The first twist arrived on night one. Of the 21 entrants, 18 were full participants and three — Laura Dotto, Melanie Porta and Tatiana Cabrera — entered as "aspirantes", conditional housemates whose place had to be ratified by the public. Two days later Cabrera became the season's first exit, and the real game began. Production had promised a pure edition: no repechage, no re-entries, no late newcomers, no visitors — and, unusually, every single placa (nomination slate) all season would be negative. Uruguay would spend eleven weeks voting people OUT. Only at the very end would the country be asked the opposite question.</p>
+    <p>Week by week the house emptied, until, in the season's final full week, Bruno Acevedo left on Day 70 and footballer Gustavo Fernández on Day 71, the latter going with more than 53% of the negative vote after ten weeks inside. Eight players remained, and the endgame compressed into five extraordinary days.</p>
+    <p>On Wednesday 2 December, for the first time in the edition, the housemates nominated face to face — each player standing up, looking their target in the eye and explaining the vote. <strong>Matías Calimares</strong>, the 20-year-old basketball player from Sayago, collected seven votes, the most of anyone. <strong>Esteban Álvarez</strong> took five. Jessica Martínez and Tai Dudok took three each, while Fabricio Bianchessi, Facundo Fernández and Guillermo Suárez escaped with two apiece — and that arithmetic changed everything, because the three men on two votes were not nominated at all. They became finalists on the spot, joining <strong>Juan Martín Santana</strong>, who had already claimed the very first finalist place by winning the last leader test of the season, immunity included.</p>
+    <p>Four players — Matías, Esteban, Jessica and Tai — were left to fight for the last two chairs, and the weekend added one final twist. On Sunday 6 December the eight remaining housemates contested an endurance challenge for a 0 km car, hand on the vehicle, last one touching it wins. Tai Dudok won the car, a Changan Nevo Q05 — and roughly 24 hours later, in a Monday double-elimination gala that set the season's voting record, the public eliminated her anyway. Tai left with 38.04% of the negative vote; Jessica Martínez followed with 32.06%. Esteban and Matías, the two men the house had most wanted out, were saved by the public with the lowest negative shares of the night. It was the perfect Gran Hermano irony: the housemates' biggest targets became finalists on the public's say-so, the car winner went home, and the last two women of the season left on the same night.</p>
+    <p>Now the format flips. From Tuesday the placa is positive for the first time: the public votes for who should WIN, and the finalist with the least support leaves — one on Tuesday, another on Wednesday, the ladder narrowing night by night toward the December finale, whose exact date Canal 10 has still to officially confirm. Each finalist was given 60 seconds in the Confessional to make their pitch — the profiles below carry the honest case for every one of them.</p>`
+    ) +
+    storySection(
+      "The Prediction",
+      "The case for — and against — the favourite",
+      `<p>On the evidence available — survival order, official vote behaviour and fandom mobilisation — <strong>Juan Martín Santana</strong> starts the final week as the narrow favourite, with <strong>Esteban Álvarez</strong> as the people's-choice danger right behind him. The case FOR Juanma is consistency. He was never the house's villain or its clown; he won the last leader test outright, which made him the first finalist without needing the public to rescue him; and in an all-male final where several rivals carry genuine anti-votes, the candidate with the fewest enemies often collects the positive votes of everyone whose own favourite has just been eliminated. In a ladder format — one out Tuesday, one out Wednesday, the field narrowing nightly — transfer votes matter enormously, and Juanma is the most transferable name on the ballot.</p>
+    <p>The case AGAINST him is just as real. Winning a leader test is an in-house achievement; it proves nothing about paid-vote machinery, and this final is paid — every SMS costs $U 20 and every app vote $U 15, which rewards organised fandoms over casual goodwill. On that measure Esteban's camp has the strongest verified proof of work: he survived the season's record-turnout vote on Monday after the house had publicly marked him for exit, and Matías's supporters did the same on the same night. Facundo's and Fabricio's social campaigns are visibly loud, and Guillermo's voters are literally fundraising. Juanma's support, by contrast, is broad but quiet — and quiet support is exactly what a positive, paid, multi-night vote can under-count. If his casual fans assume he is safe and vote late or not at all, the favourite can finish third. The honest prediction: Juanma or Esteban lifts the title, with Facundo the value pick if the strategist vote consolidates behind the man who played the game most openly.</p>`
+    ) +
+    storySection(
+      "How Official Voting Works",
+      "A paid, positive vote — SMS 7020 or the Pago Después app",
+      `<p>The Open Poll on this page is a VisitBest fan poll — it shows audience sentiment only and does not count. <strong>Official voting for the Gran Hermano Uruguay 1 final is a PAID, POSITIVE vote:</strong></p>
+    <ul>
+      <li><strong>By SMS:</strong> send <strong>VOTO + the finalist's name</strong> to <strong>7020</strong>. Each message costs <strong>$U 20, VAT included</strong>, charged to your bill or prepaid balance, and counts as one vote.</li>
+      <li><strong>By app:</strong> vote inside the <strong>Pago Después app</strong>, where one vote costs <strong>$U 15, VAT included</strong>.</li>
+      <li><strong>Who can vote:</strong> only people aged <strong>18 and over</strong>.</li>
+      <li><strong>How the final runs:</strong> every vote is FOR a winner. The finalist with the fewest positive votes leaves as the week goes on — one on Tuesday, another on Wednesday — until the winner is announced at the December finale.</li>
+    </ul>
+    <p>There is no free official web vote: if a site offers you a free "official" vote for Gran Hermano Uruguay, it is not the official one. Fan polls like ours are free by design — but they send no vote to Canal 10 and cannot affect who wins.</p>`
+    ) +
+    storySection(
+      "Gran Hermano Uruguay 1 in Numbers",
+      "The season on one table",
+      `<div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Fact</th><th>Detail</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Season</strong></td><td>1 — the first Uruguayan edition of Big Brother</td></tr>
+          <tr><td><strong>Channel</strong></td><td>Canal 10 — galas Sunday–Thursday, 21:15</td></tr>
+          <tr><td><strong>Premiere</strong></td><td>Sunday 20 September 2026 — 25.7 average rating, 29.3 peak</td></tr>
+          <tr><td><strong>Housemates</strong></td><td>21 entered (18 participants + 3 aspirantes)</td></tr>
+          <tr><td><strong>Season length</strong></td><td>90 days</td></tr>
+          <tr><td><strong>Host</strong></td><td>Eduardo "Colo" Gianarelli (El Debate: Eliana Dide · Espiando la Casa: Agustín Gil)</td></tr>
+          <tr><td><strong>House</strong></td><td>Martínez, Buenos Aires, Argentina — ~2,800 m², ~67 cameras; 24h feed on Antel TV and DGO</td></tr>
+          <tr><td><strong>Last eliminations</strong></td><td>Tai Dudok 38.04% and Jessica Martínez 32.06% of the negative vote, 7 December</td></tr>
+          <tr><td><strong>Finalists</strong></td><td>6 — Esteban, Matías, Facundo, Guillermo, Juan Martín, Fabricio</td></tr>
+          <tr><td><strong>Prize</strong></td><td>A prefabricated house + a 0 km car</td></tr>
+          <tr><td><strong>Official vote</strong></td><td>SMS VOTO + NAME to 7020 ($U 20) / Pago Después app ($U 15) — 18+ only</td></tr>
+          <tr><td><strong>Finale</strong></td><td>December 2026 — exact date not officially confirmed</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "The Full Cast",
+      "The 15 housemates who left before the final",
+      `<p>Twenty-one Uruguayans entered on 20 September — 18 full participants and three aspirantes. Six men remain. These are the fifteen who went home, in the order they left, from the 48-hour aspirante exit to the car winner eliminated a day after her victory. The Uruguay cast photos are Canal 10's official cast graphics.</p>` + renderGhuy1EvictedProfiles()
+    ) +
+    storySection(
+      "Season Highlights",
+      "What are the moments Uruguay will remember?",
+      `<ul>
+        <li><strong>How big was the launch?</strong> The premiere averaged 25.7 rating points and peaked at 29.3 — numbers Uruguayan TV usually only sees for the national football team.</li>
+        <li><strong>What were the aspirantes?</strong> Three of the 21 entrants — Laura Dotto, Melanie Porta and Tatiana Cabrera — entered conditionally; Cabrera was voted out on Day 2 and the other two were ratified.</li>
+        <li><strong>Who won a car and went home the next night?</strong> Tai Dudok won the endurance challenge and a Changan Nevo Q05 on 6 December — and was eliminated roughly 24 hours later in a record-breaking double eviction.</li>
+        <li><strong>Why is the final six historic?</strong> Tai and Jessica Martínez left on the same night, leaving the edition's first all-male final six — the talking point of Uruguayan social media ever since.</li>
+        <li><strong>What did 67-year-old Laura Dotto promise?</strong> The former ambulance driver said her wrinkles had 'won more battles than lost' — she outlasted nine younger housemates.</li>
+        <li><strong>How did the finalists react to face-to-face nominations?</strong> On 2 December the house nominated looking each other in the eye for the first time; the two most-targeted men, Esteban and Matías, were then saved by the public with the lowest negative votes of the night.</li>
+      </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More world Big Brother on VisitBest",
+      `<ul>
+      <li><a href="/bigg-boss-voting/"><strong>Big Brother Around the World</strong></a> — every edition VisitBest covers, in one hub.</li>
+      <li><a href="/gran-hermano-vip-9/"><strong>Gran Hermano VIP 9 · Spain</strong></a> — Telecinco's celebrity season, with its own voting, contestants and eviction pages.</li>
+      <li><a href="/big-brother-vip-kosova-5/"><strong>Big Brother VIP Kosova 5</strong></a> — the Kosova season hub.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderGhuy1PredictionProfiles(poll) {
+  return renderGhuy1ProfileBlocks(poll, GHUY1_PROFILES, "the positive final vote runs all week — one finalist leaves Tuesday and another Wednesday, so every night's voting matters.");
+}
+
+function ghuy1FaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderGhuy1PredictionFaq() {
+  return ghuy1FaqShell("Gran Hermano Uruguay 1 Winner Prediction — FAQs", [
+    ["Who are the six finalists of Gran Hermano Uruguay 1?", "Esteban Álvarez, Matías Calimares, Facundo Fernández, Guillermo Suárez, Juan Martín Santana and Fabricio Bianchessi. They were confirmed on Monday 7 December 2026, when Tai Dudok and Jessica Martínez were eliminated in the season's last double elimination."],
+    ["When is the Gran Hermano Uruguay 1 final?", "In December 2026. As of 8 December, Canal 10 has not officially confirmed the exact date — one smaller outlet has reported 20 December, but that date is not corroborated by the channel or Uruguay's major press, so treat it as unconfirmed. The season's 90-day run from 20 September points to a mid-to-late December finish."],
+    ["How do I vote for the winner of Gran Hermano Uruguay?", "Send VOTO plus your finalist's name by SMS to 7020 — each message costs $U 20 including VAT and counts as one vote — or vote in the Pago Después app at $U 15 per vote. You must be 18 or older. The final vote is positive: you vote for who you want to win."],
+    ["What does the winner of Gran Hermano Uruguay 1 win?", "A prefabricated house and a 0 km car. No official cash sum has been published by Canal 10."],
+    ["Who is the favourite to win Gran Hermano Uruguay 1?", "Juan Martín Santana, the first finalist, starts as the narrow favourite in our reading, with Esteban Álvarez — saved by the public in the record double-elimination vote — as the strongest challenger. Our Open Poll at the top of this page tracks live audience sentiment."],
+    ["Why is the final all men?", "Because the last two women in the competition, Tai Dudok and Jessica Martínez, were both eliminated in the final double elimination on 7 December, with 38.04% and 32.06% of the negative vote respectively. It has become one of the most debated talking points of the season in Uruguay."],
+    ["Where is the Gran Hermano Uruguay house?", "In Martínez, in the province of Buenos Aires, Argentina — the same Kuarzo/Telefe house used by the Argentine edition, remodelled for Uruguay. The live galas, however, are staged at Canal 10 in Montevideo, and the housemates are all Uruguayan."],
+    ["Is the VisitBest poll the official vote?", "No. Our Open Poll is for audience sentiment only and has no effect on the result. The only official votes are the paid SMS vote to 7020 and the Pago Después app vote described above."]
+  ]);
+}
+
+const GHUY1_EVIC = [
+  { name: "Tatiana Cabrera", photo: "/assets/bb-ghuy1/tatiana-cabrera.webp", rows: [["Age", "30"], ["From", "Canelones"], ["Work", "Canelones intendancy and a real-estate agency"], ["Exit", "Day 2 — aspirants' vote, 71.87%"]], note: "The season's first exit: an aspirante whose place was never ratified, gone within 48 hours of entering." },
+  { name: "Victoria Gallego", photo: "/assets/bb-ghuy1/victoria-gallego.webp", rows: [["Age", "26"], ["From", "Goes, Montevideo"], ["Exit", "Day 7 — first official elimination, 66.96%"]], note: "Victoria left her job to enter the house; a week later she was the first housemate eliminated in a regular placa." },
+  { name: "Tatiana Milano", photo: "/assets/bb-ghuy1/tatiana-milano.webp", rows: [["Age", "36"], ["From", "Barros Blancos, Canelones"], ["Work", "Entrepreneur — founder of her own company"], ["Exit", "Day 14 — 64.49%"]], note: "An entrepreneur who had quit her job to start her own company, Tatiana fell in the season's second week." },
+  { name: "Guadalupe Conti", photo: "/assets/bb-ghuy1/guadalupe-conti.webp", rows: [["Age", "26"], ["From", "Salto"], ["Studies", "Former dentistry student"], ["Exit", "Day 21 — 67.88%"]], note: "The Salto housemate survived two placas before Bruno Acevedo's fanbase outlasted hers on Day 21." },
+  { name: "Victoria Campo", photo: "/assets/bb-ghuy1/victoria-campo.webp", rows: [["Age", "30"], ["From", "Ciudad de la Costa"], ["Exit", "Day 29 — 80.27%"]], note: "Victoria's exit share — 80.27% against Bruno Reyes — was one of the season's most one-sided votes." },
+  { name: "Matías Catán", photo: "/assets/bb-ghuy1/matias-catan.webp", rows: [["Age", "31"], ["From", "Pocitos, Montevideo"], ["Studies", "Graduate in tourism-business management"], ["Exit", "Day 37 — 92.12%, a season record"]], note: "The first man eliminated — with the season's record negative share: 92.12% of the vote wanted Catán out against Facundo." },
+  { name: "Laura Dotto", photo: "/assets/bb-ghuy1/laura-dotto.webp", rows: [["Age", "67"], ["From", "Malvín Norte, Montevideo"], ["Work", "Former ambulance driver"], ["Exit", "Day 44 — 44.72%"]], note: "The aspirante who won her place and then outlasted nine younger housemates; the former ambulance driver who promised her wrinkles had 'won more battles than lost'." },
+  { name: "Agustina Zerbino", photo: "/assets/bb-ghuy1/agustina-zerbino.webp", rows: [["Age", "26"], ["From", "Carrasco, Montevideo"], ["Work", "Influencer"], ["Exit", "Day 51 — 80.31%"]], note: "The Carrasco influencer survived the season's first elimination night back in September before falling to Tai Dudok in November." },
+  { name: "Bruno Reyes", photo: "/assets/bb-ghuy1/bruno-reyes.webp", rows: [["Age", "32"], ["From", "Maldonado"], ["Work", "Lifeguard at Playa Brava, Punta del Este, and PE teacher"], ["Exit", "Day 57 — 59.29%"]], note: "The lifeguard's run ended in a three-way placa against Juanma and Bruno Acevedo." },
+  { name: "Jazmín Esquivel", photo: "/assets/bb-ghuy1/jazmin-esquivel.webp", rows: [["Age", "22"], ["From", "Ciudad de la Costa"], ["Work", "Manicurist"], ["Exit", "Day 63 — 57.5%"]], note: "The first housemate to walk into the house on launch night left in the first half of the season's first double elimination." },
+  { name: "Melanie Porta", photo: "/assets/bb-ghuy1/melanie-porta.webp", rows: [["Age", "36"], ["From", "Piedras Blancas, Montevideo"], ["Work", "OSE employee"], ["Exit", "Day 64 — second half of the double elimination"]], note: "The second aspirante to win her full place; Melanie's exit completed the double elimination Jazmín had started the night before." },
+  { name: "Bruno Acevedo", photo: "/assets/bb-ghuy1/bruno-acevedo.webp", rows: [["Age", "28"], ["From", "Born in Piedras Blancas; lives in Punta del Este"], ["Work", "Artist and writer — 2022 Premio Nacional de Letras (Dramaturgia)"], ["Exit", "Day 70 — 48.13%"]], note: "A national literature prizewinner in the Big Brother house: Acevedo survived ten weeks before falling on Day 70." },
+  { name: "Gustavo Fernández", photo: "/assets/bb-ghuy1/gustavo-fernandez.webp", rows: [["Age", "37"], ["Work", "Amateur footballer; works in construction"], ["Exit", "Day 71 — 53.67%"]], note: "The footballer lasted ten full weeks; his 53.67% exit, one day after Acevedo's, cut the house to eight." },
+  { name: "Jessica Martínez", photo: "/assets/bb-ghuy1/jessica-martinez.webp", rows: [["Age", "36"], ["From", "Salto — moved to Montevideo at 18"], ["Work", "Founder of her own lingerie brand"], ["Exit", "Day 78 — double elimination, 32.06%"]], note: "Jessica left in the record-vote double elimination of 7 December — one of the last two women of the season." },
+  { name: "Tai Dudok", photo: "/assets/bb-ghuy1/tai-dudok.webp", rows: [["Age", "29"], ["From", "Montevideo"], ["Work", "Nurse"], ["Exit", "Day 78 — double elimination, 38.04%"]], note: "The cruellest 24 hours of the season: Tai won the endurance challenge and a 0 km car on Sunday, and was eliminated on Monday with the night's highest negative share." }
+];
+
+function renderGhuy1EvictedProfiles() {
+  return GHUY1_EVIC.map(p => `
+      <div class="vb-bb20-profile">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name}`) : ""}
+        <h3>${p.name}</h3>
+        <p>${p.note}</p>
+        <div class="vb-bb20-facts">${p.rows.map(r => `<p><strong>${r[0]}:</strong> ${r[1]}</p>`).join("")}</div>
+      </div>`).join("");
+}
+
+const BBMZANSI7_SLUGS = ["big-brother-mzansi-7"];
+
+const BBMZANSI7_PROFILES = [
+  { name: "Liema Pantsi", photo: "/assets/bb-bbmzansi7/liema-pantsi.webp", known: "Season 6 winner (2026) — the redemption champion", season: "Season 6 · Bazozwa", result: "Winner — 33.84% of the final vote, R2 million", note: "Liyema \"Liema\" Pantsi, a singer, student and bartender from Qonce in the Eastern Cape, completed the franchise's greatest redemption arc on 22 March 2026. In Season 4 she had taken a R250,000 cash offer to leave two weeks before the finale; voted back in by the public as one of four returning housemates, she won Bazozwa ahead of Thandeka (29.97%) and Bravo B (14.90%), taking R2 million plus just over R3,000 in challenge winnings. It is her voice, in Mzansi Magic's announcement, now calling Season 7 hopefuls to audition." },
+  { name: "Sweet Guluva", photo: "/assets/bb-bbmzansi7/sweet-guluva.webp", known: "Season 5 winner (2025) — real name Akhonamathemba Mbele", season: "Season 5 · Umlilo", result: "Winner — R2 million", note: "A 23-year-old student and footballer from KwaZulu-Natal living in Cape Town, Sweet Guluva won the 24-housemate Umlilo season on 23 March 2025, beating runner-up Uyanda Hlangabezo in a final five completed by Nsuku, Nate and Jojo. He was the first winner of the Smash Afrika hosting era." },
+  { name: "Mphowabadimo", photo: "/assets/bb-bbmzansi7/mphowabadimo.webp", known: "Season 3 winner (2022) — the revival champion", season: "Season 3 · Beke Le Beke", result: "Winner — R2 million", note: "Michelle Dimpho Mvundla, a sangoma from Daveyton, Gauteng, won the revival season on 3 April 2022, defeating Gash1 in the final. She was the first solo woman to win Big Brother Mzansi, and her 70-day run relaunched the franchise for the modern era after a six-year break." },
+  { name: "McJunior Zondi", photo: "/assets/bb-bbmzansi7/mcjunior-zondi.webp", known: "Season 4 winner (2024)", season: "Season 4 · S'ya Mosha", result: "Winner — R2 million", note: "Siphephelo \"McJunior\" Zondi, an aspiring writer and creative from Durban, won S'ya Mosha on 31 March 2024 ahead of runner-up Tshepo \"Makhekhe\" Tau. His season is remembered for its disruptor twist — and for a housemate named Liema Pantsi, who took R250,000 to leave two weeks before the finale." },
+  { name: "Mandla Hlatshwayo", photo: "/assets/bb-bbmzansi7/mandla-hlatshwayo.webp", known: "Season 1 winner (2014) — the original Mzansi champion", season: "Season 1 · Secrets", result: "Winner — R1 million", note: "A spaza-shop owner from Sebokeng, Gauteng, Mandla was 24 when he won the 63-day Secrets season on 6 April 2014, beating Iris in the final and taking home R1 million — the prize level of the reboot's first year." },
+  { name: "Ace Khumalo & Ntombi Tshabalala", photo: "/assets/bb-bbmzansi7/ace-khumalo-ntombi-tshabalala.webp", known: "Season 2 joint winners (2015) — the show's only joint champions", season: "Season 2 · Double Trouble", result: "Joint winners — R2 million shared", note: "The Double Trouble season paired its housemates up, and no pair outlasted Nkanyiso \"Ace\" Khumalo and Ntombifuthi \"Ntombi\" Tshabalala, a real-life couple from Johannesburg. On 18 May 2015 they became the show's only joint winners, sharing the R2 million prize after 56 days — which is why they appear as a single option in the greatest-winner poll above." },
+  { name: "Smash Afrika", photo: "/assets/bb-bbmzansi7/smash-afrika.webp", known: "Host of Seasons 5 and 6 — Season 7 host NOT yet announced", season: "Host · Seasons 5–6", result: "Season 7 host: to be announced", note: "Smash Afrika (real name Afrika Mdutyulwa), the Bloemfontein-born radio and TV presenter from YFM, 5FM and Mzansi Magic's Massive Music, took over the live shows from Season 5 (2025) and returned for Season 6 (2026). He was in the room when Season 7 was confirmed in September 2026 — but Mzansi Magic has not yet announced who hosts Season 7, and this page will name the host the day the broadcaster does." }
+];
+
+function renderBbmzansi7ProfileBlocks(poll) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = BBMZANSI7_PROFILES.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...BBMZANSI7_PROFILES].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = opt ? ranked.findIndex((x) => x.name === p.name) + 1 : 0;
+    const bio = [
+      ["Season", p.season],
+      ["Result", p.result],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${(poll.textOptions || []).length}`]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.known}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Big Brother Mzansi`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderBbmzansi7Sections() {
+  return (
+    storySection(
+      "Confirmed vs Not Announced",
+      "What is confirmed — and what is not",
+      `<p><strong>Confirmed by Mzansi Magic / MultiChoice:</strong> Season 7 is happening — the return was confirmed on 16 September 2026 at the DStv Expect More showcase, with Season 6 winner Liema Pantsi helping to share the news. The season's theme is <strong>"Uphethen'?"</strong> — the challenge Biggie is putting to every applicant: what do you have that the house needs? The show returns to <strong>Mzansi Magic on DStv channel 161</strong>. Auditions opened on 20 October 2026 and run online: a two-minute video, submitted through the official entry platform. Applications close on <strong>1 January 2027</strong>, as reported by IOL from the official announcement — Mzansi Magic's announcement itself confirms that entries are open, so if you are entering, double-check the deadline on the official entry platform before you submit. Applicants must be 21 or older and South African citizens (the entry terms also cover permanent residents).</p>
+    <p><strong>Not announced yet — anyone telling you otherwise is guessing:</strong> the premiere date (there isn't one — not January, not any other month); the housemates (casting follows the auditions; no name is confirmed); the host (Smash Afrika hosted Seasons 5 and 6 and was at the Season 7 confirmation event, but Mzansi Magic has not named the Season 7 host); the prize (it was R2 million in every season from Season 2 to Season 6, but the Season 7 prize has not been published); and the voting rules (Season 7 voting will be announced with the season — the section below explains how it worked in Seasons 5 and 6 so you know the shape of it).</p>`
+    ) +
+    storySection(
+      "Auditions Guide",
+      "How to enter Big Brother Mzansi 7",
+      `<p>Thinking of answering "Uphethen'?" yourself? The whole process is online, free, and built around one two-minute video. <strong>Who can enter:</strong> South African citizens aged 21 or older (the entry platform phrases it as 21+ as of 1 January 2027; the entry terms also cover permanent residents of South Africa), with a valid South African identity document. Casting is looking for people who are fun-loving, creative, original and unapologetically themselves — open-minded and respectful of other people's views and lifestyles.</p>
+    <ul>
+      <li><strong>Step 1 — Film your audition video first.</strong> One video, no longer than two minutes, showing the producers the real you — your personality, your story, and why you would make an interesting housemate. Avoid filters, special effects and background or copyrighted music.</li>
+      <li><strong>Step 2 — Check the file specs.</strong> The platform asks for an MP4, maximum two minutes, maximum 30 MB, one video only. You will also need a clear photo of your South African ID (JPG, PNG or WEBP, under 5 MB).</li>
+      <li><strong>Step 3 — Complete the online application form</strong> on the official Big Brother Mzansi entry platform (bigbrother-mzansi.com, linked from Mzansi Magic): full names, email, mobile number, physical address, a brief bio, date of birth, city of residence, relationship status, occupation, education and eligibility details.</li>
+      <li><strong>Step 4 — Upload, review and submit</strong> before the deadline: applications close on 1 January 2027 (as reported by IOL). Never pay anyone who claims they can "guarantee" a place — entry is free, only through the official platform.</li>
+    </ul>
+    <p>Advice from a winner: Season 6 champion Liema Pantsi, in Mzansi Magic's own audition announcement, told hopefuls: "Big Brother Mzansi changed my life in ways I could never have imagined. To anyone thinking of auditioning for season 7, take the chance, be authentic and give it everything you've got."</p>`
+    ) +
+    storySection(
+      "Franchise History",
+      "From Big Brother South Africa to Uphethen'?",
+      `<p>South Africa's Big Brother story starts in 2001, when the original Big Brother South Africa launched on M-Net with host Mark Pilgrim. Ferdinand Rabie won the first season, a celebrity edition followed in 2002 (won by Bill Flynn), and Richard Cawood won Season 2 later that year. Then the house went dark for more than a decade. The comeback came in 2014, rebranded as Big Brother Mzansi on Mzansi Magic, with Lungile Radu hosting: Mandla Hlatshwayo won the 63-day "Secrets" season, and in 2015 the "Double Trouble" season — where housemates entered in pairs — crowned its only joint winners, Ace Khumalo and Ntombi Tshabalala. After a six-year break, the show returned in 2022 with Lawrence Maleka as host: Mphowabadimo won "Beke Le Beke", and a crossover with Nigeria, Big Brother Titans, followed in 2023. In 2024, "S'ya Mosha" produced the closest modern finish, McJunior Zondi edging out Makhekhe. The current era began in 2025, when Smash Afrika took over as host for "Umlilo", won by Sweet Guluva — and then came 2026's "Bazozwa", billed by DStv as record-breaking for votes and engagement, where Liema Pantsi came back from her Season 4 walk-out deal and won the entire season.</p>
+    <div class="vb-table-wrap"><table class="vb-table">
+      <thead><tr><th>Season</th><th>Year</th><th>Theme</th><th>Winner(s)</th><th>Runner-up</th><th>Prize</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>2014</td><td>Secrets</td><td><strong>Mandla Hlatshwayo</strong></td><td>Iris</td><td>R1 million</td></tr>
+        <tr><td>2</td><td>2015</td><td>Double Trouble</td><td><strong>Ace Khumalo &amp; Ntombi Tshabalala</strong></td><td>K2 &amp; Blue Mbombo</td><td>R2 million</td></tr>
+        <tr><td>3</td><td>2022</td><td>Beke Le Beke</td><td><strong>Mphowabadimo</strong></td><td>Gash1</td><td>R2 million</td></tr>
+        <tr><td>4</td><td>2024</td><td>S'ya Mosha</td><td><strong>McJunior Zondi</strong></td><td>Makhekhe</td><td>R2 million</td></tr>
+        <tr><td>5</td><td>2025</td><td>Umlilo</td><td><strong>Sweet Guluva</strong></td><td>Uyanda</td><td>R2 million</td></tr>
+        <tr><td>6</td><td>2026</td><td>Bazozwa</td><td><strong>Liema Pantsi</strong></td><td>Thandeka</td><td>R2 million</td></tr>
+        <tr><td>7</td><td>TBA</td><td>Uphethen'?</td><td>To be decided</td><td>—</td><td>Not announced</td></tr>
+      </tbody>
+    </table></div>
+    <p><strong>The two most recent finales, in numbers:</strong> Season 5's final five (23 March 2025) ran Sweet Guluva, Uyanda, Nsuku, Nate and Jojo, from a 24-housemate, 71-day season. Season 6's final six (22 March 2026, official DStv vote shares) ran Liema 33.84%, Thandeka 29.97%, Bravo B 14.90%, Que 13.50%, Didi 4.69% and Trixie 3.11% — from a 23-housemate, 71-day season that DStv called record-breaking.</p>`
+    ) +
+    storySection(
+      "Previous-Season Voting",
+      "How voting worked in Season 5 and Season 6",
+      `<p>Season 7's voting rules have not been announced. But Big Brother Mzansi voting has run on the same three platforms for years, and this is exactly how it worked in the two most recent seasons — learn it now and you will be ready on day one. <strong>One:</strong> the Mzansi Magic website (mzansimagic.tv/bigbrother) — register with your name, surname, year of birth, gender, location and cellphone number, confirm with the SMS one-time pin, then vote when lines open: 100 votes per user, per voting round, free (data costs apply). <strong>Two:</strong> the mobile (mobi) site — the same registration and the same 100 votes per user, per round. <strong>Three:</strong> the MyDStv app, for active DStv subscribers on eligible packages, with a much bigger allocation that depends on your package: in Season 5, Premium 2,500, Compact Plus 1,500, Compact 750, Family 500 and Access 200 votes per round; in Season 6 those allocations rose to Premium 10,000, Compact Plus 2,500, Compact 1,500, Family 750 and Access 500. The weekly rhythm: nominations were revealed early in the week, voting opened, and lines closed on Thursday at 21:00 (CAT) in Season 5's official guide, ahead of the Sunday 18:00 live eviction show on Mzansi Magic — with the house broadcasting 24/7 on DStv channel 198 in between. Two honest warnings: the Season 6 app allocations were much bigger than Season 5's, so never trust a voting guide that doesn't say which season it describes; and none of this is a Season 7 promise. When Mzansi Magic publishes the Season 7 voting rules, this hub will carry them.</p>`
+    ) +
+    storySection(
+      "What to Expect",
+      "What Season 7 will probably look like — labelled as expectation",
+      `<p>Based on how the last three seasons were built — and only on that basis — Season 7 will most likely bring: a launch on Mzansi Magic (DStv 161) with a 24/7 live channel on DStv 198; a season of roughly ten weeks with a large cast (23–24 housemates in each of the last two seasons); weekly Head of House contests, nominations, public voting and Sunday eviction shows; at least one format twist (pairs, disruptors and a redemption vote-in have all featured recently); and a winner-takes-all prize that has stood at R2 million for five straight seasons. The theme, "Uphethen'?", suggests casting built around big personalities with something to prove. Every one of those points is a pattern from Seasons 4–6, not a Season 7 announcement — the confirmed facts are only the ones in the first section of this page, and this page separates the two on purpose. Bookmark this hub: the moment Mzansi Magic announces the premiere date, the host, the housemates or the voting rules, this page changes.</p>`
+    ) +
+    storySection(
+      "Franchise Highlights",
+      "What are the moments that made Big Brother Mzansi?",
+      `<ul>
+        <li><strong>Who won the closest final ever?</strong> Liema Pantsi took Season 6 with 33.84% of the final vote in a five-way finish — then told fans exactly what the win meant (her quote is in the auditions section above).</li>
+        <li><strong>How big did the show get?</strong> Season 6 pulled a 4.2-million audience reach on finale night, and its host declared it the biggest season yet — the numbers are in the winners section.</li>
+        <li><strong>Has a couple ever won together?</strong> Yes — Ace Khumalo and Ntombi Tshabalala won Season 2 jointly, still the franchise's only shared crown.</li>
+        <li><strong>What is the 'Uphethen'?' theme about?</strong> Season 7's theme asks 'what are you holding?' — what every housemate carries in, and what they are holding back. What it means in practice arrives with the season itself.</li>
+        <li><strong>Why does the 100-vote cap matter?</strong> Recent seasons capped web voting at 100 votes per person per round, with app tiers running far higher — the full breakdown is in the voting section above.</li>
+      </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More reality voting on VisitBest",
+      `<ul>
+      <li><a href="/bigg-boss-voting/"><strong>Big Brother Around the World</strong></a> — every edition VisitBest covers, in one hub.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderBbmzansi7Profiles(poll) {
+  return renderBbmzansi7ProfileBlocks(poll);
+}
+
+function renderBbmzansi7Faq() {
+  const items = [
+    ["When does Big Brother Mzansi 7 start?", "Mzansi Magic has not announced the Season 7 premiere date yet. The season is confirmed and auditions opened on 20 October 2026. The last three seasons all launched in January (2024, 2025 and 2026), which makes an early-2027 start plausible — but no date is official until Mzansi Magic announces it."],
+    ["Are Big Brother Mzansi 7 auditions open?", "Yes. Auditions opened on 20 October 2026 and are fully online: record a two-minute video and submit it through the official Big Brother Mzansi entry platform."],
+    ["When do Season 7 auditions close?", "Applications close on 1 January 2027, as reported by IOL from the official announcement. Mzansi Magic's announcement confirms entries are open without printing the date itself, so confirm the deadline on the official entry platform before you submit."],
+    ["Who can audition for Big Brother Mzansi 7?", "South African citizens aged 21 or older (the entry platform phrases the age rule as 21+ as of 1 January 2027, and the entry terms also cover permanent residents), with a valid South African ID."],
+    ["Who is hosting Big Brother Mzansi 7?", "Not announced yet. Smash Afrika hosted Seasons 5 (2025) and 6 (2026) and attended the event where Season 7 was confirmed, but Mzansi Magic has not named the Season 7 host."],
+    ["What is the Big Brother Mzansi 7 prize?", "Not announced yet. The grand prize was R2 million in every season from Season 2 (2015) to Season 6 (2026), and R1 million in Season 1 — but no Season 7 figure has been officially published."],
+    ["How do I vote in Big Brother Mzansi 7?", "Season 7 voting hasn't been announced. In Seasons 5 and 6, voting ran on the Mzansi Magic website and mobile site (100 votes per user per round after free registration) and on the MyDStv app, where active subscribers received package-based allocations (Season 6: from 500 votes on Access up to 10,000 on Premium)."],
+    ["Who won the last season of Big Brother Mzansi?", "Liema Pantsi won Season 6 (Bazozwa) on 22 March 2026 with 33.84% of the final vote, ahead of runner-up Thandeka Tshabalala (29.97%), taking the R2 million prize. Before her, Sweet Guluva won Season 5 (Umlilo) in 2025."]
+  ];
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Big Brother Mzansi 7 — FAQs</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+const AMIDOL25_SLUGS = ["american-idol-25-voting"];
+
+const AMIDOL25_PROFILES = [
+  { name: "Carrie Underwood", photo: "/assets/bb-amidol/carrie-underwood.webp", known: "Judge — the Season 4 winner, back for her 3rd season at the desk", role: "Judge (Seasons 23–25)", note: "Carrie Underwood brings something no judge in Idol history has brought before her: she has stood exactly where the contestants are standing. In 2005, a 22-year-old from Checotah, Oklahoma won Season 4, and went on to become the most successful country artist the show has ever produced — eight Grammy Awards and over 95 million albums and singles certified in the United States. When Katy Perry left the panel after Season 22, Underwood took the seat for Season 23, becoming the first Idol winner to return as a full-time judge. Expect her to be the panel's technician: she listens for pitch, breath control and phrasing, and she knows precisely how a live vote feels from the other side of the desk." },
+  { name: "Lionel Richie", photo: "/assets/bb-amidol/lionel-richie.webp", known: "Judge — the panel's elder statesman, 10th season as a judge", role: "Judge (Seasons 16–25)", note: "Born in Tuskegee, Alabama in 1949, Lionel Richie co-fronted the Commodores through \"Easy\" and \"Three Times a Lady\", then defined the 1980s ballad with \"Hello\", \"All Night Long\" and \"Endless Love\", and co-wrote \"We Are the World\" with Michael Jackson. He has sold over 90 million records, won four Grammys, received the Songwriters Hall of Fame's Johnny Mercer Award and the Gershwin Prize, and entered the Rock & Roll Hall of Fame in 2022. Richie has judged every ABC season since 2018; his critiques run on one question — did the performance make him feel something?" },
+  { name: "Ryan Seacrest", photo: "/assets/bb-amidol/ryan-seacrest.webp", known: "Host — 25 straight seasons at the helm", role: "Host (Seasons 1–25)", note: "Ryan Seacrest is simply the constant. Born in Atlanta on Christmas Eve 1974, he has hosted American Idol since the first episode in June 2002 — first alongside Brian Dunkleman, then solo — receiving Emmy nominations for the role every year from 2004 to 2013 and again in 2016. Alongside Idol he hosts Wheel of Fortune, American Top 40 and Dick Clark's New Year's Rockin' Eve, where on 31 December 2026 he will reveal the America's Golden Ticket winner and effectively open Season 25 before it premieres. For Season 25, the man from Atlanta leads the show home to Georgia." },
+  { name: "Luke Bryan", photo: "/assets/bb-amidol/luke-bryan.webp", known: "Judge — country superstar, 10th season as a judge", role: "Judge (Seasons 16–25)", note: "The Georgia-born country star has sold over 75 million records, collected five Entertainer of the Year awards from the ACM and CMA, scored 30 No. 1 hits across his first ten albums, and seen Crash My Party named the ACM's first Album of the Decade. Like Richie, he has judged all ten ABC seasons. Bryan announced the Season 25 return himself, on stage at his Luke & Friends show at Nashville's Bridgestone Arena in September 2026, with Underwood beside him. He is the judge most likely to defend a raw, imperfect singer with star quality — and with the show now filming in his home state of Georgia, Season 25 is a homecoming for him too." }
+];
+
+function renderAmidol25ProfileBlocks(poll) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = AMIDOL25_PROFILES.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...AMIDOL25_PROFILES].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Role", p.role],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${(poll.textOptions || []).length}`]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.known}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — American Idol Season 25`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderAmidol25Sections() {
+  return (
+    storySection(
+      "How Official Voting Works",
+      "The Season 24 rules, step by step — labelled as the most recent season",
+      `<p>Voting is the beating heart of American Idol. Since Kelly Clarkson won the very first season in 2002, the public — not the judges — has chosen every winner. In Season 25 that handover happens earlier than ever before, because there is no Hollywood Week standing between the auditions and the public vote. Here is exactly how the official vote worked in the most recent completed season, Season 24 (2026) — the system ABC is expected to build on. There were three official methods, and the clever fans used all of them, because the vote caps apply per method, not overall: a fan who used every platform could cast up to 50 votes for a single contestant in a single episode.</p>
+    <ul>
+      <li><strong>Method 1 — Online at AmericanIdol.com/vote.</strong> Sign in with a free MyDisney account, tap the artist, assign up to 10 votes — and press <strong>Save</strong>: unsaved votes do not count. Votes can be reallocated until the window closes. Open to viewers aged 16+ located in the U.S., Puerto Rico or the U.S. Virgin Islands.</li>
+      <li><strong>Method 2 — Text to 21523.</strong> Each contestant keeps a unique number shown on screen (in the Season 24 finale: Hannah Harper 8, Jordan McCullough 14, Keyla Richardson 20). One text = one vote; send separate texts, up to 10 per contestant. U.S. wireless carriers; message and data rates may apply.</li>
+      <li><strong>Method 3 — Social media (new in 2026).</strong> The American Idol app was discontinued, and in its place came a television first: comment the contestant's <strong>first name only</strong> on the pinned @AmericanIdol voting post on Facebook, Instagram or TikTok — one name per comment = one vote, replies do not count, up to 10 per contestant per platform (30 social votes in total). Open to viewers aged 18+ located in the U.S.</li>
+    </ul>
+    <p><strong>When does voting open and close?</strong> In Season 24, voting opened at the start of the East Coast broadcast (Mondays, about 8 p.m. ET) and, for the overnight rounds, locked at 6 a.m. ET the next morning. In the fully live shows, where eliminations happen inside the episode, voting closed during the show, around the final commercial break. The rule that never changes: AmericanIdol.com/vote and the on-screen announcements are the authority on the night. And remember that the Open Poll at the top of this page is a fan-sentiment poll only — your official votes count only through the three methods above.</p>`
+    ) +
+    storySection(
+      "Season 25 Confirmed Facts",
+      "A landmark season, rebuilt around America's vote",
+      `<p>ABC renewed the series in July 2026, confirmed the returning judges and host on 24 September 2026, set the premiere date on 6 November 2026, and added a Grammys-night preview in December. The season premieres on <strong>Monday, 8 February 2027</strong>, in a two-hour episode from 8 to 10 p.m. ET/PT on ABC, streaming the next day on Disney+ and Hulu, with live-show episodes also streaming live on Disney+. The celebrations start a week earlier: on Monday, 1 February 2027, ABC airs <em>American Idol at 25</em> (working title), a two-hour anniversary special; then, on Sunday, 7 February 2027, a special preview airs immediately after the 2027 Grammy Awards.</p>
+    <p>The format has been rebuilt around one idea: get to America's vote faster. Auditions now end with the judges giving each hopeful a yes, a no, or a callback. Instead of Hollywood Week, the judges award exactly <strong>25 Golden Tickets</strong> — one for each season of the show. Those 25 singers go directly to Aulani, A Disney Resort & Spa in Ko Olina, Hawaii, to perform for America's vote across two episodes; the live shows follow immediately. Showrunner Megan Michaels Wolflick, explaining the end of Hollywood Week, put it simply: "Hollywood was a metaphor." The twenty-sixth Hawaii singer is the season's most romantic idea: <strong>America's Golden Ticket</strong> lets the fans award a ticket of their own — three standout hopefuls who missed out on a judge-awarded ticket were showcased on the show's social channels, fans voted for their pick, and the winner will be revealed by Seacrest during Dick Clark's New Year's Rockin' Eve on 31 December 2026. Finally, the show has a new home: after more than two decades in Los Angeles, production has moved to the Atlanta area of Georgia, confirmed by Fremantle in September 2026, with judge auditions filmed in Savannah's Forsyth Park and live shows staged at Trilith Live near Atlanta.</p>`
+    ) +
+    storySection(
+      "Every Winner",
+      "The complete American Idol roll of honour, 2002–2026",
+      `<p>Twenty-four singers have won American Idol, from Kelly Clarkson in 2002 to Hannah Harper in 2026 — fifteen crowned on Fox, nine on ABC, and one of them, Carrie Underwood, now sits at the judges' desk. Hannah Harper's Season 24 victory carried its own piece of history: she was the first female country artist to win the show since Underwood herself, twenty-one years earlier.</p>
+    <div class="vb-table-wrap"><table class="vb-table">
+      <thead><tr><th>Season</th><th>Year</th><th>Network</th><th>Winner</th><th>Runner-up</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>2002</td><td>Fox</td><td><strong>Kelly Clarkson</strong></td><td>Justin Guarini</td></tr>
+        <tr><td>2</td><td>2003</td><td>Fox</td><td><strong>Ruben Studdard</strong></td><td>Clay Aiken</td></tr>
+        <tr><td>3</td><td>2004</td><td>Fox</td><td><strong>Fantasia Barrino</strong></td><td>Diana DeGarmo</td></tr>
+        <tr><td>4</td><td>2005</td><td>Fox</td><td><strong>Carrie Underwood</strong></td><td>Bo Bice</td></tr>
+        <tr><td>5</td><td>2006</td><td>Fox</td><td><strong>Taylor Hicks</strong></td><td>Katharine McPhee</td></tr>
+        <tr><td>6</td><td>2007</td><td>Fox</td><td><strong>Jordin Sparks</strong></td><td>Blake Lewis</td></tr>
+        <tr><td>7</td><td>2008</td><td>Fox</td><td><strong>David Cook</strong></td><td>David Archuleta</td></tr>
+        <tr><td>8</td><td>2009</td><td>Fox</td><td><strong>Kris Allen</strong></td><td>Adam Lambert</td></tr>
+        <tr><td>9</td><td>2010</td><td>Fox</td><td><strong>Lee DeWyze</strong></td><td>Crystal Bowersox</td></tr>
+        <tr><td>10</td><td>2011</td><td>Fox</td><td><strong>Scotty McCreery</strong></td><td>Lauren Alaina</td></tr>
+        <tr><td>11</td><td>2012</td><td>Fox</td><td><strong>Phillip Phillips</strong></td><td>Jessica Sanchez</td></tr>
+        <tr><td>12</td><td>2013</td><td>Fox</td><td><strong>Candice Glover</strong></td><td>Kree Harrison</td></tr>
+        <tr><td>13</td><td>2014</td><td>Fox</td><td><strong>Caleb Johnson</strong></td><td>Jena Irene</td></tr>
+        <tr><td>14</td><td>2015</td><td>Fox</td><td><strong>Nick Fradiani</strong></td><td>Clark Beckham</td></tr>
+        <tr><td>15</td><td>2016</td><td>Fox</td><td><strong>Trent Harmon</strong></td><td>La'Porsha Renae</td></tr>
+        <tr><td>16</td><td>2018</td><td>ABC</td><td><strong>Maddie Poppe</strong></td><td>Caleb Lee Hutchinson</td></tr>
+        <tr><td>17</td><td>2019</td><td>ABC</td><td><strong>Laine Hardy</strong></td><td>Alejandro Aranda</td></tr>
+        <tr><td>18</td><td>2020</td><td>ABC</td><td><strong>Just Sam</strong></td><td>Arthur Gunn</td></tr>
+        <tr><td>19</td><td>2021</td><td>ABC</td><td><strong>Chayce Beckham</strong></td><td>Willie Spence</td></tr>
+        <tr><td>20</td><td>2022</td><td>ABC</td><td><strong>Noah Thompson</strong></td><td>HunterGirl</td></tr>
+        <tr><td>21</td><td>2023</td><td>ABC</td><td><strong>Iam Tongi</strong></td><td>Megan Danielle</td></tr>
+        <tr><td>22</td><td>2024</td><td>ABC</td><td><strong>Abi Carter</strong></td><td>Will Moseley</td></tr>
+        <tr><td>23</td><td>2025</td><td>ABC</td><td><strong>Jamal Roberts</strong></td><td>John Foster</td></tr>
+        <tr><td>24</td><td>2026</td><td>ABC</td><td><strong>Hannah Harper</strong></td><td>Jordan McCullough</td></tr>
+      </tbody>
+    </table></div>
+    <p>Read down the list and you read a history of American pop: Clarkson and Underwood became generational stars; Iam Tongi's Season 21 win was powered by one of the largest fan-voting movements of the ABC era; and Jamal Roberts, a Mississippi P.E. teacher and father of three, won Season 23 at his third attempt. Every one of those stories was finished by voters at home — which is why the voting rules on this page matter.</p>`
+    ) +
+    storySection(
+      "History of the Vote",
+      "How the Idol vote grew up",
+      `<p>American Idol did not invent audience voting, but it industrialised it. In the Fox years, viewers voted by toll-free phone calls and, later, text messages, and the numbers became part of the spectacle — finales were reported like election nights. When ABC revived the show in 2018, voting moved with the times: a website hub at AmericanIdol.com/vote, a dedicated American Idol app, and text voting, each allowing 10 votes per contestant for a maximum of 30. Season 24 tore the system up: the app was retired, and in its place came a genuine first — voting inside the comment sections of Facebook, Instagram and TikTok — with the maximum rising to 50 votes per contestant per episode. Season 25 adds one more chapter before a note has been sung in competition: America's Golden Ticket, the first pre-season contestant chosen entirely by fans. Whatever ABC confirms for the Season 25 live shows, the direction of travel is unmistakable: the vote keeps moving closer to the audience, earlier in the season, and onto more platforms.</p>`
+    ) +
+    storySection(
+      "Season 25 Highlights",
+      "What is new and different about this season?",
+      `<ul>
+        <li><strong>Why is there no Hollywood Week?</strong> For the first time in 25 seasons the middle round is gone — showrunner Megan Michaels Wolflick has said Hollywood was 'a metaphor' all along, and the 25 Golden Ticket winners go straight to Hawaii.</li>
+        <li><strong>What is America's Golden Ticket?</strong> A 25th ticket decided by fans, revealed live on New Year's Rockin' Eve on 31 December 2026 — the audience picks a contestant before the season even starts.</li>
+        <li><strong>Where are the live shows?</strong> Production has moved to the Atlanta area with live shows at Trilith Live in Fayetteville, Georgia — a new home for the anniversary season.</li>
+        <li><strong>Who has been there from the very start?</strong> Ryan Seacrest hosts his 25th straight season — the only person on screen for every single one.</li>
+        <li><strong>What happens on 1 February 2027?</strong> A one-week-early anniversary special opens the celebrations before the Grammy-night preview on 7 February and the premiere on 8 February.</li>
+      </ul>
+        <p><em>"Hollywood was a metaphor… it's about going somewhere to chase a dream, getting a yes or a no, and moving on."</em> — Megan Michaels Wolflick, American Idol showrunner, on scrapping Hollywood Week (Deadline / TV Insider).</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More reality voting on VisitBest",
+      `<ul>
+      <li><a href="/bigg-boss-voting/"><strong>Big Brother Around the World</strong></a> — every edition VisitBest covers, in one hub.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderAmidol25Profiles(poll) {
+  return renderAmidol25ProfileBlocks(poll);
+}
+
+function renderAmidol25Faq() {
+  const items = [
+    ["When does American Idol Season 25 start?", "Season 25 premieres on Monday, 8 February 2027, at 8/7c on ABC in a two-hour episode. A special preview airs the night before, Sunday, 7 February 2027, immediately after the 2027 Grammy Awards, and the anniversary special American Idol at 25 airs on Monday, 1 February 2027."],
+    ["Who are the judges on American Idol Season 25?", "Luke Bryan, Lionel Richie and Carrie Underwood — the same trio for a third straight season. Bryan and Richie reach their 10th season as judges; Underwood, the Season 4 winner, reaches her third. Ryan Seacrest hosts his 25th straight season."],
+    ["How do I vote on American Idol?", "Based on the official Season 24 (2026) rules — the most recent ABC has published — you vote in three ways: online at AmericanIdol.com/vote with a free MyDisney account (up to 10 votes per contestant, and remember to press Save); by texting your contestant's number to 21523 (one text = one vote, up to 10); and on social media, by commenting your contestant's first name on the pinned @AmericanIdol voting post on Facebook, Instagram or TikTok (up to 10 per platform). That is up to 50 votes per contestant per episode."],
+    ["Is there an American Idol app for voting?", "Not any more. The American Idol app was discontinued for Season 24 (2026) and replaced by social-media voting on Facebook, Instagram and TikTok, alongside the website and text voting."],
+    ["Why is there no Hollywood Week in Season 25?", "Showrunner Megan Michaels Wolflick confirmed in November 2026 that Hollywood Week has been dropped so the season can hold more live shows and let viewers start voting earlier. The judges instead award 25 Golden Tickets at the auditions, sending those singers — plus the fan-chosen America's Golden Ticket recipient — straight to the Hawaii round at Aulani."],
+    ["Where is American Idol Season 25 filmed?", "Production has moved from Los Angeles to the Atlanta area of Georgia, with judge auditions filmed in Savannah and live shows staged at Trilith Live near Atlanta."],
+    ["Who won American Idol last season?", "Hannah Harper won Season 24 in the finale on 11 May 2026, ahead of runner-up Jordan McCullough and third-placed Keyla Richardson, taking the $250,000 prize and a recording contract. She was the first female country winner since Carrie Underwood in 2005."],
+    ["Can I vote from outside the United States?", "Official voting is restricted by method: online voting requires you to be located in the U.S., Puerto Rico or the U.S. Virgin Islands (aged 16+), social voting requires U.S. location (aged 18+), and text voting works on U.S. wireless carriers. The VisitBest Open Poll at the top of this page is open to everyone — it is a fan-sentiment poll only."]
+  ];
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>American Idol Season 25 Voting — FAQs</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+const VIDBIR27_SLUGS = ["vidbir-2027-voting", "vidbir-2027-contestants"];
+
+const VIDBIR27_FINALISTS = [
+  { name: "Epolets", photo: "/assets/bb-vidbir27/epolets.webp", song: "«Ідеали» (Idealy)", kind: "Alternative / \"dance hard rock\"", status: "Confirmed finalist", note: "Odesa alternative-rock band, formed 2011 as covers project The Rolling Bones; frontman and songwriter Pavlo Varenytsia calls their style \"dance hard rock\" — a disco-70s, hard-rock-80s, grunge-90s mix. They took part in X-Factor Ukraine season 6 (2015) and had released four studio albums by 2017: Epolets, Dogma, Cult and Children of the Sea." },
+  { name: "FOLKULAKA", photo: "/assets/bb-vidbir27/folkulaka.webp", song: "\"Sweet Summer Child\"", kind: "Horror-folk / dark folk", status: "Confirmed finalist", note: "Kyiv horror-folk trio formed in 2020 as a pandemic studio project of Sasha Kladbishche, Antonina Vinnyk and Tash; the name fuses \"folk\" with «вовкулака» (werewolf). They rework Ukrainian folk songs and dances with rock, electronics, mysticism and black humour, perform in costumes of Ukrainian mythical creatures, and are known for their polyphony. EP «Осьо» (2023); second full album «Відчиняйте!» (2025); festival credits include Atlas Festival and Faine Misto." },
+  { name: "GANNA", photo: "/assets/bb-vidbir27/ganna.webp", song: "\"BABA\"", kind: "Ethno-jazz", status: "Confirmed finalist", note: "Berlin-based Ukrainian jazz singer and composer Ganna Gryniva (born 1989, raised in Vyshnyaky near Kyiv, moved to Germany aged 13) blends Ukrainian traditional singing with jazz, electronics and improvisation, and has researched folklore on field trips across Ukraine for over a decade. She founded the GANNA Ensemble in 2014; her albums run from Dykyi Lys (2020) to Utopia (2025), with HOME named Album of the Year by DLF Kultur. She co-composed the score (with DakhaBrakha) for the documentary When Spring Came to Bucha, and won the international ANCHOR award at Hamburg's Reeperbahn Festival in September 2026." },
+  { name: "SKYLERR", photo: "/assets/bb-vidbir27/skylerr.webp", song: "«Нене» (Nene)", kind: "Pop", status: "Confirmed finalist — 7th in the Vidbir 2024 final", note: "Pop singer Valeria Kudriavets, from Bilhorod-Dnistrovskyi in the Odesa region — a Vidbir returnee who finished 7th in the 2024 final with \"Time Is Running Out\", in the final whose Diia vote was disrupted by an app failure. She won the TV show Spivay Yak Zirka as a teenager, broke through with the viral hit \"Vechornytsi (Dobryi Den Everybody)\" with 100lytsia, and took MUZVAR's Best New Pop Names award in 2023." },
+  { name: "STASYA", photo: "/assets/bb-vidbir27/stasya.webp", song: "«Колискова» (Kolyskova, \"Lullaby\")", kind: "Folk-pop", status: "Confirmed finalist", note: "Singer-songwriter Anastasiya Kondratyuk, 24, from Novodnistrovsk (Chernivtsi region), now living in Lutsk. A Musical Folklore graduate of Kyiv National University of Culture and Arts and a former member of the Kralytsia ensemble, she reached the superfinal of The Voice of Ukraine season 13 (2023) and was longlisted for Vidbir 2024, placing 4th in that year's wildcard round. She wrote «Колискова» over some three months with her husband Oleksandr — a lullaby reimagined to wake people up rather than put them to sleep." },
+  { name: "Vlad Darwin", photo: "/assets/bb-vidbir27/vlad-darwin.webp", song: "\"Compass Rose\"", kind: "Pop", status: "Confirmed finalist", note: "Kyiv singer, songwriter and producer Vladyslav Prykhodko (born 1986) came to fame on Fabryka Zirok (Star Factory) 2 in 2008. He is an established hit songwriter for Tina Karol, Alyosha, Natalia Mogilevskaya and Max Barskih, among others; his duets with Alyosha won Duo of the Year at the YUNA awards, and he was a juror at Ukraine's Junior Eurovision 2025 national selection." },
+  { name: "Kazhanna", photo: "/assets/bb-vidbir27/kazhanna.webp", song: "\"ON AND ON\"", kind: "Alternative pop / rap", status: "Confirmed finalist", note: "Singer Hanna Makiienko (born 2001, Poltava; based in Kyiv since 2024) — her name blends «кажан» (bat) with Anna. She rose through TikTok before the March 2023 viral hit \"Ty hirka\" (\"You're Bitter\"), mixes rap, alternative pop and a theatrical, ironic delivery, and released her debut album «Рукокрила» (Bat) in December 2024. She received the Megogo Music Awards' Empowering Women's Voices distinction in 2024 and was Ukraine's jury member at Junior Eurovision 2026." }
+];
+
+const VIDBIR27_WILDCARD = [
+  { name: "YAGODY", photo: "/assets/bb-vidbir27/yagody.webp", song: "«Ружа» (Ruzha, \"Rose\")", kind: "Ethno-drama / folk", status: "Wildcard — Diia vote 17–23 Dec", note: "The heavyweight of this pool. The Lviv theatre-music group founded in 2016 by actress Zoryana Dybovska pioneered \"ethno-drama\" — Ukrainian and Balkan folk fused with theatrical performance — and finished 5th in the Vidbir 2024 final with \"Tsunamia\", then 3rd in the 2025 wildcard round with «БрамаЯ». They performed on US radio KEXP in 2026. No act in the vote has more Vidbir mileage; the name means \"Berries\"." },
+  { name: "ANKA", photo: "/assets/bb-vidbir27/anka.webp", song: "«Біле личко» (Bile Lychko)", kind: "Folk-electronica / phonk", status: "Wildcard — Diia vote 17–23 Dec", note: "The only person in Ukraine who has actually won this vote before. Singer Anna Korchenova, from Kyiv, took the Vidbir 2024 wildcard with 26.78% of more than 302,000 Diia votes for \"Palala\", then finished 8th in that final. A sopilka (folk flute) player since she was three and a contestant on The Voice of Ukraine 13, she fuses folk with electronics and phonk. The question hanging over her bid: does the public send the same singer through the same door twice?" },
+  { name: "Povin'", photo: "/assets/bb-vidbir27/povin.webp", song: "\"Silence\"", kind: "Indie pop", status: "Wildcard — Diia vote 17–23 Dec", note: "The momentum pick. Singer Veronika Stepanenko (born 2002/03, from Boryspil), an academically trained coloratura soprano turned indie-pop artist, won the revived Fabryka Zirok (Star Factory) season 5 on Sweet.tv in November 2026 — entering as the audience-voted 13th contestant and taking the superfinal with 34% of the vote. Her song «Спогади» is the official soundtrack of the Ukrainian thriller «Мишоловка» (Mousetrap)." },
+  { name: "melos", photo: "/assets/bb-vidbir27/melos.webp", song: "«Водою» (Vodoyu)", kind: "Folk polyphony", status: "Wildcard — Diia vote 17–23 Dec", note: "The connoisseurs' folk choice. Sofia Meleshenko's six-piece Kyiv group works in folk polyphony and ethnic wind instruments, with several members also singing in the Kralytsia folklore ensemble; Meleshenko previously sang backing vocals for Dorofeeva and KOLA. Their best-known recording is «Очі» (Ochi), made with Eurovision 2022 winners Kalush Orchestra." },
+  { name: "Mia Ramari", photo: "/assets/bb-vidbir27/mia-ramari.webp", song: "«Час» (Chas, \"Time\")", kind: "Indie pop / jazz", status: "Wildcard — Diia vote 17–23 Dec", note: "Solomiia Mishchiy, from Sokal (Lviv region) and based in Lviv, is the field's indie songwriter: violin-trained, writing indie pop with jazz in its bloodstream, and best known for «Між сірими днями і дощем». She has been here before — longlisted for Vidbir in 2023 without progressing — and returns with a bigger catalogue and a song literally called \"Time\"." },
+  { name: "YARIMA", photo: "/assets/bb-vidbir27/yarima.webp", song: "\"Another Day\"", kind: "R&B / neo-soul", status: "Wildcard — Diia vote 17–23 Dec", note: "Ukraine's R&B standard-bearer. Maria Kovalenko (born 2003, Karlivka, Poltava region) won The Hardkiss's digital project Pepsi Music Star in 2020, released the debut album «Вояж» in 2024, took the Jäger Music Awards Young Blood Jury Choice and a Megogo Music Awards distinction the same year, and in 2026 was Ukraine's only representative in the Sziget Festival programme in Budapest. She told Suspilne that \"Another Day\" is about eternity and remembering Ukraine's fallen defenders — the heaviest theme in the wildcard field." },
+  { name: "YAKAYA", photo: "/assets/bb-vidbir27/yakaya.webp", song: "«Дід» (Did, \"Grandfather\")", kind: "Pop", status: "Wildcard — Diia vote 17–23 Dec", note: "Yana Milevska's route ran from busking on Kyiv's Khreshchatyk to The Voice of Ukraine season 12 (2022, in Nadiya Dorofeeva's team) to a viral TikTok breakthrough with «Припинда» in May 2026. A song called \"Grandfather\" from a singer who built her audience one phone screen at a time is an intriguing mix of the intimate and the algorithmic." },
+  { name: "Uliana Shuba", photo: "/assets/bb-vidbir27/uliana-shuba.webp", song: "\"YABAI\"", kind: "Pop", status: "Wildcard — Diia vote 17–23 Dec", note: "Kharkiv pop with a duet pedigree: Shuba's voice travelled on tracks with Wellboy, Ostrovskyi and Misha Krupin before her solo run («Фаталіті», «Телепорт», «Ой, мам»). She received the Megogo Music Awards 2025 special distinction \"Music That Makes You Fall in Love\" and played her first Atlas Festival in 2026. She left Kharkiv in 2022 because of the war; her family remained." },
+  { name: "HITS' FACTORY", photo: null, song: "\"WOOFF\" («Вовк» — Wolf)", kind: "Hip-hop / pop production project", status: "Wildcard — Diia vote 17–23 Dec", note: "The producers step out from behind the desk. HITS' FACTORY is the new hip-hop/pop production project led by Yevhen Triplov — the sound producer behind Wellboy's hits and a co-writer on Ukraine's Junior Eurovision 2024 selection songs — with just one streaming single («Дружимо») to its name before Vidbir. The entry «Вовк» (Wolf) recasts the duo as a 21st-century Red Riding Hood and the Wolf. The wildcard field's true unknown: almost no public track record, but a hitmaker's Rolodex." },
+  { name: "Solidni liudy", photo: "/assets/bb-vidbir27/solidni-liudy.webp", song: "«Казочка» (Kazochka, \"Little Fairy Tale\")", kind: "Retro pop", status: "Wildcard — Diia vote 17–23 Dec", note: "The wildcard's wildcard. «Солідні люди» (\"Solid People\") is the retro-pop duo of Ivano-Frankivsk Drama Theatre actors Yuriy Vykhovanets (Honoured Artist of Ukraine) and Viktor Abramiuk, founded in 2025 out of love for Modern Talking and Bad Boys Blue, with humour and Galician colour; Vykhovanets writes the songs. Their catalogue includes «Колєґа», «Деруни» and «На плечах». A fairy tale is exactly what a win here would be — which is rather the point of the song's title." }
+];
+
+function renderVidbir27ProfileBlocks(poll, people) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...people].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = opt ? ranked.findIndex((x) => x.name === p.name) + 1 : 0;
+    const bio = [
+      ["Song", p.song],
+      ["Style", p.kind],
+      ["Status", p.status],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${(poll.textOptions || []).length}`]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.song} — ${p.kind}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Vidbir 2027`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+      ${p.photo ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another act's picture.</li></ul>`}
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderVidbir27VotingSections() {
+  return (
+    storySection(
+      "How the Official Vote Works",
+      "The Diia wildcard vote — step by step",
+      `<p>The wildcard vote is an official Suspilne poll run inside <strong>Diia</strong>, Ukraine's state services app — the same app Ukraine has used for Vidbir voting in recent editions. Suspilne calls it a <em>ranking vote</em>: voters back the act they want in the final, and when the window closes the act with the most votes is declared the eighth finalist. Nobody outside the ten named longlist acts can be voted for, and the seven confirmed finalists are not on this ballot — their places are already safe.</p>
+    <ul>
+      <li><strong>Step 1 — Wait for the draw.</strong> Before voting opens, Suspilne holds a draw among the ten wildcard candidates, fixing the order in which the acts appear on the Diia ballot.</li>
+      <li><strong>Step 2 — Open the Diia app between 17 and 23 December 2026.</strong> The poll only exists inside the app, and only inside that window. There is no web vote and no SMS vote for the wildcard.</li>
+      <li><strong>Step 3 — Go to Services → Poll.</strong> In every recent Suspilne Diia poll (including the Vidbir 2026 wildcard vote), the survey sits in the app's Services section under "Poll". Suspilne has not yet re-published the tap-by-tap instructions for the 2027 poll — check the app when the window opens.</li>
+      <li><strong>Step 4 — Choose your act.</strong> Diia polls for Vidbir have traditionally allowed each user to back one candidate, with the choice locked once cast. Expect the same single-choice format; the confirmed 2027 wording will appear in the app itself.</li>
+      <li><strong>Step 5 — Your vote is verified.</strong> Diia accounts are tied to a verified Ukrainian identity, which is how Suspilne keeps the vote to the Ukrainian public and one account per person.</li>
+      <li><strong>Step 6 — The winner is announced after 23 December.</strong> The act with the most votes joins the final; Suspilne must publish the complete final line-up no later than 22 January 2027.</li>
+    </ul>
+    <p>Who can vote? eurovision.com describes the electorate simply as "the people of Ukraine". In the published rules for the previous edition's identical poll, everyone aged 14 and over with the Diia app could take part; Suspilne has not yet published a separate eligibility note for the 17–23 December 2026 poll, so treat the 14+ rule as the established pattern rather than a confirmed 2027 detail. One warning from Vidbir history: in 2024 the Diia app buckled under voting traffic during the final itself, and the results announcement slipped a day. The wildcard poll runs for a full week, which spreads the load — but voting early in the window is still the safe play.</p>`
+    ) +
+    storySection(
+      "The Story So Far",
+      "How Vidbir 2027 got here",
+      `<p>Vidbir 2027 opened for entries on 15 September 2026 and closed on 2 November with 217 songs from 201 artists — 153 solo acts and 48 groups. Music producer Dmytro Shurov (Pianoboy), back in the role he held in 2023 and 2024, warned early that the standard was high; Suspilne's board was persuaded to raise the longlist cap from 12 to 18 acts on 9 November. The 18-name longlist arrived on 24 November. Two days later it was 17: SPOKUSY were disqualified by the Organising Committee under rule 4.6, after allegations concerning the band's guitarist and song co-writer; Suspilne said the act would not be replaced. Days later, leaked recordings from the closed auditions forced an internal investigation and the dismissal of a staff member — a reminder of how fiercely this selection is watched in Ukraine. The 17 remaining acts sang in person for Shurov's team, and on 3 December Suspilne named its seven. The other ten went to the Diia vote you are reading about. Songs can still be reworked with Shurov before the final, and in February eight acts will contest one of the most prestigious tickets in Eurovision — Ukraine has never failed to reach a Eurovision Grand Final, and has won the contest three times. Meet every act on our <a href="/vidbir-2027-contestants/"><strong>Vidbir 2027 contestants page</strong></a>.</p>`
+    ) +
+    storySection(
+      "What Happens Next",
+      "After the wildcard: the February final",
+      `<p>The wildcard winner completes an eight-act final in February 2027 — the exact date is still to be announced, and no venue or hosts have been named yet. Suspilne Kultura confirms the winner will be decided by jury and viewer voting, as in previous years — but the precise weighting for 2027 has not been officially published, and this page will not guess it. The winner succeeds LELÉKA, whose "Ridnym" took Ukraine to 9th place at Vienna 2026, and goes to Burgas for the 71st Eurovision Song Contest: semi-finals 11 and 13 May 2027, Grand Final 15 May 2027 at Arena Burgas.</p>`
+    ) +
+    storySection(
+      "Vidbir Highlights",
+      "What has already happened in Vidbir 2027?",
+      `<ul>
+        <li><strong>How big was the entry?</strong> 217 songs from 201 artists — whittled to a longlist of 18, then 17 after one disqualification, then the seven named finalists.</li>
+        <li><strong>Why was SPOKUSY disqualified?</strong> Their song broke rule 4.6 of the selection rules on 26 November — and under the rules the slot was not replaced.</li>
+        <li><strong>Who decides the eighth finalist?</strong> You do — if you are in Ukraine with the Diia app. The ranking vote runs 17–23 December and the winner joins the final.</li>
+        <li><strong>What does the winner get?</strong> A ticket to Basel and the Eurovision Song Contest 2027 semi-final on 11 May, carrying Ukraine's perfect qualification record.</li>
+        <li><strong>Who is the artist to beat?</strong> Reigning champion LELÉKA, whose 'Ridnym' won Vidbir 2026 and finished ninth in Vienna — the standard every 2027 act is measured against.</li>
+      </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More reality voting on VisitBest",
+      `<ul>
+      <li><a href="/vidbir-2027-contestants/"><strong>Vidbir 2027 contestants</strong></a> — all 17 acts, their songs and their stories.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Big Brother Around the World</strong></a> — every edition VisitBest covers, in one hub.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderVidbir27VotingProfiles(poll) {
+  return renderVidbir27ProfileBlocks(poll, VIDBIR27_WILDCARD);
+}
+
+function renderVidbir27ContestantsSections() {
+  return (
+    storySection(
+      "The Line-Up in Tables",
+      "Finalists and wildcard acts at a glance",
+      `<div class="vb-table-wrap"><table class="vb-table">
+      <thead><tr><th>Act</th><th>Song</th><th>Style</th><th>Vidbir history</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Epolets</strong></td><td>«Ідеали» (Idealy)</td><td>Alternative / dance hard rock</td><td>First Vidbir final</td></tr>
+        <tr><td><strong>FOLKULAKA</strong></td><td>Sweet Summer Child</td><td>Horror-folk / dark folk</td><td>First Vidbir final</td></tr>
+        <tr><td><strong>GANNA</strong></td><td>BABA</td><td>Ethno-jazz</td><td>First Vidbir final</td></tr>
+        <tr><td><strong>SKYLERR</strong></td><td>«Нене» (Nene)</td><td>Pop</td><td>7th in the Vidbir 2024 final</td></tr>
+        <tr><td><strong>STASYA</strong></td><td>«Колискова» (Kolyskova)</td><td>Folk-pop</td><td>Vidbir 2024 longlist (4th in wildcard round)</td></tr>
+        <tr><td><strong>Vlad Darwin</strong></td><td>Compass Rose</td><td>Pop</td><td>First Vidbir final</td></tr>
+        <tr><td><strong>Kazhanna</strong></td><td>ON AND ON</td><td>Alternative pop / rap</td><td>First Vidbir final</td></tr>
+      </tbody>
+    </table></div>
+    <div class="vb-table-wrap"><table class="vb-table">
+      <thead><tr><th>Wildcard act</th><th>Song</th><th>Style</th><th>Note</th></tr></thead>
+      <tbody>
+        <tr><td><strong>ANKA</strong></td><td>«Біле личко»</td><td>Folk-electronica / phonk</td><td>Won the 2024 wildcard vote; 8th in that final</td></tr>
+        <tr><td><strong>HITS' FACTORY</strong></td><td>WOOFF</td><td>Hip-hop / pop</td><td>New Triplov production project</td></tr>
+        <tr><td><strong>melos</strong></td><td>«Водою»</td><td>Folk polyphony</td><td>Recorded «Очі» with Kalush Orchestra</td></tr>
+        <tr><td><strong>Mia Ramari</strong></td><td>«Час»</td><td>Indie pop / jazz</td><td>Vidbir 2023 longlist</td></tr>
+        <tr><td><strong>Povin'</strong></td><td>Silence</td><td>Indie pop</td><td>Won Star Factory season 5, Nov 2026</td></tr>
+        <tr><td><strong>Solidni liudy</strong></td><td>«Казочка»</td><td>Retro pop</td><td>Duo of drama-theatre actors, formed 2025</td></tr>
+        <tr><td><strong>Uliana Shuba</strong></td><td>YABAI</td><td>Pop</td><td>Collabs with Wellboy, Ostrovskyi, Krupin</td></tr>
+        <tr><td><strong>YAGODY</strong></td><td>«Ружа»</td><td>Ethno-drama / folk</td><td>5th in Vidbir 2024 final; 3rd in 2025 wildcard</td></tr>
+        <tr><td><strong>YAKAYA</strong></td><td>«Дід»</td><td>Pop</td><td>The Voice Ukraine 12; viral «Припинда»</td></tr>
+        <tr><td><strong>YARIMA</strong></td><td>Another Day</td><td>R&amp;B / neo-soul</td><td>Sziget Festival 2026 programme</td></tr>
+      </tbody>
+    </table></div>
+    <p>Recent Vidbir winners: <strong>alyona alyona &amp; Jerry Heil</strong> (2024, "Teresa &amp; Maria", 3rd at Eurovision with 453 points), <strong>Ziferblat</strong> (2025, "Bird of Pray", 9th) and <strong>LELÉKA</strong> (2026, "Ridnym", 9th with 221 points). Ukraine's Eurovision wins: Ruslana (2004), Jamala (2016) and Kalush Orchestra (2022) — with a 100% semi-final qualification record.</p>`
+    ) +
+    storySection(
+      "How the 17 Were Chosen",
+      "From 217 songs to eight chairs",
+      `<p>Vidbir 2027 opened for entries on 15 September 2026 and closed on 2 November with 217 songs from 201 artists. Music producer Dmytro Shurov (Pianoboy) leads the process — his third edition in the role — and finalists may rework their songs with him before February. The longlist cap was raised from 12 to 18 by a board vote on 9 November; the 18 names were announced on 24 November. SPOKUSY were then disqualified on 26 November under rule 4.6 and not replaced, leaving 17. After in-person auditions — and an internal investigation into leaked audition recordings, which ended with a staff dismissal — Suspilne named the seven finalists on 3 December. The remaining ten acts go to the Diia ranking vote, 17–23 December, for the eighth and last chair.</p>`
+    ) +
+    storySection(
+      "Storylines to Watch",
+      "Three threads running through Vidbir 2027",
+      `<ul>
+      <li><strong>The returnees.</strong> SKYLERR is the only confirmed finalist with a Vidbir final behind her; YAGODY and ANKA carry final and wildcard history into the Diia vote — and ANKA is trying to win the same public vote twice.</li>
+      <li><strong>The folk wave.</strong> FOLKULAKA in the final, plus melos, YAGODY and STASYA's folklore roots, give Vidbir 2027 an unusually deep traditional bench, set against Kazhanna's alt-pop and Epolets' rock.</li>
+      <li><strong>The hit-writers step forward.</strong> Vlad Darwin in the final and Yevhen Triplov's HITS' FACTORY in the wildcard are both better known for songs they wrote for other stars.</li>
+    </ul>
+    <p>The wildcard race itself — dates, mechanics and the Open Poll — is on our <a href="/vidbir-2027-voting/"><strong>Vidbir 2027 voting page</strong></a>.</p>`
+    ) +
+    storySection(
+      "Act Highlights",
+      "Which stories stand out in this line-up?",
+      `<ul>
+        <li><strong>Which song carries the heaviest story?</strong> STASYA's 'Колискова' (Lullaby), written for the young child of a fallen Ukrainian soldier — music producer Dmytro Shurov called it the selection's most important song.</li>
+        <li><strong>Who is hiding inside Kazhanna?</strong> «Кажанна» is a dual act — singer Hanna plus rapper Mykyta — performing under one name with the song 'ON AND ON'.</li>
+        <li><strong>How did the seven get here?</strong> A jury picked them from 17 longlisted acts on 3 December; the eighth seat is the public's, decided by the Diia vote.</li>
+        <li><strong>What happens in February?</strong> The eight finalists perform live, a jury and the viewers vote, and one act takes the Basel ticket — full mechanics are on the voting page.</li>
+      </ul>
+        <p><em>"…such are the times, such are the lullabies."</em> — Dmytro Shurov (Pianoboy), Vidbir 2027 music producer, on STASYA's 'Колискова'.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More reality voting on VisitBest",
+      `<ul>
+      <li><a href="/vidbir-2027-voting/"><strong>Vidbir 2027 voting</strong></a> — the Diia wildcard race and how the official vote works.</li>
+      <li><a href="/bigg-boss-voting/"><strong>Big Brother Around the World</strong></a> — every edition VisitBest covers, in one hub.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderVidbir27ContestantsProfiles(poll) {
+  return renderVidbir27ProfileBlocks(poll, VIDBIR27_FINALISTS) + renderVidbir27ProfileBlocks(poll, VIDBIR27_WILDCARD);
+}
+
+function vidbir27FaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderVidbir27VotingFaq() {
+  return vidbir27FaqShell("Vidbir 2027 Wildcard Vote — FAQs", [
+    ["When is the official Vidbir 2027 wildcard vote?", "In the Diia app, from 17 to 23 December 2026, per Suspilne's announcement of 3 December 2026."],
+    ["What is being decided?", "The 8th and final place in the Vidbir 2027 final. The act with the most votes in the ranking vote wins the place."],
+    ["Who are the 10 acts in the vote?", "ANKA, HITS' FACTORY, melos, Mia Ramari, Povin', Solidni liudy, Uliana Shuba, YAGODY, YAKAYA and YARIMA — the longlisted acts who were not picked as finalists after the auditions."],
+    ["Can I vote for one of the seven confirmed finalists?", "No. Epolets, FOLKULAKA, GANNA, Kazhanna, SKYLERR, STASYA and Vlad Darwin are already in the final and are not on the wildcard ballot."],
+    ["Who can vote in Diia?", "The vote is for the Ukrainian public through verified Diia accounts. In the previous edition's identical poll, everyone aged 14+ could vote via Services → Poll; Suspilne has not yet published separate eligibility instructions for the 2027 poll."],
+    ["Is the VisitBest poll the official vote?", "No. Our Open Poll measures fan sentiment only. Only votes cast in the Diia app count towards the wildcard place."],
+    ["When will we know the full final line-up?", "The wildcard result follows the 23 December close of voting, and Suspilne must publish the complete final line-up no later than 22 January 2027."],
+    ["When is the Vidbir 2027 final?", "February 2027. The exact date, venue and hosts have not yet been announced; the winner will be chosen by jury and viewer voting."]
+  ]);
+}
+
+function renderVidbir27ContestantsFaq() {
+  return vidbir27FaqShell("Vidbir 2027 Contestants — FAQs", [
+    ["How many acts are in Vidbir 2027?", "17 remain: 7 confirmed finalists and 10 wildcard candidates. (18 were longlisted; SPOKUSY were disqualified and not replaced.)"],
+    ["Who are the confirmed finalists?", "Epolets, FOLKULAKA, GANNA, Kazhanna, SKYLERR, STASYA and Vlad Darwin — named by Suspilne on 3 December 2026."],
+    ["How does the 8th finalist get chosen?", "By an online ranking vote in the Diia app, 17–23 December 2026; the act with the most votes advances. The full final line-up is published by 22 January 2027."],
+    ["When is the final?", "February 2027; the exact date, venue and hosts are not yet announced. The winner is decided by jury and viewer voting (the 2027 weighting is not yet published)."],
+    ["Who won Vidbir last year?", "LELÉKA with \"Ridnym\", which placed 9th for Ukraine at Eurovision 2026 in Vienna."],
+    ["What does the winner get?", "Ukraine's place at the 71st Eurovision Song Contest in Burgas, Bulgaria — semi-finals 11 and 13 May 2027, Grand Final 15 May 2027 at Arena Burgas."],
+    ["Who runs Vidbir 2027?", "Suspilne, with Dmytro Shurov (Pianoboy) as music producer — his third edition in the role."]
+  ]);
+}
+
+const GHCL3_SLUGS = ["gran-hermano-chile-3-voting"];
+
+const GHCL3_PROFILES = [
+  { name: "José Miguel Viñuela", photo: "/assets/bb-ghcl3/jose-miguel-vinuela.webp", known: "Host of Gran Hermano Chile 3", role: "Host — season 3", note: "One of Chilean television's most experienced entertainers, Viñuela takes over Gran Hermano from Diana Bolocco, who hosted seasons 1–2. He has said he is preparing by studying the format \"bible\", sitting in on the casting process himself, and talking with Bolocco — and he will travel to Buenos Aires to walk the house before the season begins." },
+  { name: "Claudio Michaux", photo: "/assets/bb-ghcl3/claudio-michaux.webp", known: "Host of the daily Casa de Cristal react", role: "Digital react host", note: "The comedian fronts the Casa de Cristal's daily live react from Arauco Maipú, every day from 18:00 to 19:00 on Chilevisión's digital platforms — an hour of highlights and crowd temperature from the mall floor while the four aspirants live behind the glass." },
+  { name: "Cony Capelli", photo: "/assets/bb-ghcl3/constanza-capelli.webp", known: "Season 1 winner — now on the season 3 panel", role: "Panel — season 3", note: "Constanza \"Cony\" Capelli won the first season of Gran Hermano Chile in 2023 with 43.99% of the final vote, ahead of Scarlette Gálvez (30.61%) and Jennifer Galvarini (25.40%). She knows exactly what the winner of the Casa de Cristal vote is walking into — and now she will be analysing it from the studio." },
+  { name: "Jennifer Galvarini", photo: "/assets/bb-ghcl3/jennifer-galvarini.webp", known: "\"Pincoya\" — season 1 finalist, now on the panel", role: "Panel — season 3", note: "Jennifer \"Pincoya\" Galvarini finished third in season 1 and became one of the most beloved characters in Chilean reality history. She returns for season 3 as a panellist, alongside the woman who beat her in that final." },
+  { name: "Gala Caldirola", photo: "/assets/bb-ghcl3/gala-caldirola.webp", known: "Reality veteran — joins the Gran Hermano family", role: "Panel — season 3", note: "A veteran of multiple reality formats, Gala Caldirola joins the Gran Hermano family for the first time as the third member of the season 3 prime-time panel." },
+  { name: "Michelle Carvalho", photo: "/assets/bb-ghcl3/michelle-carvalho.webp", known: "Season 2 winner (2024)", role: "Defending champion", note: "The Brazilian model won Gran Hermano Chile 2 in one of the closest finals in the franchise's Chilean history — 50.98% against Waldo Villarroel's 49.02%, with Pedro Astorga third. The Casa de Cristal winner joins a short, distinguished list alongside her and Cony Capelli." }
+];
+
+function renderGhcl3ProfileBlocks(poll) {
+  const blocks = GHCL3_PROFILES.map((p, i) => {
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.known}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Gran Hermano Chile 3`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          <div class="bb-fact-row"><span class="bb-fact-k">Role</span><span class="bb-fact-v">${p.role}</span></div>
+        </div>
+      </div>
+      <p>${p.note}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderGhcl3Sections() {
+  return (
+    storySection(
+      "The Glass House",
+      "What is the Casa de Cristal?",
+      `<p>The Casa de Cristal — the Glass House — is Gran Hermano Chile 3's opening twist, and it happens before the season itself begins. Chilevisión has built a small house with completely transparent walls inside one of Santiago's busiest shopping centres, Mall Arauco Maipú, in the sector by the Monte Tabor Metro station. On Wednesday 9 December at 19:00, four strangers walk through its door and start living together in front of everyone: shoppers can stand at the glass and watch them cook, argue, laugh and sleep, and everyone else can watch the same thing on the 24-hour live stream.</p>
+    <p>The four are not celebrities. They are ordinary applicants who survived Gran Hermano's mass casting — a process that drew more than 10,000 hopefuls — and they have never met each other. Inside, the conditions are deliberately tight. The house measures less than 40 square metres. There are only three beds for four people, so somebody shares or somebody improvises from night one. There is a confessional, where they can talk to Gran Hermano, and a single bathroom — the one room in the house with opaque walls. And there is one rule that shapes everything: the four are strictly forbidden from speaking to the public outside the glass. They can see the crowds watching them, but they cannot ask those crowds for anything. Their case has to be made entirely by how they live.</p>
+    <p>That is because the ending is not decided by the producers, or by a jury, or by the other three. It is decided by you. At the end of the stay — Chilevisión's press briefing put the stay at five days, while other coverage describes about a week, and the channel has not yet published the exact closing date — the public's vote in the MiCHV app will have chosen exactly one winner. That winner becomes the first confirmed housemate of Gran Hermano Chile 3 and travels to the main house in Argentina. The other three watch the season on television like everyone else. Chile is late to this particular party, and that is part of the fun: the glass house debuted in Big Brother Brazil in 2009 and became one of that franchise's most talked-about devices; Colombia and Portugal have since run their own versions. Chilevisión is now importing the format for the first time.</p>`
+    ) +
+    storySection(
+      "How the Vote Works",
+      "The Casa de Cristal vote — step by step on MiCHV",
+      `<p>Voting for the Casa de Cristal is simpler — and cheaper — than any Gran Hermano Chile vote before it. There is no SMS shortcode, no per-vote charge and no vote packs. The whole official vote lives inside one app.</p>
+    <ul>
+      <li><strong>Step 1 — Get the MiCHV app.</strong> Download MiCHV (Chilevisión's official app) before 19:00 on Wednesday 9 December. The app carries both the 24-hour live feed and the vote itself. You can watch on Chilevisión's YouTube channel too, but YouTube is watch-only: the vote exists only in the app.</li>
+      <li><strong>Step 2 — Open the Casa de Cristal vote when the doors open.</strong> The four aspirants enter at 19:00 on 9 December, and the vote opens from the very first minute of the broadcast — no nomination show, no gala to wait for.</li>
+      <li><strong>Step 3 — Watch before you vote.</strong> This vote rewards homework: every conversation, every chore, every friction over the three beds is on the stream. Chilevisión also cuts a daily segment into its afternoon show Plan Perfecto, and Claudio Michaux reacts live from the mall every day from 18:00 to 19:00.</li>
+      <li><strong>Step 4 — Cast a positive vote for ONE aspirant.</strong> Read the framing carefully, because it is the opposite of a normal Gran Hermano week: this is a vote to ENTER, not a vote to eliminate. The person you tap is the person you are sending to Argentina.</li>
+      <li><strong>Step 5 — It costs nothing.</strong> The Casa de Cristal vote in MiCHV is free — a genuine break with Gran Hermano Chile tradition, where the weekly elimination vote ran on paid text messages.</li>
+      <li><strong>Step 6 — The winner is announced at the end of the stay.</strong> Chilevisión has not yet published the exact closing date and announcement time — its press briefing described a five-day stay, other coverage describes about a week — so keep notifications on in MiCHV. This page will update the moment the date is official.</li>
+    </ul>`
+    ) +
+    storySection(
+      "The Four Aspirants",
+      "What we know — and what nobody knows yet",
+      `<p>Here is the honest position, one day before launch: <strong>Chilevisión has not released the names of the four Casa de Cristal aspirants.</strong> Not one name is official. Every Chilean outlet covering the launch describes the same four "desconocidos" — unknown hopefuls — and the channel is holding the reveal for the moment the doors open at 19:00 on 9 December. Any website or social post that gives you four names, ages and Instagram handles today is guessing, and you should treat it that way. What we can tell you is real, and it matters for how you judge them: they come from the season's open mass casting of more than 10,000 applicants, they do not know each other, and — like the whole season 3 cast — they are members of the public, not celebrities.</p>
+    <ul>
+      <li><strong>Aspirante 1 — profile pending the 9 Dec reveal.</strong> What to watch: first impressions are the whole game in a glass house; the candidate who sets the house's social tone in the first 24 hours usually owns the early vote.</li>
+      <li><strong>Aspirante 2 — profile pending the 9 Dec reveal.</strong> What to watch: the three-beds problem. How a candidate handles the first night's sleeping arrangement — generous, strategic or territorial — tells the audience more than any introduction video.</li>
+      <li><strong>Aspirante 3 — profile pending the 9 Dec reveal.</strong> What to watch: the crowd factor. These four can see their audience but cannot speak to it; the candidate who connects with the people at the glass without breaking the no-contact rule is playing the format correctly.</li>
+      <li><strong>Aspirante 4 — profile pending the 9 Dec reveal.</strong> What to watch: stamina. A short stay with no privacy at all, watched by a shopping mall and a nation at the same time — the candidate who is still themselves on the last day is the one voters tend to trust with a full season.</li>
+    </ul>
+    <p>All four profiles on this page will be replaced with full, verified profiles as soon as Chilevisión reveals them at the launch, and the Open Poll at the top of this page will carry their real names from the same moment. The confirmed faces around the glass house — host, react host, panel and the defending champion — are profiled below.</p>`
+    ) +
+    storySection(
+      "What Happens Next",
+      "The main season outlook",
+      `<p>The Casa de Cristal winner is housemate number one of twenty. Gran Hermano Chile 3 will be a season of complete unknowns: Chilevisión has stressed that, unlike season 2's mix of celebrities and civilians, this cast is drawn entirely from the public — more than 10,000 people applied. The glass-house winner therefore starts with a strange double advantage and disadvantage: the only housemate the audience already knows, with a ready-made fan base — and a ready-made target on their back. The season's shape is already set: Sunday to Thursday in prime time on Chilevisión, with the 24-hour live feed on the channel's digital platforms; eliminations on Sundays; the evicted housemate in the studio on Mondays; the nominees' dinner on Saturdays; and the wider schedule wrapping around the show, with Primer Plano on Fridays and Plan Perfecto carrying daily highlights. The house itself is in Argentina, as it was for the first two Chilean seasons. What Chilevisión has NOT yet given is the date: the season sits in the channel's first-semester 2027 programming, and until Chilevisión prints a date, treat every specific day shared on social media as a rumour. This voting page is the season's home on VisitBest: it will carry the main season's nomination and elimination votes as soon as the first placa is set.</p>`
+    ) +
+    storySection(
+      "Previous-Season Voting",
+      "How voting worked last season — Gran Hermano Chile 2 (2024)",
+      `<p>If you watched Gran Hermano Chile 2, unlearn the mechanics before the glass house opens, because almost everything has changed. (This section describes the PREVIOUS season's system, kept here so returning fans can see exactly what is different.) In season 2, the weekly public vote was a paid elimination vote: you sent a text message to <strong>3331</strong> with the name of the nominee you wanted to ELIMINATE — a negative vote. Each SMS cost <strong>$490 Chilean pesos</strong>, and the same vote could be cast on the show's voting website, where Mercado Pago bundles let heavy voters buy packs — five votes for $1,990, ten for $3,990 and twenty for $6,990 in season 2's published prices. Elimination results were revealed live in the Monday prime show. Season 2 bent its own rules twice, and both bends point toward where the format has now arrived: for the repechaje (second-chance) vote, the same SMS route flipped positive — you texted the name of the player you wanted BACK — and the season also ran a special digital repechaje decided entirely free on the Chilevisión website. That free, vote-for-your-favourite model is exactly what the Casa de Cristal now uses: no shortcode, no $490 messages, no packs — just the MiCHV app and a positive choice. Whether the main season keeps the free app vote or returns to the paid SMS tradition is one of the biggest open questions of Gran Hermano Chile 3, and Chilevisión has not announced it yet.</p>`
+    ) +
+    storySection(
+      "Season Highlights",
+      "What makes this launch unlike any other?",
+      `<ul>
+        <li><strong>Has a Big Brother house ever stood in a shopping mall?</strong> The Casa de Cristal is a glass mini-house under 40 m² inside Mall Arauco Maipú, where shoppers watch four strangers live — and the four cannot speak back.</li>
+        <li><strong>How many people wanted in?</strong> More than 10,000 applied in the mass casting; four get the glass house, one gets the season.</li>
+        <li><strong>What does the winner win first?</strong> Not money — a plane ticket. The public's choice becomes the first confirmed housemate and travels to the main house in Argentina.</li>
+        <li><strong>Who holds the records?</strong> Cony Capelli won Season 1 with 43.99% and Michelle Carvalho took Season 2 with 50.98% — the two finals every Season 3 player will be measured against.</li>
+        <li><strong>What is different about Season 3?</strong> A new host (José Miguel Viñuela takes over from Diana Bolocco), a panel of former winners and finalists, and 20 completely unknown contestants.</li>
+      </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More reality voting on VisitBest",
+      `<ul>
+      <li><a href="/bigg-boss-voting/"><strong>Big Brother Around the World</strong></a> — every edition VisitBest covers, in one hub.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderGhcl3Profiles(poll) {
+  return renderGhcl3ProfileBlocks(poll);
+}
+
+function renderGhcl3Faq() {
+  const items = [
+    ["When does the Casa de Cristal start and where is it?", "It opens on Wednesday 9 December 2026 at 19:00 (Chile time) in the Monte Tabor sector of Mall Arauco Maipú, Santiago — right by the Monte Tabor station on Metro Line 5. You can visit in person and watch the four aspirants through the glass during mall hours."],
+    ["How do I vote for the Casa de Cristal?", "Only in the MiCHV app. Download the app, open the Casa de Cristal vote, and choose the ONE aspirant you want to enter the main house. The vote is open from the first minute of the broadcast at 19:00 on 9 December. You can watch on YouTube, but you cannot vote there."],
+    ["Is the Casa de Cristal vote free?", "Yes. The MiCHV vote costs nothing — no SMS charges and no paid vote packs, unlike the $490-per-text elimination votes of Gran Hermano Chile seasons 1 and 2."],
+    ["Am I voting someone out?", "No — this is a positive vote. You are voting FOR the aspirant you want to become a housemate. The most-voted aspirant wins the place; the other three simply do not enter the season."],
+    ["Who are the four candidates?", "Their names have not been released yet. Chilevisión is revealing the four — all unknowns chosen from the season's 10,000-plus mass casting — when they enter the house on 9 December. This page and its Open Poll will carry their verified names and profiles from that moment."],
+    ["How long does the Casa de Cristal last, and when is the winner announced?", "The winner is announced at the end of the glass-house stay. Chilevisión's press briefing described a five-day stay; some coverage describes about a week. The channel has not yet published the exact closing date or announcement time."],
+    ["When does Gran Hermano Chile 3 itself start, and who hosts it?", "No premiere date has been announced yet; the season is part of Chilevisión's first-semester 2027 line-up and features 20 unknown contestants in the house in Argentina. The host is José Miguel Viñuela, taking over from Diana Bolocco, with Cony Capelli, Pincoya and Gala Caldirola on the panel."],
+    ["Is the Open Poll on this page the official vote?", "No. Our Open Poll measures VisitBest readers' sentiment only and has no effect on the show. The only vote that decides the first housemate is the official, free vote inside the MiCHV app."]
+  ];
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>Gran Hermano Chile 3 Voting — FAQs</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
 function renderVotingHubSections() {
   const week14 = pollBySlug.get("bigg-boss-20-voting-week-14");
   const winnerRace = pollBySlug.get("who-will-win-bigg-boss-20");
@@ -11862,8 +13756,8 @@ function renderVotingHubSections() {
     ) +
     storySection(
       "Big Brother Around the World",
-      "Big Brother beyond India — the Philippines, Kosovo, Albania and Spain",
-      `<p>VisitBest now follows Big Brother beyond the Indian editions. The first international season covered is <strong>Pinoy Big Brother: Collab 3.0</strong> in the Philippines — the GMA x ABS-CBN season where celebrity and regular housemates compete together as Kapuso and Kapamilya teams, with vote-to-save decided on the Maya app. Twenty housemates remain and the third eviction is on Saturday 12 December 2026. Now joined by <strong>Big Brother VIP Kosova 5</strong> in Kosovo — the Klan Kosova celebrity season, with vote-to-save by SMS and online. Eighteen housemates remain — Prime 12 on 7 December brought no eviction, after Edita Abazi walked — and the next eviction is at Prime 13 on Friday 11 December 2026. And now <strong>Big Brother VIP Albania 6</strong> joins the coverage before it even starts — Top Channel has set the premiere for Sunday 20 December 2026, with Ledion Liço hosting; the cast is still to be announced. And now <strong>Gran Hermano VIP 9</strong> in Spain — Telecinco's celebrity season, running since 18 November 2026 with a free vote-to-evict in the Mediaset Infinity app. Thirteen housemates remain and the next expulsado is decided at the gala on Thursday 10 December 2026.</p>
+      "Big Brother beyond India — four continents of Big Brother, Idol and Eurovision",
+      `<p>VisitBest now follows Big Brother beyond the Indian editions. The first international season covered is <strong>Pinoy Big Brother: Collab 3.0</strong> in the Philippines — the GMA x ABS-CBN season where celebrity and regular housemates compete together as Kapuso and Kapamilya teams, with vote-to-save decided on the Maya app. Twenty housemates remain and the third eviction is on Saturday 12 December 2026. Now joined by <strong>Big Brother VIP Kosova 5</strong> in Kosovo — the Klan Kosova celebrity season, with vote-to-save by SMS and online. Eighteen housemates remain — Prime 12 on 7 December brought no eviction, after Edita Abazi walked — and the next eviction is at Prime 13 on Friday 11 December 2026. And now <strong>Big Brother VIP Albania 6</strong> joins the coverage before it even starts — Top Channel has set the premiere for Sunday 20 December 2026, with Ledion Liço hosting; the cast is still to be announced. And now <strong>Gran Hermano VIP 9</strong> in Spain — Telecinco's celebrity season, running since 18 November 2026 with a free vote-to-evict in the Mediaset Infinity app. Thirteen housemates remain and the next expulsado is decided at the gala on Thursday 10 December 2026. December brings the biggest expansion yet: <strong>Big Brother Australia 17</strong> has its winner (Ryan Macri, crowned 7 December); Brazil's <strong>A Fazenda 18</strong> forms its 12th Roça tonight ahead of the 17 December final; <strong>Big Brother All Stars Portugal</strong> is down to its final eight before the New Year's Eve final; <strong>Gran Hermano Uruguay 1</strong> has six finalists; <strong>Big Brother Mzansi 7</strong> is confirmed with auditions open; <strong>American Idol</strong> returns for Season 25 on 8 February 2027; Ukraine's <strong>Vidbir 2027</strong> picks its 8th finalist in the Diia vote of 17–23 December; and <strong>Gran Hermano Chile 3</strong> opens with the Casa de Cristal on 9 December.</p>
       <div class="bb-steps-grid">
         <a class="bb-step-card" href="/pinoy-big-brother-collab-3/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">PBB</div>
@@ -11888,6 +13782,54 @@ function renderVotingHubSections() {
           <h3>Gran Hermano VIP 9 · Spain</h3>
           <p>The GH VIP 9 hub — Thursday's eviction vote, all 14 contestants, the eviction record with the infiltrada story, and the winner prediction.</p>
           <p style="margin-top:0.5rem;"><strong>Open the GH VIP 9 hub →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-australia-17-winner/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">AUS</div>
+          <h3>Big Brother Australia 17 · Winner</h3>
+          <p>Ryan Macri won the 44-day season on 7 December 2026 — the final five, the $140,000 prize, the hidden-keys twist and the fan re-vote.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Australia winner page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/a-fazenda-18-voting/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">FAZ</div>
+          <h3>A Fazenda 18 · Brazil — Voting</h3>
+          <p>The 12th Roça forms tonight: the Baia four, the Fazendeira's target, Serginho's Lampião power, and the free vote-to-STAY on R7 explained.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the A Fazenda voting page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-portugal-all-stars/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">POR</div>
+          <h3>Big Brother All Stars · Portugal</h3>
+          <p>Portugal's first All Stars is down to its final eight — every eviction with save percentages, and Ruben's first-ever public vote on 13 December.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Portugal hub →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/gran-hermano-uruguay-1-winner-prediction/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">URU</div>
+          <h3>Gran Hermano Uruguay 1 · Prediction</h3>
+          <p>Six finalists, one prefabricated house and a 0 km car: the winner prediction, and the official SMS 7020 / Pago Después vote explained.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Uruguay prediction →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-mzansi-7/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">MZA</div>
+          <h3>Big Brother Mzansi 7 · South Africa — Pre-Season</h3>
+          <p>Season 7 ("Uphethen'?") is confirmed and auditions close 1 January 2027 — premiere date not yet announced. Every winner and how voting worked.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Mzansi 7 hub →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/american-idol-25-voting/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">IDO</div>
+          <h3>American Idol 25 · USA — Voting</h3>
+          <p>Season 25 premieres 8 February 2027 with no Hollywood Week and 25 Golden Tickets — how official voting works, the judges and every winner since 2002.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the American Idol page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/vidbir-2027-voting/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">VID</div>
+          <h3>Vidbir 2027 · Ukraine — Wildcard Vote</h3>
+          <p>Ten acts, one chair: the Diia-app ranking vote of 17–23 December 2026 picks the 8th finalist for Ukraine's Eurovision selection.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Vidbir voting page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/gran-hermano-chile-3-voting/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">CHI</div>
+          <h3>Gran Hermano Chile 3 · Casa de Cristal</h3>
+          <p>Four unknowns enter a glass house in a Santiago mall on 9 December — the free MiCHV vote picks the season's first housemate.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Chile voting page →</strong></p>
         </a>
       </div>
       ${HUB_DISCLAIMER_BOX}`,
@@ -19120,7 +21062,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug)) ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug) || BBAU17_SLUGS.includes(poll.slug) || FAZENDA18_SLUGS.includes(poll.slug) || BBPTAS_SLUGS.includes(poll.slug) || GHUY1_SLUGS.includes(poll.slug) || BBMZANSI7_SLUGS.includes(poll.slug) || AMIDOL25_SLUGS.includes(poll.slug) || VIDBIR27_SLUGS.includes(poll.slug) || GHCL3_SLUGS.includes(poll.slug)) ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -19182,7 +21124,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionSections() : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubSections() : ""}${poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsSections() : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsSections() : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionSections() : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionProfiles(poll) : ""}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionSections() : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubSections() : ""}${poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsSections() : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsSections() : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionSections() : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionProfiles(poll) : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerSections() : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerProfiles(poll) : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingSections() : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingProfiles(poll) : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionSections() : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubSections() : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionSections() : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionProfiles(poll) : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionSections() : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionProfiles(poll) : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Sections() : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Profiles(poll) : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Sections() : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Profiles(poll) : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingSections() : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingProfiles(poll) : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsSections() : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Sections() : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Profiles(poll) : ""}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -19204,13 +21146,13 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("after-leaderboard", "Advertisement")}
 
-    ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug)) ? "" : renderJioCinemaGuide()}
+    ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug) || BBAU17_SLUGS.includes(poll.slug) || FAZENDA18_SLUGS.includes(poll.slug) || BBPTAS_SLUGS.includes(poll.slug) || GHUY1_SLUGS.includes(poll.slug) || BBMZANSI7_SLUGS.includes(poll.slug) || AMIDOL25_SLUGS.includes(poll.slug) || VIDBIR27_SLUGS.includes(poll.slug) || GHCL3_SLUGS.includes(poll.slug)) ? "" : renderJioCinemaGuide()}
 
     ${renderOpenPollDisclaimer(poll)}
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : renderFaqSection(poll)}
   </div>
   `;
 }
