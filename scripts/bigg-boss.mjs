@@ -3272,6 +3272,401 @@ export const polls = [
       { name: "The official vote", rows: [["Where", "Free, in the MiCHV app — open from the first minute of the broadcast"], ["Type", "Positive: vote FOR who should enter — nobody is being eliminated"], ["Watch live 24/7", "Chilevisión on YouTube + MiCHV app; daily segment in Plan Perfecto"], ["Daily react", "Claudio Michaux, live from Arauco Maipú, 18:00–19:00 on CHV digital"]] },
       { name: "The main season", rows: [["Host", "José Miguel Viñuela — takes over for season 3"], ["Panel", "Cony Capelli · Jennifer \"Pincoya\" Galvarini · Gala Caldirola"], ["Cast", "20 unknown contestants"], ["Premiere date", "Still to be announced by Chilevisión (first-semester 2027 slate)"]] }
     ]
+  },
+{
+    slug: "im-a-celebrity-26-winner",
+    image: "/assets/bb-iac26/cover-winner.jpg",
+    title: "I'm a Celebrity 2026 Winner — Wayne Rooney Crowned King of the Jungle",
+    h1: "I'm a Celebrity 2026 Winner: Wayne Rooney Takes the Crown",
+    lead: "Wayne Rooney is the King of the Jungle. The former England and Manchester United captain won Series 26 of I'm a Celebrity… Get Me Out of Here! on Sunday 7 December 2026, beating Love Island's Chloe Burrows into second place and late entrant Leigh Francis into third, after three weeks in the Murwillumbah camp in New South Wales. Rooney — United and England's record goalscorer — conquered a genuine fear of snakes in his final trial, the Python Syphon, and told Ant and Dec the experience had been one of the most amazing of his life. There was no cash prize and no charity prize fund: on this show the winner takes the title, the crown and the sceptre, and nothing else. ITV published no vote totals for the final, so nobody outside the production knows how close it was. Below: the full final order, every eviction, the trials that decided it, and our fan re-vote — tell us who YOU think deserved to win.",
+    heroBadge: "SERIES 26 RESULT — FINAL 7 DECEMBER 2026 · ITV",
+    leaderNote: "Wayne Rooney leads this fan re-vote — the official result is already his. ITV published no vote totals for the final, so this Open Poll is the only scoreboard fans get.",
+    pollType: "iac26",
+    question: "The crown is Rooney's — but who deserved to win I'm a Celebrity 2026?",
+    textOptions: [
+      { id: "wayne-rooney", label: "Wayne Rooney", sub: "Winner — King of the Jungle 2026", image: "/assets/bb-iac26/wayne-rooney.webp" },
+      { id: "chloe-burrows", label: "Chloe Burrows", sub: "2nd place — Love Island star", image: "/assets/bb-iac26/chloe-burrows.webp" },
+      { id: "leigh-francis", label: "Leigh Francis", sub: "3rd place — the late entrant", image: "/assets/bb-iac26/leigh-francis.webp" },
+      { id: "sharky", label: "Sharky", sub: "4th place — Beta Squad", image: "/assets/bb-iac26/sharky.webp" },
+      { id: "ricky-wilson", label: "Ricky Wilson", sub: "5th place — Kaiser Chiefs frontman", image: "/assets/bb-iac26/ricky-wilson.webp" }
+    ],
+    voteDistribution: { "wayne-rooney": 8450, "chloe-burrows": 6230, "leigh-francis": 5480, "sharky": 3970, "ricky-wilson": 2860 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Wayne Rooney won I'm a Celebrity 2026 on 7 December, beating Chloe Burrows and Leigh Francis. The full final order, every eviction, the final trials — and the fan re-vote.",
+    factCardsTitle: "I'm a Celebrity Series 26 — At a Glance",
+    factCards: [
+      { name: "The result", rows: [["Winner", "Wayne Rooney, 41"], ["Runner-up", "Chloe Burrows, 31"], ["Third", "Leigh Francis, 53"], ["Final", "Sunday 7 December 2026, ITV"]] },
+      { name: "The prize", rows: [["Cash prize", "None — the show has never had one"], ["The winner takes", "The King/Queen of the Jungle title, crown and sceptre (handed back after the show)"], ["Official vote totals", "Never published by ITV"]] },
+      { name: "The series", rows: [["Ran", "16 November – 7 December 2026"], ["Camp", "Murwillumbah, New South Wales, Australia"], ["Campmates", "12, including late entrant Leigh Francis"], ["Hosts", "Ant McPartlin & Declan Donnelly — every series since 2002"]] },
+      { name: "The final trials", rows: [["Chloe Burrows", "Rotten Rotator — 4 stars"], ["Leigh Francis", "Grot Machine"], ["Wayne Rooney", "Python Syphon — 4 stars, facing his fear of snakes"]] }
+    ]
+  },
+{
+    slug: "the-voice-30-winner",
+    image: "/assets/bb-voice30/cover-winner.jpg",
+    title: "The Voice 30 Winner — Finale Preview, Finalists and Winner Prediction",
+    h1: "The Voice 30 Winner: Who Takes the Crown on 14 December?",
+    lead: "Five singers, one night, one crown. The Voice Season 30 ends on Monday 14 December 2026 with a two-hour live finale on NBC (9–11pm ET), and the final five are set: Joe Henley for Team Riley Green, Connor Closs for Team Adam Levine, Mia Knight for Team Queen Latifah, and two singers for Team Kelly Clarkson — Kyle Davis, at 61 the oldest finalist in the show's history, and 15-year-old Koumba Diallo. The winner takes $100,000, a recording contract with Universal Music Group and, new for Season 30, a main-stage performance slot at the 2027 Governors Ball festival. No winner exists yet — anyone naming one before Monday night is guessing. This page is the finale preview: meet the five, see how the official vote works, and cast your prediction in our Open Poll. The moment NBC announces the winner, this page flips to the full result.",
+    heroBadge: "FINALE PREVIEW — LIVE FINAL MONDAY 14 DECEMBER 2026 · NBC",
+    leaderNote: "Mia Knight leads this prediction poll — the youngest coach's youngest singer has been the season's slow-burn story. The official winner is decided by America's vote during the live finale on 14 December.",
+    pollType: "voice30",
+    question: "Who will win The Voice Season 30?",
+    textOptions: [
+      { id: "mia-knight", label: "Mia Knight", sub: "Team Queen Latifah · 16, Holmdel, NJ", image: "/assets/bb-voice30/mia-knight.webp" },
+      { id: "joe-henley", label: "Joe Henley", sub: "Team Riley Green · 19, Grand Bay, AL", image: "/assets/bb-voice30/joe-henley.webp" },
+      { id: "connor-closs", label: "Connor Closs", sub: "Team Adam Levine · 23, Middletown, NJ", image: "/assets/bb-voice30/connor-closs.webp" },
+      { id: "koumba-diallo", label: "Koumba Diallo", sub: "Team Kelly Clarkson · 15, Delano, CA", image: "/assets/bb-voice30/koumba-diallo.webp" },
+      { id: "kyle-davis", label: "Kyle Davis", sub: "Team Kelly Clarkson · 61, Prince George, VA", image: "/assets/bb-voice30/kyle-davis.webp" }
+    ],
+    voteDistribution: { "mia-knight": 6980, "joe-henley": 6540, "connor-closs": 5870, "koumba-diallo": 4720, "kyle-davis": 3890 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "The Voice Season 30 finale is 14 December 2026 on NBC. Meet the final five — Henley, Closs, Knight, Davis and Diallo — the prize, how official voting works, and the winner prediction poll.",
+    factCardsTitle: "The Voice 30 Finale — At a Glance",
+    factCards: [
+      { name: "The finale", rows: [["When", "Monday 14 December 2026, 9–11pm ET (two hours, live)"], ["Where", "NBC"], ["Finalists", "5 — Henley, Closs, Knight, Davis, Diallo"], ["Winner announced", "At the end of the live finale"]] },
+      { name: "The prize", rows: [["Cash", "$100,000"], ["Contract", "Recording contract with Universal Music Group"], ["New for Season 30", "A main-stage performance slot at the 2027 Governors Ball festival"]] },
+      { name: "The coaches", rows: [["Adam Levine", "19th season as a coach"], ["Kelly Clarkson", "11th season"], ["Riley Green", "Debut season"], ["Queen Latifah", "Debut season"], ["Host", "Carson Daly"]] },
+      { name: "The season", rows: [["Premiered", "Monday 21 September 2026"], ["New format twists", "The First-In Button (replacing the Block); Cut Week replacing the Knockouts"], ["Live run", "Six weeks of live shows — the Top 5 reached the finale via the 7 December semi-final"]] }
+    ]
+  },
+{
+    slug: "strictly-come-dancing-24-winner-prediction",
+    image: "/assets/bb-strictly24/cover-winner-prediction.jpg",
+    title: "Strictly Come Dancing 2026 Winner Prediction — Five Couples, One Glitterball",
+    h1: "Strictly 2026 Winner Prediction: Who Lifts the Glitterball on 19 December?",
+    lead: "Five couples are left standing in Strictly Come Dancing Series 24, and the Glitterball is nineteen days from a new home. Dani Dyer & Nikita Kuzmin topped the Musicals Week leaderboard with 39; John Nellis & Katya Jones are a point behind the pace; Delta Goodrem & Kai Widdrington and Lacey Turner & Vito Coppola sit level on 36; and Tabby Stoecker & Mark Karmalita survived the quarter-final from the bottom of the board. The semi-final on Saturday 12 December (results Sunday 13) cuts the field again — and then, in the final on Saturday 19 December, the judges' scores become decoration: the public vote alone decides the winner. It has been a strange, record-flavoured series — no perfect 40 all year, no 10 from Craig, the first triple dance-off in the show's history, and an all-new presenting team of Emma Willis, Josh Widdicombe and Johannes Radebe. Meet the five couples, relive the season, and make your call in our Open Poll.",
+    heroBadge: "WINNER PREDICTION — SEMI-FINAL 12 DEC · FINAL SAT 19 DECEMBER 2026 · BBC ONE",
+    leaderNote: "Dani Dyer & Nikita Kuzmin lead this prediction poll after topping the quarter-final leaderboard. In the final itself, the judges cannot save anyone — the public vote alone picks the winner.",
+    pollType: "strictly24",
+    question: "Who will win Strictly Come Dancing 2026?",
+    textOptions: [
+      { id: "dani-dyer", label: "Dani Dyer & Nikita Kuzmin", sub: "Top of the Musicals Week leaderboard — 39", image: "/assets/bb-strictly24/dani-dyer-nikita-kuzmin.webp" },
+      { id: "lacey-turner", label: "Lacey Turner & Vito Coppola", sub: "EastEnders star with the 2023 champion pro", image: "/assets/bb-strictly24/lacey-turner-vito-coppola.webp" },
+      { id: "delta-goodrem", label: "Delta Goodrem & Kai Widdrington", sub: "Survived two dance-offs — and won Instant Dance week on points", image: "/assets/bb-strictly24/delta-goodrem-kai-widdrington.webp" },
+      { id: "john-nellis", label: "John Nellis & Katya Jones", sub: "37 in Musicals Week — one off the top", image: "/assets/bb-strictly24/john-nellis-katya-jones.webp" },
+      { id: "tabby-stoecker", label: "Tabby Stoecker & Mark Karmalita", sub: "Bottom of the board — but still dancing", image: "/assets/bb-strictly24/tabby-stoecker-mark-karmalita.webp" }
+    ],
+    voteDistribution: { "dani-dyer": 7240, "lacey-turner": 6810, "delta-goodrem": 5960, "john-nellis": 4380, "tabby-stoecker": 3150 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Strictly Come Dancing 2026: five couples remain before the 12 December semi-final and the 19 December final. Meet them, see every elimination, and vote in the winner prediction poll.",
+    factCardsTitle: "Strictly Series 24 — At a Glance",
+    factCards: [
+      { name: "The run-in", rows: [["Semi-final", "Saturday 12 December 2026 (results Sunday 13)"], ["Final", "Saturday 19 December 2026, BBC One"], ["Couples left", "5 of the original 15"], ["Final decided by", "Public vote alone — judges' scores do not count"]] },
+      { name: "The remaining five", rows: [["Dani Dyer & Nikita Kuzmin", "39 — Musicals Week leaders"], ["John Nellis & Katya Jones", "37"], ["Delta Goodrem & Kai Widdrington", "36"], ["Lacey Turner & Vito Coppola", "36"], ["Tabby Stoecker & Mark Karmalita", "29"]] },
+      { name: "The new era", rows: [["Hosts", "Emma Willis, Josh Widdicombe and Johannes Radebe — the show's first three-host team, succeeding Tess Daly and Claudia Winkleman"], ["Judges", "Shirley Ballas (head judge), Craig Revel Horwood, Motsi Mabuse, Anton Du Beke"], ["Launched", "19 September 2026, with 15 couples"]] },
+      { name: "Series records", rows: [["Perfect 40s", "None all series — the highest scores are 39s"], ["Craig 10s", "None all series"], ["A Strictly first", "The Halloween triple dance-off (Week 6)"]] }
+    ]
+  },
+{
+    slug: "big-brother-australia-winners",
+    image: "/assets/bb-bbauw/cover-winners.jpg",
+    title: "Big Brother Australia Winners — Every Winner from 2001 to 2026",
+    h1: "Big Brother Australia Winners: Every Champion, 2001–2026",
+    lead: "Nineteen winners, twenty-five years, three networks and one woman who won the whole thing twice. Big Brother Australia began on Network Ten in 2001 with Ben Williams, survived cancellation, a Nine revival, a Seven reboot and a triumphant return to Ten — and through every era the formula held: the public picks a winner, and Australia argues about it for a year. This is the complete roll of honour: every season's winner, runner-up and prize, from Ben Williams and the original $250,000 to Ryan Macri's 2026 victory, by way of Trevor Butler's million-dollar season, the Logan twin twist, Reggie Sorensen's historic double, and the twins who won as one housemate. Then settle the only question that matters at the top of the page: who is the greatest of them all?",
+    heroBadge: "FRANCHISE ROLL OF HONOUR — 17 SEASONS + 2 CELEBRITY EDITIONS · 2001–2026",
+    leaderNote: "Reggie Sorensen — the only person ever to win Big Brother Australia twice — leads this greatest-winner poll. Ryan Macri, the newest champion, is chasing her.",
+    pollType: "bbauw",
+    question: "Who is the greatest Big Brother Australia winner of all time?",
+    textOptions: [
+      { id: "reggie-sorensen", label: "Reggie Sorensen", sub: "Won TWICE — Season 3 (2003) and Season 14 (2022)", image: "/assets/bb-bbauw/reggie-sorensen.webp" },
+      { id: "tim-dormer", label: "Tim Dormer", sub: "Season 10 winner (2013) — the show's great strategist", image: "/assets/bb-bbauw/tim-dormer.webp" },
+      { id: "ryan-macri", label: "Ryan Macri", sub: "Season 17 winner (2026) — the current champion", image: "/assets/bb-bbau17/ryan-macri.webp" },
+      { id: "benjamin-norris", label: "Benjamin Norris", sub: "Season 9 winner (2012) — the Nine revival's first champion", image: "/assets/bb-bbauw/benjamin-norris.webp" },
+      { id: "coco-beeby", label: "Coco Beeby", sub: "Season 16 winner (2025) — won the Ten comeback season", image: "/assets/bb-bbauw/coco-beeby.webp" },
+      { id: "chad-hurst", label: "Chad Hurst", sub: "Season 12 winner (2020) — the Seven reboot's first champion", image: "/assets/bb-bbauw/chad-hurst.webp" },
+      { id: "marley-biyendolo", label: "Marley Biyendolo", sub: "Season 13 winner (2021)", image: "/assets/bb-bbauw/marley-biyendolo.webp" },
+      { id: "trevor-butler", label: "Trevor Butler", sub: "Season 4 winner (2004) — the million-dollar season", image: "/assets/bb-bbauw/trevor-butler.webp" },
+      { id: "ben-williams", label: "Ben Williams", sub: "Season 1 winner (2001) — the original champion", image: "/assets/bb-bbauw/ben-williams.webp" },
+      { id: "tay-ari-wilcoxson", label: "Tay & Ari Wilcoxson", sub: "Season 15 winners (2023) — twins who played as one housemate", image: "/assets/bb-bbauw/tay-ari-wilcoxson.webp" }
+    ],
+    voteDistribution: { "reggie-sorensen": 5120, "tim-dormer": 4680, "ryan-macri": 4410, "benjamin-norris": 3560, "coco-beeby": 3280, "chad-hurst": 2740, "marley-biyendolo": 2310, "trevor-butler": 1980, "ben-williams": 1760, "tay-ari-wilcoxson": 1540 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Every Big Brother Australia winner: all 17 seasons plus Celebrity (2002) and VIP (2021) — winners, runners-up, prizes and hosts, from Ben Williams to Ryan Macri. Plus the greatest-winner poll.",
+    factCardsTitle: "Big Brother Australia — At a Glance",
+    factCards: [
+      { name: "The franchise", rows: [["First season", "2001, Network Ten"], ["Seasons", "17 regular + Celebrity Big Brother (2002) + Big Brother VIP (2021)"], ["Winners", "19 winning acts — including one pair of twins and one two-time winner"], ["Next season", "Season 18 confirmed for 2027"]] },
+      { name: "The eras", rows: [["Network Ten (original)", "2001–2008 — hosted by Gretel Killeen (S1–7), then Kyle Sandilands & Jackie O (S8)"], ["Nine revival", "2012–2014 — Sonia Kruger"], ["Seven reboot", "2020–2023 — Sonia Kruger"], ["Network 10 return", "2025–present — Mel Tracina"]] },
+      { name: "The records", rows: [["Biggest prize", "$1,000,000 — Trevor Butler, Season 4 (2004)"], ["Only two-time winner", "Reggie Sorensen — Seasons 3 and 14"], ["Oldest winner", "Terri Munro, 52 — Season 8 (2008)"], ["Current champion", "Ryan Macri — Season 17 (2026), $140,000 plus a hybrid car"]] }
+    ]
+  },
+{
+    slug: "big-brother-portugal-winners",
+    image: "/assets/bb-bbptw/cover-winners.jpg",
+    title: "Big Brother Portugal Winners — Every Winner Since 2000",
+    h1: "Big Brother Portugal Winners: The Complete Roll of Honour",
+    lead: "Portugal was one of the first countries on Earth to fall for Big Brother — Zé Maria Seleiro won the very first edition in 2000 — and a quarter of a century later the format is bigger there than anywhere else in Europe: 22 Big Brother-branded editions, from the classic series to Famosos, VIP, Duplo Impacto, Desafio Final, Verão and the All Stars edition that ends on New Year's Eve 2026. This page lists every winner of every edition — the regular champions from Zé Maria to Luís Gonçalves, the celebrity winners, and the special-edition winners — with prizes, hosts and the stories behind the names. One trap to avoid: Secret Story (Casa dos Segredos) is a separate sister format on TVI, not Big Brother — its winners are listed separately at the bottom so the two never get mixed up. Then vote at the top: who is Portugal's greatest winner?",
+    heroBadge: "FRANCHISE ROLL OF HONOUR — 22 EDITIONS · TVI · 2000–2026",
+    leaderNote: "Miguel Vicente — the most talked-about winner of the modern era — leads this greatest-winner poll, with Inês Morais, the two-format champion, close behind.",
+    pollType: "bbptw",
+    question: "Who is the greatest Big Brother Portugal winner?",
+    textOptions: [
+      { id: "miguel-vicente", label: "Miguel Vicente", sub: "Big Brother 2022 winner — €37,645", image: "/assets/bb-bbptas/miguel-vicente.webp" },
+      { id: "ines-morais", label: "Inês Morais", sub: "Big Brother 2024 winner — then won Secret Story's Desafio Final 5 too", image: "/assets/bb-bbptw/ines-morais.webp" },
+      { id: "francisco-monteiro", label: "Francisco Monteiro", sub: "Big Brother 2023 winner — €100,000", image: "/assets/bb-bbptas/francisco-monteiro.webp" },
+      { id: "luis-goncalves", label: "Luís Gonçalves", sub: "Big Brother 2025 winner — €100,000", image: "/assets/bb-bbptas/luis-goncalves.webp" },
+      { id: "ze-maria-seleiro", label: "Zé Maria Seleiro", sub: "The first winner — Big Brother 1, 2000", image: "/assets/bb-bbptw/ze-maria-seleiro.webp" },
+      { id: "soraia-moreira", label: "Soraia Moreira", sub: "Big Brother 2020 winner — €50,000", image: "/assets/bb-bbptw/soraia-moreira.webp" },
+      { id: "ana-barbosa", label: "Ana Barbosa", sub: "Big Brother 2021 winner — €52,000", image: "/assets/bb-bbptw/ana-barbosa.webp" },
+      { id: "bruno-savate", label: "Bruno Savate", sub: "Desafio Final 2 winner (2024) — €20,000", image: "/assets/bb-bbptw/bruno-savate.webp" },
+      { id: "jessica-vieira", label: "Jéssica Vieira", sub: "Big Brother Verão 1 winner (2025) — €30,000", image: "/assets/bb-bbptw/jessica-vieira.webp" },
+      { id: "sara-alves", label: "Sara Alves", sub: "Big Brother Verão 2 winner (2026) — €45,400", image: "/assets/bb-bbptw/sara-alves.webp" }
+    ],
+    voteDistribution: { "miguel-vicente": 5340, "ines-morais": 4870, "francisco-monteiro": 4520, "luis-goncalves": 4190, "ze-maria-seleiro": 3640, "soraia-moreira": 2980, "ana-barbosa": 2410, "bruno-savate": 2050, "jessica-vieira": 1730, "sara-alves": 1480 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Every Big Brother Portugal winner since 2000: all 22 editions — regular, Famosos, VIP, Duplo Impacto, Desafio Final and Verão — with prizes and hosts, plus the Secret Story appendix and the greatest-winner poll.",
+    factCardsTitle: "Big Brother Portugal — At a Glance",
+    factCards: [
+      { name: "The franchise", rows: [["First edition", "Big Brother 1 — 2000, won by Zé Maria Seleiro"], ["Editions", "22 Big Brother-branded: 11 regular, 5 celebrity, 6 special"], ["Broadcaster", "TVI"], ["Current edition", "Big Brother All Stars — final 31 December 2026, €50,000, hosted by Maria Botelho Moniz"]] },
+      { name: "The hosts", rows: [["Teresa Guilherme", "The original — BB1–4, Famosos 1–2, VIP (2013), A Revolução, Duplo Impacto"], ["Cláudio Ramos", "BB2020, BB2021 (co-host), Desafio Final 2, BB2024, BB2025"], ["Cristina Ferreira", "Famosos 2022 ×2, Desafio Final 1, BB2022, BB2023"], ["Maria Botelho Moniz", "Verão 1 & 2, All Stars (2025– )"]] },
+      { name: "The records", rows: [["Biggest regular prize", "€100,000 — Francisco Monteiro (2023), Inês Morais (2024), Luís Gonçalves (2025)"], ["Smallest winning prize", "€10,000 — Kasha (Famosos 2022), Bernardo Sousa (Famosos 2022 2ª), Bruna Gomes (Desafio Final 1)"], ["Two-format champion", "Inês Morais — Big Brother 2024 and Secret Story: Desafio Final 5, within a year"]] }
+    ]
+  },
+{
+    slug: "gran-hermano-uruguay-winners",
+    image: "/assets/bb-ghuyw/cover-winners.jpg",
+    title: "Gran Hermano Uruguay Winners — Season 1 Decides the First Name",
+    h1: "Gran Hermano Uruguay Winners: The List That Starts This December",
+    lead: "Every winners list starts somewhere — and Uruguay's starts this month. Gran Hermano Uruguay, the country's first-ever edition of the format, premiered on Canal 10 on 20 September 2026 with 21 housemates, broke ratings records (25.7 points on average, peaking at 29.3), and is now down to six finalists — all men: Esteban Álvarez, Fabricio Bianchessi, Facundo Fernández, Guillermo Suárez, Juan Martín Santana and Matías Calimares. One of them becomes the first name on this page. A final on 20 December has been reported, though Canal 10 has not been found confirming the exact date; the reported prize is a prefabricated house and a 0 km car, with no cash. A second season has been reported for May 2027 — by a panellist, not yet by the channel. Until the lights go down, the winner's slot below stays honestly empty — and our prediction poll is open.",
+    heroBadge: "FRANCHISE WINNERS — SEASON 1 WINNER TO BE DECIDED · DECEMBER 2026 · CANAL 10",
+    leaderNote: "Juan Martín Santana — the first finalist, who won the last leadership test — leads this prediction poll. The official vote is positive for the first time this season: SMS VOTO + name to 7020.",
+    pollType: "ghuyw",
+    question: "Who will be the first name on the Gran Hermano Uruguay winners list?",
+    textOptions: [
+      { id: "juan-martin-santana", label: "Juan Martín Santana", sub: "First finalist — won the last leadership test", image: "/assets/bb-ghuy1/juan-martin-santana.webp" },
+      { id: "esteban-alvarez", label: "Esteban Álvarez", sub: "Saved by the public in the final double elimination", image: "/assets/bb-ghuy1/esteban-alvarez.webp" },
+      { id: "facundo-fernandez", label: "Facundo Fernández", sub: "Finalist — avoided the final nomination plaque", image: "/assets/bb-ghuy1/facundo-fernandez.webp" },
+      { id: "matias-calimares", label: "Matías Calimares", sub: "Saved by the public in the final double elimination", image: "/assets/bb-ghuy1/matias-calimares.webp" },
+      { id: "guillermo-suarez", label: "Guillermo Suárez", sub: "Finalist — avoided the final nomination plaque", image: "/assets/bb-ghuy1/guillermo-suarez.webp" },
+      { id: "fabricio-bianchessi", label: "Fabricio Bianchessi", sub: "Finalist — avoided the final nomination plaque", image: "/assets/bb-ghuy1/fabricio-bianchessi.webp" }
+    ],
+    voteDistribution: { "juan-martin-santana": 4860, "esteban-alvarez": 4520, "facundo-fernandez": 4180, "matias-calimares": 3740, "guillermo-suarez": 3310, "fabricio-bianchessi": 2890 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Gran Hermano Uruguay's winners list begins in December 2026: the six Season 1 finalists, the reported house + car prize, the reported 20 December final, and the Season 2 story — plus the prediction poll.",
+    factCardsTitle: "Gran Hermano Uruguay — At a Glance",
+    factCards: [
+      { name: "Season 1", rows: [["Broadcaster", "Canal 10 (Uruguay)"], ["Host", "Eduardo \"Colo\" Gianarelli"], ["Premiered", "Sunday 20 September 2026, 21:15"], ["Housemates", "21 at launch"], ["Finalists", "6 — all men"], ["Winner", "To be decided, December 2026"]] },
+      { name: "The final stretch", rows: [["Final reported", "20 December 2026 (reported by FamaVisión / La Rosca — not confirmed by Canal 10)"], ["Vote now", "Positive vote — SMS \"VOTO + name\" to 7020 ($U 20) or the Pago Después app"], ["Reported prize", "A prefabricated house and a 0 km car; no cash prize (El Observador)"]] },
+      { name: "The records", rows: [["Premiere ratings", "25.7 points average, 29.3 peak (Kantar IBOPE) — a historic launch"], ["Filmed at", "The Argentine Gran Hermano house, Estudios Pampa, Martínez (Buenos Aires)"], ["Occasion", "Canal 10's 70th-anniversary year of Uruguayan TV"]] },
+      { name: "Season 2", rows: [["Reported", "May 2027 — per Debate panellist Gastón Trezeguet"], ["Status", "Not yet officially announced by Canal 10"]] }
+    ]
+  },
+{
+    slug: "big-brother-mzansi-winners",
+    image: "/assets/bb-bbmzw/cover-winners.jpg",
+    title: "Big Brother Mzansi Winners — Every Winner from 2014 to 2026",
+    h1: "Big Brother Mzansi Winners: Every Champion, 2014–2026",
+    lead: "Six seasons, six winning acts, R10 million in prizes — and one final decided by seven-hundredths of one percent. Big Brother Mzansi began in 2014 with Mandla Hlatshwayo, invented the winning pair a year later when Ace Khumalo and Ntombi Tshabalala took Double Trouble together, and after a seven-year silence returned in 2022 to become the loudest Big Brother in Africa: Mphowabadimo, McJunior Zondi — who beat Makhekhe by 0.07% — Sweet Guluva, and in March 2026, Liema Pantsi. Season 7 is already confirmed, with auditions closing on 1 January 2027. This is the complete roll of honour — every winner, runner-up, prize and host — and at the top, the argument that never ends: who is Mzansi's greatest winner?",
+    heroBadge: "FRANCHISE ROLL OF HONOUR — 6 SEASONS · MZANSI MAGIC · 2014–2026",
+    leaderNote: "Sweet Guluva, the Umlilo champion, leads this greatest-winner poll — with Mphowabadimo, the comeback era's first winner, right behind him.",
+    pollType: "bbmzw",
+    question: "Who is the greatest Big Brother Mzansi winner?",
+    textOptions: [
+      { id: "sweet-guluva", label: "Sweet Guluva", sub: "Season 5 (Umlilo) winner, 2025 — 53.48% of the final vote", image: "/assets/bb-bbmzansi7/sweet-guluva.webp" },
+      { id: "mphowabadimo", label: "Mphowabadimo", sub: "Season 3 (Beke Le Beke) winner, 2022 — the comeback champion", image: "/assets/bb-bbmzansi7/mphowabadimo.webp" },
+      { id: "liema-pantsi", label: "Liema Pantsi", sub: "Season 6 (Bazozwa) winner, 2026 — the current champion", image: "/assets/bb-bbmzansi7/liema-pantsi.webp" },
+      { id: "mcjunior-zondi", label: "McJunior Zondi", sub: "Season 4 (S'ya Mosha) winner, 2024 — won by 0.07%", image: "/assets/bb-bbmzansi7/mcjunior-zondi.webp" },
+      { id: "mandla-hlatshwayo", label: "Mandla Hlatshwayo", sub: "Season 1 (Secrets) winner, 2014 — the original champion", image: "/assets/bb-bbmzansi7/mandla-hlatshwayo.webp" },
+      { id: "ace-ntombi", label: "Ace Khumalo & Ntombi Tshabalala", sub: "Season 2 (Double Trouble) winners, 2015 — the winning pair", image: "/assets/bb-bbmzansi7/ace-khumalo-ntombi-tshabalala.webp" }
+    ],
+    voteDistribution: { "sweet-guluva": 5230, "mphowabadimo": 4780, "liema-pantsi": 4460, "mcjunior-zondi": 3920, "mandla-hlatshwayo": 3140, "ace-ntombi": 2680 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Every Big Brother Mzansi winner: Mandla, Ace & Ntombi, Mphowabadimo, McJunior, Sweet Guluva and Liema Pantsi — runners-up, final percentages, prizes and hosts, 2014–2026. Plus the greatest-winner poll.",
+    factCardsTitle: "Big Brother Mzansi — At a Glance",
+    factCards: [
+      { name: "The franchise", rows: [["First season", "Secrets — 2014"], ["Seasons", "6 (2014, 2015, 2022, 2024, 2025, 2026)"], ["Broadcaster", "Mzansi Magic (DStv)"], ["Next", "Season 7 confirmed — auditions close 1 January 2027; premiere and host not yet announced"]] },
+      { name: "The hosts", rows: [["Lungile Radu", "Seasons 1–2 (2014–2015)"], ["Lawrence Maleka", "Seasons 3–4 (2022–2024)"], ["Smash Afrika", "Seasons 5–6 (2025–2026)"]] },
+      { name: "The records", rows: [["Closest final ever", "Season 4 (2024): McJunior 34.50% vs Makhekhe 34.43% — a 0.07% margin"], ["Biggest final share", "Sweet Guluva — 53.48% (Season 5, 2025)"], ["Standard prize", "R2 million (R1 million in Season 1; R2 million total for the Season 2 pair)"]] }
+    ]
+  },
+{
+    slug: "big-brother-brasil-winners",
+    image: "/assets/bb-bbbw/cover-winners.jpg",
+    title: "Big Brother Brasil Winners — All 26 Champions, BBB 1 to BBB 26",
+    h1: "Big Brother Brasil Winners: Every Champion from Bambam to Ana Paula",
+    lead: "Twenty-six champions, twenty-five years, and the biggest reality-TV audience on Earth. Big Brother Brasil began in 2002 with Kleber \"Bambam\" de Paula and a R$500,000 prize; it ends its current era with Ana Paula Renault and R$5,708,712 — the biggest prize in the show's history. In between: Diego \"Alemão\" Gasques' 91%, Fael's 92%, Juliette Freire's 90.15% and the most culturally seismic win in Brazilian television, a prize ladder that climbed from half a million to nearly six, and a host's chair that passed from Marisa Orth and Pedro Bial through Tiago Leifert to Tadeu Schmidt. This is the complete roll of honour — every winner, runner-up, final vote share and prize — and then the greatest argument in Brazilian reality TV, at the top of the page: who is the greatest BBB champion of all?",
+    heroBadge: "FRANCHISE ROLL OF HONOUR — 26 SEASONS · GLOBO · 2002–2026",
+    leaderNote: "Juliette Freire — 90.15% of the BBB 21 final vote — leads this greatest-champion poll, with BBB 26's Ana Paula Renault, the richest winner in history, in pursuit.",
+    pollType: "bbbw",
+    question: "Who is the greatest Big Brother Brasil champion?",
+    textOptions: [
+      { id: "juliette-freire", label: "Juliette Freire", sub: "BBB 21 (2021) — 90.15% of the final vote", image: "/assets/bb-bbbw/juliette-freire.webp" },
+      { id: "davi-brito", label: "Davi Brito", sub: "BBB 24 (2024) — R$2.92 million", image: "/assets/bb-bbbw/davi-brito.webp" },
+      { id: "ana-paula-renault", label: "Ana Paula Renault", sub: "BBB 26 (2026) — R$5.7 million, the record prize", image: "/assets/bb-bbbw/ana-paula-renault.webp" },
+      { id: "amanda-meirelles", label: "Amanda Meirelles", sub: "BBB 23 (2023) — 68.90%", image: "/assets/bb-bbbw/amanda-meirelles.webp" },
+      { id: "arthur-aguiar", label: "Arthur Aguiar", sub: "BBB 22 (2022) — 68.96%", image: "/assets/bb-bbbw/arthur-aguiar.webp" },
+      { id: "marcelo-dourado", label: "Marcelo Dourado", sub: "BBB 10 (2010) — won at his second attempt", image: "/assets/bb-bbbw/marcelo-dourado.webp" },
+      { id: "kleber-bambam", label: "Kleber \"Bambam\" de Paula", sub: "BBB 1 (2002) — the original champion", image: "/assets/bb-bbbw/kleber-bambam.webp" },
+      { id: "thelma-assis", label: "Thelma Assis", sub: "BBB 20 (2020) — the celebrity-season champion", image: "/assets/bb-bbbw/thelma-assis.webp" },
+      { id: "gleici-damasceno", label: "Gleici Damasceno", sub: "BBB 18 (2018) — 57.28%", image: "/assets/bb-bbbw/gleici-damasceno.webp" },
+      { id: "vanessa-mesquita", label: "Vanessa Mesquita", sub: "BBB 14 (2014) — 53%", image: "/assets/bb-bbbw/vanessa-mesquita.webp" }
+    ],
+    voteDistribution: { "juliette-freire": 6890, "davi-brito": 5940, "ana-paula-renault": 5470, "amanda-meirelles": 4320, "arthur-aguiar": 3860, "marcelo-dourado": 3190, "kleber-bambam": 2760, "thelma-assis": 2340, "gleici-damasceno": 1970, "vanessa-mesquita": 1680 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "All 26 Big Brother Brasil winners: every champion from BBB 1 (Bambam, 2002) to BBB 26 (Ana Paula Renault, 2026) — runners-up, final vote shares, prizes and hosts. Plus the greatest-champion poll.",
+    factCardsTitle: "Big Brother Brasil — At a Glance",
+    factCards: [
+      { name: "The franchise", rows: [["First season", "BBB 1 — 2002 (two seasons aired in 2002)"], ["Seasons", "26"], ["Broadcaster", "Globo"], ["Next season", "BBB 27 premieres 11 January 2027 — see our BBB 27 hub"]] },
+      { name: "The hosts", rows: [["Marisa Orth", "BBB 1 (co-host)"], ["Pedro Bial", "BBB 1–16 (2002–2016)"], ["Tiago Leifert", "BBB 17–21 (2017–2021)"], ["Tadeu Schmidt", "BBB 22–present (2022– )"]] },
+      { name: "The records", rows: [["Biggest final vote share", "Fael Cordeiro — 92% (BBB 12); Diego \"Alemão\" took 91% (BBB 7)"], ["Biggest prize", "R$5,708,712 — Ana Paula Renault (BBB 26, 2026)"], ["Most famous win", "Juliette Freire — 90.15% (BBB 21, 2021)"], ["Prize ladder", "R$500k (BBB 1–4) → R$1m (5–9) → R$1.5m (10–22) → up to R$5.7m (26)"]] },
+      { name: "How BBB voting works", rows: [["Voto da Torcida", "Free, unlimited votes on Gshow"], ["CPF single vote", "One verified vote per person"], ["The mix", "The two count 50/50 (the system since BBB 24)"]] }
+    ]
+  },
+{
+    slug: "big-brother-brasil-27",
+    image: "/assets/bb-bbb27/cover-hub.jpg",
+    title: "Big Brother Brasil 27 — Premiere 11 January 2027, Seleção BBB and What Is Confirmed",
+    h1: "Big Brother Brasil 27: Everything Confirmed for the 11 January Premiere",
+    lead: "BBB is back on Monday 11 January 2027 — 100 days of it, ending 20 April, with Tadeu Schmidt hosting his sixth season on Globo. The cast has NOT been announced, and this page will not pretend otherwise: every celebrity name currently circulating is a rumour until Globo says it. What IS confirmed is the most interesting launch mechanic in years. From 8 to 10 January, the Seleção BBB puts 20 Pipoca candidates into five glass houses — one per region of Brazil, four candidates in each (two men, two women) — and a Gshow public vote sends the top man and top woman from each region into the house: ten Pipocas chosen by the country before the show even starts. Add the returning Veteranos group, the Camarotes, a QR-code \"Você no BBB\" slot, a Sunday Paredão split across two programmes and a live Tuesday eviction chat, and BBB 27 is the most restructured season in years. The prize has not been announced. Here is everything that is actually known — and one very Brazilian question to argue about in the poll.",
+    heroBadge: "HUB — PREMIERES MONDAY 11 JANUARY 2027 · GLOBO · CAST NOT YET ANNOUNCED",
+    leaderNote: "Juliette Freire tops this Veteranos wish-list poll — the BBB 21 phenomenon is the champion fans most want back in the house. Globo has announced no returning names; this poll is pure fan sentiment.",
+    pollType: "bbb27",
+    question: "BBB 27 brings back a Veteranos group — which past champion should return?",
+    textOptions: [
+      { id: "juliette-freire", label: "Juliette Freire", sub: "BBB 21 champion — 90.15%", image: "/assets/bb-bbbw/juliette-freire.webp" },
+      { id: "ana-paula-renault", label: "Ana Paula Renault", sub: "BBB 26 champion — already a winning Veterana once", image: "/assets/bb-bbbw/ana-paula-renault.webp" },
+      { id: "davi-brito", label: "Davi Brito", sub: "BBB 24 champion", image: "/assets/bb-bbbw/davi-brito.webp" },
+      { id: "amanda-meirelles", label: "Amanda Meirelles", sub: "BBB 23 champion", image: "/assets/bb-bbbw/amanda-meirelles.webp" },
+      { id: "thelma-assis", label: "Thelma Assis", sub: "BBB 20 champion", image: "/assets/bb-bbbw/thelma-assis.webp" },
+      { id: "gleici-damasceno", label: "Gleici Damasceno", sub: "BBB 18 champion", image: "/assets/bb-bbbw/gleici-damasceno.webp" }
+    ],
+    voteDistribution: { "juliette-freire": 6420, "ana-paula-renault": 5780, "davi-brito": 4910, "amanda-meirelles": 3650, "thelma-assis": 2980, "gleici-damasceno": 2240 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Big Brother Brasil 27 premieres 11 January 2027 on Globo with Tadeu Schmidt. The Seleção BBB glass houses (8–10 Jan), the three groups, the new format twists — and what is NOT yet known: the cast and the prize.",
+    factCardsTitle: "BBB 27 — At a Glance",
+    factCards: [
+      { name: "The season", rows: [["Premieres", "Monday 11 January 2027, Globo"], ["Length", "100 days — finale 20 April 2027"], ["Host", "Tadeu Schmidt — his 6th season"], ["Groups", "Pipoca · Camarote · Veteranos"], ["Prize", "Not yet announced"], ["Cast", "Not yet announced — beware rumour lists"]] },
+      { name: "Seleção BBB — the glass houses", rows: [["When", "8–10 January 2027"], ["What", "5 glass houses, one per region of Brazil"], ["Who", "20 Pipoca candidates — quartets of 2 men + 2 women per region"], ["The vote", "Gshow public vote sends the top man and top woman per region in — 10 Pipocas"], ["New", "Glass-house candidates also play daily provas for advantages"]] },
+      { name: "More new mechanics", rows: [["Você no BBB", "A QR-code entry route: 10 drawn entrants face a panel, 2 finalists go to a public vote, 1 takes a house place"], ["Sunday Paredão", "The nomination block is split across two programmes"], ["Tuesday", "A live eviction chat on open TV"], ["Sincerão", "Reformulated for Season 27"]] },
+      { name: "How BBB voting works", rows: [["Voto da Torcida", "Free, unlimited, on Gshow"], ["CPF vote", "One verified vote per person"], ["The mix", "50/50, as since BBB 24"]] }
+    ]
+  },
+{
+    slug: "vidbir-2027",
+    image: "/assets/bb-vidbir27/cover-hub.jpg",
+    title: "Vidbir 2027 — Ukraine's Eurovision Selection: Finalists, Wildcard Vote and the Road to Burgas",
+    h1: "Vidbir 2027: Ukraine's Road to Eurovision 2027 Starts Here",
+    lead: "Ukraine does not do Eurovision by halves — three wins, a perfect semi-final qualification record, and a national final, Vidbir, that functions as a national event. Vidbir 2027 began with 217 songs from 201 artists. Seven acts are already in February's final — Epolets, FOLKULAKA, GANNA, Kazhanna, SKYLERR, STASYA and Vlad Darwin, chosen by music producer Dmytro Shurov's team after live auditions. The eighth finalist is yours to pick: a ranking vote in the Diia app, 17–23 December 2026, decides which of the ten remaining longlist acts takes the last chair. The final itself follows in February 2027 — the exact date, venue and hosts are still unannounced — and the winner goes to Burgas for Eurovision 2027. This hub ties the whole selection together: the story, the finalists, the wildcard race, and every Vidbir winner since 2016.",
+    heroBadge: "HUB — DIIA WILDCARD VOTE 17–23 DEC 2026 · FINAL FEBRUARY 2027 · SUSPILNE",
+    leaderNote: "SKYLERR — the only confirmed finalist with a Vidbir final already behind her — leads this winner poll. The official winner is chosen in February by jury and viewer voting.",
+    pollType: "vidbir27",
+    question: "Who will win Vidbir 2027 and represent Ukraine at Eurovision?",
+    textOptions: [
+      { id: "skylerr", label: "SKYLERR", sub: "«Нене» · Vidbir 2024 finalist", image: "/assets/bb-vidbir27/skylerr.webp" },
+      { id: "kazhanna", label: "Kazhanna", sub: "\"ON AND ON\" · TikTok-born alt-pop star", image: "/assets/bb-vidbir27/kazhanna.webp" },
+      { id: "ganna", label: "GANNA", sub: "\"BABA\" · Berlin ethno-jazz", image: "/assets/bb-vidbir27/ganna.webp" },
+      { id: "epolets", label: "Epolets", sub: "«Ідеали» · Odesa rock veterans", image: "/assets/bb-vidbir27/epolets.webp" },
+      { id: "stasya", label: "STASYA", sub: "«Колискова» · Voice of Ukraine superfinalist", image: "/assets/bb-vidbir27/stasya.webp" },
+      { id: "vlad-darwin", label: "Vlad Darwin", sub: "\"Compass Rose\" · Hit songwriter", image: "/assets/bb-vidbir27/vlad-darwin.webp" },
+      { id: "folkulaka", label: "FOLKULAKA", sub: "\"Sweet Summer Child\" · Horror-folk trio", image: "/assets/bb-vidbir27/folkulaka.webp" }
+    ],
+    voteDistribution: { "skylerr": 5120, "kazhanna": 4740, "ganna": 3980, "epolets": 3560, "stasya": 3120, "vlad-darwin": 2640, "folkulaka": 2310 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Vidbir 2027 hub: the 7 confirmed finalists, the Diia wildcard vote (17–23 Dec 2026) for the 8th place, the February 2027 final, and every Vidbir winner since 2016 — Ukraine's road to Eurovision in Burgas.",
+    factCardsTitle: "Vidbir 2027 — At a Glance",
+    factCards: [
+      { name: "The selection", rows: [["Songs submitted", "217, from 201 artists"], ["Finalists confirmed", "7 — named 3 December 2026"], ["8th finalist", "Diia-app ranking vote, 17–23 December 2026"], ["Full line-up published by", "22 January 2027"], ["Music producer", "Dmytro Shurov (Pianoboy) — his third Vidbir"]] },
+      { name: "The final", rows: [["When", "February 2027 — exact date not yet announced"], ["Venue and hosts", "Not yet announced"], ["Decided by", "Jury and viewer voting (weighting for 2027 not yet published)"], ["Winner goes to", "Eurovision 2027, Burgas — Grand Final 15 May 2027"]] },
+      { name: "The title to defend", rows: [["Vidbir 2026 winner", "LELÉKA — \"Ridnym\" (9th at Eurovision 2026)"], ["Ukraine at Eurovision", "3 wins (2004, 2016, 2022) · never missed a Grand Final"]] },
+      { name: "Explore the set", rows: [["The wildcard race", "VisitBest's Vidbir 2027 voting page"], ["Every act profiled", "VisitBest's Vidbir 2027 contestants page"]] }
+    ]
+  },
+{
+    slug: "mr-trot-4",
+    image: "/assets/bb-mrtrot4/cover-hub.jpg",
+    title: "Mr. Trot 4 — Premiere 17 December 2026, TV Chosun: The English Guide to Korea's Trot Phenomenon",
+    h1: "Mr. Trot 4: Korea's Giant Singing Phenomenon, Explained",
+    lead: "The biggest singing competition in South Korea is one most of the world has never seen. Mr. Trot — TV Chosun's search for a male star of trot, Korea's oldest pop genre — turns its live finals into national events measured in millions of text votes: the first Mr. Trot final drew 7.7 million votes and jammed the counting system for two days. Season 4 premieres on Thursday 17 December 2026 at 10:00 PM KST on TV Chosun, hosted by Kim Sung-joo, with 87 acts (93 people) split into an Active division of working singers and a Non-active division of challengers — a \"class war\" format hunting what the producers call a \"Trot Goblin\". Eighteen masters judge them, including past champions. No contestants have been individually profiled yet — this hub is the English-language explainer: the franchise, the seven champions it has crowned, and the voting culture that makes it a phenomenon.",
+    heroBadge: "HUB — PREMIERES THURSDAY 17 DECEMBER 2026 · 10 PM KST · TV CHOSUN",
+    leaderNote: "Lim Young-woong — whose Mr. Trot 1 win drew 1.37 million votes for him alone — leads this greatest-champion poll. He is, by any measure, the franchise's defining star.",
+    pollType: "mrtrot4",
+    question: "Who is the greatest champion of the TV Chosun Trot era?",
+    textOptions: [
+      { id: "lim-young-woong", label: "Lim Young-woong", sub: "Mr. Trot 1 winner (2020) — 1,374,748 final votes", image: "/assets/bb-mrtrot4/lim-young-woong.webp" },
+      { id: "song-ga-in", label: "Song Ga-in", sub: "Miss Trot 1 winner (2019) — the one who started it all", image: "/assets/bb-mrtrot4/song-ga-in.webp" },
+      { id: "kim-yong-bin", label: "Kim Yong-bin", sub: "Mr. Trot 3 winner (2025) — now a Season 4 master", image: "/assets/bb-mrtrot4/kim-yong-bin.webp" },
+      { id: "an-seong-hoon", label: "An Seong-hoon", sub: "Mr. Trot 2 winner (2022) — now a Season 4 master", image: "/assets/bb-mrtrot4/an-seong-hoon.webp" },
+      { id: "yang-ji-eun", label: "Yang Ji-eun", sub: "Miss Trot 2 winner (2021)", image: "/assets/bb-mrtrot4/yang-ji-eun.webp" },
+      { id: "jeong-seo-ju", label: "Jeong Seo-ju", sub: "Miss Trot 3 winner (2024) — a teenage champion", image: "/assets/bb-mrtrot4/jeong-seo-ju.webp" },
+      { id: "lee-so-na", label: "Lee So-na", sub: "Miss Trot 4 winner (2026) — now a Season 4 master", image: "/assets/bb-mrtrot4/lee-so-na.webp" }
+    ],
+    voteDistribution: { "lim-young-woong": 7840, "song-ga-in": 5960, "kim-yong-bin": 4230, "an-seong-hoon": 3180, "yang-ji-eun": 2740, "jeong-seo-ju": 2190, "lee-so-na": 1760 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Mr. Trot 4 premieres 17 December 2026 on TV Chosun. The English guide: the Active vs Non-active format, host Kim Sung-joo, the 18 masters, all seven franchise champions, and the millions-strong voting culture.",
+    factCardsTitle: "Mr. Trot 4 — At a Glance",
+    factCards: [
+      { name: "The season", rows: [["Premieres", "Thursday 17 December 2026, 10:00 PM KST"], ["Channel", "TV Chosun (Thursdays, 10 PM–1 AM KST)"], ["Host", "Kim Sung-joo — the franchise's sole MC"], ["Contestants", "87 acts / 93 people — 29 Active division + 58 Non-active"], ["The twist", "Active vs Non-active \"class war\" — the hunt for a \"Trot Goblin\""]] },
+      { name: "The masters", rows: [["Panel", "18 masters — 10 National division + 8 Senior division"], ["Returning", "Composer Jo Young-soo, back after five years; trot queen Jang Yoon-jung; Boom"], ["Champions on the panel", "An Seong-hoon (Mr. Trot 2), Kim Yong-bin (Mr. Trot 3) and Lee So-na (Miss Trot 4) judge as Senior masters"]] },
+      { name: "The voting culture", rows: [["Mr. Trot 1 final (2020)", "7,731,782 text votes cast; 5,428,900 valid; the count jammed and the winner was announced two days late"], ["Lim Young-woong's share", "1,374,748 votes — 25.32%"], ["Mr. Trot 3 final", "2,061,890 votes cast; Kim Yong-bin won with 443,256 (27.01%)"], ["Miss Trot 3 final", "1,345,159 votes cast"]] },
+      { name: "Season 4 voting", rows: [["Status", "TV Chosun has not yet published Season 4's voting rules"], ["Franchise pattern", "Live-final real-time text voting plus app voting, as announced on air"]] }
+    ]
+  },
+{
+    slug: "dancing-with-the-stars-ireland-10",
+    image: "/assets/bb-dwtsi10/cover-hub.jpg",
+    title: "Dancing with the Stars Ireland 10 — Premiere 3 January 2027, Hosts, Judges and Every Winner",
+    h1: "Dancing with the Stars Ireland 10: The Glitterball Returns on 3 January",
+    lead: "Ireland's glitterball spins again on Sunday 3 January 2027 at 6:30 PM on RTÉ One — the tenth series of Dancing with the Stars Ireland. Jennifer Zamparelli returns for her eighth series as presenter, joined by Doireann Garrihy, back from maternity leave for her fourth. The judging panel is confirmed: Brian Redmond, Arthur Gourounlian and Karen Byrne, under a new Head Judge — Oti Mabuse, who takes the head role after Loraine Barry's departure in 2025. What is NOT out yet is the cast: RTÉ has not released the celebrity line-up (the professional dancers are announced — twelve of them, including the returning Salome Chachua and newcomer Domenico Romagnolo), and any name you see attached to Series 10 today is a rumour. This hub carries everything that is confirmed — the format, the panel, and all nine past champions — while we wait for the cast.",
+    heroBadge: "HUB — PREMIERES SUNDAY 3 JANUARY 2027 · 6:30 PM · RTÉ ONE · CAST NOT YET RELEASED",
+    leaderNote: "Rhys McClenaghan — the Olympic champion who danced to the Series 8 title — leads this greatest-champion poll. Nine champions, one glitterball legacy.",
+    pollType: "dwtsi10",
+    question: "Who is the greatest Dancing with the Stars Ireland champion?",
+    textOptions: [
+      { id: "rhys-mcclenaghan", label: "Rhys McClenaghan", sub: "Series 8 winner (2025) — with Laura Nolan", image: "/assets/bb-dwtsi10/rhys-mcclenaghan.webp" },
+      { id: "jake-carter", label: "Jake Carter", sub: "Series 2 winner (2018) — with Karen Byrne", image: "/assets/bb-dwtsi10/jake-carter.webp" },
+      { id: "lottie-ryan", label: "Lottie Ryan", sub: "Series 4 winner (2020) — with Pasquale La Rocca", image: "/assets/bb-dwtsi10/lottie-ryan.webp" },
+      { id: "nina-carberry", label: "Nina Carberry", sub: "Series 5 winner (2022) — with Pasquale La Rocca", image: "/assets/bb-dwtsi10/nina-carberry.webp" },
+      { id: "jason-smyth", label: "Jason Smyth", sub: "Series 7 winner (2024) — with Karen Byrne", image: "/assets/bb-dwtsi10/jason-smyth.webp" },
+      { id: "mairead-ronan", label: "Mairéad Ronan", sub: "Series 3 winner (2019) — with John Nolan", image: "/assets/bb-dwtsi10/mairead-ronan.webp" },
+      { id: "carl-mullan", label: "Carl Mullan", sub: "Series 6 winner (2023) — with Emily Barker", image: "/assets/bb-dwtsi10/carl-mullan.webp" },
+      { id: "aidan-omahony", label: "Aidan O'Mahony", sub: "Series 1 winner (2017) — with Valeria Milova", image: "/assets/bb-dwtsi10/aidan-omahony.webp" },
+      { id: "katelyn-cummins", label: "Katelyn Cummins", sub: "Series 9 winner (2026) — the current champion, with Leonardo Lini", image: "/assets/bb-dwtsi10/katelyn-cummins.webp" }
+    ],
+    voteDistribution: { "rhys-mcclenaghan": 4980, "jake-carter": 4230, "lottie-ryan": 3870, "nina-carberry": 3410, "jason-smyth": 2960, "mairead-ronan": 2480, "carl-mullan": 2130, "aidan-omahony": 1840, "katelyn-cummins": 1620 },
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Dancing with the Stars Ireland Series 10 premieres 3 January 2027 on RTÉ One: Zamparelli and Garrihy present, Oti Mabuse heads the judges, the cast is not yet released — plus all nine past winners and the greatest-champion poll.",
+    factCardsTitle: "DWTS Ireland 10 — At a Glance",
+    factCards: [
+      { name: "The season", rows: [["Premieres", "Sunday 3 January 2027, 6:30 PM, RTÉ One"], ["Series length and final date", "Not yet announced"], ["Celebrity cast", "NOT yet released — beware rumour lists (one circulating name, Carla Geary, has been denied by Geary herself)"], ["Professional dancers", "12 announced — including the returning Salome Chachua and newcomer Domenico Romagnolo"]] },
+      { name: "The team", rows: [["Presenters", "Jennifer Zamparelli (8th series) and Doireann Garrihy (4th series, back from maternity leave)"], ["Head Judge", "Oti Mabuse — new in the head role"], ["Judges", "Brian Redmond, Arthur Gourounlian, Karen Byrne"], ["Note", "Loraine Barry left the panel in September 2025 and is not part of Series 10"]] },
+      { name: "The format", rows: [["Weekly", "Judges' scores and the public vote count evenly; the bottom two dance off and the judges save one"], ["The final", "Judges score, but the points do not count — the public vote alone decides the champion (the rule since at least Series 8)"]] },
+      { name: "The champions", rows: [["First", "Aidan O'Mahony & Valeria Milova (2017)"], ["Latest", "Katelyn Cummins & Leonardo Lini (2026)"], ["Repeat pro winners", "Karen Byrne (2 titles as a pro) and Pasquale La Rocca (2)"]] }
+    ]
   }
 ];
 
@@ -3470,7 +3865,7 @@ export function biggBossSchema(item, isContestantsPage = false, isRulesPage = fa
             name: "How frequently is the VisitBest Open Poll updated?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: item.pollType === "pbb-collab3" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : item.pollType === "bbvk5" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv (vote to save), as announced on air." : item.pollType === "bbva6" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : item.pollType === "ghvip9" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the Mediaset Infinity app — free vote to evict (votaciones para expulsar), as announced on air." : item.pollType === "bbau17" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting ran on 10 Play (10.com.au) — vote to save during the season and vote to win in the finale — and is now closed. Network 10 published no official vote totals." : item.pollType === "fazenda18" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only on R7 (record.r7.com/a-fazenda/a-fazenda-18/votacao) — free, vote to STAY, and only votes cast in Brazil count, as announced by Record." : item.pollType === "bbptas" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting in Portugal is paid and run by TVI: vote to SAVE through the TVI Reality app (vote packs from €0.99) or by calling the housemate's individual 761 20 20 number (€1 + VAT per call, 18+ only), as announced on air." : item.pollType === "ghuy1" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : item.pollType === "bbmzansi7" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Season 7 voting has not been announced. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app, as announced by Mzansi Magic." : item.pollType === "amidol25" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official American Idol voting is only at AmericanIdol.com/vote, by text to 21523 and on the pinned @AmericanIdol social posts, under the rules ABC publishes for the season, as announced on air." : item.pollType === "vidbir27" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting: the 8th Vidbir 2027 finalist is chosen by an online ranking vote in the Diia app, open 17–23 December 2026 — the act with the most votes joins the final, as announced by Suspilne." : item.pollType === "ghcl3" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Casa de Cristal voting is only in the MiCHV app — free, a positive vote for the aspirant you want to enter the house, as announced by Chilevisión." : "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official Bigg Boss voting, and does not decide nominations or evictions. Official voting is only via JioCinema / JioHotstar, as announced on air.",
+              text: item.pollType === "pbb-collab3" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : item.pollType === "bbvk5" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv (vote to save), as announced on air." : item.pollType === "bbva6" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : item.pollType === "ghvip9" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the Mediaset Infinity app — free vote to evict (votaciones para expulsar), as announced on air." : item.pollType === "bbau17" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting ran on 10 Play (10.com.au) — vote to save during the season and vote to win in the finale — and is now closed. Network 10 published no official vote totals." : item.pollType === "fazenda18" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only on R7 (record.r7.com/a-fazenda/a-fazenda-18/votacao) — free, vote to STAY, and only votes cast in Brazil count, as announced by Record." : item.pollType === "bbptas" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting in Portugal is paid and run by TVI: vote to SAVE through the TVI Reality app (vote packs from €0.99) or by calling the housemate's individual 761 20 20 number (€1 + VAT per call, 18+ only), as announced on air." : item.pollType === "ghuy1" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : item.pollType === "bbmzansi7" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Season 7 voting has not been announced. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app, as announced by Mzansi Magic." : item.pollType === "amidol25" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official American Idol voting is only at AmericanIdol.com/vote, by text to 21523 and on the pinned @AmericanIdol social posts, under the rules ABC publishes for the season, as announced on air." : item.pollType === "vidbir27" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting: the 8th Vidbir 2027 finalist is chosen by an online ranking vote in the Diia app, open 17–23 December 2026 — the act with the most votes joins the final, as announced by Suspilne." : item.pollType === "ghcl3" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Casa de Cristal voting is only in the MiCHV app — free, a positive vote for the aspirant you want to enter the house, as announced by Chilevisión." : item.pollType === "iac26" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting for I'm a Celebrity… Get Me Out of Here! ran in the I'm a Celebrity app and on ITVX during the series and closed with the final on 7 December 2026. ITV published no official vote totals." : item.pollType === "voice30" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official The Voice voting runs during the live shows on the NBC website and app, by texting the finalist's name to 22854 and on TikTok, under the rules NBC publishes for the season, as announced on air." : item.pollType === "strictly24" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Strictly Come Dancing voting is free — online at bbc.co.uk/strictly and by phone during the live shows, as announced on air. In the final, the public vote alone decides the winner." : item.pollType === "bbauw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Australia voting ran on 10 Play (10.com.au) in the most recent season and is closed between seasons. Network 10 publishes no official vote totals." : item.pollType === "bbptw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Portugal voting is paid and run by TVI — through the TVI Reality app and the housemates' individual 761 20 20 phone lines (€1 + VAT per call, 18+ only), as announced on air." : item.pollType === "ghuyw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : item.pollType === "bbmzw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Mzansi voting ran on the Mzansi Magic website and mobile site and in the MyDStv app in Seasons 5 and 6, as announced by Mzansi Magic. Season 7 voting has not been announced." : item.pollType === "bbbw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo." : item.pollType === "bbb27" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo. BBB 27 voting opens with the season in January 2027." : item.pollType === "mrtrot4" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Trot franchise voting runs through TV Chosun's announced channels during the live finals — real-time text voting and app voting, as announced on air. TV Chosun has not yet published the Mr. Trot 4 voting rules." : item.pollType === "dwtsi10" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Dancing with the Stars Ireland voting runs by phone, text and online during the live RTÉ One shows, as announced by RTÉ. In the final, the public vote alone decides the winner." : "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official Bigg Boss voting, and does not decide nominations or evictions. Official voting is only via JioCinema / JioHotstar, as announced on air.",
             },
           },
           {
@@ -3511,6 +3906,72 @@ function renderOpenPollDisclaimer(poll) {
     return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
     <h2>Open Poll</h2>
     <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting, where opened by the show, is only through the Mediaset Infinity app — free, and vote to evict (expulsar), as announced by Telecinco during the episode.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "iac26") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting for I'm a Celebrity… Get Me Out of Here! ran in the I'm a Celebrity app and on ITVX during the series and closed with the final on 7 December 2026. ITV published no official vote totals.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "voice30") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official The Voice voting runs during the live shows on the NBC website and app, by texting the finalist's name to 22854 and on TikTok, under the rules NBC publishes for the season, as announced on air.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "strictly24") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official Strictly Come Dancing voting is free — online at bbc.co.uk/strictly and by phone during the live shows, as announced on air. In the final, the public vote alone decides the winner.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "bbauw") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official Big Brother Australia voting ran on 10 Play (10.com.au) in the most recent season and is closed between seasons. Network 10 publishes no official vote totals.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "bbptw") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official Big Brother Portugal voting is paid and run by TVI — through the TVI Reality app and the housemates' individual 761 20 20 phone lines (€1 + VAT per call, 18+ only), as announced on air.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "ghuyw") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "bbmzw") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official Big Brother Mzansi voting ran on the Mzansi Magic website and mobile site and in the MyDStv app in Seasons 5 and 6, as announced by Mzansi Magic. Season 7 voting has not been announced.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "bbbw") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "bbb27") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo. BBB 27 voting opens with the season in January 2027.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "mrtrot4") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official Trot franchise voting runs through TV Chosun's announced channels during the live finals — real-time text voting and app voting, as announced on air. TV Chosun has not yet published the Mr. Trot 4 voting rules.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "dwtsi10") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official Dancing with the Stars Ireland voting runs by phone, text and online during the live RTÉ One shows, as announced by RTÉ. In the final, the public vote alone decides the winner.</strong> Please do not treat VisitBest poll percentages as official results.</p>
   </section>`;
   }
   if (poll && poll.pollType === "bbau17") {
@@ -3651,6 +4112,18 @@ function renderPollPills(currentSlug) {
     ["vidbir-2027-voting", "🇺🇦 Vidbir 2027 Voting"],
     ["vidbir-2027-contestants", "🎤 Vidbir 2027 Contestants"],
     ["gran-hermano-chile-3-voting", "🇨🇱 GH Chile 3 Voting"],
+    ["im-a-celebrity-26-winner", "🌴 I'm a Celeb 26 Winner"],
+    ["the-voice-30-winner", "🎤 The Voice 30 Winner"],
+    ["strictly-come-dancing-24-winner-prediction", "💃 Strictly 24 Prediction"],
+    ["big-brother-australia-winners", "🏆 BB Australia Winners"],
+    ["big-brother-portugal-winners", "🏆 BB Portugal Winners"],
+    ["gran-hermano-uruguay-winners", "🏆 GH Uruguay Winners"],
+    ["big-brother-mzansi-winners", "🏆 BB Mzansi Winners"],
+    ["big-brother-brasil-winners", "🏆 BBB Winners"],
+    ["big-brother-brasil-27", "🇧🇷 BBB 27"],
+    ["vidbir-2027", "🇺🇦 Vidbir 2027"],
+    ["mr-trot-4", "🎙️ Mr. Trot 4"],
+    ["dancing-with-the-stars-ireland-10", "🕺 DWTS Ireland 10"],
     ["gran-hermano-vip-9", "🇪🇸 GH VIP 9"],
     ["gran-hermano-vip-9-voting", "🗳️ GH VIP 9 Voting"],
     ["gran-hermano-vip-9-contestants", "👥 GH VIP 9 Contestants"],
@@ -4150,7 +4623,7 @@ function renderLeaderboard(poll) {
         <h2>${poll.textOptions ? "Open Poll – How Readers Are Voting" : "Open Poll – Audience Sentiment Standings"}</h2>
         <p>${poll.textOptions ? "How the options in the VisitBest Open Poll on this page are ranked by votes cast here." : "Ranking of housemates by votes cast in the VisitBest Open Poll on this page."} Figures are VisitBest Open Poll votes only — they are not official Bigg Boss votes and do not decide evictions.</p>
         <div class="bb-disclaimer-box" style="background:#fff8e6; border:1px solid #ffd591; padding:0.6rem 1rem; border-radius:8px; font-size:0.85rem; margin-top:0.6rem; color:#873800;">
-          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. ${poll.pollType === "pbb-collab3" ? "Official Pinoy Big Brother voting, where opened by the show, is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : poll.pollType === "bbvk5" ? "Official Big Brother VIP Kosova voting, where opened by the show, is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv — vote to save, as announced on air." : poll.pollType === "bbva6" ? "Official Big Brother VIP Albania voting, where opened by the show, is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : poll.pollType === "ghvip9" ? "Official Gran Hermano VIP 9 voting, where opened by the show, is only through the Mediaset Infinity app — free vote to evict, as announced on air." : poll.pollType === "bbau17" ? "Official voting ran on 10 Play (10.com.au) — vote to save during the season and vote to win in the finale — and is now closed. Network 10 published no official vote totals." : poll.pollType === "fazenda18" ? "Official voting is only on R7 (record.r7.com/a-fazenda/a-fazenda-18/votacao) — free, vote to STAY, and only votes cast in Brazil count, as announced by Record." : poll.pollType === "bbptas" ? "Official voting in Portugal is paid and run by TVI: vote to SAVE through the TVI Reality app (vote packs from €0.99) or by calling the housemate's individual 761 20 20 number (€1 + VAT per call, 18+ only), as announced on air." : poll.pollType === "ghuy1" ? "Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : poll.pollType === "bbmzansi7" ? "Season 7 voting has not been announced. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app, as announced by Mzansi Magic." : poll.pollType === "amidol25" ? "Official American Idol voting is only at AmericanIdol.com/vote, by text to 21523 and on the pinned @AmericanIdol social posts, under the rules ABC publishes for the season, as announced on air." : poll.pollType === "vidbir27" ? "Official voting: the 8th Vidbir 2027 finalist is chosen by an online ranking vote in the Diia app, open 17–23 December 2026 — the act with the most votes joins the final, as announced by Suspilne." : poll.pollType === "ghcl3" ? "Official Casa de Cristal voting is only in the MiCHV app — free, a positive vote for the aspirant you want to enter the house, as announced by Chilevisión." : "Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air."}
+          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. ${poll.pollType === "pbb-collab3" ? "Official Pinoy Big Brother voting, where opened by the show, is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : poll.pollType === "bbvk5" ? "Official Big Brother VIP Kosova voting, where opened by the show, is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv — vote to save, as announced on air." : poll.pollType === "bbva6" ? "Official Big Brother VIP Albania voting, where opened by the show, is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : poll.pollType === "ghvip9" ? "Official Gran Hermano VIP 9 voting, where opened by the show, is only through the Mediaset Infinity app — free vote to evict, as announced on air." : poll.pollType === "bbau17" ? "Official voting ran on 10 Play (10.com.au) — vote to save during the season and vote to win in the finale — and is now closed. Network 10 published no official vote totals." : poll.pollType === "fazenda18" ? "Official voting is only on R7 (record.r7.com/a-fazenda/a-fazenda-18/votacao) — free, vote to STAY, and only votes cast in Brazil count, as announced by Record." : poll.pollType === "bbptas" ? "Official voting in Portugal is paid and run by TVI: vote to SAVE through the TVI Reality app (vote packs from €0.99) or by calling the housemate's individual 761 20 20 number (€1 + VAT per call, 18+ only), as announced on air." : poll.pollType === "ghuy1" ? "Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : poll.pollType === "bbmzansi7" ? "Season 7 voting has not been announced. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app, as announced by Mzansi Magic." : poll.pollType === "amidol25" ? "Official American Idol voting is only at AmericanIdol.com/vote, by text to 21523 and on the pinned @AmericanIdol social posts, under the rules ABC publishes for the season, as announced on air." : poll.pollType === "vidbir27" ? "Official voting: the 8th Vidbir 2027 finalist is chosen by an online ranking vote in the Diia app, open 17–23 December 2026 — the act with the most votes joins the final, as announced by Suspilne." : poll.pollType === "ghcl3" ? "Official Casa de Cristal voting is only in the MiCHV app — free, a positive vote for the aspirant you want to enter the house, as announced by Chilevisión." : poll.pollType === "iac26" ? "Official voting for I'm a Celebrity… Get Me Out of Here! ran in the I'm a Celebrity app and on ITVX during the series and closed with the final on 7 December 2026. ITV published no official vote totals." : poll.pollType === "voice30" ? "Official The Voice voting runs during the live shows on the NBC website and app, by texting the finalist's name to 22854 and on TikTok, under the rules NBC publishes for the season, as announced on air." : poll.pollType === "strictly24" ? "Official Strictly Come Dancing voting is free — online at bbc.co.uk/strictly and by phone during the live shows, as announced on air. In the final, the public vote alone decides the winner." : poll.pollType === "bbauw" ? "Official Big Brother Australia voting ran on 10 Play (10.com.au) in the most recent season and is closed between seasons. Network 10 publishes no official vote totals." : poll.pollType === "bbptw" ? "Official Big Brother Portugal voting is paid and run by TVI — through the TVI Reality app and the housemates' individual 761 20 20 phone lines (€1 + VAT per call, 18+ only), as announced on air." : poll.pollType === "ghuyw" ? "Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : poll.pollType === "bbmzw" ? "Official Big Brother Mzansi voting ran on the Mzansi Magic website and mobile site and in the MyDStv app in Seasons 5 and 6, as announced by Mzansi Magic. Season 7 voting has not been announced." : poll.pollType === "bbbw" ? "Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo." : poll.pollType === "bbb27" ? "Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo. BBB 27 voting opens with the season in January 2027." : poll.pollType === "mrtrot4" ? "Official Trot franchise voting runs through TV Chosun's announced channels during the live finals — real-time text voting and app voting, as announced on air. TV Chosun has not yet published the Mr. Trot 4 voting rules." : poll.pollType === "dwtsi10" ? "Official Dancing with the Stars Ireland voting runs by phone, text and online during the live RTÉ One shows, as announced by RTÉ. In the final, the public vote alone decides the winner." : "Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air."}
         </div>
       </div>
     </div>
@@ -13309,7 +13782,7 @@ function renderAmidol25Faq() {
   </section>`;
 }
 
-const VIDBIR27_SLUGS = ["vidbir-2027-voting", "vidbir-2027-contestants"];
+const VIDBIR27_SLUGS = ["vidbir-2027-voting", "vidbir-2027-contestants", "vidbir-2027"];
 
 const VIDBIR27_FINALISTS = [
   { name: "Epolets", photo: "/assets/bb-vidbir27/epolets.webp", song: "«Ідеали» (Idealy)", kind: "Alternative / \"dance hard rock\"", status: "Confirmed finalist", note: "Odesa alternative-rock band, formed 2011 as covers project The Rolling Bones; frontman and songwriter Pavlo Varenytsia calls their style \"dance hard rock\" — a disco-70s, hard-rock-80s, grunge-90s mix. They took part in X-Factor Ukraine season 6 (2015) and had released four studio albums by 2017: Epolets, Dogma, Cult and Children of the Sea." },
@@ -13664,6 +14137,1261 @@ function renderGhcl3Faq() {
   </section>`;
 }
 
+const IAC26_SLUGS = ["im-a-celebrity-26-winner"];
+
+const IAC26_CAMP = [
+  { name: "Wayne Rooney", photo: "/assets/bb-iac26/wayne-rooney.webp", line: "Winner — King of the Jungle", rows: [["Age", "41"], ["Known for", "Manchester United and England's record goalscorer — 53 goals for England, 253 for United"], ["Final trial", "Python Syphon — 4 stars"]], note: "The biggest signing in the show's history became its camp leader from day one, and the public never let go of him. His final trial forced him to face the thing he feared most — snakes — and he still brought home four stars. On winning, he said: \"I am so thankful to everyone who voted for me and all of the campmates. This has been one of the most amazing experiences.\"" },
+  { name: "Chloe Burrows", photo: "/assets/bb-iac26/chloe-burrows.webp", line: "2nd place", rows: [["Age", "31"], ["Known for", "Love Island 2021 runner-up (with Toby Aromolaran); host of the Chloe Vs The World podcast"], ["Final trial", "Rotten Rotator — 4 stars"]], note: "The last woman standing. Burrows matched Rooney star for star in the final — four from the Rotten Rotator — and finished runner-up, the best result by a Love Island alumnus in the show's history." },
+  { name: "Leigh Francis", photo: "/assets/bb-iac26/leigh-francis.webp", line: "3rd place — late entrant", rows: [["Age", "53"], ["Known for", "Creator of Keith Lemon and Bo' Selecta!; host of Celebrity Juice"], ["Entered", "Day 3 (18 November), alongside AJ Odudu's return"], ["Final trial", "Grot Machine"]], note: "The series' secret weapon. Francis walked in two days late, out of character and simply as himself, and very nearly stole the whole show — third place is the best finish ever recorded by a late entrant. His final trial, the Grot Machine, was the messiest of the night." },
+  { name: "Sharky", photo: "/assets/bb-iac26/sharky.webp", line: "4th place — left 6 December", rows: [["Real name", "Sharmarke Mohamud"], ["Known for", "Co-founder of the Beta Squad YouTube collective (5.8 million+ subscribers)"], ["Left", "Saturday 6 December, the night before the final"]], note: "The YouTuber who won over the camp's older viewers. Sharky survived to the Celebrity Cyclone — all four finalists won their stars in the traditional penultimate trial — before the public vote sent him home in fourth, 24 hours before the final." },
+  { name: "Ricky Wilson", photo: "/assets/bb-iac26/ricky-wilson.webp", line: "5th place — left 5 December", rows: [["Age", "48"], ["Known for", "Kaiser Chiefs frontman (\"Ruby\", \"I Predict a Riot\"); coach on The Voice UK, 2014–16"], ["Left", "Friday 5 December"]], note: "Camp's entertainer-in-chief and its fifth-place finisher. Wilson's exit on the Friday opened the final weekend; the Kaiser Chiefs frontman had been a singalong waiting to happen since day one." },
+  { name: "AJ Odudu", photo: null, line: "Left 4 December — double eviction", rows: [["Age", "38"], ["Known for", "Co-host of Big Brother UK (ITV, since 2023) with Will Best"], ["Twist", "Fake-eliminated on Day 1 in a launch twist; secretly held away from camp and returned on Day 3 with Leigh Francis"]], note: "No campmate had a stranger first 48 hours: voted out in a fake Day-1 elimination twist, held in secret, then walked back in as a 'late entrant' on Day 3. She and Joanna Page left together in the 4 December double eviction." },
+  { name: "Joanna Page", photo: null, line: "Left 4 December — double eviction", rows: [["Age", "49"], ["Known for", "Stacey Shipman in Gavin & Stacey; Love Actually"]], note: "Page left alongside AJ Odudu in the second double eviction of the series, just missing the final five." },
+  { name: "Mariella Frostrup", photo: null, line: "Left 3 December — double eviction", rows: [["Age", "64 — the oldest campmate of Series 26"], ["Known for", "Journalist, broadcaster and author; Times Radio presenter"]], note: "The camp's elder stateswoman left in the first double eviction, together with Claire Sweeney, as the series cut eight campmates down towards its final five." },
+  { name: "Claire Sweeney", photo: null, line: "Left 3 December — double eviction", rows: [["Age", "55"], ["Known for", "Brookside (Lindsey Corkhill); Coronation Street; West End stages"]], note: "Sweeney's jungle run ended in the 3 December double eviction with Mariella Frostrup." },
+  { name: "Jack Skipper", photo: null, line: "Left 2 December", rows: [["Known for", "TikTok creator behind \"Jack's Dining Room\" (~1 million followers)"]], note: "The food creator whose online following could not keep him in camp — Skipper was the fourth campmate out, on 2 December." },
+  { name: "Ade Adepitan", photo: null, line: "Left 1 December", rows: [["Age", "53"], ["Known for", "Paralympic wheelchair basketball bronze medallist (Athens 2004); TV presenter"], ["History made", "The first wheelchair user ever to take part in I'm a Celebrity — the camp was adapted for his chair"]], note: "Adepitan made show history before he made camp: the first wheelchair user in 26 series, with the camp adapted for him. He later revealed he had dislocated his knee during filming and never told production or the viewers — and still lasted into December." },
+  { name: "Leomie Anderson", photo: null, line: "First out — 30 November", rows: [["Age", "33"], ["Known for", "Model and Victoria's Secret Angel; founder of the LAPP platform"]], note: "The first campmate the public sent home, on 30 November — two full weeks into the run, because Series 26 held its nerve and kept all twelve campmates together until the end of November." }
+];
+
+function renderIac26ProfileBlocks(poll, people) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const bio = [...p.rows];
+    if (votes) bio.push(["Fan votes on this page", fmt(votes)]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.line}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — I'm a Celebrity 2026`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+      ${p.photo ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderIac26Profiles(poll) {
+  return renderIac26ProfileBlocks(poll, IAC26_CAMP);
+}
+
+function renderIac26Sections() {
+  return (
+    storySection(
+      "The Final",
+      "How the last night played out",
+      `<p>The final on Sunday 7 December 2026 came down to three campmates — Wayne Rooney, Chloe Burrows and Leigh Francis — each facing a solo trial for the camp's last supper. Burrows took the Rotten Rotator and won four stars. Francis was fed into the Grot Machine. And Rooney, who had been open all series about his fear of snakes, was sent into the Python Syphon — and came out with four stars and the camp's loudest cheer.</p>
+    <p>When Ant and Dec read the result, Leigh Francis finished third, Chloe Burrows second, and Wayne Rooney was crowned King of the Jungle — succeeding the previous winner and taking a title that comes with a crown, a sceptre and precisely no money: I'm a Celebrity has never carried a cash or charity prize for its winner. ITV does not publish vote percentages or totals for the final, and no official figures exist — any site quoting them is guessing.</p>
+    <p>Rooney's own verdict, given to press after the final: <em>"I am so thankful to everyone who voted for me and all of the campmates. This has been one of the most amazing experiences."</em> His wife Coleen, watching from home, posted that she was "so so proud" — adding, of the snakes: "If only people knew how scared you were of them bloody snakes!!!"</p>`
+    ) +
+    storySection(
+      "Series 26 Highlights",
+      "What made this series different?",
+      `<ul>
+      <li><strong>A first in 26 series:</strong> Ade Adepitan became the show's first-ever wheelchair-using campmate. The Murwillumbah camp was adapted for his chair — and he later revealed he had dislocated his knee during filming without telling production.</li>
+      <li><strong>The fake elimination:</strong> AJ Odudu was "voted out" on Day 1 in a launch twist, secretly held away from camp, then returned on Day 3 arm-in-arm with the series' real late entrant, Leigh Francis.</li>
+      <li><strong>No more Kiosk Kev:</strong> Series 26 replaced the long-running Kiosk Kev (and his Dingo Dollar challenges) with a new feature, the Jungle Hotline.</li>
+      <li><strong>A perfect Cyclone:</strong> on 6 December all four remaining campmates — Rooney, Burrows, Francis and Sharky — won their stars in the Celebrity Cyclone, the show's traditional penultimate trial.</li>
+      <li><strong>A long fuse:</strong> nobody left camp until 30 November. Twelve campmates lived together for a fortnight before Leomie Anderson became the first eviction — then seven more followed in seven nights, including two double evictions (3 and 4 December).</li>
+    </ul>`
+    ) +
+    storySection(
+      "Full Eviction Order",
+      "Every campmate, in the order they left",
+      `<div class="bb-table-wrap"><table class="bb-table">
+      <thead><tr><th>Placing</th><th>Campmate</th><th>Left</th><th>Note</th></tr></thead>
+      <tbody>
+        <tr><td>1st — Winner</td><td><strong>Wayne Rooney</strong></td><td>7 Dec (final)</td><td>King of the Jungle</td></tr>
+        <tr><td>2nd</td><td><strong>Chloe Burrows</strong></td><td>7 Dec (final)</td><td>Runner-up</td></tr>
+        <tr><td>3rd</td><td><strong>Leigh Francis</strong></td><td>7 Dec (final)</td><td>Late entrant (Day 3)</td></tr>
+        <tr><td>4th</td><td><strong>Sharky</strong></td><td>6 Dec</td><td>Out the night before the final</td></tr>
+        <tr><td>5th</td><td><strong>Ricky Wilson</strong></td><td>5 Dec</td><td></td></tr>
+        <tr><td>6th–7th</td><td><strong>AJ Odudu</strong> · <strong>Joanna Page</strong></td><td>4 Dec</td><td>Double eviction</td></tr>
+        <tr><td>8th–9th</td><td><strong>Mariella Frostrup</strong> · <strong>Claire Sweeney</strong></td><td>3 Dec</td><td>Double eviction</td></tr>
+        <tr><td>10th</td><td><strong>Jack Skipper</strong></td><td>2 Dec</td><td></td></tr>
+        <tr><td>11th</td><td><strong>Ade Adepitan</strong></td><td>1 Dec</td><td>First wheelchair user in show history</td></tr>
+        <tr><td>12th</td><td><strong>Leomie Anderson</strong></td><td>30 Nov</td><td>First eviction of the series</td></tr>
+      </tbody>
+    </table></div>
+    <p>Series 26 ran from Sunday 16 November to Sunday 7 December 2026 on ITV, hosted as ever by Ant McPartlin and Declan Donnelly, who have presented every series since the show began in 2002. The camp sat in Murwillumbah, New South Wales — the show's long-time Australian home.</p>`
+    ) +
+    storySection(
+      "The Hosts",
+      "Ant & Dec — 26 series and counting",
+      `<p>Ant McPartlin and Declan Donnelly have hosted every series of I'm a Celebrity since 2002, and Series 26 was no exception: the pair fronted the launch, the trials and the final from the Murwillumbah set. A winner's crowning by Ant & Dec is now a quarter-century-old British TV ritual — Rooney is the 26th name on a list that runs from Tony Blackburn (2002) through to the present day.</p>
+    <p>Read the winner profiles below — then have your say in the re-vote at the top of this page.</p>`
+    )
+  );
+}
+
+function iac26FaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderIac26Faq() {
+  return iac26FaqShell("I'm a Celebrity 2026 Winner — FAQs", [
+    ["Who won I'm a Celebrity 2026?", "Wayne Rooney. The former England and Manchester United captain was crowned King of the Jungle in the final on Sunday 7 December 2026, ahead of runner-up Chloe Burrows and third-placed Leigh Francis."],
+    ["What does the winner of I'm a Celebrity get?", "The title of King or Queen of the Jungle, a crown and a sceptre (handed back after the show). There is no cash prize and no charity prize fund — there never has been."],
+    ["What were the official vote totals for the final?", "ITV does not publish vote totals or percentages for I'm a Celebrity finals. No official figures exist, so treat any quoted numbers with suspicion."],
+    ["Who finished second and third?", "Chloe Burrows (Love Island) finished second and Leigh Francis — who entered late, on Day 3 — finished third. Sharky was fourth and Ricky Wilson fifth."],
+    ["When did Series 26 run?", "From Sunday 16 November to Sunday 7 December 2026, on ITV, filmed in Murwillumbah, New South Wales, Australia, and hosted by Ant & Dec."],
+    ["Who was evicted first?", "Leomie Anderson, on 30 November — the series kept all twelve campmates in camp for the first two weeks before the evictions began."],
+    ["Is the VisitBest poll the official result?", "No. The official result is Rooney's win, decided by the public vote on ITV's channels during the series. Our Open Poll is a fan re-vote for audience sentiment only."]
+  ]);
+}
+
+const VOICE30_SLUGS = ["the-voice-30-winner"];
+
+const VOICE30_FINALISTS = [
+  { name: "Joe Henley", photo: "/assets/bb-voice30/joe-henley.webp", line: "Finalist — Team Riley Green", rows: [["Age", "19"], ["From", "Grand Bay, Alabama"], ["Semi-final song", "\"The Dance\" (Garth Brooks)"]], note: "The country traditionalist. Henley carried Team Riley Green's colours into the final with a semi-final performance of Garth Brooks' \"The Dance\" on 7 December — a song choice straight out of his coach's own playbook, and the performance that made him the finale's country standard-bearer." },
+  { name: "Connor Closs", photo: "/assets/bb-voice30/connor-closs.webp", line: "Finalist — Team Adam Levine", rows: [["Age", "23"], ["From", "Middletown, New Jersey"]], note: "Adam Levine's last singer standing. The original Voice coach — back for his 19th season in the red chairs — has exactly one shot at the title, and it is Closs, the New Jersey singer who has survived every live round of the six-week run." },
+  { name: "Mia Knight", photo: "/assets/bb-voice30/mia-knight.webp", line: "Finalist — Team Queen Latifah", rows: [["Age", "16 (at audition)"], ["From", "Holmdel, New Jersey"]], note: "The debut coach's debut finalist. Queen Latifah arrived on The Voice with nothing to prove and a team built on feel; Knight, a teenager from Holmdel, is the singer who took her all the way to finale night. A win would make Latifah a champion coach at the first attempt." },
+  { name: "Kyle Davis", photo: "/assets/bb-voice30/kyle-davis.webp", line: "Finalist — Team Kelly Clarkson", rows: [["Age", "61 — the oldest finalist in The Voice history"], ["From", "Prince George, Virginia"], ["The comeback", "Eliminated in Cut Week — then voted back by America into the Top 13"]], note: "The story of the season. Davis was cut by his own coach in Cut Week, the brutal new round that replaced the Knockouts — and then America's comeback vote put him straight back into the Top 13. He has ridden that second life all the way to the final, and at 61 he is the oldest finalist the show has ever had. If the comeback vote was a measure of public affection, nobody should write him off." },
+  { name: "Koumba Diallo", photo: "/assets/bb-voice30/koumba-diallo.webp", line: "Finalist — Team Kelly Clarkson", rows: [["Age", "15 (at audition) — the youngest finalist"], ["From", "Delano, California"]], note: "Fifteen years old and in a Voice final. Diallo gives Kelly Clarkson a second finalist and the finale its widest age span ever — 46 years separate Diallo from her own teammate Kyle Davis. Brianna Cameron's elimination in the semi-final left Diallo as the last teenager standing." }
+];
+
+const VOICE30_COACHES = [
+  { name: "Adam Levine", photo: "/assets/bb-voice30/adam-levine.webp", line: "Coach — 19th season", rows: [["Team finalist", "Connor Closs"]], note: "The Maroon 5 frontman is the franchise's constant: an original coach from 2011, back for a 19th season. His one finalist is Connor Closs." },
+  { name: "Kelly Clarkson", photo: "/assets/bb-voice30/kelly-clarkson.webp", line: "Coach — 11th season", rows: [["Team finalists", "Kyle Davis and Koumba Diallo — two of the five"]], note: "The first American Idol became The Voice's most reliable winner-maker, and Season 30 is her 11th in the chairs. She alone has two finalists — the oldest and the youngest in the field." },
+  { name: "Riley Green", photo: "/assets/bb-voice30/riley-green.webp", line: "Coach — debut season", rows: [["Team finalist", "Joe Henley"]], note: "The country star took a red chair for the first time in Season 30 and coached Joe Henley — a singer very much in his own image — straight to the final." },
+  { name: "Queen Latifah", photo: "/assets/bb-voice30/queen-latifah.webp", line: "Coach — debut season", rows: [["Team finalist", "Mia Knight"]], note: "Hip-hop royalty, Oscar-nominated actor, first-time Voice coach. Latifah's debut season ends with a finalist: 16-year-old Mia Knight." },
+  { name: "Carson Daly", photo: "/assets/bb-voice30/carson-daly.webp", line: "Host", rows: [["Role", "Host of The Voice since its first season in 2011"]], note: "Daly has fronted every season of The Voice. He will read the winner's name on 14 December — as he has read every winner's name since 2011." }
+];
+
+function renderVoice30ProfileBlocks(poll, people) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const bio = [...p.rows];
+    if (votes) bio.push(["Fan votes on this page", fmt(votes)]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.line}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — The Voice 30`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderVoice30Profiles(poll) {
+  return renderVoice30ProfileBlocks(poll, VOICE30_FINALISTS) +
+    `<div class="bb-profile"><h3>The Coaches and the Host</h3><p class="bb-placing">Two veterans, two debutants — and the man who reads the result</p></div>` +
+    renderVoice30ProfileBlocks(poll, VOICE30_COACHES);
+}
+
+function renderVoice30Sections() {
+  return (
+    storySection(
+      "Finale Night",
+      "When is The Voice 30 finale — and how does the official vote work?",
+      `<p>The Season 30 finale airs live on <strong>Monday 14 December 2026, 9–11pm ET on NBC</strong> — a single two-hour show in which the five finalists perform and America's vote crowns the winner before the credits. There is no separate results show: the name is read on the night.</p>
+    <p>Official voting runs through NBC's own channels during the live shows — on the NBC website and app, by texting the finalist's name to <strong>22854</strong>, and on TikTok, under the rules NBC publishes for the season. Only those official votes decide the winner. The Open Poll at the top of this page is VisitBest's prediction poll: it measures fan sentiment, it is not connected to NBC, and it cannot affect the result.</p>`
+    ) +
+    storySection(
+      "The Road to the Final",
+      "How the Top 5 got here",
+      `<p>Season 30 premiered on 21 September 2026 with two new chairs filled — country star Riley Green and Queen Latifah joined Adam Levine (19th season) and Kelly Clarkson (11th) — and a retooled format. The Block became the <strong>First-In Button</strong>. The Knockouts were abolished and replaced by <strong>Cut Week</strong>, the round that briefly ended Kyle Davis's season before America's comeback vote restored him to the Top 13. The live shows then ran for six weeks, and the semi-final on 7 December 2026 cut the field to five, ending Brianna Cameron's run.</p>
+    <p>The final five span 46 years of age and four very different singing traditions — country (Henley), pop-rock (Closs), soul-infused pop (Knight), veteran Americana (Davis) and teenage R&B-pop (Diallo). Kelly Clarkson, the only coach with two finalists, is statistically best placed; The Voice, however, votes for voices, not coaches.</p>`
+    ) +
+    storySection(
+      "What's at Stake",
+      "The Season 30 prize package",
+      `<ul>
+      <li><strong>$100,000</strong> in cash.</li>
+      <li><strong>A recording contract with Universal Music Group</strong> — the show's traditional recording prize.</li>
+      <li><strong>A main-stage performance slot at the 2027 Governors Ball festival</strong> — a new addition for Season 30, and the first time the prize has included a major festival stage.</li>
+    </ul>
+    <p>This page will be updated with the winner, the final order and the reaction as soon as NBC announces the result on 14 December. Until then, the honest headline is the one at the top: five finalists, no winner yet.</p>`
+    )
+  );
+}
+
+function voice30FaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderVoice30Faq() {
+  return voice30FaqShell("The Voice 30 Winner — FAQs", [
+    ["Who won The Voice Season 30?", "Nobody yet. The winner is decided in the live finale on Monday 14 December 2026 (9–11pm ET, NBC). This page is a finale preview and prediction poll until the result is announced, when it will be updated with the winner."],
+    ["Who are The Voice 30 finalists?", "Joe Henley (Team Riley Green), Connor Closs (Team Adam Levine), Mia Knight (Team Queen Latifah), and Kyle Davis and Koumba Diallo (both Team Kelly Clarkson) — confirmed in the semi-final on 7 December 2026."],
+    ["How do I vote in The Voice finale?", "Through NBC's official channels during the live shows: the NBC website and app, by texting the finalist's name to 22854, and on TikTok, under NBC's published rules."],
+    ["What does the winner get?", "$100,000, a recording contract with Universal Music Group, and — new for Season 30 — a main-stage performance slot at the 2027 Governors Ball festival."],
+    ["Who are the Season 30 coaches?", "Adam Levine (19th season), Kelly Clarkson (11th), and debut coaches Riley Green and Queen Latifah. Carson Daly hosts."],
+    ["Who is the oldest finalist in Voice history?", "Kyle Davis, 61, of Team Kelly Clarkson — who was eliminated in Cut Week and voted back by America into the Top 13 before reaching the final."],
+    ["Is the VisitBest poll the official vote?", "No. Our Open Poll is a winner-prediction poll for audience sentiment only. Only votes cast through NBC's official channels count."]
+  ]);
+}
+
+const STRICTLY24_SLUGS = ["strictly-come-dancing-24-winner-prediction"];
+
+const STRICTLY24_COUPLES = [
+  { name: "Dani Dyer & Nikita Kuzmin", photo: "/assets/bb-strictly24/dani-dyer-nikita-kuzmin.webp", line: "Semi-finalists — Musicals Week leaders (39)", rows: [["Celebrity", "Dani Dyer — Love Island winner and presenter"], ["Professional", "Nikita Kuzmin"], ["Musicals Week", "39 — top of the leaderboard"]], note: "The form couple. Dyer and Kuzmin went into the semi-final as the quarter-final's top scorers, and their trajectory has been the steadiest of the five: no dance-off survival stories, just scores. If the final were decided on dancing alone, this is the pair to beat — but finals are decided by the public." },
+  { name: "Lacey Turner & Vito Coppola", photo: "/assets/bb-strictly24/lacey-turner-vito-coppola.webp", line: "Semi-finalists — 36 in Musicals Week", rows: [["Celebrity", "Lacey Turner — EastEnders' Stacey Slater"], ["Professional", "Vito Coppola — a Strictly champion pro"]], note: "The soap vote is real, and Turner has it. Paired with one of the show's most decorated professionals, she has matched the leaders step for step — level with Delta & Kai on 36 in Musicals Week and with a fanbase that has kept EastEnders stars in finals for two decades." },
+  { name: "Delta Goodrem & Kai Widdrington", photo: "/assets/bb-strictly24/delta-goodrem-kai-widdrington.webp", line: "Semi-finalists — 36 in Musicals Week", rows: [["Celebrity", "Delta Goodrem — Australian singer-songwriter"], ["Professional", "Kai Widdrington"], ["Dance-offs survived", "Two — including the quarter-final, saved unanimously by the judges"]], note: "The great survivors. Delta & Kai have twice been sent to the dance-off and twice danced their way out — most recently in Musicals Week, when all three voting judges saved them over Cach & Maddie. They also topped Week 10 outright once Instant Dance points were added. A couple the judges keep rescuing now needs the public to do the rescuing." },
+  { name: "John Nellis & Katya Jones", photo: "/assets/bb-strictly24/john-nellis-katya-jones.webp", line: "Semi-finalists — 37 in Musicals Week", rows: [["Celebrity", "John Nellis"], ["Professional", "Katya Jones"], ["Musicals Week", "37 — second on the leaderboard"]], note: "The quiet contenders. Second on the quarter-final board with 37 and part of Blackpool's famous three-way tie at the top on 39, Nellis & Jones have been near the summit all series without ever owning the story. Couples like that win Strictly more often than the headlines suggest." },
+  { name: "Tabby Stoecker & Mark Karmalita", photo: "/assets/bb-strictly24/tabby-stoecker-mark-karmalita.webp", line: "Semi-finalists — 29 in Musicals Week", rows: [["Celebrity", "Tabby Stoecker"], ["Professional", "Mark Karmalita — one of Series 24's new professionals"], ["Musicals Week", "29 — bottom of the leaderboard, but survived"]], note: "Bottom of the board and still in the ballroom. Stoecker & Karmalita scored 29 in Musicals Week — eight points adrift of the next couple — yet avoided the dance-off entirely, which means the public is voting for them in numbers their scores do not explain. In a final decided by public vote alone, that is the most dangerous profile of all." }
+];
+
+const STRICTLY24_HOSTS = [
+  { name: "Emma Willis", photo: "/assets/bb-strictly24/emma-willis.webp", line: "Host — Series 24's new presenting team", rows: [["Role", "Co-host, with Josh Widdicombe and Johannes Radebe"]], note: "Willis — the former Big Brother and The Voice UK presenter — stepped into the biggest job in British light entertainment when Tess Daly and Claudia Winkleman left after Series 23. Series 24 is her first." },
+  { name: "Josh Widdicombe", photo: "/assets/bb-strictly24/josh-widdicombe.webp", line: "Host — Series 24's new presenting team", rows: [["Role", "Co-host, with Emma Willis and Johannes Radebe"]], note: "The comedian and Last Leg presenter brought the dry wit to the new three-host format — the first time Strictly has ever been fronted by a trio." },
+  { name: "Johannes Radebe", photo: "/assets/bb-strictly24/johannes-radebe.webp", line: "Host — from the dancefloor to the Clauditorium", rows: [["Role", "Co-host, with Emma Willis and Josh Widdicombe"], ["Before", "One of the show's most loved professional dancers"]], note: "Radebe's promotion from professional dancer to presenter is the most poetic of the three appointments: nobody on the team knows the finalists' nerves better." }
+];
+
+function renderStrictly24ProfileBlocks(poll, people) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const bio = [...p.rows];
+    if (votes) bio.push(["Fan votes on this page", fmt(votes)]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.line}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Strictly Come Dancing 2026`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderStrictly24Profiles(poll) {
+  return renderStrictly24ProfileBlocks(poll, STRICTLY24_COUPLES) +
+    `<div class="bb-profile"><h3>The New Presenting Team</h3><p class="bb-placing">Tess and Claudia's successors — Strictly's first three-host era</p></div>` +
+    renderStrictly24ProfileBlocks(poll, STRICTLY24_HOSTS);
+}
+
+function renderStrictly24Sections() {
+  return (
+    storySection(
+      "The Run-In",
+      "Semi-final, then a final the judges cannot decide",
+      `<p>Five couples dance the semi-final on <strong>Saturday 12 December 2026</strong>, with the results show on Sunday 13 December sending the eliminated couple home. The final follows on <strong>Saturday 19 December</strong> — and the rule that matters most is the oldest Strictly rule of all: in the final, the judges' scores are given but do not count. The Glitterball goes to the couple with the most public votes, full stop.</p>
+    <p>Official voting is free — online at bbc.co.uk/strictly and by phone during the live shows, as announced on air. Our Open Poll above is a prediction, not a vote that counts: it exists to measure who the country is behind before the lines open.</p>`
+    ) +
+    storySection(
+      "Series 24 Highlights",
+      "The season of no 40s and a triple dance-off",
+      `<ul>
+      <li><strong>No perfect score:</strong> eleven weeks in, Series 24 has produced no 40 and not a single 10 from Craig Revel Horwood. The ceiling all series has been 39 — reached by Dani & Nikita, and by three couples at once in Blackpool.</li>
+      <li><strong>A Strictly first:</strong> Halloween Week's dance-off had three couples in it — Lawrence Robb & Jowita Przystał lost a three-way dance-off, something the show had never staged before.</li>
+      <li><strong>Blackpool gridlock:</strong> at the Tower Ballroom, Cach & Maddie, Tabby & Mark and John & Katya all scored 39 — and by that night every remaining couple had topped a leaderboard at least once.</li>
+      <li><strong>Instant Dance returned</strong> in Week 10: Delta & Kai topped the week with 44 once the bonus points landed, while Cach & Maddie won the Instant Dance element itself.</li>
+      <li><strong>A new era off the floor:</strong> Tess Daly and Claudia Winkleman left after Series 23, and the BBC rebuilt the show around three hosts — Emma Willis, Josh Widdicombe and Johannes Radebe — a new logo and five new professional dancers.</li>
+    </ul>`
+    ) +
+    storySection(
+      "Every Elimination",
+      "The ten couples who have already gone home",
+      `<div class="bb-table-wrap"><table class="bb-table">
+      <thead><tr><th>Out</th><th>Couple</th><th>Week</th><th>Dance-off against</th></tr></thead>
+      <tbody>
+        <tr><td>1st</td><td><strong>Chris Appleton & Amy Dowden</strong></td><td>Week 2 (Movie Week)</td><td>Jaime & Carlos</td></tr>
+        <tr><td>2nd</td><td><strong>Melanie Walters & Aljaž Škorjanec</strong></td><td>Week 3</td><td>Shaun & Alexis</td></tr>
+        <tr><td>3rd</td><td><strong>Dame Sarah Storey & Julian Caillon</strong></td><td>Week 4 (Icons Week)</td><td>Bethany & Nancy</td></tr>
+        <tr><td>4th</td><td><strong>Shaun Wright-Phillips & Alexis Warr</strong></td><td>Week 5</td><td>Jaime & Carlos</td></tr>
+        <tr><td>5th</td><td><strong>Lawrence Robb & Jowita Przystał</strong></td><td>Week 6 (Halloween)</td><td>Triple dance-off — a Strictly first</td></tr>
+        <tr><td>6th</td><td><strong>Bethany Antonia & Nancy Xu</strong></td><td>Week 7</td><td>Cach & Maddie (head judge's casting vote)</td></tr>
+        <tr><td>7th</td><td><strong>Will Best & Dianne Buswell</strong></td><td>Week 8</td><td>Jaime & Carlos</td></tr>
+        <tr><td>8th</td><td><strong>Jaime Winstone & Carlos Gu</strong></td><td>Week 9 (Blackpool)</td><td>Delta & Kai</td></tr>
+        <tr><td>9th</td><td><strong>Graeme Hall & Lauren Oakley</strong></td><td>Week 10</td><td>Dani & Nikita</td></tr>
+        <tr><td>10th</td><td><strong>Cach Mercer & Maddie Ingoldsby</strong></td><td>Week 11 (Musicals Week)</td><td>Delta & Kai — saved by all three voting judges</td></tr>
+      </tbody>
+    </table></div>
+    <p>Fifteen couples started on 19 September 2026; there was no elimination in Week 1. The judges across the series: head judge Shirley Ballas, Craig Revel Horwood, Motsi Mabuse and Anton Du Beke.</p>`
+    )
+  );
+}
+
+function strictly24FaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderStrictly24Faq() {
+  return strictly24FaqShell("Strictly 2026 Winner Prediction — FAQs", [
+    ["When is the Strictly Come Dancing 2026 final?", "Saturday 19 December 2026 on BBC One. The semi-final is on Saturday 12 December, with its results show on Sunday 13 December."],
+    ["Which couples are still in Strictly 2026?", "Five: Dani Dyer & Nikita Kuzmin, Delta Goodrem & Kai Widdrington, John Nellis & Katya Jones, Lacey Turner & Vito Coppola, and Tabby Stoecker & Mark Karmalita."],
+    ["How is the Strictly winner decided?", "In the final, the judges give scores but they do not count — the winner is decided by the public vote alone. Official voting is free, online at bbc.co.uk/strictly and by phone during the live show."],
+    ["Who hosts Strictly now?", "Emma Willis, Josh Widdicombe and Johannes Radebe — the show's first three-host team. They succeeded Tess Daly and Claudia Winkleman, who left after Series 23."],
+    ["Has anyone scored a 40 this series?", "No. Series 24 has had no perfect 40 and no 10 from Craig Revel Horwood; the highest scores of the series are 39s."],
+    ["Who was the last couple eliminated?", "Cach Mercer & Maddie Ingoldsby, in the Musicals Week quarter-final on Sunday 6 December 2026, losing the dance-off to Delta Goodrem & Kai Widdrington."],
+    ["Is the VisitBest poll an official vote?", "No. It is a winner-prediction Open Poll for audience sentiment only. Only votes cast through the BBC's official channels during the live shows count."]
+  ]);
+}
+
+const BBAUW_SLUGS = ["big-brother-australia-winners"];
+
+const BBAUW_WINNERS = [
+  { name: "Ben Williams", photo: "/assets/bb-bbauw/ben-williams.webp", line: "Season 1 winner (2001)", rows: [["Runner-up", "Blair McDonough"], ["Prize", "$250,000"], ["Host", "Gretel Killeen (Network Ten)"]], note: "The original. Williams won the very first Australian season in 2001, beating Blair McDonough — who went on to the bigger TV career — and setting the template every winner since has followed." },
+  { name: "Peter Corbett", photo: null, line: "Season 2 winner (2002)", rows: [["Runner-up", "Nathan \"Marty\" Martin"], ["Prize", "$250,000"], ["Host", "Gretel Killeen (Network Ten)"]], note: "Corbett took the second season in 2002, ahead of Marty Martin — the runner-up half of the season's famous Marty-and-Jess pairing." },
+  { name: "Dylan Lewis", photo: null, line: "Celebrity Big Brother winner (2002)", rows: [["Prize", "$100,000 for charity"], ["Host", "Gretel Killeen (Network Ten)"]], note: "The TV and radio presenter won Australia's only Ten-era celebrity edition in 2002, with the prize going to charity." },
+  { name: "Reggie Sorensen", photo: "/assets/bb-bbauw/reggie-sorensen.webp", line: "Season 3 winner (2003) — as Reggie Bird", rows: [["Runner-up", "Chrissie Swan"], ["Prize", "$250,000"], ["Host", "Gretel Killeen (Network Ten)"], ["Also", "Won again in Season 14 (2022) — see below"]], note: "The fish-and-chip shop worker from Tasmania (credited in 2003 as Reggie Bird) became the face of the show's first golden age — so loved that when she returned nineteen years later, Australia simply voted her champion all over again." },
+  { name: "Trevor Butler", photo: "/assets/bb-bbauw/trevor-butler.webp", line: "Season 4 winner (2004)", rows: [["Runner-up", "Bree Amer"], ["Prize", "$1,000,000 — the biggest in the show's history"], ["Host", "Gretel Killeen (Network Ten)"]], note: "Butler won the one-off million-dollar season — still the richest prize Big Brother Australia has ever paid — proposing to his girlfriend on stage on finale night." },
+  { name: "Greg Mathew", photo: null, line: "Season 5 winner (2005) — the \"Logan\" twin twist", rows: [["Runner-up", "Tim Brunero"], ["Prize", "$836,000"], ["Host", "Gretel Killeen (Network Ten)"]], note: "Season 5's secret was twins: Greg Mathew and his identical twin David played as a single housemate, \"Logan\", swapping places undetected. Greg took the title — and the twist remains the most famous in the Australian show's history." },
+  { name: "Jamie Brooksby", photo: "/assets/bb-bbauw/jamie-brooksby.webp", line: "Season 6 winner (2006)", rows: [["Prize", "$426,000"], ["Host", "Gretel Killeen (Network Ten)"]], note: "Brooksby won the 2006 season as the prize pool era of creative accounting took hold — the headline prize now moved with the game." },
+  { name: "Aleisha Cowcher", photo: null, line: "Season 7 winner (2007)", rows: [["Prize", "$450,000"], ["Host", "Gretel Killeen (Network Ten)"]], note: "Cowcher, a young hairdresser from Victoria, won the last of the Gretel Killeen seasons in 2007." },
+  { name: "Terri Munro", photo: "/assets/bb-bbauw/terri-munro.webp", line: "Season 8 winner (2008) — the oldest winner ever", rows: [["Age at win", "52 — still the oldest winner in the show's history"], ["Prize", "$250,000"], ["Hosts", "Kyle Sandilands & Jackie O (Network Ten)"]], note: "The grandmother who beat the twenty-somethings. Munro's 2008 win closed the original Ten run and remains the show's great age-defying result." },
+  { name: "Benjamin Norris", photo: "/assets/bb-bbauw/benjamin-norris.webp", line: "Season 9 winner (2012) — the Nine revival begins", rows: [["Prize", "$250,000"], ["Host", "Sonia Kruger (Nine)"]], note: "After four years off air, Big Brother returned on Nine in 2012 — and Norris, its sharp-tongued strategist, became the revival's first champion, proposing to his partner on finale night." },
+  { name: "Tim Dormer", photo: "/assets/bb-bbauw/tim-dormer.webp", line: "Season 10 winner (2013)", rows: [["Prize", "$250,000"], ["Host", "Sonia Kruger (Nine)"]], note: "The hairdresser who treated the house like a chessboard. Dormer's 2013 win made him the defining player of the Nine era; he returned for Season 14's royalty season and remains the winner other winners are measured against." },
+  { name: "Ryan Ginns", photo: null, line: "Season 11 winner (2014)", rows: [["Prize", "$200,000"], ["Host", "Sonia Kruger (Nine)"]], note: "Ginns won the final Nine season in 2014 — after which the show left Australian screens for six years." },
+  { name: "Chad Hurst", photo: "/assets/bb-bbauw/chad-hurst.webp", line: "Season 12 winner (2020) — the Seven reboot begins", rows: [["Prize", "$234,656"], ["Host", "Sonia Kruger (Seven)"]], note: "The model and personal trainer won the pre-recorded, challenge-heavy Seven reboot's first season in 2020 — a different style of Big Brother, played as much in the challenge arena as the diary room." },
+  { name: "Marley Biyendolo", photo: "/assets/bb-bbauw/marley-biyendolo.webp", line: "Season 13 winner (2021)", rows: [["Prize", "$250,000"], ["Host", "Sonia Kruger (Seven)"]], note: "The former NBL basketballer won Season 13 playing for his late mother's memory — one of the most emotional campaigns of the Seven era." },
+  { name: "Reggie Sorensen — second win", photo: "/assets/bb-bbauw/reggie-sorensen.webp", line: "Season 14 winner (2022) — the first two-time champion", rows: [["Prize", "$250,000"], ["Host", "Sonia Kruger (Seven)"], ["Record", "The first person ever to win Big Brother Australia twice"]], note: "Nineteen years after her first crown, Reggie returned for the royalty-themed Season 14 — by then legally blind — and won again. No Australian housemate had ever done it twice. It is the single most extraordinary line on this entire list." },
+  { name: "Luke Toki", photo: "/assets/bb-bbauw/luke-toki.webp", line: "Big Brother VIP winner (2021)", rows: [["Prize", "$100,000 for charity"], ["Host", "Sonia Kruger (Seven)"]], note: "The Australian Survivor favourite won the celebrity VIP edition in 2021, taking the prize for charity and completing a rare reality-TV double of fan-favourite status on two franchises." },
+  { name: "Tay & Ari Wilcoxson", photo: "/assets/bb-bbauw/tay-ari-wilcoxson.webp", line: "Season 15 winners (2023) — twins, one housemate", rows: [["Prize", "$100,000"], ["Host", "Sonia Kruger (Seven)"]], note: "Eighteen years after the Logan twist, twins won again — this time openly: Tay and Ari Wilcoxson entered, played and won as a single housemate in the last Seven season." },
+  { name: "Coco Beeby", photo: "/assets/bb-bbauw/coco-beeby.webp", line: "Season 16 winner (2025) — the Ten comeback", rows: [["Runner-up", "Emily Dale"], ["Prize", "$135,000"], ["Host", "Mel Tracina (Network 10)"]], note: "Big Brother came home to Network 10 in 2025 — live, back-to-basics, with Mel Tracina hosting — and Beeby became the comeback era's first champion." },
+  { name: "Ryan Macri", photo: "/assets/bb-bbau17/ryan-macri.webp", line: "Season 17 winner (2026) — the current champion", rows: [["Runner-up", "Matty Michael"], ["Prize", "$140,000 plus a Forthing hybrid car worth over $40,000"], ["Host", "Mel Tracina (Network 10)"], ["Full story", "VisitBest's Big Brother Australia 17 winner page"]], note: "The newest name on the list. Macri won the 44-day Season 17 on 7 December 2026 — read the full finale story on our <a href=\"/big-brother-australia-17-winner/\"><strong>Big Brother Australia 17 winner page</strong></a>. Season 18 is already confirmed for 2027." }
+];
+
+function renderBbauwProfileBlocks(poll, people) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name) || (poll.textOptions || []).find((o) => p.name.startsWith(o.label.split(" — ")[0]));
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const bio = [...p.rows];
+    if (votes) bio.push(["Fan votes on this page", fmt(votes)]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.line}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Big Brother Australia winner`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+      ${p.photo ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderBbauwProfiles(poll) {
+  return renderBbauwProfileBlocks(poll, BBAUW_WINNERS);
+}
+
+function renderBbauwSections() {
+  const rows = [
+    ["Season 1 (2001)", "Ben Williams", "Blair McDonough", "$250,000"],
+    ["Season 2 (2002)", "Peter Corbett", "Nathan \"Marty\" Martin", "$250,000"],
+    ["Celebrity (2002)", "Dylan Lewis", "—", "$100,000 (charity)"],
+    ["Season 3 (2003)", "Reggie Sorensen", "Chrissie Swan", "$250,000"],
+    ["Season 4 (2004)", "Trevor Butler", "Bree Amer", "$1,000,000"],
+    ["Season 5 (2005)", "Greg Mathew (\"Logan\")", "Tim Brunero", "$836,000"],
+    ["Season 6 (2006)", "Jamie Brooksby", "—", "$426,000"],
+    ["Season 7 (2007)", "Aleisha Cowcher", "—", "$450,000"],
+    ["Season 8 (2008)", "Terri Munro", "—", "$250,000"],
+    ["Season 9 (2012)", "Benjamin Norris", "—", "$250,000"],
+    ["Season 10 (2013)", "Tim Dormer", "—", "$250,000"],
+    ["Season 11 (2014)", "Ryan Ginns", "—", "$200,000"],
+    ["Season 12 (2020)", "Chad Hurst", "—", "$234,656"],
+    ["Season 13 (2021)", "Marley Biyendolo", "—", "$250,000"],
+    ["Season 14 (2022)", "Reggie Sorensen", "—", "$250,000"],
+    ["VIP (2021)", "Luke Toki", "—", "$100,000 (charity)"],
+    ["Season 15 (2023)", "Tay & Ari Wilcoxson", "—", "$100,000"],
+    ["Season 16 (2025)", "Coco Beeby", "Emily Dale", "$135,000"],
+    ["Season 17 (2026)", "Ryan Macri", "Matty Michael", "$140,000 + car"]
+  ];
+  return (
+    storySection(
+      "The Complete Table",
+      "Every Big Brother Australia winner, season by season",
+      `<div class="bb-table-wrap"><table class="bb-table">
+      <thead><tr><th>Season</th><th>Winner</th><th>Runner-up</th><th>Prize</th></tr></thead>
+      <tbody>
+      ${rows.map(([s, w, r, p]) => `<tr><td>${s}</td><td><strong>${w}</strong></td><td>${r}</td><td>${p}</td></tr>`).join("\n      ")}
+      </tbody>
+    </table></div>
+    <p>Runner-ups are listed where the season's final-two record is firmly documented; the full story of the latest season is on our <a href="/big-brother-australia-17-winner/"><strong>Big Brother Australia 17 winner page</strong></a>. Season 18 is confirmed for 2027.</p>`
+    ) +
+    storySection(
+      "Four Eras, One Show",
+      "How the franchise kept coming back",
+      `<p><strong>The Ten original (2001–2008).</strong> Gretel Killeen hosted the phenomenon's first seven seasons — live evictions, a young audience, and winners like Reggie and Trevor who became household names. Kyle Sandilands and Jackie O fronted the final season of the run in 2008.</p>
+    <p><strong>The Nine revival (2012–2014).</strong> Sonia Kruger brought the show back in a family-friendlier form; Benjamin Norris and Tim Dormer gave it two of its most talked-about winners.</p>
+    <p><strong>The Seven reboot (2020–2023).</strong> A pre-recorded, challenge-driven format with Kruger still hosting — and the era of Reggie's impossible second win.</p>
+    <p><strong>The Ten return (2025– ).</strong> Back home, back live, with Mel Tracina hosting: Coco Beeby and Ryan Macri are its first two champions, and Season 18 is confirmed for 2027.</p>`
+    )
+  );
+}
+
+function bbauwFaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderBbauwFaq() {
+  return bbauwFaqShell("Big Brother Australia Winners — FAQs", [
+    ["Who won Big Brother Australia 2026?", "Ryan Macri won Season 17 on 7 December 2026, beating Matty Michael in the final and taking $140,000 plus a hybrid car. See our dedicated Big Brother Australia 17 winner page for the full story."],
+    ["Who has won Big Brother Australia twice?", "Reggie Sorensen — the only two-time champion. She won Season 3 in 2003 (as Reggie Bird) and Season 14 in 2022, nineteen years apart."],
+    ["What is the biggest prize in Big Brother Australia history?", "$1,000,000, won by Trevor Butler in Season 4 (2004) — a one-off million-dollar season. Most other seasons paid between $100,000 and $450,000."],
+    ["Who was the first Big Brother Australia winner?", "Ben Williams, who won Season 1 in 2001 ahead of runner-up Blair McDonough, taking $250,000."],
+    ["Who is the oldest Big Brother Australia winner?", "Terri Munro, who won Season 8 in 2008 at 52 — still the oldest winner in the show's history."],
+    ["How many seasons of Big Brother Australia are there?", "Seventeen regular seasons (2001–2026), plus Celebrity Big Brother in 2002 and Big Brother VIP in 2021. Season 18 is confirmed for 2027."],
+    ["Is the VisitBest poll an official vote?", "No. It is a greatest-winner Open Poll for audience sentiment only. Official Big Brother Australia voting runs on 10 Play during a season."]
+  ]);
+}
+
+const BBPTW_SLUGS = ["big-brother-portugal-winners"];
+
+const BBPTW_WINNERS = [
+  { name: "Zé Maria Seleiro", photo: "/assets/bb-bbptw/ze-maria-seleiro.webp", line: "Big Brother 1 winner (2000) — the first champion", rows: [["Prize", "€100,000 plus a car"], ["Host", "Teresa Guilherme"]], note: "The man who started it all. Zé Maria's 2000 win made him one of Portugal's first reality-TV celebrities — the Portuguese franchise, and arguably the country's whole reality era, begins with him." },
+  { name: "Henrique \"Icas\" Guimarães", photo: null, line: "Big Brother 2 winner (2001)", rows: [["Host", "Teresa Guilherme"], ["Note on the name", "Sources differ on his surname — Guimarães in the honours lists, Torres in season narratives. He is the same winner: Henrique, known as \"Icas\", a 20-year-old student from Ferrel, Peniche."]], note: "The second champion, from the era when Big Brother was a national obsession in Portugal. We publish his name in the form used by the franchise honours lists, with the alternative surname noted rather than hidden." },
+  { name: "Catarina Cabral", photo: null, line: "Big Brother 3 winner (2002)", rows: [["Host", "Teresa Guilherme"]], note: "The first woman to win Big Brother Portugal, in the third of the four original Teresa Guilherme seasons." },
+  { name: "Fernando \"Nando\" Geraldes", photo: null, line: "Big Brother 4 winner (2003)", rows: [["Host", "Teresa Guilherme"]], note: "Winner of the 2003 season — the last of the original run before the format rested for seven years." },
+  { name: "Soraia Moreira", photo: "/assets/bb-bbptw/soraia-moreira.webp", line: "Big Brother 2020 winner — the comeback champion", rows: [["Prize", "€50,000"], ["Host", "Cláudio Ramos"]], note: "When Big Brother returned to TVI in 2020 after a seven-year gap, Soraia Moreira won the revival edition — and then waited, publicly and patiently, while the payment of her €50,000 prize became a story in itself in the Portuguese press." },
+  { name: "Zena Pacheco", photo: "/assets/bb-bbptw/zena-pacheco.webp", line: "Big Brother: A Revolução winner (2020)", rows: [["Prize", "€50,000"], ["Host", "Teresa Guilherme — her return to the format"]], note: "A Revolução was a separate edition in the same comeback year — not a continuation of BB2020 — and it brought Teresa Guilherme back to the host's chair. Zena Pacheco took its title." },
+  { name: "Ana Barbosa", photo: "/assets/bb-bbptw/ana-barbosa.webp", line: "Big Brother 2021 winner", rows: [["Prize", "€52,000 (the edition was announced at up to €100,000; the pool was reduced in-game)"], ["Hosts", "Cláudio Ramos & Manuel Luís Goucha"]], note: "Barbosa's win is the footnote every Portuguese fan should know: the prize was announced as €100,000, but in-game mechanics cut the pool, and she received €52,000 — the same mechanic that later set Miguel Vicente's prize." },
+  { name: "Miguel Vicente", photo: "/assets/bb-bbptas/miguel-vicente.webp", line: "Big Brother 2022 winner", rows: [["Prize", "€37,645 — the reduced pool, to the euro"], ["Host", "Cristina Ferreira"]], note: "The defining winner of the modern era: dominant, divisive and impossible to ignore. His €37,645 prize — calculated to the last euro after the in-game reductions — became a national talking point. He is currently a housemate again in Big Brother All Stars, covered live on our Portugal All Stars pages." },
+  { name: "Francisco Monteiro", photo: "/assets/bb-bbptas/francisco-monteiro.webp", line: "Big Brother 2023 winner", rows: [["Prize", "€100,000"], ["Host", "Cristina Ferreira"]], note: "\"Zaza\" restored the six-figure prize: Monteiro's 2023 win was the first €100,000 regular-season prize of the modern run, and he remains one of its most popular champions — he too is back in the All Stars house." },
+  { name: "Inês Morais", photo: "/assets/bb-bbptw/ines-morais.webp", line: "Big Brother 2024 winner — the two-format champion", rows: [["Prize", "€100,000"], ["Host", "Cláudio Ramos"], ["Also", "Won Secret Story: Desafio Final 5 (€20,000) in March 2025 — beating Miguel Vicente in that final"]], note: "No one in Portuguese reality TV has had a year like Inês Morais: Big Brother champion in 2024, then — under a year later — winner of the sister format's Desafio Final 5, defeating Miguel Vicente head-to-head. Two formats, two titles." },
+  { name: "Luís Gonçalves", photo: "/assets/bb-bbptas/luis-goncalves.webp", line: "Big Brother 2025 winner — the most recent regular champion", rows: [["Prize", "€100,000"], ["Host", "Cláudio Ramos"]], note: "The latest regular-season champion, and — like Monteiro and Vicente — currently back in the house for All Stars. Note for the record-keepers: Luís won the regular Big Brother 2025. There is no \"Desafio Final 3\" edition; claims that he won one are a phantom — that edition does not exist." },
+  { name: "Ricky Vieira", photo: null, line: "Big Brother Famosos 1 winner (2002)", rows: [["Prize", "€50,000"], ["Host", "Teresa Guilherme"]], note: "The singer (also credited as Ricardo Vieira) won the first celebrity edition in 2002." },
+  { name: "Vítor Norte", photo: null, line: "Big Brother Famosos 2 winner (2002)", rows: [["Prize", "€50,000"], ["Host", "Teresa Guilherme"]], note: "The actor won the second celebrity edition — a field that included future BB host Cláudio Ramos as a contestant." },
+  { name: "Pedro Guedes", photo: null, line: "Big Brother VIP winner (2013)", rows: [["Prize", "€30,000"], ["Host", "Teresa Guilherme"]], note: "The model won the 2013 VIP edition — the edition that bridged the franchise's two golden ages." },
+  { name: "Kasha Pereira", photo: null, line: "Big Brother Famosos 2022 winner", rows: [["Prize", "€10,000"], ["Host", "Cristina Ferreira"]], note: "Francisco \"Kasha\" Pereira, of the band D.A.M.A, won the first of Cristina Ferreira's two 2022 celebrity editions." },
+  { name: "Bernardo Sousa", photo: null, line: "Big Brother Famosos 2022 — 2ª edição winner", rows: [["Prize", "€10,000"], ["Host", "Cristina Ferreira"]], note: "The rally driver won the second Famosos edition of 2022 — TVI ran two celebrity series back to back that year." },
+  { name: "Joana Albuquerque", photo: "/assets/bb-bbptas/joana-albuquerque.webp", line: "Big Brother: Duplo Impacto winner (2021)", rows: [["Prize", "€20,000"], ["Hosts", "Teresa Guilherme & Cláudio Ramos"]], note: "Albuquerque won Duplo Impacto, the 2021 pairs-and-rivals special co-hosted by the franchise's past and present — Guilherme and Ramos together." },
+  { name: "Bruna Gomes", photo: null, line: "Big Brother Desafio Final 1 winner (2022)", rows: [["Prize", "€10,000"], ["Host", "Cristina Ferreira"]], note: "The Brazilian influencer won the first Desafio Final — the \"final challenge\" format that brings back former housemates for one last run." },
+  { name: "Bruno Savate", photo: "/assets/bb-bbptw/bruno-savate.webp", line: "Big Brother Desafio Final 2 winner (2024)", rows: [["Prize", "€20,000"], ["Host", "Cláudio Ramos"]], note: "Savate — a veteran of more Portuguese reality formats than almost anyone — finally took a title in Desafio Final 2, and is back again in the All Stars house this winter." },
+  { name: "Jéssica Vieira", photo: "/assets/bb-bbptw/jessica-vieira.webp", line: "Big Brother Verão 1 winner (2025)", rows: [["Prize", "€30,000"], ["Host", "Maria Botelho Moniz"]], note: "Vieira won the first summer Verão edition in 2025 — the edition that made Maria Botelho Moniz the franchise's summer host." },
+  { name: "Sara Alves", photo: "/assets/bb-bbptw/sara-alves.webp", line: "Big Brother Verão 2 winner (2026) — the newest special-edition champion", rows: [["Prize", "€45,400"], ["Host", "Maria Botelho Moniz"], ["Final", "Night of 4 September 2026 (winner announced after midnight)"]], note: "The most recent name on the roll: Alves won Verão 2 in September 2026 with a €45,400 prize — the biggest special-edition prize in the franchise." }
+];
+
+function renderBbptwProfileBlocks(poll, people) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const bio = [...p.rows];
+    if (votes) bio.push(["Fan votes on this page", fmt(votes)]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.line}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Big Brother Portugal winner`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+      ${p.photo ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderBbptwProfiles(poll) {
+  return renderBbptwProfileBlocks(poll, BBPTW_WINNERS);
+}
+
+function renderBbptwSections() {
+  const ssRows = [
+    ["Secret Story 1 (2010)", "António Queirós", "Ana Isabel", "€50,000"],
+    ["Secret Story 2 (2011)", "João Mota", "Cátia Palhinha", "—"],
+    ["Secret Story 3 (2012)", "Rúben Boa Nova", "Mara Spínola", "—"],
+    ["Secret Story 4 (2013)", "Luís Nascimento", "Sofia Sousa", "€30,000"],
+    ["Secret Story 5 (2014)", "Elisabete Moutinho", "Agnes Arabela Marques", "—"],
+    ["Secret Story 6 (2016)", "Helena Isabel", "Diogo Semedo", "€20,000"],
+    ["Secret Story 7 (2018)", "Tiago Rufino", "Joana Fernandes", "€15,000"],
+    ["Secret Story 8 (2024)", "Diogo Alexandre", "Gonçalo Coelho", "€100,000"],
+    ["Secret Story 9 (2025)", "Pedro Jorge", "Inês Gama", "€250,000"],
+    ["Secret Story 10 (2026)", "Eva Pais", "Jéssica Jeremias", "€100,000"],
+    ["SS Desafio Final 5 (2025)", "Inês Morais", "Miguel Vicente", "€20,000"],
+    ["SS Desafio Final 6 (2026)", "Pedro Jorge", "—", "€25,000"]
+  ];
+  return (
+    storySection(
+      "The All Stars Slot",
+      "One line of this table is still blank",
+      `<p>The current edition — <strong>Big Brother All Stars</strong>, hosted by Maria Botelho Moniz — ends on <strong>31 December 2026</strong> with a €50,000 prize, and its winner will be added to this roll the moment the final ends. Follow the season live on our <a href="/big-brother-portugal-all-stars/"><strong>Big Brother All Stars Portugal hub</strong></a> and the <a href="/big-brother-portugal-all-stars-winner-prediction/"><strong>winner prediction page</strong></a>. Early press speculation named the wrong host for All Stars (Cristina Ferreira); the gala host is Maria Botelho Moniz, as the season itself has shown.</p>`
+    ) +
+    storySection(
+      "Appendix — Secret Story",
+      "The sister format (not Big Brother)",
+      `<p><strong>Secret Story — Casa dos Segredos</strong> is TVI's other reality flagship: a separate format with its own winners, listed here only so the two are never confused. Its champions are <em>not</em> Big Brother winners — with one famous crossover: Inês Morais won Big Brother 2024 and then Secret Story's Desafio Final 5. Rúben Boa Nova (SS3), Helena Isabel (SS6) and Érica Silva (SS Desafio Final 2) will be familiar from the All Stars house.</p>
+    <div class="bb-table-wrap"><table class="bb-table">
+      <thead><tr><th>Edition</th><th>Winner</th><th>Runner-up</th><th>Prize</th></tr></thead>
+      <tbody>
+      ${ssRows.map(([s, w, r, p]) => `<tr><td>${s}</td><td><strong>${w}</strong></td><td>${r}</td><td>${p}</td></tr>`).join("\n      ")}
+      </tbody>
+    </table></div>`
+    )
+  );
+}
+
+function bbptwFaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderBbptwFaq() {
+  return bbptwFaqShell("Big Brother Portugal Winners — FAQs", [
+    ["Who was the first Big Brother Portugal winner?", "Zé Maria Seleiro, who won Big Brother 1 in 2000 — taking €100,000 and a car — in the first of Teresa Guilherme's seasons as host."],
+    ["Who won the most recent Big Brother Portugal?", "Luís Gonçalves won the most recent regular edition, Big Brother 2025 (€100,000). The current All Stars edition ends on 31 December 2026; its winner will be added to this page."],
+    ["How many Big Brother editions has Portugal had?", "22 Big Brother-branded editions: 11 regular (2000–2025, counting BB2020 and A Revolução separately), 5 celebrity (Famosos 1–2, VIP, Famosos 2022 ×2) and 6 specials (Duplo Impacto, Desafio Final 1–2, Verão 1–2, All Stars)."],
+    ["Is Secret Story the same as Big Brother Portugal?", "No. Secret Story (Casa dos Segredos) is a separate TVI format with its own winners. This page lists them in a clearly-marked appendix so the two rolls of honour are never mixed."],
+    ["Why did Miguel Vicente win only €37,645?", "Big Brother 2022's prize pool was reduced by in-game mechanics, leaving €37,645 — the same mechanic that cut Ana Barbosa's announced €100,000 prize to €52,000 in 2021."],
+    ["Who is the Big Brother 2 winner — Guimarães or Torres?", "The same person: Henrique, known as \"Icas\". Honours lists give his surname as Guimarães; season narratives call him Henrique Torres. We publish both forms with the discrepancy noted."],
+    ["Is the VisitBest poll an official vote?", "No. It is a greatest-winner Open Poll for audience sentiment only. Official Big Brother Portugal voting is paid and run by TVI through the TVI Reality app and the housemates' 761 20 20 phone lines."]
+  ]);
+}
+
+const GHUYW_SLUGS = ["gran-hermano-uruguay-winners"];
+
+const GHUYW_FINALISTS = [
+  { name: "Juan Martín Santana", photo: "/assets/bb-ghuy1/juan-martin-santana.webp", line: "Finalist — the first name into the final", rows: [["Route to the final", "Won the last leadership test, taking immunity and the first finalist place"]], note: "\"Juanma\" was the first housemate guaranteed a place in the final, winning the season's last leadership test. In an all-male final six, the early qualifier starts with the cleanest story." },
+  { name: "Esteban Álvarez", photo: "/assets/bb-ghuy1/esteban-alvarez.webp", line: "Finalist — saved by the public", rows: [["Route to the final", "Survived the final nomination plaque; saved in the 7 December double elimination"]], note: "Álvarez owes his final place directly to the viewers: he was on the last plaque of the season and the public kept him in, eliminating Tai Dudok and Jessica Martínez instead." },
+  { name: "Facundo Fernández", photo: "/assets/bb-ghuy1/facundo-fernandez.webp", line: "Finalist — never on the final plaque", rows: [["Route to the final", "Avoided the final nomination plaque at the 2 December gala"]], note: "Fernández reached the final without facing the season's last public vote — a quieter route, and in Gran Hermano a quieter route often means fewer enemies outside the house." },
+  { name: "Matías Calimares", photo: "/assets/bb-ghuy1/matias-calimares.webp", line: "Finalist — saved by the public", rows: [["Route to the final", "Survived the final nomination plaque; saved in the 7 December double elimination"]], note: "Like Álvarez, Calimares was saved by the public in the double elimination of 7 December — a gala Subrayado reported as a season voting record." },
+  { name: "Guillermo Suárez", photo: "/assets/bb-ghuy1/guillermo-suarez.webp", line: "Finalist — never on the final plaque", rows: [["Route to the final", "Avoided the final nomination plaque at the 2 December gala"]], note: "\"Guille\" Suárez slid into the final six without facing the final plaque. The vote for the winner is positive — a different game from surviving evictions, and it starts now." },
+  { name: "Fabricio Bianchessi", photo: "/assets/bb-ghuy1/fabricio-bianchessi.webp", line: "Finalist — never on the final plaque", rows: [["Route to the final", "Avoided the final nomination plaque at the 2 December gala"]], note: "Bianchessi completes the six. Three of the finalists arrived via the plaque, three around it — the positive vote will decide which route Uruguay rewards." }
+];
+
+function renderGhuywProfileBlocks(poll, people) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const bio = [...p.rows];
+    if (votes) bio.push(["Fan votes on this page", fmt(votes)]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.line}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Gran Hermano Uruguay finalist`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderGhuywProfiles(poll) {
+  return renderGhuywProfileBlocks(poll, GHUYW_FINALISTS);
+}
+
+function renderGhuywSections() {
+  return (
+    storySection(
+      "The Empty Slot",
+      "Season 1 — winner to be decided, December 2026",
+      `<div class="bb-table-wrap"><table class="bb-table">
+      <thead><tr><th>Season</th><th>Winner</th><th>Prize</th><th>Host</th></tr></thead>
+      <tbody>
+        <tr><td>Season 1 (2026)</td><td><strong>To be decided — December 2026</strong> (six finalists, below)</td><td>Reported: a prefabricated house + a 0 km car, no cash (El Observador)</td><td>Eduardo "Colo" Gianarelli</td></tr>
+        <tr><td>Season 2 (2027)</td><td><strong>Reported for May 2027</strong> — not yet officially announced by Canal 10</td><td>—</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+    <p>Two honesty notes. First, the finale date: a <strong>20 December</strong> final has been reported (FamaVisión; La Rosca Show), and 20 December is a Sunday — Canal 10's gala night — but no Canal 10 announcement of the exact date has been found, and day-to-day coverage describes finalists leaving across the final days. We will print the date as confirmed when the channel confirms it. Second, the prize: El Observador reports a prefabricated house and a 0 km car with no cash. A <em>separate</em> 0 km car was won inside the house on 6 December by Tai Dudok in a special challenge — she was eliminated the next night — so if a second car forms part of the winner's prize, it is a different car. This page will not merge the two stories.</p>`
+    ) +
+    storySection(
+      "Season 1 Highlights",
+      "The first Uruguayan edition, in five moments",
+      `<ul>
+      <li><strong>A historic launch:</strong> the 20 September 2026 premiere averaged 25.7 rating points and peaked at 29.3 (Kantar IBOPE) — reported identically by Infobae and La Diaria — for a format Uruguay had never had, made for Canal 10's 70th-anniversary year and filmed in the Argentine house at Estudios Pampa, Martínez.</li>
+      <li><strong>21 Uruguayans, one house abroad:</strong> the season was announced on 14 October 2025, cast from 25 February 2026, and hosted by Eduardo "Colo" Gianarelli, who left the morning show La mañana en casa to front it.</li>
+      <li><strong>The car before the crown:</strong> on 6 December, Stephanie "Tai" Dudok won a 0 km car (a Changan Nevo Q05 electric SUV) in a key-and-lock challenge — and was eliminated the following night.</li>
+      <li><strong>A record vote and an all-male final:</strong> the 7 December double elimination (Tai out with 38.04% of the negative vote, Jessica Martínez with 32.06%) set a season voting record per Subrayado and left six men in the final.</li>
+      <li><strong>The vote flips:</strong> for the winner, voting turns positive for the first time — SMS "VOTO + name" to 7020 ($U 20) or via the Pago Después app. Track the prediction race on our <a href="/gran-hermano-uruguay-1-winner-prediction/"><strong>Gran Hermano Uruguay 1 winner prediction page</strong></a>.</li>
+    </ul>`
+    )
+  );
+}
+
+function ghuywFaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderGhuywFaq() {
+  return ghuywFaqShell("Gran Hermano Uruguay Winners — FAQs", [
+    ["Who won Gran Hermano Uruguay Season 1?", "Nobody yet — the season is in its final days. Six finalists remain (Esteban Álvarez, Fabricio Bianchessi, Facundo Fernández, Guillermo Suárez, Juan Martín Santana and Matías Calimares), and the winner will be the first name on this page."],
+    ["When is the Gran Hermano Uruguay final?", "A 20 December 2026 final has been reported, but Canal 10 has not been found confirming the exact date. The winner will be decided in December 2026."],
+    ["What does the winner get?", "El Observador reports a prefabricated house and a 0 km car, with no cash prize. A separate 0 km car was won in an in-house challenge by Tai Dudok on 6 December — she was eliminated the next night and is not a finalist."],
+    ["How do I vote for the winner?", "The official vote is now positive: text VOTO plus the finalist's name to 7020 ($U 20 per vote), or vote in the Pago Después app, as announced by Canal 10."],
+    ["Will there be a Gran Hermano Uruguay Season 2?", "A second season starting in May 2027 has been reported, based on Debate panellist Gastón Trezeguet's statements. Canal 10 has not yet officially announced it, and no casting or exact dates are published."],
+    ["Who hosts Gran Hermano Uruguay?", "Eduardo \"Colo\" Gianarelli, announced by Canal 10 in February 2026. The season is filmed in the Argentine Gran Hermano house at Estudios Pampa, Martínez."],
+    ["Is the VisitBest poll the official vote?", "No. It is a winner-prediction Open Poll for audience sentiment only. Only votes cast through Canal 10's official channels count."]
+  ]);
+}
+
+const BBMZW_SLUGS = ["big-brother-mzansi-winners"];
+
+const BBMZW_WINNERS = [
+  { name: "Mandla Hlatshwayo", photo: "/assets/bb-bbmzansi7/mandla-hlatshwayo.webp", line: "Season 1 — Secrets winner (2014)", rows: [["Runner-up", "Iris"], ["Prize", "R1 million"], ["Host", "Lungile Radu"]], note: "The original Mzansi champion. Mandla won the very first season, Secrets, in 2014 — the win that proved South Africa would watch, vote and argue like nowhere else." },
+  { name: "Ace Khumalo & Ntombi Tshabalala", photo: "/assets/bb-bbmzansi7/ace-khumalo-ntombi-tshabalala.webp", line: "Season 2 — Double Trouble winners (2015)", rows: [["Runners-up", "K2 & Blue (Mbali Nkosi)"], ["Prize", "R2 million total — R1 million each"], ["Host", "Lungile Radu"]], note: "Double Trouble paired its housemates — and crowned a pair. Ace and Ntombi, a real-life couple, won together in 2015, splitting R2 million. The season remains the only one in franchise history won by a duo." },
+  { name: "Mphowabadimo", photo: "/assets/bb-bbmzansi7/mphowabadimo.webp", line: "Season 3 — Beke Le Beke winner (2022)", rows: [["Full name", "Michelle Dimpho Mvundla"], ["Runner-up", "Gash1"], ["Prize", "R2 million"], ["Host", "Lawrence Maleka"]], note: "Seven years after Double Trouble, Mzansi came back — and Mphowabadimo, a sangoma whose spirituality was her strategy and her storyline, won Beke Le Beke and restarted the franchise's golden run." },
+  { name: "McJunior Zondi", photo: "/assets/bb-bbmzansi7/mcjunior-zondi.webp", line: "Season 4 — S'ya Mosha winner (2024)", rows: [["Runner-up", "Makhekhe"], ["Final margin", "34.50% to 34.43% — 0.07%, the closest final in franchise history"], ["Prize", "R2 million"], ["Host", "Lawrence Maleka"]], note: "The closest final Big Brother Mzansi has ever produced: seven-hundredths of a percent between McJunior and Makhekhe. No winner on this page can say their title hung by a thinner thread." },
+  { name: "Sweet Guluva", photo: "/assets/bb-bbmzansi7/sweet-guluva.webp", line: "Season 5 — Umlilo winner (2025)", rows: [["Full name", "Akhonamathemba Mbele"], ["Runner-up", "Uyanda"], ["Final share", "53.48% — the biggest of the modern era"], ["Prize", "R2 million"], ["Host", "Smash Afrika"]], note: "Where McJunior squeaked home, Sweet Guluva romped: 53.48% of the final vote, the most commanding win of the comeback era, in the season — Umlilo, \"fire\" — that turned Mzansi into a national obsession all over again." },
+  { name: "Liema Pantsi", photo: "/assets/bb-bbmzansi7/liema-pantsi.webp", line: "Season 6 — Bazozwa winner (2026) — the current champion", rows: [["Runner-up", "Thandeka Tshabalala"], ["Final share", "33.84% to 29.97%"], ["Finale", "22 March 2026"], ["Prize", "R2 million"], ["Host", "Smash Afrika"]], note: "The newest champion. Liema won Bazozwa in March 2026 in a genuinely contested final — and hands the crown over next to a Season 7 that is already casting. Her full story is on our <a href=\"/big-brother-mzansi-7/\"><strong>Big Brother Mzansi 7 hub</strong></a>." }
+];
+
+function renderBbmzwProfileBlocks(poll, people) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const bio = [...p.rows];
+    if (votes) bio.push(["Fan votes on this page", fmt(votes)]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.line}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Big Brother Mzansi winner`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderBbmzwProfiles(poll) {
+  return renderBbmzwProfileBlocks(poll, BBMZW_WINNERS);
+}
+
+function renderBbmzwSections() {
+  const rows = [
+    ["Season 1 — Secrets (2014)", "Mandla Hlatshwayo", "Iris", "R1 million", "Lungile Radu"],
+    ["Season 2 — Double Trouble (2015)", "Ace Khumalo & Ntombi Tshabalala", "K2 & Blue", "R2 million (R1m each)", "Lungile Radu"],
+    ["Season 3 — Beke Le Beke (2022)", "Mphowabadimo", "Gash1", "R2 million", "Lawrence Maleka"],
+    ["Season 4 — S'ya Mosha (2024)", "McJunior Zondi", "Makhekhe", "R2 million", "Lawrence Maleka"],
+    ["Season 5 — Umlilo (2025)", "Sweet Guluva", "Uyanda", "R2 million", "Smash Afrika"],
+    ["Season 6 — Bazozwa (2026)", "Liema Pantsi", "Thandeka Tshabalala", "R2 million", "Smash Afrika"]
+  ];
+  return (
+    storySection(
+      "The Complete Table",
+      "Every Big Brother Mzansi winner, season by season",
+      `<div class="bb-table-wrap"><table class="bb-table">
+      <thead><tr><th>Season</th><th>Winner</th><th>Runner-up</th><th>Prize</th><th>Host</th></tr></thead>
+      <tbody>
+      ${rows.map(([s, w, r, p, h]) => `<tr><td>${s}</td><td><strong>${w}</strong></td><td>${r}</td><td>${p}</td><td>${h}</td></tr>`).join("\n      ")}
+      </tbody>
+    </table></div>
+    <p>Season 7 is confirmed — auditions close on 1 January 2027 — but its premiere date and host have not been announced. Everything known so far is on our <a href="/big-brother-mzansi-7/"><strong>Big Brother Mzansi 7 hub</strong></a>. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app.</p>`
+    )
+  );
+}
+
+function bbmzwFaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderBbmzwFaq() {
+  return bbmzwFaqShell("Big Brother Mzansi Winners — FAQs", [
+    ["Who won the latest Big Brother Mzansi?", "Liema Pantsi won Season 6 (Bazozwa) on 22 March 2026, beating Thandeka Tshabalala 33.84% to 29.97% in the final vote and taking R2 million."],
+    ["What was the closest Big Brother Mzansi final?", "Season 4 (2024): McJunior Zondi beat Makhekhe by 0.07% — 34.50% to 34.43% — the closest final in the franchise's history."],
+    ["Did a pair ever win Big Brother Mzansi?", "Yes — Season 2 (Double Trouble, 2015) was played and won in pairs: Ace Khumalo and Ntombi Tshabalala took the title together, winning R2 million between them (R1 million each)."],
+    ["How much is the Big Brother Mzansi prize?", "R2 million in every season since Season 3 (Season 1 paid R1 million; Season 2 paid R2 million shared by the winning pair)."],
+    ["Who has hosted Big Brother Mzansi?", "Lungile Radu (Seasons 1–2), Lawrence Maleka (Seasons 3–4) and Smash Afrika (Seasons 5–6). Season 7's host has not been announced."],
+    ["When is Big Brother Mzansi Season 7?", "Season 7 is confirmed and auditions close on 1 January 2027. The premiere date has not been announced — see our Big Brother Mzansi 7 hub for everything confirmed so far."],
+    ["Is the VisitBest poll an official vote?", "No. It is a greatest-winner Open Poll for audience sentiment only. Official Mzansi voting ran on the Mzansi Magic site and the MyDStv app in Seasons 5 and 6."]
+  ]);
+}
+
+const BBBW_SLUGS = ["big-brother-brasil-winners"];
+
+const BBBW_WINNERS = [
+  { name: "Kleber \"Bambam\" de Paula", photo: "/assets/bb-bbbw/kleber-bambam.webp", line: "BBB 1 winner (2002)", rows: [["Runner-up", "Vanessa Pascale"], ["Final vote", "68%"], ["Prize", "R$500,000"]], note: "The original champion — a bodybuilder whose win in the very first season made him a national celebrity and started the Bambam legend, catchphrases and all." },
+  { name: "Rodrigo \"Cowboy\" Leonel", photo: "/assets/bb-bbbw/rodrigo-cowboy.webp", line: "BBB 2 winner (2002)", rows: [["Runner-up", "Manuela Saadeh"], ["Final vote", "65%"], ["Prize", "R$500,000"]], note: "Globo ran two seasons in the launch year, and the second was won by Rodrigo \"Cowboy\" — the show's first archetype, the country boy, in champion form." },
+  { name: "Dhomini Ferreira", photo: null, line: "BBB 3 winner (2003)", rows: [["Runner-up", "Elane Silva"], ["Final vote", "51%"], ["Prize", "R$500,000"]], note: "The closest of the early finals: Dhomini took BBB 3 with 51% — a coin-flip championship." },
+  { name: "Cida dos Santos", photo: null, line: "BBB 4 winner (2004)", rows: [["Runner-up", "Thiago Lira"], ["Final vote", "69%"], ["Prize", "R$500,000 — the last of the half-million era"]], note: "A domestic worker whose win was one of the early show's great social stories; BBB 4 closed the R$500,000 era." },
+  { name: "Jean Wyllys", photo: null, line: "BBB 5 winner (2005)", rows: [["Runner-up", "Grazielli \"Grazi\" Massafera"], ["Final vote", "55%"], ["Prize", "R$1,000,000 — the prize doubles"]], note: "The journalist and activist beat future telenovela star Grazi Massafera to the first million-real prize — then carried his fame into Congress." },
+  { name: "Mara Viana", photo: null, line: "BBB 6 winner (2006)", rows: [["Runner-up", "Mariana Felício"], ["Final vote", "47%"], ["Prize", "R$1,000,000"]], note: "Mara won BBB 6 with 47% — still the lowest winning share of any champion, in a split final field." },
+  { name: "Diego \"Alemão\" Gasques", photo: null, line: "BBB 7 winner (2007)", rows: [["Runner-up", "Carollini Honório"], ["Final vote", "91%"], ["Prize", "R$1,000,000"]], note: "Ninety-one percent. Alemão's BBB 7 landslide stood as the show's popularity benchmark for fourteen years — the standard every beloved champion is measured against." },
+  { name: "Rafinha Ribeiro", photo: null, line: "BBB 8 winner (2008)", rows: [["Runner-up", "Gyselle Soares"], ["Final vote", "50.15%"], ["Prize", "R$1,000,000"]], note: "The tattoo artist won the tightest final in BBB history — 50.15%, a margin of a few thousand votes in a country of voters in the millions." },
+  { name: "Maximiliano \"Max\" Porto", photo: null, line: "BBB 9 winner (2009)", rows: [["Runner-up", "Priscila Pires"], ["Final vote", "34.85%"], ["Prize", "R$1,000,000 — the last million-real season"]], note: "Max won a three-way final with barely a third of the vote — the lowest share ever to take the title." },
+  { name: "Marcelo Dourado", photo: "/assets/bb-bbbw/marcelo-dourado.webp", line: "BBB 10 winner (2010)", rows: [["Runner-up", "Fernanda Cardoso"], ["Final vote", "60%"], ["Prize", "R$1,500,000"]], note: "The fighter who came back. Dourado had been evicted early in BBB 4; six years later he returned for the all-important tenth season and won it — BBB's first great redemption arc." },
+  { name: "Maria Melillo", photo: "/assets/bb-bbbw/maria-melilo.webp", line: "BBB 11 winner (2011)", rows: [["Runner-up", "Wesley Schunk"], ["Final vote", "43%"], ["Prize", "R$1,500,000"]], note: "Maria (her surname is also rendered Melilo) won BBB 11 in a split final — the actress remains one of the era's most debated champions." },
+  { name: "Fael Cordeiro", photo: "/assets/bb-bbbw/fael-cordeiro.webp", line: "BBB 12 winner (2012)", rows: [["Full name", "Rafael \"Fael\" Cordeiro"], ["Runner-up", "Fabiana Teixeira"], ["Final vote", "92% — the biggest share in BBB history"], ["Prize", "R$1,500,000"]], note: "The veterinarian from the country took 92% of the final vote — a record that still stands. No champion has ever been more unanimously chosen." },
+  { name: "Fernanda Keulla", photo: null, line: "BBB 13 winner (2013)", rows: [["Runner-up", "Nasser Rodrigues"], ["Final vote", "62.79%"], ["Prize", "R$1,500,000"]], note: "The lawyer won BBB 13 and converted the title into a long career in Brazilian entertainment television." },
+  { name: "Vanessa Mesquita", photo: "/assets/bb-bbbw/vanessa-mesquita.webp", line: "BBB 14 winner (2014)", rows: [["Runner-up", "Angela Munhoz"], ["Final vote", "53%"], ["Prize", "R$1,500,000"]], note: "The veterinary student won the edition remembered for its all-women final stretch — and for a champion the public chose at 53%." },
+  { name: "Cézar Lima", photo: "/assets/bb-bbbw/cezar-lima.webp", line: "BBB 15 winner (2015)", rows: [["Runner-up", "Amanda Djehdian"], ["Final vote", "65%"], ["Prize", "R$1,500,000"]], note: "The law student and self-styled strategist talked his way to the BBB 15 title — one of the most game-focused wins of the Bial era." },
+  { name: "Munik Nunes", photo: "/assets/bb-bbbw/munik-nunes.webp", line: "BBB 16 winner (2016)", rows: [["Runner-up", "Maria Claudia Macedo"], ["Final vote", "61.59% (regional-points final)"], ["Prize", "R$1,500,000"]], note: "Munik won the last of Pedro Bial's seasons, in the unusual regional-points final — taking all six regional points." },
+  { name: "Emilly Araújo", photo: "/assets/bb-bbbw/emilly-araujo.webp", line: "BBB 17 winner (2017)", rows: [["Runner-up", "Vivian Amorim"], ["Final vote", "58%"], ["Prize", "R$1,500,000"]], note: "The first champion of the Tiago Leifert era — and one of the most polarising: adored and criticised in equal measure, and champion at 58%." },
+  { name: "Gleici Damasceno", photo: "/assets/bb-bbbw/gleici-damasceno.webp", line: "BBB 18 winner (2018)", rows: [["Runner-up", "Kaysar Dadour"], ["Final vote", "57.28%"], ["Prize", "R$1,500,000"]], note: "The psychology student from Acre beat Syrian refugee Kaysar Dadour in a final Brazil talked about for its meaning as much as its result." },
+  { name: "Paula von Sperling", photo: "/assets/bb-bbbw/paula-von-sperling.webp", line: "BBB 19 winner (2019)", rows: [["Runner-up", "Alan Possamai"], ["Final vote", "61.09%"], ["Prize", "R$1,500,000"]], note: "The bachelorette-party entrepreneur won BBB 19 — the quietest season of the modern era — with a comfortable 61.09%." },
+  { name: "Thelma Assis", photo: "/assets/bb-bbbw/thelma-assis.webp", line: "BBB 20 winner (2020)", rows: [["Runner-up", "Rafa Kalimann"], ["Final vote", "44.10%"], ["Prize", "R$1,500,000"]], note: "The doctor won the first celebrity-mixed season — beating famous names Rafa Kalimann and Manu Gavassi — as the only non-celebrity in the final. BBB 20 revived the franchise for the streaming age." },
+  { name: "Juliette Freire", photo: "/assets/bb-bbbw/juliette-freire.webp", line: "BBB 21 winner (2021) — the phenomenon", rows: [["Runner-up", "Camilla de Lucas"], ["Final vote", "90.15%"], ["Prize", "R$1,500,000"]], note: "The most seismic win in BBB history. The lawyer and make-up artist from Paraíba became a national movement — the \"Juliette effect\" — took 90.15% of the final vote, and left the house as one of the most-followed people on the planet. Every champion since is compared to her." },
+  { name: "Arthur Aguiar", photo: "/assets/bb-bbbw/arthur-aguiar.webp", line: "BBB 22 winner (2022)", rows: [["Runner-up", "Paulo André Camilo"], ["Final vote", "68.96%"], ["Prize", "R$1,500,000"]], note: "The actor won the first Tadeu Schmidt season, beating Olympic sprinter Paulo André — the \"padaria\" (bakery) season, as its fan wars were nicknamed." },
+  { name: "Amanda Meirelles", photo: "/assets/bb-bbbw/amanda-meirelles.webp", line: "BBB 23 winner (2023)", rows: [["Runner-up", "Aline Wirley"], ["Final vote", "68.90%"], ["Prize", "R$2,880,000 — the prize era changes"]], note: "The doctor won BBB 23 as the prize jumped: variable in-game additions took her cheque to R$2.88 million, ending the long R$1.5 million plateau." },
+  { name: "Davi Brito", photo: "/assets/bb-bbbw/davi-brito.webp", line: "BBB 24 winner (2024)", rows: [["Runner-up", "Matteus Amaral"], ["Final vote", "60.52%"], ["Prize", "R$2,920,000"]], note: "The app driver from Salvador became the people's champion of BBB 24 — the season that introduced the 50/50 Voto da Torcida/CPF voting mix — and took the then-record R$2.92 million." },
+  { name: "Renata Saldanha", photo: "/assets/bb-bbbw/renata-saldanha.webp", line: "BBB 25 winner (2025)", rows: [["Runner-up", "Guilherme Vilar"], ["Final vote", "51.90%"], ["Prize", "R$2,720,000"]], note: "The dancer won the pairs-twist season BBB 25 in a tight final, 51.90% — the closest championship of the Tadeu era." },
+  { name: "Ana Paula Renault", photo: "/assets/bb-bbbw/ana-paula-renault.webp", line: "BBB 26 winner (2026) — the record prize", rows: [["Runner-up", "Milena Moreira"], ["Final vote", "75.94%"], ["Prize", "R$5,708,712 — the biggest in BBB history"]], note: "The journalist — a famous BBB 16 housemate who never won her season — returned a decade later as a Veterana and took everything: 75.94% of the vote and R$5,708,712, a prize figure built up across the season. The richest and one of the most emphatic wins ever." }
+];
+
+function renderBbbwProfileBlocks(poll, people) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const bio = [...p.rows];
+    if (votes) bio.push(["Fan votes on this page", fmt(votes)]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.line}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Big Brother Brasil winner`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+      ${p.photo ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderBbbwProfiles(poll) {
+  return renderBbbwProfileBlocks(poll, BBBW_WINNERS);
+}
+
+function renderBbbwSections() {
+  const rows = BBBW_WINNERS.map((p) => {
+    const get = (k) => (p.rows.find(([kk]) => kk === k) || ["", "—"])[1];
+    return [p.line.replace(" winner", "").replace(" — the phenomenon", "").replace(" — the record prize", ""), p.name, get("Runner-up"), get("Final vote"), get("Prize")];
+  });
+  return (
+    storySection(
+      "The Complete Table",
+      "All 26 BBB champions at a glance",
+      `<div class="bb-table-wrap"><table class="bb-table">
+      <thead><tr><th>Season</th><th>Winner</th><th>Runner-up</th><th>Final vote</th><th>Prize</th></tr></thead>
+      <tbody>
+      ${rows.map(([s, w, r, v, p]) => `<tr><td>${s}</td><td><strong>${w}</strong></td><td>${r}</td><td>${v}</td><td>${p}</td></tr>`).join("\n      ")}
+      </tbody>
+    </table></div>
+    <p>Final vote shares are the winner's share of the final vote as published for each season. Next: <a href="/big-brother-brasil-27/"><strong>Big Brother Brasil 27</strong></a> premieres on 11 January 2027.</p>`
+    )
+  );
+}
+
+function bbbwFaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderBbbwFaq() {
+  return bbbwFaqShell("Big Brother Brasil Winners — FAQs", [
+    ["Who won the first Big Brother Brasil?", "Kleber \"Bambam\" de Paula won BBB 1 in 2002 with 68% of the final vote, taking R$500,000."],
+    ["Who won the latest Big Brother Brasil?", "Ana Paula Renault won BBB 26 in 2026 with 75.94% of the final vote and R$5,708,712 — the biggest prize in the show's history."],
+    ["What is the biggest winning vote share in BBB history?", "Fael Cordeiro's 92% in BBB 12 (2012). Diego \"Alemão\" Gasques took 91% in BBB 7, and Juliette Freire 90.15% in BBB 21."],
+    ["What is the biggest BBB prize ever?", "R$5,708,712, won by Ana Paula Renault in BBB 26 (2026). The prize began at R$500,000 (BBB 1–4), rose to R$1 million (BBB 5–9) and R$1.5 million (BBB 10–22), then grew again from BBB 23."],
+    ["Who has hosted Big Brother Brasil?", "Marisa Orth co-hosted BBB 1; Pedro Bial hosted BBB 1–16; Tiago Leifert hosted BBB 17–21; Tadeu Schmidt has hosted since BBB 22 (2022)."],
+    ["How does BBB voting work?", "On Gshow, two votes run together: the Voto da Torcida (free and unlimited) and the CPF single vote (one per verified person). Since BBB 24 the two count 50/50."],
+    ["When does BBB 27 start?", "Monday 11 January 2027 on Globo, hosted by Tadeu Schmidt — see our Big Brother Brasil 27 hub for everything confirmed so far."],
+    ["Is the VisitBest poll an official vote?", "No. It is a greatest-champion Open Poll for audience sentiment only. Official BBB voting happens only on Gshow during a season."]
+  ]);
+}
+
+const BBB27_SLUGS = ["big-brother-brasil-27"];
+
+const BBB27_PEOPLE = [
+  { name: "Tadeu Schmidt", photo: "/assets/bb-bbb27/tadeu-schmidt.webp", line: "Host — his sixth season", rows: [["Hosting since", "BBB 22 (2022)"], ["Before BBB", "One of Brazil's best-known sports journalists and presenters (Fantástico)"]], note: "Schmidt inherited the hardest job in Brazilian TV from Pedro Bial and Tiago Leifert and made it his own — BBB 27 is his sixth season, and the glass-house launch will be his biggest premiere yet." },
+  { name: "Juliette Freire", photo: "/assets/bb-bbbw/juliette-freire.webp", line: "The Veterano fans want most — BBB 21 champion", rows: [["Won", "BBB 21 (2021) — 90.15% of the final vote"]], note: "Ana Paula Renault proved in BBB 26 that a Veterana can return and win everything. The champion the country would most love to see try it: Juliette. There is no indication she is returning — this is a wish-list, and she tops it." },
+  { name: "Ana Paula Renault", photo: "/assets/bb-bbbw/ana-paula-renault.webp", line: "BBB 26 champion — the Veterana who won", rows: [["Won", "BBB 26 (2026) — 75.94%, R$5,708,712"], ["First season", "BBB 16 (2016) — a famous housemate who did not win"]], note: "The template for the Veteranos group: a decade after her first season, Renault came back and took the biggest prize in BBB history. Every returning name in BBB 27 will be measured against her run." }
+];
+
+function renderBbb27ProfileBlocks(poll, people) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const bio = [...p.rows];
+    if (votes) bio.push(["Fan votes on this page", fmt(votes)]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.line}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Big Brother Brasil 27`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderBbb27Profiles(poll) {
+  return renderBbb27ProfileBlocks(poll, BBB27_PEOPLE);
+}
+
+function renderBbb27Sections() {
+  return (
+    storySection(
+      "Seleção BBB",
+      "The glass houses: how 10 Pipocas get in before the premiere",
+      `<p>The launch happens before the launch. From <strong>8 to 10 January 2027</strong>, the <strong>Seleção BBB</strong> installs five glass houses — one in each region of Brazil — with four Pipoca candidates in each: two men and two women, twenty candidates in all. The public votes on Gshow, and the most-voted man and woman in each region win a place in the house: <strong>ten of BBB 27's Pipocas will be chosen by the country before the premiere</strong>. Inside the glass houses, candidates also play daily provas (challenges) for advantages — a new layer for Season 27. The cities hosting the glass houses have not been announced, and neither have the candidates: anyone naming them today is guessing.</p>
+    <p>One warning, because the rumour mill has already produced it: reports claiming the glass houses will contain <em>former champions</em> are an error. The glass-house candidates are Pipocas — newcomers. The Veteranos enter through the front door, as Veteranos always do.</p>`
+    ) +
+    storySection(
+      "The Format",
+      "Three groups, a QR code, and a split Paredão",
+      `<ul>
+      <li><strong>Three groups return:</strong> Pipoca (the public), Camarote (celebrities) and Veteranos (former housemates) — the structure that produced BBB 26's returning champion.</li>
+      <li><strong>Você no BBB:</strong> an extra entry route by QR code — ten drawn entrants face a selection panel, two finalists go to a public vote, and one takes a place in the house. (Published entry-window dates vary between reports; the mechanic is confirmed, the calendar is not.)</li>
+      <li><strong>The Sunday Paredão is split</strong> across two programmes, and Tuesday's eviction night gains a <strong>live eviction chat on open TV</strong>.</li>
+      <li><strong>The Sincerão has been reformulated</strong> for the new season.</li>
+      <li><strong>Voting stays as it has been since BBB 24:</strong> the unlimited free Voto da Torcida and the one-per-person CPF vote on Gshow, counting 50/50.</li>
+      <li><strong>Not announced:</strong> the cast, the glass-house cities, and the prize. BBB 26's prize reached R$5,708,712; BBB 27's figure will be published here the day Globo states it.</li>
+    </ul>
+    <p>While you wait: the full story of the first 26 champions is on our <a href="/big-brother-brasil-winners/"><strong>Big Brother Brasil winners page</strong></a>.</p>`
+    )
+  );
+}
+
+function bbb27FaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderBbb27Faq() {
+  return bbb27FaqShell("Big Brother Brasil 27 — FAQs", [
+    ["When does BBB 27 start?", "Monday 11 January 2027 on Globo. The season runs 100 days, with the finale on 20 April 2027."],
+    ["Who hosts BBB 27?", "Tadeu Schmidt — his sixth season as host, having taken over at BBB 22 in 2022."],
+    ["Who is in the BBB 27 cast?", "Nobody has been announced. Globo has not published the cast, the Camarotes or the Veteranos; names circulating online are rumours. The 20 glass-house Pipoca candidates have also not been named yet."],
+    ["What is the Seleção BBB?", "From 8–10 January 2027, 20 Pipoca candidates live in five glass houses (one per region, two men and two women in each). A Gshow public vote sends the top man and top woman from each region into the house — 10 places decided by the public before the premiere."],
+    ["What is the BBB 27 prize?", "It has not been announced. BBB 26's prize reached R$5,708,712, the biggest in the show's history; this page will carry the BBB 27 figure when Globo states it."],
+    ["How does BBB voting work?", "On Gshow: the Voto da Torcida (free, unlimited) and the CPF single vote (one per verified person) count 50/50 — the system in place since BBB 24. The Seleção BBB vote on 8–10 January uses the same Gshow platform."],
+    ["Is the VisitBest poll an official vote?", "No. It is a Veteranos wish-list Open Poll for audience sentiment only — Globo has announced no returning housemates. Official BBB voting happens only on Gshow."]
+  ]);
+}
+
+function renderVidbir27HubProfiles(poll) {
+  return renderVidbir27ProfileBlocks(poll, VIDBIR27_FINALISTS);
+}
+
+function renderVidbir27HubSections() {
+  const winners = [
+    ["2016", "Jamala", "\"1944\"", "Won Eurovision 2016"],
+    ["2017", "O.Torvald", "\"Time\"", "24th at Eurovision (hosts)"],
+    ["2018", "Mélovin", "\"Under the Ladder\"", "17th at Eurovision"],
+    ["2019", "Maruv", "\"Siren Song\"", "Withdrew — did not compete at Eurovision"],
+    ["2020", "Go_A", "\"Solovey\"", "Eurovision 2020 cancelled; Go_A returned in 2021 (5th)"],
+    ["2022", "Kalush Orchestra", "\"Stefania\"", "Won Eurovision 2022 (Alina Pash won Vidbir, then was disqualified; Kalush Orchestra took the ticket)"],
+    ["2023", "Tvorchi", "\"Heart of Steel\"", "6th at Eurovision"],
+    ["2024", "alyona alyona & Jerry Heil", "\"Teresa & Maria\"", "3rd at Eurovision"],
+    ["2025", "Ziferblat", "\"Bird of Pray\"", "9th at Eurovision"],
+    ["2026", "LELÉKA", "\"Ridnym\"", "9th at Eurovision"]
+  ];
+  return (
+    storySection(
+      "The Selection Story",
+      "217 songs, 17 acts, one empty chair",
+      `<p>Vidbir 2027 opened for entries on 15 September 2026 and closed on 2 November with <strong>217 songs from 201 artists</strong>. Music producer <strong>Dmytro Shurov</strong> (Pianoboy) — back for his third Vidbir — persuaded Suspilne's board to raise the longlist cap from 12 to 18 acts; the 18-name longlist arrived on 24 November. Two days later it was 17: SPOKUSY were disqualified under rule 4.6 and not replaced. The remaining acts auditioned live, and on <strong>3 December 2026</strong> Suspilne named its seven finalists. The other ten went into the Diia wildcard vote — the full race, act by act, is on our <a href="/vidbir-2027-voting/"><strong>Vidbir 2027 voting page</strong></a>, and every one of the 17 acts is profiled on our <a href="/vidbir-2027-contestants/"><strong>Vidbir 2027 contestants page</strong></a>.</p>
+    <p>Shurov has described his philosophy of the selection simply: <em>"Each song is your child, which you brought up and loved with all your heart."</em> The acts who survive his auditions tend to prove him right.</p>`
+    ) +
+    storySection(
+      "The Wildcard",
+      "The Diia vote, 17–23 December 2026",
+      `<p>The eighth and last place in the final belongs to the public. From <strong>17 to 23 December 2026</strong>, an online ranking vote in the <strong>Diia</strong> app — Ukraine's state services app, through verified accounts — decides which of the ten remaining longlist acts (ANKA, HITS' FACTORY, melos, Mia Ramari, Povin', Solidni liudy, Uliana Shuba, YAGODY, YAKAYA, YARIMA) completes the line-up. The act with the most votes wins the place; Suspilne must publish the complete final line-up no later than <strong>22 January 2027</strong>. There is history in this vote: ANKA, who won the equivalent wildcard in 2024 with 26.78% of more than 302,000 votes, is in the pool again.</p>`
+    ) +
+    storySection(
+      "The Final and Beyond",
+      "February 2027, then Burgas",
+      `<p>The final takes place in <strong>February 2027</strong>. Suspilne has not yet announced the exact date, the venue or the hosts — beware any page that prints them as fact — and the winner will be decided by jury and viewer voting, with the precise 2027 weighting still to be published. The winner succeeds LELÉKA and represents Ukraine at the 71st Eurovision Song Contest in Burgas: semi-finals 11 and 13 May 2027, Grand Final 15 May 2027 at Arena Burgas. Ukraine's record is the best in the contest: three victories and a 100% record of reaching the Grand Final.</p>`
+    ) +
+    storySection(
+      "Vidbir Winners",
+      "Every Vidbir winner since 2016",
+      `<div class="bb-table-wrap"><table class="bb-table">
+      <thead><tr><th>Year</th><th>Winner</th><th>Song</th><th>At Eurovision</th></tr></thead>
+      <tbody>
+      ${winners.map(([y, w, s, e]) => `<tr><td>${y}</td><td><strong>${w}</strong></td><td>${s}</td><td>${e}</td></tr>`).join("\n      ")}
+      </tbody>
+    </table></div>
+    <p>No Vidbir was held in 2021 (Go_A were carried over after the 2020 cancellation). The 2022 row carries the selection's most famous asterisk: Alina Pash won Vidbir, was then disqualified, and runners-up Kalush Orchestra took the ticket — and won Eurovision itself.</p>`
+    )
+  );
+}
+
+function vidbirHubFaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderVidbir27HubFaq() {
+  return vidbirHubFaqShell("Vidbir 2027 — FAQs", [
+    ["What is Vidbir?", "Vidbir is Ukraine's national selection for the Eurovision Song Contest, run by the public broadcaster Suspilne. Its winner represents Ukraine at Eurovision — in 2027, at Burgas."],
+    ["Who are the Vidbir 2027 finalists?", "Seven are confirmed: Epolets, FOLKULAKA, GANNA, Kazhanna, SKYLERR, STASYA and Vlad Darwin. The eighth is decided by the Diia wildcard vote, 17–23 December 2026."],
+    ["When is the Vidbir 2027 final?", "February 2027. The exact date, venue and hosts have not yet been announced by Suspilne — this page states them only when they are confirmed."],
+    ["How does the Diia wildcard vote work?", "From 17 to 23 December 2026, the Ukrainian public votes in a ranking vote inside the Diia app. The most-voted of the ten longlist acts becomes the 8th finalist. See our Vidbir 2027 voting page for the step-by-step."],
+    ["Who won Vidbir 2026?", "LELÉKA, with \"Ridnym\" — she went on to finish 9th for Ukraine at Eurovision 2026."],
+    ["How is the Vidbir winner decided?", "By jury and viewer voting, as in previous years. The precise weighting for the 2027 final has not been officially published yet."],
+    ["Is the VisitBest poll the official vote?", "No. Our Open Poll measures fan sentiment only. Official voting happens in the Diia app (wildcard) and through the final's official jury/public vote."]
+  ]);
+}
+
+const MRTROT4_SLUGS = ["mr-trot-4"];
+
+const MRTROT4_CHAMPIONS = [
+  { name: "Song Ga-in", photo: "/assets/bb-mrtrot4/song-ga-in.webp", line: "Miss Trot 1 winner (2019) — the first champion", rows: [["Title", "Jin (진) — the franchise's winner rank"], ["Legacy", "Her win ignited South Korea's modern trot revival"]], note: "Before the phenomenon, there was Song Ga-in. Her 2019 Miss Trot victory turned a heritage genre into prime-time's biggest story and created the template — and the audience — for everything that followed." },
+  { name: "Lim Young-woong", photo: "/assets/bb-mrtrot4/lim-young-woong.webp", line: "Mr. Trot 1 winner (2020) — the defining star", rows: [["Final votes", "1,374,748 — 25.32% of 5,428,900 valid votes"], ["The final", "7,731,782 texts cast; the count jam delayed the announcement by two days"]], note: "Lim Young-woong did not just win Mr. Trot 1; he became one of the most powerful fan-economy figures in Korean entertainment, topping brand and chart rankings for years. His 1.37 million final votes remain the franchise's emblematic number." },
+  { name: "Yang Ji-eun", photo: "/assets/bb-mrtrot4/yang-ji-eun.webp", line: "Miss Trot 2 winner (2021)", rows: [["Title", "Jin (진)"]], note: "A classically grounded singer whose Miss Trot 2 win carried the franchise through its second generation of female champions." },
+  { name: "An Seong-hoon", photo: "/assets/bb-mrtrot4/an-seong-hoon.webp", line: "Mr. Trot 2 winner (2022) — now a Mr. Trot 4 master", rows: [["Title", "Jin (진)"], ["Season 4 role", "Senior-division master"]], note: "An's Mr. Trot 2 crown completed a long climb through the audition circuit. In Season 4 he sits on the other side of the desk, judging as one of the eight Senior masters." },
+  { name: "Jeong Seo-ju", photo: "/assets/bb-mrtrot4/jeong-seo-ju.webp", line: "Miss Trot 3 winner (2024) — the teenage champion", rows: [["Title", "Jin (진)"], ["Final votes", "1,345,159 cast in the Miss Trot 3 final (1,096,148 valid)"]], note: "Jeong Seo-ju won Miss Trot 3 as a teenager — proof the franchise's audience now spans the generations the genre itself spans." },
+  { name: "Kim Yong-bin", photo: "/assets/bb-mrtrot4/kim-yong-bin.webp", line: "Mr. Trot 3 winner (2025) — now a Mr. Trot 4 master", rows: [["Final votes", "443,256 — 27.01% of 1,641,378 valid votes (2,061,890 cast)"], ["Season 4 role", "Senior-division master"]], note: "The reigning Mr. Trot. Kim Yong-bin's 2025 win came with over two million votes cast in the final — and within a year he was promoted to the masters' table for Season 4." },
+  { name: "Lee So-na", photo: "/assets/bb-mrtrot4/lee-so-na.webp", line: "Miss Trot 4 winner (2026) — now a Mr. Trot 4 master", rows: [["Title", "Jin (진)"], ["Season 4 role", "Senior-division master"]], note: "The most recent champion of the women's line, crowned in 2026 — and already a master for Mr. Trot 4, completing the franchise's fastest winner-to-judge turnarounds." },
+  { name: "Kim Sung-joo", photo: "/assets/bb-mrtrot4/kim-sung-joo.webp", line: "Host — the voice of the franchise", rows: [["Role", "Sole MC of Mr. Trot 4 (and the franchise's finals)"]], note: "Every Trot coronation is read out by the same man. Broadcaster Kim Sung-joo — a former news anchor turned king of Korean competition TV — hosts Season 4 solo, as he has fronted the franchise's biggest nights throughout." }
+];
+
+function renderMrtrot4ProfileBlocks(poll, people) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const bio = [...p.rows];
+    if (votes) bio.push(["Fan votes on this page", fmt(votes)]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.line}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Mr. Trot`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderMrtrot4Profiles(poll) {
+  return renderMrtrot4ProfileBlocks(poll, MRTROT4_CHAMPIONS);
+}
+
+function renderMrtrot4Sections() {
+  return (
+    storySection(
+      "The Premiere Date",
+      "17 December 2026 — and why some sites said the 10th",
+      `<p>Mr. Trot 4 premieres on <strong>Thursday 17 December 2026 at 10:00 PM KST on TV Chosun</strong>. The date comes from TV Chosun's own announcement of 16 November 2026 and is carried by MyDaily, Sports Khan and Nocut News, and by both the Korean and English season listings. An earlier date — 10 December — circulated in some listings; it traces to a single pre-announcement article that its own publisher superseded once TV Chosun confirmed the schedule. Where a broadcaster and a stale listing disagree, believe the broadcaster: <strong>17 December</strong>. The show then runs on Thursday nights, 10 PM–1 AM KST.</p>`
+    ) +
+    storySection(
+      "The Format",
+      "Active vs Non-active: a class war in song",
+      `<p>Season 4 fields <strong>87 acts — 93 people</strong> — split into two divisions. The <strong>Active division</strong> (29 acts) is made of working trot singers with careers to defend. The <strong>Non-active division</strong> (58 acts) is everyone else: the challengers. TV Chosun frames the season as a class war between the two, with the masters hunting a <em>"Trot Goblin"</em> — the one voice that upends the hierarchy. Judging them are <strong>18 masters</strong>: ten in the National division (including Jang Yoon-jung, Boom, and composer Jo Young-soo returning after five years) and eight Senior masters — among them three sitting champions of the franchise, An Seong-hoon, Kim Yong-bin and Lee So-na.</p>
+    <p>A note on a number you may see elsewhere: a "44 contestants" figure appears in some coverage. It counts only the singers shown in the season's concept teaser, not the field. The confirmed field is 87 acts.</p>`
+    ) +
+    storySection(
+      "The Voting Culture",
+      "Why Korean trot finals break counting systems",
+      `<p>The Trot franchise runs on a scale no Western singing show matches. The <strong>Mr. Trot 1 final in 2020 drew 7,731,782 text votes</strong> — so many that the results system jammed and the winner's announcement slipped by two days; 5,428,900 votes were valid, and Lim Young-woong's winning share was 1,374,748 votes. The habit held: Miss Trot 3's final drew 1,345,159 votes, and Mr. Trot 3's final 2,061,890, with Kim Yong-bin winning on 443,256. These are live, real-time, pay-attention numbers — a fandom that treats a Thursday-night final like a cup final.</p>
+    <p>For Season 4, TV Chosun has not yet published its voting rules. The franchise pattern is live-final real-time text voting plus app voting, announced on air; this page will state Season 4's exact rules when TV Chosun publishes them, and not before. A dedicated Mr. Trot 4 contestants page will follow on VisitBest once the season's field is individually confirmed on air.</p>`
+    )
+  );
+}
+
+function mrtrot4FaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderMrtrot4Faq() {
+  return mrtrot4FaqShell("Mr. Trot 4 — FAQs", [
+    ["When does Mr. Trot 4 start?", "Thursday 17 December 2026 at 10:00 PM KST on TV Chosun, per the broadcaster's own announcement of 16 November 2026. A 10 December date in some listings comes from a superseded pre-announcement article."],
+    ["Who hosts Mr. Trot 4?", "Kim Sung-joo, the franchise's sole MC."],
+    ["How many contestants are in Mr. Trot 4?", "87 acts (93 people): 29 in the Active division of working singers and 58 in the Non-active division. The \"44\" figure in some reports counts only the singers in the concept teaser."],
+    ["Who are the Mr. Trot 4 judges?", "Eighteen masters in two divisions — ten National (including Jang Yoon-jung, Boom and composer Jo Young-soo) and eight Senior masters, including past champions An Seong-hoon, Kim Yong-bin and Lee So-na."],
+    ["How does voting work on Mr. Trot?", "The franchise's finals use live real-time text voting and app voting — the Mr. Trot 1 final drew 7.7 million texts. TV Chosun has not yet published Season 4's specific rules."],
+    ["Who won Mr. Trot last time?", "Kim Yong-bin won Mr. Trot 3 (2025) with 443,256 votes (27.01%). The franchise's other champions: Song Ga-in, Lim Young-woong, Yang Ji-eun, An Seong-hoon, Jeong Seo-ju and Lee So-na."],
+    ["What is trot?", "Trot is South Korea's oldest pop genre — a distinctive, emotive singing style with roots in the early 20th century. The TV Chosun franchise turned it into the country's biggest TV singing phenomenon."],
+    ["Is the VisitBest poll the official vote?", "No. It is a greatest-champion Open Poll for audience sentiment only. Official Mr. Trot voting runs through TV Chosun's announced channels during the season."]
+  ]);
+}
+
+const DWTSI10_SLUGS = ["dancing-with-the-stars-ireland-10"];
+
+const DWTSI10_WINNERS = [
+  { name: "Aidan O'Mahony", photo: "/assets/bb-dwtsi10/aidan-omahony.webp", line: "Series 1 winner (2017) — with Valeria Milova", rows: [["Partner", "Valeria Milova"], ["Known for", "Kerry Gaelic football — an All-Ireland-winning defender"]], note: "The first champion. The Kerry footballer won the very first Irish series in 2017, proving from day one that this show belongs to sports stars who can actually dance." },
+  { name: "Jake Carter", photo: "/assets/bb-dwtsi10/jake-carter.webp", line: "Series 2 winner (2018) — with Karen Byrne", rows: [["Partner", "Karen Byrne — her first title as a pro"], ["Runner-up", "Deirdre O'Kane"], ["Known for", "Country singer; younger brother of Nathan Carter"]], note: "Carter's 2018 win launched Karen Byrne's reign as the show's golden professional — and beat comedian Deirdre O'Kane, the runner-up, in the final." },
+  { name: "Mairéad Ronan", photo: "/assets/bb-dwtsi10/mairead-ronan.webp", line: "Series 3 winner (2019) — with John Nolan", rows: [["Partner", "John Nolan"], ["Known for", "TV and radio presenter"]], note: "The presenter lifted the Series 3 glitterball with John Nolan in 2019 — the win that made DWTS Ireland a fixture of the Irish winter." },
+  { name: "Lottie Ryan", photo: "/assets/bb-dwtsi10/lottie-ryan.webp", line: "Series 4 winner (2020) — with Pasquale La Rocca", rows: [["Partner", "Pasquale La Rocca — his first Irish title"], ["Known for", "RTÉ presenter; daughter of Gerry Ryan"]], note: "Ryan's 2020 win, in the series cut short by the pandemic's arrival, paired her with Pasquale La Rocca — the start of the Italian pro's Irish dynasty." },
+  { name: "Nina Carberry", photo: "/assets/bb-dwtsi10/nina-carberry.webp", line: "Series 5 winner (2022) — with Pasquale La Rocca", rows: [["Partner", "Pasquale La Rocca — back-to-back titles"], ["Known for", "Champion jockey — a Grand National-winning rider; now an MEP"]], note: "From the saddle to the ballroom: the Grand National-winning jockey gave La Rocca his second consecutive Irish title in 2022, then took her own next title in politics — a seat in the European Parliament." },
+  { name: "Carl Mullan", photo: "/assets/bb-dwtsi10/carl-mullan.webp", line: "Series 6 winner (2023) — with Emily Barker", rows: [["Partner", "Emily Barker"], ["Known for", "RTÉ 2FM presenter"]], note: "The radio presenter's 2023 win was the show's feel-good triumph — a non-dancer who simply out-improved the field, week after week." },
+  { name: "Jason Smyth", photo: "/assets/bb-dwtsi10/jason-smyth.webp", line: "Series 7 winner (2024) — with Karen Byrne", rows: [["Partner", "Karen Byrne — her second title"], ["Known for", "Paralympic sprint legend — multiple gold medals, one of the fastest Paralympians in history"]], note: "The most extraordinary win on this list: a visually impaired sprinter, one of Paralympic sport's all-time greats, danced to the title with Karen Byrne in 2024." },
+  { name: "Rhys McClenaghan", photo: "/assets/bb-dwtsi10/rhys-mcclenaghan.webp", line: "Series 8 winner (2025) — with Laura Nolan", rows: [["Partner", "Laura Nolan"], ["Known for", "Olympic pommel horse champion (Paris 2024)"]], note: "An Olympic gold medallist on a dancefloor: McClenaghan's gymnast's precision made him the Series 8 champion in 2025 — the second straight title won by an elite athlete." },
+  { name: "Katelyn Cummins", photo: "/assets/bb-dwtsi10/katelyn-cummins.webp", line: "Series 9 winner (2026) — the current champion, with Leonardo Lini", rows: [["Partner", "Leonardo Lini"]], note: "The reigning champion. Cummins took the Series 9 title in 2026 with Leonardo Lini; she hands over the crown when Series 10 ends in 2027." },
+  { name: "Jennifer Zamparelli", photo: "/assets/bb-dwtsi10/jennifer-zamparelli.webp", line: "Presenter — her 8th series", rows: [["Role", "Co-presenter, with Doireann Garrihy"]], note: "Zamparelli has fronted the show since Series 3 and is its defining presenter. Series 10 is her eighth." },
+  { name: "Doireann Garrihy", photo: "/assets/bb-dwtsi10/doireann-garrihy.webp", line: "Presenter — her 4th series", rows: [["Role", "Co-presenter, with Jennifer Zamparelli"], ["Returns", "Back from maternity leave for Series 10"]], note: "Garrihy returns to the ballroom floor's edge for her fourth series after maternity leave — the presenting team is at full strength for the tenth run." }
+];
+
+function renderDwtsi10ProfileBlocks(poll, people) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const bio = [...p.rows];
+    if (votes) bio.push(["Fan votes on this page", fmt(votes)]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.line}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Dancing with the Stars Ireland`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderDwtsi10Profiles(poll) {
+  return renderDwtsi10ProfileBlocks(poll, DWTSI10_WINNERS);
+}
+
+function renderDwtsi10Sections() {
+  const rows = [
+    ["Series 1 (2017)", "Aidan O'Mahony", "Valeria Milova"],
+    ["Series 2 (2018)", "Jake Carter", "Karen Byrne"],
+    ["Series 3 (2019)", "Mairéad Ronan", "John Nolan"],
+    ["Series 4 (2020)", "Lottie Ryan", "Pasquale La Rocca"],
+    ["Series 5 (2022)", "Nina Carberry", "Pasquale La Rocca"],
+    ["Series 6 (2023)", "Carl Mullan", "Emily Barker"],
+    ["Series 7 (2024)", "Jason Smyth", "Karen Byrne"],
+    ["Series 8 (2025)", "Rhys McClenaghan", "Laura Nolan"],
+    ["Series 9 (2026)", "Katelyn Cummins", "Leonardo Lini"],
+    ["Series 10 (2027)", "To be decided", "—"]
+  ];
+  return (
+    storySection(
+      "The Winners' Table",
+      "All nine champions — and one empty line",
+      `<div class="bb-table-wrap"><table class="bb-table">
+      <thead><tr><th>Series</th><th>Winner</th><th>Professional partner</th></tr></thead>
+      <tbody>
+      ${rows.map(([s, w, p]) => `<tr><td>${s}</td><td><strong>${w}</strong></td><td>${p}</td></tr>`).join("\n      ")}
+      </tbody>
+    </table></div>
+    <p>Two professionals have won the Irish title twice: Karen Byrne (with Jake Carter and Jason Smyth) and Pasquale La Rocca (with Lottie Ryan and Nina Carberry).</p>`
+    ) +
+    storySection(
+      "The Cast Question",
+      "Who is dancing in Series 10? Not announced — honestly",
+      `<p>RTÉ has announced the <strong>professional dancers</strong> for Series 10 — twelve pros, including the returning <strong>Salome Chachua</strong> and a newcomer, <strong>Domenico Romagnolo</strong> — but the <strong>celebrity cast has not been released</strong>. One name that circulated in rumours, Carla Geary, has been publicly denied by Geary herself. This page will publish the cast the day RTÉ does, with profiles of every couple — and until then, the honest answer to "who is on it?" is: nobody knows yet.</p>
+    <p>The series length and the final date have likewise not been announced. What is fixed: the premiere, <strong>Sunday 3 January 2027 at 6:30 PM on RTÉ One</strong>, the presenters, and the judging panel — Brian Redmond, Arthur Gourounlian and Karen Byrne, with <strong>Oti Mabuse as Head Judge</strong>. Loraine Barry, the show's original head judge, left the panel in September 2025 and is not part of Series 10.</p>`
+    )
+  );
+}
+
+function dwtsi10FaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderDwtsi10Faq() {
+  return dwtsi10FaqShell("Dancing with the Stars Ireland 10 — FAQs", [
+    ["When does Dancing with the Stars Ireland 10 start?", "Sunday 3 January 2027 at 6:30 PM on RTÉ One. The series length and final date have not been announced yet."],
+    ["Who is in the Series 10 cast?", "The celebrity cast has not been released. RTÉ has announced the 12 professional dancers (including Salome Chachua, returning, and newcomer Domenico Romagnolo), but no celebrities — circulating names are rumours, and at least one (Carla Geary) has been denied by the person herself."],
+    ["Who presents DWTS Ireland 10?", "Jennifer Zamparelli (her 8th series) and Doireann Garrihy (her 4th, returning from maternity leave)."],
+    ["Who are the Series 10 judges?", "Head Judge Oti Mabuse, with Brian Redmond, Arthur Gourounlian and Karen Byrne. Loraine Barry left the panel in September 2025 and is not part of Series 10."],
+    ["How is the DWTS Ireland winner decided?", "Weekly, judges' scores and the public vote count evenly, with the bottom two in a dance-off the judges decide. In the final, the judges' points do not count — the public vote alone decides the champion, as it has since at least Series 8."],
+    ["Who won the last series of DWTS Ireland?", "Katelyn Cummins, with professional partner Leonardo Lini, won Series 9 in 2026."],
+    ["Is the VisitBest poll an official vote?", "No. It is a greatest-champion Open Poll for audience sentiment only. Official DWTS voting runs through RTÉ's announced channels during the live shows."]
+  ]);
+}
+
 function renderVotingHubSections() {
   const week14 = pollBySlug.get("bigg-boss-20-voting-week-14");
   const winnerRace = pollBySlug.get("who-will-win-bigg-boss-20");
@@ -13757,7 +15485,7 @@ function renderVotingHubSections() {
     storySection(
       "Big Brother Around the World",
       "Big Brother beyond India — four continents of Big Brother, Idol and Eurovision",
-      `<p>VisitBest now follows Big Brother beyond the Indian editions. The first international season covered is <strong>Pinoy Big Brother: Collab 3.0</strong> in the Philippines — the GMA x ABS-CBN season where celebrity and regular housemates compete together as Kapuso and Kapamilya teams, with vote-to-save decided on the Maya app. Twenty housemates remain and the third eviction is on Saturday 12 December 2026. Now joined by <strong>Big Brother VIP Kosova 5</strong> in Kosovo — the Klan Kosova celebrity season, with vote-to-save by SMS and online. Eighteen housemates remain — Prime 12 on 7 December brought no eviction, after Edita Abazi walked — and the next eviction is at Prime 13 on Friday 11 December 2026. And now <strong>Big Brother VIP Albania 6</strong> joins the coverage before it even starts — Top Channel has set the premiere for Sunday 20 December 2026, with Ledion Liço hosting; the cast is still to be announced. And now <strong>Gran Hermano VIP 9</strong> in Spain — Telecinco's celebrity season, running since 18 November 2026 with a free vote-to-evict in the Mediaset Infinity app. Thirteen housemates remain and the next expulsado is decided at the gala on Thursday 10 December 2026. December brings the biggest expansion yet: <strong>Big Brother Australia 17</strong> has its winner (Ryan Macri, crowned 7 December); Brazil's <strong>A Fazenda 18</strong> forms its 12th Roça tonight ahead of the 17 December final; <strong>Big Brother All Stars Portugal</strong> is down to its final eight before the New Year's Eve final; <strong>Gran Hermano Uruguay 1</strong> has six finalists; <strong>Big Brother Mzansi 7</strong> is confirmed with auditions open; <strong>American Idol</strong> returns for Season 25 on 8 February 2027; Ukraine's <strong>Vidbir 2027</strong> picks its 8th finalist in the Diia vote of 17–23 December; and <strong>Gran Hermano Chile 3</strong> opens with the Casa de Cristal on 9 December.</p>
+      `<p>VisitBest now follows Big Brother beyond the Indian editions. The first international season covered is <strong>Pinoy Big Brother: Collab 3.0</strong> in the Philippines — the GMA x ABS-CBN season where celebrity and regular housemates compete together as Kapuso and Kapamilya teams, with vote-to-save decided on the Maya app. Twenty housemates remain and the third eviction is on Saturday 12 December 2026. Now joined by <strong>Big Brother VIP Kosova 5</strong> in Kosovo — the Klan Kosova celebrity season, with vote-to-save by SMS and online. Eighteen housemates remain — Prime 12 on 7 December brought no eviction, after Edita Abazi walked — and the next eviction is at Prime 13 on Friday 11 December 2026. And now <strong>Big Brother VIP Albania 6</strong> joins the coverage before it even starts — Top Channel has set the premiere for Sunday 20 December 2026, with Ledion Liço hosting; the cast is still to be announced. And now <strong>Gran Hermano VIP 9</strong> in Spain — Telecinco's celebrity season, running since 18 November 2026 with a free vote-to-evict in the Mediaset Infinity app. Thirteen housemates remain and the next expulsado is decided at the gala on Thursday 10 December 2026. December brings the biggest expansion yet: <strong>Big Brother Australia 17</strong> has its winner (Ryan Macri, crowned 7 December); Brazil's <strong>A Fazenda 18</strong> forms its 12th Roça tonight ahead of the 17 December final; <strong>Big Brother All Stars Portugal</strong> is down to its final eight before the New Year's Eve final; <strong>Gran Hermano Uruguay 1</strong> has six finalists; <strong>Big Brother Mzansi 7</strong> is confirmed with auditions open; <strong>American Idol</strong> returns for Season 25 on 8 February 2027; Ukraine's <strong>Vidbir 2027</strong> picks its 8th finalist in the Diia vote of 17–23 December; and <strong>Gran Hermano Chile 3</strong> opens with the Casa de Cristal on 9 December. The December finals season adds: <strong>I'm a Celebrity 2026</strong> crowns Wayne Rooney; <strong>The Voice 30</strong> and <strong>Strictly Come Dancing 24</strong> reach their finals on 14 and 19 December; complete winners lists for <strong>Australia, Portugal, Mzansi and Brasil</strong>; Uruguay's first winner; the <strong>BBB 27</strong> hub (premiere 11 January 2027); the <strong>Vidbir 2027</strong> hub; Korea's <strong>Mr. Trot 4</strong> (17 December); and <strong>Dancing with the Stars Ireland 10</strong> (3 January).</p>
       <div class="bb-steps-grid">
         <a class="bb-step-card" href="/pinoy-big-brother-collab-3/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">PBB</div>
@@ -13830,6 +15558,78 @@ function renderVotingHubSections() {
           <h3>Gran Hermano Chile 3 · Casa de Cristal</h3>
           <p>Four unknowns enter a glass house in a Santiago mall on 9 December — the free MiCHV vote picks the season's first housemate.</p>
           <p style="margin-top:0.5rem;"><strong>Open the Chile voting page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/im-a-celebrity-26-winner/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">CEL</div>
+          <h3>I'm a Celebrity 26 · Winner</h3>
+          <p>Wayne Rooney is King of the Jungle — the full final order, every eviction, the final trials, and the fan re-vote.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the I'm a Celebrity winner page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/the-voice-30-winner/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">VOI</div>
+          <h3>The Voice 30 · USA — Winner Prediction</h3>
+          <p>Five finalists, one live finale on 14 December: Henley, Closs, Knight, Davis and Diallo — the prize, the vote and the prediction poll.</p>
+          <p style="margin-top:0.5rem;"><strong>Open The Voice 30 page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/strictly-come-dancing-24-winner-prediction/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">STR</div>
+          <h3>Strictly Come Dancing 24 · Winner Prediction</h3>
+          <p>Five couples, a 12 December semi-final and a final the public alone decides on 19 December — plus the season of no 40s.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Strictly prediction page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-australia-winners/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">AUW</div>
+          <h3>Big Brother Australia · All Winners</h3>
+          <p>Every champion from Ben Williams (2001) to Ryan Macri (2026) — including Reggie Sorensen, the only two-time winner.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Australia winners list →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-portugal-winners/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">PTW</div>
+          <h3>Big Brother Portugal · All Winners</h3>
+          <p>All 22 editions since 2000 — regular, Famosos, VIP and the specials — plus the Secret Story appendix, kept separate.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Portugal winners list →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/gran-hermano-uruguay-winners/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">UYW</div>
+          <h3>Gran Hermano Uruguay · Winners</h3>
+          <p>The list starts this December: six finalists, one first champion, a reported house + car prize and a reported 20 December final.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Uruguay winners page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-mzansi-winners/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">MZW</div>
+          <h3>Big Brother Mzansi · All Winners</h3>
+          <p>Mandla to Liema: six seasons, the winning pair, the 0.07% final and R2 million prizes — the complete Mzansi roll of honour.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Mzansi winners list →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-brasil-winners/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">BBW</div>
+          <h3>Big Brother Brasil · All Winners</h3>
+          <p>All 26 champions from Bambam to Ana Paula Renault — final vote shares, the prize ladder and the greatest-champion poll.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the BBB winners list →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/big-brother-brasil-27/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">B27</div>
+          <h3>Big Brother Brasil 27 · Hub</h3>
+          <p>Premieres 11 January 2027: the Seleção BBB glass houses pick 10 Pipocas on 8–10 January. Cast not yet announced — rumours are not listed.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the BBB 27 hub →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/vidbir-2027/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">VID</div>
+          <h3>Vidbir 2027 · Ukraine — Hub</h3>
+          <p>The whole selection in one place: 7 finalists, the Diia wildcard vote of 17–23 December, the February final and every winner since 2016.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Vidbir hub →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/mr-trot-4/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">TRT</div>
+          <h3>Mr. Trot 4 · Korea — Hub</h3>
+          <p>TV Chosun's phenomenon explained in English: premieres 17 December, 87 acts, 18 masters, and finals that draw millions of votes.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the Mr. Trot 4 hub →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/dancing-with-the-stars-ireland-10/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">DWI</div>
+          <h3>Dancing with the Stars Ireland 10 · Hub</h3>
+          <p>Back on RTÉ One on 3 January 2027 with Oti Mabuse as Head Judge. Cast not yet released — plus all nine past champions.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the DWTS Ireland hub →</strong></p>
         </a>
       </div>
       ${HUB_DISCLAIMER_BOX}`,
@@ -21062,7 +22862,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug) || BBAU17_SLUGS.includes(poll.slug) || FAZENDA18_SLUGS.includes(poll.slug) || BBPTAS_SLUGS.includes(poll.slug) || GHUY1_SLUGS.includes(poll.slug) || BBMZANSI7_SLUGS.includes(poll.slug) || AMIDOL25_SLUGS.includes(poll.slug) || VIDBIR27_SLUGS.includes(poll.slug) || GHCL3_SLUGS.includes(poll.slug)) ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug) || BBAU17_SLUGS.includes(poll.slug) || FAZENDA18_SLUGS.includes(poll.slug) || BBPTAS_SLUGS.includes(poll.slug) || GHUY1_SLUGS.includes(poll.slug) || BBMZANSI7_SLUGS.includes(poll.slug) || AMIDOL25_SLUGS.includes(poll.slug) || VIDBIR27_SLUGS.includes(poll.slug) || GHCL3_SLUGS.includes(poll.slug) || IAC26_SLUGS.includes(poll.slug) || VOICE30_SLUGS.includes(poll.slug) || STRICTLY24_SLUGS.includes(poll.slug) || BBAUW_SLUGS.includes(poll.slug) || BBPTW_SLUGS.includes(poll.slug) || GHUYW_SLUGS.includes(poll.slug) || BBMZW_SLUGS.includes(poll.slug) || BBBW_SLUGS.includes(poll.slug) || BBB27_SLUGS.includes(poll.slug) || MRTROT4_SLUGS.includes(poll.slug) || DWTSI10_SLUGS.includes(poll.slug)) ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -21124,7 +22924,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionSections() : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubSections() : ""}${poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsSections() : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsSections() : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionSections() : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionProfiles(poll) : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerSections() : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerProfiles(poll) : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingSections() : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingProfiles(poll) : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionSections() : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubSections() : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionSections() : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionProfiles(poll) : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionSections() : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionProfiles(poll) : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Sections() : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Profiles(poll) : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Sections() : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Profiles(poll) : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingSections() : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingProfiles(poll) : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsSections() : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Sections() : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Profiles(poll) : ""}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionSections() : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubSections() : ""}${poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsSections() : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsSections() : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionSections() : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionProfiles(poll) : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerSections() : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerProfiles(poll) : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingSections() : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingProfiles(poll) : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionSections() : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubSections() : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionSections() : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionProfiles(poll) : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionSections() : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionProfiles(poll) : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Sections() : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Profiles(poll) : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Sections() : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Profiles(poll) : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingSections() : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingProfiles(poll) : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsSections() : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Sections() : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Profiles(poll) : ""}${poll.slug === "im-a-celebrity-26-winner" ? renderIac26Sections() : ""}${poll.slug === "im-a-celebrity-26-winner" ? renderIac26Profiles(poll) : ""}${poll.slug === "the-voice-30-winner" ? renderVoice30Sections() : ""}${poll.slug === "the-voice-30-winner" ? renderVoice30Profiles(poll) : ""}${poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Sections() : ""}${poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Profiles(poll) : ""}${poll.slug === "big-brother-australia-winners" ? renderBbauwSections() : ""}${poll.slug === "big-brother-australia-winners" ? renderBbauwProfiles(poll) : ""}${poll.slug === "big-brother-portugal-winners" ? renderBbptwSections() : ""}${poll.slug === "big-brother-portugal-winners" ? renderBbptwProfiles(poll) : ""}${poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywSections() : ""}${poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywProfiles(poll) : ""}${poll.slug === "big-brother-mzansi-winners" ? renderBbmzwSections() : ""}${poll.slug === "big-brother-mzansi-winners" ? renderBbmzwProfiles(poll) : ""}${poll.slug === "big-brother-brasil-winners" ? renderBbbwSections() : ""}${poll.slug === "big-brother-brasil-winners" ? renderBbbwProfiles(poll) : ""}${poll.slug === "big-brother-brasil-27" ? renderBbb27Sections() : ""}${poll.slug === "big-brother-brasil-27" ? renderBbb27Profiles(poll) : ""}${poll.slug === "vidbir-2027" ? renderVidbir27HubSections() : ""}${poll.slug === "vidbir-2027" ? renderVidbir27HubProfiles(poll) : ""}${poll.slug === "mr-trot-4" ? renderMrtrot4Sections() : ""}${poll.slug === "mr-trot-4" ? renderMrtrot4Profiles(poll) : ""}${poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Sections() : ""}${poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Profiles(poll) : ""}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -21146,13 +22946,13 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("after-leaderboard", "Advertisement")}
 
-    ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug) || BBAU17_SLUGS.includes(poll.slug) || FAZENDA18_SLUGS.includes(poll.slug) || BBPTAS_SLUGS.includes(poll.slug) || GHUY1_SLUGS.includes(poll.slug) || BBMZANSI7_SLUGS.includes(poll.slug) || AMIDOL25_SLUGS.includes(poll.slug) || VIDBIR27_SLUGS.includes(poll.slug) || GHCL3_SLUGS.includes(poll.slug)) ? "" : renderJioCinemaGuide()}
+    ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug) || BBAU17_SLUGS.includes(poll.slug) || FAZENDA18_SLUGS.includes(poll.slug) || BBPTAS_SLUGS.includes(poll.slug) || GHUY1_SLUGS.includes(poll.slug) || BBMZANSI7_SLUGS.includes(poll.slug) || AMIDOL25_SLUGS.includes(poll.slug) || VIDBIR27_SLUGS.includes(poll.slug) || GHCL3_SLUGS.includes(poll.slug) || IAC26_SLUGS.includes(poll.slug) || VOICE30_SLUGS.includes(poll.slug) || STRICTLY24_SLUGS.includes(poll.slug) || BBAUW_SLUGS.includes(poll.slug) || BBPTW_SLUGS.includes(poll.slug) || GHUYW_SLUGS.includes(poll.slug) || BBMZW_SLUGS.includes(poll.slug) || BBBW_SLUGS.includes(poll.slug) || BBB27_SLUGS.includes(poll.slug) || MRTROT4_SLUGS.includes(poll.slug) || DWTSI10_SLUGS.includes(poll.slug)) ? "" : renderJioCinemaGuide()}
 
     ${renderOpenPollDisclaimer(poll)}
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : renderFaqSection(poll)}
   </div>
   `;
 }
