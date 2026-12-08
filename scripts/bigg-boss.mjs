@@ -97,8 +97,8 @@ export const contestants = [
     "status": "in-house",
     "bio": "Kanika Mann (born 7 October 1993, Panipat) holds a Master of Laws (LL.M.) from Panjab University and is best known as Guddan in Guddan Tumse Na Ho Payega, after Badho Bahu, Punjabi films including Rocky Mental and Daana Paani, the web series Roohaniyat, and a finalist run on Khatron Ke Khiladi 12. She was this season's first confirmed contestant and its first housemate through the door on premiere night, 6 September.",
     "longBio": "Kanika's route into acting was not straightforward: her father initially opposed acting and wanted her to pursue law — she completed the law degree, then acting won, and he later helped her with her first audition. On entering, she received a 'Puppet Master' power to influence later entrants. Inside the house she has been competitive and emotionally direct, was praised by Salman Khan in Week 5 Weekend Ka Vaar coverage, took a life from Rohed Khan in the Week 2 sequence that preceded his eviction, and featured in Episode 47's key Scout conversation — teasing him about not knowing his girlfriend's birthday, a clip that fed the wider Kaashvi story. She is nominated in Week 8, in the six-name list from the 25 October nomination task (Business Upturn; IndiaForums).",
-    "trend": "In house · Last captain of the season (second stint ended during Family Week) · Reported nominated in Week 14",
-    "highlight": "The season's first entrant — a law graduate turned TV star, and the season's last captain (second stint, from 27 November 2026 until Family Week); reported nominated with the whole house in Week 14."
+    "trend": "In house · Last captain of the season (second stint ended during Family Week) · Nominated in Week 14",
+    "highlight": "The season's first entrant — a law graduate turned TV star, and the season's last captain (second stint, from 27 November 2026 until Family Week); nominated with the whole house in Week 14."
   },
   {
     "id": "amrapali-dubey",
@@ -316,7 +316,7 @@ export const polls = [
     image: "/assets/bb20-new/covers/bigg-boss-20-voting.jpg",
     title: "Bigg Boss 20 Voting – Week 14 Open Poll, Weekly Voting Hub & Audience Sentiment",
     h1: "Bigg Boss 20 Voting – Week 14 Open Poll & Voting Hub",
-    lead: "VisitBest Open Poll, Week 14 — Week 13 ended with a double eviction: Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026), both announced by guest host Karan Johar. Seven housemates remain: Aamrapali Dubey, Arishfa Khan, Kanika Mann, Kushal (Gullu) Tanwar, Qazi Touqeer, Tanmay (Scout OP) Singh and Yung DSA. Week 14 is Semi-Finale Week: no new captain has been announced — Kanika Mann was the season's last captain, and her stint ended during Family Week — and reports suggest all seven housemates are nominated, with the Ticket to Finale race under way. The Week 14 Open Poll is open below. Qazi Touqeer leads the season's cumulative audience sentiment standings. This page is the weekly voting hub: the current Open Poll, a dated trend snapshot and the week-by-week nomination and elimination archive. This open poll does not decide evictions.",
+    lead: "VisitBest Open Poll, Week 14 — Week 13 ended with a double eviction: Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026), both announced by guest host Karan Johar. Seven housemates remain: Aamrapali Dubey, Arishfa Khan, Kanika Mann, Kushal (Gullu) Tanwar, Qazi Touqeer, Tanmay (Scout OP) Singh and Yung DSA. Week 14 is Semi-Finale Week: no new captain has been announced — Kanika Mann was the season's last captain, and her stint ended during Family Week — and all seven housemates are nominated — confirmed in the Episode 93 coverage — with the Ticket to Finale race under way: Gullu and ScoutOP are out of it, and Arishfa Khan has been eliminated from it too. The Week 14 Open Poll is open below. Qazi Touqeer leads the season's cumulative audience sentiment standings. This page is the weekly voting hub: the current Open Poll, a dated trend snapshot and the week-by-week nomination and elimination archive. This open poll does not decide evictions.",
     heroBadge: "🔴 LIVE AUDIENCE POLL · WEEK 14 · OPEN POLL",
     leaderNote: "🔥 SEASON STANDINGS: Qazi Touqeer (1,38,500) holds a narrow lead over ScoutOP (1,32,200), Gullu (1,26,800) and Yung DSA (1,20,900) in the VisitBest Open Poll's cumulative audience sentiment standings. [VisitBest Open Poll votes — not official votes.]",
     pollType: "all",
@@ -337,7 +337,7 @@ export const polls = [
       "uditi-singh": 11200,
     },
     dangerIds: ["manish-goel", "uditi-singh", "love-gill"],
-    metaDesc: "Bigg Boss 20 Week 14 Open Poll & voting hub: Week 13 ended with a double eviction — Mahhi Vij (Episode 91) and Uditi Singh (Episode 92); seven housemates remain. Week 14 is Semi-Finale Week — no captain announced, all seven reported nominated, and the Ticket to Finale race is on. The Week 14 Open Poll, the prediction scorecard, trend snapshot and the week-by-week nomination and elimination archive. Open Poll only — official voting is only via JioCinema / JioHotstar as announced on air.",
+    metaDesc: "Bigg Boss 20 Week 14 Open Poll & voting hub: Week 13 ended with a double eviction — Mahhi Vij (Episode 91) and Uditi Singh (Episode 92); seven housemates remain. Week 14 is Semi-Finale Week — no captain announced, all seven confirmed nominated, and the Ticket to Finale race is on. The Week 14 Open Poll, the prediction scorecard, trend snapshot and the week-by-week nomination and elimination archive. Open Poll only — official voting is only via JioCinema / JioHotstar as announced on air.",
   },
   {
     slug: "bigg-boss-20-voting-week-10",
@@ -806,7 +806,7 @@ export const polls = [
     image: "/assets/bb20-new/covers/bigg-boss-20-captain.jpg",
     title: "Who Is the Current Captain of Bigg Boss 20? — Captain History & Next Captain",
     h1: "Who Is the Current Captain of Bigg Boss 20?",
-    lead: "No captain has been announced for Week 14 in the Bigg Boss 20 house. Kanika Mann was the season's last captain — she took over on 27 November 2026, her second captaincy of the season, and was the only housemate safe from the Week 13 vote. During Family Week she gave up the chair to meet her father; reports say the captaincy task that followed ended without a winner, so the house goes into Week 14 without a captain — and reports suggest all seven remaining housemates are nominated. Before Kanika, Uditi Singh won the captaincy task in Episode 74 (18 November 2026) and captained until Kanika took over; before Uditi, Arishfa Khan was the Week 10 captain, removed in Episode 67 (11 November), and the house had no captain between Episode 68 and Episode 74. This is a living page — it is refreshed when the captaincy picture changes on air. Below: the quick answer, every captain this season, what the captain gets, and what happens next.",
+    lead: "No captain has been announced for Week 14 in the Bigg Boss 20 house. Kanika Mann was the season's last captain — she took over on 27 November 2026, her second captaincy of the season, and was the only housemate safe from the Week 13 vote. During Family Week she gave up the chair to meet her father; reports say the captaincy task that followed ended without a winner, so the house goes into Week 14 without a captain — and all seven remaining housemates are nominated, as the Episode 93 coverage confirms. Before Kanika, Uditi Singh won the captaincy task in Episode 74 (18 November 2026) and captained until Kanika took over; before Uditi, Arishfa Khan was the Week 10 captain, removed in Episode 67 (11 November), and the house had no captain between Episode 68 and Episode 74. This is a living page — it is refreshed when the captaincy picture changes on air. Below: the quick answer, every captain this season, what the captain gets, and what happens next.",
     heroBadge: "👑 CAPTAIN OF THE HOUSE · LIVING PAGE",
     leaderNote: "Living page — updated 7 December 2026: no captain has been announced for Week 14 — Kanika Mann was the season's last captain (took over on 27 November 2026, her second captaincy), and her stint ended during Family Week; the Week 13 result is known — a double eviction: Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026), and seven housemates remain.",
     pollType: "captain-page",
@@ -990,13 +990,13 @@ export const polls = [
   {
     slug: "bigg-boss-20-voting-week-14",
     factCardsTitle: "Week 14 — key facts",
-    factCards: [{"name": "🗳️ Week 14 at a glance", "rows": [["Nominations", "All seven reported nominated — no captain announced for Week 14"], ["In the house (7)", "Kanika Mann · Aamrapali Dubey · Arishfa Khan · Gullu · ScoutOP · Yung DSA · Qazi Touqeer"], ["Captain", "None announced — Kanika Mann was the season's last captain"], ["Week 13 result", "Mahhi Vij evicted — Episode 91 (5 December 2026) · Uditi Singh evicted — Episode 92 (6 December 2026)"], ["Week 12 result", "Love Gill evicted — Episode 85 (29 November 2026)"], ["Open Poll leader", "Qazi Touqeer (fan votes)"]]}],
+    factCards: [{"name": "🗳️ Week 14 at a glance", "rows": [["Nominations", "All seven nominated — confirmed in Episode 93 coverage; no captain announced for Week 14"], ["In the house (7)", "Kanika Mann · Aamrapali Dubey · Arishfa Khan · Gullu · ScoutOP · Yung DSA · Qazi Touqeer"], ["Captain", "None announced — Kanika Mann was the season's last captain"], ["Week 13 result", "Mahhi Vij evicted — Episode 91 (5 December 2026) · Uditi Singh evicted — Episode 92 (6 December 2026)"], ["Week 12 result", "Love Gill evicted — Episode 85 (29 November 2026)"], ["Open Poll leader", "Qazi Touqeer (fan votes)"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-voting-week-14.jpg",
     title: "Bigg Boss 20 Week 14 Voting – Open Poll (Seven Housemates Left)",
     h1: "Bigg Boss 20 Week 14 Voting — Open Poll",
-    lead: "Week 14: seven housemates are left — Week 13 ended with a double eviction: Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026), both announced by guest host Karan Johar. Week 14, from Monday 7 December 2026, is Semi-Finale Week, and reports suggest all seven remaining housemates are nominated: no captain has been announced this week — Kanika Mann was the season's last captain, and her stint ended during Family Week — so, on the reported picture, nobody has immunity. The Ticket to Finale race is under way: Gullu has been voted out of it by the housemates as the least deserving, and ScoutOP, who chairs the task, cannot win it either. This VisitBest Open Poll opened over the nine housemates who were in the house on 30 November 2026; Mahhi Vij and Uditi Singh have since been evicted. Who are you backing in Week 14? Open Poll — for audience sentiment only; it does not decide nominations or evictions.",
+    lead: "Week 14: seven housemates are left — Week 13 ended with a double eviction: Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026), both announced by guest host Karan Johar. Week 14, from Monday 7 December 2026, is Semi-Finale Week, and all seven remaining housemates are nominated, as the Episode 93 coverage confirms: no captain has been announced this week — Kanika Mann was the season's last captain, and her stint ended during Family Week — so nobody has immunity. The Ticket to Finale race is under way: Gullu has been voted out of it by the housemates as the least deserving, ScoutOP, who chairs the task, cannot win it either, and Arishfa Khan has been eliminated from it too — four housemates remain in the race on the reported picture. This VisitBest Open Poll opened over the nine housemates who were in the house on 30 November 2026; Mahhi Vij and Uditi Singh have since been evicted. Who are you backing in Week 14? Open Poll — for audience sentiment only; it does not decide nominations or evictions.",
     heroBadge: "🗳️ WEEK 14 · OPEN POLL",
-    leaderNote: "The Week 14 Open Poll opened on 30 November 2026, ahead of the Week 14 nominations, covering all nine housemates then in the house. Week 13 is decided — a double eviction: Mahhi Vij (Episode 91, Saturday 5 December 2026) and Uditi Singh (Episode 92, Sunday 6 December 2026) — and seven housemates remain, all of them reported nominated in Week 14: no captain has been announced this week. Love Gill was evicted in Week 12 (Episode 85, 29 November 2026). [VisitBest Open Poll votes — not official votes.]",
+    leaderNote: "The Week 14 Open Poll opened on 30 November 2026, ahead of the Week 14 nominations, covering all nine housemates then in the house. Week 13 is decided — a double eviction: Mahhi Vij (Episode 91, Saturday 5 December 2026) and Uditi Singh (Episode 92, Sunday 6 December 2026) — and seven housemates remain, all of them nominated in Week 14, as the Episode 93 coverage confirms: no captain has been announced this week. Love Gill was evicted in Week 12 (Episode 85, 29 November 2026). [VisitBest Open Poll votes — not official votes.]",
     pollType: "weekly",
     optionIds: ["amrapali-dubey", "arishfa-khan", "gullu", "kanika-mann", "mahhi-vij", "qazi-touqeer", "scout", "uditi-singh", "yung-dsa"],
     voteDistribution: {
@@ -1012,11 +1012,11 @@ export const polls = [
     },
     dangerIds: [],
     embedEyebrow: "Looking Ahead · Week 14 · Open Poll",
-    embedIntro: "The Week 14 Open Poll opened over all nine housemates — Mahhi Vij, Kanika Mann, Aamrapali Dubey, Arishfa Khan, Gullu, ScoutOP, Yung DSA, Qazi Touqeer and Uditi Singh — and Mahhi Vij and Uditi Singh have since been evicted in Week 13 (Episodes 91 and 92, 5 and 6 December 2026), so seven housemates remain. Reports suggest all seven are nominated in Week 14 — no captain has been announced this week, so nobody is safe on the reported picture. The poll opened on 30 November 2026.",
+    embedIntro: "The Week 14 Open Poll opened over all nine housemates — Mahhi Vij, Kanika Mann, Aamrapali Dubey, Arishfa Khan, Gullu, ScoutOP, Yung DSA, Qazi Touqeer and Uditi Singh — and Mahhi Vij and Uditi Singh have since been evicted in Week 13 (Episodes 91 and 92, 5 and 6 December 2026), so seven housemates remain. All seven are nominated in Week 14, as the Episode 93 coverage confirms — no captain has been announced this week, so nobody is safe. The poll opened on 30 November 2026.",
     openedDate: "30 NOVEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss 20 Week 14 Open Poll: seven housemates left after Week 13's double eviction — Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026). Week 14 begins on Monday 7 December 2026: Semi-Finale Week, all seven reported nominated, no captain announced. Back your favourite in the VisitBest Open Poll over the nine it opened over. Audience sentiment only; official voting is only via JioCinema / JioHotstar as announced on air.",
+    metaDesc: "Bigg Boss 20 Week 14 Open Poll: seven housemates left after Week 13's double eviction — Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026). Week 14 begins on Monday 7 December 2026: Semi-Finale Week, all seven confirmed nominated, no captain announced. Back your favourite in the VisitBest Open Poll over the nine it opened over. Audience sentiment only; official voting is only via JioCinema / JioHotstar as announced on air.",
   },
   {
     slug: "bigg-boss-20-eviction-prediction-week-11",
@@ -1097,17 +1097,17 @@ export const polls = [
     badge: "BIGG BOSS 20",
     title: "Bigg Boss 20 Voting Trend Today — Open Poll Standings (Audience Sentiment)",
     h1: "Bigg Boss 20 Voting Trend Today — Live Open Poll Standings",
-    heroBadge: "📈 VOTING TREND TODAY · SATURDAY 29 NOVEMBER 2026 · OPEN POLL STANDINGS",
+    heroBadge: "📈 VOTING TREND TODAY · TUESDAY 8 DECEMBER 2026 · OPEN POLL STANDINGS",
     lead:
-      "This page reports the standings of VisitBest's own Bigg Boss 20 Open Polls as they stand today, Saturday 29 November 2026: the Week 12 nominees poll, the season-long audience sentiment poll and the winner-race poll. Week 12 ended at the Weekend Ka Vaar in Episode 85 (29 November 2026) with Love Gill's eviction. These are audience sentiment standings only — they are NOT official votes and NOT official results. The official vote happens only on JioCinema / JioHotstar, as announced on air. To cast your own Open Poll vote, use the voting hub or the Week 13 voting page — this trend page reports the numbers, it does not collect votes.",
+      "This page reports the standings of VisitBest's own Bigg Boss 20 Open Polls as they stand today, Tuesday 8 December 2026: the Week 14 nominees poll, the season-long audience sentiment poll and the winner-race poll. Week 13 ended at the Weekend Ka Vaar with a double eviction — Mahhi Vij in Episode 91 (5 December 2026) and Uditi Singh in Episode 92 (6 December 2026) — and Week 14, Semi-Finale Week, is under way with all seven remaining housemates nominated. These are audience sentiment standings only — they are NOT official votes and NOT official results. The official vote happens only on JioCinema / JioHotstar, as announced on air. To cast your own Open Poll vote, use the voting hub or the Week 14 voting page — this trend page reports the numbers, it does not collect votes.",
     leaderNote:
-      "📈 TODAY'S TREND (29 November 2026): ScoutOP led the Week 12 nominees poll (389 votes); Qazi Touqeer leads the season sentiment standings (1,38,500) and the winner-race poll (742). [VisitBest Open Poll votes — not official votes.]",
+      "📈 TODAY'S TREND (8 December 2026): Qazi Touqeer leads the Week 14 nominees poll (53,473 votes), the season sentiment standings (1,38,500) and the winner-race poll (742). [VisitBest Open Poll votes — not official votes.]",
     coverImage: "/assets/bb20-new/covers/bigg-boss-20-voting-trend.jpg",
     coverAlt: "Bigg Boss 20 voting trend today — VisitBest Open Poll standings cover",
     metaTitle: "Bigg Boss 20 Voting Trend Today — Open Poll Standings | VisitBest",
     metaDesc:
-      "Bigg Boss 20 voting trend today: the live standings of VisitBest's Open Polls — Week 12 nominees, season sentiment and the winner race. Audience sentiment only, not official votes or official results.",
-    updatedLabel: "Updated 29 November 2026 · Week 12 result (Episode 85)",
+      "Bigg Boss 20 voting trend today: the live standings of VisitBest's Open Polls — Week 14 nominees, season sentiment and the winner race. Audience sentiment only, not official votes or official results.",
+    updatedLabel: "Updated 8 December 2026 · Week 14 (Semi-Finale Week)",
     options: [],
     voteDistribution: {},
   },
@@ -2322,7 +2322,7 @@ export const polls = [
     image: "/assets/bb-tamil10/cover.jpg",
     title: "Bigg Boss Tamil 10 Voting — Week 13 Result: Ansar Evicted, Jason Wins the Ticket to Finale & Open Poll",
     h1: "Bigg Boss Tamil 10 Voting — Week 13",
-    lead: "Week 13 of Bigg Boss Tamil 10 — the season's final nomination round — is complete. All eight remaining housemates were nominated, and the eviction that closed the week sent Mohammed ‘Adavadi’ Ansar home on Day 91 with the lowest votes of the eight. The week's other contest is decided too: Jason Kaushi won the Ticket to Finale and is the season's first confirmed finalist. Seven housemates remain — Dhanyaa Pallath, Jason Kaushi, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu — and the season moves into its finale week, with the grand finale date still to be announced. This page is the Week 13 record — its Open Poll stays open for audience sentiment.",
+    lead: "Week 13 of Bigg Boss Tamil 10 — the season's final nomination round — is complete. All eight remaining housemates were nominated, and the eviction that closed the week sent Mohammed ‘Adavadi’ Ansar home on Day 91 with the lowest votes of the eight. The week's other contest is decided too: Jason Kaushi won the Ticket to Finale and is the season's first confirmed finalist. Seven housemates remain — Dhanyaa Pallath, Jason Kaushi, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu — and the season moves into its finale week, with the grand finale now scheduled for 20 December 2026, as announced in news coverage. This page is the Week 13 record — its Open Poll stays open for audience sentiment.",
     heroBadge: "BIGG BOSS TAMIL 10 · WEEK 13 · WEEK COMPLETE — ANSAR EVICTED · JASON WINS THE TICKET",
     leaderNote: "Open Poll leader right now: TTF Vasan — fan votes only, never the official result",
     pollType: "tamil-weekly",
@@ -2343,7 +2343,7 @@ export const polls = [
     image: "/assets/bb-tamil10/cover-winner-prediction.jpg",
     title: "Who Will Win Bigg Boss Tamil 10? Winner Prediction, the Contenders & Open Poll",
     h1: "Who Will Win Bigg Boss Tamil 10? (Winner Prediction — Open Poll)",
-    lead: "Seven housemates, one trophy. Week 13 — the final nomination round — closed with the season's last eviction: Mohammed ‘Adavadi’ Ansar went home on Day 91, and Jason Kaushi won the Ticket to Finale to become the first confirmed finalist. The one audience trend a named outlet has reported — an online survey covered by Oneindia — puts wildcard TTF Vasan far out in front, with Jason and Lakshmi Priya next. The grand finale date has not been announced. Below is the case for each of the seven still standing, and the VisitBest Open Poll, where readers make their own call. This page is a prediction built on reported coverage and audience sentiment — it is not a result, and no number on it is an official vote.",
+    lead: "Seven housemates, one trophy. Week 13 — the final nomination round — closed with the season's last eviction: Mohammed ‘Adavadi’ Ansar went home on Day 91, and Jason Kaushi won the Ticket to Finale to become the first confirmed finalist. The one audience trend a named outlet has reported — an online survey covered by Oneindia — puts wildcard TTF Vasan far out in front, with Jason and Lakshmi Priya next. The grand finale is scheduled for 20 December 2026, as announced in news coverage. Below is the case for each of the seven still standing, and the VisitBest Open Poll, where readers make their own call. This page is a prediction built on reported coverage and audience sentiment — it is not a result, and no number on it is an official vote.",
     heroBadge: "BIGG BOSS TAMIL 10 · 🏆 WHO WILL WIN? · WINNER PREDICTION · OPEN POLL",
     leaderNote: "Open Poll leader right now: TTF Vasan — fan votes only, never the official result",
     pollType: "tamil-winner-prediction",
@@ -2356,7 +2356,7 @@ export const polls = [
     buttonIcon: "🗳️",
     metaDesc: "Who will win Bigg Boss Tamil 10? The seven remaining contenders profiled — wildcard TTF Vasan, the clear leader of the online survey reported by Oneindia (unofficial), Ticket to Finale winner Jason Kaushi and Lakshmi Priya next — the Week 13 eviction result, the unannounced finale date, and an Open Poll.",
     factCardsTitle: "Who will win — key facts",
-    factCards: [{"name": "🏆 The race at a glance", "rows": [["Housemates left", "7"], ["Reported audience trend", "An online survey reported by Oneindia (28 November — unofficial) put TTF Vasan clearly in front, with Jason Kaushi and Lakshmi Priya next"], ["Week 13 result", "Mohammed Ansar evicted on Day 91 — the last eviction before the finale"], ["Ticket to Finale", "Won by Jason Kaushi — the season's first confirmed finalist"], ["Grand finale", "Date not announced — the season is billed as a 100-day run"], ["Winner decided by", "The official public vote in finale week — JioHotstar app"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Tamil 10"], ["Host", "Vijay Sethupathi"], ["Premiered", "6 September 2026"], ["Watch on", "Star Vijay · JioHotstar"], ["Housemates left", "7"], ["Wildcard entry", "TTF Vasan"]]}],
+    factCards: [{"name": "🏆 The race at a glance", "rows": [["Housemates left", "7"], ["Reported audience trend", "An online survey reported by Oneindia (28 November — unofficial) put TTF Vasan clearly in front, with Jason Kaushi and Lakshmi Priya next"], ["Week 13 result", "Mohammed Ansar evicted on Day 91 — the last eviction before the finale"], ["Ticket to Finale", "Won by Jason Kaushi — the season's first confirmed finalist"], ["Grand finale", "20 December 2026 — scheduled, as announced in news coverage"], ["Winner decided by", "The official public vote in finale week — JioHotstar app"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Tamil 10"], ["Host", "Vijay Sethupathi"], ["Premiered", "6 September 2026"], ["Watch on", "Star Vijay · JioHotstar"], ["Housemates left", "7"], ["Wildcard entry", "TTF Vasan"]]}],
   },
   {
     slug: "bigg-boss-tamil-10-top-5-contestants",
@@ -2376,7 +2376,7 @@ export const polls = [
     buttonIcon: "🗳️",
     metaDesc: "Bigg Boss Tamil 10 top 5 contestants: TTF Vasan, Jason Kaushi, Lakshmi Priya, Dhanyaa Pallath and Muniyammal Banumathi — why each is in the five, a comparison table (entry, the Week 13 nomination exchanges, Ticket to Finale status), the three names just outside, and an Open Poll. The grand finale date has not been announced.",
     factCardsTitle: "Top 5 — key facts",
-    factCards: [{"name": "🔝 The five at a glance", "rows": [["The five", "TTF Vasan · Jason Kaushi · Lakshmi Priya · Dhanyaa Pallath · Muniyammal Banumathi"], ["The basis", "The top five of the online survey reported by Oneindia (28 November — unofficial, from the previous nomination cycle), cross-checked against the Times of India's Ticket to Finale coverage"], ["Week 13", "All five were nominated — and all five survived; Mohammed Ansar was evicted"], ["Just outside", "Vinoth Babu · Prithvinath Balaganesan"], ["Grand finale", "Date not announced — the season is billed as a 100-day run"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Tamil 10"], ["Host", "Vijay Sethupathi"], ["Premiered", "6 September 2026"], ["Watch on", "Star Vijay · JioHotstar"], ["Housemates left", "7"], ["Wildcard entry", "TTF Vasan"]]}],
+    factCards: [{"name": "🔝 The five at a glance", "rows": [["The five", "TTF Vasan · Jason Kaushi · Lakshmi Priya · Dhanyaa Pallath · Muniyammal Banumathi"], ["The basis", "The top five of the online survey reported by Oneindia (28 November — unofficial, from the previous nomination cycle), cross-checked against the Times of India's Ticket to Finale coverage"], ["Week 13", "All five were nominated — and all five survived; Mohammed Ansar was evicted"], ["Just outside", "Vinoth Babu · Prithvinath Balaganesan"], ["Grand finale", "20 December 2026 — scheduled, as announced in news coverage"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Tamil 10"], ["Host", "Vijay Sethupathi"], ["Premiered", "6 September 2026"], ["Watch on", "Star Vijay · JioHotstar"], ["Housemates left", "7"], ["Wildcard entry", "TTF Vasan"]]}],
   },
   {
     slug: "bigg-boss-tamil-10-ticket-to-finale",
@@ -2529,7 +2529,7 @@ export const polls = [
     image: "/assets/bb-telugu10/cover.jpg",
     title: "Bigg Boss Telugu 10 Voting — Week 14 Open Poll: Semi-Finale Week, the Seven Still Standing & How to Vote",
     h1: "Bigg Boss Telugu 10 Voting — Week 14 (Semi-Finale Week)",
-    lead: "Week 14 of Bigg Boss Telugu 10 (Dasavatharam) — the semi-finale week — began on Monday 7 December 2026 with seven housemates left in the house: Mukesh Gowda, Thrigun, Aman Masud, Debjani Modak, Auto Ram Prasad, Jabardasth Naresh and Ramakrishna Koyya. Week 13 closed with a double eviction — Sudheer Reddy (Day 90) and Shiva Kumar Marihal (Day 91) went home — and with Ramakrishna Koyya winning the Ticket to Finale: he is the season's first confirmed finalist. The Week 14 nominations have not been announced yet, so this page makes no nominee claims — the Open Poll below covers all seven as an advance poll on who should reach the finale. When the week's nominations open, the official vote runs on the JioHotstar app and by missed call, as it has all season.",
+    lead: "Week 14 of Bigg Boss Telugu 10 (Dasavatharam) — the semi-finale week — began on Monday 7 December 2026 with seven housemates left in the house: Mukesh Gowda, Thrigun, Aman Masud, Debjani Modak, Auto Ram Prasad, Jabardasth Naresh and Ramakrishna Koyya. Week 13 closed with a double eviction — Sudheer Reddy (Day 90) and Shiva Kumar Marihal (Day 91) went home — and with Ramakrishna Koyya winning the Ticket to Finale: he is the season's first confirmed finalist. The Week 14 nominations were announced on 7 December: all six non-finalists — Thrigun, Mukesh Gowda, Aman Masud, Jabardasth Naresh, Auto Ram Prasad and Debjani Modak — are directly nominated, and Ramakrishna is safe as the confirmed finalist. The Open Poll below opened over all seven as an advance poll on who should reach the finale. When the week's nominations open, the official vote runs on the JioHotstar app and by missed call, as it has all season.",
     heroBadge: "BIGG BOSS TELUGU 10 · WEEK 14 · SEMI-FINALE WEEK · SEVEN REMAIN",
     leaderNote: "Open Poll leader right now: Mukesh Gowda — fan votes only, never the official result",
     pollType: "telugu-weekly",
@@ -2542,7 +2542,7 @@ export const polls = [
     buttonIcon: "🗳️",
     metaDesc: "Bigg Boss Telugu 10 voting, Week 14 (semi-finale week): the seven housemates still standing after Week 13's double eviction — Sudheer Reddy (Day 90) and Shiva Kumar Marihal (Day 91) out, Ramakrishna Koyya the Ticket to Finale winner and first confirmed finalist — the VisitBest Open Poll, and how official JioHotstar / missed-call voting works. Week 14 nominations are not yet announced. Grand finale reported for Sunday 20 December 2026.",
     factCardsTitle: "Week 14 — key facts",
-    factCards: [{"name": "🗳️ Week 14 at a glance", "rows": [["Week began", "Monday 7 December 2026 — semi-finale week"], ["Housemates left", "7 of 23"], ["Ticket to Finale", "Won by Ramakrishna Koyya — the first confirmed finalist"], ["Week 13 result", "Double eviction — Sudheer Reddy (Day 90) & Shiva Kumar Marihal (Day 91)"], ["Week 14 nominations", "Not yet announced"], ["Grand finale", "Sunday 20 December 2026, as reported"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Telugu 10 — Dasavatharam"], ["Host", "Akkineni Nagarjuna (8th season in a row)"], ["Premiered", "6 September 2026"], ["Watch on", "Star Maa · JioHotstar (24×7 live stream)"], ["Housemates left", "7 of 23"], ["Last eviction", "Double eviction — Sudheer Reddy (Day 90) & Shiva Kumar Marihal (Day 91)"]]}],
+    factCards: [{"name": "🗳️ Week 14 at a glance", "rows": [["Week began", "Monday 7 December 2026 — semi-finale week"], ["Housemates left", "7 of 23"], ["Ticket to Finale", "Won by Ramakrishna Koyya — the first confirmed finalist"], ["Week 13 result", "Double eviction — Sudheer Reddy (Day 90) & Shiva Kumar Marihal (Day 91)"], ["Week 14 nominations", "Announced 7 December — Thrigun · Mukesh Gowda · Aman Masud · Jabardasth Naresh · Auto Ram Prasad · Debjani Modak (Ramakrishna safe as finalist)"], ["Grand finale", "Sunday 20 December 2026, as reported"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Telugu 10 — Dasavatharam"], ["Host", "Akkineni Nagarjuna (8th season in a row)"], ["Premiered", "6 September 2026"], ["Watch on", "Star Maa · JioHotstar (24×7 live stream)"], ["Housemates left", "7 of 23"], ["Last eviction", "Double eviction — Sudheer Reddy (Day 90) & Shiva Kumar Marihal (Day 91)"]]}],
   },
   {
 
@@ -2571,7 +2571,7 @@ export const polls = [
     image: "/assets/bb-tamil10/cover.jpg",
     title: "Bigg Boss Tamil 10 Voting — Finale Week Open Poll: Seven Remain, Jason the First Finalist & How to Vote",
     h1: "Bigg Boss Tamil 10 Voting — Finale Week",
-    lead: "Bigg Boss Tamil 10 is in its finale week. Week 13 — the season's final nomination round — closed with the last eviction before the finale: Mohammed ‘Adavadi’ Ansar went home on Day 91 with the lowest votes of the eight nominees. The week's other contest is decided too: Jason Kaushi won the Ticket to Finale and is the season's first confirmed finalist, with a direct place in the final. Seven housemates remain: Dhanyaa Pallath, Jason Kaushi, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu. The finale week's nomination state has not been confirmed in reputable coverage, so this page makes no nominee claims — the Open Poll below covers all seven as an advance poll on who should lift the trophy. The grand finale date has not been announced. The vote that counts runs only through the JioHotstar app.",
+    lead: "Bigg Boss Tamil 10 is in its finale week. Week 13 — the season's final nomination round — closed with the last eviction before the finale: Mohammed ‘Adavadi’ Ansar went home on Day 91 with the lowest votes of the eight nominees. The week's other contest is decided too: Jason Kaushi won the Ticket to Finale and is the season's first confirmed finalist, with a direct place in the final. Seven housemates remain: Dhanyaa Pallath, Jason Kaushi, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu. The finale week's nominations were announced on Day 92: Dhanyaa Pallath, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu are nominated, and Jason is exempt as the confirmed finalist; Prithvinath is the week's House Leader. The Open Poll below opened over all seven as an advance poll on who should lift the trophy. The grand finale is scheduled for 20 December 2026, as announced in news coverage. The vote that counts runs only through the JioHotstar app.",
     heroBadge: "BIGG BOSS TAMIL 10 · FINALE WEEK · SEVEN REMAIN · JASON THE FIRST FINALIST",
     leaderNote: "Open Poll leader right now: TTF Vasan — fan votes only, never the official result",
     pollType: "tamil-weekly",
@@ -2584,15 +2584,15 @@ export const polls = [
     buttonIcon: "🗳️",
     metaDesc: "Bigg Boss Tamil 10 voting, finale week: seven housemates remain after Mohammed Ansar's Day 91 eviction — Jason Kaushi the Ticket to Finale winner and first confirmed finalist — the VisitBest Open Poll, and how official JioHotstar app voting works. The grand finale date has not been announced.",
     factCardsTitle: "Finale week — key facts",
-    factCards: [{"name": "🗳️ Finale week at a glance", "rows": [["Week", "Finale week — from Monday 7 December 2026"], ["Housemates left", "7"], ["First finalist", "Jason Kaushi — Ticket to Finale winner"], ["Week 13 result", "Mohammed Ansar evicted (Day 91, lowest votes) — the last eviction before the finale"], ["Finale-week nominations", "Not confirmed in reputable coverage — no nominee claims on this page"], ["Grand finale", "Date not announced — the season is billed as a 100-day run"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Tamil 10"], ["Host", "Vijay Sethupathi"], ["Premiered", "6 September 2026"], ["Watch on", "Star Vijay · JioHotstar"], ["Housemates left", "7"], ["Wildcard entry", "TTF Vasan"]]}],
+    factCards: [{"name": "🗳️ Finale week at a glance", "rows": [["Week", "Finale week — from Monday 7 December 2026"], ["Housemates left", "7"], ["First finalist", "Jason Kaushi — Ticket to Finale winner"], ["Week 13 result", "Mohammed Ansar evicted (Day 91, lowest votes) — the last eviction before the finale"], ["Finale-week nominations", "Announced Day 92 — Dhanyaa · Lakshmi Priya · Muniyammal · Prithvinath · Vasan · Vinoth (Jason exempt as finalist)"], ["Grand finale", "20 December 2026 — scheduled, as announced in news coverage"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Tamil 10"], ["Host", "Vijay Sethupathi"], ["Premiered", "6 September 2026"], ["Watch on", "Star Vijay · JioHotstar"], ["Housemates left", "7"], ["Wildcard entry", "TTF Vasan"]]}],
   },
   {
 
     slug: "bigg-boss-kannada-13-voting",
     title: "Bigg Boss Kannada 13 Voting — Week 13 Record: 9 Nominated, Prashanth Evicted & Open Poll",
     h1: "Bigg Boss Kannada 13 Voting — Week 13 & the Run-In",
-    lead: "Bigg Boss Kannada 13 is in its run-in, and Week 13 is now on the record. Nine housemates were nominated that week — Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Prashanth Gowda, Tandav Ram and Yashas Krishna — with captain Soundarya Shetty safe. The week's eviction sent Prashanth Gowda home on Day 91, and nine housemates remain: Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Soundarya Shetty, Tandav Ram and Yashas Krishna. Week 12 had ended with no eviction at all. The Week 14 nominations have not been announced, so the Open Poll below is an advance poll over the nine still standing — back the housemate you are supporting. The grand finale date has not been announced. Official voting, where opened by the show, is only through the JioHotstar app, as announced on air. VisitBest publishes no photos of this season's housemates yet — no verified portraits are available — so this page is text-only rather than risk a wrong face.",
-    heroBadge: "BIGG BOSS KANNADA 13 · WEEK 13 · NINE REMAIN",
+    lead: "Bigg Boss Kannada 13 is in its run-in, and Week 13 is now on the record. Nine housemates were nominated that week — Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Prashanth Gowda, Tandav Ram and Yashas Krishna — with captain Soundarya Shetty safe. The week's eviction sent Prashanth Gowda home on Day 91, and nine housemates remain: Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Soundarya Shetty, Tandav Ram and Yashas Krishna. Week 12 had ended with no eviction at all. The Week 14 nominations are announced: Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Soundharya Shetty, Tandav Ram and Yashas Krishna are nominated, with captain Kiran Shastri safe alongside Asiya Firdose and Dhanush Manjunath. The Open Poll below opened as an advance poll over the nine still standing — back the housemate you are supporting. The grand finale date has not been announced. Official voting, where opened by the show, is only through the JioHotstar app, as announced on air. VisitBest publishes no photos of this season's housemates yet — no verified portraits are available — so this page is text-only rather than risk a wrong face.",
+    heroBadge: "BIGG BOSS KANNADA 13 · WEEK 14 · NINE REMAIN",
     leaderNote: "Open Poll leader right now: Dhanush Manjunath — fan votes only, never the official result",
     pollType: "kannada-weekly",
     question: "Who should reach the Bigg Boss Kannada 13 finale?",
@@ -2604,7 +2604,7 @@ export const polls = [
     buttonIcon: "🗳️",
     metaDesc: "Bigg Boss Kannada 13 voting: the Week 13 record — 9 nominees (Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Prashanth Gowda, Tandav Ram, Yashas Krishna), captain Soundarya Shetty safe, Prashanth Gowda evicted on Day 91, nine housemates left — the VisitBest Open Poll and how official JioHotstar voting works. Week 14 nominations and the finale date are not yet announced.",
     factCardsTitle: "Week 13 — key facts",
-    factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Nominated (9)", "Asiya Firdose · Dhanush Manjunath · Gagan Chinnappa · Ganavi Gowda · Jagadeesh MB · Kiran Shastri · Prashanth Gowda · Tandav Ram · Yashas Krishna"], ["Captain (safe)", "Soundarya Shetty"], ["Evicted", "Prashanth Gowda — Day 91"], ["Housemates left", "9"], ["Week 12", "Ended with no eviction — captains Ganavi Gowda & Gagan Chinnappa"], ["Week 14 nominations", "Not yet announced"], ["Grand finale", "Date not announced"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Kannada 13"], ["Host", "Kiccha Sudeep"], ["Premiered", "6 September 2026"], ["Watch on", "Colors Kannada · JioHotstar"], ["Housemates left", "9"], ["Last eviction", "Prashanth Gowda — Week 13 (Day 91)"]]}],
+    factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Nominated (9)", "Asiya Firdose · Dhanush Manjunath · Gagan Chinnappa · Ganavi Gowda · Jagadeesh MB · Kiran Shastri · Prashanth Gowda · Tandav Ram · Yashas Krishna"], ["Captain (safe)", "Soundarya Shetty"], ["Evicted", "Prashanth Gowda — Day 91"], ["Housemates left", "9"], ["Week 12", "Ended with no eviction — captains Ganavi Gowda & Gagan Chinnappa"], ["Week 14 nominations", "Gagan Chinnappa · Ganavi Gowda · Jagadeesh MB · Soundharya Shetty · Tandav Ram · Yashas Krishna (captain Kiran Shastri safe)"], ["Grand finale", "Date not announced"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Kannada 13"], ["Host", "Kiccha Sudeep"], ["Premiered", "6 September 2026"], ["Watch on", "Colors Kannada · JioHotstar"], ["Housemates left", "9"], ["Last eviction", "Prashanth Gowda — Week 13 (Day 91)"]]}],
   },
 
   {
@@ -3286,7 +3286,7 @@ function renderNominationCallout() {
       <span class="bb-nom-names">Seven housemates remain: Aamrapali Dubey • Arishfa Khan • Gullu (Kushal Tanwar) • Kanika Mann • Qazi Touqeer • ScoutOP • Yung DSA</span>
     </p>
     <div class="bb-nom-safe-bar">
-      <span class="bb-safe-indicator">🟢 <strong>Captain — Kanika Mann:</strong> she took over the captaincy on 27 November 2026 (her second stint), succeeding Uditi Singh (captain from Episode 74). The captain's immunity covered the Week 13 vote, so Kanika was the only housemate safe. <strong>Week 13 nominations:</strong> confirmed in Monday's episode (30 November 2026) — eight housemates were nominated, and the Week 13 Open Poll opened over all nine housemates. <strong>Week 14:</strong> no captain announced; all seven reported nominated.</span>
+      <span class="bb-safe-indicator">🟢 <strong>Captain — Kanika Mann:</strong> she took over the captaincy on 27 November 2026 (her second stint), succeeding Uditi Singh (captain from Episode 74). The captain's immunity covered the Week 13 vote, so Kanika was the only housemate safe. <strong>Week 13 nominations:</strong> confirmed in Monday's episode (30 November 2026) — eight housemates were nominated, and the Week 13 Open Poll opened over all nine housemates. <strong>Week 14:</strong> no captain announced; all seven nominated (confirmed in Episode 93 coverage).</span>
       <span class="bb-evicted-indicator">❌ <strong>Evicted:</strong> Rohed Khan (Week 2), Isha Rikhi (Week 3), Rhiti Tiwari (Week 4), Aman Gandhi (Week 6), Mary Kom (Week 7), Aasif Khan (Week 8), Love Gill (Week 12), Mahhi Vij (Week 13), Uditi Singh (Week 13) · <strong>Removed:</strong> Nakul Dhull (wild card, Week 6) · <strong>Week 9:</strong> no eviction (Diwali week) · <strong>Week 10:</strong> no eviction (Mahhi Vij lost a lifeline) · <strong>Week 11:</strong> no vote eviction — Manish Goel left on medical grounds (severe leg injury); Mahhi Vij safe · <strong>Week 12:</strong> Love Gill evicted · <strong>Week 13:</strong> Mahhi Vij and Uditi Singh evicted (double eviction)</span>
     </div>
     <p class="bb-nom-list-text"><strong>Week 12 nominations — confirmed on air (Episode 80, 24 November 2026):</strong> ScoutOP, Love Gill, Kanika Mann, Gullu, Mahhi Vij and Aamrapali Dubey were nominated; Yung DSA, Arishfa Khan, Qazi Touqeer and captain Uditi Singh were safe. At the Weekend Ka Vaar in Episode 85 (29 November 2026), Love Gill was evicted; the other five nominees survive into Week 13.</p>
@@ -3323,7 +3323,7 @@ export const nominationArchive = [
   { week: 11, nominated: "Amrapali Dubey, Arishfa Khan, Gullu, Kanika Mann, Love Gill, Mahhi Vij, Manish Goel, Qazi Touqeer, ScoutOP, Yung DSA (Uditi Singh the only housemate not nominated; Arishfa Khan won safety in Episode 75, leaving nine nominated)" },
   { week: 12, nominated: "ScoutOP, Love Gill, Kanika Mann, Gullu, Mahhi Vij, Aamrapali Dubey (Yung DSA, Arishfa Khan, Qazi Touqeer and captain Uditi Singh safe)" },
   { week: 13, nominated: "Qazi Touqeer, ScoutOP, Yung DSA, Uditi Singh, Arishfa Khan, Aamrapali Dubey, Mahhi Vij, Gullu (captain Kanika Mann the only housemate safe)" },
-  { week: 14, nominated: "Whole house — all seven remaining housemates reported nominated: Kanika Mann, Qazi Touqeer, ScoutOP, Gullu, Yung DSA, Aamrapali Dubey, Arishfa Khan (no captain announced for Week 14, so nobody is reported safe)" },
+  { week: 14, nominated: "Whole house — all seven remaining housemates nominated, confirmed in the Episode 93 coverage: Kanika Mann, Qazi Touqeer, ScoutOP, Gullu, Yung DSA, Aamrapali Dubey, Arishfa Khan (no captain announced for Week 14, so nobody is safe)" },
 ];
 
 // Week 11 nominated set (confirmed on air, Episode 72, 16 November 2026;
@@ -3374,7 +3374,7 @@ function renderThisWeekPanel() {
   return `<section class="bb-nominated-strip bb-this-week-panel">
     <div class="bb-strip-header">
       <div class="bb-strip-badge"><span class="pulse-dot"></span> THIS WEEK — WEEK 14 · LAST UPDATED 7 DECEMBER 2026</div>
-      <p class="bb-strip-sub">Week 14 is Semi-Finale Week. Week 13 ended with a double eviction at the Weekend Ka Vaar: Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026), both announced by guest host Karan Johar. Seven housemates remain — and reports suggest all seven are nominated: no captain has been announced this week (Kanika Mann was the season's last captain; her stint ended during Family Week), so on the reported picture nobody has immunity. The Ticket to Finale race is under way — Gullu has been voted out of it by the housemates, and ScoutOP, who chairs the task, cannot win it either. The VisitBest Open Poll is open audience sentiment only and does not decide evictions. Official voting is only via JioCinema / JioHotstar, as announced on air.</p>
+      <p class="bb-strip-sub">Week 14 is Semi-Finale Week. Week 13 ended with a double eviction at the Weekend Ka Vaar: Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026), both announced by guest host Karan Johar. Seven housemates remain — and all seven are nominated, as the Episode 93 coverage confirms: no captain has been announced this week (Kanika Mann was the season's last captain; her stint ended during Family Week), so nobody has immunity. The Ticket to Finale race is under way — Gullu has been voted out of it by the housemates, ScoutOP, who chairs the task, cannot win it either, and Arishfa Khan has been eliminated from it too, leaving four in the race on the reported picture. The VisitBest Open Poll is open audience sentiment only and does not decide evictions. Official voting is only via JioCinema / JioHotstar, as announced on air.</p>
     </div>
     ${safeCards.length ? `<div class="bb-nominated-grid">
       ${safeCards
@@ -3484,8 +3484,8 @@ function renderTrendSnapshot() {
     <div class="bb-section-head">
       <div>
         <p class="eyebrow">Open Poll Trend Snapshot</p>
-        <h2>Open Poll Trend Snapshot — 29 November 2026</h2>
-        <p>Where the VisitBest Open Poll's cumulative audience sentiment stood when this hub was updated on 29 November 2026. Figures are VisitBest Open Poll votes only — they are not official Bigg Boss votes and do not decide evictions. The snapshot is refreshed each time this hub is updated.</p>
+        <h2>Open Poll Trend Snapshot — 8 December 2026</h2>
+        <p>Where the VisitBest Open Poll's cumulative audience sentiment stood when this hub was updated on 8 December 2026. Figures are VisitBest Open Poll votes only — they are not official Bigg Boss votes and do not decide evictions. The snapshot is refreshed each time this hub is updated.</p>
         ${HUB_DISCLAIMER_BOX}
       </div>
     </div>
@@ -4330,7 +4330,7 @@ function renderStillStandingSection(eyebrow = "Still Standing", heading = "The s
     </div>`;
     })
     .join("");
-  return storySection(eyebrow, heading, `<p>Eighteen housemates have played this season; these seven are still in the house. One of them — ScoutOP — is nominated for the rest of the season. Week 13 ended with a double eviction: Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026). In Week 14 all seven are reported nominated and no captain has been announced — Kanika Mann was the season's last captain, and her stint ended during Family Week.</p>` + profiles);
+  return storySection(eyebrow, heading, `<p>Eighteen housemates have played this season; these seven are still in the house. One of them — ScoutOP — is nominated for the rest of the season. Week 13 ended with a double eviction: Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026). In Week 14 all seven are nominated — confirmed in the Episode 93 coverage — and no captain has been announced — Kanika Mann was the season's last captain, and her stint ended during Family Week.</p>` + profiles);
 }
 
 function renderJourneyStorySection() {
@@ -4883,7 +4883,7 @@ const CAPTAIN_NOW = {
   "aasif-khan": "Evicted in Week 8 — his captaincy is a Week 5 chapter of a finished run.",
   "scout": "Still in the house — nominated for the rest of the season by his Episode 68 punishment, so he faced the Week 13 vote too.",
   "mahhi-vij": "Evicted in Week 13 — guest host Karan Johar announced her exit at the Weekend Ka Vaar in Episode 91 (Saturday 5 December 2026), on low audience votes.",
-  "kanika-mann": "The season's last captain — her second captaincy (from 27 November 2026) ended during Family Week, when she gave up the chair to meet her father; no captain has been announced for Week 14, and she is reported nominated with the whole house.",
+  "kanika-mann": "The season's last captain — her second captaincy (from 27 November 2026) ended during Family Week, when she gave up the chair to meet her father; no captain has been announced for Week 14, and she is nominated with the whole house.",
   "arishfa-khan": "Still in the house — she won her Week 11 safety in the Episode 75 immunity task, was safe in Week 12, and was nominated in Week 13.",
   "uditi-singh": "Evicted in Week 13 — captain from Episode 74 until 27 November 2026; nominated in Week 13 with no captain's immunity, and evicted at the Weekend Ka Vaar in Episode 92 (Sunday 6 December 2026) with the fewest audience votes.",
 };
@@ -4990,7 +4990,7 @@ function renderFinaleProfilesSection() {
         <tbody>${chasingRows}</tbody>
       </table>
     </div>`;
-  return storySection("The Finalist Race", "The predicted final five — in profile", `<p>Predictions sharpen after the Week 13 result (Episodes 91 and 92, 5–6 December 2026): Mahhi Vij and Uditi Singh were evicted, seven housemates remain, and ScoutOP faces the Week 14 vote on his season-long nomination. Here are the five in profile, and the two chasing them.</p>` + profiles + `<h3>The two chasing them</h3>` + table + `<p style="margin-top:1rem;">The two chasing the five are Gullu and Aamrapali Dubey — both reported nominated in Week 14 with the whole house; Kanika Mann, the season's last captain, sits inside the predicted five. Captaincy has never yet carried anyone to this trophy on its own. The full case for each candidate is on <a href="/who-will-win-bigg-boss-20/">the who-will-win page</a>.</p>`);
+  return storySection("The Finalist Race", "The predicted final five — in profile", `<p>Predictions sharpen after the Week 13 result (Episodes 91 and 92, 5–6 December 2026): Mahhi Vij and Uditi Singh were evicted, seven housemates remain, and ScoutOP faces the Week 14 vote on his season-long nomination. Here are the five in profile, and the two chasing them.</p>` + profiles + `<h3>The two chasing them</h3>` + table + `<p style="margin-top:1rem;">The two chasing the five are Gullu and Aamrapali Dubey — both nominated in Week 14 with the whole house; Kanika Mann, the season's last captain, sits inside the predicted five. Captaincy has never yet carried anyone to this trophy on its own. The full case for each candidate is on <a href="/who-will-win-bigg-boss-20/">the who-will-win page</a>.</p>`);
 }
 
 function renderFinaleRoadSection() {
@@ -5927,7 +5927,7 @@ function renderTelugu10Week14Profiles(poll) {
       </div>
       <p>${p.journey}</p>
       ${img ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
-      <p class="bb-nowline"><strong>Week 14:</strong> the semi-finale week — the Week 14 nominations have not been announced yet, and the grand finale is reported for Sunday 20 December 2026. This page's Open Poll is fan sentiment only; official voting is only through the JioHotstar app or by missed call.</p>
+      <p class="bb-nowline"><strong>Week 14:</strong> the semi-finale week — the Week 14 nominations are announced — the six non-finalists are directly nominated and Ramakrishna is safe as the confirmed finalist — and the grand finale is reported for Sunday 20 December 2026. This page's Open Poll is fan sentiment only; official voting is only through the JioHotstar app or by missed call.</p>
     </div>`;
   }).join("");
   return storySection(
@@ -5942,13 +5942,13 @@ function renderTelugu10Week14Sections() {
     storySection(
       "Week 14 Update — 7 December 2026",
       "Semi-finale week: seven remain, one finalist confirmed",
-      `<p><strong>Week 14 is the semi-finale week, and it began on Monday 7 December 2026 with seven housemates in the house.</strong> One finale place is already taken: <strong>Ramakrishna Koyya won the Ticket to Finale</strong> in Week 13 and is the season's first confirmed finalist. The Week 14 nominations have not been announced yet — this page records no nominees for the week, and the Open Poll at the top covers all seven housemates as an advance poll.</p>
+      `<p><strong>Week 14 is the semi-finale week, and it began on Monday 7 December 2026 with seven housemates in the house.</strong> One finale place is already taken: <strong>Ramakrishna Koyya won the Ticket to Finale</strong> in Week 13 and is the season's first confirmed finalist. The Week 14 nominations were announced on 7 December: the six non-finalists — Thrigun, Mukesh Gowda, Aman Masud, Jabardasth Naresh, Auto Ram Prasad and Debjani Modak — are directly nominated, and Ramakrishna is safe as the confirmed finalist. The Open Poll at the top opened over all seven housemates as an advance poll.</p>
     <p><strong>How Week 13 closed:</strong> a double eviction sent <strong>Sudheer Reddy</strong> home on Saturday 5 December 2026 (Day 90), with the fewest public votes, and <strong>Shiva Kumar Marihal</strong> on Sunday 6 December 2026 (Day 91), after the bottom two came down to Shiva and Auto Ram Prasad. In the same week, Ramakrishna beat Shiva in the Ticket to Finale final — host Nagarjuna congratulated him — and the grand finale is reported for <strong>Sunday 20 December 2026</strong>. The Week 13 record is on <a href="/bigg-boss-telugu-10-voting-week-13/"><strong>the Week 13 voting page</strong></a>, and finale night is covered on <a href="/bigg-boss-telugu-10-finale/"><strong>the grand finale page</strong></a>.</p>`
     ) +
     storySection(
       "Quick Answer",
       "Week 14 — the seven, the ticket and the finale",
-      `<p><strong>Seven housemates remain in Bigg Boss Telugu 10:</strong> Mukesh Gowda, Thrigun, Aman Masud, Debjani Modak, Auto Ram Prasad, Jabardasth Naresh and Ramakrishna Koyya. Ramakrishna is already a confirmed finalist as the Ticket to Finale winner; the other six race for the remaining finale places. The Week 14 nominations have not been announced yet.</p>
+      `<p><strong>Seven housemates remain in Bigg Boss Telugu 10:</strong> Mukesh Gowda, Thrigun, Aman Masud, Debjani Modak, Auto Ram Prasad, Jabardasth Naresh and Ramakrishna Koyya. Ramakrishna is already a confirmed finalist as the Ticket to Finale winner; the other six race for the remaining finale places. The Week 14 nominations are announced: the six non-finalists are directly nominated, and Ramakrishna is safe as the confirmed finalist.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -6008,7 +6008,7 @@ function renderTelugu10Week14Faq() {
       <details class="bb-faq-item">
         <summary>Who is nominated in Week 14?</summary>
         <div class="bb-faq-body">
-          <p>The Week 14 nominations have not been announced yet, so this page names no nominees for the week. The Open Poll at the top covers all seven remaining housemates as an advance poll on who should reach the finale.</p>
+          <p>Six housemates are nominated in Week 14: Thrigun, Mukesh Gowda, Aman Masud, Jabardasth Naresh, Auto Ram Prasad and Debjani Modak were directly nominated on 7 December. Ramakrishna Koyya is safe — he is already a confirmed finalist as the Ticket to Finale winner. The Open Poll at the top opened over all seven remaining housemates as an advance poll on who should reach the finale.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -7138,7 +7138,7 @@ function renderTamil10Faq() {
       <details class="bb-faq-item">
         <summary>When is the Bigg Boss Tamil 10 Grand Finale?</summary>
         <div class="bb-faq-body">
-          <p>The grand finale date has not been announced yet. This page will be updated when the makers confirm it.</p>
+          <p>The grand finale is scheduled for 20 December 2026, as announced in news coverage (Zoom TV; Filmibeat) — no separate Vijay TV press release has been published.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -7581,9 +7581,9 @@ function renderTamil10Week14Sections() {
   return (
     storySection(
       "Finale Week Update — 7 December 2026",
-      "Seven remain, one finalist confirmed, the date still to come",
-      `<p><strong>Bigg Boss Tamil 10 is in its finale week.</strong> Week 13 was the season's final nomination round and its last eviction: <strong>Mohammed ‘Adavadi’ Ansar was evicted on Day 91</strong> with the lowest votes of the eight nominees. Seven housemates remain, and one finale place is already taken: <strong>Jason Kaushi won the Ticket to Finale</strong> and is the first confirmed finalist. The grand finale date has <strong>not been announced</strong> — the season is billed as a 100-day run, and this page prints no date until the makers confirm one.</p>
-    <p><strong>About this week's vote:</strong> the finale week's nomination state has not been confirmed in reputable coverage, so this page names no nominees for the week. The Open Poll at the top covers all seven remaining housemates as an advance poll. The Week 13 record is on <a href="/bigg-boss-tamil-10-voting/"><strong>the Week 13 voting page</strong></a>, and the race is recorded on <a href="/bigg-boss-tamil-10-ticket-to-finale/"><strong>the Ticket to Finale page</strong></a>.</p>`
+      "Seven remain, one finalist confirmed, finale set for 20 December",
+      `<p><strong>Bigg Boss Tamil 10 is in its finale week.</strong> Week 13 was the season's final nomination round and its last eviction: <strong>Mohammed ‘Adavadi’ Ansar was evicted on Day 91</strong> with the lowest votes of the eight nominees. Seven housemates remain, and one finale place is already taken: <strong>Jason Kaushi won the Ticket to Finale</strong> and is the first confirmed finalist. The grand finale is scheduled for <strong>20 December 2026</strong>, as announced in news coverage.</p>
+    <p><strong>About this week's vote:</strong> the finale week's nominations were announced on Day 92: Dhanyaa Pallath, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu are nominated, with Jason Kaushi exempt as the confirmed finalist and Prithvinath Balaganesan as House Leader. The Open Poll at the top opened over all seven remaining housemates as an advance poll. The Week 13 record is on <a href="/bigg-boss-tamil-10-voting/"><strong>the Week 13 voting page</strong></a>, and the race is recorded on <a href="/bigg-boss-tamil-10-ticket-to-finale/"><strong>the Ticket to Finale page</strong></a>.</p>`
     ) +
     storySection(
       "Quick Answer",
@@ -7652,7 +7652,7 @@ function renderTamil10Week14Faq() {
       <details class="bb-faq-item">
         <summary>Who is nominated in finale week?</summary>
         <div class="bb-faq-body">
-          <p>The finale week's nomination state has not been confirmed in reputable coverage, so this page names no nominees for the week. The Open Poll at the top covers all seven remaining housemates as an advance poll.</p>
+          <p>Six housemates are nominated in finale week, announced on Day 92: Dhanyaa Pallath, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu. Jason Kaushi is exempt — he is already a confirmed finalist as the Ticket to Finale winner. The Open Poll at the top opened over all seven remaining housemates as an advance poll.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -7715,7 +7715,7 @@ function renderKannada13Profiles(poll) {
         ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
       </div>
       <p>${p.journey}</p>
-      <p class="bb-nowline"><strong>The run-in:</strong> nine housemates remain, the Week 14 nominations have not been announced, and the grand finale date has not been announced. This page's Open Poll is fan sentiment only; official voting, where opened by the show, is only through the JioHotstar app.</p>
+      <p class="bb-nowline"><strong>The run-in:</strong> nine housemates remain, the Week 14 nominations are announced — six are nominated and captain Kiran Shastri is safe — and the grand finale date has not been announced. This page's Open Poll is fan sentiment only; official voting, where opened by the show, is only through the JioHotstar app.</p>
     </div>`;
   }).join("");
   return storySection(
@@ -7732,7 +7732,7 @@ function renderKannada13Sections() {
       "Nine nominated, the captain safe, and Prashanth Gowda evicted",
       `<p><strong>Week 13 of Bigg Boss Kannada 13 is on the record.</strong> Nine housemates were nominated — Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Prashanth Gowda, Tandav Ram and Yashas Krishna — and captain <strong>Soundarya Shetty</strong> was safe. At the week's result, <strong>Prashanth Gowda was evicted on Day 91</strong>. Nine housemates remain in the house.</p>
     <p><strong>The week before adds context:</strong> Week 12 ended with <strong>no eviction</strong> — its captains were Ganavi Gowda and Gagan Chinnappa — so Prashanth's exit is the season's first eviction in a fortnight. Two circulating stories are wrong and this page does not repeat them as fact: Dhanush Manjunath has <strong>not</strong> been eliminated — he is in the house — and the Week 13 eviction was Prashanth's, nobody else's.</p>
-    <p><strong>What is not known yet:</strong> the Week 14 nominations have not been announced, and neither has the grand finale date. This page will carry both when reputable coverage reports them — until then, any Week 14 nominee list or finale date you see elsewhere is unconfirmed.</p>`
+    <p><strong>Where things stand:</strong> the Week 14 nominations are announced — Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Soundharya Shetty, Tandav Ram and Yashas Krishna, with captain Kiran Shastri safe — while the grand finale date has not been announced. This page will carry the finale date when reputable coverage reports it — until then, any finale date you see elsewhere is unconfirmed.</p>`
     ) +
     storySection(
       "Quick Answer",
@@ -7810,7 +7810,7 @@ function renderKannada13Faq() {
       <details class="bb-faq-item">
         <summary>Who is the captain of Bigg Boss Kannada 13?</summary>
         <div class="bb-faq-body">
-          <p>Soundarya Shetty captained the house in Week 13 and was safe from that week's vote. Week 12's captains were Ganavi Gowda and Gagan Chinnappa. The Week 14 captain has not been confirmed in reputable coverage, so this page names none for Week 14.</p>
+          <p>Kiran Shastri is the Week 14 captain and is safe from this week's vote. Soundarya Shetty captained the house in Week 13 and was safe from that week's vote. Week 12's captains were Ganavi Gowda and Gagan Chinnappa.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -8667,7 +8667,7 @@ function renderWeek14VotingSections() {
     storySection(
       "Quick Answer",
       "Week 14 — begins Monday 7 December 2026",
-      `<p>Week 13 is decided: a double eviction — Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026) — and seven housemates remain. Week 14 begins on Monday 7 December 2026, and reports suggest all seven are nominated: no captain has been announced this week, so nobody is safe on the reported picture. This page's Open Poll covers the nine housemates it opened over; on the reported picture, the seven still in the house are the ones facing the Week 14 vote.</p>
+      `<p>Week 13 is decided: a double eviction — Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026) — and seven housemates remain. Week 14 begins on Monday 7 December 2026, and all seven are nominated, as the Episode 93 coverage confirms: no captain has been announced this week, so nobody is safe. This page's Open Poll covers the nine housemates it opened over; the seven still in the house are the ones facing the Week 14 vote.</p>
     <p><strong>The latest result:</strong> Mahhi Vij and Uditi Singh were evicted in Week 13. Guest host Karan Johar announced Mahhi's exit at the Weekend Ka Vaar in Episode 91 (Saturday 5 December 2026), on low audience votes, and Uditi's in Episode 92 (Sunday 6 December 2026), after she received the fewest audience votes of the eight nominees. Before that, Love Gill was evicted in Week 12 — Salman Khan announced her eviction at the Weekend Ka Vaar in Episode 85 (Sunday 29 November 2026), after a detonator task with Gullu and Kanika Mann — Love Gill's detonator burst — and she left through a special tunnel without bidding goodbye. Mahhi Vij, Aamrapali Dubey and ScoutOP were declared safe on the night.</p>
     <p><strong>The finale:</strong> India TV News reported on 29 November 2026 that the Bigg Boss 20 finale is on 20 December 2026. The channel itself has not announced the date on air, so treat 20 December as reported rather than officially confirmed.</p>
     ${renderPortraitStrip(["qazi-touqeer", "scout", "gullu", "yung-dsa", "kanika-mann"])}`
@@ -8675,7 +8675,7 @@ function renderWeek14VotingSections() {
     storySection(
       "Still in the House",
       "The 7 housemates going into Week 14",
-      `<p>Seven housemates remain after Week 13's double eviction — Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026). Week 14 begins on Monday 7 December 2026; reports suggest all seven are nominated, and no captain has been announced this week:</p>
+      `<p>Seven housemates remain after Week 13's double eviction — Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026). Week 14 begins on Monday 7 December 2026; all seven are nominated, as the Episode 93 coverage confirms, and no captain has been announced this week:</p>
     ${renderPortraitStrip(["amrapali-dubey", "arishfa-khan", "gullu", "kanika-mann", "qazi-touqeer", "scout", "yung-dsa"])}
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
@@ -8686,7 +8686,7 @@ function renderWeek14VotingSections() {
           <tr><td><strong>Aamrapali Dubey</strong></td><td>In the house — nominated in Week 12 and survived it; declared safe on the eviction night.</td></tr>
           <tr><td><strong>Arishfa Khan</strong></td><td>In the house — she was safe in Week 12.</td></tr>
           <tr><td><strong>Gullu (Kushal Tanwar)</strong></td><td>In the house — nominated in Week 12 and survived it.</td></tr>
-          <tr><td><strong>Kanika Mann</strong></td><td>In the house — the season's last captain (27 November 2026 until Family Week); reported nominated in Week 14 with the whole house.</td></tr>
+          <tr><td><strong>Kanika Mann</strong></td><td>In the house — the season's last captain (27 November 2026 until Family Week); nominated in Week 14 with the whole house, as the Episode 93 coverage confirms.</td></tr>
           <tr><td><strong>Qazi Touqeer</strong></td><td>In the house — he was safe in Week 12.</td></tr>
           <tr><td><strong>ScoutOP</strong></td><td><strong>Nominated — for the rest of the season</strong> under his Episode 68 punishments, so he faces the Week 14 vote too. He was declared safe on the Week 12 eviction night.</td></tr>
           <tr><td><strong>Yung DSA</strong></td><td>In the house — he was safe in Week 12.</td></tr>
@@ -8698,7 +8698,7 @@ function renderWeek14VotingSections() {
       "What Happens Next",
       "Week 13 first, then the Week 14 nominations",
       `<p><strong>Week 13 is decided:</strong> a double eviction — Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026), both announced by guest host Karan Johar.</p>
-    <p><strong>Week 14:</strong> reports suggest all seven housemates are nominated — with no captain announced, nobody has immunity on the reported picture — and the Ticket to Finale race decides who takes the direct route to the finale: Gullu is already out of that race, voted the least deserving by the housemates, and ScoutOP chairs the task without being able to win it. The official vote, where opened by the show, is only on JioCinema / JioHotstar inside the window announced on air. The Open Poll at the top of this page stays open throughout — it is audience sentiment only and does not decide who is nominated or evicted.</p>`
+    <p><strong>Week 14:</strong> all seven housemates are nominated, as the Episode 93 coverage confirms — with no captain announced, nobody has immunity — and the Ticket to Finale race decides who takes the direct route to the finale: Gullu is already out of that race, voted the least deserving by the housemates, ScoutOP chairs the task without being able to win it, and Arishfa Khan has been eliminated from it too. The official vote, where opened by the show, is only on JioCinema / JioHotstar inside the window announced on air. The Open Poll at the top of this page stays open throughout — it is audience sentiment only and does not decide who is nominated or evicted.</p>`
     ) +
     storySection(
       "Keep Reading",
@@ -8780,19 +8780,19 @@ function renderWeek14Faq() {
       <details class="bb-faq-item" open>
         <summary>Have the Week 14 nominations been announced?</summary>
         <div class="bb-faq-body">
-          <p>Reports suggest so — all seven remaining housemates are reported nominated in Week 14. No captain has been announced this week (Kanika Mann was the season's last captain; her stint ended during Family Week), so nobody is safe on the reported picture. Week 13 is decided: a double eviction — Mahhi Vij (Episode 91, Saturday 5 December 2026) and Uditi Singh (Episode 92, Sunday 6 December 2026) — and seven housemates remain. This page's Open Poll covers the nine housemates it opened over. ScoutOP is on the list under his season-long nomination (Episode 68 punishments) in any case.</p>
+          <p>Yes — all seven remaining housemates are nominated in Week 14, as the Episode 93 coverage confirms. No captain has been announced this week (Kanika Mann was the season's last captain; her stint ended during Family Week), so nobody is safe. Week 13 is decided: a double eviction — Mahhi Vij (Episode 91, Saturday 5 December 2026) and Uditi Singh (Episode 92, Sunday 6 December 2026) — and seven housemates remain. This page's Open Poll covers the nine housemates it opened over. ScoutOP is on the list under his season-long nomination (Episode 68 punishments) in any case.</p>
         </div>
       </details>
       <details class="bb-faq-item">
         <summary>Why is the Week 14 page open already?</summary>
         <div class="bb-faq-body">
-          <p>VisitBest opens the next week's page early so readers can back their housemates without a gap between weeks. The page opened ahead of the Week 14 nominations; it has since been updated with the Week 13 result and the reported Week 14 picture — all seven reported nominated, no captain announced.</p>
+          <p>VisitBest opens the next week's page early so readers can back their housemates without a gap between weeks. The page opened ahead of the Week 14 nominations; it has since been updated with the Week 13 result and the confirmed Week 14 picture — all seven nominated, no captain announced.</p>
         </div>
       </details>
       <details class="bb-faq-item">
         <summary>Who is still in the house?</summary>
         <div class="bb-faq-body">
-          <p>Seven housemates: Kanika Mann, Aamrapali Dubey, Arishfa Khan, Gullu (Kushal Tanwar), ScoutOP, Yung DSA and Qazi Touqeer — all seven are reported nominated in Week 14, and no captain has been announced this week. Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026) were evicted in Week 13; Love Gill was evicted in Week 12.</p>
+          <p>Seven housemates: Kanika Mann, Aamrapali Dubey, Arishfa Khan, Gullu (Kushal Tanwar), ScoutOP, Yung DSA and Qazi Touqeer — all seven are nominated in Week 14, as the Episode 93 coverage confirms, and no captain has been announced this week. Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026) were evicted in Week 13; Love Gill was evicted in Week 12.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -8822,7 +8822,7 @@ function renderWeek14Faq() {
       <details class="bb-faq-item">
         <summary>When will this page be updated?</summary>
         <div class="bb-faq-body">
-          <p>It has been updated with the Week 13 result — the double eviction of Mahhi Vij and Uditi Singh — and with the reported Week 14 position: all seven reported nominated, no captain announced. The Open Poll stays open.</p>
+          <p>It has been updated with the Week 13 result — the double eviction of Mahhi Vij and Uditi Singh — and with the confirmed Week 14 position: all seven nominated, no captain announced. The Open Poll stays open.</p>
         </div>
       </details>
     </div>
@@ -9078,46 +9078,27 @@ function renderBiggBossTop5Page(poll) {
 }
 
 export function renderBiggBossTrendPage(poll) {
-  const week11 = pollBySlug.get("bigg-boss-20-voting-week-11");
-  const week12 = pollBySlug.get("bigg-boss-20-voting-week-12");
+  const week14 = pollBySlug.get("bigg-boss-20-voting-week-14");
   const season = pollBySlug.get("bigg-boss-20-voting");
   const winnerRace = pollBySlug.get("who-will-win-bigg-boss-20");
-  const w11 = getPollStats(week11);
-  const w12 = getPollStats(week12);
+  const w14 = getPollStats(week14);
   const seasonStats = getPollStats(season);
   const winStats = getPollStats(winnerRace);
   const fmt = (n) => n.toLocaleString("en-IN");
   const inHouse = seasonStats.list.filter((c) => !c.evicted && !c.removed);
   const withVotes = inHouse.filter((c) => c.votes > 0);
-  const noVotes = inHouse.filter((c) => c.votes === 0);
-  const top3 = w12.list.slice(0, 3);
-  const scoutW12 = w12.list.find((c) => c.id === "scout");
+  const top3 = w14.list.slice(0, 3);
+  const qaziW14 = w14.list.find((c) => c.id === "qazi-touqeer");
   const qaziSeason = seasonStats.list.find((c) => c.id === "qazi-touqeer");
   const qaziWin = winStats.list.find((c) => c.id === "qazi-touqeer");
-  const lastW12 = w12.list[w12.list.length - 1];
-  const uditiSeason = seasonStats.list.find((c) => c.id === "uditi-singh");
-  const manishW11 = w11.list.find((c) => c.id === "manish-goel");
+  const lastInHouseW14 = [...w14.list].reverse().find((c) => !c.evicted);
   const statusFor = (c) =>
     c.id === "kanika-mann"
-      ? "🟢 Captain (27 Nov – end of Week 13)"
-      : c.id === "uditi-singh"
-        ? "🔴 Nominated — Week 13"
-        : c.id === "arishfa-khan"
-          ? "🟢 Safe in Week 12 — not nominated"
-        : c.left
-          ? "⬅️ Left the house — medical exit (Week 11)"
-          : c.evicted
-            ? "⬅️ Evicted — Week 12 (Episode 85)"
-            : c.id === "mahhi-vij"
-              ? "🟢 Safe — survived the Week 12 vote"
-              : c.seasonNominated
+      ? "🟢 Last captain — Week 13 (no captain in Week 14)"
+      : c.id === "scout"
         ? "🔴 Nominated — rest of season (Ep 68)"
-        : WEEK12_NOMINATED_IDS.has(c.id)
-          ? "🔴 Nominated — Week 12"
-          : c.exCaptain
-            ? "🟢 Ex-captain — removed Ep 67"
-            : "In the house";
-  const weekRows = w12.list
+        : "🔴 Nominated — Week 14";
+  const weekRows = w14.list
     .map(
       (c, i) => `
             <tr>
@@ -9125,7 +9106,7 @@ export function renderBiggBossTrendPage(poll) {
               <td data-label="Contestant"><div class="bb-table-contestant"><img class="bb-table-avatar" src="${c.image}" alt="${c.name}" loading="lazy" decoding="async"><span>${c.name}</span></div></td>
               <td data-label="Open Poll Votes"><strong>${fmt(c.votes)}</strong></td>
               <td data-label="Vote Share">${c.pctStr}</td>
-              <td data-label="Status">${c.id === "scout" ? "🔴 Nominated — rest of season (Ep 68)" : c.id === "love-gill" ? "⬅️ Evicted — Week 12 (Episode 85)" : "🔴 Nominated — Week 12"}</td>
+              <td data-label="Status">${c.evicted ? `⬅️ Evicted — Week 13 (${c.id === "mahhi-vij" ? "Episode 91" : "Episode 92"})` : c.id === "scout" ? "🔴 Nominated — rest of season (Ep 68)" : "🔴 Nominated — Week 14"}</td>
             </tr>`,
     )
     .join("");
@@ -9159,7 +9140,7 @@ export function renderBiggBossTrendPage(poll) {
           <div class="bb-nom-img-wrap"><img src="${c.image}" alt="${c.name} Bigg Boss 20" loading="lazy" decoding="async"></div>
           <div class="bb-nom-info">
             <h4>#${i + 1} ${c.name}</h4>
-            <span class="bb-nom-role">${fmt(c.votes)} Open Poll votes · ${c.pctStr} of the Week 12 poll</span>
+            <span class="bb-nom-role">${fmt(c.votes)} Open Poll votes · ${c.pctStr} of the Week 14 poll</span>
           </div>
         </div>`,
     )
@@ -9171,19 +9152,19 @@ export function renderBiggBossTrendPage(poll) {
     },
     {
       q: "Who is leading the Bigg Boss 20 voting trend today?",
-      a: `As of 29 November 2026, Qazi Touqeer leads the season sentiment standings with ${fmt(qaziSeason.votes)} votes and the winner-race poll with ${fmt(qaziWin.votes)} votes (${qaziWin.pctStr}); ScoutOP led the Week 12 nominees poll with ${fmt(scoutW12.votes)} votes (${scoutW12.pctStr}). These are VisitBest Open Poll standings — audience sentiment only, not official votes.`,
+      a: `As of 8 December 2026, Qazi Touqeer leads all three reads: the Week 14 nominees poll with ${fmt(qaziW14.votes)} votes (${qaziW14.pctStr}), the season sentiment standings with ${fmt(qaziSeason.votes)} votes and the winner-race poll with ${fmt(qaziWin.votes)} votes (${qaziWin.pctStr}). These are VisitBest Open Poll standings — audience sentiment only, not official votes.`,
     },
     {
-      q: "Why is Uditi Singh missing from the Week 12 table?",
-      a: "Uditi was safe in Week 12 — she is the house captain (since Episode 74), so she was not nominated. She is in the season standings table on this page.",
+      q: "Why are Mahhi Vij and Uditi Singh in the Week 14 table?",
+      a: "The Week 14 Open Poll opened on 30 November 2026 over all nine housemates then in the house. Mahhi Vij (Episode 91, 5 December) and Uditi Singh (Episode 92, 6 December) were evicted in Week 13, so their rows read Evicted — the seven still in the house are the ones facing the Week 14 vote.",
     },
     {
       q: "How do I vote?",
-      a: "For the Open Polls, vote free on the voting hub or the Week 13 voting page — both are linked at the top and bottom of this page. For the official vote that decides evictions, use JioCinema / JioHotstar in the windows announced on air.",
+      a: "For the Open Polls, vote free on the voting hub or the Week 14 voting page — both are linked at the top and bottom of this page. For the official vote that decides evictions, use JioCinema / JioHotstar in the windows announced on air.",
     },
     {
       q: "How often does this page change?",
-      a: "The standings are read from the site's own Open Polls, so they reflect the polls as they stand when this page is published and refreshed. This edition is dated 29 November 2026. The Week 12 result is in: Love Gill was evicted at the Weekend Ka Vaar in Episode 85 (29 November 2026). The trend resets around the next week's nominees.",
+      a: "The standings are read from the site's own Open Polls, so they reflect the polls as they stand when this page is published and refreshed. This edition is dated 8 December 2026. Week 14 — Semi-Finale Week — is under way: all seven remaining housemates are nominated, and the next eviction is reported for Sunday 13 December 2026.",
     },
     {
       q: "Does the trend decide who is evicted?",
@@ -9207,8 +9188,8 @@ export function renderBiggBossTrendPage(poll) {
 
     ${storySection(
       "Today's Trend",
-      "The top of the Week 12 poll, as it stands today",
-      `<p>These are the three most-backed nominees in the Week 12 Open Poll. The Week 12 result is in: Love Gill was evicted at the Weekend Ka Vaar in Episode 85 (29 November 2026). This section only shows how VisitBest readers are leaning.</p>
+      "The top of the Week 14 poll, as it stands today",
+      `<p>These are the three most-backed housemates in the Week 14 Open Poll. Week 14 is Semi-Finale Week: all seven remaining housemates are nominated, there is no captain, and the next eviction is reported for Sunday 13 December 2026. This section only shows how VisitBest readers are leaning.</p>
       <div class="bb-nominated-grid">${leaderCards}
       </div>
       ${HUB_DISCLAIMER_BOX}`,
@@ -9216,9 +9197,9 @@ export function renderBiggBossTrendPage(poll) {
 
     <section class="bb-section leaderboard-section">
       <div class="bb-section-head">
-        <span class="bb-section-eyebrow">Week 12 Nominees</span>
-        <h2>Full Week 12 standings — the six nominees</h2>
-        <p class="bb-section-sub">The Week 12 nominees Open Poll opened on 24 November 2026 and has ${fmt(w12.total)} votes. Six names were nominated in Episode 80 (24 November 2026). Love Gill has since been evicted at the Weekend Ka Vaar in Episode 85 (29 November 2026), so her row reads Evicted; the other five survived the vote. Their Open Poll votes are unchanged. Everyone is listed in the order readers are backing them today.</p>
+        <span class="bb-section-eyebrow">Week 14 Nominees</span>
+        <h2>Full Week 14 standings — the nine the poll opened over</h2>
+        <p class="bb-section-sub">The Week 14 Open Poll opened on 30 November 2026 and has ${fmt(w14.total)} votes. It opened over the nine housemates then in the house; Mahhi Vij and Uditi Singh have since been evicted in Week 13, so their rows read Evicted. The seven still in the house are all nominated in Week 14 — confirmed in the Episode 93 coverage — with no captain and nobody immune. Everyone is listed in the order readers are backing them today.</p>
       </div>
       <div class="bb-leaderboard-wrap">
         <table class="bb-leaderboard-table">
@@ -9230,14 +9211,14 @@ export function renderBiggBossTrendPage(poll) {
         </table>
       </div>
       ${HUB_DISCLAIMER_BOX}
-      <p class="bb-small">Uditi Singh, Yung DSA, Arishfa Khan and Qazi Touqeer are not in this table: they were safe in Week 12. The house captain now is Kanika Mann (since 27 November 2026). Their standings are in the season table below. To vote in the current poll, open the <a href="/bigg-boss-20-voting-week-13/">Week 13 voting page</a>.</p>
+      <p class="bb-small">To vote in the current poll, open the <a href="/bigg-boss-20-voting-week-14/">Week 14 voting page</a>.</p>
     </section>
 
     <section class="bb-section leaderboard-section">
       <div class="bb-section-head">
         <span class="bb-section-eyebrow">Season Standings</span>
         <h2>Season sentiment standings — the whole run so far</h2>
-        <p class="bb-section-sub">The cumulative Open Poll on the voting hub has ${fmt(seasonStats.total)} votes across the season. Shares below are of that whole poll, which still includes votes cast earlier for housemates who have since left the house — so the eight still in the game do not add up to 100% between them.</p>
+        <p class="bb-section-sub">The cumulative Open Poll on the voting hub has ${fmt(seasonStats.total)} votes across the season. Shares below are of that whole poll, which still includes votes cast earlier for housemates who have since left the house — so the seven still in the game do not add up to 100% between them.</p>
       </div>
       <div class="bb-leaderboard-wrap">
         <table class="bb-leaderboard-table">
@@ -9249,7 +9230,7 @@ export function renderBiggBossTrendPage(poll) {
         </table>
       </div>
       ${HUB_DISCLAIMER_BOX}
-      <p class="bb-small">${noVotes.map((c) => c.name).join(", ")} — the season's first wild card (Week 5) — has no recorded votes yet in the cumulative season poll. His support shows in the weekly polls instead: ${fmt(manishW11.votes)} votes in the Week 11 poll. The full season table, including the housemates who have left, is on the <a href="/bigg-boss-20-voting/">voting hub</a>.</p>
+      <p class="bb-small">The full season table, including the housemates who have left, is on the <a href="/bigg-boss-20-voting/">voting hub</a>.</p>
     </section>
 
     <section class="bb-section leaderboard-section">
@@ -9274,12 +9255,12 @@ export function renderBiggBossTrendPage(poll) {
     ${storySection(
       "Reading the Numbers",
       "What the trend means — and what it does not",
-      `<p><strong>One name leads two of the three reads.</strong> Qazi Touqeer tops the season standings (${fmt(qaziSeason.votes)}) and the winner race (${fmt(qaziWin.votes)}), while ScoutOP led the Week 12 nominees poll (${fmt(scoutW12.votes)} votes). Three different polls, three different fields — and the season's leader is not the week's leader, which is exactly why the weekly poll matters.</p>
-      <p><strong>The fields are different, so the percentages are not comparable.</strong> The Week 12 poll asks about this week's nominees — six when the poll opened; Love Gill has since been evicted at the Weekend Ka Vaar in Episode 85 (29 November 2026). The season poll is cumulative across the whole season and still carries votes for housemates who have left. The winner race has just five names. A 15% share in one table is not the same thing as 15% in another.</p>
-      <p><strong>The top of the Week 12 table is tight at the top.</strong> First and second are separated by just over two percentage points (${w12.list[0].pctStr} down to ${w12.list[1].pctStr}) — ScoutOP ahead of Gullu — and the top four span ten points. There is no runaway leader this week.</p>
-      <p><strong>The bottom of the table is where the eviction conversation sat.</strong> ${lastW12.name} is the least-backed nominee in the support poll (${fmt(lastW12.votes)} votes, ${lastW12.pctStr}) — but she survived the Week 12 vote: the eviction was Love Gill, who sat fourth in this poll. A support poll measures who readers back, not who they expect to leave — VisitBest asks that second question separately, on the <a href="/bigg-boss-20-eviction-prediction-week-11/">Week 11 eviction prediction page</a>.</p>
-      <p><strong>The captain's paradox.</strong> Kanika Mann runs the house now — she took the captaincy on 27 November 2026 and is safe in Week 13 on the captain's immunity — while Uditi Singh, captain until 27 November, sits last among the current housemates in the season sentiment table (${fmt(uditiSeason.votes)} votes, ${uditiSeason.pctStr}) and is nominated in Week 13. Captaincy is won in tasks inside the house; sentiment is won with the audience outside it.</p>
-      <p><strong>No invented movement.</strong> VisitBest does not publish day-by-day movement for these polls. What you see is the standings as they stand on 29 November 2026, read from the polls themselves. This page is refreshed as the polls move and re-dated when it is.</p>`,
+      `<p><strong>One name leads all three reads.</strong> Qazi Touqeer tops the Week 14 poll (${fmt(qaziW14.votes)}), the season standings (${fmt(qaziSeason.votes)}) and the winner race (${fmt(qaziWin.votes)}). Three different polls, three different fields — the same leader in each, which has not been true for most of this season.</p>
+      <p><strong>The fields are different, so the percentages are not comparable.</strong> The Week 14 poll opened over nine housemates — Mahhi Vij and Uditi Singh have since been evicted, and the seven still in are all nominated. The season poll is cumulative across the whole season and still carries votes for housemates who have left. The winner race has just five names. A 15% share in one table is not the same thing as 15% in another.</p>
+      <p><strong>The top of the Week 14 table is tight.</strong> First and third are separated by only a few hundred votes (${w14.list[0].pctStr} down to ${w14.list[2].pctStr}) — Qazi Touqeer, ScoutOP and Gullu are bunched together, and the top five span under three percentage points. There is no runaway leader this week.</p>
+      <p><strong>The bottom of the table is where the eviction conversation sits.</strong> Of the seven still in the house, ${lastInHouseW14.name} is the least-backed in the Week 14 poll (${fmt(lastInHouseW14.votes)} votes, ${lastInHouseW14.pctStr}). A support poll measures who readers back, not who they expect to leave — and with no captain this week, nobody has immunity from the official vote.</p>
+      <p><strong>No captain, no protection.</strong> Kanika Mann was the season's last captain — her stint ended during Family Week — and no Week 14 captain has been announced, so the whole house faces the vote together. Captaincy is won in tasks inside the house; sentiment is won with the audience outside it.</p>
+      <p><strong>No invented movement.</strong> VisitBest does not publish day-by-day movement for these polls. What you see is the standings as they stand on 8 December 2026, read from the polls themselves. This page is refreshed as the polls move and re-dated when it is.</p>`,
     )}
 
     ${renderBB20ProfileHook(poll)}
@@ -9287,7 +9268,7 @@ export function renderBiggBossTrendPage(poll) {
     ${storySection(
       "The Official Vote",
       "How official voting works",
-      `<p>Official voting for Bigg Boss 20 happens only on JioCinema / JioHotstar, in the windows announced on air during the episodes. Lines open and close as the show announces them, and the results are declared on the show itself — the Week 12 result came at the Weekend Ka Vaar in Episode 85 (29 November 2026): Love Gill was evicted.</p>
+      `<p>Official voting for Bigg Boss 20 happens only on JioCinema / JioHotstar, in the windows announced on air during the episodes. Lines open and close as the show announces them, and the results are declared on the show itself — the Week 13 result came at the Weekend Ka Vaar: a double eviction, Mahhi Vij in Episode 91 (5 December 2026) and Uditi Singh in Episode 92 (6 December 2026). The next eviction is reported for Sunday 13 December 2026.</p>
       <p>VisitBest does not run, collect or publish the official vote, and no number on this page comes from it. When an eviction is confirmed on air, VisitBest updates the <a href="/bigg-boss-20-voting/">voting hub</a>, the <a href="/bigg-boss-20-eviction-list/">eviction list</a> and the context on this page.</p>`,
     )}
 
@@ -9323,9 +9304,9 @@ export function renderBiggBossTrendPage(poll) {
           <p>Vote in the season Open Poll and follow the week-by-week archives.</p>
           <span class="bb-related-link">Open the hub →</span>
         </a>
-        <a class="bb-related-card" href="/bigg-boss-20-voting-week-13/">
+        <a class="bb-related-card" href="/bigg-boss-20-voting-week-14/">
           <span class="bb-related-emoji">🗳️</span>
-          <h3>Week 13 Voting</h3>
+          <h3>Week 14 Voting</h3>
           <p>Cast your Open Poll vote for the housemates still in the house.</p>
           <span class="bb-related-link">Vote this week →</span>
         </a>
@@ -11208,7 +11189,7 @@ function renderVotingHubSections() {
     storySection(
       "Voting Results Today",
       "Bigg Boss 20 voting results today — as the Open Polls stand",
-      `<p>Two VisitBest Open Polls are live for Bigg Boss 20 right now. These are their leaders as the standings stand — VisitBest Open Poll numbers only, updated as readers vote. They are audience sentiment, not the show's official count: the next eviction is Week 13's, decided by the official vote and announced at the Weekend Ka Vaar on 5–6 December; the Week 14 poll is open and its nominations have not been announced.</p>
+      `<p>Two VisitBest Open Polls are live for Bigg Boss 20 right now. These are their leaders as the standings stand — VisitBest Open Poll numbers only, updated as readers vote. They are audience sentiment, not the show's official count: Week 13's eviction is decided — a double eviction at the Weekend Ka Vaar on 5–6 December sent Mahhi Vij and Uditi Singh home — and the Week 14 poll is open, with all seven remaining housemates confirmed nominated; the next eviction is reported for Sunday 13 December.</p>
       <div class="bb-steps-grid">
         <div class="bb-step-card">
           <div class="bb-step-num">W14</div>
@@ -11822,7 +11803,7 @@ const WEEK14_NOW = {
   "scout": "Nominated for the rest of the season — every week is a public vote for him now.",
   "gullu": "The house's comedy engine — survived the Week 12 vote and rolls on towards the finale.",
   "yung-dsa": "The loyalty player — safe in Week 12, and one of the loudest voices in the house.",
-  "kanika-mann": "The season's last captain — her stint ended during Family Week; reported nominated in Week 14 with the whole house.",
+  "kanika-mann": "The season's last captain — her stint ended during Family Week; nominated in Week 14 with the whole house.",
   "mahhi-vij": "Evicted in Week 13 — guest host Karan Johar announced her exit at the Weekend Ka Vaar in Episode 91 (Saturday 5 December 2026), on low audience votes.",
   "amrapali-dubey": "The Bhojpuri superstar — nominated in every week from 7 to 12 and still standing.",
   "arishfa-khan": "The house's own choice — a Week 10 captain with the season's biggest digital following.",
@@ -18646,7 +18627,7 @@ export function renderBiggBossContestantsPage() {
     <section class="bb-status-summary">
       <h2>At a glance — who is still in?</h2>
       <ul>
-        <li><strong>Still in the house (Week 14 — seven remain):</strong> Kanika Mann, Tanmay 'Scout' Singh, Qazi Touqeer, Yung DSA, Arishfa Khan, Gullu (Kushal Tanwar), Aamrapali Dubey — all seven are reported nominated in Week 14, and no captain has been announced this week</li>
+        <li><strong>Still in the house (Week 14 — seven remain):</strong> Kanika Mann, Tanmay 'Scout' Singh, Qazi Touqeer, Yung DSA, Arishfa Khan, Gullu (Kushal Tanwar), Aamrapali Dubey — all seven are nominated in Week 14, and no captain has been announced this week</li>
         <li><strong>Evicted (nine):</strong> Rohed Khan (Week 2), Isha Rikhi (Week 3), Rhiti Tiwari (Week 4), Aman Gandhi (Week 6), MC Mary Kom (Week 7), Aasif Khan (Week 8), Love Gill (Week 12), Mahhi Vij (Week 13), Uditi Singh (Week 13)</li>
         <li><strong>Removed by Bigg Boss:</strong> Nakul Dhull (wild card, Week 6)</li>
         <li><strong>Left on medical grounds:</strong> Manish Goel (wild card, Week 11 — a severe leg injury; not a vote eviction)</li>
