@@ -2609,9 +2609,10 @@ export const polls = [
 
   {
     slug: "pinoy-big-brother-collab-3",
+    image: "/assets/bb-pbb-collab3/cover-hub.jpg",
     title: "Pinoy Big Brother Collab 3.0 — Voting, Contestants, Evictions & Winner Prediction | VisitBest",
     h1: "Pinoy Big Brother: Collab 3.0 — Voting, Contestants, Evictions & Updates",
-    lead: "Pinoy Big Brother: Collab 3.0 is the twelfth season of Pinoy Big Brother — and the first to merge celebrity and civilian housemates in one competition, split into two network teams: Kapuso (GMA) and Kapamilya (ABS-CBN). The season premiered on 24 October 2026 on GMA Network, in collaboration with ABS-CBN Studios, from the new Bahay ni Kuya at the ELJ Communications Center in Quezon City. Twenty-four housemates entered; twenty remain. The third eviction is on Saturday 12 December 2026, when one Kapuso and one Kapamilya nominee will leave. Official voting is vote-to-save, only through the Maya app. This hub page links VisitBest's Collab 3.0 coverage: the voting page with the current nominees and the official blind tally, the full contestants list, the eviction record with every official percentage, and the winner prediction. VisitBest publishes no photos of this season's housemates yet — no verified portraits are available to us — so these pages are text-only rather than risk a wrong face.",
+    lead: "Pinoy Big Brother: Collab 3.0 is the twelfth season of Pinoy Big Brother — and the first to merge celebrity and civilian housemates in one competition, split into two network teams: Kapuso (GMA) and Kapamilya (ABS-CBN). The season premiered on 24 October 2026 on GMA Network, in collaboration with ABS-CBN Studios, from the new Bahay ni Kuya at the ELJ Communications Center in Quezon City. Twenty-four housemates entered; twenty remain, and the season is on Day 45 today (Monday 7 December 2026). The third eviction is on Saturday 12 December 2026, when one Kapuso and one Kapamilya nominee will leave. Official voting is vote-to-save, only through the Maya app. This hub page links VisitBest's Collab 3.0 coverage: the voting page with the current nominees and the official blind tally, the full contestants list, the eviction record with every official percentage, and the winner prediction. VisitBest now publishes verified portraits of 18 of the 24 housemates across these pages; the six housemates without a verified portrait stay photo-less rather than risk a wrong face.",
     heroBadge: "PINOY BIG BROTHER · COLLAB 3.0 · 20 HOUSEMATES REMAIN",
     leaderNote: "Open Poll leader right now: Team Kapamilya — fan votes only, never the official result",
     pollType: "pbb-collab3",
@@ -2628,6 +2629,7 @@ export const polls = [
   },
   {
     slug: "pinoy-big-brother-collab-3-voting",
+    image: "/assets/bb-pbb-collab3/cover-voting.jpg",
     title: "PBB Collab 3.0 Voting — 3rd Eviction Nominees, Maya Vote to Save & Official Blind Tally | VisitBest",
     h1: "Pinoy Big Brother Collab 3.0 Voting — 3rd Eviction: Vote to Save on Maya",
     lead: "The third nomination round of Pinoy Big Brother: Collab 3.0 was held live on Sunday 6 December 2026. Six housemates are nominated: for Kapamilya, Lorelaine Sañosa (9 nomination points), Race Matias (9) and Shea Valerio (6); for Kapuso, Mikee Quintos (17), Bela Arcal (3) and Raheel Bhyria (3). Daniela Stranner, Lans Nagal, Nathan Garcia and Ronnie Pasamba were immune after winning the Ligtask immunity challenge. Voting is vote-to-save and runs only on the Maya app; the show's official blind tally of 7 December (5:00 PM) has the Kapamilya side at 40.57% / 18.12% / 41.31% and the Kapuso side at 40.32% / 8.88% / 50.80%, with the letters deliberately not mapped to names. One Kapuso and one Kapamilya housemate will be evicted on Saturday 12 December 2026. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
@@ -2647,6 +2649,7 @@ export const polls = [
   },
   {
     slug: "pinoy-big-brother-collab-3-contestants",
+    image: "/assets/bb-pbb-collab3/cover-contestants.jpg",
     title: "PBB Collab 3.0 Contestants — All 24 Housemates, Kapuso vs Kapamilya | VisitBest",
     h1: "Pinoy Big Brother Collab 3.0 Contestants — All 24 Housemates",
     lead: "Twenty-four housemates entered Bahay ni Kuya for Pinoy Big Brother: Collab 3.0 — twelve for Team Kapuso (GMA) and twelve for Team Kapamilya (ABS-CBN), twelve celebrities and twelve regulars competing together as individuals for the first time in the Collab format. Sixteen entered on Day 1 (24 October 2026), four more on Day 23 (15 November) and five on Day 30 (22 November); Robbie Jaworski was also in the house until Day 29, but as a non-competing houseguest, not a 25th housemate. Four housemates have been evicted — Calix Esguerra and Ethan Benares on 14 November, Cianne Dominguez and Nicole Fortuna on 21 November — and twenty remain. The full list, with ages, hometowns, entry days and current status, is on this page.",
@@ -2666,6 +2669,7 @@ export const polls = [
   },
   {
     slug: "pinoy-big-brother-collab-3-evictions",
+    image: "/assets/bb-pbb-collab3/cover-evictions.jpg",
     title: "PBB Collab 3.0 Evictions — Calix, Ethan, Cianne & Nicole Results With Vote Percentages | VisitBest",
     h1: "Pinoy Big Brother Collab 3.0 Evictions — Full Record With Vote Percentages",
     lead: "Two eviction nights have been held in Pinoy Big Brother: Collab 3.0, and four housemates have left Bahay ni Kuya. On Saturday 14 November 2026 (Day 22), Calix Esguerra (Kapamilya, 1.6% of the vote to save) and Ethan Benares (Kapuso, 28.7%) were the season's first evictees. On Saturday 21 November 2026 (Day 29), Cianne Dominguez (Kapamilya, 3.98%) and Nicole Fortuna (Kapuso, 23.92%) followed. There was no eviction on 28 November or in the first week of December — the third eviction, from the 6 December nominations, is on Saturday 12 December 2026 (Day 50). Every official tally from both nights is recorded on this page.",
@@ -2685,6 +2689,7 @@ export const polls = [
   },
   {
     slug: "pinoy-big-brother-collab-3-winner-prediction",
+    image: "/assets/bb-pbb-collab3/cover-prediction.jpg",
     title: "PBB Collab 3.0 Winner Prediction — Top 5 Big Winner Contenders | VisitBest",
     h1: "Pinoy Big Brother Collab 3.0 Winner Prediction — The Top 5 Contenders",
     lead: "No finale date — and no Big Winner prize — has been announced for Pinoy Big Brother: Collab 3.0 yet, so any winner prediction this early has to be built on evidence, not noise. The hardest evidence available is the show's own official vote-to-save tallies from the two eviction nights: Nathan Garcia is the only housemate to top his side's public vote twice (54.6% on 14 November and 54.93% on 21 November), with Primo Alterado second both times (43.8% and 41.08%). On the Kapuso side the vote is split — Mikee Quintos topped the first tally (40.7%) and Raheel Bhyria the second (39.65%). VisitBest's Top 5 on that evidence: Nathan Garcia, Primo Alterado, Mikee Quintos, Raheel Bhyria and Winwyn Marquez. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
@@ -3075,7 +3080,13 @@ export const bbCoverFigure = (src, alt) =>
 
 export const OPEN_POLL_DISCLAIMER = "Open Poll — for audience sentiment only. This poll is run by VisitBest for entertainment and discussion. It is NOT official Bigg Boss voting, it does not decide nominations or evictions, and its results are not official vote counts. Official voting, where opened by the show, is only through the official platform — JioCinema / JioHotstar — as announced on Colors TV / JioHotstar during the episode. Please do not treat VisitBest poll percentages as official results.";
 
-function renderOpenPollDisclaimer() {
+function renderOpenPollDisclaimer(poll) {
+  if (poll && poll.pollType === "pbb-collab3") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting, where opened by the show, is only through the Maya app — vote to save at ₱1.00 per vote, as announced by GMA Network and ABS-CBN during the episode.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
   return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
     <h2>Open Poll</h2>
     <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official Bigg Boss voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting, where opened by the show, is only through the official platform — JioCinema / JioHotstar — as announced on Colors TV / JioHotstar during the episode.</strong> Please do not treat VisitBest poll percentages as official results.</p>
@@ -3643,7 +3654,7 @@ function renderLeaderboard(poll) {
         <h2>${poll.textOptions ? "Open Poll – How Readers Are Voting" : "Open Poll – Audience Sentiment Standings"}</h2>
         <p>${poll.textOptions ? "How the options in the VisitBest Open Poll on this page are ranked by votes cast here." : "Ranking of housemates by votes cast in the VisitBest Open Poll on this page."} Figures are VisitBest Open Poll votes only — they are not official Bigg Boss votes and do not decide evictions.</p>
         <div class="bb-disclaimer-box" style="background:#fff8e6; border:1px solid #ffd591; padding:0.6rem 1rem; border-radius:8px; font-size:0.85rem; margin-top:0.6rem; color:#873800;">
-          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air.
+          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. ${poll.pollType === "pbb-collab3" ? "Official Pinoy Big Brother voting, where opened by the show, is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : "Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air."}
         </div>
       </div>
     </div>
@@ -9606,22 +9617,22 @@ const VOTING_HUB_SEASONS = [
 const PBB3_SLUGS = ["pinoy-big-brother-collab-3", "pinoy-big-brother-collab-3-voting", "pinoy-big-brother-collab-3-contestants", "pinoy-big-brother-collab-3-evictions", "pinoy-big-brother-collab-3-winner-prediction"];
 
 const PBB3_PROFILES = [
-  { name: "Nathan Garcia", side: "Kapamilya", type: "Celebrity", age: 18, from: "Cebu", entered: "Day 1", status: "In the house — immune in the 3rd round (Ligtask winner)", note: "The strongest vote-puller of the season so far: Nathan topped the Kapamilya vote-to-save in both evictions — 54.6% on 14 November and 54.93% on 21 November — and was never close to the bottom. In the third round he was immune as part of the Ligtask-winning Team Orange." },
-  { name: "Primo Alterado", side: "Kapamilya", type: "Regular", age: 20, from: "Taguig", entered: "Day 1", status: "In the house — safe in the 3rd round", note: "Nominated in both of the first two rounds — 11 nomination points, then a round-high 12 — and saved comfortably both times, finishing second in the Kapamilya tally twice (43.8% and 41.08%). A regular housemate out-polling celebrities is the season's quiet headline." },
-  { name: "Mikee Quintos", side: "Kapuso", type: "Celebrity", age: 28, from: "Manila", entered: "Day 1", status: "Nominated — 3rd round (17 points)", note: "Big Brother's secret Kapuso collaborator in the Ka-Collab ni Kuya charity mission, revealed in the season's first days. Mikee topped the Kapuso save vote in the first eviction (40.7%), then drew a season-high 17 nomination points in the third round after a heated argument over Ligtask matchups — the house's most polarising figure, with a proven public vote behind her." },
-  { name: "Raheel Bhyria", side: "Kapuso", type: "Celebrity", age: 24, from: "Las Piñas", entered: "Day 1", status: "Nominated — 3rd round (3 points)", note: "Actor and boxer. Raheel won the first Ligtask and used its tie-break to save Anthony Constantino from the first nomination list. He topped the Kapuso save vote in the second eviction (39.65%) and is nominated again in the third round." },
-  { name: "Winwyn Marquez", side: "Kapuso", type: "Celebrity", age: 34, from: "Parañaque", entered: "Day 1", status: "In the house — never nominated", note: "Actress and beauty queen, and the most senior housemate in the house. Winwyn has not been nominated in any of the first three rounds — her public vote is untested, but her profile and fanbase make her one of the Kapuso side's biggest names." },
-  { name: "Gehlee Dangca", side: "Kapamilya", type: "Celebrity", age: 19, from: "Las Piñas", entered: "Day 1", status: "In the house — never nominated", note: "Performer and former member of the K-pop girl group UNIS, Gehlee is one of the youngest housemates. She survived the second-round tie-break thanks to Ligtask winner Jeo Ong's save and has not been nominated in the first three rounds." },
-  { name: "Allen Ansay", side: "Kapuso", type: "Celebrity", age: 22, from: "Camarines Sur", entered: "Day 23", status: "In the house — safe in the 3rd round", note: "Actor who entered on Day 23, straight after the first eviction, and was exempt from the second nominations as a new entrant. Allen has not yet faced a public vote." },
-  { name: "Anthony Constantino", side: "Kapuso", type: "Celebrity", age: 24, from: "California, U.S.", entered: "Day 1", status: "In the house — safe in the 3rd round", note: "Actor and model. Anthony survived the season's first nomination tie-break — level with Mikee Quintos on one point, he was saved by Ligtask winner Raheel Bhyria's casting decision — and again by a tie-break save in round two." },
-  { name: "Daniela Stranner", side: "Kapamilya", type: "Celebrity", age: 24, from: "Pampanga", entered: "Day 23", status: "In the house — immune in the 3rd round (Ligtask winner)", note: "Actress who entered on Day 23. Daniela captained the third round's Ligtask team — Team Orange — which completed the word IMMUNITY first and carried her, Lans Nagal, Nathan Garcia and Ronnie Pasamba out of the third nominations." },
+  { name: "Nathan Garcia", photo: "/assets/bb-pbb-collab3/nathan-garcia.webp", side: "Kapamilya", type: "Celebrity", age: 18, from: "Cebu", entered: "Day 1", status: "In the house — immune in the 3rd round (Ligtask winner)", note: "Known in the house as the \u201cHustling Swag Stunner ng Cebu\u201d (SunStar). The strongest vote-puller of the season so far: Nathan topped the Kapamilya vote-to-save in both evictions — 54.6% on 14 November and 54.93% on 21 November — and was never close to the bottom. In the third round he was immune as part of the Ligtask-winning Team Orange." },
+  { name: "Primo Alterado", photo: "/assets/bb-pbb-collab3/primo-alterado.webp", side: "Kapamilya", type: "Regular", age: 20, from: "Taguig", entered: "Day 1", status: "In the house — safe in the 3rd round", note: "Nominated in both of the first two rounds — 11 nomination points, then a round-high 12 — and saved comfortably both times, finishing second in the Kapamilya tally twice (43.8% and 41.08%). A regular housemate out-polling celebrities is the season's quiet headline." },
+  { name: "Mikee Quintos", photo: "/assets/bb-pbb-collab3/mikee-quintos.webp", side: "Kapuso", type: "Celebrity", age: 28, from: "Manila", entered: "Day 1", status: "Nominated — 3rd round (17 points)", note: "Big Brother's secret Kapuso collaborator in the Ka-Collab ni Kuya charity mission, revealed in the season's first days. Mikee topped the Kapuso save vote in the first eviction (40.7%), then drew a season-high 17 nomination points in the third round after a heated argument over Ligtask matchups — the house's most polarising figure, with a proven public vote behind her." },
+  { name: "Raheel Bhyria", photo: "/assets/bb-pbb-collab3/raheel-bhyria.webp", side: "Kapuso", type: "Celebrity", age: 24, from: "Las Piñas", entered: "Day 1", status: "Nominated — 3rd round (3 points)", note: "Actor and boxer. Raheel won the first Ligtask and used its tie-break to save Anthony Constantino from the first nomination list. He topped the Kapuso save vote in the second eviction (39.65%) and is nominated again in the third round." },
+  { name: "Winwyn Marquez", photo: "/assets/bb-pbb-collab3/winwyn-marquez.webp", side: "Kapuso", type: "Celebrity", age: 34, from: "Parañaque", entered: "Day 1", status: "In the house — never nominated", note: "Actress and beauty queen, and the most senior housemate in the house. Winwyn has not been nominated in any of the first three rounds — her public vote is untested, but her profile and fanbase make her one of the Kapuso side's biggest names." },
+  { name: "Gehlee Dangca", photo: "/assets/bb-pbb-collab3/gehlee-dangca.webp", side: "Kapamilya", type: "Celebrity", age: 19, from: "Las Piñas", entered: "Day 1", status: "In the house — never nominated", note: "Performer and former member of the K-pop girl group UNIS, Gehlee is one of the youngest housemates. She survived the second-round tie-break thanks to Ligtask winner Jeo Ong's save and has not been nominated in the first three rounds." },
+  { name: "Allen Ansay", photo: "/assets/bb-pbb-collab3/allen-ansay.webp", side: "Kapuso", type: "Celebrity", age: 22, from: "Camarines Sur", entered: "Day 23", status: "In the house — safe in the 3rd round", note: "Actor who entered on Day 23, straight after the first eviction, and was exempt from the second nominations as a new entrant. Allen has not yet faced a public vote." },
+  { name: "Anthony Constantino", photo: "/assets/bb-pbb-collab3/anthony-constantino.webp", side: "Kapuso", type: "Celebrity", age: 24, from: "California, U.S.", entered: "Day 1", status: "In the house — safe in the 3rd round", note: "Actor and model. Anthony survived the season's first nomination tie-break — level with Mikee Quintos on one point, he was saved by Ligtask winner Raheel Bhyria's casting decision — and again by a tie-break save in round two." },
+  { name: "Daniela Stranner", photo: "/assets/bb-pbb-collab3/daniela-stranner.webp", side: "Kapamilya", type: "Celebrity", age: 24, from: "Pampanga", entered: "Day 23", status: "In the house — immune in the 3rd round (Ligtask winner)", note: "Actress who entered on Day 23. Daniela captained the third round's Ligtask team — Team Orange — which completed the word IMMUNITY first and carried her, Lans Nagal, Nathan Garcia and Ronnie Pasamba out of the third nominations." },
   { name: "Lans Nagal", side: "Kapuso", type: "Regular", age: 24, from: "Cavite", entered: "Day 1", status: "In the house — immune in the 3rd round (Ligtask winner)", note: "Student and content creator. Lans won the second round's Ligtask, using the tie-breaks to save Anthony Constantino and Mikee Quintos, and was immune again in the third round as part of Team Orange." },
-  { name: "Ronnie Pasamba", side: "Kapuso", type: "Regular", age: 19, from: "Bulacan", entered: "Day 23", status: "In the house — immune in the 3rd round (Ligtask winner)", note: "Student-athlete who entered on Day 23 and was exempt from the second nominations as a new entrant. In the third round he was part of the Ligtask-winning Team Orange and immune." },
+  { name: "Ronnie Pasamba", photo: "/assets/bb-pbb-collab3/ronnie-pasamba.webp", side: "Kapuso", type: "Regular", age: 19, from: "Bulacan", entered: "Day 23", status: "In the house — immune in the 3rd round (Ligtask winner)", note: "Student-athlete who entered on Day 23 and was exempt from the second nominations as a new entrant. In the third round he was part of the Ligtask-winning Team Orange and immune." },
   { name: "Jeo Ong", side: "Kapamilya", type: "Regular", age: 18, from: "Palawan", entered: "Day 1", status: "In the house — safe in the 3rd round", note: "The youngest housemate, a content creator from Palawan. Jeo won the second round's Ligtask and used its tie-break power to save Shea Valerio and Gehlee Dangca from the nomination list." },
-  { name: "Bela Arcal", side: "Kapuso", type: "Regular", age: 29, from: "Cavite", entered: "Day 1", status: "Nominated — 3rd round (3 points)", note: "An overseas factory worker and the Kapuso side's clearest 'ordinary housemate' story. Bela was saved in the second eviction with 36.43% of the Kapuso vote and is nominated again in the third round, drawing the loudest underdog campaigning in the show's official posts." },
-  { name: "Lorelaine Sañosa", side: "Kapamilya", type: "Celebrity", age: 23, from: "Quezon City", entered: "Day 23", status: "Nominated — 3rd round (9 points)", note: "Dance choreographer and former MNL48 member who entered on Day 23. Lorelaine topped the Kapamilya nomination points in the third round, level with Race Matias on nine, with some housemates saying she was not showing her true self." },
-  { name: "Race Matias", side: "Kapamilya", type: "Celebrity", age: 29, from: "Muntinlupa", entered: "Day 30", status: "Nominated — 3rd round (9 points)", note: "Actor who entered on Day 30 and is nominated in his first eligible round, level at the top of the Kapamilya points on nine. His save vote on 12 December is his first real test with the public." },
-  { name: "Shea Valerio", side: "Kapamilya", type: "Regular", age: 20, from: "Rizal", entered: "Day 1", status: "Nominated — 3rd round (6 points)", note: "Student and beauty queen. Shea won the first round's Ligtask immunity alongside Raheel Bhyria, survived the second round through Jeo Ong's tie-break save, and faces her first public vote in the third round." },
+  { name: "Bela Arcal", photo: "/assets/bb-pbb-collab3/bela-arcal.webp", side: "Kapuso", type: "Regular", age: 29, from: "Cavite", entered: "Day 1", status: "Nominated — 3rd round (3 points)", note: "An overseas factory worker and the Kapuso side's clearest 'ordinary housemate' story. Bela was saved in the second eviction with 36.43% of the Kapuso vote and is nominated again in the third round, drawing the loudest underdog campaigning in the show's official posts." },
+  { name: "Lorelaine Sañosa", photo: "/assets/bb-pbb-collab3/lorelaine-sanosa.webp", side: "Kapamilya", type: "Celebrity", age: 23, from: "Quezon City", entered: "Day 23", status: "Nominated — 3rd round (9 points)", note: "Dance choreographer and former MNL48 member who entered on Day 23. Lorelaine topped the Kapamilya nomination points in the third round, level with Race Matias on nine, with some housemates saying she was not showing her true self." },
+  { name: "Race Matias", photo: "/assets/bb-pbb-collab3/race-matias.webp", side: "Kapamilya", type: "Celebrity", age: 29, from: "Muntinlupa", entered: "Day 30", status: "Nominated — 3rd round (9 points)", note: "Actor who entered on Day 30 and is nominated in his first eligible round, level at the top of the Kapamilya points on nine. His save vote on 12 December is his first real test with the public." },
+  { name: "Shea Valerio", photo: "/assets/bb-pbb-collab3/shea-valerio.webp", side: "Kapamilya", type: "Regular", age: 20, from: "Rizal", entered: "Day 1", status: "Nominated — 3rd round (6 points)", note: "Student and beauty queen. Shea won the first round's Ligtask immunity alongside Raheel Bhyria, survived the second round through Jeo Ong's tie-break save, and faces her first public vote in the third round." },
   { name: "Lexi Gonzales", side: "Kapuso", type: "Celebrity", age: 26, from: "Cavite", entered: "Day 30", status: "In the house — safe in the 3rd round", note: "Actress who entered on Day 30 in the season's last entry wave. Lexi has not been nominated and has not yet faced a public vote." },
   { name: "Eugene Reggio", side: "Kapamilya", type: "Regular", age: 23, from: "United Kingdom", entered: "Day 30", status: "In the house — safe in the 3rd round", note: "Model based in the United Kingdom who entered on Day 30. Eugene's Ligtask team reached the deciding round of the third round's immunity challenge before Team Orange won it." },
   { name: "Victoria Vargas", side: "Kapamilya", type: "Regular", age: 23, from: "Quezon City", entered: "Day 30", status: "In the house — safe in the 3rd round", note: "Fashion designer who entered on Day 30. Victoria has not been nominated and has not yet faced a public vote." },
@@ -9629,10 +9640,10 @@ const PBB3_PROFILES = [
 ];
 
 const PBB3_EVICTED = [
-  { name: "Calix Esguerra", side: "Kapamilya", type: "Regular", age: 18, from: "Pampanga", entered: "Day 1", status: "Evicted — Day 22 (14 November 2026)", note: "Beauty king who drew the season's highest first-round nomination points (15) and then the lowest save vote of the season — 1.6% — becoming the first Kapamilya evictee on Day 22." },
-  { name: "Ethan Benares", side: "Kapuso", type: "Regular", age: 20, from: "Bacolod", entered: "Day 1", status: "Evicted — Day 22 (14 November 2026)", note: "Student-athlete who topped the Kapuso nomination points in round one (12) and lost the closest tally of the season: 28.7% against Nicole Fortuna's 30.6% and Mikee Quintos's 40.7%." },
-  { name: "Cianne Dominguez", side: "Kapamilya", type: "Celebrity", age: 25, from: "Rizal", entered: "Day 1", status: "Evicted — Day 29 (21 November 2026)", note: "TV personality known from It's Showtime. Cianne reached the second nomination list through a tie-break on two points and was evicted with 3.98% of the Kapamilya save vote." },
-  { name: "Nicole Fortuna", side: "Kapuso", type: "Regular", age: 21, from: "Bohol", entered: "Day 1", status: "Evicted — Day 29 (21 November 2026)", note: "Model who survived the first eviction (30.6%) but was nominated again in round two and left on Day 29 with 23.92% of the Kapuso save vote, behind Raheel Bhyria (39.65%) and Bela Arcal (36.43%)." },
+  { name: "Calix Esguerra", photo: "/assets/bb-pbb-collab3/calix-esguerra.webp", side: "Kapamilya", type: "Regular", age: 18, from: "Pampanga", entered: "Day 1", status: "Evicted — Day 22 (14 November 2026)", note: "Known as \u201cAng Rampanalong Apo ng Pampanga\u201d (Manila Times), a Star Magic talent (PEP). Beauty king who drew the season's highest first-round nomination points (15) and then the lowest save vote of the season — 1.6% — becoming the first Kapamilya evictee on Day 22." },
+  { name: "Ethan Benares", photo: "/assets/bb-pbb-collab3/ethan-benares.webp", side: "Kapuso", type: "Regular", age: 20, from: "Bacolod", entered: "Day 1", status: "Evicted — Day 22 (14 November 2026)", note: "Known as \u201cSporty Palangga ng Bacolod\u201d (Manila Times), a Sparkle talent who was studying psychology before showbiz (The Freeman). Student-athlete who topped the Kapuso nomination points in round one (12) and lost the closest tally of the season: 28.7% against Nicole Fortuna's 30.6% and Mikee Quintos's 40.7%." },
+  { name: "Cianne Dominguez", photo: "/assets/bb-pbb-collab3/cianne-dominguez.webp", side: "Kapamilya", type: "Celebrity", age: 25, from: "Rizal", entered: "Day 1", status: "Evicted — Day 29 (21 November 2026)", note: "TV personality known from It's Showtime. Cianne reached the second nomination list through a tie-break on two points and was evicted with 3.98% of the Kapamilya save vote." },
+  { name: "Nicole Fortuna", photo: "/assets/bb-pbb-collab3/nicole-fortuna.webp", side: "Kapuso", type: "Regular", age: 21, from: "Bohol", entered: "Day 1", status: "Evicted — Day 29 (21 November 2026)", note: "Filipina-British model who grew up in the United Kingdom before returning to Bohol (PhilStar; KAMI). Model who survived the first eviction (30.6%) but was nominated again in round two and left on Day 29 with 23.92% of the Kapuso save vote, behind Raheel Bhyria (39.65%) and Bela Arcal (36.43%)." },
 ];
 
 function renderPbb3ProfileBlocks(poll, people, runIn) {
@@ -9659,11 +9670,15 @@ function renderPbb3ProfileBlocks(poll, people, runIn) {
     <div class="bb-profile">
       <h3>${i + 1}. ${p.name}</h3>
       <p class="bb-placing">${p.side} · ${p.type}</p>
-      <div class="bb-fact-card">
-        <h3>At a glance — ${p.name}</h3>
-        ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Pinoy Big Brother: Collab 3.0`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
       </div>
       <p>${p.note}</p>
+      ${p.photo ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
       <p class="bb-nowline"><strong>The run-in:</strong> ${runIn}</p>
     </div>`;
   }).join("");
@@ -9741,6 +9756,43 @@ function renderPbb3HubSections() {
       <li><a href="/bigg-boss-malayalam-8-voting-week-14/"><strong>Bigg Boss Malayalam 8 voting (Week 14)</strong></a> — the Malayalam edition is in its finale week, with the grand finale on 13 December 2026.</li>
       <li><a href="/bigg-boss-bangla-3-winner/"><strong>Bigg Boss Bangla 3 winner</strong></a> — Rajveer Dey won the Bangla edition on 6 December 2026.</li>
     </ul>`
+    ) +
+    storySection(
+      "Season in Numbers",
+      "Collab 3.0 at Day 45 — the statistics of the season so far",
+      `<ul>
+      <li><strong>Day 45 of the season</strong> (Monday 7 December 2026) — the season premiered on Saturday 24 October 2026, and Wikipedia's season record counts 45 episodes aired to date.</li>
+      <li><strong>24 housemates entered</strong> — 12 Kapuso, 12 Kapamilya; 12 celebrities, 12 regulars. <strong>20 remain</strong>; 4 have been evicted and 1 houseguest (Robbie Jaworski) has completed his mission and left.</li>
+      <li><strong>3 nomination rounds</strong> have been held (8 November, 15 November, 6 December) and <strong>2 eviction nights</strong> (14 and 21 November), producing 12 official vote-to-save tallies — every one published on the evictions page.</li>
+      <li><strong>Youngest housemates:</strong> 18 — Nathan Garcia, Jeo Ong and Calix Esguerra. <strong>Oldest:</strong> Winwyn Marquez, 34. The cast's average age is just over 23.</li>
+      <li><strong>₱95,000</strong> was raised for the Big Collab Charity Mission by houseguest Robbie Jaworski before his Day 29 exit.</li>
+      <li><strong>3 entry waves:</strong> 16 housemates on Day 1, 4 on Day 23 (15 November), 5 on Day 30 (22 November) — the Day-30 wave is the season's last.</li>
+    </ul>`
+    ) +
+    storySection(
+      "Week by Week",
+      "The story of the season, from launch night to the third nominations",
+      `<ul>
+      <li><strong>Week 1 (24–31 October):</strong> the launch in the new ELJ Communications Center house; the Ka-Collab ni Kuya twist is introduced, with Robbie Jaworski and Mikee Quintos secretly working as Big Brother's collaborators on the charity mission; the first weekly task, The Big Foundation, is passed; Shea Valerio and Lans Nagal celebrate birthdays around the Halloween party.</li>
+      <li><strong>Week 2 (1–8 November):</strong> Dingdong Dantes and Marian Rivera visit for a film task; the first Ligtask is played — Raheel Bhyria fastest for Kapuso in 31 seconds, Shea Valerio fastest for Kapamilya in 1 minute 25 seconds (Wikipedia episode record); on Day 16 Robbie is revealed as a houseguest, and the first nominations follow that night.</li>
+      <li><strong>Week 3 (9–15 November):</strong> the first eviction on 14 November removes Calix Esguerra and Ethan Benares; four new housemates — Allen Ansay, Ronnie Pasamba, Daniela Stranner and Lorelaine Sañosa — enter on Day 23.</li>
+      <li><strong>Week 4 (16–22 November):</strong> the second eviction on 21 November removes Cianne Dominguez and Nicole Fortuna; Robbie's charity mission ends the same night; the all-access iWant livestream is discontinued and replaced by iWant PBB Extra; the final five entrants — Lexi Gonzales, Yza Uy, Eugene Reggio, Race Matias and Victoria Vargas — enter on Day 30.</li>
+      <li><strong>Weeks 5–6 (23 November–6 December):</strong> a three-week gap with no eviction; inside the house, the 30 November–6 December week brought a strict housekeeping crackdown, secret missions and intense group confrontations (Inquirer weekly roundup), ending with Team Daniela beating Team Eugene in the Ligtask deciding round and the heated row over Ligtask matchups that drove the third nominations.</li>
+      <li><strong>Week 7 (from 7 December):</strong> the third eviction vote is open on Maya; the eviction follows on Saturday 12 December (Day 50), the fourth nominations on Sunday 13 December and the fourth eviction on Saturday 19 December.</li>
+    </ul>`
+    ) +
+    storySection(
+      "Records & Firsts",
+      "What makes Collab 3.0 a season of firsts",
+      `<ul>
+      <li><strong>First merged collab:</strong> the first PBB season in which celebrity and regular housemates compete together as individuals in one competition (Wikipedia; GMA).</li>
+      <li><strong>First season in the new house</strong> at the ELJ Communications Center, Quezon City — every previous season used the old Pinoy Big Brother house in front of ABS-CBN.</li>
+      <li><strong>Live Sunday nominations are back</strong> for the first time since <em>Otso</em>, and evictions are weekly for the first time since <em>Gen 11</em> (Wikipedia format record).</li>
+      <li><strong>Highest nomination score:</strong> Mikee Quintos's 17 points in round 3 — ahead of Calix Esguerra's 15 in round 1.</li>
+      <li><strong>Highest save share:</strong> Nathan Garcia's 54.93% in Eviction 2. <strong>Lowest:</strong> Calix Esguerra's 1.6% in Eviction 1.</li>
+      <li><strong>Closest tally:</strong> Eviction 1's Kapuso race — Ethan Benares 28.7% against Nicole Fortuna's 30.6%, a gap of 1.9 points.</li>
+      <li><strong>Only double tally-topper:</strong> Nathan Garcia is the only housemate to top his side's official save vote on both eviction nights.</li>
+    </ul>`
     )
   );
 }
@@ -9805,6 +9857,42 @@ function renderPbb3VotingSections() {
       `<p>Collab 3.0 keeps the Collab eviction system: the house nominates within each network team, the public votes to save within each team, and <strong>one Kapuso and one Kapamilya housemate are evicted in every round</strong>. That is how Calix Esguerra (Kapamilya) and Ethan Benares (Kapuso) left together on 14 November, and Cianne Dominguez (Kapamilya) and Nicole Fortuna (Kapuso) on 21 November. The full record, with every official percentage, is on the <a href="/pinoy-big-brother-collab-3-evictions/"><strong>Collab 3.0 evictions page</strong></a>. The next nominations follow on Sunday 13 December, with the fourth eviction on Saturday 19 December.</p>`
     ) +
     storySection(
+      "The Full 3rd-Round Tally",
+      "Every housemate's nomination points — not just the six nominees",
+      `<p>The six nominees are only the top of the tally. The show's complete third-round count — transcribed in full by DRPS PHCA from the nomination-night graphic — shows how close the rest of the house came. The four Ligtask-immune housemates (Daniela Stranner, Lans Nagal, Nathan Garcia, Ronnie Pasamba) received no points and are not listed.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Team</th><th>Housemate</th><th>Points</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Kapamilya</strong></td><td><strong>Lorelaine Sañosa</strong></td><td>9</td><td>Nominated</td></tr>
+          <tr><td><strong>Kapamilya</strong></td><td><strong>Race Matias</strong></td><td>9</td><td>Nominated</td></tr>
+          <tr><td><strong>Kapamilya</strong></td><td><strong>Shea Valerio</strong></td><td>6</td><td>Nominated</td></tr>
+          <tr><td><strong>Kapamilya</strong></td><td><strong>Jeo Ong</strong></td><td>4</td><td>Safe</td></tr>
+          <tr><td><strong>Kapamilya</strong></td><td><strong>Eugene Reggio</strong></td><td>2</td><td>Safe</td></tr>
+          <tr><td><strong>Kapamilya</strong></td><td><strong>Primo Alterado</strong></td><td>2</td><td>Safe</td></tr>
+          <tr><td><strong>Kapamilya</strong></td><td><strong>Victoria Vargas</strong></td><td>2</td><td>Safe</td></tr>
+          <tr><td><strong>Kapamilya</strong></td><td><strong>Gehlee Dangca</strong></td><td>0</td><td>Safe</td></tr>
+          <tr><td><strong>Kapuso</strong></td><td><strong>Mikee Quintos</strong></td><td>17</td><td>Nominated</td></tr>
+          <tr><td><strong>Kapuso</strong></td><td><strong>Bela Arcal</strong></td><td>3</td><td>Nominated</td></tr>
+          <tr><td><strong>Kapuso</strong></td><td><strong>Raheel Bhyria</strong></td><td>3</td><td>Nominated</td></tr>
+          <tr><td><strong>Kapuso</strong></td><td><strong>Lexi Gonzales</strong></td><td>2</td><td>Safe</td></tr>
+          <tr><td><strong>Kapuso</strong></td><td><strong>Yza Uy</strong></td><td>1</td><td>Safe</td></tr>
+          <tr><td><strong>Kapuso</strong></td><td><strong>Allen Ansay</strong></td><td>0</td><td>Safe</td></tr>
+          <tr><td><strong>Kapuso</strong></td><td><strong>Anthony Constantino</strong></td><td>0</td><td>Safe</td></tr>
+          <tr><td><strong>Kapuso</strong></td><td><strong>Winwyn Marquez</strong></td><td>0</td><td>Safe</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>What the full tally shows:</strong> three Kapuso housemates — Allen Ansay, Anthony Constantino and Winwyn Marquez — have still not received a single nomination point all season on this side of the count, and Gehlee Dangca is the only Kapamilya on zero. At the other end, Primo Alterado's two points are his quietest round yet after leading the Kapamilya count in both earlier rounds.</p>`
+    ) +
+    storySection(
+      "The Week That Led Here",
+      "Housekeeping crackdowns, secret missions — and a reconciliation",
+      `<p>The nominations did not come from nowhere. The Inquirer's weekly roundup (30 November–6 December) records a week of strict housekeeping crackdowns, secret missions and intense group confrontations, closing with Team Daniela narrowly outlasting Team Eugene in the Ligtask deciding round. The flashpoint was the argument over Ligtask pairings: several housemates said openly that it drove their votes against Mikee Quintos (ABS-CBN; GMA), while Lorelaine Sañosa drew points from housemates who felt she was not showing her true self (ABS-CBN; GMA). Sunday's episode also showed Mikee, Daniela Stranner and Lans Nagal reconciling after the clash (ABS-CBN) — whether that softens the house's view before the fourth nominations on 13 December is the week's open question.</p>`
+    ) +
+    storySection(
       "Keep Reading",
       "More Collab 3.0 on VisitBest",
       `<ul>
@@ -9852,6 +9940,22 @@ ${rows}
       `<p><strong>Day 1 (24 October 2026)</strong> brought 16 competitors — eight per side. Kapuso: Anthony Constantino, Bela Arcal, Ethan Benares, Lans Nagal, Mikee Quintos, Nicole Fortuna, Raheel Bhyria and Winwyn Marquez. Kapamilya: Calix Esguerra, Cianne Dominguez, Gehlee Dangca, Jeo Ong, Nathan Garcia, Primo Alterado and Shea Valerio — plus Robbie Jaworski, who was presented as a housemate but revealed on Day 16 as a <strong>non-competing houseguest</strong>, one of Big Brother's two secret Ka-Collab ni Kuya collaborators (the other was Mikee Quintos) for the Big Collab Charity Mission. Robbie completed his mission — raising ₱95,000 for the charity fund — and left on Day 29.</p>
     <p><strong>Day 23 (15 November)</strong> added four: Allen Ansay and Ronnie Pasamba for Kapuso, Daniela Stranner and Lorelaine Sañosa for Kapamilya — all exempt from the second nominations as new entrants. <strong>Day 30 (22 November)</strong> added the last five: Lexi Gonzales and Yza Uy for Kapuso; Eugene Reggio, Race Matias and Victoria Vargas for Kapamilya.</p>
     <p><strong>The merged-collab twist:</strong> in Collab 1 the housemates played in pairs and in Collab 2.0 in groups; in 3.0, celebrities and regulars are merged into one individual competition — but the two-team structure stays, regulars included, and every eviction still takes one housemate from each side.</p>`
+    ) +
+    storySection(
+      "The Cast in Numbers",
+      "Ages, waves and the shape of the 24",
+      `<ul>
+      <li><strong>Age range:</strong> 18 to 34. Three housemates entered at 18 (Nathan Garcia, Jeo Ong, Calix Esguerra); Winwyn Marquez, at 34, is the most senior. The average age is just over 23.</li>
+      <li><strong>Perfectly split, three ways:</strong> 12 Kapuso and 12 Kapamilya; 12 celebrities and 12 regulars; and the Day-1 sixteen split exactly eight per side.</li>
+      <li><strong>Three from outside the Philippines' usual casting map:</strong> Anthony Constantino (California, U.S.), Eugene Reggio (United Kingdom) and Nicole Fortuna, who grew up in the UK — alongside hometowns from Cebu and Palawan to Bacolod and Bohol.</li>
+      <li><strong>Still untested by the public:</strong> the five Day-30 entrants and Allen Ansay have never appeared on a nomination list, so none of them has an official save tally yet.</li>
+      <li><strong>Most nominated career so far:</strong> Primo Alterado and Nicole Fortuna were nominated in both of the first two rounds; Bela Arcal, Mikee Quintos, Nathan Garcia and Raheel Bhyria have each faced one public vote and survived it.</li>
+    </ul>`
+    ) +
+    storySection(
+      "House Titles",
+      "The names the show itself gave three of the housemates",
+      `<p>Pinoy Big Brother introduces its housemates with a house title — the short billing under their name on launch night. Three of this season's are on the record: Nathan Garcia is the <strong>\u201cHustling Swag Stunner ng Cebu\u201d</strong> (SunStar), Calix Esguerra the <strong>\u201cRampanalong Apo ng Pampanga\u201d</strong> and Ethan Benares the <strong>\u201cSporty Palangga ng Bacolod\u201d</strong> (both Manila Times). The titles are more than colour: Nathan's and Ethan's both flag the two men their sides' voters rallied behind first — Nathan topped both Kapamilya tallies, and Ethan's \u201csporty\u201d billing matched the student-athlete run that took him to Day 22.</p>`
     ) +
     storySection(
       "Keep Reading",
@@ -9929,6 +10033,36 @@ function renderPbb3EvictionsSections() {
       `<p>The third eviction is on <strong>Saturday 12 December 2026 (Day 50)</strong>: the Kapuso and Kapamilya nominees with the fewest save votes on the Maya app leave. The fourth nominations follow the next night, Sunday 13 December, and the fourth eviction on Saturday 19 December. This page is updated after every eviction night with the official percentages. The season's finale date has not been announced.</p>`
     ) +
     storySection(
+      "Nomination Points — The Complete History",
+      "All three rounds, side by side",
+      `<p>Every eviction begins with the house's own count. Across three rounds, the points leaders have been Calix Esguerra (15, round 1), Primo Alterado and Raheel Bhyria (12 and 8, round 2) and Mikee Quintos (17, round 3 — the season's highest score).</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Round</th><th>Kapamilya nominees (points)</th><th>Kapuso nominees (points)</th><th>Immune (Ligtask)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>1 — 8 Nov</strong></td><td>Calix Esguerra 15 · Primo Alterado 11 · Nathan Garcia 2</td><td>Ethan Benares 12 · Nicole Fortuna 3 · Mikee Quintos 1 (Anthony Constantino also 1 — saved on Raheel's tie-break)</td><td>Raheel Bhyria · Shea Valerio</td></tr>
+          <tr><td><strong>2 — 15 Nov</strong></td><td>Primo Alterado 12 · Cianne Dominguez 2 · Nathan Garcia 2 (Shea Valerio and Gehlee Dangca also on 2 — saved on Jeo Ong's tie-break)</td><td>Raheel Bhyria 8 · Bela Arcal 5 · Nicole Fortuna 2 (Anthony Constantino and Mikee Quintos also on 2 — saved on Lans Nagal's tie-break)</td><td>Jeo Ong · Lans Nagal</td></tr>
+          <tr><td><strong>3 — 6 Dec</strong></td><td>Lorelaine Sañosa 9 · Race Matias 9 · Shea Valerio 6</td><td>Mikee Quintos 17 · Bela Arcal 3 · Raheel Bhyria 3</td><td>Daniela Stranner · Lans Nagal · Nathan Garcia · Ronnie Pasamba (Team Orange)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Two patterns stand out. First, the tie-break has decided a nomination list in both completed rounds — the Ligtask winners' saves kept Anthony Constantino and Mikee Quintos safe in round 1, and four housemates safe in round 2. Second, the public has so far disagreed with the house's biggest targets whenever a proven vote-puller was involved: Primo, the Kapamilya points leader in round 2, finished second in the save vote, and Nathan, nominated in both rounds, topped both tallies.</p>`
+    ) +
+    storySection(
+      "Eviction Night Records",
+      "The extremes of the official tallies so far",
+      `<ul>
+      <li><strong>Highest save share:</strong> Nathan Garcia, 54.93% (Eviction 2) — fractionally above his own 54.6% in Eviction 1.</li>
+      <li><strong>Lowest save share:</strong> Calix Esguerra, 1.6% (Eviction 1) — the only single-figure Kapamilya score besides Cianne Dominguez's 3.98%.</li>
+      <li><strong>Closest finish:</strong> Eviction 1, Kapuso — Nicole Fortuna 30.6% survived Ethan Benares 28.7% by 1.9 points.</li>
+      <li><strong>Widest finish:</strong> Eviction 2, Kapamilya — Nathan Garcia 54.93% to Cianne Dominguez 3.98%, a 50.95-point gap.</li>
+      <li><strong>Survived twice:</strong> Nathan Garcia, Primo Alterado, Mikee Quintos (nominated rounds 1 and 3, saved in round 1) and Bela Arcal and Raheel Bhyria (saved in round 2, nominated again in round 3) are the housemates who have beaten a public vote.</li>
+      <li><strong>Evicted at the second attempt:</strong> Nicole Fortuna — safe in Eviction 1 with 30.6%, out in Eviction 2 with 23.92%.</li>
+    </ul>`
+    ) +
+    storySection(
       "Keep Reading",
       "More Collab 3.0 on VisitBest",
       `<ul>
@@ -9987,6 +10121,11 @@ function renderPbb3PredictionSections() {
     <p>This page is re-ranked after every official tally. The Open Poll above is VisitBest's own fan poll — audience sentiment only; it does not decide the winner and is never presented as the show's result.</p>`
     ) +
     storySection(
+      "What the Evicted Say",
+      "The first two evictees have named their winners",
+      `<p>The housemates who have left are starting to call the race — and both named the same frontrunner. <strong>Ethan Benares</strong>, the first Kapuso evictee, told The Freeman that Cebuano actor-model <strong>Nathan Garcia</strong> is his pick for this season's Big Winner, noting Nathan had maintained goodwill among viewers throughout the controversies of the season's first weeks. <strong>Nicole Fortuna</strong>, evicted in the second round, named her Big 4 on GMA's \u201cKalurks\u201d: <strong>Winwyn Marquez, Bela Arcal, Nathan Garcia and Jeo Ong</strong>. Two of Nicole's four — Winwyn and Nathan — are already in this page's Top 5; Bela's case depends on surviving the 12 December eviction, and Jeo, a regular with no official tally yet, is the evicted housemates' dark horse. Post-eviction picks are sentiment, not evidence — but when both evictees independently name Nathan, it matches what the official tallies already say.</p>`
+    ) +
+    storySection(
       "Keep Reading",
       "More Collab 3.0 on VisitBest",
       `<ul>
@@ -10032,7 +10171,7 @@ function renderPbb3HubFaq() {
     ["When is the next PBB Collab 3.0 eviction?", "Saturday 12 December 2026 (Day 50). One Kapuso and one Kapamilya nominee will leave, from Bela Arcal, Lorelaine Sañosa, Mikee Quintos, Race Matias, Raheel Bhyria and Shea Valerio."],
     ["How does official voting work in PBB Collab 3.0?", "It is a vote to save, only through the Maya app: cash in to your Maya Wallet, tap the PBB icon, choose the housemate to save and buy a vote pack at ₱1.00 per vote. Each account can vote in up to 30 transactions a day."],
     ["When is the PBB Collab 3.0 finale?", "It has not been announced, and neither has the Big Winner prize. This page will carry both when GMA and ABS-CBN confirm them."],
-    ["Why are there no photos on this page?", "VisitBest publishes only verified photographs of the correct person. No verified portraits of this season's housemates are available to us yet, so the page is text-only rather than risk publishing a wrong face. Verified photos will be added if they become available."],
+    ["Why are there no photos on this page?", "VisitBest publishes only verified photographs of the correct person. Verified portraits of 18 of the 24 housemates are now published on these pages, each checked against a second labelled source before use. Six housemates — Eugene Reggio, Jeo Ong, Lans Nagal, Lexi Gonzales, Victoria Vargas and Yza Uy — stay photo-less until a verified portrait of them is available, rather than risk publishing a wrong face."],
     ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is only through the Maya app."],
   ]);
 }
@@ -10056,7 +10195,7 @@ function renderPbb3ContestantsFaq() {
     ["Who has been evicted from PBB Collab 3.0?", "Four housemates: Calix Esguerra (Kapamilya) and Ethan Benares (Kapuso) on 14 November 2026, and Cianne Dominguez (Kapamilya) and Nicole Fortuna (Kapuso) on 21 November 2026. Twenty housemates remain."],
     ["Was Robbie Jaworski a housemate?", "No — he was a houseguest. Presented as a housemate on Day 1, he was revealed on Day 16 as one of Big Brother's two secret Ka-Collab ni Kuya collaborators for the Big Collab Charity Mission, and he left on Day 29 after raising ₱95,000 for the mission. He was never eligible to win."],
     ["Who hosts PBB Collab 3.0?", "Bianca Gonzalez, Robi Domingo, Gabbi Garcia, Melai Cantiveros, Enchong Dee, Alexa Ilacad and Michael Sager."],
-    ["Why are there no photos on this page?", "VisitBest publishes only verified photographs of the correct person. No verified portraits of this season's housemates are available to us yet, so the page is text-only rather than risk publishing a wrong face. Verified photos will be added if they become available."],
+    ["Why are there no photos on this page?", "VisitBest publishes only verified photographs of the correct person. Verified portraits of 18 of the 24 housemates are now published on these pages, each checked against a second labelled source before use. Six housemates — Eugene Reggio, Jeo Ong, Lans Nagal, Lexi Gonzales, Victoria Vargas and Yza Uy — stay photo-less until a verified portrait of them is available, rather than risk publishing a wrong face."],
     ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is only through the Maya app."],
   ]);
 }
@@ -18161,7 +18300,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${poll.slug === "bigg-boss-20-scout-vs-kaashvi" ? "" : bbCoverFigure(poll.image, poll.h1)}
 
-    ${renderOpenPollDisclaimer()}
+    ${renderOpenPollDisclaimer(poll)}
 
     ${poll.slug === "bigg-boss-20-voting" ? renderNominationCallout() : ""}
 
@@ -18230,7 +18369,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug)) ? "" : renderJioCinemaGuide()}
 
-    ${renderOpenPollDisclaimer()}
+    ${renderOpenPollDisclaimer(poll)}
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
