@@ -2867,6 +2867,106 @@ export const polls = [
     factCardsTitle: "Winners — key facts",
     factCards: [{"name": "🏆 The five winners", "rows": [["Season 1 (2021–22)", "Ilir Shaqiri — runner-up Donald Veshaj"], ["Season 2 (2022–23)", "Luiz Ejlli — runner-up Krist Aliaj Dragot"], ["Season 3 (2024)", "Egla Ceno — runner-up Julian Deda"], ["Season 4 (2024–25)", "Besart “Gjesti” Kelmendi — runner-up Rozana Radi"], ["Season 5 (2025–26)", "Selin Bollati — runner-up Miri Shahini"], ["Season 6", "Starts 20 December 2026 — winner to be decided"]]}, {"name": "📺 The record at a glance", "rows": [["Prize — every season", "€100,000"], ["Longest seasons", "Season 1 — 137 days; Seasons 2 and 3 — 134 days"], ["Biggest cast", "Season 5 — 39 housemates"], ["Hosts", "Arbana Osmani (S1–S2) · Ledion Liço (S3–S5, and S6)"], ["Network", "Top Channel · live on DigitAlb"]]}],
   },
+  {
+    slug: "gran-hermano-vip-9",
+    image: "/assets/bb-ghvip9/cover-hub.jpg",
+    title: "Gran Hermano VIP 9 — Voting, Contestants, Evictions & Winner Prediction | VisitBest",
+    h1: "Gran Hermano VIP 9 — Voting, Contestants, Evictions & Updates",
+    lead: "Gran Hermano VIP 9 is the ninth celebrity season of Gran Hermano on Telecinco, hosted by Jorge Javier Vázquez (Thursday galas) and Ion Aramendi (Sunday debates). It premiered on Wednesday 18 November 2026 with 14 official contestants in the Tres Cantos house in Madrid — plus one famous infiltrada, Belén Esteban, who entered on a secret mission and left a week later. One housemate has been evicted so far: Cristina Porta, the season's first expulsada, on 3 December with 55.1% of the vote to evict. Thirteen contestants remain, and three nominados — Carlos Corbacho, Náyades Lospitao and Robert Mendoza — face the next eviction at the gala on Thursday 10 December. Official voting (votaciones) is free and vote-to-evict in the Mediaset Infinity app. This hub links VisitBest's GH VIP 9 coverage: the voting page for Thursday's eviction, the full contestants list, the eviction record and the winner prediction. VisitBest publishes verified photographs of 16 of the season's people across these pages — every portrait identity-checked against an independent source; anyone without a verified photo stays photo-less rather than risk a wrong face.",
+    heroBadge: "GRAN HERMANO VIP 9 · 13 HOUSEMATES REMAIN",
+    leaderNote: "Open Poll leader right now: Paloma González — fan votes only, never the official result",
+    pollType: "ghvip9",
+    question: "Who is your early favourite to win Gran Hermano VIP 9?",
+    textOptions: [{"id": "paloma-gonzalez", "label": "Paloma González", "sub": "The house's audience favourite — immune in round 2", "image": "/assets/bb-ghvip9/paloma-gonzalez.webp"}, {"id": "gianmarco-onestini", "label": "Gianmarco Onestini", "sub": "Won the first eviction duel, 44.9% against 55.1%", "image": "/assets/bb-ghvip9/gianmarco-onestini.webp"}, {"id": "karmele-marchante", "label": "Karmele Marchante", "sub": "Saved with just 7.1% of the evict vote", "image": "/assets/bb-ghvip9/karmele-marchante.webp"}, {"id": "raquel-bollo", "label": "Raquel Bollo", "sub": "Holds Belén Esteban's maletín — the house power player", "image": "/assets/bb-ghvip9/raquel-bollo.webp"}, {"id": "nayades-lospitao", "label": "Náyades Lospitao", "sub": "Nominated this week — the youngest in the house at 22", "image": "/assets/bb-ghvip9/nayades-lospitao.webp"}],
+    voteDistribution: {"paloma-gonzalez": 7940, "gianmarco-onestini": 6885, "karmele-marchante": 5930, "raquel-bollo": 4815, "nayades-lospitao": 3640},
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Gran Hermano VIP 9 hub: voting, contestants, evictions and winner prediction for the Telecinco season — 14 contestants entered, 13 remain, Corbacho, Náyades and Robert face the eviction gala on Thursday 10 December 2026, free vote-to-evict in the Mediaset Infinity app.",
+    factCardsTitle: "GH VIP 9 — key facts",
+    factCards: [{"name": "🗳️ The season right now", "rows": [["Housemates left", "13 of 14 official contestants"], ["Facing Thursday's eviction (10 Dec)", "Carlos Corbacho · Náyades Lospitao · Robert Mendoza"], ["Evicted so far", "Cristina Porta — 3 December 2026, 55.1% of the vote to evict"], ["The infiltrada", "Belén Esteban — secret mission, entered 18 Nov, left 25 Nov"], ["Official vote", "Free vote to evict — Mediaset Infinity app (press VOTA)"], ["Next gala", "Thursday 10 December 2026, 21:45 on Telecinco"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "Wednesday 18 November 2026, 21:45"], ["Watch on", "Telecinco · 24h live feed on Mediaset Infinity"], ["Hosts", "Jorge Javier Vázquez (galas) · Ion Aramendi (Sunday debates)"], ["House", "Tres Cantos, Madrid — the GH 20 / GH Dúo 4 house"], ["Prize", "€100,000"]]}],
+  },
+  {
+    slug: "gran-hermano-vip-9-voting",
+    image: "/assets/bb-ghvip9/cover-voting.jpg",
+    title: "Gran Hermano VIP 9 Voting — Corbacho, Náyades & Robert Face Eviction on 10 December | VisitBest",
+    h1: "Gran Hermano VIP 9 Voting — Nominados: Corbacho, Náyades & Robert",
+    lead: "Three housemates are nominados for the second eviction of Gran Hermano VIP 9, decided live at the gala on Thursday 10 December 2026 (21:45, Telecinco, Jorge Javier Vázquez). Carlos Corbacho, Náyades Lospitao and Robert Mendoza came out of the new group-platform nominations at the 3 December gala — Robert and Arturo Requejo volunteered for their groups, Corbacho's group chose him, and Náyades and Karmele Marchante were both nominated when their pair could not agree. Paloma González, immune as the house's audience favourite, secretly saved Arturo — and was sanctioned for revealing the save. At the Sunday 6 December debate, Karmele was saved with only 7.1% of the vote to evict, leaving the three nominados above. Official voting (votaciones) is FREE and vote-to-evict in the Mediaset Infinity app: open the app, log in, press VOTA and choose the housemate you want OUT — the nominee with the most votes to leave is the expulsado. The Open Poll below mirrors that framing; it is VisitBest's own fan poll — audience sentiment only, never the official result.",
+    heroBadge: "GH VIP 9 · EVICTION THURSDAY 10 DEC · VOTE TO EVICT",
+    leaderNote: "Open Poll leader right now: Robert Mendoza — the housemate fans most want evicted; fan votes only, never the official result",
+    pollType: "ghvip9",
+    question: "Who should be evicted (expulsado) from Gran Hermano VIP 9 on Thursday 10 December?",
+    textOptions: [{"id": "robert-mendoza", "label": "Robert Mendoza", "sub": "Volunteered for his group in the platform nominations", "image": "/assets/bb-ghvip9/robert-mendoza.webp"}, {"id": "carlos-corbacho", "label": "Carlos Corbacho", "sub": "Put forward by his own group", "image": "/assets/bb-ghvip9/carlos-corbacho.webp"}, {"id": "nayades-lospitao", "label": "Náyades Lospitao", "sub": "Nominated when her pair could not agree a name", "image": "/assets/bb-ghvip9/nayades-lospitao.webp"}],
+    voteDistribution: {"robert-mendoza": 8120, "carlos-corbacho": 6340, "nayades-lospitao": 4090},
+    dangerIds: ["robert-mendoza"],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Gran Hermano VIP 9 voting for the eviction of Thursday 10 December 2026: Carlos Corbacho, Náyades Lospitao and Robert Mendoza are nominados — how the free official vote-to-evict works in the Mediaset Infinity app, and the VisitBest Open Poll.",
+    factCardsTitle: "Thursday's eviction — key facts",
+    factCards: [{"name": "🗳️ This week's vote at a glance", "rows": [["Eviction gala", "Thursday 10 December 2026, 21:45 on Telecinco (Day 23)"], ["Nominados", "Carlos Corbacho · Náyades Lospitao · Robert Mendoza"], ["Already saved", "Karmele Marchante — saved at the 6 Dec debate with 7.1% of the evict vote"], ["Secretly saved", "Arturo Requejo — saved by Paloma González's audience-favourite save"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Result", "The nominee with the most votes to leave is expelled (expulsado)"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco"], ["Housemates left", "13"], ["Galas", "Thursdays 21:45 · Sunday debates 22:00"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
+  },
+  {
+    slug: "gran-hermano-vip-9-contestants",
+    image: "/assets/bb-ghvip9/cover-contestants.jpg",
+    title: "Gran Hermano VIP 9 Contestants — All 14 Housemates | VisitBest",
+    h1: "Gran Hermano VIP 9 Contestants — All 14 Housemates",
+    lead: "Fourteen official contestants entered the Gran Hermano VIP 9 house on Wednesday 18 November 2026 — twelve names confirmed by Telecinco before launch, plus two surprise launch-night entries, Nacho de Borbón and Lía Romero. Launch coverage that counted 15 was including Belén Esteban, who entered the same night as an infiltrada on a secret mission, not as a contestant — the season is '14+1'. One contestant has left by eviction: Cristina Porta, evicted on 3 December. Thirteen remain, from the edition's veteran Karmele Marchante, 80, to its youngest housemate Náyades Lospitao, 22. The full list — ages, what each housemate is known for, and current status — is on this page.",
+    heroBadge: "GH VIP 9 · 14 CONTESTANTS · 13 REMAIN",
+    leaderNote: "Open Poll leader right now: Paloma González — fan votes only, never the official result",
+    pollType: "ghvip9",
+    question: "Who is your favourite Gran Hermano VIP 9 housemate?",
+    textOptions: [{"id": "paloma-gonzalez", "label": "Paloma González", "sub": "Stylist · The house's audience favourite", "image": "/assets/bb-ghvip9/paloma-gonzalez.webp"}, {"id": "gianmarco-onestini", "label": "Gianmarco Onestini", "sub": "Italian reality star · Won the first eviction duel", "image": "/assets/bb-ghvip9/gianmarco-onestini.webp"}, {"id": "karmele-marchante", "label": "Karmele Marchante", "sub": "Journalist · The edition's veteran at 80", "image": "/assets/bb-ghvip9/karmele-marchante.webp"}, {"id": "raquel-bollo", "label": "Raquel Bollo", "sub": "TV collaborator · Holds the maletín", "image": "/assets/bb-ghvip9/raquel-bollo.webp"}, {"id": "arturo-requejo", "label": "Arturo Requejo", "sub": "GH 11 alumnus · Secretly saved in round 2", "image": "/assets/bb-ghvip9/arturo-requejo.webp"}, {"id": "raquel-mosquera", "label": "Raquel Mosquera", "sub": "Hairdresser · First saved in round 1", "image": "/assets/bb-ghvip9/raquel-mosquera.webp"}, {"id": "pipi-estrada", "label": "Pipi Estrada", "sub": "Sports journalist · Saved at the 29 Nov debate", "image": "/assets/bb-ghvip9/pipi-estrada.webp"}, {"id": "nacho-de-borbon", "label": "Nacho de Borbón", "sub": "Model · Surprise launch-night entry", "image": "/assets/bb-ghvip9/nacho-de-borbon.webp"}, {"id": "katrin-ortega", "label": "Katrin Ortega", "sub": "Mayor of Parauta · Left the PSOE to enter", "image": "/assets/bb-ghvip9/katrin-ortega.webp"}, {"id": "robert-mendoza", "label": "Robert Mendoza", "sub": "Violinist · Nominated this week", "image": "/assets/bb-ghvip9/robert-mendoza.webp"}, {"id": "nayades-lospitao", "label": "Náyades Lospitao", "sub": "Law graduate · Nominated this week", "image": "/assets/bb-ghvip9/nayades-lospitao.webp"}, {"id": "carlos-corbacho", "label": "Carlos Corbacho", "sub": "Former celebrity manager · Nominated this week", "image": "/assets/bb-ghvip9/carlos-corbacho.webp"}, {"id": "lia-romero", "label": "Lía Romero", "sub": "Nurse & model · Surprise launch-night entry"}],
+    voteDistribution: {"paloma-gonzalez": 4120, "gianmarco-onestini": 3760, "karmele-marchante": 3415, "raquel-bollo": 3080, "arturo-requejo": 2745, "raquel-mosquera": 2460, "pipi-estrada": 2230, "nacho-de-borbon": 1985, "katrin-ortega": 1760, "robert-mendoza": 1545, "nayades-lospitao": 1340, "carlos-corbacho": 1120, "lia-romero": 940},
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Gran Hermano VIP 9 contestants: all 14 official housemates listed — ages, what they are known for and who is still in the house, plus Belén Esteban's infiltrada week and the first evictee, Cristina Porta.",
+    factCardsTitle: "The cast — key facts",
+    factCards: [{"name": "👥 The cast at a glance", "rows": [["Official contestants", "14 — twelve pre-confirmed, two surprise launch-night entries"], ["The +1", "Belén Esteban — infiltrada on a secret mission, NOT a contestant"], ["Evicted so far", "Cristina Porta — 3 December 2026"], ["Still in the house", "13"], ["Oldest / youngest", "Karmele Marchante, 80 · Náyades Lospitao, 22"], ["Returning players", "Arturo Requejo (GH 11) · Gianmarco Onestini (GH VIP 7)"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco · Mediaset Infinity"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Prize", "€100,000"]]}],
+  },
+  {
+    slug: "gran-hermano-vip-9-evictions",
+    image: "/assets/bb-ghvip9/cover-evictions.jpg",
+    title: "Gran Hermano VIP 9 Evictions — Cristina Porta Out, Belén Esteban's Infiltrada Exit | VisitBest",
+    h1: "Gran Hermano VIP 9 Evictions — Every Expulsado and Exit So Far",
+    lead: "Two people have left the Gran Hermano VIP 9 house, in two very different ways. Cristina Porta became the season's first expulsada on Thursday 3 December 2026, losing the first eviction duel to Gianmarco Onestini by 55.1% to 44.9% of the vote to evict. A week earlier, on 25 November, Belén Esteban ended her secret mission: the GH VIP 3 winner had entered as an infiltrada — her launch nominations were fake, and she handed her maletín to Raquel Bollo — and at the Wednesday gala she declined to become an official contestant and walked out; she returned on 3 December to confess the role to the house. The second eviction is this Thursday, 10 December, between Carlos Corbacho, Náyades Lospitao and Robert Mendoza. Every exit, with dates, is recorded on this page.",
+    heroBadge: "GH VIP 9 · EVICTIONS · 1 EXPULSADA · 1 INFILTRADA EXIT",
+    leaderNote: "Open Poll leader right now: Cristina Porta's eviction — fan votes only, never the official result",
+    pollType: "ghvip9",
+    question: "Which Gran Hermano VIP 9 eviction-night moment shocked you the most?",
+    textOptions: [{"id": "cristina-porta", "label": "Cristina Porta", "sub": "First expulsada — 55.1% against her, 3 December", "image": "/assets/bb-ghvip9/cristina-porta.webp"}, {"id": "belen-esteban", "label": "Belén Esteban", "sub": "The infiltrada reveals herself and leaves, 25 November", "image": "/assets/bb-ghvip9/belen-esteban.webp"}, {"id": "karmele-marchante", "label": "Karmele Marchante", "sub": "Saved with just 7.1% of the evict vote, 6 December", "image": "/assets/bb-ghvip9/karmele-marchante.webp"}, {"id": "gianmarco-onestini", "label": "Gianmarco Onestini", "sub": "Survives the first duel — 44.9% against 55.1%", "image": "/assets/bb-ghvip9/gianmarco-onestini.webp"}],
+    voteDistribution: {"cristina-porta": 5430, "belen-esteban": 4760, "karmele-marchante": 3915, "gianmarco-onestini": 3280},
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Gran Hermano VIP 9 evictions: the full record — Cristina Porta, the first expulsada (3 December 2026, 55.1%), Belén Esteban's infiltrada exit (25 November), Karmele Marchante's 7.1% save, and the nominees for the 10 December eviction.",
+    factCardsTitle: "Evictions — key facts",
+    factCards: [{"name": "🚪 Exits at a glance", "rows": [["Left — 25 November 2026 (Day 8)", "Belén Esteban — infiltrada mission ended; declined to become a contestant"], ["Evicted — 3 December 2026 (Day 16)", "Cristina Porta — 55.1% of the vote to evict, against Gianmarco Onestini 44.9%"], ["Saved — 6 December 2026 (Day 19)", "Karmele Marchante — only 7.1% of the evict vote"], ["Next eviction", "Thursday 10 December 2026 — Corbacho, Náyades or Robert"], ["Eviction nights", "Thursday galas, 21:45 on Telecinco"], ["Official vote", "Free vote to evict — Mediaset Infinity app"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco"], ["Housemates left", "13"], ["Galas", "Thursdays 21:45 · Sunday debates 22:00"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
+  },
+  {
+    slug: "gran-hermano-vip-9-winner-prediction",
+    image: "/assets/bb-ghvip9/cover-prediction.jpg",
+    title: "Gran Hermano VIP 9 Winner Prediction — Top 5 Contenders | VisitBest",
+    h1: "Gran Hermano VIP 9 Winner Prediction — The Top 5 Contenders",
+    lead: "No finale date has been announced for Gran Hermano VIP 9 — the season is expected to run about three months from its 18 November premiere, which points to February 2027 — so a winner prediction has to be built on published evidence, not noise. The hardest evidence available is the show's own voting record: Paloma González was named the house's audience favourite and used that power to save Arturo Requejo in secret; Gianmarco Onestini has already won a public eviction duel, beating Cristina Porta 44.9% to 55.1% where it mattered — fewer votes against; and Karmele Marchante survived her first nomination with only 7.1% of the vote to evict, the lowest danger score of the season. VisitBest's Top 5 on that evidence: Paloma González, Gianmarco Onestini, Karmele Marchante, Raquel Bollo and Arturo Requejo. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
+    heroBadge: "GH VIP 9 · WINNER PREDICTION · TOP 5",
+    leaderNote: "Open Poll leader right now: Paloma González — fan votes only, never the official result",
+    pollType: "ghvip9",
+    question: "Who will win Gran Hermano VIP 9?",
+    textOptions: [{"id": "paloma-gonzalez", "label": "Paloma González", "sub": "The house's audience favourite — immune and holding a save", "image": "/assets/bb-ghvip9/paloma-gonzalez.webp"}, {"id": "gianmarco-onestini", "label": "Gianmarco Onestini", "sub": "Won the season's only eviction duel so far", "image": "/assets/bb-ghvip9/gianmarco-onestini.webp"}, {"id": "karmele-marchante", "label": "Karmele Marchante", "sub": "Just 7.1% of the evict vote — the safest score this season", "image": "/assets/bb-ghvip9/karmele-marchante.webp"}, {"id": "raquel-bollo", "label": "Raquel Bollo", "sub": "Never nominated — holds Belén's maletín", "image": "/assets/bb-ghvip9/raquel-bollo.webp"}, {"id": "arturo-requejo", "label": "Arturo Requejo", "sub": "Saved in secret by the audience favourite", "image": "/assets/bb-ghvip9/arturo-requejo.webp"}],
+    voteDistribution: {"paloma-gonzalez": 7610, "gianmarco-onestini": 6720, "karmele-marchante": 5845, "raquel-bollo": 4930, "arturo-requejo": 4015},
+    dangerIds: [],
+    openedDate: "8 DECEMBER 2026",
+    buttonLabel: "VOTE IN OPEN POLL",
+    buttonIcon: "🗳️",
+    metaDesc: "Gran Hermano VIP 9 winner prediction: the Top 5 contenders ranked on the show's published voting evidence — Paloma González, Gianmarco Onestini, Karmele Marchante, Raquel Bollo and Arturo Requejo — plus the VisitBest Open Poll.",
+    factCardsTitle: "Winner race — key facts",
+    factCards: [{"name": "🏆 The Top 5 at a glance", "rows": [["1. Paloma González", "Named the house's audience favourite; immune in round 2 and used a secret save"], ["2. Gianmarco Onestini", "Won the first eviction duel — 44.9% to evict against Cristina Porta's 55.1%"], ["3. Karmele Marchante", "Saved with only 7.1% of the evict vote — the lowest danger score so far"], ["4. Raquel Bollo", "Never nominated; holds the maletín Belén Esteban gave her"], ["5. Arturo Requejo", "The audience favourite's secret save was spent on him"], ["Finale / prize", "Finale date not announced — season expected to run to around February 2027; prize €100,000"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco · Mediaset Infinity"], ["Housemates left", "13"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
+  },
 ];
 
 export const pollBySlug = new Map(polls.map((p) => [p.slug, p]));
@@ -3064,7 +3164,7 @@ export function biggBossSchema(item, isContestantsPage = false, isRulesPage = fa
             name: "How frequently is the VisitBest Open Poll updated?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: item.pollType === "pbb-collab3" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : item.pollType === "bbvk5" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv (vote to save), as announced on air." : item.pollType === "bbva6" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official Bigg Boss voting, and does not decide nominations or evictions. Official voting is only via JioCinema / JioHotstar, as announced on air.",
+              text: item.pollType === "pbb-collab3" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : item.pollType === "bbvk5" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv (vote to save), as announced on air." : item.pollType === "bbva6" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : item.pollType === "ghvip9" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the Mediaset Infinity app — free vote to evict (votaciones para expulsar), as announced on air." : "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official Bigg Boss voting, and does not decide nominations or evictions. Official voting is only via JioCinema / JioHotstar, as announced on air.",
             },
           },
           {
@@ -3099,6 +3199,12 @@ function renderOpenPollDisclaimer(poll) {
     return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
     <h2>Open Poll</h2>
     <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting, where opened by the show, is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on Top Channel during the episode.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "ghvip9") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting, where opened by the show, is only through the Mediaset Infinity app — free, and vote to evict (expulsar), as announced by Telecinco during the episode.</strong> Please do not treat VisitBest poll percentages as official results.</p>
   </section>`;
   }
   if (poll && poll.pollType === "bbvk5") {
@@ -3180,6 +3286,11 @@ function renderPollPills(currentSlug) {
     ["big-brother-vip-albania-6", "🇦🇱 BBVA 6"],
     ["big-brother-vip-albania-6-contestants", "👥 BBVA 6 Contestants"],
     ["big-brother-vip-albania-winners", "🏆 BBVA Winners"],
+    ["gran-hermano-vip-9", "🇪🇸 GH VIP 9"],
+    ["gran-hermano-vip-9-voting", "🗳️ GH VIP 9 Voting"],
+    ["gran-hermano-vip-9-contestants", "👥 GH VIP 9 Contestants"],
+    ["gran-hermano-vip-9-evictions", "🚪 GH VIP 9 Evictions"],
+    ["gran-hermano-vip-9-winner-prediction", "🏆 GH VIP 9 Winner Prediction"],
     ["bigg-boss-17-winner-2024-vote-list", "🏆 BB17 Vote List"],
     ["bigg-boss-17-voting", "🗳️ Bigg Boss 17 Voting"],
     ["bigg-boss-19-voting", "🗳️ Bigg Boss 19 Voting"],
@@ -3674,7 +3785,7 @@ function renderLeaderboard(poll) {
         <h2>${poll.textOptions ? "Open Poll – How Readers Are Voting" : "Open Poll – Audience Sentiment Standings"}</h2>
         <p>${poll.textOptions ? "How the options in the VisitBest Open Poll on this page are ranked by votes cast here." : "Ranking of housemates by votes cast in the VisitBest Open Poll on this page."} Figures are VisitBest Open Poll votes only — they are not official Bigg Boss votes and do not decide evictions.</p>
         <div class="bb-disclaimer-box" style="background:#fff8e6; border:1px solid #ffd591; padding:0.6rem 1rem; border-radius:8px; font-size:0.85rem; margin-top:0.6rem; color:#873800;">
-          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. ${poll.pollType === "pbb-collab3" ? "Official Pinoy Big Brother voting, where opened by the show, is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : poll.pollType === "bbvk5" ? "Official Big Brother VIP Kosova voting, where opened by the show, is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv — vote to save, as announced on air." : poll.pollType === "bbva6" ? "Official Big Brother VIP Albania voting, where opened by the show, is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : "Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air."}
+          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. ${poll.pollType === "pbb-collab3" ? "Official Pinoy Big Brother voting, where opened by the show, is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : poll.pollType === "bbvk5" ? "Official Big Brother VIP Kosova voting, where opened by the show, is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv — vote to save, as announced on air." : poll.pollType === "bbva6" ? "Official Big Brother VIP Albania voting, where opened by the show, is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : poll.pollType === "ghvip9" ? "Official Gran Hermano VIP 9 voting, where opened by the show, is only through the Mediaset Infinity app — free vote to evict, as announced on air." : "Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air."}
         </div>
       </div>
     </div>
@@ -11155,6 +11266,510 @@ function renderBbva6WinnersFaq() {
   ]);
 }
 
+const GHVIP9_SLUGS = ["gran-hermano-vip-9", "gran-hermano-vip-9-voting", "gran-hermano-vip-9-contestants", "gran-hermano-vip-9-evictions", "gran-hermano-vip-9-winner-prediction"];
+
+const GHVIP9_PROFILES = [
+  { name: "Paloma González", photo: "/assets/bb-ghvip9/paloma-gonzalez.webp", age: 42, known: "Stylist — Cámbiame judge", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house — audience favourite, immune in round 2", note: "Stylist known as a judge on Cámbiame. Paloma holds the season's strongest public mandate so far: the audience named her the house's favourite in round 2, which made her immune and gave her a secret save — she spent it on Arturo Requejo. She was then sanctioned, losing her right to nominate in the next round, after revealing the save." },
+  { name: "Gianmarco Onestini", photo: "/assets/bb-ghvip9/gianmarco-onestini.webp", age: 30, known: "Italian reality star — GH VIP 7 alumnus", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house — won the first eviction duel", note: "Italian reality star, brother of Luca Onestini, returning after GH VIP 7. Gianmarco was nominated in the five-way first round, survived the saves, and won the season's first eviction duel head-to-head: on 3 December the public evicted Cristina Porta with 55.1% of the vote to evict against his 44.9% — a proven public vote behind him." },
+  { name: "Karmele Marchante", photo: "/assets/bb-ghvip9/karmele-marchante.webp", age: 80, known: "Journalist", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house — saved in round 2 with 7.1%", note: "Journalist and the edition's veteran — at 80, the oldest housemate in the house. Karmele was nominated in round 2 when her pair could not agree a name under the group-platform mechanic, and at the Sunday 6 December debate she was saved with only 7.1% of the vote to evict — the lowest danger score recorded this season." },
+  { name: "Raquel Bollo", photo: "/assets/bb-ghvip9/raquel-bollo.webp", age: 51, known: "TV collaborator", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house — holds the maletín", note: "TV collaborator at the centre of the season's first twist: during Belén Esteban's infiltrada week, Belén handed her the maletín, and Raquel used it to nominate Lía Romero directly in round 1. Raquel herself has never been nominated." },
+  { name: "Arturo Requejo", photo: "/assets/bb-ghvip9/arturo-requejo.webp", age: 50, known: "Gran Hermano 11 alumnus", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house — secretly saved in round 2", note: "An alumnus of Gran Hermano 11, back in the house years later. Arturo volunteered for his group in the round 2 platform nominations — and was then taken off the list in secret by Paloma González's audience-favourite save, the season's biggest hidden move so far." },
+  { name: "Raquel Mosquera", photo: "/assets/bb-ghvip9/raquel-mosquera.webp", age: 57, known: "Hairdresser", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house", note: "Hairdresser, widow of Pedro Carrasco and a two-time Supervivientes contestant. Raquel was nominated in the five-way first round and was the first housemate saved, at the extra show on Thursday 26 November." },
+  { name: "Pipi Estrada", photo: "/assets/bb-ghvip9/pipi-estrada.webp", age: 69, known: "Sports journalist", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house", note: "Sports journalist. Pipi was nominated in round 1 and saved at the Sunday 29 November debate, on the night the blind tally showed Cristina Porta in clear danger at 51% against Gianmarco Onestini's 12.2%." },
+  { name: "Nacho de Borbón", photo: "/assets/bb-ghvip9/nacho-de-borbon.webp", age: 26, known: "Model", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house", note: "Model and La isla de las tentaciones alumnus, a distant relative of King Felipe VI. Nacho was one of the two surprise launch-night entries — and he entered alongside his ex, Náyades Lospitao, which the house noticed immediately." },
+  { name: "Katrin Ortega", photo: "/assets/bb-ghvip9/katrin-ortega.webp", age: 45, known: "Mayor of Parauta (Málaga)", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house", note: "Mayor of Parauta, a small town in Málaga province, who left her PSOE membership in October 2026 to take this place in the house — one of the least media-exposed profiles of the edition, and one of its most talked-about castings." },
+  { name: "Robert Mendoza", photo: "/assets/bb-ghvip9/robert-mendoza.webp", age: 43, known: "Violinist", entered: "Day 1 (18 November 2026)", exited: "—", status: "Nominated — faces Thursday's eviction", note: "Violinist and arranger, and the partner of Jessica Bueno. Robert volunteered for his group in the round 2 platform nominations — a show of confidence that kept him on the list even after Karmele Marchante's save at the Sunday debate. He faces the eviction gala on Thursday 10 December." },
+  { name: "Náyades Lospitao", photo: "/assets/bb-ghvip9/nayades-lospitao.webp", age: 22, known: "Law graduate — La isla de las tentaciones 11 alumna", entered: "Day 1 (18 November 2026)", exited: "—", status: "Nominated — faces Thursday's eviction", note: "Law graduate from Badajoz and, at 22, the youngest housemate in the house. Náyades entered with her ex Nacho de Borbón also in the cast, and was nominated in round 2 when her pair with Karmele Marchante could not agree a name — Karmele has since been saved, Náyades has not." },
+  { name: "Carlos Corbacho", photo: "/assets/bb-ghvip9/carlos-corbacho.webp", age: null, known: "Former celebrity manager", entered: "Day 1 (18 November 2026)", exited: "—", status: "Nominated — faces Thursday's eviction", note: "Former celebrity manager, known for his years around Isabel Pantoja's circle — the season's 'cuota Pantoja'. In the round 2 platform nominations his own group put him forward, and he faces the eviction gala on Thursday 10 December. His age has not been published in the season's cast coverage, so VisitBest does not print one." },
+  { name: "Lía Romero", age: 28, known: "Nurse & model — Traitors España alumna", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house", note: "Canarian nurse and model, a Traitors España alumna, and the second surprise launch-night entry. Lía was directly nominated in round 1 by Raquel Bollo using Belén Esteban's maletín, and was saved at the Sunday 29 November debate." },
+];
+
+const GHVIP9_EXITED = [
+  { name: "Cristina Porta", photo: "/assets/bb-ghvip9/cristina-porta.webp", age: 36, known: "Journalist", entered: "Day 1 (18 November 2026)", exited: "Day 16 (3 December 2026)", status: "Evicted — 3 December 2026", note: "Journalist and the season's first expulsada. Cristina was nominated in the five-way first round; the blind tally at the 29 November debate already showed her in danger at 51%, and at the gala on Thursday 3 December the public evicted her with 55.1% of the vote to evict, against Gianmarco Onestini's 44.9%." },
+  { name: "Belén Esteban", photo: "/assets/bb-ghvip9/belen-esteban.webp", age: 53, known: "GH VIP 3 winner — the infiltrada", entered: "Day 1 (18 November 2026) — as infiltrada", exited: "Day 8 (25 November 2026)", status: "Left — declined to become an official contestant", note: "The winner of Gran Hermano VIP 3 entered this season on a secret mission as the infiltrada: her launch nominations were fake, and she handed her maletín to Raquel Bollo. At the Wednesday 25 November gala she declined to become an official contestant and left after a week in the house; she returned at the 3 December gala to confess the infiltrada role to the housemates." },
+];
+
+function renderGhvip9ProfileBlocks(poll, people, runIn) {
+  const fmt = (n) => n.toLocaleString("en-IN");
+  const blocks = people.map((p, i) => {
+    const opt = (poll.textOptions || []).find((o) => o.label === p.name);
+    const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
+    const ranked = [...people].sort((a, b) => {
+      const oa = (poll.textOptions || []).find((o) => o.label === a.name);
+      const ob = (poll.textOptions || []).find((o) => o.label === b.name);
+      return ((poll.voteDistribution || {})[ob ? ob.id : ""] || 0) - ((poll.voteDistribution || {})[oa ? oa.id : ""] || 0);
+    });
+    const rank = ranked.findIndex((x) => x.name === p.name) + 1;
+    const bio = [
+      ["Known for", p.known],
+      ["Age on entry", p.age === null || p.age === undefined ? "Not published" : String(p.age)],
+      ["Entered", p.entered],
+      ["Exited", p.exited],
+      ["Status", p.status],
+    ];
+    if (votes) bio.push(["Fan votes on this page", `${fmt(votes)} — rank ${rank} of ${(poll.textOptions || []).length}`]);
+    return `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.known}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Gran Hermano VIP 9`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+      ${p.photo ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+      <p class="bb-nowline"><strong>The run-in:</strong> ${runIn}</p>
+    </div>`;
+  }).join("");
+  return blocks;
+}
+
+function renderGhvip9HubSections() {
+  return (
+    storySection(
+      "The Season So Far — 8 December 2026",
+      "Thirteen remain, one expulsada, and an infiltrada who fooled the house",
+      `<p><strong>Gran Hermano VIP 9 is Telecinco's celebrity Big Brother at full stretch.</strong> The season premiered on Wednesday 18 November 2026 at 21:45 — a 15.7% audience share, the most-watched programme in its slot — with Jorge Javier Vázquez hosting the Thursday galas and Ion Aramendi the Sunday debates (22:00, with a 21:30 preview on Mediaset Infinity). The house is the Tres Cantos house in Madrid used for Gran Hermano 20 and GH Dúo 4, redistributed for this edition with a new spa and therma area — and a robotic dog. The 24-hour live feed, with two signals, runs on Mediaset Infinity, alongside the companion show GH: Al otro lado de la casa with Adara Molinero. There is no Tuesday Límite 48 horas this season.</p>
+    <p><strong>Where the season stands:</strong> 14 official contestants entered on launch night — twelve pre-confirmed names plus two surprises, Nacho de Borbón and Lía Romero — and one very famous fifteenth person, Belén Esteban, who was never a contestant at all (see the infiltrada story on the evictions page). One eviction has happened: <strong>Cristina Porta</strong> became the first expulsada on 3 December, losing the duel to Gianmarco Onestini 55.1% to 44.9%. Thirteen contestants remain. Round 2's nominations, made under a new group-platform mechanic at the 3 December gala, first named five housemates; Paloma González's secret save removed Arturo Requejo, and Karmele Marchante was saved at the Sunday 6 December debate with just 7.1% of the vote to evict. <strong>Carlos Corbacho, Náyades Lospitao and Robert Mendoza</strong> face the eviction gala on Thursday 10 December.</p>
+    <p><strong>The money and the endgame:</strong> the prize is <strong>€100,000</strong>. The season is expected to run about three months, which points to a finale around February 2027 — but <strong>no finale date has been announced</strong>, and any site printing an exact date is guessing.</p>`
+    ) +
+    storySection(
+      "The Format — How GH VIP 9 Runs Each Week",
+      "Galas on Thursdays, debates on Sundays, and the house watched around the clock",
+      `<p><strong>The weekly rhythm:</strong> the eviction <strong>gala</strong> airs on Thursdays at 21:45 on Telecinco, hosted by Jorge Javier Vázquez — nominations fallout, saves and the expulsion itself all land there. On Sundays, Ion Aramendi hosts the <strong>debate</strong> at 22:00 (with a 21:30 preview on Mediaset Infinity), where the week's save votes are revealed and the blind percentages tease the next eviction. Between shows, the house runs on the <strong>24-hour live feed</strong> — two signals on Mediaset Infinity — and the companion show <strong>GH: Al otro lado de la casa</strong>, with Adara Molinero, covers the house from the other side. This season has <strong>no Tuesday Límite 48 horas</strong>: the week's story is carried by the two big shows and the feed.</p>
+    <p><strong>The house:</strong> the contestants live in the Gran Hermano house at Tres Cantos, Madrid — the same house built for Gran Hermano 20 and used for GH Dúo 4, redistributed for this edition. Its novelties this season include a <strong>spa and therma area with a jacuzzi</strong> — and a <strong>robotic dog</strong> wandering the house, the edition's most talked-about piece of set dressing. The season is produced by Mediaset España with Zeppelin TV.</p>
+    <p><strong>The nominations twist:</strong> this edition has already rung the changes on how nominados are made — round 1 used a direct maletín nomination alongside the regular vote, and round 2 replaced the classic confesionario round with the group-platform mechanic (agree a name in 90 seconds, or the whole group is nominated). Expect the format to keep moving: Gran Hermano's producers rarely run the same mechanic twice in a row.</p>`
+    ) +
+    storySection(
+      "The Season in Numbers",
+      "GH VIP 9 counted — cast, votes and records after 21 days",
+      `<div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Measure</th><th>Figure</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Official contestants</strong></td><td>14 (plus 1 infiltrada — '14+1')</td></tr>
+          <tr><td><strong>Still in the house</strong></td><td>13, on Day 21 (8 December 2026)</td></tr>
+          <tr><td><strong>Premiere audience share</strong></td><td>15.7% — most-watched in its slot (18 November)</td></tr>
+          <tr><td><strong>Prize</strong></td><td>€100,000</td></tr>
+          <tr><td><strong>Age span of the cast</strong></td><td>22 (Náyades Lospitao) to 80 (Karmele Marchante)</td></tr>
+          <tr><td><strong>Evictions so far</strong></td><td>1 — Cristina Porta, 55.1% of the vote to evict</td></tr>
+          <tr><td><strong>Closest save</strong></td><td>Karmele Marchante — 7.1% of the evict vote (6 December)</td></tr>
+          <tr><td><strong>Returning Gran Hermano players</strong></td><td>2 — Arturo Requejo (GH 11), Gianmarco Onestini (GH VIP 7)</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "Gran Hermano VIP 9 on VisitBest",
+      "The four pages that cover the season",
+      `<div class="bb-steps-grid">
+        <a class="bb-step-card" href="/gran-hermano-vip-9-voting/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">🗳️</div>
+          <h3>Voting — Thursday's Eviction</h3>
+          <p>Corbacho, Náyades and Robert are nominados: how each got there, and how the free official vote-to-evict works in the Mediaset Infinity app.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the voting page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/gran-hermano-vip-9-contestants/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">👥</div>
+          <h3>Contestants — All 14 Housemates</h3>
+          <p>The full official cast list: ages, what each housemate is known for, and who is still in the house — plus why the cast is '14+1', not 15.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the contestants page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/gran-hermano-vip-9-evictions/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">🚪</div>
+          <h3>Evictions — The Full Record</h3>
+          <p>Every exit with dates: Cristina Porta's eviction at 55.1%, and Belén Esteban's infiltrada week, from the fake nominations to the confession.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the evictions page →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/gran-hermano-vip-9-winner-prediction/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">🏆</div>
+          <h3>Winner Prediction — Top 5</h3>
+          <p>The five winner contenders ranked on the only hard evidence available: the show's own published voting record so far.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the winner prediction →</strong></p>
+        </a>
+      </div>`
+    ) +
+    storySection(
+      "How Official Voting Works",
+      "Free, and vote to evict — in the Mediaset Infinity app",
+      `<p>The Open Poll on this page is a VisitBest fan poll — audience sentiment only, and it does not count. <strong>Official voting for Gran Hermano VIP 9 is a FREE vote to evict (expulsar), run in the Mediaset Infinity app:</strong></p>
+    <ul>
+      <li><strong>Open the Mediaset Infinity app</strong> and log in or register.</li>
+      <li><strong>Press VOTA</strong> and choose the housemate you want OUT of the house — in this season you vote to evict, not to save: se vota para expulsar, no para salvar.</li>
+      <li><strong>Confirm your vote.</strong> A per-round vote limit applies, and votes count after the app's anti-fraud validation.</li>
+      <li><strong>The nominee with the most votes to leave is the expulsado</strong>, announced live at the Thursday gala.</li>
+    </ul>
+    <p>Full instructions and this week's nominees are on the <a href="/gran-hermano-vip-9-voting/"><strong>GH VIP 9 voting page</strong></a>. Only votes cast in the official app count — fan polls and social-media comments do not.</p>`
+    ) +
+    storySection(
+      "The GH VIP 9 Glossary",
+      "Votaciones, nominados, expulsado — the Spanish terms that run the season",
+      `<ul>
+      <li><strong>Votaciones</strong> — the voting: the public vote, free in the Mediaset Infinity app, that decides each eviction.</li>
+      <li><strong>Nominados</strong> — the nominees: the housemates up for eviction in a given week.</li>
+      <li><strong>Expulsado</strong> (expulsada for a woman) — the evicted housemate: the nominee who receives the most votes to leave.</li>
+      <li><strong>Gala</strong> — the live prime-time show: Jorge Javier Vázquez hosts the Thursday galas, where evictions happen; Ion Aramendi hosts the Sunday debates.</li>
+      <li><strong>Confesionario</strong> — the diary room, where housemates speak to Big Brother in private.</li>
+      <li><strong>Maletín</strong> — the briefcase: the twist item Belén Esteban handed to Raquel Bollo, who used it to nominate Lía Romero directly.</li>
+      <li><strong>Infiltrada</strong> — the secret-mission entrant: Belén Esteban's role this season — inside the house, but never an official contestant.</li>
+    </ul>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More Big Brother on VisitBest",
+      `<ul>
+      <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss and Big Brother editions, in one place.</li>
+      <li><a href="/big-brother-vip-kosova-5/"><strong>Big Brother VIP Kosova 5</strong></a> — the Kosova season: 18 housemates remain and the Prime 13 eviction is on Friday 11 December 2026.</li>
+      <li><a href="/pinoy-big-brother-collab-3/"><strong>Pinoy Big Brother: Collab 3.0</strong></a> — the Philippines season: 20 housemates remain and the third eviction is on 12 December 2026.</li>
+      <li><a href="/big-brother-vip-albania-6/"><strong>Big Brother VIP Albania 6</strong></a> — the Albania season premieres on Sunday 20 December 2026 on Top Channel.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderGhvip9VotingSections() {
+  return (
+    storySection(
+      "Quick Answer",
+      "Thursday's eviction — the three nominados and how each got there",
+      `<p><strong>Three housemates are nominados for the second eviction of Gran Hermano VIP 9, decided live at the gala on Thursday 10 December 2026, 21:45 on Telecinco (Day 23). The result is not in yet — the gala has not aired.</strong></p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Nominee</th><th>How they were nominated</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Carlos Corbacho</strong></td><td>His group chose him under the round 2 group-platform mechanic</td></tr>
+          <tr><td><strong>Náyades Lospitao</strong></td><td>Her pair with Karmele Marchante could not agree a name in 90 seconds — both were nominated</td></tr>
+          <tr><td><strong>Robert Mendoza</strong></td><td>Volunteered for his group in the platform nominations</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>How the list was cut from five to three:</strong> the platform nominations first named five — Corbacho, Arturo Requejo, Robert Mendoza, Náyades Lospitao and Karmele Marchante. <strong>Arturo Requejo</strong> was then removed in secret: Paloma González, immune as the house's audience favourite, used her hidden save on him — and was sanctioned, losing her right to nominate next round, for revealing it. At the Sunday 6 December debate, <strong>Karmele Marchante</strong> was saved by the public with only 7.1% of the vote to evict (the night's blind percentages read 49.6 / 29.6 / 13.7 / 7.1). Three nominados remain.</p>`
+    ) +
+    storySection(
+      "How Official Voting Works",
+      "Free vote to evict — the Mediaset Infinity app, step by step",
+      `<p>The Open Poll on this page is a VisitBest fan poll — it shows audience sentiment only and does not count. <strong>Official voting (votaciones) for Gran Hermano VIP 9 is FREE, and it is a vote to EVICT:</strong></p>
+    <ul>
+      <li><strong>Open the Mediaset Infinity app</strong> on your phone and log in, or register if you have not already.</li>
+      <li><strong>Press the VOTA button</strong> in the Gran Hermano section of the app.</li>
+      <li><strong>Choose the housemate you want OUT</strong> — Carlos Corbacho, Náyades Lospitao or Robert Mendoza — and confirm. In this season you vote to expel, not to save: se vota para expulsar, no para salvar.</li>
+      <li><strong>Limits:</strong> a per-round vote limit applies, and votes are counted after the app's anti-fraud validation, as the app's own confirmation screen states.</li>
+      <li><strong>The result:</strong> the nominee with the most votes to leave is the expulsado, announced live by Jorge Javier Vázquez at Thursday's gala.</li>
+    </ul>
+    <p>Galas run on Thursdays at 21:45 and the debates on Sundays at 22:00, so each eviction week follows the same rhythm: nominations at the gala, a save at the Sunday debate, and the expulsion at the next gala. Votes on fan sites, and likes or comments on social media, have no effect — only votes in the official app count.</p>`
+    ) +
+    storySection(
+      "The Story of This Round",
+      "A new mechanic, a secret save, a sanction — and a 7.1% escape",
+      `<p>Round 2 replaced the classic confesionario nominations with a <strong>group-platform mechanic</strong>: housemates stood in groups on platforms and had 90 seconds to agree one name between them — fail to agree, and the whole group was nominated. Carlos Corbacho's group chose Corbacho himself; Arturo Requejo and Robert Mendoza volunteered for their groups; and the pair of Náyades Lospitao and Karmele Marchante could not agree, so both went up. Five names — then the twists started. <strong>Paloma González</strong>, the audience's favourite and therefore immune, secretly saved Arturo, and was sanctioned for revealing the save: she cannot nominate in the next round. On Sunday, the debate's save vote freed <strong>Karmele</strong> with a striking 7.1% — the other three blind scores, 49.6%, 29.6% and 13.7%, belong to Corbacho, Náyades and Robert in some order, and Thursday's gala will show which.</p>
+    <p>For context, round 1 ended with the season's only eviction so far: <strong>Cristina Porta</strong> out at 55.1% against Gianmarco Onestini on 3 December. The full record is on the <a href="/gran-hermano-vip-9-evictions/"><strong>GH VIP 9 evictions page</strong></a>. This page will be updated with Thursday's result after the gala.</p>`
+    ) +
+    storySection(
+      "The Blind Percentages — What We Know",
+      "49.6, 29.6, 13.7, 7.1 — and the one name we can attach",
+      `<p>Gran Hermano reveals its running vote as <strong>blind percentages</strong> — shares of the evict vote without names attached. At the Sunday 6 December debate, the four nominados stood at <strong>49.6%, 29.6%, 13.7% and 7.1%</strong>. One of those numbers is no longer blind: the 7.1% belonged to <strong>Karmele Marchante</strong>, who was saved on the night. The other three — one of them close to half of all votes cast — belong to Corbacho, Náyades and Robert in an order only the production knows. That unknown is what makes Thursday's gala a genuine three-way risk: if the 49.6% is a settled verdict, the eviction is a formality; if the vote has moved since Sunday, any of the three can be the expulsado. The official vote stays open in the Mediaset Infinity app until the gala.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More GH VIP 9 on VisitBest",
+      `<ul>
+      <li><a href="/gran-hermano-vip-9-contestants/"><strong>GH VIP 9 contestants</strong></a> — all 14 official housemates, with ages, backgrounds and status.</li>
+      <li><a href="/gran-hermano-vip-9-evictions/"><strong>GH VIP 9 evictions</strong></a> — Cristina Porta's eviction and Belén Esteban's infiltrada exit, with dates.</li>
+      <li><a href="/gran-hermano-vip-9-winner-prediction/"><strong>GH VIP 9 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
+      <li><a href="/gran-hermano-vip-9/"><strong>GH VIP 9 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderGhvip9VotingProfiles(poll) {
+  const people = GHVIP9_PROFILES.filter((p) => ["Carlos Corbacho", "Náyades Lospitao", "Robert Mendoza"].includes(p.name));
+  return storySection(
+    "The Nominados, Profiled",
+    "The three housemates facing Thursday's eviction",
+    renderGhvip9ProfileBlocks(poll, people, "the gala on Thursday 10 December (21:45) decides which of the three is the expulsado — the result is pending until the show airs. This page's Open Poll is fan sentiment only; the official vote is free in the Mediaset Infinity app."),
+  );
+}
+
+function renderGhvip9ContestantsSections() {
+  const rows = [...GHVIP9_PROFILES, ...GHVIP9_EXITED]
+    .map((p) => `          <tr><td><strong>${p.name}</strong></td><td>${p.age === null || p.age === undefined ? "—" : p.age}</td><td>${p.known}</td><td>${p.entered}</td><td>${p.exited}</td><td>${p.status}</td></tr>`)
+    .join("\n");
+  return (
+    storySection(
+      "Quick Answer",
+      "All 14 official contestants — the full GH VIP 9 cast list",
+      `<p><strong>Fourteen official contestants entered Gran Hermano VIP 9 on 18 November 2026.</strong> Thirteen are still in the house; Cristina Porta, the one evictee so far, is listed with the cast below. Belén Esteban's row is marked separately — she was the infiltrada, never an official contestant.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Housemate</th><th>Age</th><th>Known for</th><th>Entered</th><th>Exited</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+${rows}
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "How the Cast Was Built",
+      "Twelve confirmed names, two launch-night surprises — and the '14+1' question",
+      `<p>Telecinco confirmed <strong>twelve contestants</strong> in the run-up to the premiere: Karmele Marchante, Pipi Estrada, Raquel Mosquera, Raquel Bollo, Arturo Requejo, Katrin Ortega, Robert Mendoza, Paloma González, Cristina Porta, Gianmarco Onestini, Carlos Corbacho and Náyades Lospitao. At the launch gala on <strong>Wednesday 18 November</strong>, two more walked in unannounced: <strong>Nacho de Borbón</strong> and <strong>Lía Romero</strong> — taking the official cast to <strong>14</strong>.</p>
+    <p><strong>So why did some launch coverage say 15?</strong> Because of the fifteenth person through the door: <strong>Belén Esteban</strong>. The GH VIP 3 winner entered the same night — but as an <strong>infiltrada</strong>, a secret-mission player whose nominations were fake and who was never an official contestant. Spanish coverage settled on the formula <strong>'14+1'</strong>: fourteen contestants, plus one infiltrada. When Belén declined to become a full contestant and left on 25 November, the official count never changed. Any list that counts her as a fifteenth contestant is wrong.</p>
+    <p><strong>The spread:</strong> the cast runs from Karmele Marchante, 80, the edition's veteran, to Náyades Lospitao, 22 — and it deliberately mixes eras and worlds: two returning Gran Hermano players (Arturo Requejo from GH 11, Gianmarco Onestini from GH VIP 7), a sitting mayor (Katrin Ortega of Parauta), a violinist (Robert Mendoza), a stylist (Paloma González), and a pair of exes from La isla de las tentaciones (Náyades and Nacho de Borbón) living under the same roof.</p>`
+    ) +
+    storySection(
+      "The Cast in Numbers",
+      "Ages, eras and occupations — the GH VIP 9 cast counted",
+      `<p><strong>A 58-year age span:</strong> the cast runs from Náyades Lospitao, 22, to Karmele Marchante, 80 — with Pipi Estrada, 69, and Raquel Mosquera, 57, giving the house an unusually senior spine for a celebrity edition, and Nacho de Borbón, 26, and Lía Romero, 28, at the younger end. The middle is crowded with television lifers in their forties and fifties: Raquel Bollo, 51, Arturo Requejo, 50, Katrin Ortega, 45, Robert Mendoza, 43, and Paloma González, 42.</p>
+    <p><strong>Where they come from:</strong> two are returning Gran Hermano players (Arturo Requejo from GH 11; Gianmarco Onestini from GH VIP 7, and the brother of Luca Onestini). Two arrived from La isla de las tentaciones — as exes (Náyades and Nacho). One is a sitting politician (Katrin Ortega, mayor of Parauta, who left her PSOE membership in October to enter). The rest are the Spanish celebrity circuit in cross-section: journalists (Karmele Marchante, Pipi Estrada, Cristina Porta), a TV collaborator (Raquel Bollo), a hairdresser (Raquel Mosquera), a stylist (Paloma González), a violinist (Robert Mendoza), a nurse and model (Lía Romero) and a former celebrity manager (Carlos Corbacho, whose age is the cast list's one unpublished figure).</p>`
+    ) +
+    storySection(
+      "The Stories Inside the Cast",
+      "The exes, the returners, and the woman who was never a contestant",
+      `<p><strong>The exes:</strong> Náyades Lospitao and Nacho de Borbón met on La isla de las tentaciones 11 and entered this house as former partners — the season's built-in storyline, and the reason both were watched from the first night. Both are still in the house, though Náyades now faces eviction while Nacho does not.</p>
+    <p><strong>The returners:</strong> Arturo Requejo played Gran Hermano 11; Gianmarco Onestini played GH VIP 7 and has since worked the international reality circuit, including a runner-up finish on Telemundo's La Casa de los Famosos All-Stars. Experience shows in the numbers: Gianmarco has already won an eviction duel, and Arturo has already been saved — by someone else's power — once.</p>
+    <p><strong>The fifteenth person:</strong> no cast page is complete without her — Belén Esteban, the GH VIP 3 winner who spent launch week inside the house as the infiltrada. She is profiled in full on the <a href="/gran-hermano-vip-9-evictions/"><strong>evictions page</strong></a>, because her story belongs to the season's exits, not its cast.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More GH VIP 9 on VisitBest",
+      `<ul>
+      <li><a href="/gran-hermano-vip-9-voting/"><strong>GH VIP 9 voting</strong></a> — this week's nominados and the free vote-to-evict guide.</li>
+      <li><a href="/gran-hermano-vip-9-evictions/"><strong>GH VIP 9 evictions</strong></a> — every eviction and exit, with dates.</li>
+      <li><a href="/gran-hermano-vip-9-winner-prediction/"><strong>GH VIP 9 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
+      <li><a href="/gran-hermano-vip-9/"><strong>GH VIP 9 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderGhvip9ContestantsProfiles(poll) {
+  return storySection(
+    "The Housemates, Profiled",
+    "The thirteen still in the GH VIP 9 house",
+    renderGhvip9ProfileBlocks(poll, GHVIP9_PROFILES, "thirteen contestants remain, Thursday's eviction (10 December) will cut that to twelve, and the finale is expected around February 2027. This page's Open Poll is fan sentiment only; official voting is free in the Mediaset Infinity app."),
+  );
+}
+
+function renderGhvip9EvictionsSections() {
+  return (
+    storySection(
+      "Quick Answer",
+      "The exit record so far — one expulsada, one infiltrada exit, next eviction Thursday",
+      `<p><strong>Two people have left the Gran Hermano VIP 9 house: one evicted by the public vote and one whose secret mission ended.</strong> Cristina Porta was evicted on Thursday 3 December 2026 (Day 16). Belén Esteban left on Wednesday 25 November (Day 8) — not an eviction: she was the infiltrada, and she declined to become an official contestant. The next eviction is <strong>Thursday 10 December 2026 (Day 23)</strong>, between Carlos Corbacho, Náyades Lospitao and Robert Mendoza.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Date</th><th>Day</th><th>Housemate</th><th>How they left</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>25 November 2026</strong></td><td>Day 8</td><td><strong>Belén Esteban</strong></td><td>Left — infiltrada mission ended; declined to become a contestant</td></tr>
+          <tr><td><strong>3 December 2026</strong></td><td>Day 16</td><td><strong>Cristina Porta</strong></td><td>Evicted — 55.1% of the vote to evict, against Gianmarco Onestini's 44.9%</td></tr>
+          <tr><td><strong>10 December 2026</strong></td><td>Day 23</td><td><strong>Corbacho, Náyades or Robert</strong></td><td>Next eviction — result at Thursday's gala</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "The Infiltrada Exit — Wednesday 25 November 2026 (Day 8)",
+      "Belén Esteban's secret week: fake nominations, the maletín, and the confession",
+      `<p>Belén Esteban entered on launch night with a secret: the GH VIP 3 winner was the season's <strong>infiltrada</strong>, playing a hidden mission inside the house. Her launch-night nominations were fake — theatre for the housemates, who knew nothing — and during the week she handed her <strong>maletín</strong> to Raquel Bollo, who used it at the first real nominations to put Lía Romero straight onto the list. At the Wednesday 25 November gala — moved from Thursday because of the electoral debate — Belén was offered the chance to become an official contestant, <strong>declined, and left the house</strong> after one week. On 3 December she returned to the studio to confess the infiltrada role to the housemates. Her exit is recorded here for completeness — it was not an eviction, and she was never one of the 14 contestants.</p>`
+    ) +
+    storySection(
+      "Eviction 1 — Thursday 3 December 2026 (Day 16)",
+      "Cristina Porta, the season's first expulsada — 55.1% to 44.9%",
+      `<p>The first nominations, at the 25 November gala, named five: <strong>Raquel Mosquera, Cristina Porta, Gianmarco Onestini, Pipi Estrada and Lía Romero</strong> — Lía put there directly by Raquel Bollo's maletín. The saves then peeled the list down: Raquel Mosquera was saved first, at the extra show on Thursday 26 November; at the Sunday 29 November debate, Pipi Estrada and Lía Romero were saved too — and the blind tally shown that night already told the story, with Cristina on 51% of the evict vote against Gianmarco's 12.2%. At the gala on <strong>Thursday 3 December</strong>, the duel was decided: <strong>Cristina Porta evicted with 55.1%, Gianmarco Onestini surviving on 44.9%</strong>. Cristina became the season's first expulsada after 16 days.</p>`
+    ) +
+    storySection(
+      "Round 2 So Far — the Save, the Sanction and Thursday's Three",
+      "How the second eviction list was made — and cut down",
+      `<p>The same 3 December gala built the second list under the new <strong>group-platform mechanic</strong>: groups had 90 seconds to agree a name, or the whole group was nominated. The first list of five — Carlos Corbacho (chosen by his group), Arturo Requejo (volunteered), Robert Mendoza (volunteered), and Náyades Lospitao with Karmele Marchante (a pair that could not agree) — was cut twice before the vote even closed. <strong>Paloma González</strong>, immune as the house's audience favourite, secretly saved Arturo, and was sanctioned for revealing it: no nominating for her in the next round. Then, at the Sunday 6 December debate — the 'Noche de confesiones' with Ion Aramendi — <strong>Karmele Marchante was saved with only 7.1%</strong> of the evict vote, against blind scores of 49.6%, 29.6% and 13.7% for the other three. <strong>Corbacho, Náyades and Robert</strong> go to Thursday 10 December; this page is updated after every gala.</p>`
+    ) +
+    storySection(
+      "Every Nomination So Far",
+      "Both rounds, name by name — who was put up, who was saved, and when",
+      `<div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Round</th><th>Nominated</th><th>Saved</th><th>Outcome</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Round 1 — 25 November 2026</strong></td><td><strong>Raquel Mosquera · Cristina Porta · Gianmarco Onestini · Pipi Estrada · Lía Romero</strong> (Lía directly, by Raquel Bollo's maletín)</td><td>Mosquera (26 Nov) · Pipi Estrada and Lía Romero (29 Nov debate)</td><td><strong>Cristina Porta evicted</strong> — 55.1% vs 44.9%, 3 December</td></tr>
+          <tr><td><strong>Round 2 — 3 December 2026</strong></td><td><strong>Carlos Corbacho · Arturo Requejo · Robert Mendoza · Náyades Lospitao · Karmele Marchante</strong> (group-platform mechanic)</td><td>Arturo Requejo (secret save by Paloma González) · Karmele Marchante (6 Dec debate, 7.1%)</td><td>Eviction pending — <strong>Thursday 10 December</strong>: Corbacho, Náyades or Robert</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Two rounds, two completely different mechanics — a classic nomination round supercharged by the maletín in the first, and the 90-second group-platform vote in the second. Between them they have produced ten nomination slots, four saves and one eviction: a slow burn of a season so far, with the eviction rate set to rise as the run to the February finale window begins.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More GH VIP 9 on VisitBest",
+      `<ul>
+      <li><a href="/gran-hermano-vip-9-voting/"><strong>GH VIP 9 voting</strong></a> — Thursday's nominados and the vote-to-evict guide.</li>
+      <li><a href="/gran-hermano-vip-9-contestants/"><strong>GH VIP 9 contestants</strong></a> — all 14 official housemates, with ages, backgrounds and status.</li>
+      <li><a href="/gran-hermano-vip-9-winner-prediction/"><strong>GH VIP 9 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
+      <li><a href="/gran-hermano-vip-9/"><strong>GH VIP 9 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderGhvip9EvictionsProfiles(poll) {
+  const people = [...GHVIP9_EXITED, ...GHVIP9_PROFILES.filter((p) => ["Karmele Marchante", "Gianmarco Onestini"].includes(p.name))];
+  return storySection(
+    "The Eviction Story, Profiled",
+    "The two who left — and the two who survived the closest calls",
+    renderGhvip9ProfileBlocks(poll, people, "one housemate has been evicted and the infiltrada has left; thirteen contestants remain and the next eviction is on Thursday 10 December. This page's Open Poll is fan sentiment only."),
+  );
+}
+
+function renderGhvip9PredictionSections() {
+  return (
+    storySection(
+      "Quick Answer",
+      "The Top 5, ranked on the show's own published voting record",
+      `<p><strong>VisitBest's Top 5 for the GH VIP 9 title: 1. Paloma González, 2. Gianmarco Onestini, 3. Karmele Marchante, 4. Raquel Bollo, 5. Arturo Requejo.</strong> The ranking is built on the only hard popularity evidence a young season produces — the audience-favourite result, the season's one completed eviction duel, and the published blind percentages from the save votes — not on unofficial fan polls, which anyone can flood and which do not decide anything.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Rank</th><th>Contender</th><th>The evidence</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>1</strong></td><td><strong>Paloma González</strong></td><td>Named the house's audience favourite in round 2 — immune, and holder of the secret save she spent on Arturo</td></tr>
+          <tr><td><strong>2</strong></td><td><strong>Gianmarco Onestini</strong></td><td>Won the season's only eviction duel: 44.9% to evict against Cristina Porta's 55.1% (3 December)</td></tr>
+          <tr><td><strong>3</strong></td><td><strong>Karmele Marchante</strong></td><td>Saved at the 6 December debate with just 7.1% of the evict vote — the lowest danger score of the season</td></tr>
+          <tr><td><strong>4</strong></td><td><strong>Raquel Bollo</strong></td><td>Never nominated; holds Belén Esteban's maletín and used it to nominate Lía directly</td></tr>
+          <tr><td><strong>5</strong></td><td><strong>Arturo Requejo</strong></td><td>The audience favourite's secret save was spent on him — the house's power rates him worth protecting</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "Why Paloma and Gianmarco Lead",
+      "An audience mandate, and a duel already won",
+      `<p>In a vote-to-evict season, the winner profile is the housemate the public least wants to remove — and the season has already published two direct measurements of exactly that. <strong>Paloma González</strong> owns the first: the audience named her the house's favourite in round 2, a public result, not a house vote. It made her immune and armed her with the secret save — power that only flows to a housemate the producers know the public backs. <strong>Gianmarco Onestini</strong> owns the second: when the season's first eviction came down to a head-to-head duel, the public kept him, 44.9% to evict against Cristina Porta's 55.1%. Surviving a duel is the strongest single result a housemate can bank this early.</p>
+    <p><strong>Karmele Marchante's</strong> 7.1% is the third measurement — in the round 2 save vote, barely one vote in fourteen wanted the 80-year-old out, a danger score no other nominated housemate has come close to. <strong>Raquel Bollo</strong> has no public score yet, which cuts both ways; she makes the five on positioning — never nominated, holding the maletín, and visibly central to the house's alliances. <strong>Arturo Requejo</strong> completes the five because of where Paloma spent her save: the best-informed player in the house chose to protect him.</p>
+    <p><strong>Who is not here, and why:</strong> this week's three nominados — Corbacho, Náyades and Robert — carry a blind 49.6% between them from the save vote, and until Thursday's result separates them, that is evidence against, not for. Raquel Mosquera and Pipi Estrada survived round 1 through the saves, but the published numbers of that round were about Cristina's danger, not their strength.</p>`
+    ) +
+    storySection(
+      "The Case Against the Favourite",
+      "Why an early Top 5 in a vote-to-evict season is a lead, not a lock",
+      `<p>Vote-to-evict formats punish visibility as seasons lengthen: the audience favourite of week three is the threat everyone nominates by week eight, and Paloma González's game now carries two targets — the revealed save, and the sanction storyline the show has already built around it. Gianmarco Onestini's duel win, meanwhile, is a double-edged record: the public kept him, but 44.9% of voters in a two-person vote wanted him out, a high base of opposition for a finalist to carry. And the season's quietest players — Katrin Ortega, Raquel Mosquera, Pipi Estrada — have no published public score at all, which in this format often means no organised opposition either. The Top 5 above is the evidence as it stands on 8 December; GH VIP seasons are long, and the February endgame will be played by housemates who pace their exposure. This page re-ranks after every published vote.</p>`
+    ) +
+    storySection(
+      "What Would Change This Ranking",
+      "Thursday's eviction is the next hard evidence",
+      `<ul>
+      <li><strong>Thursday's eviction (10 December):</strong> whoever survives between Corbacho, Náyades and Robert banks a duel win of their own — and the published percentages will show by how much.</li>
+      <li><strong>The next audience-favourite result:</strong> a repeat win for Paloma would harden her lead; a first win for anyone else rewrites this list.</li>
+      <li><strong>Paloma's sanction:</strong> she cannot nominate in the next round after revealing her save — watch whether the house turns that into a storyline against her.</li>
+      <li><strong>The endgame:</strong> the finale date has not been announced (the season is expected to run about three months from 18 November, pointing to February 2027), and the prize is €100,000. In this format the final is decided by the public vote — duel form all season long.</li>
+    </ul>
+    <p>This page is re-ranked after every published public vote. The Open Poll above is VisitBest's own fan poll — audience sentiment only; it does not decide the winner and is never presented as the show's result.</p>`
+    ) +
+    storySection(
+      "Keep Reading",
+      "More GH VIP 9 on VisitBest",
+      `<ul>
+      <li><a href="/gran-hermano-vip-9-voting/"><strong>GH VIP 9 voting</strong></a> — Thursday's nominados and the vote-to-evict guide.</li>
+      <li><a href="/gran-hermano-vip-9-evictions/"><strong>GH VIP 9 evictions</strong></a> — every eviction and exit, with dates.</li>
+      <li><a href="/gran-hermano-vip-9-contestants/"><strong>GH VIP 9 contestants</strong></a> — all 14 official housemates, with ages, backgrounds and status.</li>
+      <li><a href="/gran-hermano-vip-9/"><strong>GH VIP 9 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
+    </ul>`
+    )
+  );
+}
+
+function renderGhvip9PredictionProfiles(poll) {
+  const people = GHVIP9_PROFILES.filter((p) => ["Paloma González", "Gianmarco Onestini", "Karmele Marchante", "Raquel Bollo", "Arturo Requejo"].includes(p.name));
+  return storySection(
+    "The Top 5, Profiled",
+    "Why each contender makes the list",
+    renderGhvip9ProfileBlocks(poll, people, "the prediction is re-ranked after every published public vote. This page's Open Poll is fan sentiment only; the winner is decided by the official public vote at the final."),
+  );
+}
+
+function ghvip9FaqShell(title, items) {
+  return `<section class="bb-faq-section">
+    <div class="bb-section-head">
+      <p class="eyebrow">Frequently Asked Questions</p>
+      <h2>${title}</h2>
+    </div>
+    <div class="bb-faq-grid">
+      ${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}>
+        <summary>${q}</summary>
+        <div class="bb-faq-body">
+          <p>${a}</p>
+        </div>
+      </details>`).join("\n      ")}
+    </div>
+  </section>`;
+}
+
+function renderGhvip9HubFaq() {
+  return ghvip9FaqShell("Gran Hermano VIP 9 FAQs", [
+    ["What is Gran Hermano VIP 9?", "It is the ninth celebrity season of Gran Hermano, Spain's Big Brother, on Telecinco. It premiered on Wednesday 18 November 2026 at 21:45, is hosted by Jorge Javier Vázquez (Thursday galas) and Ion Aramendi (Sunday debates), and is played in the Tres Cantos house in Madrid for a €100,000 prize."],
+    ["How many housemates are left in GH VIP 9?", "Thirteen of the 14 official contestants. Cristina Porta is the only evictee so far (3 December 2026). Belén Esteban also left, on 25 November — but she was the infiltrada on a secret mission, never an official contestant."],
+    ["When are the GH VIP 9 galas and debates?", "The eviction galas air on Thursdays at 21:45 on Telecinco with Jorge Javier Vázquez; the debates air on Sundays at 22:00 with Ion Aramendi (preview 21:30 on Mediaset Infinity). The 24-hour live feed runs on Mediaset Infinity."],
+    ["How does official voting work in GH VIP 9?", "It is free and vote-to-evict: open the Mediaset Infinity app, log in, press VOTA and choose the housemate you want OUT. The nominee with the most votes to leave is expelled (expulsado). A per-round limit applies and votes count after anti-fraud validation."],
+    ["When is the GH VIP 9 finale, and what is the prize?", "The finale date has not been announced; the season is expected to run about three months from 18 November 2026, which points to around February 2027. The prize is €100,000."],
+    ["Why does one housemate have no photo?", "VisitBest publishes only verified photographs of the correct person. Lía Romero stays photo-less for now: after a wide search, no portrait of her could be verified against an independent labelled reference — three candidates turned out to be three different people. A verified photo will be added if one becomes available."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is free in the Mediaset Infinity app."],
+  ]);
+}
+
+function renderGhvip9VotingFaq() {
+  return ghvip9FaqShell("GH VIP 9 Voting FAQs", [
+    ["Who is nominated for this week's eviction in GH VIP 9?", "Three housemates are nominados for the gala of Thursday 10 December 2026: Carlos Corbacho, chosen by his own group; Náyades Lospitao, nominated when her pair could not agree a name; and Robert Mendoza, who volunteered for his group. Arturo Requejo was secretly saved by Paloma González, and Karmele Marchante was saved at the 6 December debate with 7.1% of the evict vote."],
+    ["Has this week's eviction result been announced?", "No — the gala airs on Thursday 10 December at 21:45 on Telecinco, so the result is pending. This page is updated after the show. Any site naming this week's expulsado before the gala is guessing."],
+    ["How do I vote in Gran Hermano VIP 9?", "Voting is free and vote-to-evict in the Mediaset Infinity app: open the app, log in or register, press VOTA, choose the housemate you want OUT and confirm. The nominee with the most votes to leave is expelled. A per-round limit applies, and votes count after anti-fraud validation."],
+    ["Is GH VIP 9 voting to save or to evict?", "To evict (expulsar). This season the public votes for the housemate they want OUT of the house — se vota para expulsar, no para salvar — the opposite framing to vote-to-save seasons."],
+    ["Why was Paloma González sanctioned?", "Paloma was immune as the house's audience favourite and secretly saved Arturo Requejo from the nomination list. After she revealed the save, the show sanctioned her: she cannot nominate in the next round."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is free in the Mediaset Infinity app."],
+  ]);
+}
+
+function renderGhvip9ContestantsFaq() {
+  return ghvip9FaqShell("GH VIP 9 Contestants FAQs", [
+    ["How many contestants joined Gran Hermano VIP 9 — 14 or 15?", "Fourteen official contestants: twelve confirmed by Telecinco before launch, plus two surprise launch-night entries, Nacho de Borbón and Lía Romero. The '15' in some launch coverage counts Belén Esteban, who entered as an infiltrada on a secret mission and was never a contestant — the season is '14+1'."],
+    ["Who has left GH VIP 9?", "Two people: Cristina Porta, evicted by the public vote on 3 December 2026 (Day 16), and Belén Esteban, whose infiltrada mission ended on 25 November (Day 8) when she declined to become an official contestant. Thirteen contestants remain."],
+    ["Who is the oldest and youngest housemate?", "Karmele Marchante is the edition's veteran at 80; Náyades Lospitao is the youngest at 22."],
+    ["Who hosts Gran Hermano VIP 9?", "Jorge Javier Vázquez hosts the Thursday galas and Ion Aramendi the Sunday debates. Adara Molinero presents the companion show GH: Al otro lado de la casa on Mediaset Infinity."],
+    ["Why does Carlos Corbacho have no age listed?", "His age has not been published in the season's cast coverage checked for this page, so VisitBest prints 'Not published' rather than guess."],
+    ["Why does Lía Romero have no photo?", "VisitBest publishes only verified photographs of the correct person. After a wide search across news, official and social sources, no portrait of Lía could be verified against an independent labelled reference — the candidates found were three different people. She stays photo-less rather than risk a wrong face."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is free in the Mediaset Infinity app."],
+  ]);
+}
+
+function renderGhvip9EvictionsFaq() {
+  return ghvip9FaqShell("GH VIP 9 Evictions FAQs", [
+    ["Who was evicted first from GH VIP 9?", "Cristina Porta, on Thursday 3 December 2026 (Day 16), with 55.1% of the vote to evict in the final duel against Gianmarco Onestini, who survived on 44.9%."],
+    ["Was Belén Esteban evicted?", "No. Belén Esteban was never an official contestant: she entered as the infiltrada on a secret mission, and on 25 November 2026 she declined to become a contestant and left the house. She returned on 3 December to confess the role."],
+    ["What was the maletín?", "The briefcase Belén Esteban handed to Raquel Bollo during the infiltrada week. Raquel used it at the first nominations to put Lía Romero directly on the nomination list."],
+    ["Who is nominated for the next eviction?", "Carlos Corbacho, Náyades Lospitao and Robert Mendoza face the gala of Thursday 10 December 2026. Karmele Marchante was saved at the 6 December debate with 7.1% of the evict vote, and Arturo Requejo was secretly saved by Paloma González."],
+    ["How are GH VIP 9 evictions decided?", "By a free public vote to evict in the Mediaset Infinity app: the nominee with the most votes to leave is expelled (expulsado) at the Thursday gala. Some rounds include saves at the Sunday debate, as this page records."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is free in the Mediaset Infinity app."],
+  ]);
+}
+
+function renderGhvip9PredictionFaq() {
+  return ghvip9FaqShell("GH VIP 9 Winner Prediction FAQs", [
+    ["Who is predicted to win Gran Hermano VIP 9?", "On the evidence of the show's published voting record, Paloma González leads VisitBest's Top 5 — she was named the house's audience favourite — ahead of Gianmarco Onestini, Karmele Marchante, Raquel Bollo and Arturo Requejo."],
+    ["What is the prediction based on?", "The audience-favourite result, the season's completed eviction duel (Gianmarco 44.9% against Cristina Porta's 55.1%) and the published blind percentages from the save votes (Karmele saved with 7.1%). Unofficial fan polls are not used, because they can be flooded and do not decide anything."],
+    ["When is the GH VIP 9 finale and what is the prize?", "The finale date has not been announced; the season is expected to run about three months from 18 November 2026, pointing to around February 2027. The prize is €100,000."],
+    ["Could one of this week's nominees still win?", "Yes — whoever survives Thursday's eviction between Corbacho, Náyades and Robert banks a duel win of their own. The prediction is re-ranked after every published public vote, starting with the 10 December gala."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. The winner is decided by the official public vote in the Mediaset Infinity app."],
+  ]);
+}
+
 function renderVotingHubSections() {
   const week14 = pollBySlug.get("bigg-boss-20-voting-week-14");
   const winnerRace = pollBySlug.get("who-will-win-bigg-boss-20");
@@ -11247,8 +11862,8 @@ function renderVotingHubSections() {
     ) +
     storySection(
       "Big Brother Around the World",
-      "Big Brother beyond India — the Philippines, Kosovo and Albania",
-      `<p>VisitBest now follows Big Brother beyond the Indian editions. The first international season covered is <strong>Pinoy Big Brother: Collab 3.0</strong> in the Philippines — the GMA x ABS-CBN season where celebrity and regular housemates compete together as Kapuso and Kapamilya teams, with vote-to-save decided on the Maya app. Twenty housemates remain and the third eviction is on Saturday 12 December 2026. Now joined by <strong>Big Brother VIP Kosova 5</strong> in Kosovo — the Klan Kosova celebrity season, with vote-to-save by SMS and online. Eighteen housemates remain — Prime 12 on 7 December brought no eviction, after Edita Abazi walked — and the next eviction is at Prime 13 on Friday 11 December 2026. And now <strong>Big Brother VIP Albania 6</strong> joins the coverage before it even starts — Top Channel has set the premiere for Sunday 20 December 2026, with Ledion Liço hosting; the cast is still to be announced.</p>
+      "Big Brother beyond India — the Philippines, Kosovo, Albania and Spain",
+      `<p>VisitBest now follows Big Brother beyond the Indian editions. The first international season covered is <strong>Pinoy Big Brother: Collab 3.0</strong> in the Philippines — the GMA x ABS-CBN season where celebrity and regular housemates compete together as Kapuso and Kapamilya teams, with vote-to-save decided on the Maya app. Twenty housemates remain and the third eviction is on Saturday 12 December 2026. Now joined by <strong>Big Brother VIP Kosova 5</strong> in Kosovo — the Klan Kosova celebrity season, with vote-to-save by SMS and online. Eighteen housemates remain — Prime 12 on 7 December brought no eviction, after Edita Abazi walked — and the next eviction is at Prime 13 on Friday 11 December 2026. And now <strong>Big Brother VIP Albania 6</strong> joins the coverage before it even starts — Top Channel has set the premiere for Sunday 20 December 2026, with Ledion Liço hosting; the cast is still to be announced. And now <strong>Gran Hermano VIP 9</strong> in Spain — Telecinco's celebrity season, running since 18 November 2026 with a free vote-to-evict in the Mediaset Infinity app. Thirteen housemates remain and the next expulsado is decided at the gala on Thursday 10 December 2026.</p>
       <div class="bb-steps-grid">
         <a class="bb-step-card" href="/pinoy-big-brother-collab-3/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">PBB</div>
@@ -11267,6 +11882,12 @@ function renderVotingHubSections() {
           <h3>Big Brother VIP Albania 6 · Albania — Pre-Launch</h3>
           <p>The Albania 6 pre-launch hub — the confirmed premiere on Sunday 20 December 2026, the format and glossary, the cast-TBA page, and every past winner.</p>
           <p style="margin-top:0.5rem;"><strong>Open the BBVA 6 hub →</strong></p>
+        </a>
+        <a class="bb-step-card" href="/gran-hermano-vip-9/" style="display:block;text-decoration:none;color:inherit;">
+          <div class="bb-step-num">GHVIP</div>
+          <h3>Gran Hermano VIP 9 · Spain</h3>
+          <p>The GH VIP 9 hub — Thursday's eviction vote, all 14 contestants, the eviction record with the infiltrada story, and the winner prediction.</p>
+          <p style="margin-top:0.5rem;"><strong>Open the GH VIP 9 hub →</strong></p>
         </a>
       </div>
       ${HUB_DISCLAIMER_BOX}`,
@@ -18499,7 +19120,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug)) ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug)) ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -18561,7 +19182,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionSections() : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubSections() : ""}${poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersProfiles(poll) : ""}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionSections() : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubSections() : ""}${poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsSections() : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsSections() : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionSections() : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionProfiles(poll) : ""}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -18583,13 +19204,13 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("after-leaderboard", "Advertisement")}
 
-    ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug)) ? "" : renderJioCinemaGuide()}
+    ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug)) ? "" : renderJioCinemaGuide()}
 
     ${renderOpenPollDisclaimer(poll)}
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : renderFaqSection(poll)}
   </div>
   `;
 }
