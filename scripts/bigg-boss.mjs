@@ -2709,10 +2709,11 @@ export const polls = [
   },
   {
     slug: "big-brother-vip-kosova-5",
+    image: "/assets/bb-kosova5/cover-hub.jpg",
     title: "Big Brother VIP Kosova 5 — Voting, Contestants, Evictions & Winner Prediction | VisitBest",
     h1: "Big Brother VIP Kosova 5 — Voting, Contestants, Evictions & Updates",
-    lead: "Big Brother VIP Kosova 5 is the fifth season of Kosovo's celebrity Big Brother, on Klan Kosova with hosts Alaudin Hamiti and Jonida Vokshi. The season premiered on Friday 30 October 2026 at 21:00 — the house itself opened a day earlier, on 29 October — with live Prime shows every Monday and Friday at 21:00 and the companion show Big Talk Kosova. Twenty-one housemates entered at the launch and six more have joined since, 27 in total; six have been evicted and three have walked, so 18 remain. Tonight, Monday 7 December (Day 40), Anjeza Gubetini, Sharr Braina and Shqiponja Mustafaj face the public vote. Official voting is vote-to-save, by SMS and online at vote.klankosova.tv. This hub page links VisitBest's Kosova 5 coverage: the voting page for tonight's eviction, the full contestants list, the eviction and walk record, and the winner prediction. VisitBest publishes no photos of this season's housemates — no verified portraits are available to us — so these pages are text-only rather than risk a wrong face.",
-    heroBadge: "BIG BROTHER VIP KOSOVA 5 · 18 HOUSEMATES REMAIN",
+    lead: "Big Brother VIP Kosova 5 is the fifth season of Kosovo's celebrity Big Brother, on Klan Kosova with hosts Alaudin Hamiti and Jonida Vokshi. The season premiered on Friday 30 October 2026 at 21:00 — the house itself opened a day earlier, on 29 October — with live Prime shows every Monday and Friday at 21:00 and the companion show Big Talk Kosova. Twenty-one housemates entered at the launch and seven more have joined since, 28 in total — the latest is Donika, who entered on Day 38 (5 December); six have been evicted and three have walked, so 19 remain. Tonight, Monday 7 December (Day 40), Anjeza Gubetini, Sharr Braina and Shqiponja Mustafaj face the public vote. Official voting is vote-to-save, by SMS and online at vote.klankosova.tv. This hub page links VisitBest's Kosova 5 coverage: the voting page for tonight's eviction, the full contestants list, the eviction and walk record, and the winner prediction. VisitBest now publishes verified photographs of 16 of the season's housemates and both hosts across these pages — every portrait identity-checked against an independent source; housemates without a verified photo stay photo-less rather than risk a wrong face.",
+    heroBadge: "BIG BROTHER VIP KOSOVA 5 · 19 HOUSEMATES REMAIN",
     leaderNote: "Open Poll leader right now: Nichi — fan votes only, never the official result",
     pollType: "bbvk5",
     question: "Who is your early favourite to win Big Brother VIP Kosova 5?",
@@ -2722,12 +2723,13 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Kosova 5 hub: voting, contestants, evictions and winner prediction for the Klan Kosova season — 27 housemates, 18 remain, Anjeza, Sharr and Shqiponja face tonight's vote-to-save, primes Mondays and Fridays at 21:00.",
+    metaDesc: "Big Brother VIP Kosova 5 hub: voting, contestants, evictions and winner prediction for the Klan Kosova season — 28 housemates, 19 remain, Anjeza, Sharr and Shqiponja face tonight's vote-to-save, primes Mondays and Fridays at 21:00.",
     factCardsTitle: "Kosova 5 — key facts",
-    factCards: [{"name": "🗳️ The season right now", "rows": [["Housemates left", "18 of 27"], ["Facing tonight's vote (7 Dec)", "Anjeza Gubetini · Sharr Braina · Shqiponja Mustafaj"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Finale", "Not announced — expected early–mid February 2027 on past seasons' length"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "Friday 30 October 2026, 21:00 (house opened 29 October)"], ["Watch on", "Klan Kosova · live feed on Artmotion, NimiTV and TVALB"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Companion show", "Big Talk Kosova"], ["Prize", "€200,000 at launch — reported down to €160,000 after in-house reductions"]]}],
+    factCards: [{"name": "🗳️ The season right now", "rows": [["Housemates left", "19 of 28"], ["Facing tonight's vote (7 Dec)", "Anjeza Gubetini · Sharr Braina · Shqiponja Mustafaj"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Finale", "Not announced — expected early–mid February 2027 on past seasons' length"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "Friday 30 October 2026, 21:00 (house opened 29 October)"], ["Watch on", "Klan Kosova · live feed on Artmotion, NimiTV and TVALB"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Companion show", "Big Talk Kosova"], ["Prize", "€200,000 at launch — reported down to €160,000 after in-house reductions"]]}],
   },
   {
     slug: "big-brother-vip-kosova-5-voting",
+    image: "/assets/bb-kosova5/cover-voting.jpg",
     title: "Big Brother VIP Kosova 5 Voting — Anjeza, Sharr & Shqiponja Face Tonight's Eviction | VisitBest",
     h1: "Big Brother VIP Kosova 5 Voting — Tonight's Eviction: Anjeza, Sharr & Shqiponja",
     lead: "Three housemates face the public vote at tonight's Prime — Monday 7 December 2026, 21:00 on Klan Kosova (Day 40) — and the result is still pending: the show has not aired yet. Shqiponja Mustafaj was automatically nominated by Big Brother as a punishment, after language towards Anjeza Gubetini that Big Brother called unacceptable at Prime 10; she has said the remark was a mistake. Sharr Braina was automatically nominated after finishing last in the public vote for the week's captain between Days 33 and 36, which Vjollca Haxhiu won. Anjeza Gubetini completes the trio — she was voted on Day 5 to face every regular eviction of the season and has survived every public vote so far. Official voting is vote-to-save: by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) or online at vote.klankosova.tv. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
@@ -2743,14 +2745,15 @@ export const polls = [
     buttonIcon: "🗳️",
     metaDesc: "Big Brother VIP Kosova 5 voting for the eviction of Monday 7 December 2026: Anjeza Gubetini, Sharr Braina and Shqiponja Mustafaj face the vote-to-save — how official SMS and online voting at vote.klankosova.tv works, and the VisitBest Open Poll.",
     factCardsTitle: "Tonight's eviction — key facts",
-    factCards: [{"name": "🗳️ Tonight's vote at a glance", "rows": [["Prime", "Monday 7 December 2026, 21:00 on Klan Kosova (Day 40)"], ["Nominees", "Anjeza Gubetini · Sharr Braina · Shqiponja Mustafaj"], ["Shqiponja", "Automatically nominated by Big Brother — punishment (unacceptable language towards Anjeza)"], ["Sharr", "Automatically nominated — fewest votes in the captain public vote (Days 33–36)"], ["Result", "Pending — decided live at tonight's Prime"], ["Official vote", "Vote to save — SMS or vote.klankosova.tv"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Housemates left", "18"], ["Primes", "Mondays and Fridays at 21:00"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
+    factCards: [{"name": "🗳️ Tonight's vote at a glance", "rows": [["Prime", "Monday 7 December 2026, 21:00 on Klan Kosova (Day 40)"], ["Nominees", "Anjeza Gubetini · Sharr Braina · Shqiponja Mustafaj"], ["Shqiponja", "Automatically nominated by Big Brother — punishment (unacceptable language towards Anjeza)"], ["Sharr", "Automatically nominated — fewest votes in the captain public vote (Days 33–36)"], ["Result", "Pending — decided live at tonight's Prime"], ["Official vote", "Vote to save — SMS or vote.klankosova.tv"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Housemates left", "19"], ["Primes", "Mondays and Fridays at 21:00"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
   },
   {
     slug: "big-brother-vip-kosova-5-contestants",
-    title: "Big Brother VIP Kosova 5 Contestants — All 27 Housemates | VisitBest",
-    h1: "Big Brother VIP Kosova 5 Contestants — All 27 Housemates",
-    lead: "Twenty-seven housemates have entered the Big Brother VIP Kosova 5 house. Three — Arlinda Morina, Nichi and Antoneta Koçi — moved in a day early, on 29 October 2026 (Day 1); the rest of the 21 launch housemates followed on Day 2. Edita Abazi and Erik Birko joined on Day 16, Valdrina Haziri on Day 26 as her husband Valdet's 2-in-1 partner, and Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33. Six housemates have been evicted and three have walked, leaving 18 still competing. The full list, with ages, what each housemate is known for, entry and exit days and current status, is on this page.",
-    heroBadge: "BBVK 5 · 27 HOUSEMATES · 18 REMAIN",
+    image: "/assets/bb-kosova5/cover-contestants.jpg",
+    title: "Big Brother VIP Kosova 5 Contestants — All 28 Housemates | VisitBest",
+    h1: "Big Brother VIP Kosova 5 Contestants — All 28 Housemates",
+    lead: "Twenty-eight housemates have entered the Big Brother VIP Kosova 5 house. Three — Arlinda Morina, Nichi and Antoneta Koçi — moved in a day early, on 29 October 2026 (Day 1); the rest of the 21 launch housemates followed on Day 2. Edita Abazi and Erik Birko joined on Day 16, Valdrina Haziri on Day 26 as her husband Valdet's 2-in-1 partner, and Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33. Donika, a model, became the newest entrant on Day 38 (5 December). Six housemates have been evicted and three have walked, leaving 19 still competing. The full list, with ages, what each housemate is known for, entry and exit days and current status, is on this page.",
+    heroBadge: "BBVK 5 · 28 HOUSEMATES · 19 REMAIN",
     leaderNote: "Open Poll leader right now: Nichi — fan votes only, never the official result",
     pollType: "bbvk5",
     question: "Who is your favourite Big Brother VIP Kosova 5 housemate?",
@@ -2760,12 +2763,13 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Kosova 5 contestants: all 27 housemates listed — ages, what they are known for, entry and exit days and who is still in the house, plus the six evicted and three who walked.",
+    metaDesc: "Big Brother VIP Kosova 5 contestants: all 28 housemates listed — ages, what they are known for, entry and exit days and who is still in the house, plus the six evicted and three who walked.",
     factCardsTitle: "The cast — key facts",
-    factCards: [{"name": "👥 The cast at a glance", "rows": [["Entered in total", "27 housemates"], ["Launch", "21 housemates — 3 on Day 1 (29 Oct), the rest on Day 2"], ["Late entries", "Edita Abazi & Erik Birko (Day 16) · Valdrina Haziri (Day 26) · Esmeralda Avdo, Gjergj Krasniqi & Shkurta Rrusta (Day 33)"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri"], ["Still in the house", "18"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"]]}],
+    factCards: [{"name": "👥 The cast at a glance", "rows": [["Entered in total", "28 housemates"], ["Launch", "21 housemates — 3 on Day 1 (29 Oct), the rest on Day 2"], ["Late entries", "Edita Abazi & Erik Birko (Day 16) · Valdrina Haziri (Day 26) · Esmeralda Avdo, Gjergj Krasniqi & Shkurta Rrusta (Day 33) · Donika (Day 38)"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri"], ["Still in the house", "19"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"]]}],
   },
   {
     slug: "big-brother-vip-kosova-5-evictions",
+    image: "/assets/bb-kosova5/cover-evictions.jpg",
     title: "Big Brother VIP Kosova 5 Evictions — Dion, Rron, Olga, Adrian, Jona & Erik | VisitBest",
     h1: "Big Brother VIP Kosova 5 Evictions — Full Exit Record With Walks",
     lead: "Nine housemates have left the Big Brother VIP Kosova 5 house: six evicted by the public vote and three who walked. Dion Mala was first out, on 6 November (Day 9), with the fewest save votes of nine nominees. Rron Isufi followed on 13 November (Day 16) when every housemate faced the vote, Olga Grigorieva on 16 November (Day 19) in an open televote, Adrian Kalanderi on 20 November (Day 23) and Fatjona Krasniqi on 23 November (Day 26). Erik Birko, a Day 16 entrant, was evicted on 27 November (Day 30) from six nominees. Behare Maksutaj walked on 10 November (Day 13) for a family emergency, Valdrina Haziri on 30 November (Day 33) and her husband Valdet Haziri on 3 December (Day 36) for health reasons. There has been no eviction in December yet — the next is tonight, Monday 7 December. Every exit, with dates and days, is recorded on this page.",
@@ -2785,6 +2789,7 @@ export const polls = [
   },
   {
     slug: "big-brother-vip-kosova-5-winner-prediction",
+    image: "/assets/bb-kosova5/cover-prediction.jpg",
     title: "Big Brother VIP Kosova 5 Winner Prediction — Top 5 Contenders | VisitBest",
     h1: "Big Brother VIP Kosova 5 Winner Prediction — The Top 5 Contenders",
     lead: "No finale date has been announced for Big Brother VIP Kosova 5 — past seasons ran 99 to 106 days, which points to early–mid February 2027 — so any winner prediction has to be built on published evidence, not noise. The hardest evidence available is the show's own Viewers' Favourite votes recorded in the nominations table: Bleon “Nichi” Krasniqi is the only housemate named Viewers' Favourite twice (Day 12 and Day 19). Arlinda Morina was Viewers' Favourite on Day 26 and then won a solo public vote on whether she could stay. Vjollca Haxhiu won the most recent public vote, the captain vote between Days 33 and 36. Anjeza Gubetini was voted to face every regular eviction and has survived every one so far. VisitBest's Top 5 on that evidence: Nichi, Arlinda Morina, Vjollca Haxhiu, Anjeza Gubetini and Akil Varfi. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
@@ -2800,7 +2805,7 @@ export const polls = [
     buttonIcon: "🗳️",
     metaDesc: "Big Brother VIP Kosova 5 winner prediction: the Top 5 contenders ranked on the show's published Viewers' Favourite votes and survival record — Nichi, Arlinda Morina, Vjollca Haxhiu, Anjeza Gubetini and Akil Varfi — plus the VisitBest Open Poll.",
     factCardsTitle: "Winner race — key facts",
-    factCards: [{"name": "🏆 The Top 5 at a glance", "rows": [["1. Bleon “Nichi” Krasniqi", "Viewers' Favourite twice — Day 12 and Day 19"], ["2. Arlinda Morina", "Viewers' Favourite on Day 26; won her solo stay-or-go public vote"], ["3. Vjollca Haxhiu", "Most votes in the captain public vote (Days 33–36)"], ["4. Anjeza Gubetini", "Voted to face every regular eviction — and still in the house"], ["5. Akil Varfi", "Survived the public votes of Week 1, Day 23 and Day 26"], ["Finale / prize", "Finale date not announced; prize €200,000 at launch, reported at €160,000 after reductions"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Housemates left", "18"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
+    factCards: [{"name": "🏆 The Top 5 at a glance", "rows": [["1. Bleon “Nichi” Krasniqi", "Viewers' Favourite twice — Day 12 and Day 19"], ["2. Arlinda Morina", "Viewers' Favourite on Day 26; won her solo stay-or-go public vote"], ["3. Vjollca Haxhiu", "Most votes in the captain public vote (Days 33–36)"], ["4. Anjeza Gubetini", "Voted to face every regular eviction — and still in the house"], ["5. Akil Varfi", "Survived the public votes of Week 1, Day 23 and Day 26"], ["Finale / prize", "Finale date not announced; prize €200,000 at launch, reported at €160,000 after reductions"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Housemates left", "19"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
   },
   {
     slug: "big-brother-vip-albania-6",
@@ -3085,6 +3090,12 @@ function renderOpenPollDisclaimer(poll) {
     return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
     <h2>Open Poll</h2>
     <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting, where opened by the show, is only through the Maya app — vote to save at ₱1.00 per vote, as announced by GMA Network and ABS-CBN during the episode.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+  </section>`;
+  }
+  if (poll && poll.pollType === "bbvk5") {
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting, where opened by the show, is only by SMS — Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144 — and online at vote.klankosova.tv (vote to save), as announced on Klan Kosova during the episode.</strong> Please do not treat VisitBest poll percentages as official results.</p>
   </section>`;
   }
   return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
@@ -3654,7 +3665,7 @@ function renderLeaderboard(poll) {
         <h2>${poll.textOptions ? "Open Poll – How Readers Are Voting" : "Open Poll – Audience Sentiment Standings"}</h2>
         <p>${poll.textOptions ? "How the options in the VisitBest Open Poll on this page are ranked by votes cast here." : "Ranking of housemates by votes cast in the VisitBest Open Poll on this page."} Figures are VisitBest Open Poll votes only — they are not official Bigg Boss votes and do not decide evictions.</p>
         <div class="bb-disclaimer-box" style="background:#fff8e6; border:1px solid #ffd591; padding:0.6rem 1rem; border-radius:8px; font-size:0.85rem; margin-top:0.6rem; color:#873800;">
-          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. ${poll.pollType === "pbb-collab3" ? "Official Pinoy Big Brother voting, where opened by the show, is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : "Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air."}
+          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. ${poll.pollType === "pbb-collab3" ? "Official Pinoy Big Brother voting, where opened by the show, is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : poll.pollType === "bbvk5" ? "Official Big Brother VIP Kosova voting, where opened by the show, is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv — vote to save, as announced on air." : "Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air."}
         </div>
       </div>
     </div>
@@ -10224,33 +10235,34 @@ function renderPbb3PredictionFaq() {
 const BBVK5_SLUGS = ["big-brother-vip-kosova-5", "big-brother-vip-kosova-5-voting", "big-brother-vip-kosova-5-contestants", "big-brother-vip-kosova-5-evictions", "big-brother-vip-kosova-5-winner-prediction"];
 
 const BBVK5_PROFILES = [
-  { name: "Bleon “Nichi” Krasniqi", age: 23, known: "Rapper", entered: "Day 1", exited: "—", status: "In the house", note: "One of the three housemates who entered a day early, on 29 October. Nichi is the season's most proven public favourite: the viewers named him their favourite on Day 12 and again on Day 19, the only housemate to top that vote twice." },
-  { name: "Arlinda Morina", age: 43, known: "Film director", entered: "Day 1", exited: "—", status: "In the house", note: "Film director known as “Liki”, and another Day 1 entrant. Arlinda was the Viewers' Favourite on Day 26, and when rule-breaking later put her to a solo public vote on whether she could stay, the public voted for her to remain." },
-  { name: "Antoneta Koçi", age: 33, known: "Reality TV star & television presenter", entered: "Day 1", exited: "—", status: "In the house", note: "Reality TV star and presenter, the third of the Day 1 early entrants. Antoneta faced the season's first public vote in Week 1 and the all-housemate votes of Days 16 and 19, and came through all of them." },
-  { name: "Akil Varfi", age: 28, known: "Actor & comedian", entered: "Day 2", exited: "—", status: "In the house", note: "Actor and comedian from Shkodër. Akil is one of the season's great survivors: he faced the public vote in Week 1, again on Day 23 and again on Day 26, and was saved every time. House captain Bejta also used an extra nomination on him in Week 4 — he survived that vote too." },
-  { name: "Anjeza Gubetini", age: 22, known: "Television presenter", entered: "Day 2", exited: "—", status: "Nominated — faces tonight's vote", note: "Television presenter carrying the season's hardest twist: on Day 5 the public voted for her to face every regular eviction. She has survived every vote so far — Week 1, Day 23, Day 26 and Day 30 — and faces the public again tonight." },
+  { name: "Bleon “Nichi” Krasniqi", photo: "/assets/bb-kosova5/nichi-krasniqi.webp", age: 23, known: "Rapper", entered: "Day 1", exited: "—", status: "In the house", note: "One of the three housemates who entered a day early, on 29 October. Nichi is the season's most proven public favourite: the viewers named him their favourite on Day 12 and again on Day 19, the only housemate to top that vote twice." },
+  { name: "Arlinda Morina", photo: "/assets/bb-kosova5/arlinda-morina.webp", age: 43, known: "Film director", entered: "Day 1", exited: "—", status: "In the house", note: "Film director known as “Liki”, and another Day 1 entrant. Arlinda was the Viewers' Favourite on Day 26, and when rule-breaking later put her to a solo public vote on whether she could stay, the public voted for her to remain." },
+  { name: "Antoneta Koçi", photo: "/assets/bb-kosova5/antoneta-koci.webp", age: 33, known: "Reality TV star & television presenter", entered: "Day 1", exited: "—", status: "In the house", note: "Reality TV star and presenter, the third of the Day 1 early entrants. Antoneta faced the season's first public vote in Week 1 and the all-housemate votes of Days 16 and 19, and came through all of them." },
+  { name: "Akil Varfi", photo: "/assets/bb-kosova5/akil-varfi.webp", age: 28, known: "Actor & comedian", entered: "Day 2", exited: "—", status: "In the house", note: "Actor and comedian from Shkodër. Akil is one of the season's great survivors: he faced the public vote in Week 1, again on Day 23 and again on Day 26, and was saved every time. House captain Bejta also used an extra nomination on him in Week 4 — he survived that vote too." },
+  { name: "Anjeza Gubetini", photo: "/assets/bb-kosova5/anjeza-gubetini.webp", age: 22, known: "Television presenter", entered: "Day 2", exited: "—", status: "Nominated — faces tonight's vote", note: "Television presenter carrying the season's hardest twist: on Day 5 the public voted for her to face every regular eviction. She has survived every vote so far — Week 1, Day 23, Day 26 and Day 30 — and faces the public again tonight." },
   { name: "Daors Bejta", age: 30, known: "Singer", entered: "Day 2", exited: "—", status: "In the house", note: "Singer known in the house simply as Bejta. He won a task in Week 4 to become House Captain and was given the right to nominate an extra housemate — he chose Akil. Bejta survived the Day 26 public vote and remains in the house." },
   { name: "Edita Abazi", age: 37, known: "Make-up artist", entered: "Day 16", exited: "—", status: "In the house", note: "Make-up artist who entered on Day 16 with Erik Birko; as the newest housemates the pair were immune in their first round. Edita faced her first public vote on Day 30 and survived it." },
   { name: "Esmeralda Avdo", age: 33, known: "Reality TV star", entered: "Day 33", exited: "—", status: "In the house", note: "Reality TV star who entered on 30 November (Day 33) in the season's latest entry wave, alongside Gjergj Krasniqi and Shkurta Rrusta. Esmeralda has not yet faced a public vote." },
   { name: "Fatlum Dreshaj", age: 26, known: "Professional boxer", entered: "Day 2", exited: "—", status: "In the house", note: "Professional boxer. Fatlum was voted the viewers' least favourite on Day 12, which automatically nominated him — yet he is still in the house, having survived the public votes of Day 23 and Day 30 as well." },
-  { name: "Ensar “Fuego” Elshani", age: 26, known: "Rapper", entered: "Day 2", exited: "—", status: "In the house", note: "Rapper known as Fuego. In the season's prize storyline, Fuego agreed to a €5,000 cut to the grand prize in the deal that brought Donika into the house as its newest arrival, according to a production poster reported on 5 December — the prize now stands at a reported €160,000." },
+  { name: "Ensar “Fuego” Elshani", photo: "/assets/bb-kosova5/fuego-elshani.webp", age: 26, known: "Rapper", entered: "Day 2", exited: "—", status: "In the house", note: "Rapper known as Fuego. In the season's prize storyline, Fuego agreed to a €5,000 cut to the grand prize in the deal that brought Donika into the house as its newest arrival, according to a production poster reported on 5 December — the prize now stands at a reported €160,000." },
+  { name: "Donika", age: null, known: "Model", entered: "Day 38", exited: "—", status: "In the house", note: "Model who became the season's newest housemate on Day 38 (5 December 2026), entering under the prize deal in which Fuego agreed to a €5,000 cut to the grand prize — first reported by Gazeta Papirus from a production poster, and since recorded in the season's housemate table. Donika has not yet faced a public vote." },
   { name: "Gjergj “Gjak” Krasniqi", age: 33, known: "Author, actor and gigolo", entered: "Day 33", exited: "—", status: "In the house", note: "Author and actor known as Gjak, who entered on Day 33 (30 November) in the latest entry wave. He has not yet faced a public vote." },
   { name: "Kledja Muçaj", age: 26, known: "Fashion designer", entered: "Day 2", exited: "—", status: "In the house", note: "Fashion designer and stylist. Kledja has been in the house since Day 2 and has so far avoided every eviction vote's bottom place, reaching Day 40 without facing a public vote of her own." },
   { name: "Nora Tushi", age: 26, known: "Singer", entered: "Day 2", exited: "—", status: "In the house", note: "Singer who entered on Day 2. Nora has kept a comparatively quiet nomination record — she has not been put to a public vote so far — and remains in the house at Day 40." },
-  { name: "Sharr Braina", age: 26, known: "Singer", entered: "Day 2", exited: "—", status: "Nominated — faces tonight's vote", note: "Singer. Sharr was automatically nominated for tonight's eviction after receiving the fewest votes in the public vote for the week's captain held between Days 33 and 36 — the same vote Vjollca Haxhiu topped. Tonight is his first time facing an eviction vote." },
+  { name: "Sharr Braina", photo: "/assets/bb-kosova5/sharr-braina.webp", age: 26, known: "Singer", entered: "Day 2", exited: "—", status: "Nominated — faces tonight's vote", note: "Singer. Sharr was automatically nominated for tonight's eviction after receiving the fewest votes in the public vote for the week's captain held between Days 33 and 36 — the same vote Vjollca Haxhiu topped. Tonight is his first time facing an eviction vote." },
   { name: "Shkurta Rrusta", age: null, known: "Businesswoman and media personality", entered: "Day 33", exited: "—", status: "In the house", note: "Businesswoman and media personality who entered on Day 33 (30 November) with Esmeralda Avdo and Gjergj Krasniqi. Shkurta has not yet faced a public vote." },
-  { name: "Shqiponja Mustafaj", age: 26, known: "Social media personality", entered: "Day 2", exited: "—", status: "Nominated — faces tonight's vote", note: "Social media personality from Drenas. Shqiponja was automatically nominated by Big Brother as a punishment for language towards Anjeza Gubetini that Big Brother called unacceptable at Prime 10; she said the term was a mistake and the two later talked it through. She survived the Day 30 public vote and faces tonight's vote." },
-  { name: "Vjollca Haxhiu", age: 52, known: "Singer", entered: "Day 2", exited: "—", status: "In the house", note: "Singer and the house's most senior housemate at 52. Vjollca won the public vote for the week's captain between Days 33 and 36 with the most votes, and the nominations table records her as the latest Viewers' Favourite. She survived the Day 26 public vote." },
-  { name: "Zoja Nushi", age: null, known: "Journalist & social media personality", entered: "Day 2", exited: "—", status: "In the house", note: "Journalist and social media personality. Zoja faced the season's first public vote in Week 1 and the Day 30 vote, and survived both." },
+  { name: "Shqiponja Mustafaj", photo: "/assets/bb-kosova5/shqiponja-mustafaj.webp", age: 26, known: "Social media personality", entered: "Day 2", exited: "—", status: "Nominated — faces tonight's vote", note: "Social media personality from Drenas. Shqiponja was automatically nominated by Big Brother as a punishment for language towards Anjeza Gubetini that Big Brother called unacceptable at Prime 10; she said the term was a mistake and the two later talked it through. She survived the Day 30 public vote and faces tonight's vote." },
+  { name: "Vjollca Haxhiu", photo: "/assets/bb-kosova5/vjollca-haxhiu.webp", age: 52, known: "Singer", entered: "Day 2", exited: "—", status: "In the house", note: "Singer and the house's most senior housemate at 52. Vjollca won the public vote for the week's captain between Days 33 and 36 with the most votes, and the nominations table records her as the latest Viewers' Favourite. She survived the Day 26 public vote." },
+  { name: "Zoja Nushi", photo: "/assets/bb-kosova5/zoja-nushi.webp", age: null, known: "Journalist & social media personality", entered: "Day 2", exited: "—", status: "In the house", note: "Journalist and social media personality. Zoja faced the season's first public vote in Week 1 and the Day 30 vote, and survived both." },
 ];
 
 const BBVK5_EXITED = [
-  { name: "Dion Mala", age: 22, known: "Model", entered: "Day 2", exited: "Day 9", status: "Evicted — 6 November 2026", note: "Model who became the season's first evictee on 6 November (Day 9), receiving the fewest votes to save of the nine nominees in the Week 1 public vote." },
-  { name: "Behare Maksutaj", age: 29, known: "Miss", entered: "Day 2", exited: "Day 13", status: "Walked — 10 November 2026", note: "Former Miss who left the house on 10 November (Day 13) because of a family emergency outside the show. Her departure caused the planned Day 16 eviction to be cancelled and replaced by an all-housemate vote." },
-  { name: "Rron Isufi", age: 20, known: "Personal trainer", entered: "Day 2", exited: "Day 16", status: "Evicted — 13 November 2026", note: "Personal trainer and fitness creator. After Behare's walk cancelled the original eviction, Big Brother put every housemate up on Day 16 (13 November), and Rron received the fewest votes to save." },
-  { name: "Olga “Olechka” Grigorieva", age: 24, known: "Social media personality", entered: "Day 2", exited: "Day 19", status: "Evicted — 16 November 2026", note: "Social media personality from Belarus who speaks Albanian. On Day 19 (16 November) the public voted for their favourite housemate in an open televote: Nichi finished first, and Olechka, with the fewest votes, was evicted. Valdet, second from bottom, was automatically nominated for the next round." },
-  { name: "Adrian Kalanderi", age: 31, known: "Personal trainer", entered: "Day 2", exited: "Day 23", status: "Evicted — 20 November 2026", note: "Personal trainer from Austria. Adrian faced the public vote on 20 November (Day 23) alongside Akil, Anjeza, Fatlum, Jona and Valdet, and was evicted after the other five were saved one by one." },
-  { name: "Fatjona “Jona” Krasniqi", age: 31, known: "Activist", entered: "Day 2", exited: "Day 26", status: "Evicted — 23 November 2026", note: "Women's rights activist. Jona was one of six housemates automatically nominated for rule-breaking on Day 26 (23 November) and was evicted in that vote; reports of the night describe the final decision as coming down to Jona against Valdet Haziri." },
+  { name: "Dion Mala", photo: "/assets/bb-kosova5/dion-mala.webp", age: 22, known: "Model", entered: "Day 2", exited: "Day 9", status: "Evicted — 6 November 2026", note: "Model who became the season's first evictee on 6 November (Day 9), receiving the fewest votes to save of the nine nominees in the Week 1 public vote." },
+  { name: "Behare Maksutaj", photo: "/assets/bb-kosova5/behare-maksutaj.webp", age: 29, known: "Miss", entered: "Day 2", exited: "Day 13", status: "Walked — 10 November 2026", note: "Former Miss who left the house on 10 November (Day 13) because of a family emergency outside the show. Her departure caused the planned Day 16 eviction to be cancelled and replaced by an all-housemate vote." },
+  { name: "Rron Isufi", photo: "/assets/bb-kosova5/rron-isufi.webp", age: 20, known: "Personal trainer", entered: "Day 2", exited: "Day 16", status: "Evicted — 13 November 2026", note: "Personal trainer and fitness creator. After Behare's walk cancelled the original eviction, Big Brother put every housemate up on Day 16 (13 November), and Rron received the fewest votes to save." },
+  { name: "Olga “Olechka” Grigorieva", photo: "/assets/bb-kosova5/olga-grigorieva.webp", age: 24, known: "Social media personality", entered: "Day 2", exited: "Day 19", status: "Evicted — 16 November 2026", note: "Social media personality from Belarus who speaks Albanian. On Day 19 (16 November) the public voted for their favourite housemate in an open televote: Nichi finished first, and Olechka, with the fewest votes, was evicted. Valdet, second from bottom, was automatically nominated for the next round." },
+  { name: "Adrian Kalanderi", photo: "/assets/bb-kosova5/adrian-kalanderi.webp", age: 31, known: "Personal trainer", entered: "Day 2", exited: "Day 23", status: "Evicted — 20 November 2026", note: "Personal trainer from Austria. Adrian faced the public vote on 20 November (Day 23) alongside Akil, Anjeza, Fatlum, Jona and Valdet, and was evicted after the other five were saved one by one." },
+  { name: "Fatjona “Jona” Krasniqi", photo: "/assets/bb-kosova5/jona-krasniqi.webp", age: 31, known: "Activist", entered: "Day 2", exited: "Day 26", status: "Evicted — 23 November 2026", note: "Women's rights activist. Jona was one of six housemates automatically nominated for rule-breaking on Day 26 (23 November) and was evicted in that vote; reports of the night describe the final decision as coming down to Jona against Valdet Haziri." },
   { name: "Erik Birko", age: 33, known: "Personal trainer", entered: "Day 16", exited: "Day 30", status: "Evicted — 27 November 2026", note: "Personal trainer and nutritionist who entered on Day 16 and lasted two weeks. Erik was voted the viewers' least favourite on Day 26, which automatically nominated him, and he was evicted on 27 November (Day 30) from a six-nominee vote." },
   { name: "Valdrina Haziri", age: 29, known: "Social media personality", entered: "Day 26", exited: "Day 33", status: "Walked — 30 November 2026", note: "Valdet Haziri's wife, who entered on Day 26 (23 November) and played with him as a 2-in-1 housemate — their nominations counted as one. Valdrina walked on 30 November (Day 33)." },
   { name: "Valdet Haziri", age: 29, known: "Social media personality", entered: "Day 2", exited: "Day 36", status: "Walked — 3 December 2026", note: "Social media personality who played as a 2-in-1 housemate with his wife Valdrina from Day 26. Valdet survived the eviction votes of Days 23 and 26 and a captain week, then walked on 3 December (Day 36) for health reasons, as confirmed by the production." },
@@ -10279,11 +10291,15 @@ function renderBbvk5ProfileBlocks(poll, people, runIn) {
     <div class="bb-profile">
       <h3>${i + 1}. ${p.name}</h3>
       <p class="bb-placing">${p.known}</p>
-      <div class="bb-fact-card">
-        <h3>At a glance — ${p.name}</h3>
-        ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Big Brother VIP Kosova 5`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
       </div>
       <p>${p.note}</p>
+      ${p.photo ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
       <p class="bb-nowline"><strong>The run-in:</strong> ${runIn}</p>
     </div>`;
   }).join("");
@@ -10296,7 +10312,7 @@ function renderBbvk5HubSections() {
       "The Season So Far — 7 December 2026",
       "Eighteen remain, and tonight's eviction is still to come",
       `<p><strong>Big Brother VIP Kosova 5 is the Kosovar celebrity edition at full stretch.</strong> The season premiered on Klan Kosova on Friday 30 October 2026 — the house opened a day early, on 29 October, when Arlinda Morina, Nichi and Antoneta Koçi moved in — and live Primes run every Monday and Friday at 21:00, with Rudina Dembacaj and Resul Sinani as the studio opinionists and Big Talk Kosova as the companion show. The 24/7 house feed runs on Artmotion, with NimiTV serving Europe and TVALB North America.</p>
-    <p><strong>Where the season stands:</strong> 27 housemates have entered in total — 21 at the launch, then Edita Abazi and Erik Birko on Day 16, Valdrina Haziri on Day 26 as her husband Valdet's 2-in-1 partner, and Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33. Six have been evicted — Dion Mala, Rron Isufi, Olga Grigorieva, Adrian Kalanderi, Fatjona Krasniqi and Erik Birko — and three have walked: Behare Maksutaj, Valdrina Haziri and Valdet Haziri. Eighteen remain, and tonight's Prime (Monday 7 December, Day 40) puts Anjeza Gubetini, Sharr Braina and Shqiponja Mustafaj to the public vote.</p>
+    <p><strong>Where the season stands:</strong> 28 housemates have entered in total — 21 at the launch, then Edita Abazi and Erik Birko on Day 16, Valdrina Haziri on Day 26 as her husband Valdet's 2-in-1 partner, and Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33. Six have been evicted — Dion Mala, Rron Isufi, Olga Grigorieva, Adrian Kalanderi, Fatjona Krasniqi and Erik Birko — and three have walked: Behare Maksutaj, Valdrina Haziri and Valdet Haziri. Nineteen remain, and tonight's Prime (Monday 7 December, Day 40) puts Anjeza Gubetini, Sharr Braina and Shqiponja Mustafaj to the public vote.</p>
     <p><strong>The money:</strong> the grand prize started at €200,000 and, as in Season 4, it shrinks when the house takes penalties and deals — it was reported at €175,000 on 21 November and at €160,000 on 5 December. <strong>The finale date has not been announced:</strong> past seasons ran 99 to 106 days, which points to early–mid February 2027. Any site printing an exact finale date is guessing.</p>`
     ) +
     storySection(
@@ -10353,6 +10369,39 @@ function renderBbvk5HubSections() {
     </ul>`
     ) +
     storySection(
+      "Season in Numbers",
+      "Day 40 of a season built to run past Day 100",
+      `<p><strong>The shape of the season:</strong> tonight's show (Monday 7 December 2026) is <strong>Prime 12</strong> — the official channel billed the 4 December show as Prime 11 — and it falls on <strong>Day 40</strong> of a season whose past editions ran 99 to 106 days, so well over half the season still lies ahead on the usual pattern. The house has taken in <strong>28 housemates</strong> across five entry moments (the Day 1 early trio, the Day 2 launch, Day 16, Day 26, Day 33 and Day 38), and has lost nine: <strong>six evictions and three walks</strong>. <strong>Nineteen housemates remain.</strong></p>
+    <p><strong>The people:</strong> the cast spans 32 years of ages — Vjollca Haxhiu is the oldest housemate at 52, Rron Isufi was the youngest at 20 — and the average age across the 25 housemates whose ages are published is 29.5. The studio team is hosts Alaudin Hamiti and Jonida Vokshi with opinionists Rudina Dembacaj and Resul Sinani, new in those chairs this season, and the companion show Big Talk Kosova. Beyond Kosovo, the season is carried for the diaspora on NimiTV in Europe and TVALB in North America, with the 24/7 feed on Artmotion.</p>`
+    ) +
+    storySection(
+      "Week by Week",
+      "The story of the season so far, in six chapters",
+      `<p><strong>Week 1 (Days 1–9):</strong> three housemates — Arlinda, Nichi and Antoneta — entered a day before the premiere, a first in the show's history, and the launch cast reached 21. The Day 1 trio chose Anjeza, Dion and Zoja to face every regular eviction; on Day 5 the public picked Anjeza for that role. The first favourite vote named Nichi the favourite and Fatlum the least favourite, and on Day 9 <strong>Dion Mala</strong> became the first evictee.</p>
+    <p><strong>Week 2 (Days 10–16):</strong> Behare Maksutaj walked on Day 13 for a family emergency, the planned eviction was cancelled, and on Day 16 every housemate faced the vote — <strong>Rron Isufi</strong> went home. Edita Abazi and Erik Birko entered the same day.</p>
+    <p><strong>Week 3 (Days 17–23):</strong> an open favourite televote on Day 19 made Nichi the favourite for a second time and sent <strong>Olga Grigorieva</strong> home with the fewest votes; Valdet, second from bottom, was auto-nominated. On Day 23, <strong>Adrian Kalanderi</strong> was evicted from a six-nominee vote in which Akil was saved first and Valdet last.</p>
+    <p><strong>Week 4 (Days 24–30):</strong> six housemates were auto-nominated for rule-breaking; <strong>Fatjona Krasniqi</strong> was evicted on Day 26, the day Valdrina Haziri entered as her husband Valdet's 2-in-1 partner and Arlinda was voted the public's favourite while Erik was voted the least favourite. On Day 30 <strong>Erik Birko</strong> was evicted, and Arlinda survived a solo stay-or-go vote.</p>
+    <p><strong>Week 5 (Days 31–36):</strong> Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta entered on 30 November (Day 33); Valdrina walked the same day. The public's captain vote made Vjollca Haxhiu captain and Sharr Braina its lowest scorer — an automatic nomination. Valdet walked on Day 36 for health reasons, ending the 2-in-1 experiment.</p>
+    <p><strong>Week 6 (Days 37–40):</strong> Donika entered on Day 38 under the prize deal in Fuego's storyline, and tonight Shqiponja's punishment nomination, Sharr's captain-vote nomination and Anjeza's standing nomination meet in one vote. The result is pending until the Prime airs.</p>`
+    ) +
+    storySection(
+      "The Prize",
+      "How €200,000 became a reported €160,000",
+      `<p>The grand prize follows the format's published figure of <strong>€200,000</strong> at launch — and, as in Season 4, it does not stay there: penalties and deals inside the house cut it while the season runs. Two reductions are on the record. On <strong>21 November 2026</strong> the prize was reported at <strong>€175,000</strong> — an official Big Brother graphic struck €190,000 through to €175,000, and tefundit reported Klan Kosova's announcement that the fall followed microphone-rule violations. On <strong>5 December 2026</strong>, a production poster reported by Gazeta Papirus put the winner's prize at <strong>€160,000</strong> after Fuego agreed to a €5,000 cut in the deal that brought Donika into the house. VisitBest carries the current figure as <em>reported</em> at €160,000: the show has not published a running official total, and the figure can move again before the finalja.</p>`
+    ) +
+    storySection(
+      "Records & Firsts",
+      "What this season has already done that no Kosova season did before",
+      `<ul>
+      <li><strong>First early opening:</strong> for the first time in the show's history, housemates (Arlinda, Nichi, Antoneta) entered the house a day before the premiere.</li>
+      <li><strong>First 2-in-1 housemate:</strong> Valdet &amp; Valdrina Haziri played as one housemate from Day 26 — their nominations counted as one — until both had walked by Day 36.</li>
+      <li><strong>The standing nomination:</strong> Anjeza Gubetini was voted on Day 5 to face every regular eviction — tonight is her fifth regular public vote of the season.</li>
+      <li><strong>Most favourite wins:</strong> Nichi is the only housemate named Viewers' Favourite twice (Days 12 and 19).</li>
+      <li><strong>A cancelled eviction:</strong> Behare's Day 13 walk cancelled the Day 16 eviction, which Big Brother replaced with an all-housemate vote.</li>
+      <li><strong>A solo stay-or-go vote:</strong> Arlinda is the only housemate to face the public alone — and be voted to stay.</li>
+    </ul>`
+    ) +
+    storySection(
       "Keep Reading",
       "More Big Brother on VisitBest",
       `<ul>
@@ -10403,10 +10452,51 @@ function renderBbvk5VotingSections() {
     <p>There has been <strong>no eviction in December yet</strong> — the last was Erik Birko's on 27 November, and the house has since lost Valdrina (walked, Day 33) and Valdet (walked, Day 36). The full record is on the <a href="/big-brother-vip-kosova-5-evictions/"><strong>Kosova 5 evictions page</strong></a>. This page will be updated with tonight's result after the Prime.</p>`
     ) +
     storySection(
+      "Nomination History",
+      "Every round so far — who faced the vote, and who went home",
+      `<p>Tonight's trio is the seventh public vote of the season. The full record below is the season's nominations table as published: note how rarely a normal nomination ceremony decided anything — a cancellation, an open favourite televote, two rule-breaking mass nominations and two automatic nominations have shaped the season as much as ordinary nominations have.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Round</th><th>Against the public vote</th><th>Result</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Week 1 — eviction Day 9 (6 Nov)</strong></td><td>Adrian, Akil, Anjeza, Antoneta, Arlinda, Dion, Nichi, Shqiponja, Zoja</td><td><strong>Dion Mala evicted</strong> — fewest votes to save</td></tr>
+          <tr><td><strong>Round 2 — planned Day 16</strong></td><td>Adrian, Akil, Anjeza, Behare, Fatlum, Olechka</td><td><strong>Eviction cancelled</strong> — Behare walked on Day 13</td></tr>
+          <tr><td><strong>Round 2 reset — Day 16 (13 Nov)</strong></td><td>All housemates</td><td><strong>Rron Isufi evicted</strong> — fewest votes to save</td></tr>
+          <tr><td><strong>Round 3 — Day 19 (16 Nov)</strong></td><td>All housemates (open favourite televote)</td><td><strong>Olga Grigorieva evicted</strong> — fewest favourite votes; Nichi favourite; Valdet auto-nominated</td></tr>
+          <tr><td><strong>Round 4 — Day 23 (20 Nov)</strong></td><td>Adrian, Akil, Anjeza, Fatlum, Jona, Valdet</td><td><strong>Adrian Kalanderi evicted</strong></td></tr>
+          <tr><td><strong>Round 5 — Day 26 (23 Nov)</strong></td><td>Akil, Anjeza, Bejta, Jona, Valdet, Vjollca (all auto-nominated for rule-breaking)</td><td><strong>Fatjona Krasniqi evicted</strong>; Arlinda favourite, Erik least favourite</td></tr>
+          <tr><td><strong>Round 6 — Day 30 (27 Nov)</strong></td><td>Anjeza, Edita, Erik, Fatlum, Shqiponja, Zoja</td><td><strong>Erik Birko evicted</strong>; Arlinda then won a solo stay-or-go vote</td></tr>
+          <tr><td><strong>Round 7 — Day 40 (tonight, 7 Dec)</strong></td><td>Anjeza, Sharr, Shqiponja</td><td><strong>Pending</strong> — decided at tonight's Prime</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "Every Published Public Vote",
+      "The favourite and captain votes — the season's only other public readings",
+      `<p>Alongside the eviction votes, the show has published the results of its favourite and captain votes. They are the hardest popularity evidence a running season produces — the same evidence behind VisitBest's winner prediction.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Vote</th><th>Most votes</th><th>Fewest votes — and the consequence</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Day 12 — Viewers' Favourite</strong></td><td>Nichi</td><td>Fatlum Dreshaj — automatically nominated</td></tr>
+          <tr><td><strong>Day 19 — open favourite televote</strong></td><td>Nichi</td><td>Olga Grigorieva — evicted; Valdet second from bottom — automatically nominated</td></tr>
+          <tr><td><strong>Day 26 — Viewers' Favourite</strong></td><td>Arlinda Morina</td><td>Erik Birko — automatically nominated (evicted Day 30)</td></tr>
+          <tr><td><strong>Day 26+ — Arlinda's solo vote</strong></td><td>Arlinda Morina — voted to stay</td><td>—</td></tr>
+          <tr><td><strong>Days 33–36 — captain public vote</strong></td><td>Vjollca Haxhiu — became captain</td><td>Sharr Braina — automatically nominated for tonight</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
       "Keep Reading",
       "More Kosova 5 on VisitBest",
       `<ul>
-      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 27 housemates, with entry days, exit days and status.</li>
+      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 28 housemates, with entry days, exit days and status.</li>
       <li><a href="/big-brother-vip-kosova-5-evictions/"><strong>BBVK 5 evictions</strong></a> — every eviction and walk, with dates and days.</li>
       <li><a href="/big-brother-vip-kosova-5-winner-prediction/"><strong>BBVK 5 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
@@ -10431,8 +10521,8 @@ function renderBbvk5ContestantsSections() {
   return (
     storySection(
       "Quick Answer",
-      "All 27 housemates — the full Kosova 5 cast list",
-      `<p><strong>Twenty-seven housemates have entered Big Brother VIP Kosova 5.</strong> Eighteen are still in the house; the nine who have left are listed at the bottom with their exit days. Ages and entry/exit days are as published in the season's housemate table.</p>
+      "All 28 housemates — the full Kosova 5 cast list",
+      `<p><strong>Twenty-eight housemates have entered Big Brother VIP Kosova 5.</strong> Nineteen are still in the house; the nine who have left are listed at the bottom with their exit days. Ages and entry/exit days are as published in the season's housemate table.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -10448,8 +10538,39 @@ ${rows}
       "How the Cast Was Built",
       "An early opening, a launch of 21, and three entry waves",
       `<p><strong>Day 1 (29 October 2026)</strong> brought the season's first twist: three housemates — Arlinda Morina, Nichi and Antoneta Koçi — entered the house a day before the premiere. The remaining launch housemates followed on <strong>Day 2 (30 October)</strong>, taking the starting cast to 21 for the first Prime.</p>
-    <p><strong>Day 16 (13 November)</strong> added make-up artist Edita Abazi and personal trainer Erik Birko, who were immune in their first round as the newest housemates. <strong>Day 26 (23 November)</strong> added Valdrina Haziri — not as a solo player but as her husband Valdet's <strong>2-in-1 partner</strong>: the pair played as one housemate and their nominations counted as one. <strong>Day 33 (30 November)</strong> added the last three: Esmeralda Avdo, Gjergj “Gjak” Krasniqi and Shkurta Rrusta.</p>
-    <p><strong>The count:</strong> 21 at launch + 2 + 1 + 3 = 27 housemates in total. Nine have left — six evicted, three walked — and 18 remain. One wrinkle for the record books: the season's infobox still carries an early count of 23 housemates, from before the Day 33 entries; the housemate table itself lists all 27, and that is the list on this page.</p>`
+    <p><strong>Day 16 (13 November)</strong> added make-up artist Edita Abazi and personal trainer Erik Birko, who were immune in their first round as the newest housemates. <strong>Day 26 (23 November)</strong> added Valdrina Haziri — not as a solo player but as her husband Valdet's <strong>2-in-1 partner</strong>: the pair played as one housemate and their nominations counted as one. <strong>Day 33 (30 November)</strong> added three more: Esmeralda Avdo, Gjergj “Gjak” Krasniqi and Shkurta Rrusta. <strong>Day 38 (5 December)</strong> then added the season's newest housemate, Donika, a model who entered under the prize deal described in Fuego's profile below.</p>
+    <p><strong>The count:</strong> 21 at launch + 2 + 1 + 3 + 1 = 28 housemates in total. Nine have left — six evicted, three walked — and 19 remain. One wrinkle for the record books: the season's infobox still carries an early count of 23 housemates, from before the Day 33 entries; the housemate table itself lists all 28, and that is the list on this page.</p>`
+    ) +
+    storySection(
+      "The Cast in Numbers",
+      "28 housemates: four singers, three personal trainers, two rappers — and one 2-in-1 couple",
+      `<p><strong>By trade:</strong> the house leans musical — singers Daors Bejta, Nora Tushi, Sharr Braina and Vjollca Haxhiu, plus rappers Nichi and Fuego — with three personal trainers (Rron Isufi, Adrian Kalanderi, Erik Birko) and a professional boxer, Fatlum Dreshaj, at the other end of the spectrum. <strong>By entry:</strong> 21 launched the season, and seven arrived later — the latest, Donika on Day 38, is the season's sixth separate entry moment. <strong>By age:</strong> 25 of the 28 ages are published; the average is 29.5, the oldest housemate is Vjollca Haxhiu (52) and the youngest was Rron Isufi (20).</p>
+    <p><strong>Cast notes from the season's coverage (TVALB):</strong> Kledja Muçaj is a stylist working in Milan; Nora Tushi was born in Munich; Gjergj “Gjak” Krasniqi is from Prizren and lives in California; and Shkurta Rrusta is the sister of former housemates Aurora and Suanita. Esmeralda Avdo came to the house known from the dating show Për'puthen, which Antoneta Koçi also appeared on before her earlier Big Brother run in Albania.</p>`
+    ) +
+    storySection(
+      "Survival Table",
+      "Who has faced a regular public vote — and kept surviving it",
+      `<p>Counting only the regular eviction votes (the all-housemate votes of Days 16 and 19, which everyone faced, are excluded), the season's survival table reads as follows. Anjeza Gubetini stands alone at the top — by design.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Housemate</th><th>Regular votes faced</th><th>Outcome</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Anjeza Gubetini</strong></td><td>4 survived — Week 1, Day 23, Day 26, Day 30</td><td>Faces her 5th tonight</td></tr>
+          <tr><td><strong>Akil Varfi</strong></td><td>3 survived — Week 1, Day 23, Day 26</td><td>Still in the house</td></tr>
+          <tr><td><strong>Shqiponja Mustafaj</strong></td><td>2 survived — Week 1, Day 30</td><td>Faces her 3rd tonight</td></tr>
+          <tr><td><strong>Zoja Nushi</strong></td><td>2 survived — Week 1, Day 30</td><td>Still in the house</td></tr>
+          <tr><td><strong>Fatlum Dreshaj</strong></td><td>2 survived — Day 23, Day 30</td><td>Still in the house (also auto-nominated as least favourite, Day 12)</td></tr>
+          <tr><td><strong>Arlinda Morina</strong></td><td>1 survived — Week 1</td><td>Also won her solo stay-or-go vote</td></tr>
+          <tr><td><strong>Antoneta Koçi · Bleon “Nichi” Krasniqi</strong></td><td>1 survived — Week 1</td><td>Still in the house</td></tr>
+          <tr><td><strong>Daors Bejta · Vjollca Haxhiu · Edita Abazi</strong></td><td>1 survived each</td><td>Still in the house</td></tr>
+          <tr><td><strong>Valdet Haziri</strong></td><td>2 survived — Day 23, Day 26</td><td>Walked on Day 36</td></tr>
+          <tr><td><strong>Adrian Kalanderi · Fatjona Krasniqi · Erik Birko · Dion Mala</strong></td><td>Faced 2, 2, 1 and 1</td><td>Evicted at their last vote</td></tr>
+          <tr><td><strong>Sharr Braina</strong></td><td>0 so far</td><td>Tonight is his first eviction vote</td></tr>
+        </tbody>
+      </table>
+    </div>`
     ) +
     storySection(
       "Keep Reading",
@@ -10467,8 +10588,8 @@ ${rows}
 function renderBbvk5ContestantsProfiles(poll) {
   return storySection(
     "The Housemates, Profiled",
-    "The eighteen still in the Kosova 5 house",
-    renderBbvk5ProfileBlocks(poll, BBVK5_PROFILES, "eighteen housemates remain, tonight's eviction (7 December) will cut that to seventeen, and the finale is expected in early–mid February 2027. This page's Open Poll is fan sentiment only; official voting is by SMS and at vote.klankosova.tv."),
+    "The nineteen still in the Kosova 5 house",
+    renderBbvk5ProfileBlocks(poll, BBVK5_PROFILES, "nineteen housemates remain, tonight's eviction (7 December) will cut that to eighteen, and the finale is expected in early–mid February 2027. This page's Open Poll is fan sentiment only; official voting is by SMS and at vote.klankosova.tv."),
   );
 }
 
@@ -10525,11 +10646,44 @@ function renderBbvk5EvictionsSections() {
     <p>December has brought walks, not evictions: <strong>Valdrina Haziri</strong> left on Day 33 (30 November), and <strong>Valdet Haziri</strong> followed on Day 36 (3 December) for health reasons, as the production confirmed — ending the season's 2-in-1 experiment. The next eviction is tonight, 7 December, and this page is updated after every Prime.</p>`
     ) +
     storySection(
+      "Nomination History — The Complete Table",
+      "Every public vote of the season, round by round",
+      `<p>The exits above were decided by these votes — the season's full nominations record, including the cancelled round and the two all-housemate votes that no ordinary eviction page would show.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Round</th><th>Against the public vote</th><th>Result</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Week 1 — eviction Day 9 (6 Nov)</strong></td><td>Adrian, Akil, Anjeza, Antoneta, Arlinda, Dion, Nichi, Shqiponja, Zoja</td><td><strong>Dion Mala evicted</strong> — fewest votes to save</td></tr>
+          <tr><td><strong>Round 2 — planned Day 16</strong></td><td>Adrian, Akil, Anjeza, Behare, Fatlum, Olechka</td><td><strong>Eviction cancelled</strong> — Behare walked on Day 13</td></tr>
+          <tr><td><strong>Round 2 reset — Day 16 (13 Nov)</strong></td><td>All housemates</td><td><strong>Rron Isufi evicted</strong> — fewest votes to save</td></tr>
+          <tr><td><strong>Round 3 — Day 19 (16 Nov)</strong></td><td>All housemates (open favourite televote)</td><td><strong>Olga Grigorieva evicted</strong> — fewest favourite votes; Nichi favourite; Valdet auto-nominated</td></tr>
+          <tr><td><strong>Round 4 — Day 23 (20 Nov)</strong></td><td>Adrian, Akil, Anjeza, Fatlum, Jona, Valdet</td><td><strong>Adrian Kalanderi evicted</strong></td></tr>
+          <tr><td><strong>Round 5 — Day 26 (23 Nov)</strong></td><td>Akil, Anjeza, Bejta, Jona, Valdet, Vjollca (all auto-nominated for rule-breaking)</td><td><strong>Fatjona Krasniqi evicted</strong>; Arlinda favourite, Erik least favourite</td></tr>
+          <tr><td><strong>Round 6 — Day 30 (27 Nov)</strong></td><td>Anjeza, Edita, Erik, Fatlum, Shqiponja, Zoja</td><td><strong>Erik Birko evicted</strong>; Arlinda then won a solo stay-or-go vote</td></tr>
+          <tr><td><strong>Round 7 — Day 40 (tonight, 7 Dec)</strong></td><td>Anjeza, Sharr, Shqiponja</td><td><strong>Pending</strong> — decided at tonight's Prime</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "Eviction Records",
+      "Shortest stay, longest run, and the exits that broke the pattern",
+      `<ul>
+      <li><strong>Shortest stay:</strong> Dion Mala — entered Day 2, evicted Day 9. He remains the only housemate to leave in single-figure days.</li>
+      <li><strong>Longest run before eviction:</strong> Fatjona Krasniqi — in the house from Day 2 to Day 26 (25 days), ahead of Erik Birko's 15 days as a late entrant (Day 16 to Day 30).</li>
+      <li><strong>The cancelled eviction:</strong> the season's only one — Behare's walk on Day 13 voided the Day 16 vote and triggered the all-housemate reset that evicted Rron.</li>
+      <li><strong>The couple's exit:</strong> Valdrina (Day 33) and Valdet (Day 36) walked three days apart — the 2-in-1 housemate is the only entry in the show's history to leave entirely by walking.</li>
+      <li><strong>December so far:</strong> no evictions — two walks (Valdrina, Valdet) and one entry (Donika) before tonight's Prime.</li>
+    </ul>`
+    ) +
+    storySection(
       "Keep Reading",
       "More Kosova 5 on VisitBest",
       `<ul>
       <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — tonight's nominees and the vote-to-save guide.</li>
-      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 27 housemates, with entry days, exit days and status.</li>
+      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 28 housemates, with entry days, exit days and status.</li>
       <li><a href="/big-brother-vip-kosova-5-winner-prediction/"><strong>BBVK 5 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
     </ul>`
@@ -10539,10 +10693,18 @@ function renderBbvk5EvictionsSections() {
 
 function renderBbvk5EvictionsProfiles(poll) {
   const people = BBVK5_EXITED.filter((p) => ["Erik Birko", "Fatjona “Jona” Krasniqi", "Adrian Kalanderi", "Olga “Olechka” Grigorieva", "Rron Isufi", "Dion Mala"].includes(p.name));
-  return storySection(
-    "The Evicted, Profiled",
-    "The six housemates evicted by the public vote",
-    renderBbvk5ProfileBlocks(poll, people, "six housemates have been evicted and three have walked; eighteen remain and the next eviction is tonight, 7 December. This page's Open Poll is fan sentiment only."),
+  const walked = BBVK5_EXITED.filter((p) => ["Behare Maksutaj", "Valdrina Haziri", "Valdet Haziri"].includes(p.name));
+  return (
+    storySection(
+      "The Evicted, Profiled",
+      "The six housemates evicted by the public vote",
+      renderBbvk5ProfileBlocks(poll, people, "six housemates have been evicted and three have walked; nineteen remain and the next eviction is tonight, 7 December. This page's Open Poll is fan sentiment only."),
+    ) +
+    storySection(
+      "The Walks, Profiled",
+      "The three housemates who left by their own decision",
+      renderBbvk5ProfileBlocks(poll, walked, "the three walks ended three very different journeys — a family emergency, a mother's return to her daughters, and a health departure. This page's Open Poll is fan sentiment only."),
+    )
   );
 }
 
@@ -10586,12 +10748,36 @@ function renderBbvk5PredictionSections() {
     <p>This page is re-ranked after every published public vote. The Open Poll above is VisitBest's own fan poll — audience sentiment only; it does not decide the winner and is never presented as the show's result.</p>`
     ) +
     storySection(
+      "The Evidence Table",
+      "Every published favourite and captain vote, in one place",
+      `<p>This is the complete published evidence the Top 5 above is ranked on. The show does not publish eviction tallies, so these favourite and captain votes — plus the survival records in the nominations table — are all the hard evidence there is.</p>
+    <div class="table-scroll">
+      <table class="bb-leaderboard-table">
+        <thead>
+          <tr><th>Vote</th><th>Most votes</th><th>Fewest votes — and the consequence</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Day 12 — Viewers' Favourite</strong></td><td>Nichi</td><td>Fatlum Dreshaj — automatically nominated</td></tr>
+          <tr><td><strong>Day 19 — open favourite televote</strong></td><td>Nichi</td><td>Olga Grigorieva — evicted; Valdet second from bottom — automatically nominated</td></tr>
+          <tr><td><strong>Day 26 — Viewers' Favourite</strong></td><td>Arlinda Morina</td><td>Erik Birko — automatically nominated (evicted Day 30)</td></tr>
+          <tr><td><strong>Day 26+ — Arlinda's solo vote</strong></td><td>Arlinda Morina — voted to stay</td><td>—</td></tr>
+          <tr><td><strong>Days 33–36 — captain public vote</strong></td><td>Vjollca Haxhiu — became captain</td><td>Sharr Braina — automatically nominated for tonight</td></tr>
+        </tbody>
+      </table>
+    </div>`
+    ) +
+    storySection(
+      "The Chasing Pack",
+      "Why the next names could still break into the Top 5",
+      `<p><strong>Fatlum Dreshaj</strong> is the hardest case to read: voted the least favourite on Day 12, he has since survived two regular votes — the public that ranked him last in a favourite vote has twice kept him in an eviction vote, which is why he sits just outside this five. <strong>Antoneta Koçi</strong>, a Day 1 entrant with reality-TV experience in Albania, has not faced a regular vote since Week 1; <strong>Daors Bejta</strong> captained the house in Week 4 and survived the Day 26 mass nomination. <strong>Edita Abazi</strong> survived her first vote on Day 30. And the untested group — Esmeralda Avdo, Gjergj Krasniqi, Shkurta Rrusta and the Day 38 entrant Donika — has no published public reading at all: any one of them could be carrying support the evidence cannot yet see. That is exactly why this page is re-ranked after every published vote, starting with tonight's.</p>`
+    ) +
+    storySection(
       "Keep Reading",
       "More Kosova 5 on VisitBest",
       `<ul>
       <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — tonight's nominees and the vote-to-save guide.</li>
       <li><a href="/big-brother-vip-kosova-5-evictions/"><strong>BBVK 5 evictions</strong></a> — every eviction and walk, with dates and days.</li>
-      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 27 housemates, with entry days, exit days and status.</li>
+      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 28 housemates, with entry days, exit days and status.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
     </ul>`
     )
@@ -10627,11 +10813,11 @@ function bbvk5FaqShell(title, items) {
 function renderBbvk5HubFaq() {
   return bbvk5FaqShell("Big Brother VIP Kosova 5 FAQs", [
     ["What is Big Brother VIP Kosova 5?", "It is the fifth season of Big Brother VIP Kosova, the Kosovar celebrity edition of Big Brother, on Klan Kosova. It premiered on Friday 30 October 2026 at 21:00 — the house opened a day earlier, on 29 October — and is hosted by Alaudin Hamiti and Jonida Vokshi, with Big Talk Kosova as the companion show."],
-    ["How many housemates are left in BBVK 5?", "Eighteen of the 27 who entered. Six have been evicted — Dion Mala, Rron Isufi, Olga Grigorieva, Adrian Kalanderi, Fatjona Krasniqi and Erik Birko — and three have walked: Behare Maksutaj, Valdrina Haziri and Valdet Haziri."],
+    ["How many housemates are left in BBVK 5?", "Nineteen of the 28 who entered. Six have been evicted — Dion Mala, Rron Isufi, Olga Grigorieva, Adrian Kalanderi, Fatjona Krasniqi and Erik Birko — and three have walked: Behare Maksutaj, Valdrina Haziri and Valdet Haziri."],
     ["When are the BBVK 5 Prime shows?", "Live Primes air on Mondays and Fridays at 21:00 on Klan Kosova. The 24/7 house feed runs on Artmotion, with NimiTV in Europe and TVALB in North America."],
     ["How does official voting work in BBVK 5?", "It is a vote to save: by SMS — Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144 — or online at vote.klankosova.tv. The nominee with the fewest save votes is evicted at the Prime."],
     ["When is the BBVK 5 finale, and what is the prize?", "The finale date has not been announced; past seasons ran 99 to 106 days, which points to early–mid February 2027. The prize started at €200,000 and is reported at €160,000 after in-house reductions during the season."],
-    ["Why are there no photos on this page?", "VisitBest publishes only verified photographs of the correct person. No verified portraits of this season's housemates are available to us yet, so the page is text-only rather than risk publishing a wrong face. Verified photos will be added if they become available."],
+    ["Why are there no photos on this page?", "VisitBest now publishes verified photographs of 16 of this season's housemates on these pages — each one identity-checked side by side against an independent source before use. Housemates for whom no verified portrait could be confirmed — among them Erik Birko, Edita Abazi, Valdet Haziri and Valdrina Haziri — stay photo-less, with a note on their profile, rather than risk a wrong face."],
     ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is by SMS and at vote.klankosova.tv."],
   ]);
 }
@@ -10649,12 +10835,12 @@ function renderBbvk5VotingFaq() {
 
 function renderBbvk5ContestantsFaq() {
   return bbvk5FaqShell("BBVK 5 Contestants FAQs", [
-    ["How many housemates joined Big Brother VIP Kosova 5?", "Twenty-seven in total: 21 at the launch (three on Day 1, 29 October 2026, the rest on Day 2), then Edita Abazi and Erik Birko on Day 16, Valdrina Haziri on Day 26, and Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33."],
-    ["Who has left BBVK 5?", "Nine housemates: evicted — Dion Mala (Day 9), Rron Isufi (Day 16), Olga Grigorieva (Day 19), Adrian Kalanderi (Day 23), Fatjona Krasniqi (Day 26) and Erik Birko (Day 30); walked — Behare Maksutaj (Day 13), Valdrina Haziri (Day 33) and Valdet Haziri (Day 36). Eighteen remain."],
+    ["How many housemates joined Big Brother VIP Kosova 5?", "Twenty-eight in total: 21 at the launch (three on Day 1, 29 October 2026, the rest on Day 2), then Edita Abazi and Erik Birko on Day 16, Valdrina Haziri on Day 26, Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33, and Donika on Day 38."],
+    ["Who has left BBVK 5?", "Nine housemates: evicted — Dion Mala (Day 9), Rron Isufi (Day 16), Olga Grigorieva (Day 19), Adrian Kalanderi (Day 23), Fatjona Krasniqi (Day 26) and Erik Birko (Day 30); walked — Behare Maksutaj (Day 13), Valdrina Haziri (Day 33) and Valdet Haziri (Day 36). Nineteen remain."],
     ["What was the 2-in-1 housemate?", "From Day 26, Valdet Haziri's wife Valdrina entered and the couple played as one housemate, “Valdet & Valdrina” — their nominations counted as one. Valdrina walked on Day 33 and Valdet on Day 36."],
     ["Who hosts Big Brother VIP Kosova 5?", "Alaudin Hamiti and Jonida Vokshi, who returned as co-host at the premiere after earlier saying she would not take part this season. Rudina Dembacaj and Resul Sinani are the studio opinionists."],
-    ["Why does the season infobox say 23 housemates?", "That count dates from earlier in the season, before the Day 33 entries. The season's own housemate table lists 27 names — 21 launch housemates plus six later entries — and this page follows the table."],
-    ["Why are there no photos on this page?", "VisitBest publishes only verified photographs of the correct person. No verified portraits of this season's housemates are available to us yet, so the page is text-only rather than risk publishing a wrong face. Verified photos will be added if they become available."],
+    ["Why does the season infobox say 23 housemates?", "That count dates from earlier in the season, before the Day 33 entries. The season's own housemate table lists 28 names — 21 launch housemates plus seven later entries — and this page follows the table."],
+    ["Why are there no photos on this page?", "VisitBest now publishes verified photographs of 16 of this season's housemates on these pages — each one identity-checked side by side against an independent source before use. Housemates for whom no verified portrait could be confirmed — among them Erik Birko, Edita Abazi, Valdet Haziri and Valdrina Haziri — stay photo-less, with a note on their profile, rather than risk a wrong face."],
     ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is by SMS and at vote.klankosova.tv."],
   ]);
 }
