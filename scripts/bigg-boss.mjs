@@ -9126,9 +9126,9 @@ function renderBangla3WinnerSections() {
           <tr><th>Place</th><th>Finalist</th><th>Route</th></tr>
         </thead>
         <tbody>
-          <tr><td>🏆 Winner</td><td><img src="/assets/bb-bangla3/rajveer-dey.webp" alt="Rajveer Dey" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Rajveer Dey</strong></td><td>Day 7 wild-card entry</td></tr>
-          <tr><td>🥈 Runner-up</td><td><img src="/assets/bb-bangla3/durnibar-saha.webp" alt="Durnibar Saha" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Durnibar Saha</strong></td><td>Day 1 original</td></tr>
-          <tr><td>🥉 Third</td><td><img src="/assets/bb-bangla3/sourav-das.webp" alt="Sourav Das" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Sourav Das</strong></td><td>Day 48 wild-card entry</td></tr>
+          <tr><td>🏆 Winner</td><td><img src="/assets/bb-bangla3/rajveer-dey.webp" alt="Rajveer Dey" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;object-position:center top;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Rajveer Dey</strong></td><td>Day 7 wild-card entry</td></tr>
+          <tr><td>🥈 Runner-up</td><td><img src="/assets/bb-bangla3/durnibar-saha.webp" alt="Durnibar Saha" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;object-position:center top;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Durnibar Saha</strong></td><td>Day 1 original</td></tr>
+          <tr><td>🥉 Third</td><td><img src="/assets/bb-bangla3/sourav-das.webp" alt="Sourav Das" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;object-position:center top;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Sourav Das</strong></td><td>Day 48 wild-card entry</td></tr>
         </tbody>
       </table>
     </div>
@@ -9240,12 +9240,12 @@ function renderBangla3FinaleSections() {
           <tr><th>Finalist</th><th>Route to the finale</th><th>One-line journey</th></tr>
         </thead>
         <tbody>
-          <tr><td><img src="/assets/bb-bangla3/rajveer-dey.webp" alt="Rajveer Dey" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Rajveer Dey</strong></td><td>Day 7 wild-card entry</td><td>The winner — the reported frontrunner all finale week, confirmed by the official vote.</td></tr>
-          <tr><td><img src="/assets/bb-bangla3/srijla-guha.webp" alt="Srijla Guha" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Srijla Guha</strong></td><td>Day 1 original (hospital exit Day 23, back Day 27)</td><td>Strongly placed on a strong fan following, per the same trend reports.</td></tr>
-          <tr><td><img src="/assets/bb-bangla3/monami-ghosh.webp" alt="Monami Ghosh" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Monami Ghosh</strong></td><td>Day 1 original</td><td>Leads this site's finale-week voting Open Poll; one of the season's largest fan bases.</td></tr>
-          <tr><td><img src="/assets/bb-bangla3/sourav-das.webp" alt="Sourav Das" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Sourav Das</strong></td><td>Day 48 wild-card entry</td><td>Third place — the latest arrival still standing made the final three.</td></tr>
-          <tr><td><img src="/assets/bb-bangla3/durnibar-saha.webp" alt="Durnibar Saha" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Durnibar Saha</strong></td><td>Day 1 original</td><td>The runner-up — quietly strong all season, into the final two without a single lifeline.</td></tr>
-          <tr><td><img src="/assets/bb-bangla3/tanushree-roy-das.webp" alt="Tanushree Roy Das" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Tanushree Roy Das</strong></td><td>Day 1 original</td><td>Survived every nomination round of the season to reach finale night.</td></tr>
+          <tr><td><img src="/assets/bb-bangla3/rajveer-dey.webp" alt="Rajveer Dey" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;object-position:center top;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Rajveer Dey</strong></td><td>Day 7 wild-card entry</td><td>The winner — the reported frontrunner all finale week, confirmed by the official vote.</td></tr>
+          <tr><td><img src="/assets/bb-bangla3/srijla-guha.webp" alt="Srijla Guha" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;object-position:center top;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Srijla Guha</strong></td><td>Day 1 original (hospital exit Day 23, back Day 27)</td><td>Strongly placed on a strong fan following, per the same trend reports.</td></tr>
+          <tr><td><img src="/assets/bb-bangla3/monami-ghosh.webp" alt="Monami Ghosh" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;object-position:center top;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Monami Ghosh</strong></td><td>Day 1 original</td><td>Leads this site's finale-week voting Open Poll; one of the season's largest fan bases.</td></tr>
+          <tr><td><img src="/assets/bb-bangla3/sourav-das.webp" alt="Sourav Das" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;object-position:center top;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Sourav Das</strong></td><td>Day 48 wild-card entry</td><td>Third place — the latest arrival still standing made the final three.</td></tr>
+          <tr><td><img src="/assets/bb-bangla3/durnibar-saha.webp" alt="Durnibar Saha" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;object-position:center top;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Durnibar Saha</strong></td><td>Day 1 original</td><td>The runner-up — quietly strong all season, into the final two without a single lifeline.</td></tr>
+          <tr><td><img src="/assets/bb-bangla3/tanushree-roy-das.webp" alt="Tanushree Roy Das" loading="lazy" decoding="async" style="width:56px;height:56px;object-fit:cover;object-position:center top;border-radius:8px;vertical-align:middle;margin-right:0.5rem;"><strong>Tanushree Roy Das</strong></td><td>Day 1 original</td><td>Survived every nomination round of the season to reach finale night.</td></tr>
         </tbody>
       </table>
     </div>`
@@ -23473,7 +23473,7 @@ export const css = `
   transition: transform 0.3s ease;
 }
 .bb-card:hover .bb-card-media img {
-  transform: scale(1.04);
+  /* pack576: hover zoom removed - it pushed faces out of the card frame */
 }
 .bb-live-share {
   position: absolute;
@@ -23832,6 +23832,7 @@ export const css = `
   height: 44px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center top;
   border: 2px solid #e2e8f0;
 }
 .bb-table-pct {
