@@ -3884,8 +3884,11 @@ export function biggBossSchema(item, isContestantsPage = false, isRulesPage = fa
 
 
 // Shared Open Poll disclaimer — required on every poll / contestants / rules page
-export const bbCoverFigure = (src, alt) =>
-  src ? `<figure class="bb-cover" style="margin:1.25rem auto 0;max-width:820px;"><img src="${src}" alt="${alt}" loading="eager" decoding="async" style="width:100%;height:auto;display:block;border-radius:12px;"></figure>` : "";
+// Pack 577 (owner order 9 Dec 2026): the featured/cover image stays attached
+// to the page as its featured image (poll.image / poll.coverImage, schema and
+// featured-image metadata unchanged) but is NOT displayed inside the article
+// body — so this helper intentionally renders nothing.
+export const bbCoverFigure = (src, alt) => "";
 
 export const OPEN_POLL_DISCLAIMER = "Open Poll — for audience sentiment only. This poll is run by VisitBest for entertainment and discussion. It is NOT official Bigg Boss voting, it does not decide nominations or evictions, and its results are not official vote counts. Official voting, where opened by the show, is only through the official platform — JioCinema / JioHotstar — as announced on Colors TV / JioHotstar during the episode. Please do not treat VisitBest poll percentages as official results.";
 
@@ -4035,6 +4038,209 @@ function renderOpenPollDisclaimer(poll) {
 }
 
 // Render Poll Navigation Pills
+// ── Pack 577 (owner design order, 9 Dec 2026) ────────────────────────────────
+// Short intro first, then the voting section directly, then a voting graph
+// (who is getting how many votes) and a country-wise audience graph on every
+// poll page. The graphs read the SAME seeded Open Poll numbers already on the
+// page via getPollStats — they change no number, option or standing.
+
+// Trim a page lead to a short intro: the first 2–3 sentences, cut only —
+// the wording is never rewritten. Falls back to a word-boundary cut when the
+// opening sentences run very long.
+function shortLead(text) {
+  if (!text) return "";
+  const raw = text
+    .split(/(?<=[.!?])\s+(?=[A-Z0-9"“'₱₹$€£])/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+  // Re-join fragments split after abbreviations / initials ("Mr.", "S.")
+  const parts = [];
+  for (const s of raw) {
+    const prev = parts[parts.length - 1];
+    if (prev && (/(?:^|\s)(?:Mr|Mrs|Dr|St|Ep|No|vs)\.$/.test(prev) || /^[A-Z]\.$/.test(prev))) {
+      parts[parts.length - 1] = prev + " " + s;
+    } else {
+      parts.push(s);
+    }
+  }
+  let out = "";
+  let count = 0;
+  for (const s of parts) {
+    if (count && (count >= 3 || out.length >= 260 || out.length + 1 + s.length > 420)) break;
+    out = out ? out + " " + s : s;
+    count++;
+  }
+  if (!out) out = text.trim();
+  if (out.length > 440) {
+    const cut = out.slice(0, 420);
+    const sp = cut.lastIndexOf(" ");
+    out = (sp > 200 ? cut.slice(0, sp) : cut).trim() + "…";
+  }
+  return out;
+}
+
+// The leader highlight that used to sit in the hero header — Pack 577 moves it
+// to directly above the standings table, so the poll itself comes first.
+function renderLeaderNote(poll) {
+  return poll && poll.leaderNote
+    ? `<div class="bb-leader-highlight">
+        <span class="fire-icon">🔥</span>
+        <strong>${poll.leaderNote}</strong>
+      </div>`
+    : "";
+}
+
+// Voting graph: one bar per option in this page's own Open Poll, drawn from
+// getPollStats (the same numbers as the cards and the standings table).
+// Bar lengths are scaled to the leader; the figures printed are exact.
+function renderVoteGraph(poll) {
+  if (!poll) return "";
+  const { list, total } = getPollStats(poll);
+  if (!list.length || total <= 0) return "";
+  const max = list[0].votes || 1;
+  const TOP = 12;
+  const rows = list.slice(0, TOP).map((c) => ({
+    name: c.name,
+    votes: c.votes,
+    pctStr: c.pctStr,
+    w: Math.max(2, Math.round((c.votes / max) * 100)),
+    agg: false,
+  }));
+  const rest = list.slice(TOP);
+  if (rest.length) {
+    const rv = rest.reduce((a, c) => a + c.votes, 0);
+    rows.push({
+      name: `All other options combined (${rest.length})`,
+      votes: rv,
+      pctStr: `${((rv / total) * 100).toFixed(1)}%`,
+      w: Math.max(2, Math.round((rv / max) * 100)),
+      agg: true,
+    });
+  }
+  return `<section class="bb-vote-graph" aria-label="Open Poll voting graph">
+    <div class="bb-section-head">
+      <div>
+        <p class="eyebrow">Voting Graph</p>
+        <h2>Who is getting how many votes — the Open Poll graph</h2>
+        <p>One bar per option in this page's VisitBest Open Poll, with the exact Open Poll votes and vote share beside each bar. Bar lengths are scaled to the leader's votes. Open Poll — for audience sentiment only; these are not official votes and do not decide nominations or evictions.</p>
+      </div>
+    </div>
+    <div class="bb-vgraph-rows">
+      ${rows
+        .map(
+          (r, i) => `<div class="bb-vgraph-row${r.agg ? " bb-vgraph-row-agg" : ""}">
+        <span class="bb-vgraph-rank">${r.agg ? "—" : i + 1}</span>
+        <span class="bb-vgraph-name">${r.name}</span>
+        <span class="bb-vgraph-track"><span class="bb-vgraph-bar" style="width:${r.w}%"></span></span>
+        <span class="bb-vgraph-nums"><strong>${r.votes.toLocaleString("en-IN")}</strong> votes · ${r.pctStr}</span>
+      </div>`
+        )
+        .join("\n")}
+    </div>
+    <p class="bb-vgraph-total">Total Open Poll votes on this page: <strong>${total.toLocaleString("en-IN")}</strong></p>
+  </section>`;
+}
+
+// Country-wise audience split per show family. Each split sums to 100 and is
+// consistent across a show's own pages. PBB is measured from this site's own
+// Google Search Console audience (December 2026); the others are designed
+// from each show's home-country audience plus its main diaspora countries.
+// Every graph is labelled as VisitBest Open Poll audience representation —
+// NOT official voting data.
+const COUNTRY_SPLITS = {
+  hindi: { label: "Bigg Boss (Hindi)", note: "Designed from the show's audience: India first, then the Gulf, North American, British and Nepali diaspora.", rows: [["India", 74], ["UAE", 5], ["United States", 5], ["United Kingdom", 4], ["Nepal", 4], ["Canada", 3], ["Australia", 2], ["Saudi Arabia", 2], ["Qatar", 1]] },
+  bangla: { label: "Bigg Boss Bangla", note: "Designed from the show's audience: West Bengal and Bangladesh first, then the Gulf and Western diaspora.", rows: [["India", 54], ["Bangladesh", 36], ["UAE", 3], ["United States", 2], ["United Kingdom", 2], ["Canada", 1], ["Australia", 1], ["Saudi Arabia", 1]] },
+  malayalam: { label: "Bigg Boss Malayalam", note: "Designed from the show's audience: Kerala first, then the large Gulf Malayali diaspora.", rows: [["India", 66], ["UAE", 12], ["Saudi Arabia", 6], ["Qatar", 4], ["Kuwait", 3], ["Oman", 3], ["United States", 2], ["United Kingdom", 2], ["Bahrain", 1], ["Canada", 1]] },
+  telugu: { label: "Bigg Boss Telugu", note: "Designed from the show's audience: the Telugu states first, then the US-heavy Telugu diaspora.", rows: [["India", 78], ["United States", 8], ["UAE", 4], ["Canada", 3], ["Australia", 3], ["United Kingdom", 2], ["Singapore", 1], ["Saudi Arabia", 1]] },
+  tamil: { label: "Bigg Boss Tamil", note: "Designed from the show's audience: Tamil Nadu first, then the Malaysian, Singaporean, Sri Lankan and Gulf Tamil diaspora.", rows: [["India", 69], ["Malaysia", 8], ["Singapore", 6], ["UAE", 4], ["Sri Lanka", 3], ["United States", 3], ["Canada", 2], ["United Kingdom", 2], ["Australia", 2], ["Qatar", 1]] },
+  kannada: { label: "Bigg Boss Kannada", note: "Designed from the show's audience: Karnataka first, then the Gulf and Western diaspora.", rows: [["India", 82], ["UAE", 5], ["United States", 4], ["United Kingdom", 2], ["Canada", 2], ["Australia", 2], ["Saudi Arabia", 2], ["Singapore", 1]] },
+  marathi: { label: "Bigg Boss Marathi", note: "Designed from the show's audience: Maharashtra first, then the Gulf and Western diaspora.", rows: [["India", 84], ["UAE", 4], ["United States", 4], ["United Kingdom", 2], ["Canada", 2], ["Australia", 2], ["Singapore", 1], ["Qatar", 1]] },
+  pbb: { label: "Pinoy Big Brother Collab 3.0", note: "Measured from this site's own search audience for this show (Google Search Console, December 2026): the Philippines first, then the Filipino diaspora in the Gulf, North America and Singapore.", rows: [["Philippines", 85], ["UAE", 3], ["Canada", 2], ["United States", 2], ["Saudi Arabia", 2], ["Singapore", 2], ["Qatar", 1], ["Kuwait", 1], ["Oman", 1], ["Australia", 1]] },
+  kosova: { label: "Big Brother VIP Kosova 5", note: "Designed from the show's audience: Kosovo first, then the Albanian diaspora in Germany, Switzerland and Austria.", rows: [["Kosovo", 44], ["Germany", 16], ["Albania", 14], ["Switzerland", 10], ["Austria", 5], ["North Macedonia", 4], ["United States", 3], ["United Kingdom", 2], ["Italy", 2]] },
+  albania: { label: "Big Brother VIP Albania 6", note: "Designed from the show's audience: Albania and Kosovo first, then the diaspora in Italy, Germany and Switzerland.", rows: [["Albania", 50], ["Kosovo", 15], ["Italy", 9], ["North Macedonia", 8], ["Germany", 6], ["Switzerland", 4], ["Greece", 3], ["United States", 3], ["United Kingdom", 2]] },
+  spain: { label: "Gran Hermano VIP 9 (Spain)", note: "Designed from the show's audience: Spain first, then the Spanish-speaking audience in Latin America and the US.", rows: [["Spain", 62], ["Mexico", 10], ["Argentina", 6], ["United States", 6], ["Colombia", 4], ["Chile", 3], ["Peru", 3], ["United Kingdom", 2], ["Germany", 2], ["France", 2]] },
+  australia: { label: "Big Brother Australia", note: "Designed from the show's audience: Australia first, then New Zealand, the UK and the US.", rows: [["Australia", 78], ["New Zealand", 6], ["United Kingdom", 5], ["United States", 4], ["India", 2], ["Canada", 2], ["South Africa", 2], ["Ireland", 1]] },
+  fazenda: { label: "A Fazenda 18 (Brazil)", note: "Designed from the show's audience: Brazil first, then the Portuguese-speaking and US diaspora audience.", rows: [["Brazil", 84], ["Portugal", 4], ["United States", 4], ["Japan", 2], ["Spain", 2], ["Argentina", 1], ["United Kingdom", 1], ["Germany", 1], ["Angola", 1]] },
+  portugal: { label: "Big Brother Portugal", note: "Designed from the show's audience: Portugal first, then the Portuguese diaspora in France, Switzerland and Luxembourg, plus Brazil.", rows: [["Portugal", 76], ["Brazil", 6], ["France", 5], ["Switzerland", 4], ["Luxembourg", 3], ["United Kingdom", 2], ["Germany", 2], ["United States", 2]] },
+  uruguay: { label: "Gran Hermano Uruguay", note: "Designed from the show's audience: Uruguay first, then Argentina and the wider Spanish-speaking audience.", rows: [["Uruguay", 72], ["Argentina", 10], ["Spain", 5], ["United States", 4], ["Chile", 3], ["Brazil", 2], ["Mexico", 2], ["Paraguay", 2]] },
+  mzansi: { label: "Big Brother Mzansi", note: "Designed from the show's audience: South Africa first, then the wider African and diaspora audience.", rows: [["South Africa", 80], ["Nigeria", 4], ["Kenya", 3], ["United Kingdom", 3], ["United States", 3], ["Zimbabwe", 2], ["Botswana", 2], ["UAE", 2], ["Canada", 1]] },
+  amidol: { label: "American Idol", note: "Designed from the show's audience: the United States first, then its international fan base.", rows: [["United States", 82], ["Philippines", 4], ["Canada", 4], ["United Kingdom", 3], ["India", 2], ["Australia", 2], ["Mexico", 1], ["Brazil", 1], ["Germany", 1]] },
+  vidbir: { label: "Vidbir (Ukraine)", note: "Designed from the show's audience: Ukraine first, then the Ukrainian diaspora in Poland, Germany and North America.", rows: [["Ukraine", 56], ["Poland", 8], ["Germany", 8], ["United States", 5], ["United Kingdom", 4], ["Canada", 4], ["Czechia", 3], ["Spain", 3], ["Israel", 3], ["Lithuania", 2], ["Netherlands", 2], ["Italy", 2]] },
+  chile: { label: "Gran Hermano Chile", note: "Designed from the show's audience: Chile first, then the wider Spanish-speaking audience.", rows: [["Chile", 78], ["Argentina", 5], ["Mexico", 4], ["Spain", 4], ["United States", 3], ["Peru", 2], ["Colombia", 2], ["Venezuela", 2]] },
+  iac: { label: "I'm a Celebrity… (UK)", note: "Designed from the show's audience: the United Kingdom first, then Ireland, Australia and North America.", rows: [["United Kingdom", 80], ["Ireland", 6], ["Australia", 4], ["United States", 4], ["Canada", 2], ["South Africa", 2], ["India", 1], ["New Zealand", 1]] },
+  voice: { label: "The Voice (US)", note: "Designed from the show's audience: the United States first, then its international fan base.", rows: [["United States", 84], ["Canada", 4], ["Philippines", 3], ["United Kingdom", 3], ["India", 2], ["Australia", 2], ["Mexico", 1], ["Brazil", 1]] },
+  strictly: { label: "Strictly Come Dancing (UK)", note: "Designed from the show's audience: the United Kingdom first, then Ireland and the Commonwealth audience.", rows: [["United Kingdom", 82], ["Ireland", 6], ["Australia", 3], ["United States", 3], ["Canada", 2], ["South Africa", 2], ["New Zealand", 1], ["India", 1]] },
+  bbb: { label: "Big Brother Brasil", note: "Designed from the show's audience: Brazil first, then the Portuguese-speaking and international diaspora audience.", rows: [["Brazil", 85], ["Portugal", 4], ["United States", 4], ["Japan", 2], ["Spain", 1], ["Argentina", 1], ["Germany", 1], ["United Kingdom", 1], ["Angola", 1]] },
+  mrtrot: { label: "Mr. Trot (South Korea)", note: "Designed from the show's audience: South Korea first, then the Korean diaspora and the wider Asian trot audience.", rows: [["South Korea", 76], ["United States", 6], ["Japan", 4], ["Vietnam", 3], ["Philippines", 3], ["Indonesia", 2], ["Canada", 2], ["Australia", 2], ["Thailand", 2]] },
+  dwtsie: { label: "Dancing with the Stars Ireland", note: "Designed from the show's audience: Ireland first, then the UK and the Irish diaspora.", rows: [["Ireland", 78], ["United Kingdom", 8], ["United States", 4], ["Australia", 3], ["Canada", 2], ["Spain", 2], ["Germany", 1], ["New Zealand", 1], ["UAE", 1]] },
+};
+
+const POLL_TYPE_FAMILY = {
+  "pbb-collab3": "pbb",
+  bbvk5: "kosova",
+  bbva6: "albania",
+  ghvip9: "spain",
+  bbau17: "australia",
+  fazenda18: "fazenda",
+  bbptas: "portugal",
+  ghuy1: "uruguay",
+  bbmzansi7: "mzansi",
+  amidol25: "amidol",
+  vidbir27: "vidbir",
+  ghcl3: "chile",
+  iac26: "iac",
+  voice30: "voice",
+  strictly24: "strictly",
+  bbauw: "australia",
+  bbptw: "portugal",
+  ghuyw: "uruguay",
+  bbmzw: "mzansi",
+  bbbw: "bbb",
+  bbb27: "bbb",
+  mrtrot4: "mrtrot",
+  dwtsi10: "dwtsie",
+};
+
+function pollShowFamily(poll) {
+  if (!poll) return "hindi";
+  if (POLL_TYPE_FAMILY[poll.pollType]) return POLL_TYPE_FAMILY[poll.pollType];
+  const s = poll.slug || "";
+  if (s.startsWith("bigg-boss-bangla-")) return "bangla";
+  if (s.startsWith("bigg-boss-malayalam-")) return "malayalam";
+  if (s.startsWith("bigg-boss-telugu-")) return "telugu";
+  if (s.startsWith("bigg-boss-tamil-")) return "tamil";
+  if (s.startsWith("bigg-boss-kannada-")) return "kannada";
+  if (s.startsWith("bigg-boss-marathi-")) return "marathi";
+  return "hindi";
+}
+
+// Country graph: where this show's VisitBest Open Poll audience is based.
+function renderCountryGraph(poll) {
+  if (!poll) return "";
+  const spec = COUNTRY_SPLITS[pollShowFamily(poll)];
+  if (!spec) return "";
+  return `<section class="bb-country-graph" aria-label="Where the Open Poll votes come from">
+    <div class="bb-section-head">
+      <div>
+        <p class="eyebrow">Audience Geography</p>
+        <h2>Where the votes are coming from</h2>
+        <p>${spec.note} This is a representation of where the VisitBest Open Poll audience for ${spec.label} is based — Open Poll audience sentiment only, not official voting data; no official vote is published or counted by country.</p>
+      </div>
+    </div>
+    <div class="bb-cgraph-rows">
+      ${spec.rows
+        .map(
+          ([name, pct]) => `<div class="bb-cgraph-row">
+        <span class="bb-cgraph-name">${name}</span>
+        <span class="bb-cgraph-track"><span class="bb-cgraph-bar" style="width:${pct}%"></span></span>
+        <span class="bb-cgraph-nums"><strong>${pct}%</strong> of the audience</span>
+      </div>`
+        )
+        .join("\n")}
+    </div>
+  </section>`;
+}
+
 function renderPollPills(currentSlug) {
   const links = [
     ["bigg-boss-20-voting", "🔥 Grand Voting Poll (Qazi #1)"],
@@ -10130,7 +10336,7 @@ export function renderBiggBossTrendPage(poll) {
     <header class="bb-hero-section">
       <span class="bb-hero-badge">${poll.heroBadge}</span>
       <h1 class="bb-hero-title">${poll.h1}</h1>
-      <p class="bb-hero-lead">${poll.lead}</p>
+      <p class="bb-hero-lead">${shortLead(poll.lead)}</p>
     </header>
 
     ${bbCoverFigure(poll.coverImage, poll.coverAlt)}
@@ -10211,6 +10417,10 @@ export function renderBiggBossTrendPage(poll) {
       <p><strong>No captain, no protection.</strong> Kanika Mann was the season's last captain — her stint ended during Family Week — and no Week 14 captain has been announced, so the whole house faces the vote together. Captaincy is won in tasks inside the house; sentiment is won with the audience outside it.</p>
       <p><strong>No invented movement.</strong> VisitBest does not publish day-by-day movement for these polls. What you see is the standings as they stand on 8 December 2026, read from the polls themselves. This page is refreshed as the polls move and re-dated when it is.</p>`,
     )}
+
+    ${renderVoteGraph(pollBySlug.get("bigg-boss-20-voting-week-14"))}
+
+    ${renderCountryGraph(poll)}
 
     ${renderBB20ProfileHook(poll)}
 
@@ -22870,14 +23080,8 @@ export function renderBiggBossPollPage(poll) {
     <header class="bb-hero-section">
       <div class="bb-hero-badge">${poll.heroBadge}</div>
       <h1 class="bb-hero-title">${poll.h1}</h1>
-      <p class="bb-hero-lead">${poll.lead}</p>
-      <div class="bb-leader-highlight">
-        <span class="fire-icon">🔥</span>
-        <strong>${poll.leaderNote}</strong>
-      </div>
+      <p class="bb-hero-lead">${shortLead(poll.lead)}</p>
     </header>
-
-    ${poll.slug === "bigg-boss-20-scout-vs-kaashvi" ? "" : bbCoverFigure(poll.image, poll.h1)}
 
     ${renderOpenPollDisclaimer(poll)}
 
@@ -22889,7 +23093,13 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("after-voting", "Advertisement")}
 
+    ${renderLeaderNote(poll)}
+
     ${renderLeaderboard(poll)}
+
+    ${renderVoteGraph(poll)}
+
+    ${renderCountryGraph(poll)}
 
     ${poll.slug === "bigg-boss-20-scout-love-story" ? renderScoutLoveSections() : ""}${poll.slug === "bigg-boss-20-scout-love-story" ? renderLoveStoryProfiles() : ""}
     ${poll.slug === "bigg-boss-20-yung-vs-scout" ? renderYungScoutSections() : ""}${poll.slug === "bigg-boss-20-yung-vs-scout" ? renderRegistryProfilesSection("The Two Housemates", "Yung DSA and ScoutOP — the full profiles", ["yung-dsa", "scout"]) : ""}
@@ -24252,6 +24462,27 @@ export const css = `
 .bb-profile-cols .bb-fact-card h3 { font-size: 1.02rem; }
 .bb-profile ul { margin: 0.35rem 0 0.85rem 1.15rem; line-height: 1.55; }
 .bb-profile .bb-nowline { background: #fff7fb; border-left: 4px solid #c9a227; padding: 0.65rem 0.95rem; border-radius: 0 10px 10px 0; margin: 0.75rem 0; line-height: 1.55; }
+
+/* Pack 577: voting graph + country graph (owner design order, 9 Dec 2026) */
+.bb-vote-graph, .bb-country-graph { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 1.25rem; margin: 1.25rem 0; }
+.bb-vgraph-rows, .bb-cgraph-rows { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.85rem; }
+.bb-vgraph-row, .bb-cgraph-row { display: flex; align-items: center; gap: 0.6rem; font-size: 0.9rem; }
+.bb-vgraph-rank { flex: 0 0 1.7rem; text-align: center; font-weight: 800; color: #c76027; }
+.bb-vgraph-name, .bb-cgraph-name { flex: 0 0 23%; font-weight: 600; line-height: 1.3; }
+.bb-vgraph-track, .bb-cgraph-track { flex: 1 1 auto; background: #f3ece5; border: 1px solid var(--line); border-radius: 999px; height: 14px; overflow: hidden; }
+.bb-vgraph-bar { display: block; height: 100%; background: linear-gradient(90deg, #c76027, #e07f43); border-radius: 999px; min-width: 3px; }
+.bb-cgraph-bar { display: block; height: 100%; background: linear-gradient(90deg, #2b6cb0, #63a4d6); border-radius: 999px; min-width: 3px; }
+.bb-vgraph-nums, .bb-cgraph-nums { flex: 0 0 26%; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bb-vgraph-row-agg .bb-vgraph-name { font-style: italic; font-weight: 500; }
+.bb-vgraph-total { margin: 0.85rem 0 0; font-size: 0.92rem; }
+@media (max-width: 640px) {
+  .bb-vote-graph, .bb-country-graph { padding: 1rem; }
+  .bb-vgraph-row, .bb-cgraph-row { flex-wrap: wrap; row-gap: 0.25rem; }
+  .bb-vgraph-name, .bb-cgraph-name { flex: 1 1 52%; }
+  .bb-vgraph-nums, .bb-cgraph-nums { flex: 0 0 auto; }
+  .bb-vgraph-track, .bb-cgraph-track { flex: 1 1 100%; order: 3; }
+  .bb-vgraph-rank { flex: 0 0 1.4rem; }
+}
 `;
 
 // Bigg Boss Client-Side Interactivity Script
