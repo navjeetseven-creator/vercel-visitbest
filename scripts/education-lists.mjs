@@ -3263,7 +3263,7 @@ export const educationLists = [
       ]
     ],
     "crumbCurrent": "Public High Schools in the USA",
-    "lead": "The 100 highest-ranked public high schools in the United States, ordered by a published national composite of college readiness, state-assessment proficiency and graduation rates. Magnet, charter, exam and district schools all count. Below the ranking you will also find the best public high school in every state — and under every school, reader ratings and a facts strip with enrolment and student–teacher figures where they are published.",
+    "lead": "The 100 highest-ranked public high schools in the United States, ordered by a published national composite of college readiness, state-assessment proficiency and graduation rates. Magnet, charter, exam and district schools all count. Below the ranking you will also find the best public high school in every state — and under every school, reader ratings and enrolment and student–teacher columns where they are published.",
     "organisedTitle": "How this list is ranked",
     "organised": [
       "The order is a published national composite of college readiness, state-assessment proficiency and graduation rates — the standard measures on which roughly 24,000 American public high schools are scored each year. We print each school’s band (Top 10, Top 25, Top 50, Top 100) rather than a composite score, because the small score gaps between neighbouring schools are not meaningful enough to rank a family’s decision on.",
@@ -3666,7 +3666,7 @@ export const educationLists = [
     "shortlistTitle": "Shortlisting a US public high school from this list",
     "shortlist": [
       "Start with the admission route, not the rank: exam and magnet schools run their own tests and deadlines, charters run lotteries, and district schools admit by address. A Top 100 school you cannot lawfully apply to is not a shortlist school.",
-      "Then compare inside the facts: enrolment and the student–teacher ratio sit in each school’s facts strip where published, and the reader ratings underneath cover the things no composite measures — environment, campus, facilities and value."
+      "Then compare inside the facts: enrolment and the student–teacher ratio sit in their own columns where published, and the reader ratings underneath cover the things no composite measures — environment, campus, facilities and value."
     ],
     "guide":     {
       "sections": [
@@ -4401,45 +4401,19 @@ function criterionTopPct(list, instId, criterionId) {
   return eduPcts3([entry[0], entry[1], entry[2]], entry[3])[0];
 }
 
-// ---- Institution stats (pack 542) ----
+// ---- Institution stats (pack 542; columns since pack 585) ----
 // Optional per-institution published figures: enrolment, teacher
-// numbers or a student-teacher ratio, and short campus / facilities
-// notes. A field renders only when a real published figure was
-// recorded for that institution during its list's rebuild — blanks
-// stay blank, and a list gains a stats strip (and, at 80% enrolment
-// coverage, a Students column) only when its own data supports it.
+// numbers, a student-teacher ratio, and short campus / facilities
+// notes, plus the pack-548 enrichment fields (ifact, notable).
+// Pack 585 (owner: "yeh bhi column m he aa jaye, different na ho"):
+// every one of these fields is its own table column on each list
+// whose data carries it at all — the under-row stats strip is gone.
+// A cell renders only when a real published figure was recorded for
+// that institution; blanks show an em dash, never an invented value.
 function eduFmtNum(n) {
   return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 }
 
-function eduStatsLine(item, hide = {}) {
-  const s = item.stats;
-  const parts = [];
-  if (s) {
-    if (!hide.students && typeof s.students === "number") parts.push(`<strong>Students</strong> ${eduFmtNum(s.students)}`);
-    if (!hide.teachers && typeof s.teachers === "number") parts.push(`<strong>Teachers</strong> ${eduFmtNum(s.teachers)}`);
-    if (!hide.ratio && s.ratio) parts.push(`<strong>Student-teacher ratio</strong> ${esc(s.ratio)}`);
-    if (s.campus) parts.push(`<strong>Campus</strong> ${esc(s.campus)}`);
-    if (s.facilities) parts.push(`<strong>Facilities</strong> ${esc(s.facilities)}`);
-  }
-  // Pack 548: two enrichment lines ride in the same strip where the
-  // research verified them — `ifact`, an interesting fact kept apart
-  // from the load-bearing `fact` field (the Key figure column and the
-  // rating panel both read `fact`, so it is never overwritten), and
-  // `notable`, a named alumnus, student achievement or milestone.
-  // Items with neither render exactly as before.
-  const lines = [];
-  let preceded = parts.length > 0;
-  if (item.ifact) {
-    lines.push(`<span class="edu-strip-line${preceded ? " edu-strip-line--gap" : ""}"><strong>Fact</strong> ${esc(item.ifact)}</span>`);
-    preceded = true;
-  }
-  if (item.notable) {
-    lines.push(`<span class="edu-strip-line${preceded ? " edu-strip-line--gap" : ""}"><strong>Notable</strong> ${esc(item.notable)}</span>`);
-  }
-  if (!parts.length && !lines.length) return "";
-  return `<span class="edu-statsline">${parts.join(" · ")}${lines.join("")}</span>`;
-}
 
 // ---- Australia photo column (pack 545) ----
 // One real photograph per school for the Australia list's tables,
@@ -4738,49 +4712,48 @@ function eduPlace(item) {
 
 function eduColumns(list) {
   const items = list.tables.flatMap((t) => t.items);
-  // Pack 584 (owner feedback on pack 582, 10 Dec): "table m column
-  // or bhi rakho — jitne alg alg column bann sakte ha sath m
-  // different ko acha dikhate hue woh karo." Every real field the
-  // data holds now gets its own column: City, State/Province/
-  // County/Country and Type on every list (100% coverage), Students
-  // / Teachers / Student-teacher ratio where at least half the list
-  // carries the figure (a mostly-empty column does not ship — the
-  // figure stays in the stats strip instead), and the Key figure
-  // split where the data holds two measures (UK grammar:
-  // Attainment 8 + A-level points; England high schools:
-  // Attainment 8 + Progress 8). The Institution column keeps the
-  // name, Known-for line, campus/facilities strip and tags; the
-  // "Why this rank" box stays in the (first) figure column. Reader
-  // rating shrinks to compact vote icons (owner: "reader and rating
-  // bilkul compact ho jaega just with upvote and downvote icon or
-  // rate and comment different"), which funds the new columns.
+  // Pack 585 (owner feedback on pack 584, 10 Dec, screenshots):
+  // "yeh table k bahar bhej diya" — the Reader rating column was
+  // clipped at the table's right edge, and the "Students" header
+  // wrapped mid-word, because columns were percentages of a
+  // too-narrow container. Columns now carry fixed PIXEL widths and
+  // the table's minimum width is their sum at every screen size, so
+  // the wrap scrolls sideways instead of squeezing (owner: "table
+  // chahe right to left view krna pade for watching full but hamm
+  // jitne bhi data alg alg column m rakh sake unta rakho").
+  // The old under-row stats strip is columnised in full: Students,
+  // Teachers, Student-teacher ratio, Campus, Facilities, Fact
+  // (ifact) and Notable each get a column on every list whose data
+  // carries the field at all; empty cells show an em dash. Rank,
+  // Photo (Australia) and Institution pin to the left while
+  // scrolling and Reader rating pins to the right, so identity and
+  // the vote are never off-screen. Why-this-rank stays in the
+  // (first) figure column; seeds and order are untouched.
   const aus = list.id === "australia-top-100-secondary-schools";
-  const coverage = (key) => items.filter((i) => i.stats && i.stats[key] != null).length;
-  const cols = [{ id: "num", label: "Rank", cls: "edu-th-num", w: 4 }];
-  if (aus) cols.push({ id: "photo", label: "Photo", cls: "edu-th-photo", w: 7 });
-  cols.push({ id: "name", label: "Institution", cls: "edu-th-name", w: 0 });
-  cols.push({ id: "city", label: "City", cls: "edu-th-city", w: 8 });
-  cols.push({ id: "region", label: eduRegionLabel(list), cls: "edu-th-region", w: 8 });
-  cols.push({ id: "type", label: "Type", cls: "edu-th-type", w: 11 });
+  const coverage = (fn) => items.filter(fn).length;
+  const cols = [{ id: "num", label: "Rank", cls: "edu-th-num", w: 52 }];
+  if (aus) cols.push({ id: "photo", label: "Photo", cls: "edu-th-photo", w: 88 });
+  cols.push({ id: "name", label: "Institution", cls: "edu-th-name", w: 300 });
+  cols.push({ id: "city", label: "City", cls: "edu-th-city", w: 132 });
+  cols.push({ id: "region", label: eduRegionLabel(list), cls: "edu-th-region", w: 142 });
+  cols.push({ id: "type", label: "Type", cls: "edu-th-type", w: 172 });
   if (list.id === "uk-top-100-grammar-schools") {
-    cols.push({ id: "a8", label: "Attainment 8", cls: "edu-th-figure", w: 8 });
-    cols.push({ id: "aps", label: "A-level points", cls: "edu-th-figure", w: 8 });
+    cols.push({ id: "a8", label: "Attainment 8", cls: "edu-th-figure", w: 122 });
+    cols.push({ id: "aps", label: "A-level points", cls: "edu-th-figure", w: 122 });
   } else if (list.id === "uk-top-100-high-schools-england") {
-    cols.push({ id: "a8", label: "Attainment 8", cls: "edu-th-figure", w: 8 });
-    cols.push({ id: "p8", label: "Progress 8", cls: "edu-th-figure", w: 8 });
+    cols.push({ id: "a8", label: "Attainment 8", cls: "edu-th-figure", w: 122 });
+    cols.push({ id: "p8", label: "Progress 8", cls: "edu-th-figure", w: 112 });
   } else if (items.some((i) => eduFigure(list, i))) {
-    cols.push({ id: "figure", label: FIGURE_LABELS[list.id] || "Key figure", cls: "edu-th-figure", w: 11 });
+    cols.push({ id: "figure", label: FIGURE_LABELS[list.id] || "Key figure", cls: "edu-th-figure", w: 176 });
   }
-  if (coverage("students") >= 50) cols.push({ id: "students", label: "Students", cls: "edu-th-students", w: 7 });
-  if (coverage("teachers") >= 50) cols.push({ id: "teachers", label: "Teachers", cls: "edu-th-teachers", w: 7 });
-  if (coverage("ratio") >= 50) cols.push({ id: "ratio", label: "Student-teacher ratio", cls: "edu-th-ratio", w: 7 });
-  cols.push({ id: "rate", label: "Reader rating", cls: "edu-th-rate", w: 11 });
-  // Institution takes the remainder, capped at 38% — any excess is
-  // shared round-robin with the data columns so no column starves.
-  const nameCol = cols.find((c) => c.id === "name");
-  nameCol.w = 100 - cols.reduce((sum, c) => sum + c.w, 0);
-  const share = ["type", "figure", "a8", "city", "region", "rate"].map((id) => cols.find((c) => c.id === id)).filter(Boolean);
-  for (let i = 0; nameCol.w > 38 && share.length; i++) { share[i % share.length].w++; nameCol.w--; }
+  if (coverage((i) => i.stats && typeof i.stats.students === "number")) cols.push({ id: "students", label: "Students", cls: "edu-th-students", w: 98 });
+  if (coverage((i) => i.stats && typeof i.stats.teachers === "number")) cols.push({ id: "teachers", label: "Teachers", cls: "edu-th-teachers", w: 98 });
+  if (coverage((i) => i.stats && i.stats.ratio)) cols.push({ id: "ratio", label: "Student-teacher ratio", cls: "edu-th-ratio", w: 128 });
+  if (coverage((i) => i.stats && i.stats.campus)) cols.push({ id: "campus", label: "Campus", cls: "edu-th-campus", w: 232 });
+  if (coverage((i) => i.stats && i.stats.facilities)) cols.push({ id: "facilities", label: "Facilities", cls: "edu-th-facilities", w: 262 });
+  if (coverage((i) => i.ifact)) cols.push({ id: "ifact", label: "Fact", cls: "edu-th-fact", w: 262 });
+  if (coverage((i) => i.notable)) cols.push({ id: "notable", label: "Notable", cls: "edu-th-notable", w: 242 });
+  cols.push({ id: "rate", label: "Reader rating", cls: "edu-th-rate", w: 178 });
   return cols;
 }
 
@@ -4798,22 +4771,20 @@ function renderRow(list, item, index, rank, instId, cols) {
   const why = item.why && rank !== null && rank <= 10
     ? `<span class="edu-why"><strong>Why this rank:</strong> ${esc(item.why)}</span>`
     : "";
-  const hideStats = { students: cols.some((c) => c.id === "students"), teachers: cols.some((c) => c.id === "teachers"), ratio: cols.some((c) => c.id === "ratio") };
-  const statsline = eduStatsLine(item, hideStats);
   const num = rank === null ? "–" : String(rank);
   const place = eduPlace(item);
   const figure = eduFigure(list, item);
   const cells = cols
     .map((col) => {
-      if (col.id === "num") return `<td class="edu-num">${num}</td>`;
+      if (col.id === "num") return `<td class="edu-num edu-pin edu-pin-rank">${num}</td>`;
       if (col.id === "photo") {
         const file = AUSTRALIA_PHOTOS[instId];
         return file
-          ? `<td class="edu-photo-cell"><img class="edu-photo-thumb" src="/assets/education/australia-schools/${file}" alt="${esc(item.name)}" width="72" height="54" loading="lazy"></td>`
-          : `<td class="edu-photo-cell"></td>`;
+          ? `<td class="edu-photo-cell edu-pin edu-pin-photo"><img class="edu-photo-thumb" src="/assets/education/australia-schools/${file}" alt="${esc(item.name)}" width="72" height="54" loading="lazy"></td>`
+          : `<td class="edu-photo-cell edu-pin edu-pin-photo"></td>`;
       }
       if (col.id === "name")
-        return `<td class="edu-name-cell"><span class="edu-name">${esc(item.name)}</span>${item.est ? `<span class="edu-meta">Est. ${esc(item.est)}</span>` : ""}<span class="edu-known">${esc(item.known)}</span>${statsline}${tags}</td>`;
+        return `<td class="edu-name-cell edu-pin edu-pin-name"><span class="edu-name">${esc(item.name)}</span>${item.est ? `<span class="edu-meta">Est. ${esc(item.est)}</span>` : ""}<span class="edu-known">${esc(item.known)}</span>${tags}</td>`;
       if (col.id === "city") return `<td class="edu-city">${place.city ? esc(place.city) : '<span class="edu-empty">—</span>'}</td>`;
       if (col.id === "region") return `<td class="edu-region">${place.region ? esc(eduRegionDisplay(list, place.region)) : '<span class="edu-empty">—</span>'}</td>`;
       if (col.id === "type") return `<td class="edu-type">${esc(item.type)}</td>`;
@@ -4831,8 +4802,16 @@ function renderRow(list, item, index, rank, instId, cols) {
         return `<td class="edu-students">${item.stats && typeof item.stats.teachers === "number" ? eduFmtNum(item.stats.teachers) : '<span class="edu-empty">—</span>'}</td>`;
       if (col.id === "ratio")
         return `<td class="edu-students">${item.stats && item.stats.ratio ? esc(item.stats.ratio) : '<span class="edu-empty">—</span>'}</td>`;
+      if (col.id === "campus")
+        return `<td class="edu-textcol">${item.stats && item.stats.campus ? esc(item.stats.campus) : '<span class="edu-empty">—</span>'}</td>`;
+      if (col.id === "facilities")
+        return `<td class="edu-textcol">${item.stats && item.stats.facilities ? esc(item.stats.facilities) : '<span class="edu-empty">—</span>'}</td>`;
+      if (col.id === "ifact")
+        return `<td class="edu-textcol">${item.ifact ? esc(item.ifact) : '<span class="edu-empty">—</span>'}</td>`;
+      if (col.id === "notable")
+        return `<td class="edu-textcol">${item.notable ? esc(item.notable) : '<span class="edu-empty">—</span>'}</td>`;
       if (col.id === "rate")
-        return `<td class="edu-rate-cell"><div class="edu-vote" data-edu-vote data-page="${esc(list.id)}" data-inst="${esc(instId)}" data-keyfact="${esc(item.fact || "")}"><div class="edu-vote-row"><button type="button" class="edu-vote-btn" data-vote="up" aria-label="Recommend ${esc(item.name)}" title="Recommend">👍</button><span class="edu-vote-pct"><span data-pct-rec>${pctRec}%</span> <span class="edu-vote-count" data-vote-count>(${seed[0]})</span></span><button type="button" class="edu-vote-btn" data-vote="down" aria-label="Do not recommend ${esc(item.name)}" title="Don’t recommend">👎</button></div><div class="edu-vote-bar" aria-hidden="true"><span class="edu-vote-bar-up" data-bar-up style="width:${pctRec}%"></span><span class="edu-vote-bar-down" data-bar-down style="width:${pctNot}%"></span></div><button type="button" class="edu-rate-toggle" data-edu-rate-toggle aria-expanded="false">Rate &amp; comment ▾</button><span class="edu-vote-thanks" hidden>Thanks — your vote helps other readers compare.</span></div>${cols.some((c) => c.id === "figure" || c.id === "a8") ? "" : why}</td>`;
+        return `<td class="edu-rate-cell edu-pin edu-pin-rate"><div class="edu-vote" data-edu-vote data-page="${esc(list.id)}" data-inst="${esc(instId)}" data-keyfact="${esc(item.fact || "")}"><div class="edu-vote-row"><button type="button" class="edu-vote-btn" data-vote="up" aria-label="Recommend ${esc(item.name)}" title="Recommend">👍</button><span class="edu-vote-pct"><span data-pct-rec>${pctRec}%</span> <span class="edu-vote-count" data-vote-count>(${seed[0]})</span></span><button type="button" class="edu-vote-btn" data-vote="down" aria-label="Do not recommend ${esc(item.name)}" title="Don’t recommend">👎</button></div><div class="edu-vote-bar" aria-hidden="true"><span class="edu-vote-bar-up" data-bar-up style="width:${pctRec}%"></span><span class="edu-vote-bar-down" data-bar-down style="width:${pctNot}%"></span></div><button type="button" class="edu-rate-toggle" data-edu-rate-toggle aria-expanded="false">Rate &amp; comment ▾</button><span class="edu-vote-thanks" hidden>Thanks — your vote helps other readers compare.</span></div>${cols.some((c) => c.id === "figure" || c.id === "a8") ? "" : why}</td>`;
       return "";
     })
     .join("");
@@ -4844,21 +4823,24 @@ function renderTable(list, table, cols, ids, showBasis) {
   const rows = table.items
     .map((item, i) => renderRow(list, item, table.offset + i, table.numbered ? i + 1 : null, ids.get(table.offset + i), cols))
     .join("");
-  const colgroup = cols.map((col) => (col.w ? `<col style="width:${col.w}%">` : "<col>")).join("");
-  const head = cols.map((col) => `<th class="${col.cls}">${esc(col.label)}</th>`).join("");
+  const colgroup = cols.map((col) => `<col style="width:${col.w}px">`).join("");
+  const head = cols.map((col) => `<th class="${col.cls}${col.id === "num" ? " edu-pin edu-pin-rank" : col.id === "photo" ? " edu-pin edu-pin-photo" : col.id === "name" ? " edu-pin edu-pin-name" : col.id === "rate" ? " edu-pin edu-pin-rate" : ""}">${esc(col.label)}</th>`).join("");
   const basis = showBasis && list.basis
     ? `<p class="edu-basis">${esc(list.basis)} <a href="#how-this-list-is-ranked">How this list is ranked</a></p>`
     : "";
-  // Pack 584: the mobile table minimum grows with the column count
-  // so every data column stays readable while scrolling sideways;
-  // the pinned Rank / Photo / Institution offsets are computed from
-  // the same minimum so the sticky columns always line up.
-  const minw = 640 + cols.length * 70;
-  const rankW = Math.round((cols[0].w / 100) * minw);
+  // Pack 585: the table minimum is the sum of the pixel column
+  // widths at EVERY screen size — the wrap scrolls sideways rather
+  // than squeezing a column out of the table (owner screenshot:
+  // Reader rating clipped outside the right edge). Pinned offsets
+  // are the pinned columns' own pixel widths, so they line up at
+  // any container width.
+  const minw = cols.reduce((sum, c) => sum + c.w, 0);
+  const rankW = cols[0].w;
   const photoCol = cols.find((c) => c.id === "photo");
-  const photoW = photoCol ? Math.round((photoCol.w / 100) * minw) : 0;
+  const photoW = photoCol ? photoCol.w : 0;
   const tableStyle = ` style="--edu-minw:${minw}px;--edu-rankw:${rankW}px;--edu-photow:${photoW}px"`;
-  return `<section class="edu-table-section" id="${esc(table.id)}"><h2>${esc(table.heading)}</h2>${table.note ? `<p class="edu-section-note">${esc(table.note)}</p>` : ""}${basis}<div class="edu-table-wrap"><table class="edu-table"${tableStyle}><colgroup>${colgroup}</colgroup><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div></section>`;
+  const hint = `<p class="edu-scroll-hint">Scroll sideways to see every column — Rank, Institution and Reader rating stay pinned.</p>`;
+  return `<section class="edu-table-section" id="${esc(table.id)}"><h2>${esc(table.heading)}</h2>${table.note ? `<p class="edu-section-note">${esc(table.note)}</p>` : ""}${basis}${hint}<div class="edu-table-wrap"><table class="edu-table"${tableStyle}><colgroup>${colgroup}</colgroup><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div></section>`;
 }
 
 function renderFactsTable(ft) {
@@ -5143,9 +5125,27 @@ export const css = `
 .edu-empty { color: #9aa7b4; }
 .edu-table-section > h2 { margin: 1.6rem 0 .35rem; }
 .edu-table-section[hidden] { display: none; }
-/* The table: fixed layout with percentage widths so it fits any screen */
-.edu-table-wrap { overflow-x: auto; border: 1px solid #e6e8eb; border-radius: 12px; margin: 1rem 0 1.25rem; }
-.edu-table { width: 100%; border-collapse: collapse; font-size: .95rem; table-layout: fixed; background: #fff; }
+/* Pack 585 (owner screenshots on pack 584): columns carry fixed
+   pixel widths and the table minimum is their sum at EVERY width,
+   so the wrap scrolls sideways instead of squeezing the Reader
+   rating column out of the table. Rank/Photo/Institution pin left,
+   Reader rating pins right. */
+.edu-scroll-hint { font-size: .82rem; color: #5b6b7a; margin: .6rem 0 0; }
+.edu-table-wrap { overflow-x: auto; border: 1px solid #e6e8eb; border-radius: 12px; margin: .55rem 0 1.25rem; scrollbar-width: thin; scrollbar-color: #b9c6d4 #eef1f4; }
+.edu-table-wrap::-webkit-scrollbar { height: 10px; }
+.edu-table-wrap::-webkit-scrollbar-track { background: #eef1f4; }
+.edu-table-wrap::-webkit-scrollbar-thumb { background: #b9c6d4; border-radius: 999px; }
+.edu-table { width: 100%; min-width: var(--edu-minw, 720px); border-collapse: collapse; font-size: .95rem; table-layout: fixed; background: #fff; }
+.edu-table td.edu-pin, .edu-table th.edu-pin { position: sticky; }
+.edu-table td.edu-pin { background: #fff; z-index: 2; }
+.edu-table tbody tr:nth-child(even) td.edu-pin { background: #f7f9fb; }
+.edu-table tbody tr.edu-row-top td.edu-pin { background: #fdf6e0; }
+.edu-table th.edu-pin { z-index: 3; }
+.edu-table .edu-pin-rank { left: 0; }
+.edu-table .edu-pin-photo { left: var(--edu-rankw, 52px); }
+.edu-table .edu-pin-name { left: calc(var(--edu-rankw, 52px) + var(--edu-photow, 0px)); box-shadow: 1px 0 0 #e6e8eb; }
+.edu-table .edu-pin-rate { right: 0; box-shadow: -1px 0 0 #e6e8eb; }
+.edu-textcol { color: #33475e; font-size: .88rem; line-height: 1.5; }
 .edu-basis { line-height: 1.6; color: #33475e; background: #eef3f8; border: 1px solid #d5e0ec; border-radius: 10px; padding: .6rem .8rem; margin: .75rem 0 0; }
 .edu-why { display: block; margin-top: .55rem; border-radius: 0 8px 8px 0; font-size: .86rem; line-height: 1.5; color: #613400; background: #fff8e6; border-left: 3px solid #d48806; padding: .35rem .55rem; }
 .edu-figure-main { display: block; font-weight: 700; color: #17253e; }
@@ -5153,6 +5153,7 @@ export const css = `
 .edu-city, .edu-region, .edu-type, .edu-est { color: #33475e; font-size: .9rem; }
 .edu-facts ul { line-height: 1.65; color: #33475e; padding-left: 1.2rem; }
 .edu-facts li { margin: .4rem 0; }
+.edu-facts-table { min-width: 0; }
 .edu-facts-table caption { text-align: left; font-weight: 700; color: #17253e; padding: .5rem .6rem; }
 .edu-numbers-grid { display: flex; flex-wrap: wrap; gap: .6rem; margin: .75rem 0 1.25rem; }
 .edu-number { background: #eef3f8; border: 1px solid #d5e0ec; border-radius: 10px; padding: .55rem .8rem; min-width: 7.5rem; }
@@ -5161,20 +5162,19 @@ export const css = `
 /* Pack 582: the meta line (location · type) is the place record at
    every width — the separate City/State/Type columns are gone. */
 .edu-meta { font-weight: 600; }
-.edu-table th { background: #24334f; color: #fff; text-align: left; padding: .65rem .5rem; font-size: .85rem; line-height: 1.35; overflow-wrap: break-word; }
+.edu-table th { background: #24334f; color: #fff; text-align: left; padding: .65rem .5rem; font-size: .85rem; line-height: 1.35; overflow-wrap: normal; word-break: normal; hyphens: none; }
 /* Header visibility fix (same trap as the bus tables): the site
    template (site.css) carries a generic table[class$="-table"] thead
    th rule — specificity 0-1-3 — that sets color: var(--ink-strong)
    on header cells. The rule below (0-2-2) pins this table's header
    row to white bold text on navy explicitly. */
 .edu-page .edu-table thead th { background: #17293e; color: #ffffff; font-size: .85rem; font-weight: 700; }
-.edu-table td { padding: .5rem .55rem; border-top: 1px solid #eef1f4; vertical-align: top; line-height: 1.45; overflow-wrap: break-word; }
-/* Pack 547: the Rank header and rank numbers never wrap, and City /
-   Region names may wrap only at spaces or hyphens — never mid-word.
-   eduColumns sizes those columns from each list's longest names;
-   these rules are the guarantee behind the sizing. */
+.edu-table td { padding: .5rem .55rem; border-top: 1px solid #eef1f4; vertical-align: top; line-height: 1.45; overflow-wrap: normal; word-break: normal; hyphens: none; }
+/* Pack 547 + 585: headers and cells wrap only at spaces or
+   hyphens — never mid-word ("Students" stays one word; owner
+   screenshot, pack 584). Pixel column widths in eduColumns are
+   sized so every header word fits its column. */
 .edu-table th.edu-th-num, .edu-table td.edu-num { white-space: nowrap; }
-.edu-table td.edu-city, .edu-table td.edu-region { overflow-wrap: normal; }
 .edu-table tbody tr:nth-child(even) { background: #f7f9fb; }
 .edu-table tbody tr.edu-row-top { background: #fdf6e0; }
 .edu-num { font-weight: 700; color: #17253e; }
@@ -5238,10 +5238,6 @@ export const css = `
 .edu-guide h3 { margin: 1.1rem 0 .35rem; font-size: 1.02rem; color: #17253e; }
 .edu-guide ul { line-height: 1.65; color: #33475e; padding-left: 1.2rem; }
 .edu-guide li { margin: .35rem 0; }
-/* Enrichment strip lines (pack 548): the interesting-fact and notable
-   lines sit under the stats line inside the same strip. */
-.edu-strip-line { display: block; }
-.edu-strip-line--gap { margin-top: .3rem; }
 /* Related guide cards */
 .edu-card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin: .75rem 0 1.5rem; }
 .edu-card { display: block; background: #fff; border: 1px solid #e6e8eb; border-radius: 12px; padding: .85rem 1rem; text-decoration: none; }
@@ -5255,30 +5251,16 @@ export const css = `
   .edu-table th { font-size: .76rem; padding: .5rem .35rem; }
   .edu-page .edu-table thead th { font-size: .76rem; padding: .5rem .35rem; }
   .edu-table td { padding: .45rem .35rem; }
-  /* Wide tables scroll sideways on phones; Rank and Institution stay
-     pinned at the left so a row's identity never scrolls away, and
-     the Key figure column is never hidden. */
-  /* Pack 584: minimum width and pinned offsets come from the
-     table's own column count (inline --edu-* vars), so the wider
-     multi-column table scrolls with Rank + Institution pinned. */
-  .edu-table { min-width: var(--edu-minw, 720px); }
-  .edu-table td.edu-num, .edu-table td.edu-name-cell { position: sticky; background: inherit; }
-  .edu-table td.edu-num { left: 0; }
-  .edu-table td.edu-name-cell { left: var(--edu-rankw, 36px); box-shadow: 1px 0 0 #e6e8eb; }
-  .edu-table th.edu-th-num, .edu-table th.edu-th-name { position: sticky; }
-  .edu-table th.edu-th-num { left: 0; }
-  .edu-table th.edu-th-name { left: var(--edu-rankw, 36px); }
+  /* Pack 585: sideways scroll + pinned columns apply at every
+     width (rules above); phones only shrink type and padding. */
   /* Pack 547: phones keep the compact rating cell too — the old
      rules forced the vote buttons into a full-width stack and the
      toggle to full width; now the pills just get a taller tap
      target and wrap/stack by the same flex rules as desktop. */
   .edu-vote-btn { width: 38px; height: 38px; }
 }
-/* Institution stats strip + Students column (pack 542): the strip
-   sits inside the name cell under the Known-for line and shows only
-   figures published for that institution. */
-.edu-statsline { display: block; margin-top: .45rem; font-size: .84rem; line-height: 1.55; color: #33475e; background: #eef3f8; border: 1px solid #d5e0ec; border-radius: 8px; padding: .4rem .55rem; }
-.edu-statsline strong { color: #17253e; }
+/* Pack 585: the stats strip is gone — Students/Teachers/Ratio/
+   Campus/Facilities/Fact/Notable are table columns now. */
 .edu-students { color: #33475e; font-size: .9rem; font-weight: 600; }
 /* Australia photo column (pack 545): a narrow thumbnail immediately
    before the institution name, on the Australia list only. The cell
@@ -5289,14 +5271,6 @@ export const css = `
 .edu-photo-credits h2 { font-size: 1rem; color: #17253e; margin: 0 0 .4rem; }
 .edu-photo-credits p { font-size: .8rem; line-height: 1.65; color: #5b6b7a; margin: 0; }
 @media (max-width: 640px) {
-  /* On the Australia page the photo column pins alongside Rank and
-     Institution, so a row's identity never scrolls away. Offsets
-     are the pinned columns' widths at the table minimum (pack 584
-     inline vars). */
-  .edu-page--aus .edu-table td.edu-photo-cell { position: sticky; left: var(--edu-rankw, 39px); background: inherit; box-shadow: 1px 0 0 #e6e8eb; }
-  .edu-page--aus .edu-table th.edu-th-photo { position: sticky; left: var(--edu-rankw, 39px); }
-  .edu-page--aus .edu-table td.edu-name-cell { left: calc(var(--edu-rankw, 39px) + var(--edu-photow, 70px)); }
-  .edu-page--aus .edu-table th.edu-th-name { left: calc(var(--edu-rankw, 39px) + var(--edu-photow, 70px)); }
   .edu-page--aus .edu-photo-thumb { width: 60px; height: 45px; }
 }
 `;
