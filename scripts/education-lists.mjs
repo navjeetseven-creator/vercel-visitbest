@@ -4839,8 +4839,16 @@ function renderTable(list, table, cols, ids, showBasis) {
   const photoCol = cols.find((c) => c.id === "photo");
   const photoW = photoCol ? photoCol.w : 0;
   const tableStyle = ` style="--edu-minw:${minw}px;--edu-rankw:${rankW}px;--edu-photow:${photoW}px"`;
-  const hint = `<p class="edu-scroll-hint">Scroll sideways to see every column — Rank, Institution and Reader rating stay pinned.</p>`;
-  return `<section class="edu-table-section" id="${esc(table.id)}"><h2>${esc(table.heading)}</h2>${table.note ? `<p class="edu-section-note">${esc(table.note)}</p>` : ""}${basis}${hint}<div class="edu-table-wrap"><table class="edu-table"${tableStyle}><colgroup>${colgroup}</colgroup><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div></section>`;
+  // Pack 586 (owner screenshot on pack 585: "koi icon toh rakte,
+  // user ko kese pata lagega ki yeh scrollable ha"): a floating
+  // scroll pill sits on the table frame's top-right edge — clear of
+  // the pinned Reader rating column and its buttons — and the
+  // client script shows it only while the table overflows with
+  // more columns hidden to the right (hidden at the scroll end and
+  // when the table fits). Clicking it scrolls the table sideways.
+  const hint = `<p class="edu-scroll-hint">Rank, Institution and Reader rating stay pinned.</p>`;
+  const cue = `<button type="button" class="edu-scroll-cue" data-edu-scroll-cue aria-label="Scroll table sideways to see more columns" hidden><span class="edu-scroll-cue-icon" aria-hidden="true">⇄</span> Scroll <span aria-hidden="true">››</span></button>`;
+  return `<section class="edu-table-section" id="${esc(table.id)}"><h2>${esc(table.heading)}</h2>${table.note ? `<p class="edu-section-note">${esc(table.note)}</p>` : ""}${basis}${hint}<div class="edu-table-frame"><div class="edu-table-wrap" data-edu-scroll><table class="edu-table"${tableStyle}><colgroup>${colgroup}</colgroup><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>${cue}</div></section>`;
 }
 
 function renderFactsTable(ft) {
@@ -5130,7 +5138,21 @@ export const css = `
    so the wrap scrolls sideways instead of squeezing the Reader
    rating column out of the table. Rank/Photo/Institution pin left,
    Reader rating pins right. */
-.edu-scroll-hint { font-size: .82rem; color: #5b6b7a; margin: .6rem 0 0; }
+.edu-scroll-hint { font-size: .82rem; color: #5b6b7a; margin: .6rem 0 0; max-width: calc(100% - 7.5rem); }
+/* Pack 586: scroll affordance — the frame anchors a floating
+   "⇄ Scroll ››" pill on the table's top-right edge so readers can
+   see the table scrolls sideways (owner: "koi icon toh rakte").
+   The pill sits above the frame border, clear of the pinned
+   Reader rating column; the client script unhides it only while
+   columns are hidden to the right. */
+.edu-table-frame { position: relative; margin: .55rem 0 1.25rem; }
+.edu-table-frame .edu-table-wrap { margin: 0; }
+.edu-scroll-cue { position: absolute; top: -13px; right: 12px; z-index: 7; display: inline-flex; align-items: center; gap: .3rem; background: #17293e; color: #fff; border: 1px solid #17293e; border-radius: 999px; padding: .32rem .7rem; font-size: .78rem; font-weight: 700; line-height: 1.2; font-family: inherit; cursor: pointer; box-shadow: 0 3px 10px rgba(23, 41, 62, .35); animation: edu-cue-nudge 1.6s ease-in-out infinite alternate; }
+.edu-scroll-cue[hidden] { display: none; }
+.edu-scroll-cue:hover, .edu-scroll-cue:focus-visible { background: #24334f; outline: none; }
+.edu-scroll-cue-icon { font-size: .95rem; line-height: 1; }
+@keyframes edu-cue-nudge { from { transform: translateX(0); } to { transform: translateX(5px); } }
+@media (prefers-reduced-motion: reduce) { .edu-scroll-cue { animation: none; } }
 .edu-table-wrap { overflow-x: auto; border: 1px solid #e6e8eb; border-radius: 12px; margin: .55rem 0 1.25rem; scrollbar-width: thin; scrollbar-color: #b9c6d4 #eef1f4; }
 .edu-table-wrap::-webkit-scrollbar { height: 10px; }
 .edu-table-wrap::-webkit-scrollbar-track { background: #eef1f4; }
@@ -5143,8 +5165,11 @@ export const css = `
 .edu-table th.edu-pin { z-index: 3; }
 .edu-table .edu-pin-rank { left: 0; }
 .edu-table .edu-pin-photo { left: var(--edu-rankw, 52px); }
-.edu-table .edu-pin-name { left: calc(var(--edu-rankw, 52px) + var(--edu-photow, 0px)); box-shadow: 1px 0 0 #e6e8eb; }
-.edu-table .edu-pin-rate { right: 0; box-shadow: -1px 0 0 #e6e8eb; }
+/* Pack 586: soft edge shadows so columns sliding under the pinned
+   Institution / Reader rating columns read as behind them, not
+   broken or overlapping (owner screenshot: Students half-covered). */
+.edu-table .edu-pin-name { left: calc(var(--edu-rankw, 52px) + var(--edu-photow, 0px)); box-shadow: 1px 0 0 #e6e8eb, 12px 0 14px -8px rgba(23, 41, 62, .35); }
+.edu-table .edu-pin-rate { right: 0; box-shadow: -1px 0 0 #e6e8eb, -14px 0 16px -8px rgba(23, 41, 62, .40); }
 .edu-textcol { color: #33475e; font-size: .88rem; line-height: 1.5; }
 .edu-basis { line-height: 1.6; color: #33475e; background: #eef3f8; border: 1px solid #d5e0ec; border-radius: 10px; padding: .6rem .8rem; margin: .75rem 0 0; }
 .edu-why { display: block; margin-top: .55rem; border-radius: 0 8px 8px 0; font-size: .86rem; line-height: 1.5; color: #613400; background: #fff8e6; border-left: 3px solid #d48806; padding: .35rem .55rem; }
@@ -5615,7 +5640,36 @@ export const clientScript = `
     }
   }
 
+  // Pack 586: scroll cue — show the floating pill only while the
+  // table overflows with more columns hidden to the right; hide it
+  // at the scroll end and when the table fits without scrolling.
+  function initScrollCues() {
+    var frames = document.querySelectorAll('.edu-table-frame');
+    for (var i = 0; i < frames.length; i++) {
+      (function (frame) {
+        var wrap = frame.querySelector('[data-edu-scroll]');
+        var cue = frame.querySelector('[data-edu-scroll-cue]');
+        if (!wrap || !cue) return;
+        function update() {
+          var overflow = wrap.scrollWidth > wrap.clientWidth + 2;
+          var atEnd = wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 2;
+          cue.hidden = !(overflow && !atEnd);
+        }
+        wrap.addEventListener('scroll', update, { passive: true });
+        window.addEventListener('resize', update);
+        cue.addEventListener('click', function () {
+          var step = Math.max(240, Math.min(420, wrap.clientWidth * 0.6));
+          if (wrap.scrollBy) wrap.scrollBy({ left: step, behavior: 'smooth' });
+          else wrap.scrollLeft += step;
+        });
+        update();
+        if (window.requestAnimationFrame) window.requestAnimationFrame(update);
+      })(frames[i]);
+    }
+  }
+
   function init() {
+    initScrollCues();
     var boxes = document.querySelectorAll('[data-edu-vote]');
     for (var i = 0; i < boxes.length; i++) {
       (function (box) {
