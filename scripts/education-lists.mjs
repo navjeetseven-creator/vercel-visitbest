@@ -4839,16 +4839,20 @@ function renderTable(list, table, cols, ids, showBasis) {
   const photoCol = cols.find((c) => c.id === "photo");
   const photoW = photoCol ? photoCol.w : 0;
   const tableStyle = ` style="--edu-minw:${minw}px;--edu-rankw:${rankW}px;--edu-photow:${photoW}px"`;
-  // Pack 586 (owner screenshot on pack 585: "koi icon toh rakte,
-  // user ko kese pata lagega ki yeh scrollable ha"): a floating
-  // scroll pill sits on the table frame's top-right edge — clear of
-  // the pinned Reader rating column and its buttons — and the
-  // client script shows it only while the table overflows with
-  // more columns hidden to the right (hidden at the scroll end and
-  // when the table fits). Clicking it scrolls the table sideways.
-  const hint = `<p class="edu-scroll-hint">Rank, Institution and Reader rating stay pinned.</p>`;
-  const cue = `<button type="button" class="edu-scroll-cue" data-edu-scroll-cue aria-label="Scroll table sideways to see more columns" hidden><span class="edu-scroll-cue-icon" aria-hidden="true">⇄</span> Scroll <span aria-hidden="true">››</span></button>`;
-  return `<section class="edu-table-section" id="${esc(table.id)}"><h2>${esc(table.heading)}</h2>${table.note ? `<p class="edu-section-note">${esc(table.note)}</p>` : ""}${basis}${hint}<div class="edu-table-frame"><div class="edu-table-wrap" data-edu-scroll><table class="edu-table"${tableStyle}><colgroup>${colgroup}</colgroup><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div>${cue}</div></section>`;
+  // Pack 587 (owner feedback on pack 586: "yeh toh ek he tarf ho
+  // raha ha scroll, uper navigation wala scroll laga doh joh left
+  // right scroll dono tarf ho sake, usse user ko pata bhi lg jaega
+  // ki table pura nahi ha"): a navigation scrollbar sits directly
+  // above the table, synced two-ways with the table's own scroll
+  // container — drag or click it to move left/right, and scrolling
+  // the table moves its thumb. The pack 586 one-way pill is retired
+  // (the top bar replaces it and the two would overlap). The bar
+  // starts hidden; the client script shows it only while the table
+  // overflows, so its very presence says the table is wider than
+  // the screen.
+  const hint = `<p class="edu-scroll-hint">Drag the bar above the table to scroll sideways — Rank, Institution and Reader rating stay pinned.</p>`;
+  const topBar = `<div class="edu-top-scroll" data-edu-top-scroll hidden aria-hidden="true"><div class="edu-top-scroll-spacer"></div></div>`;
+  return `<section class="edu-table-section" id="${esc(table.id)}"><h2>${esc(table.heading)}</h2>${table.note ? `<p class="edu-section-note">${esc(table.note)}</p>` : ""}${basis}${hint}<div class="edu-table-frame">${topBar}<div class="edu-table-wrap" data-edu-scroll><table class="edu-table"${tableStyle}><colgroup>${colgroup}</colgroup><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div></div></section>`;
 }
 
 function renderFactsTable(ft) {
@@ -5138,21 +5142,23 @@ export const css = `
    so the wrap scrolls sideways instead of squeezing the Reader
    rating column out of the table. Rank/Photo/Institution pin left,
    Reader rating pins right. */
-.edu-scroll-hint { font-size: .82rem; color: #5b6b7a; margin: .6rem 0 0; max-width: calc(100% - 7.5rem); }
-/* Pack 586: scroll affordance — the frame anchors a floating
-   "⇄ Scroll ››" pill on the table's top-right edge so readers can
-   see the table scrolls sideways (owner: "koi icon toh rakte").
-   The pill sits above the frame border, clear of the pinned
-   Reader rating column; the client script unhides it only while
-   columns are hidden to the right. */
+.edu-scroll-hint { font-size: .82rem; color: #5b6b7a; margin: .6rem 0 0; }
+/* Pack 587: top navigation scrollbar — a clearly visible bar
+   directly above each table, synced two-ways with the table's
+   scroll container (owner: "uper navigation wala scroll laga doh
+   joh left right scroll dono tarf ho sake"). Thick navy thumb on a
+   light track so it reads as a navigation control, not a hairline;
+   the client script unhides it only while the table overflows.
+   Replaces the pack 586 one-way pill. */
 .edu-table-frame { position: relative; margin: .55rem 0 1.25rem; }
 .edu-table-frame .edu-table-wrap { margin: 0; }
-.edu-scroll-cue { position: absolute; top: -13px; right: 12px; z-index: 7; display: inline-flex; align-items: center; gap: .3rem; background: #17293e; color: #fff; border: 1px solid #17293e; border-radius: 999px; padding: .32rem .7rem; font-size: .78rem; font-weight: 700; line-height: 1.2; font-family: inherit; cursor: pointer; box-shadow: 0 3px 10px rgba(23, 41, 62, .35); animation: edu-cue-nudge 1.6s ease-in-out infinite alternate; }
-.edu-scroll-cue[hidden] { display: none; }
-.edu-scroll-cue:hover, .edu-scroll-cue:focus-visible { background: #24334f; outline: none; }
-.edu-scroll-cue-icon { font-size: .95rem; line-height: 1; }
-@keyframes edu-cue-nudge { from { transform: translateX(0); } to { transform: translateX(5px); } }
-@media (prefers-reduced-motion: reduce) { .edu-scroll-cue { animation: none; } }
+.edu-top-scroll { overflow-x: auto; overflow-y: hidden; height: 22px; margin: 0 2px 6px; scrollbar-width: auto; scrollbar-color: #17293e #dbe4ee; -webkit-overflow-scrolling: touch; }
+.edu-top-scroll[hidden] { display: none; }
+.edu-top-scroll-spacer { height: 1px; }
+.edu-top-scroll::-webkit-scrollbar { height: 14px; }
+.edu-top-scroll::-webkit-scrollbar-track { background: #dbe4ee; border-radius: 999px; }
+.edu-top-scroll::-webkit-scrollbar-thumb { background: #17293e; border-radius: 999px; border: 2px solid #dbe4ee; }
+.edu-top-scroll::-webkit-scrollbar-thumb:hover { background: #24334f; }
 .edu-table-wrap { overflow-x: auto; border: 1px solid #e6e8eb; border-radius: 12px; margin: .55rem 0 1.25rem; scrollbar-width: thin; scrollbar-color: #b9c6d4 #eef1f4; }
 .edu-table-wrap::-webkit-scrollbar { height: 10px; }
 .edu-table-wrap::-webkit-scrollbar-track { background: #eef1f4; }
@@ -5584,6 +5590,7 @@ export const clientScript = `
       chips[c].setAttribute('aria-pressed', chips[c] === chip ? 'true' : 'false');
     }
     refreshSections(section);
+    refreshTopScrollbars();
   }
 
   function refreshSections(section) {
@@ -5625,6 +5632,7 @@ export const clientScript = `
       }
     }
     refreshSections(section);
+    refreshTopScrollbars();
     var note = section.querySelector('[data-loc-note]');
     if (note) {
       var noun = (SEEDS.noun || 'institution') + 's';
@@ -5640,28 +5648,46 @@ export const clientScript = `
     }
   }
 
-  // Pack 586: scroll cue — show the floating pill only while the
-  // table overflows with more columns hidden to the right; hide it
-  // at the scroll end and when the table fits without scrolling.
-  function initScrollCues() {
+  // Pack 587: top navigation scrollbar — one bar above each table,
+  // synced two-ways with the table's scroll container: dragging or
+  // clicking the bar scrolls the table left/right, scrolling the
+  // table moves the bar's thumb. Shown only while the table
+  // overflows (hidden when it fits), so the bar itself tells the
+  // reader the table is wider than the screen. The equality check
+  // in each handler stops the two scroll events feeding back.
+  var topScrollUpdaters = [];
+  function refreshTopScrollbars() {
+    if (!topScrollUpdaters) return;
+    for (var i = 0; i < topScrollUpdaters.length; i++) topScrollUpdaters[i]();
+  }
+  function initTopScrollbars() {
     var frames = document.querySelectorAll('.edu-table-frame');
     for (var i = 0; i < frames.length; i++) {
       (function (frame) {
         var wrap = frame.querySelector('[data-edu-scroll]');
-        var cue = frame.querySelector('[data-edu-scroll-cue]');
-        if (!wrap || !cue) return;
+        var bar = frame.querySelector('[data-edu-top-scroll]');
+        if (!wrap || !bar) return;
+        var spacer = bar.querySelector('.edu-top-scroll-spacer');
         function update() {
+          if (spacer) spacer.style.width = wrap.scrollWidth + 'px';
           var overflow = wrap.scrollWidth > wrap.clientWidth + 2;
-          var atEnd = wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 2;
-          cue.hidden = !(overflow && !atEnd);
+          bar.hidden = !overflow;
+          if (overflow && Math.abs(bar.scrollLeft - wrap.scrollLeft) > 1) {
+            bar.scrollLeft = wrap.scrollLeft;
+          }
         }
-        wrap.addEventListener('scroll', update, { passive: true });
+        bar.addEventListener('scroll', function () {
+          if (Math.abs(wrap.scrollLeft - bar.scrollLeft) > 1) {
+            wrap.scrollLeft = bar.scrollLeft;
+          }
+        }, { passive: true });
+        wrap.addEventListener('scroll', function () {
+          if (Math.abs(bar.scrollLeft - wrap.scrollLeft) > 1) {
+            bar.scrollLeft = wrap.scrollLeft;
+          }
+        }, { passive: true });
         window.addEventListener('resize', update);
-        cue.addEventListener('click', function () {
-          var step = Math.max(240, Math.min(420, wrap.clientWidth * 0.6));
-          if (wrap.scrollBy) wrap.scrollBy({ left: step, behavior: 'smooth' });
-          else wrap.scrollLeft += step;
-        });
+        topScrollUpdaters.push(update);
         update();
         if (window.requestAnimationFrame) window.requestAnimationFrame(update);
       })(frames[i]);
@@ -5669,7 +5695,7 @@ export const clientScript = `
   }
 
   function init() {
-    initScrollCues();
+    initTopScrollbars();
     var boxes = document.querySelectorAll('[data-edu-vote]');
     for (var i = 0; i < boxes.length; i++) {
       (function (box) {
