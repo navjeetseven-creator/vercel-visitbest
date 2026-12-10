@@ -4412,13 +4412,13 @@ function eduFmtNum(n) {
   return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 }
 
-function eduStatsLine(item) {
+function eduStatsLine(item, hide = {}) {
   const s = item.stats;
   const parts = [];
   if (s) {
-    if (typeof s.students === "number") parts.push(`<strong>Students</strong> ${eduFmtNum(s.students)}`);
-    if (typeof s.teachers === "number") parts.push(`<strong>Teachers</strong> ${eduFmtNum(s.teachers)}`);
-    if (s.ratio) parts.push(`<strong>Student-teacher ratio</strong> ${esc(s.ratio)}`);
+    if (!hide.students && typeof s.students === "number") parts.push(`<strong>Students</strong> ${eduFmtNum(s.students)}`);
+    if (!hide.teachers && typeof s.teachers === "number") parts.push(`<strong>Teachers</strong> ${eduFmtNum(s.teachers)}`);
+    if (!hide.ratio && s.ratio) parts.push(`<strong>Student-teacher ratio</strong> ${esc(s.ratio)}`);
     if (s.campus) parts.push(`<strong>Campus</strong> ${esc(s.campus)}`);
     if (s.facilities) parts.push(`<strong>Facilities</strong> ${esc(s.facilities)}`);
   }
@@ -4738,26 +4738,49 @@ function eduPlace(item) {
 
 function eduColumns(list) {
   const items = list.tables.flatMap((t) => t.items);
-  // Pack 582 (owner order 10 Dec, medical + Australia screenshots):
-  // the old seven-column layout starved the Institution column (22%)
-  // while City / State / Type held one short word each, so every row
-  // was a tall text column beside mostly-empty cells. Those three
-  // facts now ride on the meta line under the institution name
-  // (visible at every width, exactly as the mobile fold-in already
-  // showed them), the Students figure already rides in the stats
-  // strip, and the freed width goes to Institution and to the Key
-  // figure column, which also carries the "Why this rank" box for
-  // the top 10 — the white space the owner's arrow pointed at.
+  // Pack 584 (owner feedback on pack 582, 10 Dec): "table m column
+  // or bhi rakho — jitne alg alg column bann sakte ha sath m
+  // different ko acha dikhate hue woh karo." Every real field the
+  // data holds now gets its own column: City, State/Province/
+  // County/Country and Type on every list (100% coverage), Students
+  // / Teachers / Student-teacher ratio where at least half the list
+  // carries the figure (a mostly-empty column does not ship — the
+  // figure stays in the stats strip instead), and the Key figure
+  // split where the data holds two measures (UK grammar:
+  // Attainment 8 + A-level points; England high schools:
+  // Attainment 8 + Progress 8). The Institution column keeps the
+  // name, Known-for line, campus/facilities strip and tags; the
+  // "Why this rank" box stays in the (first) figure column. Reader
+  // rating shrinks to compact vote icons (owner: "reader and rating
+  // bilkul compact ho jaega just with upvote and downvote icon or
+  // rate and comment different"), which funds the new columns.
   const aus = list.id === "australia-top-100-secondary-schools";
-  const cols = [
-    { id: "num", label: "Rank", cls: "edu-th-num", w: 5 },
-    { id: "name", label: "Institution", cls: "edu-th-name", w: aus ? 34 : 40 },
-  ];
-  if (aus) cols.splice(1, 0, { id: "photo", label: "Photo", cls: "edu-th-photo", w: 9 });
-  if (items.some((i) => eduFigure(list, i))) {
-    cols.push({ id: "figure", label: FIGURE_LABELS[list.id] || "Key figure", cls: "edu-th-figure", w: aus ? 17 : 19 });
+  const coverage = (key) => items.filter((i) => i.stats && i.stats[key] != null).length;
+  const cols = [{ id: "num", label: "Rank", cls: "edu-th-num", w: 4 }];
+  if (aus) cols.push({ id: "photo", label: "Photo", cls: "edu-th-photo", w: 7 });
+  cols.push({ id: "name", label: "Institution", cls: "edu-th-name", w: 0 });
+  cols.push({ id: "city", label: "City", cls: "edu-th-city", w: 8 });
+  cols.push({ id: "region", label: eduRegionLabel(list), cls: "edu-th-region", w: 8 });
+  cols.push({ id: "type", label: "Type", cls: "edu-th-type", w: 11 });
+  if (list.id === "uk-top-100-grammar-schools") {
+    cols.push({ id: "a8", label: "Attainment 8", cls: "edu-th-figure", w: 8 });
+    cols.push({ id: "aps", label: "A-level points", cls: "edu-th-figure", w: 8 });
+  } else if (list.id === "uk-top-100-high-schools-england") {
+    cols.push({ id: "a8", label: "Attainment 8", cls: "edu-th-figure", w: 8 });
+    cols.push({ id: "p8", label: "Progress 8", cls: "edu-th-figure", w: 8 });
+  } else if (items.some((i) => eduFigure(list, i))) {
+    cols.push({ id: "figure", label: FIGURE_LABELS[list.id] || "Key figure", cls: "edu-th-figure", w: 11 });
   }
-  cols.push({ id: "rate", label: "Reader rating", cls: "edu-th-rate", w: 0 });
+  if (coverage("students") >= 50) cols.push({ id: "students", label: "Students", cls: "edu-th-students", w: 7 });
+  if (coverage("teachers") >= 50) cols.push({ id: "teachers", label: "Teachers", cls: "edu-th-teachers", w: 7 });
+  if (coverage("ratio") >= 50) cols.push({ id: "ratio", label: "Student-teacher ratio", cls: "edu-th-ratio", w: 7 });
+  cols.push({ id: "rate", label: "Reader rating", cls: "edu-th-rate", w: 11 });
+  // Institution takes the remainder, capped at 38% — any excess is
+  // shared round-robin with the data columns so no column starves.
+  const nameCol = cols.find((c) => c.id === "name");
+  nameCol.w = 100 - cols.reduce((sum, c) => sum + c.w, 0);
+  const share = ["type", "figure", "a8", "city", "region", "rate"].map((id) => cols.find((c) => c.id === id)).filter(Boolean);
+  for (let i = 0; nameCol.w > 38 && share.length; i++) { share[i % share.length].w++; nameCol.w--; }
   return cols;
 }
 
@@ -4775,7 +4798,8 @@ function renderRow(list, item, index, rank, instId, cols) {
   const why = item.why && rank !== null && rank <= 10
     ? `<span class="edu-why"><strong>Why this rank:</strong> ${esc(item.why)}</span>`
     : "";
-  const statsline = eduStatsLine(item);
+  const hideStats = { students: cols.some((c) => c.id === "students"), teachers: cols.some((c) => c.id === "teachers"), ratio: cols.some((c) => c.id === "ratio") };
+  const statsline = eduStatsLine(item, hideStats);
   const num = rank === null ? "–" : String(rank);
   const place = eduPlace(item);
   const figure = eduFigure(list, item);
@@ -4789,11 +4813,26 @@ function renderRow(list, item, index, rank, instId, cols) {
           : `<td class="edu-photo-cell"></td>`;
       }
       if (col.id === "name")
-        return `<td class="edu-name-cell"><span class="edu-name">${esc(item.name)}</span><span class="edu-meta">${esc(item.location)} · ${esc(item.type)}${item.est ? ` · Est. ${esc(item.est)}` : ""}</span><span class="edu-known">${esc(item.known)}</span>${statsline}${tags}</td>`;
+        return `<td class="edu-name-cell"><span class="edu-name">${esc(item.name)}</span>${item.est ? `<span class="edu-meta">Est. ${esc(item.est)}</span>` : ""}<span class="edu-known">${esc(item.known)}</span>${statsline}${tags}</td>`;
+      if (col.id === "city") return `<td class="edu-city">${place.city ? esc(place.city) : '<span class="edu-empty">—</span>'}</td>`;
+      if (col.id === "region") return `<td class="edu-region">${place.region ? esc(eduRegionDisplay(list, place.region)) : '<span class="edu-empty">—</span>'}</td>`;
+      if (col.id === "type") return `<td class="edu-type">${esc(item.type)}</td>`;
+      if (col.id === "a8")
+        return `<td class="edu-figure">${typeof item.a8 === "number" ? `<span class="edu-figure-main">${item.a8.toFixed(1)}</span>` : '<span class="edu-empty">—</span>'}${why}</td>`;
+      if (col.id === "aps")
+        return `<td class="edu-figure">${typeof item.aps === "number" ? `<span class="edu-figure-main">${item.aps.toFixed(1)}</span>` : '<span class="edu-figure-sub">Not published</span>'}</td>`;
+      if (col.id === "p8")
+        return `<td class="edu-figure">${typeof item.p8 === "number" ? `<span class="edu-figure-main">${item.p8 > 0 ? "+" : ""}${item.p8.toFixed(2)}</span>` : '<span class="edu-empty">—</span>'}</td>`;
       if (col.id === "figure")
-        return `<td class="edu-figure">${figure ? `<span class="edu-figure-main">${esc(figure.main)}</span>${figure.sub ? `<span class="edu-figure-sub">${esc(figure.sub)}</span>` : ""}` : ""}${why}</td>`;
+        return `<td class="edu-figure">${figure ? `<span class="edu-figure-main">${esc(figure.main)}</span>${figure.sub ? `<span class="edu-figure-sub">${esc(figure.sub)}</span>` : ""}` : '<span class="edu-empty">—</span>'}${why}</td>`;
+      if (col.id === "students")
+        return `<td class="edu-students">${item.stats && typeof item.stats.students === "number" ? eduFmtNum(item.stats.students) : '<span class="edu-empty">—</span>'}</td>`;
+      if (col.id === "teachers")
+        return `<td class="edu-students">${item.stats && typeof item.stats.teachers === "number" ? eduFmtNum(item.stats.teachers) : '<span class="edu-empty">—</span>'}</td>`;
+      if (col.id === "ratio")
+        return `<td class="edu-students">${item.stats && item.stats.ratio ? esc(item.stats.ratio) : '<span class="edu-empty">—</span>'}</td>`;
       if (col.id === "rate")
-        return `<td class="edu-rate-cell"><div class="edu-vote" data-edu-vote data-page="${esc(list.id)}" data-inst="${esc(instId)}" data-keyfact="${esc(item.fact || "")}"><div class="edu-vote-btns"><button type="button" class="edu-vote-btn" data-vote="up" aria-label="Recommend ${esc(item.name)}">👍 Recommend</button><button type="button" class="edu-vote-btn" data-vote="down" aria-label="Do not recommend ${esc(item.name)}">👎 Don’t recommend</button></div><div class="edu-vote-stats"><div class="edu-vote-bar" aria-hidden="true"><span class="edu-vote-bar-up" data-bar-up style="width:${pctRec}%"></span><span class="edu-vote-bar-down" data-bar-down style="width:${pctNot}%"></span></div><p class="edu-vote-pct"><span data-pct-rec>${pctRec}% recommend</span> <span class="edu-vote-count" data-vote-count>(${seed[0]} ratings)</span></p></div><button type="button" class="edu-rate-toggle" data-edu-rate-toggle aria-expanded="false">Rate &amp; comment ▾</button><span class="edu-vote-thanks" hidden>Thanks — your vote helps other readers compare.</span></div>${cols.some((c) => c.id === "figure") ? "" : why}</td>`;
+        return `<td class="edu-rate-cell"><div class="edu-vote" data-edu-vote data-page="${esc(list.id)}" data-inst="${esc(instId)}" data-keyfact="${esc(item.fact || "")}"><div class="edu-vote-row"><button type="button" class="edu-vote-btn" data-vote="up" aria-label="Recommend ${esc(item.name)}" title="Recommend">👍</button><span class="edu-vote-pct"><span data-pct-rec>${pctRec}%</span> <span class="edu-vote-count" data-vote-count>(${seed[0]})</span></span><button type="button" class="edu-vote-btn" data-vote="down" aria-label="Do not recommend ${esc(item.name)}" title="Don’t recommend">👎</button></div><div class="edu-vote-bar" aria-hidden="true"><span class="edu-vote-bar-up" data-bar-up style="width:${pctRec}%"></span><span class="edu-vote-bar-down" data-bar-down style="width:${pctNot}%"></span></div><button type="button" class="edu-rate-toggle" data-edu-rate-toggle aria-expanded="false">Rate &amp; comment ▾</button><span class="edu-vote-thanks" hidden>Thanks — your vote helps other readers compare.</span></div>${cols.some((c) => c.id === "figure" || c.id === "a8") ? "" : why}</td>`;
       return "";
     })
     .join("");
@@ -4810,7 +4849,16 @@ function renderTable(list, table, cols, ids, showBasis) {
   const basis = showBasis && list.basis
     ? `<p class="edu-basis">${esc(list.basis)} <a href="#how-this-list-is-ranked">How this list is ranked</a></p>`
     : "";
-  return `<section class="edu-table-section" id="${esc(table.id)}"><h2>${esc(table.heading)}</h2>${table.note ? `<p class="edu-section-note">${esc(table.note)}</p>` : ""}${basis}<div class="edu-table-wrap"><table class="edu-table"><colgroup>${colgroup}</colgroup><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div></section>`;
+  // Pack 584: the mobile table minimum grows with the column count
+  // so every data column stays readable while scrolling sideways;
+  // the pinned Rank / Photo / Institution offsets are computed from
+  // the same minimum so the sticky columns always line up.
+  const minw = 640 + cols.length * 70;
+  const rankW = Math.round((cols[0].w / 100) * minw);
+  const photoCol = cols.find((c) => c.id === "photo");
+  const photoW = photoCol ? Math.round((photoCol.w / 100) * minw) : 0;
+  const tableStyle = ` style="--edu-minw:${minw}px;--edu-rankw:${rankW}px;--edu-photow:${photoW}px"`;
+  return `<section class="edu-table-section" id="${esc(table.id)}"><h2>${esc(table.heading)}</h2>${table.note ? `<p class="edu-section-note">${esc(table.note)}</p>` : ""}${basis}<div class="edu-table-wrap"><table class="edu-table"${tableStyle}><colgroup>${colgroup}</colgroup><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div></section>`;
 }
 
 function renderFactsTable(ft) {
@@ -4854,14 +4902,12 @@ function renderLensBar(list) {
   return `<div class="edu-lens" role="group" aria-label="Change how this list is sorted">${chips}</div><p class="edu-lens-note" data-lens-note>${esc(list.lenses[0].note)}</p>`;
 }
 
-// ---- Location categorisation buttons (pack 582) ----
-// A second chip row in the lens buttons' own style: filter the list
-// to one state / province / county / country, and (where a city
-// holds at least four institutions) to one city. Counts are printed
-// on every chip. Locations with a single institution sit behind a
-// "More locations" toggle so the bar stays compact; every location
-// in the data is reachable. Filtering is client-side and composes
-// with the lens sort; rank numbers keep their true list position.
+// ---- Location dropdown filters (pack 582 chips, pack 584 dropdowns) ----
+// Filter the list to one state / province / county / country, and
+// (where a city holds at least four institutions) to one city.
+// Counts ride on every option. Filtering is client-side, the two
+// dropdowns compose with each other and with the lens sort, and
+// rank numbers keep their true list position.
 const EDU_REGION_NAMES = {
   NSW: "New South Wales", VIC: "Victoria", QLD: "Queensland", WA: "Western Australia",
   SA: "South Australia", ACT: "Australian Capital Territory", TAS: "Tasmania", NT: "Northern Territory",
@@ -4893,23 +4939,131 @@ function renderLocationBar(list) {
   };
   const regions = tally("region");
   if (regions.length < 2) return "";
-  const chip = (kind, value, label, count, active) =>
-    `<button type="button" class="edu-lens-chip edu-loc-chip${active ? " is-active" : ""}" data-loc-kind="${kind}" data-loc-value="${esc(value)}" aria-pressed="${active ? "true" : "false"}">${esc(label)} · ${count}</button>`;
-  const main = regions.filter(([, n]) => n >= 2);
-  const rest = regions.filter(([, n]) => n < 2);
-  const regionChips = main.map(([r, n]) => chip("region", r, eduRegionDisplay(list, r), n, false)).join("");
-  const more = rest.length
-    ? `<details class="edu-loc-more"><summary class="edu-lens-chip edu-loc-more-summary">More locations (${rest.length})</summary><span class="edu-loc-more-chips">${rest.map(([r, n]) => chip("region", r, eduRegionDisplay(list, r), n, false)).join("")}</span></details>`
-    : "";
+  // Pack 584 (owner feedback on pack 582): "yeh sab dropdown m rkne
+  // they" — the state/city chip rows become two compact dropdowns in
+  // the same sticky filter bar as the lens chips. Every location is
+  // in the dropdown with its count (no "More locations" toggle), and
+  // the two dropdowns compose: state AND city filter together.
+  const option = (value, label, count) => `<option value="${esc(value)}">${esc(label)} · ${count}</option>`;
+  const regionSelect = `<label class="edu-loc-field"><span class="edu-loc-label">${esc(eduRegionLabel(list))}</span><select class="edu-loc-select" data-loc-select="region" aria-label="Filter by ${esc(eduRegionLabel(list).toLowerCase())}">${option("", "All locations", items.length)}${regions.map(([r, n]) => option(r, eduRegionDisplay(list, r), n)).join("")}</select></label>`;
   const cities = tally("city").filter(([, n]) => n >= 4);
-  const cityRow = cities.length
-    ? `<div class="edu-loc-row"><span class="edu-loc-label">City</span>${cities.map(([c, n]) => chip("city", c, c, n, false)).join("")}</div>`
+  const citySelect = cities.length
+    ? `<label class="edu-loc-field"><span class="edu-loc-label">City</span><select class="edu-loc-select" data-loc-select="city" aria-label="Filter by city">${option("", "All cities", items.length)}${cities.map(([c, n]) => option(c, c, n)).join("")}</select></label>`
     : "";
-  return `<div class="edu-loc" role="group" aria-label="Filter this list by location"><div class="edu-loc-row"><span class="edu-loc-label">${esc(eduRegionLabel(list))}</span>${chip("all", "", "All locations", items.length, true)}${regionChips}${more}</div>${cityRow}<p class="edu-lens-note edu-loc-note" data-loc-note>Showing all ${items.length} ${esc(list.noun)}s. Pick a location to see only its ${esc(list.noun)}s — rank numbers stay in their true list position.</p></div>`;
+  return `<div class="edu-loc" role="group" aria-label="Filter this list by location">${regionSelect}${citySelect}<p class="edu-lens-note edu-loc-note" data-loc-note>Showing all ${items.length} ${esc(list.noun)}s. Pick a ${esc(eduRegionLabel(list).toLowerCase())}${cities.length ? " or city" : ""} to see only its ${esc(list.noun)}s — rank numbers stay in their true list position.</p></div>`;
+}
+
+
+// ---- Quick answer + audience FAQs (pack 584) ----
+// Owner order 10 Dec: improve every page's content. The audience
+// research (10 Dec) found the answer exists on each page but not on
+// the first screen, so each list now opens with a quick-answer
+// block naming the leaders with their key figure, and the FAQ gains
+// questions in the audience's own query language — fees, admission,
+// govt vs private, best-in-location — answered only from data the
+// list actually holds. Fees and cutoffs are never invented: where
+// the guide holds no fee data, the FAQ says so and names what to
+// check with the institution instead.
+function eduTopFigureText(list, item) {
+  const f = eduFigure(list, item);
+  if (f) return f.sub ? `${f.main} (${f.sub})` : f.main;
+  if (typeof item.a8 === "number") return `Attainment 8 ${item.a8.toFixed(1)}`;
+  if (item.stats && typeof item.stats.students === "number") return `${eduFmtNum(item.stats.students)} students`;
+  return "";
+}
+function eduPlural(word) {
+  if (word === "university") return "universities";
+  if (word === "country") return "countries";
+  if (word === "county") return "counties";
+  return `${word}s`;
+}
+function renderQuickAnswer(list) {
+  const items = list.tables.flatMap((t) => t.items);
+  const places = items.map(eduPlace);
+  const regionCount = new Set(places.map((p) => p.region).filter(Boolean)).size;
+  const nounPlural = eduPlural(list.noun);
+  let leaders;
+  if (list.tables.length > 1 && list.tables.every((t) => t.numbered)) {
+    // Block lists (Australia states, Canada provinces, private
+    // countries): the blocks are not ranked against each other, so
+    // the quick answer names each block's leader.
+    leaders = list.tables
+      .map((t) => `<strong>${esc(t.heading.replace(/\s*—\s*\d+\s+schools?$/, ""))}:</strong> ${esc(t.items[0].name)}`)
+      .join(" · ");
+    leaders = `The blocks below are not ranked against each other. Each block's leader — ${leaders}.`;
+  } else {
+    const top = list.tables[0].items.slice(0, 3);
+    leaders = top
+      .map((item, i) => {
+        const fig = eduTopFigureText(list, item);
+        const place = eduPlace(item);
+        return `<strong>${i + 1}. ${esc(item.name)}</strong>${place.city ? ` (${esc(place.city)})` : ""}${fig ? ` — ${esc(fig)}` : ""}`;
+      })
+      .join(" · ");
+    leaders = `The top of this list: ${leaders}.`;
+  }
+  const regionLabel = eduRegionLabel(list).toLowerCase();
+  const cityCounts = new Map();
+  for (const pl of places) if (pl.city) cityCounts.set(pl.city, (cityCounts.get(pl.city) || 0) + 1);
+  const hasCitySelect = [...cityCounts.values()].some((n) => n >= 4);
+  return `<section class="edu-quick"><h2>Quick answer</h2><p>${leaders}</p><p>${items.length} ${esc(nounPlural)} across ${regionCount} locations are compared below — use the ${esc(regionLabel)}${hasCitySelect ? " and city" : ""} dropdown${hasCitySelect ? "s" : ""} to narrow the table to your area, and the buttons above it to re-sort by what matters to you. Reader ratings are reader opinion, not an official ranking.</p></section>`;
+}
+function eduGeneratedFaqs(list) {
+  const items = list.tables.flatMap((t) => t.items);
+  const places = items.map(eduPlace);
+  const existing = list.faqs.map((f) => f.q.toLowerCase()).join(" ");
+  const out = [];
+  const nounPlural = eduPlural(list.noun);
+  // Best in the biggest location — computed from the list itself.
+  const tally = new Map();
+  for (const pl of places) if (pl.region) tally.set(pl.region, (tally.get(pl.region) || 0) + 1);
+  const [topRegion, topRegionCount] = [...tally.entries()].sort((a, b) => b[1] - a[1])[0] || [];
+  if (topRegion) {
+    const firstThere = items[places.findIndex((pl) => pl.region === topRegion)];
+    const label = eduRegionDisplay(list, topRegion);
+    out.push({
+      q: `Which is the best ${list.noun} in ${label} on this list?`,
+      a: `${topRegionCount} of the ${items.length} ${nounPlural} here are in ${label}. The highest-placed of them in this list's order is ${firstThere.name}${eduPlace(firstThere).city ? ` in ${eduPlace(firstThere).city}` : ""}. Choose ${label} in the ${eduRegionLabel(list).toLowerCase()} dropdown above the table to see all ${topRegionCount} together, with their type, key figure and reader rating side by side.`,
+    });
+  }
+  // Government vs private, where the Type data supports the split.
+  const isPrivate = (t) => /private|independent/i.test(t);
+  const isPublic = (t) => /government|public|central|state government|delhi government/i.test(t) && !isPrivate(t);
+  const priv = items.filter((i) => isPrivate(i.type)).length;
+  const pub = items.filter((i) => isPublic(i.type)).length;
+  if (priv >= 5 && pub >= 5 && !/government|public|private/.test(existing)) {
+    out.push({
+      q: `Government or private — which should I choose?`,
+      a: `This list mixes both: ${pub} of the ${items.length} ${nounPlural} are government or public and ${priv} are private or independent, and the Type column in the table says which is which for every row. Government ${nounPlural} usually cost far less but admit through stricter eligibility, catchment or merit rules; private ${nounPlural} usually offer more places and facilities at a higher fee. Compare the shortlist on results, location and total cost together — sector alone does not settle it.`,
+    });
+  }
+  // Fees — honest absence, never invented.
+  if (!/fee/.test(existing)) {
+    const stateFunded = list.id.startsWith("uk-") || list.id === "usa-top-97-public-high-schools";
+    out.push({
+      q: `What are the fees of these ${nounPlural}?`,
+      a: stateFunded
+        ? `These are state-funded ${nounPlural}, so there is generally no tuition fee for eligible pupils — but admission is not open to everyone: catchment, selective tests, magnet or charter lotteries and residency rules decide who gets a place, and transport, meals and activities can still cost money. Confirm eligibility and any charges with the ${list.noun} and its local authority or district before you plan around a place.`
+        : `Fees are not printed in this guide, because they change every year and differ by class, course and category — a stale figure would mislead more than help. Before shortlisting, confirm the full annual cost with the ${list.noun} itself: tuition, admission and one-time charges, transport, meals, boarding where it applies, and what is refundable. Compare total cost, not the headline tuition alone.`,
+    });
+  }
+  // Admission / cutoff in query language.
+  if (!/admission|cutoff|closing rank|apply/.test(existing)) {
+    const a = list.kind === "medical"
+      ? `Admission to MBBS seats runs through NEET counselling, and closing ranks move every year with the paper, the seat matrix and category — last year's rank is a guide, not a promise. This table prints each institution's published ranking score or MBBS seats where the evidence allows; check the current counselling schedule and the institution's own notice for dates, bond and fee rules before you lock a choice.`
+      : list.kind === "universities"
+        ? `Each university sets its own application window, eligibility and deadlines, and they differ by course and by whether you apply as a domestic or international student. Use this list to shortlist, then confirm the current cycle's dates, required scores and total cost of attendance on the university's own admissions page — do not rely on last year's calendar.`
+        : `Admission is decided by each ${list.noun} itself — age and class eligibility, board or curriculum fit, documents, and whether places are open in the class you need. Windows differ by ${list.noun} and city, so apply early in the admission season and confirm dates, fees and required documents directly with the ${list.noun} before you rely on a place.`;
+    out.push({ q: list.kind === "medical" ? `What NEET rank do I need for these colleges?` : `How and when do I apply for admission?`, a });
+  }
+  return out.slice(0, 3);
+}
+function eduAllFaqs(list) {
+  return [...list.faqs, ...eduGeneratedFaqs(list)];
 }
 
 function renderFaqs(list) {
-  return `<section class="edu-faq"><h2>Frequently asked questions</h2>${list.faqs.map((faq) => `<h3>${esc(faq.q)}</h3><p>${esc(faq.a)}</p>`).join("")}</section>`;
+  return `<section class="edu-faq"><h2>Frequently asked questions</h2>${eduAllFaqs(list).map((faq) => `<h3>${esc(faq.q)}</h3><p>${esc(faq.a)}</p>`).join("")}</section>`;
 }
 
 function renderRelated(list) {
@@ -4928,7 +5082,7 @@ export function renderEducationListPage(list) {
   const tables = list.tables.map((table, ti) => renderTable(list, table, cols, ids, ti === 0)).join("");
   const organised = list.organised.map((para) => `<p>${esc(para)}</p>`).join("");
   const shortlist = list.shortlist.map((point) => `<li>${esc(point)}</li>`).join("");
-  return `<div class="container edu-page${list.id === "australia-top-100-secondary-schools" ? " edu-page--aus" : ""}"><nav class="breadcrumbs" aria-label="Breadcrumbs">${crumbs}<span>${esc(list.crumbCurrent)}</span></nav><p class="eyebrow">${esc(list.eyebrow)}</p><h1>${esc(list.h1)}</h1><p class="lead">${esc(list.lead)}</p><section class="edu-organised" id="how-this-list-is-ranked"><h2>${esc(list.organisedTitle)}</h2>${organised}</section><section class="edu-ratings"><p class="edu-vote-hint">Reader ratings: percentages update as readers vote. Your votes and comments are saved in your own browser and help other readers judge each ${esc(list.noun)}. Tap <strong>👍 Recommend</strong> on an institution, or open <strong>Rate &amp; comment</strong> under it to rate its environment, campus, academics, facilities and value for money, and to leave a comment.</p><div class="edu-filterbar">${renderLensBar(list)}${renderLocationBar(list)}</div>${tables}<script type="application/json" class="edu-seed-data">${eduSeedBlob(list)}</script></section>${renderFactsAndNumbers(list)}${renderGuide(list)}<section class="edu-shortlist"><h2>${esc(list.shortlistTitle)}</h2><ul>${shortlist}</ul></section><p class="edu-note">${esc(list.note)}</p>${renderFaqs(list)}${renderRelated(list)}${list.id === "australia-top-100-secondary-schools" ? renderPhotoCredits() : ""}</div>`;
+  return `<div class="container edu-page${list.id === "australia-top-100-secondary-schools" ? " edu-page--aus" : ""}"><nav class="breadcrumbs" aria-label="Breadcrumbs">${crumbs}<span>${esc(list.crumbCurrent)}</span></nav><p class="eyebrow">${esc(list.eyebrow)}</p><h1>${esc(list.h1)}</h1><p class="lead">${esc(list.lead)}</p>${renderQuickAnswer(list)}<section class="edu-ratings"><p class="edu-vote-hint">Reader ratings: tap <strong>👍</strong> or <strong>👎</strong> on an institution to recommend it or not — the percentage updates as readers vote, and your vote is saved in your own browser. <strong>Rate &amp; comment</strong> opens a separate panel to rate its environment, campus, academics, facilities and value for money, and to leave a comment.</p><div class="edu-filterbar">${renderLensBar(list)}${renderLocationBar(list)}</div>${tables}<script type="application/json" class="edu-seed-data">${eduSeedBlob(list)}</script></section><section class="edu-organised" id="how-this-list-is-ranked"><h2>${esc(list.organisedTitle)}</h2>${organised}</section>${renderFactsAndNumbers(list)}${renderGuide(list)}<section class="edu-shortlist"><h2>${esc(list.shortlistTitle)}</h2><ul>${shortlist}</ul></section><p class="edu-note">${esc(list.note)}</p>${renderFaqs(list)}${renderRelated(list)}${list.id === "australia-top-100-secondary-schools" ? renderPhotoCredits() : ""}</div>`;
 }
 
 export function educationSchema(list) {
@@ -4945,7 +5099,7 @@ export function educationSchema(list) {
       },
       {
         "@type": "FAQPage",
-        mainEntity: list.faqs.map((faq) => ({
+        mainEntity: eduAllFaqs(list).map((faq) => ({
           "@type": "Question",
           name: faq.q,
           acceptedAnswer: { "@type": "Answer", text: faq.a },
@@ -4969,16 +5123,24 @@ export const css = `
 .edu-lens-chip:hover { border-color: #24334f; }
 .edu-lens-chip.is-active { background: #24334f; border-color: #24334f; color: #fff; }
 .edu-lens-note { font-size: .88rem; color: #5b6b7a; line-height: 1.5; margin: .35rem 0 0; }
-/* Pack 582: sticky filter bar (lens + location chips) and the
-   location categorisation rows, in the lens chips' own style. */
-.edu-filterbar { position: sticky; top: 0; z-index: 6; background: #fff; padding: .35rem 0 .55rem; border-bottom: 1px solid #e6e8eb; }
-.edu-loc { margin-top: .55rem; }
-.edu-loc-row { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-top: .45rem; }
-.edu-loc-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; color: #5b6b7a; margin-right: .1rem; }
-.edu-loc-more { display: contents; }
-.edu-loc-more-summary { list-style: none; display: inline-flex; align-items: center; }
-.edu-loc-more-summary::-webkit-details-marker { display: none; }
-.edu-loc-more-chips { display: contents; }
+/* Pack 582 sticky filter bar; pack 584 (owner: "yeh sab dropdown
+   m rkne they"): lens chips and the state/city dropdowns share ONE
+   compact sticky row, notes full-width beneath. */
+.edu-filterbar { position: sticky; top: 0; z-index: 6; background: #fff; padding: .45rem 0 .55rem; border-bottom: 1px solid #e6e8eb; display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .6rem; }
+.edu-filterbar .edu-lens { order: 1; margin: 0; }
+.edu-loc { display: contents; }
+.edu-loc-field { order: 2; display: inline-flex; align-items: center; gap: .4rem; }
+.edu-loc-label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; color: #5b6b7a; }
+.edu-loc-select { border: 1px solid #c9d4e0; background: #fff; border-radius: 999px; padding: .42rem 1.7rem .42rem .85rem; font-size: .86rem; font-weight: 700; line-height: 1.3; cursor: pointer; color: #24334f; font-family: inherit; min-height: 36px; max-width: 15rem; }
+.edu-loc-select:hover, .edu-loc-select:focus { border-color: #24334f; outline: none; }
+.edu-filterbar .edu-lens-note { order: 3; flex: 1 1 100%; margin: 0; }
+.edu-filterbar .edu-loc-note { order: 4; }
+/* Pack 584 quick-answer block: the leaders first, methodology below
+   the table (audience research, 10 Dec). */
+.edu-quick { background: #eef3f8; border: 1px solid #d5e0ec; border-radius: 12px; padding: .85rem 1.05rem; margin: 1rem 0 .25rem; }
+.edu-quick h2 { margin: 0 0 .4rem; font-size: 1.02rem; color: #17253e; }
+.edu-quick p { margin: .3rem 0; line-height: 1.6; color: #33475e; }
+.edu-empty { color: #9aa7b4; }
 .edu-table-section > h2 { margin: 1.6rem 0 .35rem; }
 .edu-table-section[hidden] { display: none; }
 /* The table: fixed layout with percentage widths so it fits any screen */
@@ -5029,18 +5191,21 @@ export const css = `
    one row where they fit, and the old margin stack is one gap.
    Markup, classes, data attributes and the client script are
    unchanged; only layout shrinks. */
-.edu-vote { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .5rem; }
-.edu-vote-btns { display: flex; flex-wrap: wrap; gap: .3rem; flex: 1 1 100%; }
-.edu-vote-btn { flex: 1 1 auto; border: 1px solid #c9d4e0; background: #fff; border-radius: 999px; padding: .3rem .5rem; font-size: .76rem; font-weight: 600; cursor: pointer; color: #24334f; font-family: inherit; min-height: 32px; line-height: 1.2; }
+/* Pack 584 (owner: "reader and rating bilkul compact ho jaega just
+   with upvote and downvote icon or rate and comment different"):
+   one icon row — thumbs up, % (count), thumbs down — a slim bar,
+   and Rate & comment as its own separate button beneath. */
+.edu-vote { display: flex; flex-direction: column; align-items: flex-start; gap: .35rem; }
+.edu-vote-row { display: flex; align-items: center; gap: .4rem; }
+.edu-vote-btn { flex: 0 0 auto; width: 34px; height: 34px; border: 1px solid #c9d4e0; background: #fff; border-radius: 999px; padding: 0; font-size: .95rem; cursor: pointer; color: #24334f; font-family: inherit; line-height: 1; }
 .edu-vote-btn:hover { border-color: #24334f; }
 .edu-vote-btn.is-active-up { background: #1e7d32; border-color: #1e7d32; color: #fff; }
 .edu-vote-btn.is-active-down { background: #c62828; border-color: #c62828; color: #fff; }
-.edu-vote-thanks { display: block; flex: 1 1 100%; font-size: .78rem; color: #1e7d32; font-weight: 600; }
-.edu-vote-stats { flex: 1 1 6.5rem; min-width: 0; }
-.edu-vote-bar { display: flex; height: 5px; border-radius: 999px; overflow: hidden; background: #e8ebee; }
+.edu-vote-thanks { display: block; font-size: .74rem; color: #1e7d32; font-weight: 600; line-height: 1.35; }
+.edu-vote-bar { display: flex; width: 100%; max-width: 8.5rem; height: 5px; border-radius: 999px; overflow: hidden; background: #e8ebee; }
 .edu-vote-bar-up { display: block; background: #1e7d32; }
 .edu-vote-bar-down { display: block; background: #c62828; }
-.edu-vote-pct { margin: .25rem 0 0; font-size: .76rem; color: #33475e; line-height: 1.35; }
+.edu-vote-pct { font-size: .82rem; font-weight: 700; color: #17253e; white-space: nowrap; }
 .edu-vote-count { color: #5b6b7a; }
 .edu-rate-toggle { flex: 0 0 auto; background: #eef3f8; border: 1px solid #c9d4e0; border-radius: 999px; padding: .28rem .55rem; font-size: .74rem; font-weight: 600; cursor: pointer; color: #24334f; font-family: inherit; min-height: 30px; }
 .edu-rate-toggle:hover { border-color: #24334f; }
@@ -5093,18 +5258,21 @@ export const css = `
   /* Wide tables scroll sideways on phones; Rank and Institution stay
      pinned at the left so a row's identity never scrolls away, and
      the Key figure column is never hidden. */
-  .edu-table { min-width: 720px; }
+  /* Pack 584: minimum width and pinned offsets come from the
+     table's own column count (inline --edu-* vars), so the wider
+     multi-column table scrolls with Rank + Institution pinned. */
+  .edu-table { min-width: var(--edu-minw, 720px); }
   .edu-table td.edu-num, .edu-table td.edu-name-cell { position: sticky; background: inherit; }
   .edu-table td.edu-num { left: 0; }
-  .edu-table td.edu-name-cell { left: 36px; box-shadow: 1px 0 0 #e6e8eb; }
+  .edu-table td.edu-name-cell { left: var(--edu-rankw, 36px); box-shadow: 1px 0 0 #e6e8eb; }
   .edu-table th.edu-th-num, .edu-table th.edu-th-name { position: sticky; }
   .edu-table th.edu-th-num { left: 0; }
-  .edu-table th.edu-th-name { left: 36px; }
+  .edu-table th.edu-th-name { left: var(--edu-rankw, 36px); }
   /* Pack 547: phones keep the compact rating cell too — the old
      rules forced the vote buttons into a full-width stack and the
      toggle to full width; now the pills just get a taller tap
      target and wrap/stack by the same flex rules as desktop. */
-  .edu-vote-btn { min-height: 36px; font-size: .78rem; }
+  .edu-vote-btn { width: 38px; height: 38px; }
 }
 /* Institution stats strip + Students column (pack 542): the strip
    sits inside the name cell under the Known-for line and shows only
@@ -5122,14 +5290,13 @@ export const css = `
 .edu-photo-credits p { font-size: .8rem; line-height: 1.65; color: #5b6b7a; margin: 0; }
 @media (max-width: 640px) {
   /* On the Australia page the photo column pins alongside Rank and
-     Institution, so a row's identity never scrolls away. Offsets are
-     the pinned columns' widths at the 780px table minimum (pack
-     582): Rank 5% (39px) and Photo 9% (70px). */
-  .edu-page--aus .edu-table { min-width: 780px; }
-  .edu-page--aus .edu-table td.edu-photo-cell { position: sticky; left: 39px; background: inherit; box-shadow: 1px 0 0 #e6e8eb; }
-  .edu-page--aus .edu-table th.edu-th-photo { position: sticky; left: 39px; }
-  .edu-page--aus .edu-table td.edu-name-cell { left: 109px; }
-  .edu-page--aus .edu-table th.edu-th-name { left: 109px; }
+     Institution, so a row's identity never scrolls away. Offsets
+     are the pinned columns' widths at the table minimum (pack 584
+     inline vars). */
+  .edu-page--aus .edu-table td.edu-photo-cell { position: sticky; left: var(--edu-rankw, 39px); background: inherit; box-shadow: 1px 0 0 #e6e8eb; }
+  .edu-page--aus .edu-table th.edu-th-photo { position: sticky; left: var(--edu-rankw, 39px); }
+  .edu-page--aus .edu-table td.edu-name-cell { left: calc(var(--edu-rankw, 39px) + var(--edu-photow, 70px)); }
+  .edu-page--aus .edu-table th.edu-th-name { left: calc(var(--edu-rankw, 39px) + var(--edu-photow, 70px)); }
   .edu-page--aus .edu-photo-thumb { width: 60px; height: 45px; }
 }
 `;
@@ -5185,8 +5352,8 @@ export const clientScript = `
     var countEl = box.querySelector('[data-vote-count]');
     if (barU) barU.style.width = pctR + '%';
     if (barD) barD.style.width = pctN + '%';
-    if (pctEl) pctEl.textContent = pctR + '% recommend';
-    if (countEl) countEl.textContent = '(' + total + ' ratings)';
+    if (pctEl) pctEl.textContent = pctR + '%';
+    if (countEl) countEl.textContent = '(' + total + ')';
   }
 
   function applyState(box) {
@@ -5376,11 +5543,12 @@ export const clientScript = `
       var rows = [];
       var trs = tbody.querySelectorAll('tr.edu-row');
       for (var i = 0; i < trs.length; i++) rows.push(trs[i]);
-      var locKind = section.getAttribute('data-loc-kind') || 'all';
-      var locValue = section.getAttribute('data-loc-value') || '';
+      var locRegion = section.getAttribute('data-loc-region') || '';
+      var locCity = section.getAttribute('data-loc-city') || '';
       rows.forEach(function (row) {
         var hide = mode === 'boarding' && row.getAttribute('data-boarding') !== '1';
-        if (!hide && locKind !== 'all') hide = row.getAttribute('data-' + locKind) !== locValue;
+        if (!hide && locRegion) hide = row.getAttribute('data-region') !== locRegion;
+        if (!hide && locCity) hide = row.getAttribute('data-city') !== locCity;
         row.hidden = hide;
       });
       var visible = rows.filter(function (row) { return !row.hidden; });
@@ -5411,7 +5579,7 @@ export const clientScript = `
       }
       note.textContent = noteText;
     }
-    var chips = section.querySelectorAll('.edu-lens-chip:not(.edu-loc-chip)');
+    var chips = section.querySelectorAll('.edu-lens-chip');
     for (var c = 0; c < chips.length; c++) {
       chips[c].classList.toggle('is-active', chips[c] === chip);
       chips[c].setAttribute('aria-pressed', chips[c] === chip ? 'true' : 'false');
@@ -5429,18 +5597,15 @@ export const clientScript = `
     }
   }
 
-  function applyLocation(chip) {
-    var section = chip.closest('.edu-ratings');
+  function applyLocation() {
+    var section = document.querySelector('.edu-ratings');
     if (!section) return;
-    var kind = chip.getAttribute('data-loc-kind');
-    var value = chip.getAttribute('data-loc-value') || '';
-    section.setAttribute('data-loc-kind', kind);
-    section.setAttribute('data-loc-value', value);
-    var chips = section.querySelectorAll('.edu-loc-chip');
-    for (var c = 0; c < chips.length; c++) {
-      chips[c].classList.toggle('is-active', chips[c] === chip);
-      chips[c].setAttribute('aria-pressed', chips[c] === chip ? 'true' : 'false');
-    }
+    var regionSel = section.querySelector('[data-loc-select="region"]');
+    var citySel = section.querySelector('[data-loc-select="city"]');
+    var region = regionSel ? regionSel.value : '';
+    var city = citySel ? citySel.value : '';
+    section.setAttribute('data-loc-region', region);
+    section.setAttribute('data-loc-city', city);
     var tbodies = section.querySelectorAll('.edu-table tbody');
     var shown = 0;
     var total = 0;
@@ -5449,7 +5614,9 @@ export const clientScript = `
       var rows = tbodies[t].querySelectorAll('tr.edu-row');
       for (var i = 0; i < rows.length; i++) {
         total++;
-        var hide = kind !== 'all' && rows[i].getAttribute('data-' + kind) !== value;
+        var hide = false;
+        if (region && rows[i].getAttribute('data-region') !== region) hide = true;
+        if (!hide && city && rows[i].getAttribute('data-city') !== city) hide = true;
         if (!hide) {
           var activeLens = section.querySelector('.edu-lens-chip.is-active');
           if (activeLens && activeLens.getAttribute('data-mode') === 'boarding' && rows[i].getAttribute('data-boarding') !== '1') hide = true;
@@ -5461,9 +5628,16 @@ export const clientScript = `
     refreshSections(section);
     var note = section.querySelector('[data-loc-note]');
     if (note) {
-      note.textContent = kind === 'all'
-        ? 'Showing all ' + total + ' ' + (SEEDS.noun || 'institution') + 's. Pick a location to see only its ' + (SEEDS.noun || 'institution') + 's — rank numbers stay in their true list position.'
-        : 'Showing ' + shown + ' of ' + total + ' ' + (SEEDS.noun || 'institution') + 's in ' + chip.textContent.replace(/\s*·\s*\d+\s*$/, '') + ' — rank numbers stay in their true list position. Choose "All locations" to see the full list.';
+      var noun = (SEEDS.noun || 'institution') + 's';
+      if (!region && !city) {
+        note.textContent = 'Showing all ' + total + ' ' + noun + '. Pick a location to see only its ' + noun + ' — rank numbers stay in their true list position.';
+      } else {
+        var labelOf = function (sel) {
+          return sel && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex].textContent.replace(/\s*·\s*\d+\s*$/, '') : '';
+        };
+        var where = [labelOf(citySel), labelOf(regionSel)].filter(function (x) { return x; }).join(', ');
+        note.textContent = 'Showing ' + shown + ' of ' + total + ' ' + noun + ' in ' + where + ' — rank numbers stay in their true list position. Choose "All locations" to see the full list.';
+      }
     }
   }
 
@@ -5502,13 +5676,13 @@ export const clientScript = `
         }
       })(boxes[i]);
     }
-    var lensChips = document.querySelectorAll('.edu-lens-chip:not(.edu-loc-chip)');
+    var lensChips = document.querySelectorAll('.edu-lens-chip');
     for (var l = 0; l < lensChips.length; l++) {
       lensChips[l].addEventListener('click', function () { applyLens(this); });
     }
-    var locChips = document.querySelectorAll('.edu-loc-chip');
-    for (var k = 0; k < locChips.length; k++) {
-      locChips[k].addEventListener('click', function () { applyLocation(this); });
+    var locSelects = document.querySelectorAll('[data-loc-select]');
+    for (var k = 0; k < locSelects.length; k++) {
+      locSelects[k].addEventListener('change', applyLocation);
     }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
