@@ -4958,13 +4958,6 @@ function renderLocationBar(list) {
 // list actually holds. Fees and cutoffs are never invented: where
 // the guide holds no fee data, the FAQ says so and names what to
 // check with the institution instead.
-function eduTopFigureText(list, item) {
-  const f = eduFigure(list, item);
-  if (f) return f.sub ? `${f.main} (${f.sub})` : f.main;
-  if (typeof item.a8 === "number") return `Attainment 8 ${item.a8.toFixed(1)}`;
-  if (item.stats && typeof item.stats.students === "number") return `${eduFmtNum(item.stats.students)} students`;
-  return "";
-}
 function eduPlural(word) {
   if (word === "university") return "universities";
   if (word === "country") return "countries";
@@ -4976,31 +4969,51 @@ function renderQuickAnswer(list) {
   const places = items.map(eduPlace);
   const regionCount = new Set(places.map((p) => p.region).filter(Boolean)).size;
   const nounPlural = eduPlural(list.noun);
-  let leaders;
+  // Pack 589 (owner, 11 Dec, Canada screenshot): "isko bhi table meh
+  // represent karo ache" — the quick answer is a compact table, not
+  // a paragraph. Same selection logic and same facts as pack 584:
+  // block lists name each block's leader, single-ranking lists name
+  // the top 3; city and key figure come from the same helpers the
+  // main table uses, so the summary can never disagree with it.
+  const figHead = FIGURE_LABELS[list.id] || "Key figure";
+  const cell = (v) => (v ? esc(v) : '<span class="edu-empty">—</span>');
+  // Figure cell mirrors the main table's figure column exactly
+  // (eduFigure main + sub); no students-count fallback under a
+  // score header — a leader without a published figure shows —.
+  const figText = (item) => {
+    const f = eduFigure(list, item);
+    return f ? (f.sub ? `${f.main} (${f.sub})` : f.main) : "";
+  };
+  let intro, head, rows;
   if (list.tables.length > 1 && list.tables.every((t) => t.numbered)) {
     // Block lists (Australia states, Canada provinces, private
     // countries): the blocks are not ranked against each other, so
     // the quick answer names each block's leader.
-    leaders = list.tables
-      .map((t) => `<strong>${esc(t.heading.replace(/\s*—\s*\d+\s+schools?$/, ""))}:</strong> ${esc(t.items[0].name)}`)
-      .join(" · ");
-    leaders = `The blocks below are not ranked against each other. Each block's leader — ${leaders}.`;
-  } else {
-    const top = list.tables[0].items.slice(0, 3);
-    leaders = top
-      .map((item, i) => {
-        const fig = eduTopFigureText(list, item);
+    intro = `<p>The blocks below are not ranked against each other. Each block's leader:</p>`;
+    head = `<th>${esc(eduRegionLabel(list))}</th><th>Leader</th><th>City</th><th>${esc(figHead)}</th>`;
+    rows = list.tables
+      .map((t) => {
+        const item = t.items[0];
         const place = eduPlace(item);
-        return `<strong>${i + 1}. ${esc(item.name)}</strong>${place.city ? ` (${esc(place.city)})` : ""}${fig ? ` — ${esc(fig)}` : ""}`;
+        return `<tr><td>${esc(t.heading.replace(/\s*—\s*\d+\s+schools?$/, ""))}</td><td><strong>${esc(item.name)}</strong></td><td>${cell(place.city)}</td><td>${cell(figText(item))}</td></tr>`;
       })
-      .join(" · ");
-    leaders = `The top of this list: ${leaders}.`;
+      .join("");
+  } else {
+    intro = `<p>The top of this list:</p>`;
+    head = `<th>Rank</th><th>Institution</th><th>City</th><th>${esc(figHead)}</th>`;
+    rows = list.tables[0].items
+      .slice(0, 3)
+      .map((item, i) => {
+        const place = eduPlace(item);
+        return `<tr><td>${i + 1}</td><td><strong>${esc(item.name)}</strong></td><td>${cell(place.city)}</td><td>${cell(figText(item))}</td></tr>`;
+      })
+      .join("");
   }
   const regionLabel = eduRegionLabel(list).toLowerCase();
   const cityCounts = new Map();
   for (const pl of places) if (pl.city) cityCounts.set(pl.city, (cityCounts.get(pl.city) || 0) + 1);
   const hasCitySelect = [...cityCounts.values()].some((n) => n >= 4);
-  return `<section class="edu-quick"><h2>Quick answer</h2><p>${leaders}</p><p>${items.length} ${esc(nounPlural)} across ${regionCount} locations are compared below — use the ${esc(regionLabel)}${hasCitySelect ? " and city" : ""} dropdown${hasCitySelect ? "s" : ""} to narrow the table to your area, and the buttons above it to re-sort by what matters to you. Reader ratings are reader opinion, not an official ranking.</p></section>`;
+  return `<section class="edu-quick"><h2>Quick answer</h2>${intro}<div class="edu-quick-table-wrap"><table class="edu-quick-table"><thead><tr>${head}</tr></thead><tbody>${rows}</tbody></table></div><p>${items.length} ${esc(nounPlural)} across ${regionCount} locations are compared below — use the ${esc(regionLabel)}${hasCitySelect ? " and city" : ""} dropdown${hasCitySelect ? "s" : ""} to narrow the table to your area, and the buttons above it to re-sort by what matters to you. Reader ratings are reader opinion, not an official ranking.</p></section>`;
 }
 function eduGeneratedFaqs(list) {
   const items = list.tables.flatMap((t) => t.items);
@@ -5134,6 +5147,17 @@ export const css = `
 .edu-quick { background: #eef3f8; border: 1px solid #d5e0ec; border-radius: 12px; padding: .85rem 1.05rem; margin: 1rem 0 .25rem; }
 .edu-quick h2 { margin: 0 0 .4rem; font-size: 1.02rem; color: #17253e; }
 .edu-quick p { margin: .3rem 0; line-height: 1.6; color: #33475e; }
+/* Pack 589: quick answer as a compact summary table (owner, 11 Dec).
+   Styled like the main tables — navy header, borders, bold names,
+   no mid-word breaks; scrolls sideways on narrow screens instead
+   of squeezing. The 0-2-2 header pin beats the site template's
+   generic table[class$="-table"] thead th colour rule. */
+.edu-quick-table-wrap { overflow-x: auto; margin: .55rem 0 .35rem; border: 1px solid #d5e0ec; border-radius: 10px; background: #fff; }
+.edu-quick-table { width: 100%; min-width: 540px; border-collapse: collapse; font-size: .92rem; }
+.edu-page .edu-quick-table thead th { background: #17293e; color: #ffffff; text-align: left; padding: .5rem .65rem; font-size: .82rem; font-weight: 700; line-height: 1.35; overflow-wrap: normal; word-break: normal; hyphens: none; }
+.edu-quick-table td { padding: .5rem .65rem; border-top: 1px solid #e3ebf3; color: #33475e; line-height: 1.45; vertical-align: top; overflow-wrap: normal; word-break: normal; hyphens: none; }
+.edu-quick-table tbody tr:nth-child(even) td { background: #f7f9fb; }
+.edu-quick-table td strong { color: #17253e; }
 .edu-empty { color: #9aa7b4; }
 .edu-table-section > h2 { margin: 1.6rem 0 .35rem; }
 .edu-table-section[hidden] { display: none; }
