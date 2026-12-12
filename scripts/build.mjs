@@ -15,6 +15,7 @@ import {
   renderBiggBossContestantsPage,
   renderBiggBossRulesPage,
   biggBossSchema,
+  discoverImageFor,
   css as bbCss,
   clientScript as bbClient,
 } from "./bigg-boss.mjs";
@@ -563,7 +564,8 @@ function renderPage({ title, description, canonical = "/", body, currentPath = "
   const schemaTag = schema ? `<script type="application/ld+json">${jsonLd(schema)}</script>` : "";
   const pageImageSrc = image ? (typeof image === "string" ? image : image.src) : null;
   const pageImageAlt = image && typeof image === "object" && image.alt ? image.alt : title;
-  const ogImageTags = pageImageSrc ? `<meta property="og:image" content="${new URL(pageImageSrc, origin).href}"><meta property="og:image:alt" content="${escapeHtml(pageImageAlt)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${new URL(pageImageSrc, origin).href}">` : `<meta name="twitter:card" content="summary">`;
+  const ogDims = pageImageSrc && pageImageSrc.endsWith("/cover-discover.jpg") ? `<meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">` : "";
+  const ogImageTags = pageImageSrc ? `<meta property="og:image" content="${new URL(pageImageSrc, origin).href}">${ogDims}<meta property="og:image:alt" content="${escapeHtml(pageImageAlt)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${new URL(pageImageSrc, origin).href}">` : `<meta name="twitter:card" content="summary">`;
   const googleTag = `<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-SZXR1R5PP7"></script><script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-SZXR1R5PP7');</script>`;
 
   // Pack 596 (12 Dec 2026): dismissible mobile bottom anchor + lazy loader for
@@ -582,7 +584,7 @@ function renderPage({ title, description, canonical = "/", body, currentPath = "
 @media(min-width:821px){.vb-anchor{display:none!important}.bb-ad-wrapper,.ad-placement{min-height:120px!important}}
 </style><div class="vb-anchor" id="vb-anchor" hidden><div class="vb-anchor-bar"><span class="vb-anchor-label">Advertisement</span><button class="vb-anchor-close" id="vb-anchor-close" type="button" aria-label="Close advertisement">×</button></div><ins class="adsbygoogle" style="display:block;height:82px" data-ad-client="ca-pub-6008816938247526" data-ad-slot="9804649776" data-ad-format="horizontal" data-full-width-responsive="true"></ins></div><script>(function(){var push=function(el){if(el.dataset.vbPushed)return;el.dataset.vbPushed="1";(window.adsbygoogle=window.adsbygoogle||[]).push({});};var lazy=document.querySelectorAll("ins.adsbygoogle[data-vb-lazy]");if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){push(e.target);io.unobserve(e.target);}});},{rootMargin:"600px 0px"});lazy.forEach(function(el){io.observe(el);});}else{lazy.forEach(push);}var a=document.getElementById("vb-anchor");if(!a||!window.matchMedia("(max-width:820px)").matches)return;try{if(sessionStorage.getItem("vb-anchor-off"))return;}catch(e){}var shown=false;var show=function(){if(shown||window.scrollY<500)return;shown=true;a.hidden=false;a.classList.add("vb-on");document.body.style.paddingBottom="112px";push(a.querySelector("ins"));window.removeEventListener("scroll",show);};window.addEventListener("scroll",show,{passive:true});show();document.getElementById("vb-anchor-close").addEventListener("click",function(){a.classList.remove("vb-on");a.hidden=true;document.body.style.paddingBottom="";try{sessionStorage.setItem("vb-anchor-off","1");}catch(e){}});})();</script>`;
   const adsenseTag = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6008816938247526" crossorigin="anonymous"></script>`;
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="index,follow"><meta property="og:type" content="website"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="stylesheet" href="/site.css">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${body}</main>${renderFooter()}${adAnchor}<script src="/site.js" defer></script></body></html>`;
@@ -1237,7 +1239,7 @@ for (const poll of bbPolls) {
     currentPath: urlFor(poll.slug),
     body,
     schema: biggBossSchema(poll),
-    image: poll.image || null,
+    image: discoverImageFor(poll),
   });
   await writeRoute(urlFor(poll.slug), html);
 }
