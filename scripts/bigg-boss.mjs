@@ -6292,6 +6292,7 @@ export function renderAdSenseUnit(position = "mid", label = "Advertisement") {
     <ins class="adsbygoogle" data-vb-lazy="1"
          style="display:block"
          data-ad-client="ca-pub-6008816938247526"
+         data-ad-slot="3601882708"
          data-ad-format="auto"
          data-full-width-responsive="true"></ins>
   </div>`;
