@@ -26241,9 +26241,9 @@ export const css = `
 }
 .bb-card-media {
   position: relative;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
-  background: #e2e8f0;
+  background: linear-gradient(180deg, #fdf6ec 0%, #f3e9f0 100%);
 }
 .bb-card-media img {
   width: 100%;
@@ -26378,7 +26378,7 @@ export const css = `
   height: 200px;
   border-radius: 16px;
   overflow: hidden;
-  background: #e2e8f0;
+  background: linear-gradient(180deg, #fdf6ec 0%, #f3e9f0 100%);
   box-shadow: 0 8px 24px rgba(0,0,0,0.12);
   margin-bottom: 1rem;
 }
@@ -26484,7 +26484,7 @@ export const css = `
   flex-shrink: 0;
   border-radius: 10px;
   overflow: hidden;
-  background: #e2e8f0;
+  background: linear-gradient(180deg, #fdf6ec 0%, #f3e9f0 100%);
 }
 .bb-nom-img-wrap img {
   width: 100%;
