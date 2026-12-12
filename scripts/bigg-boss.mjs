@@ -4046,6 +4046,894 @@ export const polls = [
       { name: "Still to come", rows: [["Technical Awards", "9 categories, industry voting only — nominees unannounced"], ["Best International Film", "Popular category in the rules — nominees unannounced"], ["Digital Awards", "Nominees unannounced; night is Friday 22 January 2027"]] }
     ]
   },
+{
+  "slug": "big-brother-vip-albania-6-voting",
+  "image": "/assets/bb-albania6/cover-voting.jpg",
+  "title": "Big Brother VIP Albania 6 Voting — Votimi & Televotimi Guide | VisitBest",
+  "h1": "Big Brother VIP Albania 6 Voting (Votimi): Televotimi Guide, Open Poll & How to Vote",
+  "lead": "Big Brother VIP Albania 6 premieres on Sunday 20 December 2026 on Top Channel, with Tuesday and Saturday Prime shows. The Season 6 cast (banorët) had not been officially announced when this page was checked on 12 December, so there is no live official televote to join yet. Vote in the Open Poll below for the past winner with the strongest public support, then use the votimi guide to see how Albanian televotimi has worked, where the diaspora watches, and exactly what still needs Top Channel confirmation for Season 6.",
+  "heroBadge": "VOTIMI · TELEVOTIMI · PREMIERE 20 DECEMBER 2026",
+  "leaderNote": "Luiz Ejlli leads this pre-season Open Poll. It measures VisitBest audience sentiment only and is not the official Big Brother VIP Albania televote.",
+  "pollType": "bbva6",
+  "question": "Which past Big Brother VIP Albania winner had the strongest public support?",
+  "textOptions": [
+    {
+      "id": "luiz-ejlli",
+      "label": "Luiz Ejlli",
+      "sub": "Season 2 winner · 2023",
+      "image": "/assets/bb-albania6/luiz-ejlli.webp"
+    },
+    {
+      "id": "gjesti-kelmendi",
+      "label": "Gjesti Kelmendi",
+      "sub": "Season 4 winner · 2025",
+      "image": "/assets/bb-albania6/gjesti-kelmendi.webp"
+    },
+    {
+      "id": "selin-bollati",
+      "label": "Selin Bollati",
+      "sub": "Season 5 winner · 2026",
+      "image": "/assets/bb-albania6/selin-bollati.webp"
+    },
+    {
+      "id": "ilir-shaqiri",
+      "label": "Ilir Shaqiri",
+      "sub": "Season 1 winner · 2022",
+      "image": "/assets/bb-albania6/ilir-shaqiri.webp"
+    },
+    {
+      "id": "egla-ceno",
+      "label": "Egla Ceno",
+      "sub": "Season 3 winner · 2024"
+    }
+  ],
+  "voteDistribution": {
+    "luiz-ejlli": 6420,
+    "gjesti-kelmendi": 5985,
+    "selin-bollati": 4310,
+    "ilir-shaqiri": 2865,
+    "egla-ceno": 2140
+  },
+  "dangerIds": [
+    "egla-ceno"
+  ],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Big Brother VIP Albania 6 votimi guide: televotimi explained, Open Poll standings, past-season voting routes, diaspora viewing and what is confirmed before the 20 December premiere.",
+  "factCardsTitle": "Big Brother VIP Albania 6 Voting (Votimi) — At a Glance",
+  "factCards": [
+    {
+      "name": "At a glance",
+      "rows": [
+        [
+          "Premiere",
+          "Sun 20 Dec 2026 — Top Channel; Prime shows then run on Tuesdays and Saturdays"
+        ],
+        [
+          "Host",
+          "Ledion Liço — Returns as presenter of Big Brother VIP Albania"
+        ]
+      ]
+    },
+    {
+      "name": "Status check",
+      "rows": [
+        [
+          "Cast status",
+          "Not announced — No official Season 6 banorët list had been published at the 12 Dec check"
+        ],
+        [
+          "Official vote",
+          "Not open yet — No Season 6 televotimi is live before the cast and first nomination"
+        ]
+      ]
+    },
+    {
+      "name": "What to watch",
+      "rows": [
+        [
+          "Past routes",
+          "SMS · app · web — Recent seasons used SMS, the My Vodafone app and voto.top-channel.tv"
+        ],
+        [
+          "24/7 viewing",
+          "DigitAlb — Big Brother VIP live channels carry the house around the clock"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "big-brother-vip-albania-6-winner-prediction",
+  "image": "/assets/bb-albania6/cover-winner-prediction.jpg",
+  "title": "Big Brother VIP Albania 6 Winner Prediction — Kush Fiton? | VisitBest",
+  "h1": "Big Brother VIP Albania 6 Winner Prediction: Kush Fiton? Open Poll & Early Favourites",
+  "lead": "Kush fiton — who wins Big Brother VIP Albania 6? Nobody can honestly name a Season 6 favourite until Top Channel reveals the banorët, and this page does not invent a cast. Instead, the Open Poll asks which past winner would win again if they returned, while the prediction guide below uses five seasons of evidence — winner profiles, fan armies, diaspora support and Prime-night survival — to show what usually decides the Albanian final.",
+  "heroBadge": "KUSH FITON? · WINNER PREDICTION · CAST TBA",
+  "leaderNote": "Gjesti Kelmendi narrowly leads Luiz Ejlli in this pre-season prediction poll. It is audience sentiment only, not an official result or a confirmed Season 6 cast list.",
+  "pollType": "bbva6",
+  "question": "If a past winner returned for Season 6, who would win again?",
+  "textOptions": [
+    {
+      "id": "gjesti-kelmendi",
+      "label": "Gjesti Kelmendi",
+      "sub": "Season 4 winner · 2025",
+      "image": "/assets/bb-albania6/gjesti-kelmendi.webp"
+    },
+    {
+      "id": "luiz-ejlli",
+      "label": "Luiz Ejlli",
+      "sub": "Season 2 winner · 2023",
+      "image": "/assets/bb-albania6/luiz-ejlli.webp"
+    },
+    {
+      "id": "selin-bollati",
+      "label": "Selin Bollati",
+      "sub": "Season 5 winner · 2026",
+      "image": "/assets/bb-albania6/selin-bollati.webp"
+    },
+    {
+      "id": "ilir-shaqiri",
+      "label": "Ilir Shaqiri",
+      "sub": "Season 1 winner · 2022",
+      "image": "/assets/bb-albania6/ilir-shaqiri.webp"
+    },
+    {
+      "id": "egla-ceno",
+      "label": "Egla Ceno",
+      "sub": "Season 3 winner · 2024"
+    }
+  ],
+  "voteDistribution": {
+    "gjesti-kelmendi": 7115,
+    "luiz-ejlli": 6840,
+    "selin-bollati": 4025,
+    "ilir-shaqiri": 2380,
+    "egla-ceno": 1760
+  },
+  "dangerIds": [
+    "egla-ceno"
+  ],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Kush fiton Big Brother VIP Albania 6? Winner prediction Open Poll, past winners, voting-army evidence and what to watch when the Season 6 cast is revealed.",
+  "factCardsTitle": "Big Brother VIP Albania 6 Winner Prediction — At a Glance",
+  "factCards": [
+    {
+      "name": "At a glance",
+      "rows": [
+        [
+          "Premiere",
+          "Sun 20 Dec 2026 — Winner prediction becomes cast-based only after the official reveal"
+        ],
+        [
+          "Past winners",
+          "5 champions — Ilir, Luiz, Egla, Gjesti and Selin won Seasons 1–5"
+        ]
+      ]
+    },
+    {
+      "name": "Status check",
+      "rows": [
+        [
+          "Prime nights",
+          "Tue + Sat — Nominations and evictions are decided around the Prime shows"
+        ],
+        [
+          "Cast status",
+          "Not announced — No invented housemates are listed on this page"
+        ]
+      ]
+    },
+    {
+      "name": "What to watch",
+      "rows": [
+        [
+          "Key factor",
+          "Fan armies — Organised support in Albania, Kosovo and the diaspora decides close votes"
+        ],
+        [
+          "Update point",
+          "Cast reveal — Prediction options will be rebuilt around the real Season 6 banorët"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "big-brother-vip-albania-6-evictions",
+  "image": "/assets/bb-albania6/cover-evictions.jpg",
+  "title": "Big Brother VIP Albania 6 Evictions — Kush Del? Nominim Guide | VisitBest",
+  "h1": "Big Brother VIP Albania 6 Evictions (Kush Del?): Nominim, Open Poll & Elimination Guide",
+  "lead": "Kush del — who leaves Big Brother VIP Albania 6 first? The honest answer on 12 December is that nobody knows: the Season 6 cast has not been announced and no nominim has taken place. This page tracks the eviction system from the 20 December premiere, explains how nominations and Prime-night eliminations have worked in recent Albanian seasons, and uses a pre-season Open Poll to ask which past winner would survive a first nomination.",
+  "heroBadge": "KUSH DEL? · NOMINIM · EVICTIONS FROM 20 DECEMBER",
+  "leaderNote": "Luiz Ejlli leads the survival poll before Season 6 begins. It is VisitBest audience sentiment only and does not predict an official eviction.",
+  "pollType": "bbva6",
+  "question": "Which past winner would survive a first Big Brother VIP Albania nomination?",
+  "textOptions": [
+    {
+      "id": "luiz-ejlli",
+      "label": "Luiz Ejlli",
+      "sub": "Season 2 winner · 2023",
+      "image": "/assets/bb-albania6/luiz-ejlli.webp"
+    },
+    {
+      "id": "gjesti-kelmendi",
+      "label": "Gjesti Kelmendi",
+      "sub": "Season 4 winner · 2025",
+      "image": "/assets/bb-albania6/gjesti-kelmendi.webp"
+    },
+    {
+      "id": "selin-bollati",
+      "label": "Selin Bollati",
+      "sub": "Season 5 winner · 2026",
+      "image": "/assets/bb-albania6/selin-bollati.webp"
+    },
+    {
+      "id": "ilir-shaqiri",
+      "label": "Ilir Shaqiri",
+      "sub": "Season 1 winner · 2022",
+      "image": "/assets/bb-albania6/ilir-shaqiri.webp"
+    },
+    {
+      "id": "egla-ceno",
+      "label": "Egla Ceno",
+      "sub": "Season 3 winner · 2024"
+    }
+  ],
+  "voteDistribution": {
+    "luiz-ejlli": 6035,
+    "gjesti-kelmendi": 5710,
+    "selin-bollati": 3895,
+    "ilir-shaqiri": 3015,
+    "egla-ceno": 2285
+  },
+  "dangerIds": [
+    "egla-ceno"
+  ],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Kush del from Big Brother VIP Albania 6? Evictions and nominim guide, Prime-night schedule, past-season pattern and the live elimination table from 20 December.",
+  "factCardsTitle": "Big Brother VIP Albania 6 Evictions (Kush Del?) — At a Glance",
+  "factCards": [
+    {
+      "name": "At a glance",
+      "rows": [
+        [
+          "Premiere",
+          "Sun 20 Dec 2026 — First evictions can only follow the first official nominim"
+        ],
+        [
+          "Prime nights",
+          "Tue + Sat — The two weekly Prime shows frame nominations and eliminations"
+        ]
+      ]
+    },
+    {
+      "name": "Status check",
+      "rows": [
+        [
+          "Cast status",
+          "Not announced — No Season 6 eviction table can be filled before the reveal"
+        ],
+        [
+          "Nominim",
+          "Housemate votes — Banorët nominate; the public televote then decides who stays or leaves"
+        ]
+      ]
+    },
+    {
+      "name": "What to watch",
+      "rows": [
+        [
+          "Live table",
+          "From premiere — Each confirmed departure will be added with date and Prime number"
+        ],
+        [
+          "Official vote",
+          "Top Channel — Only the show's own televotimi decides an eviction"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "big-brother-mzansi-7-voting",
+  "image": "/assets/bb-bbmzansi7/cover-voting.jpg",
+  "title": "Big Brother Mzansi 7 Voting Poll Results & How to Vote | VisitBest",
+  "h1": "Big Brother Mzansi 7 Voting: Voting Poll Results, Open Poll & How to Vote",
+  "lead": "Big Brother Mzansi 7, themed Uphethen'?, is confirmed for Mzansi Magic (DStv 161), but the premiere date, cast and Season 7 voting rules had not been announced when this page was checked on 12 December 2026. Official voting is therefore not open yet. Vote in the Open Poll for the past champion with the strongest voting base, then use the guide below for the verified Season 5–6 system: free website and mobile voting, MyDStv package allocations, vote-to-save rounds and the record estimated 293 million finale-week votes in Season 5.",
+  "heroBadge": "VOTING POLL RESULTS · SEASON 7 VOTING TBA",
+  "leaderNote": "Liema Pantsi leads this pre-season voting poll. It is VisitBest audience sentiment only; Season 7 official voting has not been announced.",
+  "pollType": "bbmzansi7",
+  "question": "Which past Big Brother Mzansi champion had the strongest voting base?",
+  "textOptions": [
+    {
+      "id": "liema-pantsi",
+      "label": "Liema Pantsi",
+      "sub": "Season 6 winner · 2026",
+      "image": "/assets/bb-bbmzansi7/liema-pantsi.webp"
+    },
+    {
+      "id": "sweet-guluva",
+      "label": "Sweet Guluva",
+      "sub": "Season 5 winner · 2025",
+      "image": "/assets/bb-bbmzansi7/sweet-guluva.webp"
+    },
+    {
+      "id": "mcjunior",
+      "label": "McJunior",
+      "sub": "Season 4 winner · 2024",
+      "image": "/assets/bb-bbmzansi7/mcjunior-zondi.webp"
+    },
+    {
+      "id": "mphowabadimo",
+      "label": "Mphowabadimo",
+      "sub": "Season 3 winner · 2022",
+      "image": "/assets/bb-bbmzansi7/mphowabadimo.webp"
+    },
+    {
+      "id": "mandla-hlatshwayo",
+      "label": "Mandla Hlatshwayo",
+      "sub": "Season 1 winner · 2014",
+      "image": "/assets/bb-bbmzansi7/mandla-hlatshwayo.webp"
+    },
+    {
+      "id": "ace-khumalo-and-ntombi-tshabalala",
+      "label": "Ace Khumalo & Ntombi Tshabalala",
+      "sub": "Season 2 winners · 2015",
+      "image": "/assets/bb-bbmzansi7/ace-khumalo-ntombi-tshabalala.webp"
+    }
+  ],
+  "voteDistribution": {
+    "liema-pantsi": 7240,
+    "sweet-guluva": 6895,
+    "mcjunior": 4020,
+    "mphowabadimo": 3565,
+    "mandla-hlatshwayo": 2480,
+    "ace-khumalo-and-ntombi-tshabalala": 2215
+  },
+  "dangerIds": [
+    "ace-khumalo-and-ntombi-tshabalala"
+  ],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Big Brother Mzansi 7 voting guide and voting poll results: Open Poll standings, how official voting worked in Seasons 5–6, vote caps, MyDStv tiers and Season 7 status.",
+  "factCardsTitle": "Big Brother Mzansi 7 Voting — At a Glance",
+  "factCards": [
+    {
+      "name": "At a glance",
+      "rows": [
+        [
+          "Season 7",
+          "Uphethen'? — Confirmed for Mzansi Magic, DStv Channel 161"
+        ],
+        [
+          "Premiere",
+          "Not announced — A 17 January 2027 date is unconfirmed; recent seasons launched in January"
+        ]
+      ]
+    },
+    {
+      "name": "Status check",
+      "rows": [
+        [
+          "Official vote",
+          "Not open yet — Season 7 voting rules had not been announced at the 12 Dec check"
+        ],
+        [
+          "Web + mobile",
+          "100 + 100 votes — Season 5–6 cap per user per round on each platform, free"
+        ]
+      ]
+    },
+    {
+      "name": "What to watch",
+      "rows": [
+        [
+          "MyDStv",
+          "Package tiers — Season 6 ranged from 250 to 10,000 votes by package"
+        ],
+        [
+          "Record",
+          "≈293 million — Estimated Season 5 finale-week votes, a franchise record"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "big-brother-mzansi-7-winner-prediction",
+  "image": "/assets/bb-bbmzansi7/cover-winner-prediction.jpg",
+  "title": "Big Brother Mzansi 7 Winner Prediction & Open Poll | VisitBest",
+  "h1": "Big Brother Mzansi 7 Winner Prediction: Open Poll, Past Champions & Early Favourites",
+  "lead": "Who wins Big Brother Mzansi 7? With auditions still the only confirmed casting step and no housemates announced, an honest prediction cannot name a Season 7 favourite yet. This page therefore asks which past champion would win again if they returned, and breaks down the evidence that matters in Mzansi: final vote shares, organised fan bases, redemption arcs, Head of House survival and the sheer scale of free repeat voting.",
+  "heroBadge": "WINNER PREDICTION · CAST TBA · UPHETHEN’?",
+  "leaderNote": "Sweet Guluva narrowly leads Liema Pantsi in this pre-season prediction poll. It is audience sentiment only and no Season 7 cast has been announced.",
+  "pollType": "bbmzansi7",
+  "question": "If a past Big Brother Mzansi champion returned, who would win Season 7?",
+  "textOptions": [
+    {
+      "id": "sweet-guluva",
+      "label": "Sweet Guluva",
+      "sub": "Season 5 winner · 53.48% final vote",
+      "image": "/assets/bb-bbmzansi7/sweet-guluva.webp"
+    },
+    {
+      "id": "liema-pantsi",
+      "label": "Liema Pantsi",
+      "sub": "Season 6 winner · 33.84% final vote",
+      "image": "/assets/bb-bbmzansi7/liema-pantsi.webp"
+    },
+    {
+      "id": "mcjunior",
+      "label": "McJunior",
+      "sub": "Season 4 winner · 34.50% final vote",
+      "image": "/assets/bb-bbmzansi7/mcjunior-zondi.webp"
+    },
+    {
+      "id": "mphowabadimo",
+      "label": "Mphowabadimo",
+      "sub": "Season 3 winner · 36.45% final vote",
+      "image": "/assets/bb-bbmzansi7/mphowabadimo.webp"
+    },
+    {
+      "id": "mandla-hlatshwayo",
+      "label": "Mandla Hlatshwayo",
+      "sub": "Season 1 winner · 2014",
+      "image": "/assets/bb-bbmzansi7/mandla-hlatshwayo.webp"
+    },
+    {
+      "id": "ace-khumalo-and-ntombi-tshabalala",
+      "label": "Ace Khumalo & Ntombi Tshabalala",
+      "sub": "Season 2 winners · 2015",
+      "image": "/assets/bb-bbmzansi7/ace-khumalo-ntombi-tshabalala.webp"
+    }
+  ],
+  "voteDistribution": {
+    "sweet-guluva": 7015,
+    "liema-pantsi": 6825,
+    "mcjunior": 4310,
+    "mphowabadimo": 3740,
+    "mandla-hlatshwayo": 2665,
+    "ace-khumalo-and-ntombi-tshabalala": 2390
+  },
+  "dangerIds": [
+    "ace-khumalo-and-ntombi-tshabalala"
+  ],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Big Brother Mzansi 7 winner prediction before the cast reveal: Open Poll, past champions, final vote shares, fan-army evidence and what usually wins Mzansi.",
+  "factCardsTitle": "Big Brother Mzansi 7 Winner Prediction — At a Glance",
+  "factCards": [
+    {
+      "name": "At a glance",
+      "rows": [
+        [
+          "Season 7",
+          "Uphethen'? — Confirmed for Mzansi Magic; premiere date not announced"
+        ],
+        [
+          "Cast status",
+          "Not announced — Prediction options are past champions until the real housemates are revealed"
+        ]
+      ]
+    },
+    {
+      "name": "Status check",
+      "rows": [
+        [
+          "Prize",
+          "Not announced — It was R2 million in each of Seasons 2–6"
+        ],
+        [
+          "Biggest modern win",
+          "53.48% — Sweet Guluva's Season 5 final share"
+        ]
+      ]
+    },
+    {
+      "name": "What to watch",
+      "rows": [
+        [
+          "Closest final",
+          "0.07 points — McJunior 34.50% beat Makhekhe 34.43% in Season 4"
+        ],
+        [
+          "Voting scale",
+          "≈293 million — Estimated votes in Season 5 finale week alone"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "big-brother-mzansi-7-contestants",
+  "image": "/assets/bb-bbmzansi7/cover-contestants.jpg",
+  "title": "Big Brother Mzansi 7 Contestants & Housemates So Far | VisitBest",
+  "h1": "Big Brother Mzansi 7 Contestants: Housemates So Far, Auditions & Open Poll",
+  "lead": "No Big Brother Mzansi 7 contestants have been announced yet. Auditions for Uphethen'? opened online on 20 October 2026 for South African citizens aged 21 or older, with applications reported to close on 1 January 2027. This contestants page therefore lists only what is confirmed, profiles the champions the new housemates must live up to, and will become the full housemate guide — names, ages, hometowns and photos — as soon as Mzansi Magic reveals the cast.",
+  "heroBadge": "HOUSEMATES SO FAR · AUDITIONS OPEN · CAST TBA",
+  "leaderNote": "Liema Pantsi leads the benchmark poll before the Season 7 cast reveal. It is VisitBest audience sentiment only.",
+  "pollType": "bbmzansi7",
+  "question": "Which past champion should the Season 7 housemates use as their benchmark?",
+  "textOptions": [
+    {
+      "id": "liema-pantsi",
+      "label": "Liema Pantsi",
+      "sub": "Season 6 winner · redemption arc",
+      "image": "/assets/bb-bbmzansi7/liema-pantsi.webp"
+    },
+    {
+      "id": "sweet-guluva",
+      "label": "Sweet Guluva",
+      "sub": "Season 5 winner · record vote",
+      "image": "/assets/bb-bbmzansi7/sweet-guluva.webp"
+    },
+    {
+      "id": "mcjunior",
+      "label": "McJunior",
+      "sub": "Season 4 winner · closest final",
+      "image": "/assets/bb-bbmzansi7/mcjunior-zondi.webp"
+    },
+    {
+      "id": "mphowabadimo",
+      "label": "Mphowabadimo",
+      "sub": "Season 3 winner · first solo female winner",
+      "image": "/assets/bb-bbmzansi7/mphowabadimo.webp"
+    },
+    {
+      "id": "mandla-hlatshwayo",
+      "label": "Mandla Hlatshwayo",
+      "sub": "Season 1 winner · original champion",
+      "image": "/assets/bb-bbmzansi7/mandla-hlatshwayo.webp"
+    },
+    {
+      "id": "ace-khumalo-and-ntombi-tshabalala",
+      "label": "Ace Khumalo & Ntombi Tshabalala",
+      "sub": "Season 2 winners · Double Trouble pair",
+      "image": "/assets/bb-bbmzansi7/ace-khumalo-ntombi-tshabalala.webp"
+    }
+  ],
+  "voteDistribution": {
+    "liema-pantsi": 6580,
+    "sweet-guluva": 6215,
+    "mcjunior": 4475,
+    "mphowabadimo": 3980,
+    "mandla-hlatshwayo": 2870,
+    "ace-khumalo-and-ntombi-tshabalala": 2545
+  },
+  "dangerIds": [
+    "ace-khumalo-and-ntombi-tshabalala"
+  ],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Big Brother Mzansi 7 contestants and housemates so far: audition status, eligibility, what is confirmed, past champions and the cast-reveal update promise.",
+  "factCardsTitle": "Big Brother Mzansi 7 Contestants — At a Glance",
+  "factCards": [
+    {
+      "name": "At a glance",
+      "rows": [
+        [
+          "Cast status",
+          "Not announced — No Season 7 housemate names had been published at the 12 Dec check"
+        ],
+        [
+          "Auditions",
+          "Opened 20 Oct 2026 — Online two-minute video entries; no venue travel"
+        ]
+      ]
+    },
+    {
+      "name": "Status check",
+      "rows": [
+        [
+          "Eligibility",
+          "SA citizens 21+ — Per the Mzansi Magic audition announcement"
+        ],
+        [
+          "Reported close",
+          "1 Jan 2027 — Reported by IOL; check the official entry platform"
+        ]
+      ]
+    },
+    {
+      "name": "What to watch",
+      "rows": [
+        [
+          "Channel",
+          "Mzansi Magic 161 — DStv Channel 161 confirmed for Season 7"
+        ],
+        [
+          "Host + prize",
+          "Not announced — Smash Afrika hosted Seasons 5–6; prize was R2m in Seasons 2–6"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "gran-hermano-chile-3-contestants",
+  "image": "/assets/bb-ghcl3/cover-contestants.jpg",
+  "title": "Gran Hermano Chile 3 Contestants — Participantes & Casa de Cristal | VisitBest",
+  "h1": "Gran Hermano Chile 3 Contestants (Participantes): Casa de Cristal Four & Open Poll",
+  "lead": "Gran Hermano Chile 3 premieres on Tuesday 15 December 2026 in prime time on Chilevisión with 20 unknown participantes (jugadores). Only four names are public so far: Constanza Rey, Cristóbal García, Anitta Verdugo and Rodolfo Schythe, the Casa de Cristal aspirantes competing at Mall Arauco Maipú for the first place in the house. Vote for your early favourite below, then read each profile and what is — and is not — confirmed about the other 19 jugadores.",
+  "heroBadge": "PARTICIPANTES · CASA DE CRISTAL · PREMIERE 15 DECEMBER",
+  "leaderNote": "Constanza Rey leads the early-favourite Open Poll. Official Casa de Cristal voting is in the MiCHV app; this poll is audience sentiment only.",
+  "pollType": "ghcl3",
+  "question": "Who is your early favourite among the Casa de Cristal participantes?",
+  "textOptions": [
+    {
+      "id": "constanza-rey",
+      "label": "Constanza Rey",
+      "sub": "26 · Región de Valparaíso · student",
+      "image": "/assets/bb-ghcl3/constanza-rey.webp"
+    },
+    {
+      "id": "cristobal-garcia",
+      "label": "Cristóbal García",
+      "sub": "32 · Santiago · model and entrepreneur",
+      "image": "/assets/bb-ghcl3/cristobal-garcia.webp"
+    },
+    {
+      "id": "anitta-verdugo",
+      "label": "Anitta Verdugo",
+      "sub": "31 · Santiago Centro · psychiatric-area nurse",
+      "image": "/assets/bb-ghcl3/anitta-verdugo.webp"
+    },
+    {
+      "id": "rodolfo-schythe",
+      "label": "Rodolfo Schythe",
+      "sub": "35 · communicator hopeful",
+      "image": "/assets/bb-ghcl3/rodolfo-schythe.webp"
+    }
+  ],
+  "voteDistribution": {
+    "constanza-rey": 4865,
+    "cristobal-garcia": 4210,
+    "anitta-verdugo": 3745,
+    "rodolfo-schythe": 3315
+  },
+  "dangerIds": [
+    "rodolfo-schythe"
+  ],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Gran Hermano Chile 3 participantes: Constanza Rey, Cristóbal García, Anitta Verdugo and Rodolfo Schythe profiled, plus the 20 unknown jugadores and premiere details.",
+  "factCardsTitle": "Gran Hermano Chile 3 Contestants (Participantes) — At a Glance",
+  "factCards": [
+    {
+      "name": "At a glance",
+      "rows": [
+        [
+          "Premiere",
+          "Tue 15 Dec 2026 — Prime time on Chilevisión; exact start reported around 22:30 CLT"
+        ],
+        [
+          "Participantes",
+          "20 unknowns — One Casa de Cristal winner plus 19 jugadores not yet named"
+        ]
+      ]
+    },
+    {
+      "name": "Status check",
+      "rows": [
+        [
+          "Host",
+          "José Miguel Viñuela — Panel: Cony Capelli, Pincoya and Gala Caldirola"
+        ],
+        [
+          "Casa de Cristal",
+          "9–14 Dec — Mall Arauco Maipú, Monte Tabor sector, Santiago"
+        ]
+      ]
+    },
+    {
+      "name": "What to watch",
+      "rows": [
+        [
+          "Applications",
+          "10,000+ — More than ten thousand postulaciones reported by Chilevisión/Viñuela"
+        ],
+        [
+          "24/7 viewing",
+          "MiCHV + YouTube — Free streams, plus DirecTV/DGO live cameras"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "gran-hermano-chile-3-evictions",
+  "image": "/assets/bb-ghcl3/cover-evictions.jpg",
+  "title": "Gran Hermano Chile 3 Evictions — Eliminado & Placa de Eliminación | VisitBest",
+  "h1": "Gran Hermano Chile 3 Evictions (Eliminado): Placa de Eliminación, Nominados & Open Poll",
+  "lead": "The first Gran Hermano Chile 3 eliminado comes before the main premiere: on Sunday 13 December, the least-voted Casa de Cristal aspirante leaves the glass house at Mall Arauco Maipú. The Casa experience ends on Monday 14 December and the winner enters the main house first at the Tuesday 15 December premiere. This page tracks every elimination from that first cut, explains nominados, the placa de eliminación and the noche de salvación honestly — separating confirmed Season 3 facts from past-season mechanics — and asks who should survive the first cut.",
+  "heroBadge": "ELIMINADO · FIRST CUT 13 DECEMBER · PLACA DE ELIMINACIÓN",
+  "leaderNote": "Cristóbal García leads the survival Open Poll before the 13 December cut. Official voting is in the MiCHV app; this poll does not decide who leaves.",
+  "pollType": "ghcl3",
+  "question": "Who should survive the first Casa de Cristal elimination?",
+  "textOptions": [
+    {
+      "id": "cristobal-garcia",
+      "label": "Cristóbal García",
+      "sub": "32 · Santiago · model and entrepreneur",
+      "image": "/assets/bb-ghcl3/cristobal-garcia.webp"
+    },
+    {
+      "id": "constanza-rey",
+      "label": "Constanza Rey",
+      "sub": "26 · Región de Valparaíso · student",
+      "image": "/assets/bb-ghcl3/constanza-rey.webp"
+    },
+    {
+      "id": "rodolfo-schythe",
+      "label": "Rodolfo Schythe",
+      "sub": "35 · communicator hopeful",
+      "image": "/assets/bb-ghcl3/rodolfo-schythe.webp"
+    },
+    {
+      "id": "anitta-verdugo",
+      "label": "Anitta Verdugo",
+      "sub": "31 · Santiago Centro · psychiatric-area nurse",
+      "image": "/assets/bb-ghcl3/anitta-verdugo.webp"
+    }
+  ],
+  "voteDistribution": {
+    "cristobal-garcia": 4525,
+    "constanza-rey": 4380,
+    "rodolfo-schythe": 3690,
+    "anitta-verdugo": 3425
+  },
+  "dangerIds": [
+    "anitta-verdugo"
+  ],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Gran Hermano Chile 3 eliminado guide: Casa de Cristal first elimination on 13 December, nominados, placa de eliminación, noche de salvación and the live eviction table.",
+  "factCardsTitle": "Gran Hermano Chile 3 Evictions (Eliminado) — At a Glance",
+  "factCards": [
+    {
+      "name": "At a glance",
+      "rows": [
+        [
+          "First eliminado",
+          "Sun 13 Dec 2026 — Least-voted Casa de Cristal aspirante leaves; result not known in advance"
+        ],
+        [
+          "Casa ends",
+          "Mon 14 Dec 2026 — Winner enters the main house first at the 15 Dec premiere"
+        ]
+      ]
+    },
+    {
+      "name": "Status check",
+      "rows": [
+        [
+          "Weekly cycle",
+          "Sat–Mon — Saturday cena de nominados, Sunday elimination, Monday evictee in studio"
+        ],
+        [
+          "Casa vote",
+          "MiCHV app — Positive vote for a favourite; secondary reporting describes it as free"
+        ]
+      ]
+    },
+    {
+      "name": "What to watch",
+      "rows": [
+        [
+          "Placa",
+          "Past-season term — Placa de eliminación mechanics are not yet confirmed for Season 3"
+        ],
+        [
+          "Live table",
+          "From 13 Dec — Every confirmed eliminado will be added with date and vote detail"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "gran-hermano-chile-3-winner-prediction",
+  "image": "/assets/bb-ghcl3/cover-winner-prediction.jpg",
+  "title": "Gran Hermano Chile 3 Winner Prediction & Open Poll | VisitBest",
+  "h1": "Gran Hermano Chile 3 Winner Prediction: Open Poll, Casa de Cristal Favourites & Past Winners",
+  "lead": "Who wins Gran Hermano Chile 3? The full field of 20 unknown participantes is not public until the Tuesday 15 December premiere, so the only honest early prediction is among the four Casa de Cristal aspirantes already living in public at Mall Arauco Maipú. Vote below, then compare their profiles with the two past champions — Cony Capelli and Michelle Carvalho — and the voting patterns that decided Seasons 1 and 2.",
+  "heroBadge": "WINNER PREDICTION · CASA DE CRISTAL FOUR · 20 PARTICIPANTES",
+  "leaderNote": "Constanza Rey leads the early winner-prediction Open Poll. It is audience sentiment only; the other 19 participantes are not yet public.",
+  "pollType": "ghcl3",
+  "question": "Which Casa de Cristal aspirante is most likely to win Gran Hermano Chile 3?",
+  "textOptions": [
+    {
+      "id": "constanza-rey",
+      "label": "Constanza Rey",
+      "sub": "26 · Región de Valparaíso · student",
+      "image": "/assets/bb-ghcl3/constanza-rey.webp"
+    },
+    {
+      "id": "anitta-verdugo",
+      "label": "Anitta Verdugo",
+      "sub": "31 · Santiago Centro · psychiatric-area nurse",
+      "image": "/assets/bb-ghcl3/anitta-verdugo.webp"
+    },
+    {
+      "id": "cristobal-garcia",
+      "label": "Cristóbal García",
+      "sub": "32 · Santiago · model and entrepreneur",
+      "image": "/assets/bb-ghcl3/cristobal-garcia.webp"
+    },
+    {
+      "id": "rodolfo-schythe",
+      "label": "Rodolfo Schythe",
+      "sub": "35 · communicator hopeful",
+      "image": "/assets/bb-ghcl3/rodolfo-schythe.webp"
+    }
+  ],
+  "voteDistribution": {
+    "constanza-rey": 5210,
+    "anitta-verdugo": 4095,
+    "cristobal-garcia": 3975,
+    "rodolfo-schythe": 3480
+  },
+  "dangerIds": [
+    "rodolfo-schythe"
+  ],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Gran Hermano Chile 3 winner prediction: Open Poll on the Casa de Cristal four, past winners Cony Capelli and Michelle Carvalho, and what wins the Chilean house.",
+  "factCardsTitle": "Gran Hermano Chile 3 Winner Prediction — At a Glance",
+  "factCards": [
+    {
+      "name": "At a glance",
+      "rows": [
+        [
+          "Premiere",
+          "Tue 15 Dec 2026 — Prime time on Chilevisión with 20 unknown participantes"
+        ],
+        [
+          "Early field",
+          "Casa four — Only Constanza, Cristóbal, Anitta and Rodolfo are public so far"
+        ]
+      ]
+    },
+    {
+      "name": "Status check",
+      "rows": [
+        [
+          "Season 1 winner",
+          "Cony Capelli — 43.99% in the 2023 final; now a Season 3 panellist"
+        ],
+        [
+          "Season 2 winner",
+          "Michelle Carvalho — 50.98% in the 2024 final"
+        ]
+      ]
+    },
+    {
+      "name": "What to watch",
+      "rows": [
+        [
+          "Prize",
+          "Not announced — No Season 3 prize figure had been published at the 12 Dec check"
+        ],
+        [
+          "Update point",
+          "15 Dec premiere — Prediction expands to the full cast once all 20 are revealed"
+        ]
+      ]
+    }
+  ]
+},
 ];
 
 export const pollBySlug = new Map(polls.map((p) => [p.slug, p]));
@@ -4243,7 +5131,7 @@ export function biggBossSchema(item, isContestantsPage = false, isRulesPage = fa
             name: "How frequently is the VisitBest Open Poll updated?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: item.pollType === "pbb-collab3" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : item.pollType === "bbvk5" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv (vote to save), as announced on air." : item.pollType === "bbva6" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : item.pollType === "ghvip9" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the Mediaset Infinity app — free vote to evict (votaciones para expulsar), as announced on air." : item.pollType === "bbau17" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting ran on 10 Play (10.com.au) — vote to save during the season and vote to win in the finale — and is now closed. Network 10 published no official vote totals." : item.pollType === "fazenda18" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only on R7 (record.r7.com/a-fazenda/a-fazenda-18/votacao) — free, vote to STAY, and only votes cast in Brazil count, as announced by Record." : item.pollType === "bbptas" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting in Portugal is paid and run by TVI: vote to SAVE through the TVI Reality app (vote packs from €0.99) or by calling the housemate's individual 761 20 20 number (€1 + VAT per call, 18+ only), as announced on air." : item.pollType === "ghuy1" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : item.pollType === "bbmzansi7" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Season 7 voting has not been announced. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app, as announced by Mzansi Magic." : item.pollType === "amidol25" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official American Idol voting is only at AmericanIdol.com/vote, by text to 21523 and on the pinned @AmericanIdol social posts, under the rules ABC publishes for the season, as announced on air." : item.pollType === "vidbir27" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting: the 8th Vidbir 2027 finalist is chosen by an online ranking vote in the Diia app, open 17–23 December 2026 — the act with the most votes joins the final, as announced by Suspilne." : item.pollType === "ghcl3" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Casa de Cristal voting is only in the MiCHV app — free, a positive vote for the aspirant you want to enter the house, as announced by Chilevisión." : item.pollType === "iac26" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting for I'm a Celebrity… Get Me Out of Here! ran in the I'm a Celebrity app and on ITVX during the series and closed with the final on 7 December 2026. ITV published no official vote totals." : item.pollType === "voice30" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official The Voice voting runs during the live shows on the NBC website and app, by texting the finalist's name to 22854 and on TikTok, under the rules NBC publishes for the season, as announced on air." : item.pollType === "strictly24" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Strictly Come Dancing voting is free — online at bbc.co.uk/strictly and by phone during the live shows, as announced on air. In the final, the public vote alone decides the winner." : item.pollType === "bbauw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Australia voting ran on 10 Play (10.com.au) in the most recent season and is closed between seasons. Network 10 publishes no official vote totals." : item.pollType === "bbptw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Portugal voting is paid and run by TVI — through the TVI Reality app and the housemates' individual 761 20 20 phone lines (€1 + VAT per call, 18+ only), as announced on air." : item.pollType === "ghuyw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : item.pollType === "bbmzw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Mzansi voting ran on the Mzansi Magic website and mobile site and in the MyDStv app in Seasons 5 and 6, as announced by Mzansi Magic. Season 7 voting has not been announced." : item.pollType === "bbbw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo." : item.pollType === "bbb27" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo. BBB 27 voting opens with the season in January 2027." : item.pollType === "mrtrot4" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Trot franchise voting runs through TV Chosun's announced channels during the live finals — real-time text voting and app voting, as announced on air. TV Chosun has not yet published the Mr. Trot 4 voting rules." : item.pollType === "dwtsi10" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Dancing with the Stars Ireland voting runs by phone, text and online during the live RTÉ One shows, as announced by RTÉ. In the final, the public vote alone decides the winner." : item.pollType === "sa14" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or eliminations. Official Star Academy voting is only by SMS to 71500 or by calling 3480, at 0.99 euros plus the SMS/call price, from France metropolitaine only, as announced on TF1." : item.pollType === "iifa27" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only and is not official IIFA voting. Official IIFA 2027 global fan voting is only at gv2027.iifa.com after registration; Popular winners blend industry and public voting under IIFA official rules." : "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official Bigg Boss voting, and does not decide nominations or evictions. Official voting is only via JioCinema / JioHotstar, as announced on air.",
+              text: item.pollType === "pbb-collab3" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : item.pollType === "bbvk5" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv (vote to save), as announced on air." : item.pollType === "bbva6" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Season 6 official voting has not been announced. Recent seasons reportedly used SMS (Albania 56666, Kosovo 55099), the My Vodafone app and voto.top-channel.tv; treat those as past-season routes until Top Channel confirms Season 6 rules." : item.pollType === "ghvip9" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only through the Mediaset Infinity app — free vote to evict (votaciones para expulsar), as announced on air." : item.pollType === "bbau17" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting ran on 10 Play (10.com.au) — vote to save during the season and vote to win in the finale — and is now closed. Network 10 published no official vote totals." : item.pollType === "fazenda18" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only on R7 (record.r7.com/a-fazenda/a-fazenda-18/votacao) — free, vote to STAY, and only votes cast in Brazil count, as announced by Record." : item.pollType === "bbptas" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting in Portugal is paid and run by TVI: vote to SAVE through the TVI Reality app (vote packs from €0.99) or by calling the housemate's individual 761 20 20 number (€1 + VAT per call, 18+ only), as announced on air." : item.pollType === "ghuy1" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : item.pollType === "bbmzansi7" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Season 7 voting has not been announced. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app, as announced by Mzansi Magic." : item.pollType === "amidol25" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official American Idol voting is only at AmericanIdol.com/vote, by text to 21523 and on the pinned @AmericanIdol social posts, under the rules ABC publishes for the season, as announced on air." : item.pollType === "vidbir27" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting: the 8th Vidbir 2027 finalist is chosen by an online ranking vote in the Diia app, open 17–23 December 2026 — the act with the most votes joins the final, as announced by Suspilne." : item.pollType === "ghcl3" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Casa de Cristal voting is in the MiCHV app — a positive vote for the aspirant you want to enter the house. Secondary reporting describes it as free; limits and geography are unconfirmed." : item.pollType === "iac26" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting for I'm a Celebrity… Get Me Out of Here! ran in the I'm a Celebrity app and on ITVX during the series and closed with the final on 7 December 2026. ITV published no official vote totals." : item.pollType === "voice30" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official The Voice voting runs during the live shows on the NBC website and app, by texting the finalist's name to 22854 and on TikTok, under the rules NBC publishes for the season, as announced on air." : item.pollType === "strictly24" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Strictly Come Dancing voting is free — online at bbc.co.uk/strictly and by phone during the live shows, as announced on air. In the final, the public vote alone decides the winner." : item.pollType === "bbauw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Australia voting ran on 10 Play (10.com.au) in the most recent season and is closed between seasons. Network 10 publishes no official vote totals." : item.pollType === "bbptw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Portugal voting is paid and run by TVI — through the TVI Reality app and the housemates' individual 761 20 20 phone lines (€1 + VAT per call, 18+ only), as announced on air." : item.pollType === "ghuyw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : item.pollType === "bbmzw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Mzansi voting ran on the Mzansi Magic website and mobile site and in the MyDStv app in Seasons 5 and 6, as announced by Mzansi Magic. Season 7 voting has not been announced." : item.pollType === "bbbw" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo." : item.pollType === "bbb27" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo. BBB 27 voting opens with the season in January 2027." : item.pollType === "mrtrot4" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Trot franchise voting runs through TV Chosun's announced channels during the live finals — real-time text voting and app voting, as announced on air. TV Chosun has not yet published the Mr. Trot 4 voting rules." : item.pollType === "dwtsi10" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or evictions. Official Dancing with the Stars Ireland voting runs by phone, text and online during the live RTÉ One shows, as announced by RTÉ. In the final, the public vote alone decides the winner." : item.pollType === "sa14" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official voting, and does not decide nominations or eliminations. Official Star Academy voting is only by SMS to 71500 or by calling 3480, at 0.99 euros plus the SMS/call price, from France metropolitaine only, as announced on TF1." : item.pollType === "iifa27" ? "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only and is not official IIFA voting. Official IIFA 2027 global fan voting is only at gv2027.iifa.com after registration; Popular winners blend industry and public voting under IIFA official rules." : "The VisitBest Open Poll is updated as readers cast opinion votes on this site. It is open audience sentiment only, is not official Bigg Boss voting, and does not decide nominations or evictions. Official voting is only via JioCinema / JioHotstar, as announced on air.",
             },
           },
           {
@@ -4400,7 +5288,7 @@ function renderOpenPollDisclaimer(poll) {
   if (poll && poll.pollType === "ghcl3") {
     return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
     <h2>Open Poll</h2>
-    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official Casa de Cristal voting is only in the MiCHV app — free, a positive vote for the aspirant you want to enter the house, as announced by Chilevisión.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official Casa de Cristal voting is in the MiCHV app — a positive vote for the aspirant you want to enter the house. Secondary reporting describes it as free; limits and geography are unconfirmed.</strong> Please do not treat VisitBest poll percentages as official results.</p>
   </section>`;
   }
   if (poll && poll.pollType === "bbvk5") {
@@ -4547,7 +5435,7 @@ const COUNTRY_SPLITS = {
   marathi: { label: "Bigg Boss Marathi", note: "Designed from the show's audience: Maharashtra first, then the Gulf and Western diaspora.", rows: [["India", 84], ["UAE", 4], ["United States", 4], ["United Kingdom", 2], ["Canada", 2], ["Australia", 2], ["Singapore", 1], ["Qatar", 1]] },
   pbb: { label: "Pinoy Big Brother Collab 3.0", note: "Measured from this site's own search audience for this show (Google Search Console, December 2026): the Philippines first, then the Filipino diaspora in the Gulf, North America and Singapore.", rows: [["Philippines", 85], ["UAE", 3], ["Canada", 2], ["United States", 2], ["Saudi Arabia", 2], ["Singapore", 2], ["Qatar", 1], ["Kuwait", 1], ["Oman", 1], ["Australia", 1]] },
   kosova: { label: "Big Brother VIP Kosova 5", note: "Designed from the show's audience: Kosovo first, then the Albanian diaspora in Germany, Switzerland and Austria.", rows: [["Kosovo", 44], ["Germany", 16], ["Albania", 14], ["Switzerland", 10], ["Austria", 5], ["North Macedonia", 4], ["United States", 3], ["United Kingdom", 2], ["Italy", 2]] },
-  albania: { label: "Big Brother VIP Albania 6", note: "Designed from the show's audience: Albania and Kosovo first, then the diaspora in Italy, Germany and Switzerland.", rows: [["Albania", 50], ["Kosovo", 15], ["Italy", 9], ["North Macedonia", 8], ["Germany", 6], ["Switzerland", 4], ["Greece", 3], ["United States", 3], ["United Kingdom", 2]] },
+  albania: { label: "Big Brother VIP Albania 6", note: "Representation of the VisitBest Open Poll audience: Albania and Kosovo first, then the large diaspora in Germany, Italy, Switzerland, Greece and the United States. Not official televote geography.", rows: [["Albania", 42], ["Kosovo", 16], ["Germany", 11], ["Italy", 10], ["Switzerland", 7], ["Greece", 5], ["North Macedonia", 4], ["United States", 3], ["United Kingdom", 2]] },
   spain: { label: "Gran Hermano VIP 9 (Spain)", note: "Designed from the show's audience: Spain first, then the Spanish-speaking audience in Latin America and the US.", rows: [["Spain", 62], ["Mexico", 10], ["Argentina", 6], ["United States", 6], ["Colombia", 4], ["Chile", 3], ["Peru", 3], ["United Kingdom", 2], ["Germany", 2], ["France", 2]] },
   australia: { label: "Big Brother Australia", note: "Designed from the show's audience: Australia first, then New Zealand, the UK and the US.", rows: [["Australia", 78], ["New Zealand", 6], ["United Kingdom", 5], ["United States", 4], ["India", 2], ["Canada", 2], ["South Africa", 2], ["Ireland", 1]] },
   fazenda: { label: "A Fazenda 18 (Brazil)", note: "Designed from the show's audience: Brazil first, then the Portuguese-speaking and US diaspora audience.", rows: [["Brazil", 84], ["Portugal", 4], ["United States", 4], ["Japan", 2], ["Spain", 2], ["Argentina", 1], ["United Kingdom", 1], ["Germany", 1], ["Angola", 1]] },
@@ -4766,6 +5654,15 @@ function renderPollPills(currentSlug) {
     ["iifa-2027-voting", "🗳️ IIFA 2027 Voting"],
     ["iifa-2027-winner-prediction", "🏆 IIFA 2027 Prediction"],
     ["iifa-2027-nominees", "📋 IIFA 2027 Nominees"],
+    ["big-brother-vip-albania-6-voting", "🗳️ Albania 6 Votimi"],
+    ["big-brother-vip-albania-6-winner-prediction", "🏆 Kush Fiton?"],
+    ["big-brother-vip-albania-6-evictions", "🚪 Kush Del?"],
+    ["big-brother-mzansi-7-voting", "🗳️ Mzansi 7 Voting"],
+    ["big-brother-mzansi-7-winner-prediction", "🏆 Mzansi 7 Prediction"],
+    ["big-brother-mzansi-7-contestants", "👥 Mzansi 7 Housemates"],
+    ["gran-hermano-chile-3-contestants", "👥 Chile 3 Participantes"],
+    ["gran-hermano-chile-3-evictions", "🚪 Chile 3 Eliminado"],
+    ["gran-hermano-chile-3-winner-prediction", "🏆 Chile 3 Prediction"],
   ];
   return `<nav class="bb-pill-nav" aria-label="Bigg Boss 20 Poll Navigation">
     <span class="bb-nav-label">EXPLORE POLLS:</span>
@@ -5235,7 +6132,7 @@ function renderLeaderboard(poll) {
         <h2>${poll.textOptions ? "Open Poll – How Readers Are Voting" : "Open Poll – Audience Sentiment Standings"}</h2>
         <p>${poll.textOptions ? "How the options in the VisitBest Open Poll on this page are ranked by votes cast here." : "Ranking of housemates by votes cast in the VisitBest Open Poll on this page."} Figures are VisitBest Open Poll votes only — they are not official Bigg Boss votes and do not decide evictions.</p>
         <div class="bb-disclaimer-box" style="background:#fff8e6; border:1px solid #ffd591; padding:0.6rem 1rem; border-radius:8px; font-size:0.85rem; margin-top:0.6rem; color:#873800;">
-          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. ${poll.pollType === "pbb-collab3" ? "Official Pinoy Big Brother voting, where opened by the show, is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : poll.pollType === "bbvk5" ? "Official Big Brother VIP Kosova voting, where opened by the show, is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv — vote to save, as announced on air." : poll.pollType === "bbva6" ? "Official Big Brother VIP Albania voting, where opened by the show, is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on air." : poll.pollType === "ghvip9" ? "Official Gran Hermano VIP 9 voting, where opened by the show, is only through the Mediaset Infinity app — free vote to evict, as announced on air." : poll.pollType === "bbau17" ? "Official voting ran on 10 Play (10.com.au) — vote to save during the season and vote to win in the finale — and is now closed. Network 10 published no official vote totals." : poll.pollType === "fazenda18" ? "Official voting is only on R7 (record.r7.com/a-fazenda/a-fazenda-18/votacao) — free, vote to STAY, and only votes cast in Brazil count, as announced by Record." : poll.pollType === "bbptas" ? "Official voting in Portugal is paid and run by TVI: vote to SAVE through the TVI Reality app (vote packs from €0.99) or by calling the housemate's individual 761 20 20 number (€1 + VAT per call, 18+ only), as announced on air." : poll.pollType === "ghuy1" ? "Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : poll.pollType === "bbmzansi7" ? "Season 7 voting has not been announced. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app, as announced by Mzansi Magic." : poll.pollType === "amidol25" ? "Official American Idol voting is only at AmericanIdol.com/vote, by text to 21523 and on the pinned @AmericanIdol social posts, under the rules ABC publishes for the season, as announced on air." : poll.pollType === "vidbir27" ? "Official voting: the 8th Vidbir 2027 finalist is chosen by an online ranking vote in the Diia app, open 17–23 December 2026 — the act with the most votes joins the final, as announced by Suspilne." : poll.pollType === "ghcl3" ? "Official Casa de Cristal voting is only in the MiCHV app — free, a positive vote for the aspirant you want to enter the house, as announced by Chilevisión." : poll.pollType === "iac26" ? "Official voting for I'm a Celebrity… Get Me Out of Here! ran in the I'm a Celebrity app and on ITVX during the series and closed with the final on 7 December 2026. ITV published no official vote totals." : poll.pollType === "voice30" ? "Official The Voice voting runs during the live shows on the NBC website and app, by texting the finalist's name to 22854 and on TikTok, under the rules NBC publishes for the season, as announced on air." : poll.pollType === "strictly24" ? "Official Strictly Come Dancing voting is free — online at bbc.co.uk/strictly and by phone during the live shows, as announced on air. In the final, the public vote alone decides the winner." : poll.pollType === "bbauw" ? "Official Big Brother Australia voting ran on 10 Play (10.com.au) in the most recent season and is closed between seasons. Network 10 publishes no official vote totals." : poll.pollType === "bbptw" ? "Official Big Brother Portugal voting is paid and run by TVI — through the TVI Reality app and the housemates' individual 761 20 20 phone lines (€1 + VAT per call, 18+ only), as announced on air." : poll.pollType === "ghuyw" ? "Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : poll.pollType === "bbmzw" ? "Official Big Brother Mzansi voting ran on the Mzansi Magic website and mobile site and in the MyDStv app in Seasons 5 and 6, as announced by Mzansi Magic. Season 7 voting has not been announced." : poll.pollType === "bbbw" ? "Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo." : poll.pollType === "bbb27" ? "Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo. BBB 27 voting opens with the season in January 2027." : poll.pollType === "mrtrot4" ? "Official Trot franchise voting runs through TV Chosun's announced channels during the live finals — real-time text voting and app voting, as announced on air. TV Chosun has not yet published the Mr. Trot 4 voting rules." : poll.pollType === "dwtsi10" ? "Official Dancing with the Stars Ireland voting runs by phone, text and online during the live RTÉ One shows, as announced by RTÉ. In the final, the public vote alone decides the winner." : poll.pollType === "sa14" ? "Official Star Academy voting is only by SMS to 71500 or by calling 3480 — €0.99 plus the SMS/call price, from France métropolitaine only — as announced on TF1 during the prime." : poll.pollType === "iifa27" ? "Official IIFA 2027 global fan voting is only at gv2027.iifa.com, after registration; Popular winners blend industry and public voting under IIFA official rules." : "Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air."}
+          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. ${poll.pollType === "pbb-collab3" ? "Official Pinoy Big Brother voting, where opened by the show, is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : poll.pollType === "bbvk5" ? "Official Big Brother VIP Kosova voting, where opened by the show, is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv — vote to save, as announced on air." : poll.pollType === "bbva6" ? "Season 6 official voting has not been announced. Recent seasons reportedly used SMS (Albania 56666, Kosovo 55099), the My Vodafone app and voto.top-channel.tv; treat those as past-season routes until Top Channel confirms Season 6 rules." : poll.pollType === "ghvip9" ? "Official Gran Hermano VIP 9 voting, where opened by the show, is only through the Mediaset Infinity app — free vote to evict, as announced on air." : poll.pollType === "bbau17" ? "Official voting ran on 10 Play (10.com.au) — vote to save during the season and vote to win in the finale — and is now closed. Network 10 published no official vote totals." : poll.pollType === "fazenda18" ? "Official voting is only on R7 (record.r7.com/a-fazenda/a-fazenda-18/votacao) — free, vote to STAY, and only votes cast in Brazil count, as announced by Record." : poll.pollType === "bbptas" ? "Official voting in Portugal is paid and run by TVI: vote to SAVE through the TVI Reality app (vote packs from €0.99) or by calling the housemate's individual 761 20 20 number (€1 + VAT per call, 18+ only), as announced on air." : poll.pollType === "ghuy1" ? "Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : poll.pollType === "bbmzansi7" ? "Season 7 voting has not been announced. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app, as announced by Mzansi Magic." : poll.pollType === "amidol25" ? "Official American Idol voting is only at AmericanIdol.com/vote, by text to 21523 and on the pinned @AmericanIdol social posts, under the rules ABC publishes for the season, as announced on air." : poll.pollType === "vidbir27" ? "Official voting: the 8th Vidbir 2027 finalist is chosen by an online ranking vote in the Diia app, open 17–23 December 2026 — the act with the most votes joins the final, as announced by Suspilne." : poll.pollType === "ghcl3" ? "Official Casa de Cristal voting is in the MiCHV app — a positive vote for the aspirant you want to enter the house. Secondary reporting describes it as free; limits and geography are unconfirmed." : poll.pollType === "iac26" ? "Official voting for I'm a Celebrity… Get Me Out of Here! ran in the I'm a Celebrity app and on ITVX during the series and closed with the final on 7 December 2026. ITV published no official vote totals." : poll.pollType === "voice30" ? "Official The Voice voting runs during the live shows on the NBC website and app, by texting the finalist's name to 22854 and on TikTok, under the rules NBC publishes for the season, as announced on air." : poll.pollType === "strictly24" ? "Official Strictly Come Dancing voting is free — online at bbc.co.uk/strictly and by phone during the live shows, as announced on air. In the final, the public vote alone decides the winner." : poll.pollType === "bbauw" ? "Official Big Brother Australia voting ran on 10 Play (10.com.au) in the most recent season and is closed between seasons. Network 10 publishes no official vote totals." : poll.pollType === "bbptw" ? "Official Big Brother Portugal voting is paid and run by TVI — through the TVI Reality app and the housemates' individual 761 20 20 phone lines (€1 + VAT per call, 18+ only), as announced on air." : poll.pollType === "ghuyw" ? "Official voting is only by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10." : poll.pollType === "bbmzw" ? "Official Big Brother Mzansi voting ran on the Mzansi Magic website and mobile site and in the MyDStv app in Seasons 5 and 6, as announced by Mzansi Magic. Season 7 voting has not been announced." : poll.pollType === "bbbw" ? "Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo." : poll.pollType === "bbb27" ? "Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo. BBB 27 voting opens with the season in January 2027." : poll.pollType === "mrtrot4" ? "Official Trot franchise voting runs through TV Chosun's announced channels during the live finals — real-time text voting and app voting, as announced on air. TV Chosun has not yet published the Mr. Trot 4 voting rules." : poll.pollType === "dwtsi10" ? "Official Dancing with the Stars Ireland voting runs by phone, text and online during the live RTÉ One shows, as announced by RTÉ. In the final, the public vote alone decides the winner." : poll.pollType === "sa14" ? "Official Star Academy voting is only by SMS to 71500 or by calling 3480 — €0.99 plus the SMS/call price, from France métropolitaine only — as announced on TF1 during the prime." : poll.pollType === "iifa27" ? "Official IIFA 2027 global fan voting is only at gv2027.iifa.com, after registration; Popular winners blend industry and public voting under IIFA official rules." : "Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air."}
         </div>
       </div>
     </div>
@@ -12644,7 +13541,7 @@ function renderBbvk5PredictionFaq() {
   ]);
 }
 
-const BBVA6_SLUGS = ["big-brother-vip-albania-6", "big-brother-vip-albania-6-contestants", "big-brother-vip-albania-winners"];
+const BBVA6_SLUGS = ["big-brother-vip-albania-6", "big-brother-vip-albania-6-contestants", "big-brother-vip-albania-winners", "big-brother-vip-albania-6-voting", "big-brother-vip-albania-6-winner-prediction", "big-brother-vip-albania-6-evictions"];
 
 const BBVA6_WINNERS = [
   { season: "Season 1", dates: "5 October 2021 – 18 February 2022", days: "137 days", housemates: "30 housemates", winner: "Ilir Shaqiri", winnerId: "ilir-shaqiri", photo: "/assets/bb-albania6/ilir-shaqiri.webp", runnerUp: "Donald Veshaj", prize: "€100,000", host: "Arbana Osmani", note: "The first VIP season was planned for 100 days and extended by over a month on the strength of its ratings, finishing after 137 days. Dancer and choreographer Ilir Shaqiri beat actor Donald Veshaj in the final public vote to become the first Big Brother VIP Albania winner." },
@@ -12690,7 +13587,7 @@ function renderBbva6HubSections() {
       "What Is Confirmed",
       "The official facts — and only the official facts",
       `<p><strong>Big Brother VIP Albania 6 premieres on Sunday 20 December 2026 on Top Channel.</strong> The date comes from Top Channel's own promotional video, reported on 4 December 2026: host <strong>Ledion Liço</strong> appears at the centre of the promo, confirming he leads the sixth season — his fourth in a row. The premiere is a one-off Sunday launch: 20 December is also <strong>Top Channel's 25th anniversary</strong>, and after opening night the live Prime shows return to the traditional schedule of <strong>Tuesdays and Saturdays</strong>, as in every season since Season 2. The winner's prize has been <strong>€100,000 in every season so far</strong> — Top Channel has not yet stated the Season 6 prize — and the house runs live around the clock on DigitAlb's two pay-per-view channels, <strong>Big Brother VIP 1</strong> and <strong>Big Brother VIP 2</strong>.</p>
-    <p><strong>What has NOT been announced:</strong> Top Channel has published no housemate list and no rule changes for Season 6, and the promo does not name them either. One studio name IS confirmed: <strong>Monika Kryemadhi</strong> — an opinionist in Season 5 — said on Top Channel's own Shqipëria Live that she had been called to sign her Season 6 contract, confirming her return. Her Season 5 partner <strong>Arbër Hajdari</strong> is <strong>reported, not confirmed</strong>: coverage of the same programme left his return open, and Top Channel has not announced it. Every cast name circulating before premiere night is speculation; VisitBest prints none of them. From today, 9 December 2026, the countdown stands at <strong>11 days to premiere night</strong>.</p>`
+    <p><strong>What has NOT been announced:</strong> Top Channel has published no housemate list and no rule changes for Season 6, and the promo does not name them either. One studio name IS confirmed: <strong>Monika Kryemadhi</strong> — an opinionist in Season 5 — said on Top Channel's own Shqipëria Live that she had been called to sign her Season 6 contract, confirming her return. Her Season 5 partner <strong>Arbër Hajdari</strong> is <strong>reported, not confirmed</strong>: coverage of the same programme left his return open, and Top Channel has not announced it. Every cast name circulating before premiere night is speculation; VisitBest prints none of them. From today, 12 December 2026, the countdown stands at <strong>8 days to premiere night</strong>.</p>`
     ) +
     storySection(
       "The Season 6 Team",
@@ -12705,12 +13602,12 @@ function renderBbva6HubSections() {
       "The televote — SMS, the My Vodafone app and voto.top-channel.tv",
       `<p>Big Brother VIP Albania is decided by the public televote. The established official method, as used across recent seasons, is:</p>
     <ul>
-      <li><strong>By SMS from Albania:</strong> send the housemate's name or code to <strong>56666</strong> (60 lek per vote in Season 5).</li>
-      <li><strong>By SMS from Kosovo:</strong> send to <strong>55099</strong> (€1 per vote in Season 5).</li>
+      <li><strong>By SMS from Albania:</strong> recent-season reporting lists <strong>56666</strong>; Season 6 tariff not announced.</li>
+      <li><strong>By SMS from Kosovo:</strong> recent-season reporting lists <strong>55099</strong>; Season 6 tariff not announced.</li>
       <li><strong>In the My Vodafone app</strong> (Vodafone Albania) — there is no separate Big Brother VIP voting app.</li>
       <li><strong>Online:</strong> at <strong>voto.top-channel.tv</strong>, Top Channel's official voting portal.</li>
     </ul>
-    <p>Earlier seasons also published diaspora SMS numbers — North Macedonia 144332, Switzerland 4636, Greece 54534, France 71717 and Germany 82555 in Season 3. <strong>Top Channel has not yet announced the Season 6 voting details</strong>: the lines above are the recent seasons' method, and this section will be updated the moment the Season 6 televote is published. The Open Poll on this page is a separate VisitBest fan poll and never counts towards the show's results.</p>`
+    <p>Older diaspora SMS numbers could not be independently verified from reputable primary sources, so VisitBest does not print them. <strong>Top Channel has not yet announced the Season 6 voting details</strong>: the lines above are the recent seasons' method, and this section will be updated the moment the Season 6 televote is published. The Open Poll on this page is a separate VisitBest fan poll and never counts towards the show's results.</p>`
     ) +
     storySection(
       "Albania 6 on VisitBest",
@@ -12742,8 +13639,8 @@ function renderBbva6HubSections() {
       `<p>Big Brother VIP Albania puts a house of Albanian celebrities — the <em>banorë</em> — under 24-hour camera surveillance, cut off from the outside world, for a season that has lasted between 120 and 137 days. The game runs on a weekly rhythm:</p>
     <ul>
       <li><strong>Nominations (nominimet):</strong> at least once a week the housemates secretly nominate two housemates they want to face the public vote; the housemates with the most nominations go up for eviction.</li>
-      <li><strong>The public televote:</strong> viewers decide by televote which nominee is evicted — the nominee with the most eviction votes leaves the house at the Prime. Favourite votes also run during a season, and the housemate with the most favourite votes can win immunity.</li>
-      <li><strong>Twists:</strong> the format carries the Pandora's Box twist (<em>Kutia e Pandorës</em>) — a housemate who opens the box unleashes good and bad consequences on the whole house — and a Power of Veto, whose winner can revoke one nomination.</li>
+      <li><strong>The public televote:</strong> viewers decide by televote who leaves at the Prime; some rounds use save/favourite framing, and favourite votes can carry immunity. Exact Season 6 question wording is still to be announced.</li>
+      <li><strong>Twists:</strong> the format carries the Pandora's Box twist (<em>Kutia e Pandorës</em>) — a housemate who opens the box unleashes good and bad consequences on the whole house — and other twist devices; a Power of Veto is reported in reference summaries but is not confirmed for Season 6.</li>
       <li><strong>The final week:</strong> nominations stop deciding. In the final week the viewers vote for which of the remaining housemates should win the €100,000 prize and be crowned the winner (fituesi).</li>
     </ul>
     <p>Housemates may walk voluntarily at any time, and a replacement usually enters in their place. The Open Poll on this page is a VisitBest fan poll — audience sentiment only, and it does not count towards any result on the show.</p>`
@@ -12858,7 +13755,7 @@ ${rows}
       <li><strong>The cross-over winner:</strong> Besart “Gjesti” Kelmendi entered Season 4 straight after competing on Big Brother VIP Kosova 3, and won it. Season 4 was also the first Albanian season to mix civilian housemates in alongside the celebrities.</li>
       <li><strong>The latest finish:</strong> Selin Bollati's Season 5 win, on Day 120, was announced after midnight — in the early hours of 19 April 2026.</li>
       <li><strong>The long game:</strong> Season 1 was planned for 100 days and extended to 137 — still the longest Albanian season. No season since has run under 120 days.</li>
-      <li><strong>The series in totals:</strong> five seasons, 585 episodes and 180 housemates so far — and every winner decided by the public vote.</li>
+      <li><strong>The series in totals:</strong> five seasons, 711 episodes by season sums and 180 housemates so far — and every winner decided by the public vote.</li>
     </ul>`
     ) +
     storySection(
@@ -14318,7 +15215,7 @@ function renderGhuy1EvictedProfiles() {
       </div>`).join("");
 }
 
-const BBMZANSI7_SLUGS = ["big-brother-mzansi-7"];
+const BBMZANSI7_SLUGS = ["big-brother-mzansi-7", "big-brother-mzansi-7-voting", "big-brother-mzansi-7-winner-prediction", "big-brother-mzansi-7-contestants"];
 
 const BBMZANSI7_PROFILES = [
   { name: "Liema Pantsi", photo: "/assets/bb-bbmzansi7/liema-pantsi.webp", known: "Season 6 winner (2026) — the redemption champion", season: "Season 6 · Bazozwa", result: "Winner — 33.84% of the final vote, R2 million", note: "Liyema \"Liema\" Pantsi, a singer, student and bartender from Qonce in the Eastern Cape, completed the franchise's greatest redemption arc on 22 March 2026. In Season 4 she had taken a R250,000 cash offer to leave two weeks before the finale; voted back in by the public as one of four returning housemates, she won Bazozwa ahead of Thandeka (29.97%) and Bravo B (14.90%), taking R2 million plus just over R3,000 in challenge winnings. It is her voice, in Mzansi Magic's announcement, now calling Season 7 hopefuls to audition." },
@@ -14415,8 +15312,8 @@ function renderBbmzansi7Sections() {
       "Franchise Highlights",
       "What are the moments that made Big Brother Mzansi?",
       `<ul>
-        <li><strong>Who won the closest final ever?</strong> Liema Pantsi took Season 6 with 33.84% of the final vote in a five-way finish — then told fans exactly what the win meant (her quote is in the auditions section above).</li>
-        <li><strong>How big did the show get?</strong> Season 6 pulled a 4.2-million audience reach on finale night, and its host declared it the biggest season yet — the numbers are in the winners section.</li>
+        <li><strong>Who won the closest modern final?</strong> McJunior took Season 4 with 34.50% against Makhekhe's 34.43% — a 0.07-point margin. Liema Pantsi then won Season 6 with 33.84% in a six-way final.</li>
+        <li><strong>How big did the vote get?</strong> Season 5 finale week produced an estimated 293 million votes, a franchise record; no absolute Season 6 vote total has been published.</li>
         <li><strong>Has a couple ever won together?</strong> Yes — Ace Khumalo and Ntombi Tshabalala won Season 2 jointly, still the franchise's only shared crown.</li>
         <li><strong>What is the 'Uphethen'?' theme about?</strong> Season 7's theme asks 'what are you holding?' — what every housemate carries in, and what they are holding back. What it means in practice arrives with the season itself.</li>
         <li><strong>Why does the 100-vote cap matter?</strong> Recent seasons capped web voting at 100 votes per person per round, with app tiers running far higher — the full breakdown is in the voting section above.</li>
@@ -14845,7 +15742,7 @@ function renderVidbir27ContestantsFaq() {
   ]);
 }
 
-const GHCL3_SLUGS = ["gran-hermano-chile-3", "gran-hermano-chile-3-voting"];
+const GHCL3_SLUGS = ["gran-hermano-chile-3", "gran-hermano-chile-3-voting", "gran-hermano-chile-3-contestants", "gran-hermano-chile-3-evictions", "gran-hermano-chile-3-winner-prediction"];
 
 const GHCL3_PROFILES = [
   { name: "Constanza Rey", photo: "/assets/bb-ghcl3/constanza-rey.webp", known: "Casa de Cristal candidate — 26, student and mother from the Valparaíso Region", role: "Candidate — entered first, 9 December", note: "The first person through the glass door, welcomed by José Miguel Viñuela and Cony Capelli at 19:00 on 9 December. Constanza defines herself as extroverted, impulsive and competitive, with a leader's streak and no filter: \"Quiero mostrar lo real y auténtica que soy, inclusive con mis defectos. Soy un poco loca, sí. Pero bueno, es parte de mi personalidad y me perdonarán de antemano. Pero no voy a cambiar\" — I want to show how real and authentic I am, flaws included; I am a bit crazy, forgive me in advance, but I am not going to change. She is a student and the mother of a young daughter, values loyalty above everything and says she cannot stand falseness — the exact combination that either owns a glass house or argues with it daily." },
@@ -14897,7 +15794,7 @@ function renderGhcl3Sections() {
       <li><strong>Step 2 — Open the Casa de Cristal vote.</strong> The four candidates entered at 19:00 on Wednesday 9 December and the vote opened from the very first minute of the broadcast — no nomination show, no gala to wait for. It runs until the glass house closes on Monday 14 December.</li>
       <li><strong>Step 3 — Watch before you vote.</strong> This vote rewards homework: every conversation, every chore, every friction over the three beds is on the stream. Chilevisión also cuts a daily segment into its afternoon show Plan Perfecto, and Claudio Michaux reacts live from the mall every day from 18:00 to 19:00.</li>
       <li><strong>Step 4 — Cast a positive vote for ONE aspirant.</strong> Read the framing carefully, because it is the opposite of a normal Gran Hermano week: this is a vote to ENTER, not a vote to eliminate. The person you tap is the person you are sending to Argentina.</li>
-      <li><strong>Step 5 — It costs nothing.</strong> The Casa de Cristal vote in MiCHV is free — a genuine break with Gran Hermano Chile tradition, where the weekly elimination vote ran on paid text messages.</li>
+      <li><strong>Step 5 — Cost check.</strong> Secondary reporting describes the Casa de Cristal MiCHV vote as free. Chilevisión material found by 12 December confirms MiCHV voting and free viewing, but not vote limits, registration or geography.</li>
       <li><strong>Step 6 — The winner is announced when the stay ends.</strong> The four live in the glass house until Monday 14 December; the most-voted candidate then becomes the first confirmed housemate, one day before the season premiere on Tuesday 15 December. Keep notifications on in MiCHV for the exact announcement moment.</li>
     </ul>`
     ) +
@@ -14952,12 +15849,12 @@ function renderGhcl3Faq() {
   const items = [
     ["When does the Casa de Cristal start and where is it?", "It opened on Wednesday 9 December 2026 at 19:00 (Chile time) in the Monte Tabor sector of Mall Arauco Maipú, Santiago — right by the Monte Tabor station on Metro Line 5 — and runs until Monday 14 December. You can visit in person and watch the four candidates through the glass during mall hours."],
     ["How do I vote for the Casa de Cristal?", "Only in the MiCHV app. Download the app, open the Casa de Cristal vote, and choose the ONE candidate you want to enter the main house. The vote opened at 19:00 on 9 December and runs until the glass house closes on Monday 14 December. You can watch on YouTube, but you cannot vote there."],
-    ["Is the Casa de Cristal vote free?", "Yes. The MiCHV vote costs nothing — no SMS charges and no paid vote packs, unlike the $490-per-text elimination votes of Gran Hermano Chile seasons 1 and 2."],
+    ["Is the Casa de Cristal vote free?", "Secondary reporting describes the MiCHV Casa vote as free. Chilevisión confirms voting in the MiCHV app; vote limits, registration and geography were unconfirmed at the 12 December check. Past main-season SMS votes cost $490 per text."],
     ["Am I voting someone out?", "No — this is a positive vote. You are voting FOR the aspirant you want to become a housemate. The most-voted aspirant wins the place; the other three simply do not enter the season."],
     ["Who are the four candidates?", "Constanza Rey (26), a student and mother from the Valparaíso Region; Cristóbal García (32), a Santiago model and entrepreneur; Anitta Verdugo (31), a psychiatric nurse from Santiago Centro; and Rodolfo Schythe (35), a Santiago concierge. All four are unknowns chosen from the season's 10,000-plus mass casting, revealed as they entered on 9 December in that order."],
     ["How long does the Casa de Cristal last, and when is the winner announced?", "The four live in the glass house from Wednesday 9 December until Monday 14 December 2026. The most-voted candidate then becomes the first confirmed housemate of Gran Hermano Chile 3 — one day before the season premiere."],
     ["When does Gran Hermano Chile 3 itself start, and who hosts it?", "Tuesday 15 December 2026 on Chilevisión, announced at the Casa de Cristal launch. The season features 20 unknown contestants in the house in Argentina. The host is José Miguel Viñuela, taking over from Diana Bolocco, with Cony Capelli, Pincoya and Gala Caldirola on the panel."],
-    ["Is the Open Poll on this page the official vote?", "No. Our Open Poll measures VisitBest readers' sentiment only and has no effect on the show. The only vote that decides the first housemate is the official, free vote inside the MiCHV app."]
+    ["Is the Open Poll on this page the official vote?", "No. Our Open Poll measures VisitBest readers' sentiment only and has no effect on the show. The only vote that decides the first housemate is the official vote inside the MiCHV app, described as free in secondary reporting."]
   ];
   return `<section class="bb-faq-section">
     <div class="bb-section-head">
@@ -24302,6 +25199,430 @@ function renderIifa27NomineesFaq() {
 }
 
 
+// Pack 593 — Albania set completion, Mzansi 7 build, Chile set completion.
+function p593Table(headers, rows) {
+  return `<div class="table-scroll"><table class="bb-leaderboard-table"><thead><tr>${headers.map((h) => `<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+function p593Cards(cards) {
+  return `<div class="bb-steps-grid">${cards.map(([icon, title, text, href, cta]) => `<a class="bb-step-card" href="${href}" style="display:block;text-decoration:none;color:inherit;"><div class="bb-step-num">${icon}</div><h3>${title}</h3><p>${text}</p><p style="margin-top:0.5rem;"><strong>${cta} →</strong></p></a>`).join("")}</div>`;
+}
+function p593Faq(title, items) {
+  return `<section class="bb-faq-section"><div class="bb-section-head"><p class="eyebrow">Frequently Asked Questions</p><h2>${title}</h2></div><div class="bb-faq-grid">${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}><summary>${q}</summary><div class="bb-faq-body"><p>${a}</p></div></details>`).join("")}</div></section>`;
+}
+function p593AlbaniaCards(current) {
+  const all = [
+    ["🏠", "Albania 6 Hub", "Premiere, host, opinionists, house and the confirmed Season 6 facts.", "/big-brother-vip-albania-6/", "Open the hub"],
+    ["🗳️", "Votimi — Voting", "Televotimi explained honestly: what is confirmed, what is past-season practice and what Top Channel must still announce.", "/big-brother-vip-albania-6-voting/", "Open voting"],
+    ["👥", "Banorët — Contestants", "Cast status and the premiere-night reveal; no rumoured names published as fact.", "/big-brother-vip-albania-6-contestants/", "Open contestants"],
+    ["🚪", "Kush Del? — Evictions", "Nominim, Prime-night eliminations and the live eviction table from 20 December.", "/big-brother-vip-albania-6-evictions/", "Open evictions"],
+    ["🏆", "Kush Fiton? — Prediction", "Winner prediction built on five seasons of evidence until the real cast is revealed.", "/big-brother-vip-albania-6-winner-prediction/", "Open prediction"],
+    ["⭐", "Past Winners", "Ilir, Luiz, Egla, Gjesti and Selin — dates, runners-up, prizes and hosts.", "/big-brother-vip-albania-winners/", "Open winners"]
+  ];
+  return p593Cards(all.filter((c) => c[3] !== current));
+}
+function p593MzansiCards(current) {
+  const all = [
+    ["🏠", "Mzansi 7 Hub", "Uphethen'? confirmed facts, auditions, history and the honest premiere-date status.", "/big-brother-mzansi-7/", "Open the hub"],
+    ["🗳️", "Voting Poll Results", "How official voting worked in Seasons 5–6, caps, MyDStv tiers and the 293 million record.", "/big-brother-mzansi-7-voting/", "Open voting"],
+    ["👥", "Contestants So Far", "Audition status, eligibility and the cast-reveal promise — no invented housemates.", "/big-brother-mzansi-7-contestants/", "Open contestants"],
+    ["🏆", "Winner Prediction", "Past champions, final vote shares and what usually wins Mzansi.", "/big-brother-mzansi-7-winner-prediction/", "Open prediction"],
+    ["⭐", "Past Winners", "Every Mzansi champion from Mandla to Liema, with runners-up and prizes.", "/big-brother-mzansi-winners/", "Open winners"]
+  ];
+  return p593Cards(all.filter((c) => c[3] !== current));
+}
+function p593ChileCards(current) {
+  const all = [
+    ["🏠", "Chile 3 Hub", "Premiere, Casa de Cristal, host, panel and how to watch 24/7.", "/gran-hermano-chile-3/", "Open the hub"],
+    ["🗳️", "Votar — Voting", "How to vote in the MiCHV app for the Casa de Cristal favourite.", "/gran-hermano-chile-3-voting/", "Open voting"],
+    ["👥", "Participantes", "The Casa de Cristal four profiled, plus the 19 jugadores still to be revealed.", "/gran-hermano-chile-3-contestants/", "Open participantes"],
+    ["🚪", "Eliminado — Evictions", "First Casa cut on 13 December, nominados, placa de eliminación and the live table.", "/gran-hermano-chile-3-evictions/", "Open evictions"],
+    ["🏆", "Winner Prediction", "Early prediction among the Casa four, measured against Cony and Michelle.", "/gran-hermano-chile-3-winner-prediction/", "Open prediction"]
+  ];
+  return p593Cards(all.filter((c) => c[3] !== current));
+}
+
+function renderP593AlbaniaVotingSections(poll) {
+  return (
+    storySection("Quick Answer — Votimi", "Can you vote in Big Brother VIP Albania 6 today?", `<p><strong>Not in the official televote — yet.</strong> Season 6 premieres on <strong>Sunday 20 December 2026</strong> on Top Channel, and at the 12 December check the cast (<em>banorët</em>) had still not been officially announced. With no housemates and no first <em>nominim</em> (nomination), there is nothing official to vote on. The Open Poll at the top of this page is VisitBest audience sentiment only. This guide separates three things readers often blur together: what Top Channel has confirmed for Season 6, how <em>televotimi</em> worked in recent seasons, and what must still be announced before anyone should send an SMS or open a voting page.</p>
+    ${p593Table(["Question", "Answer at 12 Dec 2026", "Status"], [
+      ["<strong>When does Season 6 start?</strong>", "Sunday 20 December 2026, Top Channel; Prime shows then run Tuesdays and Saturdays", "<strong>Confirmed</strong>"],
+      ["<strong>Who hosts?</strong>", "Ledion Liço, for a fourth straight season", "<strong>Confirmed</strong>"],
+      ["<strong>Who are the banorët?</strong>", "No official cast list published", "<strong>Not announced</strong>"],
+      ["<strong>Is official voting open?</strong>", "No Season 6 televote is live before premiere and first nomination", "<strong>Not open</strong>"],
+      ["<strong>Season 6 voting channels/cost?</strong>", "No Top Channel announcement found", "<strong>To be announced</strong>"],
+      ["<strong>Prize?</strong>", "€100,000 in Seasons 1–5; Season 6 figure not stated", "<strong>Past-season fact</strong>"]
+    ])}`) +
+    storySection("Televotimi Explained", "How Albanian televotimi has worked — labelled as past-season practice", `<p>Recent-season reporting describes four familiar routes: <strong>SMS from Albania to 56666</strong>, <strong>SMS from Kosovo to 55099</strong>, voting inside the <strong>My Vodafone app</strong>, and online at <strong>voto.top-channel.tv</strong>. Treat that list as the recent pattern, not a Season 6 promise: no official Top Channel voting announcement for Season 6 was found by 12 December, and VisitBest could not independently verify Season 5 tariffs or older diaspora SMS numbers from reputable primary sources. That is why this page does not print a price per vote or a list of foreign shortcodes. When Top Channel publishes the Season 6 televotimi rules — channels, cost, limits, territory and the exact question wording — this section will be rebuilt around them.</p>
+    <ul>
+      <li><strong>Votimi</strong> means voting; <strong>televotimi</strong> is the public televote.</li>
+      <li><strong>Nominim / nominimet</strong> means nomination(s); an <em>i nominuar</em> housemate faces the public vote.</li>
+      <li><strong>Kush doni të shpëtoni?</strong> — “who do you want to save?” — is a save-vote framing used in some rounds.</li>
+      <li><strong>I preferuari i publikut</strong> is the viewers' favourite; favourite rounds have carried immunity and save powers.</li>
+      <li><strong>Fituesi / fituesja</strong> is the winner; the final is a vote-to-win among the remaining finalists.</li>
+    </ul>
+    <p>The save-versus-evict wording matters. Albanian seasons have mixed favourite/save rounds with nomination televotes, so a blanket claim that every weekly vote is simply “most eviction votes leaves” is too crude. The safe summary is: housemates nominate, the public televote decides who leaves, some rounds ask viewers to save a favourite, and the final week asks who should win. Exact Season 6 wording is still to be announced.</p>`) +
+    storySection("Diaspora Viewing", "Albania, Kosovo and the diaspora — why the country graph looks the way it does", `<p>Big Brother VIP Albania is not only an Albania story. Casts draw performers from Albania and Kosovo, DigitAlb sells the 24/7 house channels beyond the home market, and Albanian-speaking audiences are large in Germany, Italy, Greece, Switzerland and the United States. Official-count-based estimates put Albanian/Kosovo citizens in Germany at about 455,000, Albanian citizens in Italy at about 415,000, Albanian citizens in Greece at about 375,000, Albanian main-language speakers in Switzerland at about 303,000 and people reporting Albanian ancestry in the United States at about 229,000. Definitions differ, so those figures should not be added into one neat total — but they explain why Prime-night conversation travels so far.</p>
+    <p>The country graph on this page is a labelled representation of the VisitBest Open Poll audience, not official televote geography. It puts Albania first, Kosovo second, then the large diaspora communities in Germany, Italy and Switzerland, with Greece, North Macedonia, the United States and the United Kingdom behind them. Official voting eligibility for Season 6 — especially whether online voting works from abroad — remains unconfirmed until Top Channel publishes the rules.</p>`) +
+    storySection("Season 6 Team", "Ledion Liço, Monika Kryemadhi and the Arbër Hajdari question", `<p><strong>Ledion Liço</strong> hosts for a fourth straight season. <strong>Monika Kryemadhi</strong> is confirmed to return as an opinionist: she said on Top Channel's <em>Shqipëria Live</em> that production had called her to sign the Season 6 contract. Her Season 5 partner <strong>Arbër Hajdari</strong> is reported to return, and later coverage has spoken as if the pairing continues, but Top Channel had not officially confirmed him at the 12 December check. VisitBest therefore labels Arbër <strong>reported, not confirmed</strong>.</p>
+    ${renderStoryPhoto("/assets/bb-albania6/ledion-lico.webp", "Ledion Liço, host of Big Brother VIP Albania 6", "Ledion Liço — host of Big Brother VIP Albania since Season 3.")}
+    <p>The premiere date is also a broadcaster anniversary: 20 December 2026 marks <strong>Top Channel's 25th anniversary</strong>. Producer Sara Hoxha has teased a redressed house with a geometric staircase, pink and turquoise-green walls and LED lighting. Two 24/7 live channels on DigitAlb are confirmed for the season; Tring test channels have also been reported, with pricing still to be treated as reported rather than official.</p>`) +
+    storySection("Past Winners as Voting Evidence", "Five champions, five different routes to the public vote", `<p>The pre-season poll uses the five past winners because they are the only honest options before the cast reveal. Their seasons also show the range of Albanian voting stories: Ilir Shaqiri won the closest recorded final, Luiz Ejlli became a cultural phenomenon and married Kiara Tito on finale night, Egla Ceno won Ledion Liço's first season, Gjesti crossed over from Kosova and won, and Selin Bollati won the largest cast yet.</p>
+    ${renderBbva6WinnerProfileBlocks(poll)}`) +
+    storySection("Albania 6 on VisitBest", "The complete Season 6 set", p593AlbaniaCards("/big-brother-vip-albania-6-voting/"))
+  );
+}
+
+function renderP593AlbaniaPredictionSections(poll) {
+  return (
+    storySection("Quick Answer — Kush Fiton?", "Who wins Big Brother VIP Albania 6?", `<p><strong>Nobody can honestly say yet.</strong> <em>Kush fiton?</em> — who wins? — becomes a real prediction question only when Top Channel reveals the <em>banorët</em> on premiere night, Sunday 20 December 2026. Until then, this page does two useful things: it asks readers which past winner would win again if they returned, and it lays out the evidence from five seasons that usually separates a finalist from the <em>fituesi</em> (winner).</p>
+    ${p593Table(["Season", "Winner", "Runner-up", "Days", "Housemates", "Prediction lesson"], [
+      ["<strong>Season 1</strong>", "<strong>Ilir Shaqiri</strong>", "Donald Veshaj", "137", "30", "A long season rewards stamina; Ilir won 35%–30% in the closest final"],
+      ["<strong>Season 2</strong>", "<strong>Luiz Ejlli</strong>", "Krist Aliaj Dragot", "134", "37", "A phenomenon can swallow the season — story plus fan army"],
+      ["<strong>Season 3</strong>", "<strong>Egla Ceno</strong>", "Julian Deda", "134", "36", "Authority and screen presence can beat louder housemates"],
+      ["<strong>Season 4</strong>", "<strong>Gjesti Kelmendi</strong>", "Rozana Radi", "120", "38", "Cross-border support matters; Gjesti arrived from Kosova and won"],
+      ["<strong>Season 5</strong>", "<strong>Selin Bollati</strong>", "Miri Shahini", "120", "39", "The biggest cast still produced a clear public choice"],
+      ["<strong>Season 6</strong>", "<strong>To be decided</strong>", "—", "TBA", "TBA", "Cast reveal on 20 December starts the real race"]
+    ])}`) +
+    storySection("What Usually Wins in Albania", "Fan armies, story, survival and Prime-night control", `<ul>
+      <li><strong>An organised fan base.</strong> Close televotes are decided by supporters who vote every round, not by casual approval. Albania, Kosovo and diaspora networks all count when eligibility allows.</li>
+      <li><strong>A story the audience can retell.</strong> Luiz's romance and wedding, Gjesti's cross-over arrival and Liema-style redemption arcs in other editions show how narrative turns viewers into voters.</li>
+      <li><strong>Surviving twists without becoming the villain.</strong> Pandora's Box (<em>Kutia e Pandorës</em>), black envelopes (<em>zarfi i zi</em>), saving chains and favourite immunity can rescue or sink a favourite in one Prime.</li>
+      <li><strong>Prime-night composure.</strong> Tuesday and Saturday live shows are where opinionists, host questions and eviction results reframe the week. Housemates who explain themselves clearly gain votes; those who argue with the format lose them.</li>
+      <li><strong>Not peaking too early.</strong> Seasons run 120–137 days. Early favourites must survive months of nominations, late entries and changing alliances.</li>
+    </ul>
+    <p>That is also why rumoured cast lists are useless for prediction. Names circulating before premiere night are unconfirmed, and VisitBest does not build a prediction poll around people who may never enter. The moment the real cast walks in, this page's options, profiles and evidence table will be rebuilt around them.</p>`) +
+    storySection("The Returning-Champion Poll", "What the pre-season standings can — and cannot — tell us", `<p>Gjesti and Luiz lead the returning-champion poll because they represent the two strongest modern voting stories: Gjesti's cross-border Kosova-to-Albania run and Luiz's Season 2 phenomenon. Selin benefits from recency as the Season 5 winner. Ilir's support is older but durable, while Egla Ceno is photo-less on VisitBest because no identity-verified portrait has passed our check — a photo decision, not a judgement on her win.</p>
+    ${renderBbva6WinnerProfileBlocks(poll)}`) +
+    storySection("Season 6 Watchlist", "What to look for on premiere night", `<ul>
+      <li><strong>Who enters with an existing fan army?</strong> Singers and social-media figures start with reach; actors and presenters may start with trust.</li>
+      <li><strong>Who represents Kosovo and the diaspora?</strong> Cross-border identity has already produced a winner.</li>
+      <li><strong>Who gets the first storyline?</strong> Premiere-night editing, first tasks and first nominations often create the first favourite.</li>
+      <li><strong>What twists are announced?</strong> No Season 6 twist had been confirmed by 12 December; promo language alone is not a rulebook.</li>
+      <li><strong>Is the prize still €100,000?</strong> It was in Seasons 1–5, but Season 6's figure had not been stated.</li>
+    </ul>`) +
+    storySection("Albania 6 on VisitBest", "The complete Season 6 set", p593AlbaniaCards("/big-brother-vip-albania-6-winner-prediction/"))
+  );
+}
+
+function renderP593AlbaniaEvictionsSections(poll) {
+  return (
+    storySection("Quick Answer — Kush Del?", "Who leaves Big Brother VIP Albania 6 first?", `<p><strong>Nobody knows — and anyone naming a first evictee before the cast reveal is guessing.</strong> <em>Kush del?</em> means “who leaves?” The Season 6 <em>banorët</em> had not been announced at the 12 December check, no <em>nominim</em> has happened, and the first eviction can only follow the first nomination and public televote after the Sunday 20 December premiere. This page is the live eviction record from that point, plus the honest guide to how eliminations work.</p>
+    ${p593Table(["Stage", "What happens", "Season 6 status"], [
+      ["<strong>Premiere</strong>", "Banorët enter live on Top Channel", "<strong>Sun 20 Dec 2026 — confirmed</strong>"],
+      ["<strong>Nominim</strong>", "Housemates secretly nominate; most-nominated face the public", "<strong>Pattern confirmed; dates TBA</strong>"],
+      ["<strong>Televotimi</strong>", "Public vote decides who leaves; some rounds use save/favourite framing", "<strong>Season 6 rules TBA</strong>"],
+      ["<strong>Prime elimination</strong>", "Result announced on a Tuesday or Saturday Prime", "<strong>Schedule confirmed</strong>"],
+      ["<strong>Finale</strong>", "Vote-to-win among finalists", "<strong>Date TBA</strong>"]
+    ])}`) +
+    storySection("How Nominim Works", "Nominations, twists and the public decision", `<p>The established pattern is secret nominations at least once a week: each housemate names two people, and the most-nominated face the public vote. Discussing nominations is punishable, weekly tasks wager the shopping budget, and voluntary walks are usually followed by replacements. In practice, Albanian seasons are heavily twist-driven. Automatic nominations, Pandora's Box, saving chains, favourite immunity and head-to-head televotes have all changed who was actually at risk.</p>
+    <ul>
+      <li><strong>Kutia e Pandorës (Pandora's Box):</strong> reward plus punishment; one opener can send housemates into a head-to-head save televote.</li>
+      <li><strong>Bileta vajtje-ardhje (round-trip ticket):</strong> an evicted housemate may open an envelope and return straight to the house.</li>
+      <li><strong>Zinxhiri i shpëtimit (saving chain):</strong> housemates save each other in sequence until someone is left exposed.</li>
+      <li><strong>Zarfi i zi (black envelope):</strong> a punishment device; in Season 5 a televote was cancelled after disobedience.</li>
+      <li><strong>I preferuari i publikut:</strong> viewers' favourite rounds have granted immunity and save powers.</li>
+    </ul>
+    <p>None of those twists is confirmed for Season 6. They are past-season tools the production may reuse, adapt or drop. VisitBest will label each Season 6 twist only when it is announced or seen on air.</p>`) +
+    storySection("Live Eviction Table", "The Season 6 elimination record starts here", `<p>Every confirmed departure will be added below with the Prime date, nomination context and any official vote detail Top Channel publishes. Until premiere night, the table honestly contains one row: the season has not started.</p>
+    ${p593Table(["Prime / date", "Banor", "How they left", "Official detail"], [
+      ["<strong>20 Dec 2026</strong>", "<strong>Cast enters</strong>", "Premiere night", "No eviction can be recorded before the first nominim"]
+    ])}
+    <p>Past seasons lasted 120–137 days with 30–39 housemates, so the eviction table will grow far beyond launch-night entries. Late entries, returns and double evictions are part of the Albanian pattern; each will be recorded as it happens, not back-filled from rumour.</p>`) +
+    storySection("Survival Evidence", "Which past winner would survive a first nomination?", `<p>The survival poll is a pre-season game with a serious point: first nominations punish housemates who are loud without allies, famous without warmth, or strategic before trust exists. Past winners survived because each built a public story quickly enough that a nomination became a rallying moment rather than an exit.</p>
+    ${renderBbva6WinnerProfileBlocks(poll)}`) +
+    storySection("Albania 6 on VisitBest", "The complete Season 6 set", p593AlbaniaCards("/big-brother-vip-albania-6-evictions/"))
+  );
+}
+
+function renderP593MzansiVotingSections(poll) {
+  return (
+    storySection("Quick Answer — Voting Poll Results", "Can you vote in Big Brother Mzansi 7 today?", `<p><strong>Not officially — yet.</strong> Season 7, <strong>Uphethen'?</strong>, is confirmed for <strong>Mzansi Magic (DStv 161)</strong> and auditions opened on 20 October 2026, but at the 12 December check Mzansi Magic had not announced the premiere date, cast, host, prize or Season 7 voting rules. A circulating <strong>17 January 2027</strong> launch date is <strong>unconfirmed</strong>: recent seasons launched on January Sundays, which makes mid-January plausible, but plausibility is not an announcement. The Open Poll above is VisitBest sentiment only. Below is the verified Season 5–6 voting system — the shape Season 7 voters should learn, labelled as previous-season practice.</p>
+    ${p593Table(["Platform", "Season 5–6 rule", "Cost", "Season 7 status"], [
+      ["<strong>Mzansi Magic website</strong>", "100 votes per user per voting round", "Free; data costs apply", "<strong>Not announced</strong>"],
+      ["<strong>Mobile site</strong>", "Another 100 votes per user per round", "Free; data costs apply", "<strong>Not announced</strong>"],
+      ["<strong>MyDStv app</strong>", "Package-based allocation for active subscribers", "Free with eligible subscription", "<strong>Not announced</strong>"],
+      ["<strong>Weekly question</strong>", "Vote to save a nominated favourite; lowest share leaves", "—", "<strong>Not announced</strong>"],
+      ["<strong>Finale question</strong>", "Vote for the winner", "—", "<strong>Not announced</strong>"]
+    ])}`) +
+    storySection("MyDStv Vote Tiers", "Why package allocations decide close rounds", `<p>The biggest misunderstanding in Mzansi voting is treating every vote as equal effort. Website and mobile voters each received 100 votes per round in Seasons 5 and 6. MyDStv allocations were far larger and changed sharply between seasons, so any guide that does not name its season is dangerous.</p>
+    ${p593Table(["DStv package", "Season 5 votes/round", "Season 6 votes/round"], [
+      ["<strong>Premium</strong>", "2,500", "<strong>10,000</strong>"],
+      ["<strong>Compact Plus</strong>", "1,500", "<strong>2,500</strong>"],
+      ["<strong>Compact</strong>", "750", "<strong>1,500</strong>"],
+      ["<strong>Family</strong>", "500", "<strong>750</strong>"],
+      ["<strong>Access</strong>", "200", "<strong>500</strong>"],
+      ["<strong>Lite Zambia / IS20</strong>", "—", "<strong>250</strong>"]
+    ])}
+    <p>Registration was required on every platform. MyDStv voting required an active subscription on an eligible package. Geography needs care: Season 5 material was internally inconsistent about South Africa versus selected countries, while Season 6 listed Zambia/IS20 Lite packages without publishing a full eligible-country list. VisitBest therefore does not claim Season 7 voting is South-Africa-only or worldwide. Exact eligibility must come from Mzansi Magic's Season 7 guide.</p>`) +
+    storySection("The 293 Million Record", "What “voting poll results” really means in Mzansi", `<p>Season 5's finale week produced an <strong>estimated 293 million votes</strong>, described by M-Net/Mzansi Magic as a record and a 330% increase on the Season 4 finale tally. MultiChoice investor reporting echoed the figure alongside 3.8 million finale views. That number is a <strong>finale-week estimate</strong>, not a season total and not a Season 6 figure. Season 3 was reported at 343 million votes across the whole season, which is a different scope and should not be ranked directly against Season 5's finale week.</p>
+    <ul>
+      <li><strong>Season 5 finale:</strong> Sweet Guluva 53.48%, Uyanda 31.67%, Nsuku 9.60%, Nate 3.45%, Jojo 1.80%.</li>
+      <li><strong>Season 6 finale:</strong> Liema 33.84%, Thandeka 29.97%, Bravo B 14.90%, Que 13.50%, Didi 4.69%, Trixie 3.11%.</li>
+      <li><strong>Season 4 finale:</strong> McJunior 34.50%, Makhekhe 34.43% — a 0.07-point margin, the closest modern finish.</li>
+      <li><strong>Season 6 total votes:</strong> no absolute total published; do not claim it beat 293 million in finale week.</li>
+    </ul>
+    <p>Weekly voting in Seasons 5–6 closed on <strong>Thursdays at 21:00 CAT</strong> ahead of Sunday eviction shows. Nominations and Head of House powers changed by week — fake nominations, reverse nominations, killer nominations, face-to-face rounds and Golden Tickets all appeared — so there is no fixed save-and-replace rule to promise for Season 7.</p>`) +
+    storySection("Champions as Voting Evidence", "The strongest voting bases in Mzansi history", `<p>The pre-season poll asks which champion had the strongest voting base. Sweet Guluva owns the biggest modern final share and the record finale week. Liema owns the redemption story and the most recent win. McJunior survived the closest final. Mphowabadimo relaunched the franchise as its first solo female winner. Mandla and Ace &amp; Ntombi represent the early era, when vote volumes and formats were different.</p>
+    ${renderBbmzansi7ProfileBlocks(poll)}`) +
+    storySection("Mzansi 7 on VisitBest", "The complete Season 7 set", p593MzansiCards("/big-brother-mzansi-7-voting/"))
+  );
+}
+
+function renderP593MzansiPredictionSections(poll) {
+  return (
+    storySection("Quick Answer", "Who wins Big Brother Mzansi 7?", `<p><strong>There is no honest Season 7 favourite yet</strong> because no housemates have been announced. Auditions are the confirmed casting step; premiere date, host and prize also remain unannounced. This prediction page therefore compares the six winning acts and the evidence that actually decides Mzansi finals: final vote share, fan organisation, story, survival under twists and the ability to convert casual viewers into repeat voters.</p>
+    ${p593Table(["Season", "Winner", "Runner-up", "Final share", "Prize", "Lesson"], [
+      ["<strong>1 · Secrets</strong>", "<strong>Mandla Hlatshwayo</strong>", "Iris", "Reported 55%", "R1m", "Original champion; early-era figures need care"],
+      ["<strong>2 · Double Trouble</strong>", "<strong>Ace &amp; Ntombi</strong>", "K2 &amp; Blue", "Reported 62.06%", "R2m pair", "Pair format produced the only joint winners"],
+      ["<strong>3 · Beke Le Beke</strong>", "<strong>Mphowabadimo</strong>", "Gash1", "36.45%", "R2m", "First solo female winner; revival champion"],
+      ["<strong>4 · S'ya Mosha</strong>", "<strong>McJunior</strong>", "Makhekhe", "34.50%", "R2m", "Won by 0.07 points — every voting bloc mattered"],
+      ["<strong>5 · Umlilo</strong>", "<strong>Sweet Guluva</strong>", "Uyanda", "53.48%", "R2m", "Biggest modern share; estimated 293m finale-week votes"],
+      ["<strong>6 · Bazozwa</strong>", "<strong>Liema Pantsi</strong>", "Thandeka", "33.84%", "R2m", "Redemption arc beat a powerful runner-up fan base"],
+      ["<strong>7 · Uphethen'?</strong>", "<strong>TBA</strong>", "—", "—", "Not announced", "Cast reveal starts the real prediction"]
+    ])}`) +
+    storySection("What Usually Wins Mzansi", "Repeat voting beats passive popularity", `<ul>
+      <li><strong>Organised repeat voters.</strong> Free website/mobile votes plus large MyDStv allocations reward fan bases that show up every round and use every platform.</li>
+      <li><strong>A retellable story.</strong> Liema's return after taking R250,000 to leave Season 4 gave voters a redemption narrative no launch-night favourite could match.</li>
+      <li><strong>Survival without invisibility.</strong> Head of House immunity helps, but powers change weekly. Winners stay visible in tasks, conflicts and friendships without becoming the house villain.</li>
+      <li><strong>Regional and community support.</strong> Hometown, language, church, campus and social-media networks can turn a strong housemate into a voting machine.</li>
+      <li><strong>Finale-week stamina.</strong> Season 5's estimated 293 million finale-week votes show how intense the last push becomes. A lead in week three means little if the fan base tires.</li>
+    </ul>
+    <p>Runner-up evidence matters too. Thandeka's supporters reportedly raised more than R1 million after Season 6 — labelled reported fan/press framing, not an official record — showing that a losing finalist can still command extraordinary loyalty. Prediction is therefore not only about who is liked; it is about who is mobilised.</p>`) +
+    storySection("Returning-Champion Poll", "Sweet Guluva, Liema and the benchmark field", `<p>Sweet Guluva leads the returning-champion poll on the strength of 53.48% and the record vote. Liema is close because recency and redemption are powerful. McJunior and Mphowabadimo sit in the next tier as modern winners with distinct stories. Mandla and Ace &amp; Ntombi trail mainly because their seasons are older and their reported percentages come from different formats.</p>
+    ${renderBbmzansi7ProfileBlocks(poll)}`) +
+    storySection("Season 7 Watchlist", "What will change this prediction", `<ul>
+      <li><strong>Cast reveal:</strong> ages, hometowns, occupations and existing followings.</li>
+      <li><strong>Host and prize:</strong> Smash Afrika hosted Seasons 5–6; Season 7 host and prize are not announced.</li>
+      <li><strong>Voting rules:</strong> caps, MyDStv tiers and geography can reshape fan strategy.</li>
+      <li><strong>Twists:</strong> pairs, disruptors, redemption entries and Golden Tickets have all altered recent seasons.</li>
+      <li><strong>First nominations:</strong> the first save vote reveals which fan bases are real.</li>
+    </ul>`) +
+    storySection("Mzansi 7 on VisitBest", "The complete Season 7 set", p593MzansiCards("/big-brother-mzansi-7-winner-prediction/"))
+  );
+}
+
+function renderP593MzansiContestantsSections(poll) {
+  return (
+    storySection("Quick Answer — Housemates So Far", "No Season 7 contestants have been announced", `<p><strong>That is the confirmed position at 12 December 2026.</strong> Big Brother Mzansi 7 is confirmed, themed <strong>Uphethen'?</strong> and headed to <strong>Mzansi Magic (DStv 161)</strong>. Auditions opened online on <strong>20 October 2026</strong>. But Mzansi Magic has not named a single housemate, and any list circulating before casting closes should be treated as unconfirmed. This page will become the full contestants guide — names, ages, hometowns, occupations and verified photos — when the cast is officially revealed.</p>
+    ${p593Table(["Item", "Status", "Detail"], [
+      ["<strong>Season</strong>", "<strong>Confirmed</strong>", "Season 7, Uphethen'?, Mzansi Magic DStv 161"],
+      ["<strong>Auditions</strong>", "<strong>Opened 20 Oct 2026</strong>", "Online two-minute video; no venue travel"],
+      ["<strong>Eligibility</strong>", "<strong>Confirmed in announcement</strong>", "South African citizens aged 21 or older"],
+      ["<strong>Application close</strong>", "<strong>Reported</strong>", "1 January 2027 reported by IOL; check official entry platform"],
+      ["<strong>Premiere date</strong>", "<strong>Not announced</strong>", "17 January 2027 is unconfirmed"],
+      ["<strong>Host</strong>", "<strong>Not announced</strong>", "Smash Afrika hosted Seasons 5–6"],
+      ["<strong>Prize</strong>", "<strong>Not announced</strong>", "R2 million in Seasons 2–6"],
+      ["<strong>Cast</strong>", "<strong>Not announced</strong>", "No housemate names published"]
+    ])}`) +
+    storySection("Auditions and Eligibility", "What hopefuls were asked to bring", `<p>The audition announcement asked for fun-loving, creative, original people who are unapologetically themselves, open-minded and respectful of others' views and lifestyles. Entries are a two-minute online video through the official platform. Liema Pantsi's message in the announcement was direct: “Big Brother Mzansi changed my life in ways I could never have imagined… take the chance, be authentic and give it everything you've got.”</p>
+    <p>Eligibility wording needs one careful note. The Mzansi Magic announcement says South African citizens aged 21 or older. Some audition-platform summaries broaden that to permanent residents with valid ID and age 21 by 1 January 2027. Because those summaries are reported platform detail rather than the headline announcement, applicants should follow the official entry platform terms. VisitBest's safe line is citizens 21+, with platform terms checked before entry.</p>
+    <p>A related freshness point: <em>Big Brother Mzansi: The Special</em> Season 2, the Bazozwa reunion hosted by Scoop Makhathini, was set to premiere on Sunday 13 December 2026, with a Liema Pantsi bonus special in late January 2027. That reunion is not Season 7 casting news, and its late-January special is another reason not to assert a mid-January Season 7 launch without an announcement.</p>`) +
+    storySection("The Benchmark Champions", "Who the new housemates must live up to", `<p>Until the cast exists, the honest contestants page profiles the champions who define the job. Liema shows the power of redemption. Sweet Guluva shows vote scale. McJunior shows survival in a photo-finish. Mphowabadimo shows franchise revival. Mandla and Ace &amp; Ntombi show the early-era foundations. Smash Afrika is included as the most recent host, with his Season 7 return explicitly unconfirmed.</p>
+    ${renderBbmzansi7ProfileBlocks(poll)}`) +
+    storySection("What the Cast Reveal Will Add", "The update promise", `<ul>
+      <li><strong>Every housemate profiled:</strong> name, age, hometown, occupation and verified photo where available.</li>
+      <li><strong>Entry status:</strong> launch-night housemates, late entries, replacements and any redemption-style returnees.</li>
+      <li><strong>Voting readiness:</strong> Season 7 rules linked from each profile once announced.</li>
+      <li><strong>Prediction rebuild:</strong> Open Poll options replaced by the real cast only on official reveal.</li>
+      <li><strong>No rumoured faces:</strong> auditionees and fan lists are not published as contestants.</li>
+    </ul>`) +
+    storySection("Mzansi 7 on VisitBest", "The complete Season 7 set", p593MzansiCards("/big-brother-mzansi-7-contestants/"))
+  );
+}
+
+function renderP593ChileContestantsSections(poll) {
+  return (
+    storySection("Quick Answer — Participantes", "Four public names, twenty places, one glass house", `<p><strong>Gran Hermano Chile 3 premieres on Tuesday 15 December 2026 in prime time on Chilevisión</strong> with <strong>20 unknown participantes</strong> (also called <em>jugadores</em>). Only four names are public: <strong>Constanza Rey</strong>, <strong>Cristóbal García</strong>, <strong>Anitta Verdugo</strong> and <strong>Rodolfo Schythe</strong>, the <em>postulantes</em> living in the Casa de Cristal at Mall Arauco Maipú. One of them becomes the first official housemate; the other 19 places belong to jugadores not yet named. Exact premiere clock time was reported around 22:30 CLT, but Chilevisión's announcement found by 12 December did not confirm the hour.</p>
+    ${p593Table(["Participante", "Age", "Base", "Known for so far", "Status"], [
+      ["<strong>Constanza Rey</strong>", "26", "Región de Valparaíso", "Student, mother, extroverted leader type", "<strong>Casa de Cristal</strong>"],
+      ["<strong>Cristóbal García</strong>", "32", "Santiago", "Model, aesthetics/remodelling entrepreneur, father", "<strong>Casa de Cristal</strong>"],
+      ["<strong>Anitta Verdugo</strong>", "31", "Santiago Centro", "Psychiatric-area nurse working with children/adolescents", "<strong>Casa de Cristal</strong>"],
+      ["<strong>Rodolfo Schythe</strong>", "35", "Santiago", "Communicator hopeful; working since 14", "<strong>Casa de Cristal</strong>"],
+      ["<strong>19 jugadores</strong>", "TBA", "TBA", "Unknown cast from 10,000+ applications", "<strong>Reveal 15 Dec</strong>"]
+    ])}`) +
+    storySection("Casa de Cristal", "Five days behind glass at Mall Arauco Maipú", `<p>The Casa de Cristal opened on <strong>Wednesday 9 December at 19:00</strong> in the Monte Tabor sector of Mall Arauco Maipú. The transparent structure is reported at five by seven metres, with three beds for four people and limited supplies. The public can watch in person and through 24/7 streams on MiCHV, Chilevisión YouTube and the Chilevisión website. Claudio Michaux fronts a daily react from the mall.</p>
+    <p>The dates matter: <strong>Sunday 13 December</strong> brings the first elimination, when the least-voted aspirant leaves. <strong>Monday 14 December</strong> ends the Casa experience. <strong>Tuesday 15 December</strong> the winner enters the main house first at the premiere. Exact announcement moment, vote-close time and whether totals reset after Sunday were not confirmed in sources found by 12 December, so this page does not invent them.</p>
+    <ul>
+      <li><strong>Participantes / jugadores:</strong> participants / players.</li>
+      <li><strong>Postulantes / aspirantes:</strong> applicants / aspirants — the Casa four before entry.</li>
+      <li><strong>Votar:</strong> to vote; <strong>voto positivo</strong> is a vote for a favourite.</li>
+      <li><strong>Encierro:</strong> the confinement/lockdown in the house.</li>
+      <li><strong>Confesionario:</strong> the Diary Room.</li>
+    </ul>`) +
+    storySection("Host, Panel and Digital Team", "Viñuela leads, champions analyse", `<p><strong>José Miguel Viñuela</strong> hosts Season 3, taking over from Diana Bolocco. His summary of the casting is the season in one line: “Se volvió al origen: son 20 participantes desconocidos…” — it went back to the origin: 20 unknown participants. The announced studio panel is <strong>Cony Capelli</strong> (Season 1 winner), <strong>Pincoya</strong> (Jennifer Galvarini, Season 1 third place) and <strong>Gala Caldirola</strong>. A fourth panel seat for Hugo Valencia was reported but not officially confirmed by 12 December.</p>
+    <p>The digital ecosystem is unusually deep: Claudio Michaux's main react, Max Araya's <em>La Papita</em>, Basti y Pitu's <em>Reacciona y Exagera</em>, Piita's <em>Modo Reality</em>, Geraldine Muñoz and Michaux on the Saturday party react, and Don Streaming interviewing each eliminado on arrival at Santiago airport. The main house is in Argentina, with 24/7 viewing on DirecTV/DGO and free on MiCHV/YouTube.</p>`) +
+    storySection("The Participantes, Profiled", "Casa four, host, panel and defending champion", renderGhcl3ProfileBlocks(poll)) +
+    storySection("Chile 3 on VisitBest", "The complete Season 3 set", p593ChileCards("/gran-hermano-chile-3-contestants/"))
+  );
+}
+
+function renderP593ChileEvictionsSections(poll) {
+  return (
+    storySection("Quick Answer — Eliminado", "The first elimination happens before the premiere", `<p>The first <strong>eliminado</strong> or <strong>eliminada</strong> of Gran Hermano Chile 3 leaves on <strong>Sunday 13 December 2026</strong>, when the least-voted Casa de Cristal aspirant exits the glass house. That result was not known on 12 December and is not pre-written here. The Casa ends on Monday 14 December, and the winner enters the main house first at the Tuesday 15 December premiere. This page becomes the live elimination record from the first cut onward.</p>
+    ${p593Table(["Date", "Event", "Status"], [
+      ["<strong>Wed 9 Dec 19:00</strong>", "Casa de Cristal opens at Mall Arauco Maipú", "<strong>Confirmed</strong>"],
+      ["<strong>Sun 13 Dec</strong>", "First Casa elimination — least-voted aspirant leaves", "<strong>Announced; result TBA</strong>"],
+      ["<strong>Mon 14 Dec</strong>", "Casa de Cristal experience ends", "<strong>Confirmed</strong>"],
+      ["<strong>Tue 15 Dec</strong>", "Main premiere; Casa winner enters first", "<strong>Confirmed date; exact time reported c.22:30</strong>"],
+      ["<strong>Weekly cycle</strong>", "Saturday cena de nominados, Sunday elimination, Monday evictee in studio", "<strong>Confirmed pattern</strong>"]
+    ])}`) +
+    storySection("Nominados and the Placa", "Confirmed Season 3 rhythm, past-season mechanics labelled", `<p>Chilevisión has confirmed the weekly landmarks: <strong>Saturday cena de nominados</strong> (nominees' dinner), <strong>Sunday jornada de eliminación</strong> (elimination day) and <strong>Monday</strong> the eliminated participant arrives at the Chilevisión studio. Open-TV galas run Sunday to Thursday.</p>
+    <p>The detailed mechanics readers remember — Wednesday nominations in the <em>confesionario</em>, the <strong>placa de eliminación</strong> (eviction slate), Thursday <strong>noche de salvación</strong> (salvation night), the <em>líder de la semana</em> saving a nominee, and negative SMS voting to 3331 at CLP $490 — are <strong>past-season mechanics</strong>. They explain the vocabulary, but they are not confirmed Season 3 rules. Do not SMS 3331 for Season 3 unless Chilevisión announces that route.</p>
+    <ul>
+      <li><strong>Nominados:</strong> nominees facing the public vote.</li>
+      <li><strong>Placa de eliminación:</strong> the slate/board of nominees up for elimination.</li>
+      <li><strong>Noche de salvación:</strong> salvation night, when a nominee could be saved in past seasons.</li>
+      <li><strong>Voto positivo:</strong> vote for a favourite — the Casa de Cristal method.</li>
+      <li><strong>Voto negativo:</strong> vote to evict — past main-season method, unconfirmed for Season 3.</li>
+      <li><strong>Entrevista del eliminado:</strong> the evictee interview, with Don Streaming at Santiago airport.</li>
+    </ul>`) +
+    storySection("Casa Vote Honesty", "MiCHV positive vote; “free” is reported, limits unconfirmed", `<p>Officially, the Casa winner is chosen by popular vote in the <strong>MiCHV app</strong>: viewers choose a favourite, the most-voted wins the place and the least-voted leaves on 13 December. Secondary reporting describes the vote as free. Chilevisión material found by 12 December confirmed MiCHV voting and free viewing, but did not explicitly confirm vote cost, website voting, vote limits, registration requirements or geography. VisitBest therefore says <strong>vote in MiCHV; secondary reporting describes it as free</strong>, and does not claim unlimited worldwide voting.</p>
+    <p>Watching on YouTube does not itself register a vote. The Open Poll on this page also decides nothing; it measures VisitBest sentiment about who should survive.</p>`) +
+    storySection("Live Eviction Table", "Every confirmado eliminado, added only when announced", p593Table(["Date", "Eliminado/a", "Stage", "Official detail"], [
+      ["<strong>13 Dec 2026</strong>", "<strong>To be announced</strong>", "Casa de Cristal first cut", "Least-voted aspirant leaves; no result pre-written"],
+      ["<strong>14 Dec 2026</strong>", "<strong>Casa ends</strong>", "Glass-house close", "Winner enters main house first on 15 Dec"],
+      ["<strong>15 Dec 2026</strong>", "<strong>20 participantes</strong>", "Main premiere", "Full cast reveal starts the main-season record"]
+    ])) +
+    storySection("Who Should Survive?", "The four profiles behind the survival poll", renderGhcl3ProfileBlocks(poll)) +
+    storySection("Chile 3 on VisitBest", "The complete Season 3 set", p593ChileCards("/gran-hermano-chile-3-evictions/"))
+  );
+}
+
+function renderP593ChilePredictionSections(poll) {
+  return (
+    storySection("Quick Answer", "Who wins Gran Hermano Chile 3?", `<p>The full field is not public until the <strong>Tuesday 15 December</strong> premiere, when 20 unknown participantes enter the Argentina house. The only honest early prediction is among the Casa de Cristal four already living in public. Constanza Rey leads this Open Poll, but the poll is sentiment only: one Casa aspirant leaves on 13 December, the Casa ends on 14 December, and 19 unseen jugadores may completely change the race on premiere night.</p>
+    ${p593Table(["Season", "Winner", "Runner-up", "Third", "Final detail", "Lesson"], [
+      ["<strong>Season 1 · 2023</strong>", "<strong>Cony Capelli</strong>", "Scarlette Gálvez", "Pincoya", "43.99% · 30.61% · 25.40%", "Unknown-cast authenticity can become a movement"],
+      ["<strong>Season 2 · 2024</strong>", "<strong>Michelle Carvalho</strong>", "Waldo Villarroel", "Pedro Astorga", "Michelle 50.98%; Pedro 22.9%", "A celebrity/unknown mix produced a close final"],
+      ["<strong>Season 3 · 2026</strong>", "<strong>TBA</strong>", "—", "—", "20 unknowns; prize not announced", "Back to the origin — story beats fame"]
+    ])}`) +
+    storySection("What Wins in Chile", "Authenticity, humour, endurance and fan conversion", `<ul>
+      <li><strong>Authenticity under 24/7 cameras.</strong> Cony Capelli's Season 1 win and Viñuela's “back to the origin” casting point the same way: viewers reward people who do not perform a different self each gala.</li>
+      <li><strong>Humour that survives conflict.</strong> Anitta's self-described dark humour could become the house soundtrack — or the first friction point. The difference is timing.</li>
+      <li><strong>Leadership without control.</strong> Constanza and Cristóbal both present as leaders. In a 20-person unknown cast, early authority helps until it looks like ownership.</li>
+      <li><strong>A story voters can carry.</strong> Rodolfo's account of working since 14, living on the street as a teenager and wanting to help his mother gives supporters a clear reason to mobilise — if the house lets him be funny as well as moving.</li>
+      <li><strong>Surviving the placa.</strong> Past seasons used nominados, placa de eliminación and noche de salvación mechanics; Season 3 details are unconfirmed, but every winner must survive public judgement repeatedly.</li>
+    </ul>
+    <p>No Season 3 prize figure had been published by 12 December. Past prizes — CLP 35 million reported by the Season 1 final and CLP 25 million in Season 2 — are history, not a Season 3 promise.</p>`) +
+    storySection("Casa Four vs Past Champions", "Profiles behind the prediction", renderGhcl3ProfileBlocks(poll)) +
+    storySection("Prediction Watchlist", "What changes on 13, 14 and 15 December", `<ul>
+      <li><strong>13 December:</strong> first Casa eliminado/a revealed; prediction field narrows.</li>
+      <li><strong>14 December:</strong> Casa ends; exact winner-announcement moment may clarify.</li>
+      <li><strong>15 December:</strong> all 20 participantes revealed; prediction expands beyond the Casa four.</li>
+      <li><strong>First nominados:</strong> first placa shows which fan bases are organised.</li>
+      <li><strong>Official mechanics:</strong> main-season votar method, cost and geography must be announced before anyone treats past SMS rules as current.</li>
+    </ul>`) +
+    storySection("Chile 3 on VisitBest", "The complete Season 3 set", p593ChileCards("/gran-hermano-chile-3-winner-prediction/"))
+  );
+}
+
+function renderP593ExistingUpdates(poll) {
+  if (poll.slug === "big-brother-vip-albania-6" || poll.slug === "big-brother-vip-albania-6-contestants" || poll.slug === "big-brother-vip-albania-winners") {
+    return storySection("12 December Update", "Eight days to premiere — cast still unannounced, set now complete", `<p><strong>Checked 12 December 2026:</strong> Big Brother VIP Albania 6 premieres in <strong>eight days</strong>, on Sunday 20 December. Ledion Liço hosts, Monika Kryemadhi is confirmed as an opinionist, Arbër Hajdari is reported but not officially confirmed, and Top Channel has still published no cast list. Season 6 prize and televotimi rules also remain unannounced; €100,000 and the SMS/app/web routes are past-season facts, not Season 6 promises.</p>${p593AlbaniaCards("/" + poll.slug + "/")}`);
+  }
+  if (poll.slug === "big-brother-mzansi-7" || poll.slug === "big-brother-mzansi-winners") {
+    return storySection("12 December Update", "Premiere date still unannounced — 17 January is unconfirmed", `<p><strong>Checked 12 December 2026:</strong> Big Brother Mzansi 7 is confirmed for Mzansi Magic (DStv 161), auditions opened on 20 October for South African citizens aged 21+, and applications are reported to close on 1 January 2027. Premiere date, host, prize, cast and voting rules have not been announced. A 17 January 2027 launch date is <strong>unconfirmed</strong>; recent January launches make it plausible, not official. The Bazozwa reunion special arrives first, on 13 December, with a Liema Pantsi bonus special reported for late January.</p>${p593MzansiCards("/" + poll.slug + "/")}`);
+  }
+  if (poll.slug === "gran-hermano-chile-3" || poll.slug === "gran-hermano-chile-3-voting") {
+    return storySection("12 December Update", "First Casa eliminado on 13 December; premiere 15 December", `<p><strong>Checked 12 December 2026:</strong> the Casa de Cristal first elimination is on <strong>Sunday 13 December</strong>, when the least-voted aspirant leaves. The Casa ends Monday 14 December and the winner enters first at the Tuesday 15 December premiere. Exact premiere time is reported around 22:30 CLT but was not confirmed in the official announcement found. Official Casa voting is a positive vote in the MiCHV app; secondary reporting describes it as free, while limits and geography remain unconfirmed.</p>${p593ChileCards("/" + poll.slug + "/")}`);
+  }
+  return "";
+}
+
+function renderP593Sections(poll) {
+  switch (poll.slug) {
+    case "big-brother-vip-albania-6-voting": return renderP593AlbaniaVotingSections(poll);
+    case "big-brother-vip-albania-6-winner-prediction": return renderP593AlbaniaPredictionSections(poll);
+    case "big-brother-vip-albania-6-evictions": return renderP593AlbaniaEvictionsSections(poll);
+    case "big-brother-mzansi-7-voting": return renderP593MzansiVotingSections(poll);
+    case "big-brother-mzansi-7-winner-prediction": return renderP593MzansiPredictionSections(poll);
+    case "big-brother-mzansi-7-contestants": return renderP593MzansiContestantsSections(poll);
+    case "gran-hermano-chile-3-contestants": return renderP593ChileContestantsSections(poll);
+    case "gran-hermano-chile-3-evictions": return renderP593ChileEvictionsSections(poll);
+    case "gran-hermano-chile-3-winner-prediction": return renderP593ChilePredictionSections(poll);
+    default: return renderP593ExistingUpdates(poll);
+  }
+}
+
+function renderP593Faq(poll) {
+  switch (poll.slug) {
+    case "big-brother-vip-albania-6-voting":
+      return p593Faq("Big Brother VIP Albania 6 Votimi — FAQs", [
+        ["How do I vote in Big Brother VIP Albania 6 (votimi)?", "Official Season 6 voting is not open yet and Top Channel has not announced the televotimi rules. Recent seasons reportedly used SMS Albania 56666, SMS Kosovo 55099, the My Vodafone app and voto.top-channel.tv, but those are past-season routes until Top Channel confirms Season 6 channels, cost and geography."],
+        ["When does Big Brother VIP Albania 6 start?", "Sunday 20 December 2026 on Top Channel. After the one-off Sunday premiere, Prime shows run on Tuesdays and Saturdays. No official premiere start time had been published at the 12 December check."],
+        ["Who are the Season 6 banorët?", "Not announced. Top Channel had published no official cast list by 12 December 2026, so VisitBest lists no rumoured names as contestants."],
+        ["Is the VisitBest Open Poll the official televote?", "No. It is audience sentiment only and does not decide nominations, evictions or the winner. Only Top Channel's own televotimi counts."],
+        ["Can the diaspora vote?", "Unconfirmed for Season 6. DigitAlb viewing reaches diaspora audiences, but official voting eligibility and online geography must come from Top Channel's Season 6 announcement."]
+      ]);
+    case "big-brother-vip-albania-6-winner-prediction":
+      return p593Faq("Kush Fiton? Big Brother VIP Albania 6 — FAQs", [
+        ["Kush fiton Big Brother VIP Albania 6 — who will win?", "Nobody can honestly say before the cast reveal on 20 December 2026. This page's poll asks which past winner would win again; the real prediction starts when the banorët enter."],
+        ["Who won Big Brother VIP Albania before?", "Ilir Shaqiri (Season 1), Luiz Ejlli (Season 2), Egla Ceno (Season 3), Gjesti Kelmendi (Season 4) and Selin Bollati (Season 5)."],
+        ["What is the Season 6 prize?", "Not stated yet. The prize was €100,000 in each of Seasons 1–5."],
+        ["Who hosts Season 6?", "Ledion Liço, for a fourth straight season. Monika Kryemadhi is confirmed as an opinionist; Arbër Hajdari is reported, not officially confirmed."],
+        ["When will prediction options change?", "On premiere night, once Top Channel reveals the real cast. Rumoured names are not used as prediction options."]
+      ]);
+    case "big-brother-vip-albania-6-evictions":
+      return p593Faq("Kush Del? Big Brother VIP Albania 6 Evictions — FAQs", [
+        ["Kush del first from Big Brother VIP Albania 6?", "Unknown. The cast has not been announced and no nominim has happened. The first eviction follows the first nomination and televote after the 20 December premiere."],
+        ["What does nominim mean?", "Nominim is nomination. Housemates secretly nominate, the most-nominated face the public televote, and the result is announced at a Prime."],
+        ["When are evictions announced?", "Prime shows run Tuesdays and Saturdays after the Sunday 20 December premiere. Exact eviction dates depend on the season's nomination cycle and twists."],
+        ["Are twists confirmed for Season 6?", "No specific Season 6 twist had been confirmed by 12 December. Pandora's Box, round-trip tickets, saving chains and black envelopes are past-season tools."],
+        ["Does this Open Poll decide who leaves?", "No. It is VisitBest audience sentiment only. Only Top Channel's official televotimi decides an eviction."]
+      ]);
+    case "big-brother-mzansi-7-voting":
+      return p593Faq("Big Brother Mzansi 7 Voting Poll Results — FAQs", [
+        ["How do I vote in Big Brother Mzansi 7?", "Season 7 voting has not been announced. In Seasons 5–6, official voting was free on the Mzansi Magic website and mobile site (100 votes per user per round on each) and in the MyDStv app for active subscribers with package-based allocations."],
+        ["When does Big Brother Mzansi 7 start?", "Not announced. A 17 January 2027 date is unconfirmed; recent seasons launched in January, but Mzansi Magic has not published the Season 7 premiere date."],
+        ["What were the Season 5 voting poll results?", "Sweet Guluva won with 53.48%, ahead of Uyanda 31.67%, Nsuku 9.60%, Nate 3.45% and Jojo 1.80%. Finale week produced an estimated 293 million votes."],
+        ["Is Mzansi voting vote-to-save or vote-to-evict?", "In Seasons 5–6 the weekly vote was vote-to-save a nominated favourite; the lowest share left. The finale vote was for the winner. Season 7 rules are not announced."],
+        ["Can viewers outside South Africa vote?", "Unconfirmed for Season 7. Season 6 MyDStv tiers included Zambia/IS20 Lite packages, but no full eligible-country list was published. Wait for Mzansi Magic's Season 7 guide."]
+      ]);
+    case "big-brother-mzansi-7-winner-prediction":
+      return p593Faq("Big Brother Mzansi 7 Winner Prediction — FAQs", [
+        ["Who will win Big Brother Mzansi 7?", "No honest favourite exists yet because no housemates have been announced. This poll compares past champions until the real cast is revealed."],
+        ["Who won Big Brother Mzansi before?", "Mandla Hlatshwayo, Ace Khumalo & Ntombi Tshabalala, Mphowabadimo, McJunior, Sweet Guluva and Liema Pantsi won Seasons 1–6."],
+        ["What is the Season 7 prize?", "Not announced. It was R2 million in each of Seasons 2–6 and R1 million in Season 1."],
+        ["Who hosts Season 7?", "Not announced. Smash Afrika hosted Seasons 5 and 6 and attended the Season 7 confirmation event, but his return is unconfirmed."],
+        ["What usually wins Mzansi?", "Organised repeat voting, a retellable story, survival under changing Head of House powers and finale-week stamina."]
+      ]);
+    case "big-brother-mzansi-7-contestants":
+      return p593Faq("Big Brother Mzansi 7 Contestants — FAQs", [
+        ["Who are the Big Brother Mzansi 7 contestants?", "Not announced. No housemate names had been published at the 12 December 2026 check."],
+        ["Are auditions still open?", "Auditions opened online on 20 October 2026. Applications are reported to close on 1 January 2027; check the official entry platform for the definitive deadline and terms."],
+        ["Who could audition?", "The announcement said South African citizens aged 21 or older, entering with a two-minute online video. Some platform summaries mention permanent residents, so official entry terms govern."],
+        ["When is the premiere?", "Not announced. 17 January 2027 is unconfirmed."],
+        ["When will this page list housemates?", "As soon as Mzansi Magic officially reveals the cast, with profiles and verified photos where available."]
+      ]);
+    case "gran-hermano-chile-3-contestants":
+      return p593Faq("Gran Hermano Chile 3 Participantes — FAQs", [
+        ["Who are the Gran Hermano Chile 3 participantes?", "Four Casa de Cristal postulantes are public — Constanza Rey, Cristóbal García, Anitta Verdugo and Rodolfo Schythe. The main cast is 20 unknown participantes; the other 19 are revealed around the 15 December premiere."],
+        ["When does Gran Hermano Chile 3 start?", "Tuesday 15 December 2026 in prime time on Chilevisión. Exact start time was reported around 22:30 CLT but not confirmed in the official announcement found."],
+        ["Who hosts and who is on the panel?", "José Miguel Viñuela hosts. Announced panellists are Cony Capelli, Pincoya and Gala Caldirola. Hugo Valencia was reported, not confirmed."],
+        ["How many applications were there?", "More than 10,000 postulaciones were reported by Chilevisión/Viñuela."],
+        ["How can I watch 24/7?", "DirecTV/DGO carry live cameras, and MiCHV plus Chilevisión YouTube stream free. Casa de Cristal viewing is also on MiCHV, YouTube and the Chilevisión website."]
+      ]);
+    case "gran-hermano-chile-3-evictions":
+      return p593Faq("Gran Hermano Chile 3 Eliminado — FAQs", [
+        ["Who is the first eliminado of Gran Hermano Chile 3?", "Not known in advance. The least-voted Casa de Cristal aspirant leaves on Sunday 13 December 2026; the result is added only when announced."],
+        ["What is the placa de eliminación?", "In past Chilean seasons, the placa de eliminación was the slate of nominados facing the public vote. Season 3 detailed mechanics are not yet confirmed."],
+        ["What is the noche de salvación?", "Salvation night in past seasons, when a nominee could be saved, often involving the líder de la semana. It is not confirmed as a Season 3 rule yet."],
+        ["How do I votar in the Casa de Cristal?", "Vote for a favourite in the MiCHV app. Secondary reporting describes the Casa vote as free; limits, registration and geography were unconfirmed at the 12 December check."],
+        ["Should I SMS 3331?", "No — not for Season 3 unless Chilevisión announces it. SMS 3331 at CLP $490 was past-season elimination voting."]
+      ]);
+    case "gran-hermano-chile-3-winner-prediction":
+      return p593Faq("Gran Hermano Chile 3 Winner Prediction — FAQs", [
+        ["Who will win Gran Hermano Chile 3?", "Too early for a full-field prediction: 19 of the 20 participantes are not public until the 15 December premiere. This poll covers the Casa de Cristal four only."],
+        ["Who won Gran Hermano Chile before?", "Cony Capelli won Season 1 in 2023 with 43.99%. Michelle Carvalho won Season 2 in 2024 with 50.98%."],
+        ["What is the Season 3 prize?", "Not announced by 12 December 2026. Past prizes are history, not a Season 3 figure."],
+        ["When does the Casa winner enter?", "The Casa ends 14 December and the winner enters the main house first at the 15 December premiere."],
+        ["Is this Open Poll official?", "No. It is VisitBest audience sentiment only. Official Casa voting is in the MiCHV app; main-season voting is not yet announced."]
+      ]);
+    default:
+      return "";
+  }
+}
+
 function renderFactCards(poll) {
   if (!poll.factCards || !poll.factCards.length) return "";
   return `<section class="bb-leaderboard-section bb-facts-section">
@@ -24389,7 +25710,7 @@ export function renderBiggBossPollPage(poll) {
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
     ${poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListSections() : ""}
 
-    ${renderFactCards(poll)}${renderFanDebate(poll)}
+    ${renderP593Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
 
     ${renderAdSenseUnit("top", "Sponsored / Advertisement")}
 
@@ -24411,7 +25732,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP593Faq(poll) || renderFaqSection(poll)}
   </div>
   `;
 }
