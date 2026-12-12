@@ -5119,6 +5119,571 @@ export const polls = [
       { name: "The prize", rows: [["Silver bars", "Up to €50,000, to the winners' chosen charity"], ["Public vote", "None — pre-recorded season"]] }
     ]
   },
+{
+  "slug": "star-academy-14-voting-tally",
+  "image": "/assets/bb-staracademy14/cover-voting.jpg",
+  "title": "Star Academy 14 Voting Tally — Sondage, Classement & Ranking Today | VisitBest",
+  "h1": "Star Academy 14 Voting Tally — Sondage et Classement du Jour",
+  "lead": "The live tally board for Star Academy 14: the eight remaining élèves ranked in the VisitBest Open Poll sondage, with Cameron leading as he led both December estimations. TF1 publishes no official percentages — the official vote is a paid SMS to 71500, France métropolitaine only — so this classement is fan sentiment, updated daily. Prime 11 is Saturday, 19 December 2026.",
+  "heroBadge": "STAR ACADEMY 14 · SONDAGE · CLASSEMENT DU JOUR",
+  "leaderNote": "Cameron leads the tally — fan votes only. TF1 publishes no official percentages; the official vote is a paid SMS to 71500, France only.",
+  "pollType": "sa14",
+  "question": "Sondage — who is leading the Star Academy 14 tally today?",
+  "textOptions": [
+    {
+      "id": "cameron",
+      "label": "Cameron",
+      "sub": "26 · Cerin — sondage leader of the December nommés",
+      "image": "/assets/bb-staracademy14/cameron.webp"
+    },
+    {
+      "id": "zoe",
+      "label": "Zoé",
+      "sub": "19 · Rueil-Malmaison — second in both sondages",
+      "image": "/assets/bb-staracademy14/zoe.webp"
+    },
+    {
+      "id": "felix",
+      "label": "Félix",
+      "sub": "18 · Québec — saved by the public at primes 5, 9 and 10",
+      "image": "/assets/bb-staracademy14/felix.webp"
+    },
+    {
+      "id": "maud",
+      "label": "Maud",
+      "sub": "20 · Sérent — saved by the public on 11 December",
+      "image": "/assets/bb-staracademy14/maud.webp"
+    },
+    {
+      "id": "melina",
+      "label": "Mélina",
+      "sub": "22 · Florac — survived prime 10 despite last place in sondages",
+      "image": "/assets/bb-staracademy14/melina.webp"
+    },
+    {
+      "id": "isabella",
+      "label": "Isabella",
+      "sub": "20 · Ris-Orangis — tour-qualified without a public vote",
+      "image": "/assets/bb-staracademy14/isabella.webp"
+    },
+    {
+      "id": "leeloo",
+      "label": "Leeloo",
+      "sub": "24 · Franco-Belgian — tour-qualified via the évaluation marathon",
+      "image": "/assets/bb-staracademy14/leeloo.webp"
+    },
+    {
+      "id": "noemie",
+      "label": "Noémie",
+      "sub": "23 · Saint-Justin — tour-qualified via the Top 3 battle",
+      "image": "/assets/bb-staracademy14/noemie.webp"
+    }
+  ],
+  "voteDistribution": {
+    "cameron": 3853,
+    "zoe": 3608,
+    "felix": 3046,
+    "maud": 2949,
+    "melina": 2708,
+    "isabella": 3430,
+    "leeloo": 3228,
+    "noemie": 2970
+  },
+  "dangerIds": [
+    "melina",
+    "maud"
+  ],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Star Academy 14 voting tally and sondage classement today: Cameron leads the eight remaining élèves ahead of Zoé and Isabella in the VisitBest Open Poll, with December estimations evidence and the honest note that TF1 publishes no official percentages.",
+  "factCardsTitle": "📊 The Tally at a Glance",
+  "factCards": [
+    {
+      "name": "The Ranking Today",
+      "rows": [
+        [
+          "Leader",
+          "Cameron"
+        ],
+        [
+          "Last updated",
+          "Saturday, 12 December 2026"
+        ],
+        [
+          "This tally",
+          "VisitBest Open Poll — free fan votes, sentiment only"
+        ],
+        [
+          "Official percentages",
+          "Not published live"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "star-academy-14-nominations",
+  "image": "/assets/bb-staracademy14/cover-voting.jpg",
+  "title": "Star Academy 14 Nominations — Les Nommés, Prime 11 & Full History | VisitBest",
+  "h1": "Star Academy 14 Nominations — Les Nommés de la Semaine",
+  "lead": "No élèves are nommés yet for prime 11: after Kylian's élimination on 11 December, the eight tour élèves are back at the château and the week's évaluations will set the next nommés, announced in the quotidienne. Prime 11 is Saturday, 19 December 2026. This page carries the full nomination history of the season and updates the moment TF1 names the nommés.",
+  "heroBadge": "STAR ACADEMY 14 · LES NOMMÉS · PRIME 11 — 19 DÉCEMBRE",
+  "leaderNote": "No nommés yet for prime 11 — the Open Poll asks who least deserves nomination. Fan votes only; the official vote is a paid SMS to 71500, France only.",
+  "pollType": "sa14",
+  "question": "Qui ne mérite pas d'être nommé — who least deserves nomination this week?",
+  "textOptions": [
+    {
+      "id": "cameron",
+      "label": "Cameron",
+      "sub": "26 · Cerin — sondage leader of the December nommés",
+      "image": "/assets/bb-staracademy14/cameron.webp"
+    },
+    {
+      "id": "zoe",
+      "label": "Zoé",
+      "sub": "19 · Rueil-Malmaison — second in both sondages",
+      "image": "/assets/bb-staracademy14/zoe.webp"
+    },
+    {
+      "id": "felix",
+      "label": "Félix",
+      "sub": "18 · Québec — saved by the public at primes 5, 9 and 10",
+      "image": "/assets/bb-staracademy14/felix.webp"
+    },
+    {
+      "id": "maud",
+      "label": "Maud",
+      "sub": "20 · Sérent — saved by the public on 11 December",
+      "image": "/assets/bb-staracademy14/maud.webp"
+    },
+    {
+      "id": "melina",
+      "label": "Mélina",
+      "sub": "22 · Florac — survived prime 10 despite last place in sondages",
+      "image": "/assets/bb-staracademy14/melina.webp"
+    },
+    {
+      "id": "isabella",
+      "label": "Isabella",
+      "sub": "20 · Ris-Orangis — tour-qualified without a public vote",
+      "image": "/assets/bb-staracademy14/isabella.webp"
+    },
+    {
+      "id": "leeloo",
+      "label": "Leeloo",
+      "sub": "24 · Franco-Belgian — tour-qualified via the évaluation marathon",
+      "image": "/assets/bb-staracademy14/leeloo.webp"
+    },
+    {
+      "id": "noemie",
+      "label": "Noémie",
+      "sub": "23 · Saint-Justin — tour-qualified via the Top 3 battle",
+      "image": "/assets/bb-staracademy14/noemie.webp"
+    }
+  ],
+  "voteDistribution": {
+    "cameron": 3853,
+    "zoe": 3608,
+    "felix": 3046,
+    "maud": 2949,
+    "melina": 2708,
+    "isabella": 3430,
+    "leeloo": 3228,
+    "noemie": 2970
+  },
+  "dangerIds": [],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Star Academy 14 nominations: no nommés yet for prime 11 on 19 December 2026, the full nomination history prime by prime from Elija to Kylian, how évaluations and immunité work, and who is at risk this week.",
+  "factCardsTitle": "📊 The Tally at a Glance",
+  "factCards": [
+    {
+      "name": "The Ranking Today",
+      "rows": [
+        [
+          "Leader",
+          "No nommés yet for prime 11"
+        ],
+        [
+          "Last updated",
+          "Saturday, 12 December 2026"
+        ],
+        [
+          "This tally",
+          "VisitBest Open Poll — free fan votes, sentiment only"
+        ],
+        [
+          "Official percentages",
+          "Not published live"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "gran-hermano-vip-9-voting-tally",
+  "image": "/assets/bb-ghvip9/cover-voting.jpg",
+  "title": "Gran Hermano VIP 9 Voting Tally — Clasificación Hoy, Who Is Most Wanted Out | VisitBest",
+  "h1": "Gran Hermano VIP 9 Voting Tally — La Clasificación de Hoy",
+  "lead": "The live tally board for Gran Hermano VIP 9: the four nominados ranked by how strongly fans want each expulsado in the VisitBest Open Poll. Pipi Estrada leads the evict tally; the favourite Gianmarco Onestini polls safest. The official vote is free, vote-to-evict, in the Mediaset Infinity app — Telecinco publishes no live percentages.",
+  "heroBadge": "GH VIP 9 · CLASIFICACIÓN · VOTO PARA EXPULSAR",
+  "leaderNote": "Pipi Estrada leads the evict tally — the nominado fans most want out. Fan votes only, never the official Mediaset result.",
+  "pollType": "ghvip9",
+  "question": "Who should be expulsado — who leads the evict tally today?",
+  "textOptions": [
+    {
+      "id": "pipi-estrada",
+      "label": "Pipi Estrada",
+      "sub": "Nominado by the briefcase swap — Raquel Bollo replaced Náyades with him",
+      "image": "/assets/bb-ghvip9/pipi-estrada.webp"
+    },
+    {
+      "id": "raquel-mosquera",
+      "label": "Raquel Mosquera",
+      "sub": "Nominada — first saved in round 1, now facing the vote",
+      "image": "/assets/bb-ghvip9/raquel-mosquera.webp"
+    },
+    {
+      "id": "lia-romero",
+      "label": "Lía Romero",
+      "sub": "Nominada — surprise launch-night entry, nurse & model"
+    },
+    {
+      "id": "gianmarco-onestini",
+      "label": "Gianmarco Onestini",
+      "sub": "Nominado — won the first eviction duel, the favourite in danger",
+      "image": "/assets/bb-ghvip9/gianmarco-onestini.webp"
+    }
+  ],
+  "voteDistribution": {
+    "pipi-estrada": 8738,
+    "raquel-mosquera": 6921,
+    "lia-romero": 5718,
+    "gianmarco-onestini": 4414
+  },
+  "dangerIds": [
+    "pipi-estrada"
+  ],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Gran Hermano VIP 9 voting tally and clasificación today: Pipi Estrada most wanted out ahead of Raquel Mosquera and Lía Romero, Gianmarco safest, in the VisitBest Open Poll — with the honest note that Telecinco publishes no live percentages.",
+  "factCardsTitle": "📊 The Tally at a Glance",
+  "factCards": [
+    {
+      "name": "The Ranking Today",
+      "rows": [
+        [
+          "Leader",
+          "Pipi Estrada"
+        ],
+        [
+          "Last updated",
+          "Saturday, 12 December 2026"
+        ],
+        [
+          "This tally",
+          "VisitBest Open Poll — free fan votes, sentiment only"
+        ],
+        [
+          "Official percentages",
+          "Not published live"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "big-brother-vip-kosova-5-voting-tally",
+  "image": "/assets/bb-kosova5/cover-voting.jpg",
+  "title": "Big Brother VIP Kosova 5 Voting Tally — Klasifikimi Sot, Ranking Today | VisitBest",
+  "h1": "Big Brother VIP Kosova 5 Voting Tally — Klasifikimi i Votimit Sot",
+  "lead": "The live tally board for Big Brother VIP Kosova 5: the Prime 13 six ranked by save votes in the VisitBest Open Poll, Nichi leading and Sharr Braina last — exactly how the official vote fell before Antoneta's card reversed his eviction. 18 housemates remain; next nominations pending. Klan Kosova publishes no live percentages.",
+  "heroBadge": "BBVK 5 · KLASIFIKIMI · PRIME 13 TALLY",
+  "leaderNote": "Nichi leads the tally — fan votes only, never the official Klan Kosova result. Sharr was last here and last in the official vote, then saved by Antoneta's card.",
+  "pollType": "bbvk5",
+  "question": "Who leads the save tally in Big Brother VIP Kosova 5 today?",
+  "textOptions": [
+    {
+      "id": "nichi",
+      "label": "Bleon “Nichi” Krasniqi",
+      "sub": "Automatically nominated for rule-breaking · Viewers' Favourite twice",
+      "image": "/assets/bb-kosova5/nichi-krasniqi.webp"
+    },
+    {
+      "id": "shqiponja-mustafaj",
+      "label": "Shqiponja Mustafaj",
+      "sub": "Automatically nominated for rule-breaking",
+      "image": "/assets/bb-kosova5/shqiponja-mustafaj.webp"
+    },
+    {
+      "id": "anjeza-gubetini",
+      "label": "Anjeza Gubetini",
+      "sub": "Faces every regular eviction — survived them all so far",
+      "image": "/assets/bb-kosova5/anjeza-gubetini.webp"
+    },
+    {
+      "id": "akil-varfi",
+      "label": "Akil Varfi",
+      "sub": "Automatically nominated for rule-breaking",
+      "image": "/assets/bb-kosova5/akil-varfi.webp"
+    },
+    {
+      "id": "fuego-elshani",
+      "label": "Ensar “Fuego” Elshani",
+      "sub": "Automatically nominated for rule-breaking",
+      "image": "/assets/bb-kosova5/fuego-elshani.webp"
+    },
+    {
+      "id": "sharr-braina",
+      "label": "Sharr Braina",
+      "sub": "Automatically nominated — last in the captain public vote",
+      "image": "/assets/bb-kosova5/sharr-braina.webp"
+    }
+  ],
+  "voteDistribution": {
+    "nichi": 6702,
+    "shqiponja-mustafaj": 5690,
+    "anjeza-gubetini": 5044,
+    "akil-varfi": 3729,
+    "fuego-elshani": 2562,
+    "sharr-braina": 2064
+  },
+  "dangerIds": [
+    "sharr-braina"
+  ],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Big Brother VIP Kosova 5 voting tally and klasifikimi today: Nichi leads the Prime 13 six ahead of Shqiponja and Anjeza, Sharr last before Antoneta's card saved him, in the VisitBest Open Poll.",
+  "factCardsTitle": "📊 The Tally at a Glance",
+  "factCards": [
+    {
+      "name": "The Ranking Today",
+      "rows": [
+        [
+          "Leader",
+          "Nichi"
+        ],
+        [
+          "Last updated",
+          "Saturday, 12 December 2026"
+        ],
+        [
+          "This tally",
+          "VisitBest Open Poll — free fan votes, sentiment only"
+        ],
+        [
+          "Official percentages",
+          "Not published live"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "a-fazenda-18-voting-tally",
+  "image": "/assets/bb-fazenda18/cover-voting.jpg",
+  "title": "A Fazenda 18 Voting Tally — Parcial Hoje, Turbo Roças Ranking | VisitBest",
+  "h1": "A Fazenda 18 Voting Tally — A Parcial da Votação Hoje",
+  "lead": "The live tally board for A Fazenda 18: the Top 10 ranked by stay votes in the VisitBest Open Poll as the turbo endgame begins — Serginho leading by a distance, Renata in the danger seat. Double eliminations on 13, 14 and 15 December, grande final Thursday 17 December. The official vote is free on R7, Brazil only; no live percentages are published.",
+  "heroBadge": "A FAZENDA 18 · PARCIAL · TURBO ROÇAS",
+  "leaderNote": "Serginho leads the stay tally — fan votes only, never the official R7 result. Renata is in the danger seat heading into the double eliminations.",
+  "pollType": "fazenda18",
+  "question": "Quem fica — who leads the stay tally in A Fazenda 18 today?",
+  "textOptions": [
+    {
+      "id": "sergio-hondjakoff",
+      "label": "Sérgio Hondjakoff",
+      "sub": "Serginho — the enquete favourite heading into the turbo Roças",
+      "image": "/assets/bb-fazenda18/serginho-hondjakoff.webp"
+    },
+    {
+      "id": "maira-charken",
+      "label": "Maíra Charken",
+      "sub": "Stayed in the 12th Roça · topped the 11th Roça save with 37.78%",
+      "image": "/assets/bb-fazenda18/maira-charken.webp"
+    },
+    {
+      "id": "ariela-carasso",
+      "label": "Ariela Carasso",
+      "sub": "Stayed in the 12th Roça · survived two straight Roças",
+      "image": "/assets/bb-fazenda18/ariela-carasso.webp"
+    },
+    {
+      "id": "alfredo-amaral",
+      "label": "Alfredo Amaral",
+      "sub": "Serginho's closest ally · former Fazendeiro",
+      "image": "/assets/bb-fazenda18/alfredo-amaral.webp"
+    },
+    {
+      "id": "eduarda-braum",
+      "label": "Eduarda Braum",
+      "sub": "Duda — survived three Roças",
+      "image": "/assets/bb-fazenda18/eduarda-braum.webp"
+    },
+    {
+      "id": "fran-almeida",
+      "label": "Fran Almeida",
+      "sub": "Fran Grossi — topped a recent Roça partial with 48.5%",
+      "image": "/assets/bb-fazenda18/fran-almeida.webp"
+    },
+    {
+      "id": "mayk-leao",
+      "label": "Mayk Leão",
+      "sub": "Won the last Prova do Fazendeiro · never faced a public vote yet",
+      "image": "/assets/bb-fazenda18/mayk-leao.webp"
+    },
+    {
+      "id": "darlin-ferrattry",
+      "label": "Darlin Ferrattry",
+      "sub": "The house's biggest late-game fighter",
+      "image": "/assets/bb-fazenda18/darlin-ferrattry.webp"
+    },
+    {
+      "id": "tina-calamba",
+      "label": "Tina Calamba",
+      "sub": "Quiet game, still standing in the Top 10",
+      "image": "/assets/bb-fazenda18/tina-calamba.webp"
+    },
+    {
+      "id": "renata-del-bianco",
+      "label": "Renata Del Bianco",
+      "sub": "Former Fazendeira · lowest in the favouritism enquetes"
+    }
+  ],
+  "voteDistribution": {
+    "sergio-hondjakoff": 6068,
+    "maira-charken": 4215,
+    "ariela-carasso": 3889,
+    "alfredo-amaral": 2701,
+    "eduarda-braum": 2321,
+    "fran-almeida": 2009,
+    "mayk-leao": 1636,
+    "darlin-ferrattry": 1269,
+    "tina-calamba": 971,
+    "renata-del-bianco": 713
+  },
+  "dangerIds": [
+    "renata-del-bianco"
+  ],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "A Fazenda 18 voting tally and parcial hoje: Serginho leads the Top 10 stay ranking ahead of Maíra and Ariela, Renata in danger, through the turbo double eliminations to the 17 December final — VisitBest Open Poll.",
+  "factCardsTitle": "📊 The Tally at a Glance",
+  "factCards": [
+    {
+      "name": "The Ranking Today",
+      "rows": [
+        [
+          "Leader",
+          "Serginho"
+        ],
+        [
+          "Last updated",
+          "Saturday, 12 December 2026"
+        ],
+        [
+          "This tally",
+          "VisitBest Open Poll — free fan votes, sentiment only"
+        ],
+        [
+          "Official percentages",
+          "Not published live"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "iifa-2027-voting-tally",
+  "image": "/assets/bb-iifa2027/cover-voting.jpg",
+  "title": "IIFA 2027 Voting Tally — Who Is Leading Best Actor Today? | VisitBest",
+  "h1": "IIFA 2027 Voting Tally — Who Is Leading Today?",
+  "lead": "The live tally board for IIFA 2027: the Best Actor nominees ranked in the VisitBest Open Poll, Ranveer Singh leading Ranbir Kapoor six weeks before the Abu Dhabi ceremony on 22–23 January 2027. Official voting is live at gv2027.iifa.com and blends industry and public votes; IIFA publishes no live percentages.",
+  "heroBadge": "IIFA 2027 · VOTING TALLY · ABU DHABI 22–23 JAN",
+  "leaderNote": "Ranveer Singh leads the Best Actor tally, ahead of Ranbir Kapoor — fan votes only. Official voting is at gv2027.iifa.com.",
+  "pollType": "iifa27",
+  "question": "Who is leading the IIFA 2027 Best Actor tally today?",
+  "textOptions": [
+    {
+      "id": "ranveer-singh",
+      "label": "Ranveer Singh",
+      "sub": "Dhurandhar The Revenge — defending IIFA Best Actor champion",
+      "image": "/assets/bb-iifa2027/ranveer-singh.webp"
+    },
+    {
+      "id": "ranbir-kapoor",
+      "label": "Ranbir Kapoor",
+      "sub": "Ramayana — the year's biggest worldwide grosser",
+      "image": "/assets/bb-iifa2027/ranbir-kapoor.webp"
+    },
+    {
+      "id": "ajay-devgn",
+      "label": "Ajay Devgn",
+      "sub": "Drishyam The Conclusion — Vijay Salgaonkar returns",
+      "image": "/assets/bb-iifa2027/ajay-devgn.webp"
+    },
+    {
+      "id": "pankaj-tripathi",
+      "label": "Pankaj Tripathi",
+      "sub": "Mirzapur The Movie — also hosting the Digital Awards",
+      "image": "/assets/bb-iifa2027/pankaj-tripathi.webp"
+    },
+    {
+      "id": "rajkummar-rao",
+      "label": "Rajkummar Rao",
+      "sub": "Prahaar — as prosecutor Ujjwal Nikam",
+      "image": "/assets/bb-iifa2027/rajkummar-rao.webp"
+    },
+    {
+      "id": "emraan-hashmi",
+      "label": "Emraan Hashmi",
+      "sub": "Awarapan 2 — Shivam Pandit returns",
+      "image": "/assets/bb-iifa2027/emraan-hashmi.webp"
+    }
+  ],
+  "voteDistribution": {
+    "ranveer-singh": 6096,
+    "ranbir-kapoor": 5680,
+    "ajay-devgn": 4064,
+    "pankaj-tripathi": 3637,
+    "rajkummar-rao": 3317,
+    "emraan-hashmi": 2997
+  },
+  "dangerIds": [],
+  "openedDate": "12 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "IIFA 2027 voting tally: Ranveer Singh leads Ranbir Kapoor in the Best Actor fan ranking ahead of the Abu Dhabi ceremony on 22–23 January 2027, with the Gulf diaspora angle and official voting at gv2027.iifa.com.",
+  "factCardsTitle": "📊 The Tally at a Glance",
+  "factCards": [
+    {
+      "name": "The Ranking Today",
+      "rows": [
+        [
+          "Leader",
+          "Ranveer Singh"
+        ],
+        [
+          "Last updated",
+          "Saturday, 12 December 2026"
+        ],
+        [
+          "This tally",
+          "VisitBest Open Poll — free fan votes, sentiment only"
+        ],
+        [
+          "Official percentages",
+          "Not published live"
+        ]
+      ]
+    }
+  ]
+}
 ];
 
 export const pollBySlug = new Map(polls.map((p) => [p.slug, p]));
@@ -5814,12 +6379,14 @@ function renderPollPills(currentSlug) {
     ["big-brother-vip-kosova-5-contestants", "👥 BBVK 5 Contestants"],
     ["big-brother-vip-kosova-5-evictions", "🚪 BBVK 5 Evictions"],
     ["big-brother-vip-kosova-5-winner-prediction", "🏆 BBVK 5 Winner Prediction"],
+    ["big-brother-vip-kosova-5-voting-tally", "📊 BBVK 5 Klasifikimi"],
     ["big-brother-vip-albania-6", "🇦🇱 BBVA 6"],
     ["big-brother-vip-albania-6-contestants", "👥 BBVA 6 Contestants"],
     ["big-brother-vip-albania-winners", "🏆 BBVA Winners"],
     ["big-brother-australia-17-winner", "🇦🇺 BB Australia 17 Winner"],
     ["a-fazenda-18-voting", "🇧🇷 A Fazenda 18 Voting"],
     ["a-fazenda-18-winner-prediction", "🏆 A Fazenda 18 Prediction"],
+    ["a-fazenda-18-voting-tally", "📊 A Fazenda 18 Parcial"],
     ["big-brother-portugal-all-stars", "🇵🇹 BB All Stars Portugal"],
     ["big-brother-portugal-all-stars-winner-prediction", "🏆 BB Portugal Prediction"],
     ["gran-hermano-uruguay-1-winner-prediction", "🇺🇾 GH Uruguay Prediction"],
@@ -5846,6 +6413,7 @@ function renderPollPills(currentSlug) {
     ["gran-hermano-vip-9-contestants", "👥 GH VIP 9 Contestants"],
     ["gran-hermano-vip-9-evictions", "🚪 GH VIP 9 Evictions"],
     ["gran-hermano-vip-9-winner-prediction", "🏆 GH VIP 9 Winner Prediction"],
+    ["gran-hermano-vip-9-voting-tally", "📊 GH VIP 9 Clasificación"],
     ["bigg-boss-17-winner-2024-vote-list", "🏆 BB17 Vote List"],
     ["bigg-boss-17-voting", "🗳️ Bigg Boss 17 Voting"],
     ["bigg-boss-19-voting", "🗳️ Bigg Boss 19 Voting"],
@@ -5882,10 +6450,13 @@ function renderPollPills(currentSlug) {
     ["the-voice-france-16-winner-prediction", "🏆 The Voice Gagnant"],
     ["les-traitres-7", "🕵️ Les Traîtres 7"],
     ["les-traitres-7-winner-prediction", "🏆 Les Traîtres Gagnant"],
+    ["star-academy-14-voting-tally", "📊 Star Academy Sondage"],
+    ["star-academy-14-nominations", "📝 Star Academy Nommés"],
     ["iifa-2027", "🎬 IIFA 2027"],
     ["iifa-2027-voting", "🗳️ IIFA 2027 Voting"],
     ["iifa-2027-winner-prediction", "🏆 IIFA 2027 Prediction"],
     ["iifa-2027-nominees", "📋 IIFA 2027 Nominees"],
+    ["iifa-2027-voting-tally", "📊 IIFA 2027 Tally"],
     ["big-brother-vip-albania-6-voting", "🗳️ Albania 6 Votimi"],
     ["big-brother-vip-albania-6-winner-prediction", "🏆 Kush Fiton?"],
     ["big-brother-vip-albania-6-evictions", "🚪 Kush Del?"],
@@ -13135,7 +13706,7 @@ function renderPbb3NominationsFaq() {
   ]);
 }
 
-const BBVK5_SLUGS = ["big-brother-vip-kosova-5", "big-brother-vip-kosova-5-voting", "big-brother-vip-kosova-5-contestants", "big-brother-vip-kosova-5-evictions", "big-brother-vip-kosova-5-winner-prediction"];
+const BBVK5_SLUGS = ["big-brother-vip-kosova-5", "big-brother-vip-kosova-5-voting", "big-brother-vip-kosova-5-contestants", "big-brother-vip-kosova-5-evictions", "big-brother-vip-kosova-5-winner-prediction", "big-brother-vip-kosova-5-voting-tally"];
 
 const BBVK5_PROFILES = [
   { name: "Bleon “Nichi” Krasniqi", photo: "/assets/bb-kosova5/nichi-krasniqi.webp", age: 23, known: "Rapper", entered: "Day 1", exited: "—", status: "In the house — survived the Prime 13 vote", note: "One of the three housemates who entered a day early, on 29 October. Nichi is the season's most proven public favourite: the viewers named him their favourite on Day 12 and again on Day 19, the only housemate to top that vote twice. Nichi was automatically nominated for rule-breaking in the Prime 13 round and survived the vote." },
@@ -14071,7 +14642,7 @@ function renderBbva6WinnersFaq() {
   ]);
 }
 
-const GHVIP9_SLUGS = ["gran-hermano-vip-9", "gran-hermano-vip-9-voting", "gran-hermano-vip-9-contestants", "gran-hermano-vip-9-evictions", "gran-hermano-vip-9-winner-prediction"];
+const GHVIP9_SLUGS = ["gran-hermano-vip-9", "gran-hermano-vip-9-voting", "gran-hermano-vip-9-contestants", "gran-hermano-vip-9-evictions", "gran-hermano-vip-9-winner-prediction", "gran-hermano-vip-9-voting-tally"];
 
 const GHVIP9_PROFILES = [
   { name: "Gianmarco Onestini", photo: "/assets/bb-ghvip9/gianmarco-onestini.webp", age: 30, known: "Italian reality star — GH VIP 7 alumnus", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house — won the first eviction duel; nominated this week", note: "Italian reality star, brother of Luca Onestini, returning after GH VIP 7. Gianmarco was nominated in the five-way first round, survived the saves, and won the season's first eviction duel head-to-head: on 3 December the public evicted Cristina Porta with 55.1% of the vote to evict against his 44.9% — a proven public vote behind him. He is among the confirmed new nominados after the 10 December gala." },
@@ -14748,7 +15319,7 @@ function renderBbau17EvictedProfiles() {
       </div>`).join("");
 }
 
-const FAZENDA18_SLUGS = ["a-fazenda-18-voting", "a-fazenda-18-winner-prediction"];
+const FAZENDA18_SLUGS = ["a-fazenda-18-voting", "a-fazenda-18-winner-prediction", "a-fazenda-18-voting-tally"];
 
 const FAZENDA18_PROFILES = [
   { name: "Sérgio Hondjakoff", photo: "/assets/bb-fazenda18/serginho-hondjakoff.webp", age: 42, known: "Actor — \"Serginho\", the enquete favourite", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game — holds the last Lampião do Poder", note: "The season's story: a former teen-soap star (\"Cabeção\" of Malhação fame) whose comeback arc, three Lampião wins and repeated Roça survival have made him the runaway enquete favourite — 62.30% in Notícias da TV's late-November favouritism poll. His season has also carried its most serious controversy: in September, Ana Bruna accused him of inappropriate behaviour in the Aponta Peão dynamic and Galisteu formally warned him on air (he denied intent; production said no expulsion case at that time). The episode did not dent his polling." },
@@ -24858,7 +25429,7 @@ export function renderDebateStripBySlug(slug) {
 }
 
 
-const SA14_SLUGS = ["star-academy-14", "star-academy-14-winner-prediction", "star-academy-14-voting", "star-academy-14-contestants", "star-academy-14-eliminations"];
+const SA14_SLUGS = ["star-academy-14", "star-academy-14-winner-prediction", "star-academy-14-voting", "star-academy-14-contestants", "star-academy-14-eliminations", "star-academy-14-voting-tally", "star-academy-14-nominations"];
 
 const SA14_REMAINING = [
   { name: "Cameron", photo: "/assets/bb-staracademy14/cameron.webp", known: "26 · Cerin (Ain) — the oldest of the promo", role: "Still in — saved by the public, prime 10", note: "A Beaux-Arts graduate and barman who taught himself to sing, Cameron has become the public's favourite: he topped both December sondages of the nommés (20.04% for Stars-Actu, 26.16% for EstimationsTV), won immunité for prime 9 in the battle against Félix, and was chosen by viewers to duet with Eddy de Pretto at the NRJ Music Awards. Season 12 winner Marine has named him her pick to win. His own words show the pressure: « J'ai l'impression de ne pas évoluer… toujours juste le mec moyen » — I feel like I'm not progressing, always just the average guy." },
@@ -25187,7 +25758,7 @@ function renderSa14EliminationsFaq() {
 }
 
 
-const IIFA27_SLUGS = ["iifa-2027", "iifa-2027-voting", "iifa-2027-winner-prediction", "iifa-2027-nominees"];
+const IIFA27_SLUGS = ["iifa-2027", "iifa-2027-voting", "iifa-2027-winner-prediction", "iifa-2027-nominees", "iifa-2027-voting-tally"];
 
 const IIFA27_PROFILES = [
   { name: "Ranveer Singh", photo: "/assets/bb-iifa2027/ranveer-singh.webp", known: "Best Actor nominee — Dhurandhar The Revenge", role: "Leading Role (Male) · defending champion", note: "Ranveer Singh won IIFA Best Actor at the 2026 awards for Dhurandhar and is nominated again for the sequel — a back-to-back defence no actor manages often. Dhurandhar The Revenge is India's most-searched film of 2026 and carries 12 nominations, which makes him the man to beat in the public half of the vote." },
@@ -26196,6 +26767,203 @@ function renderFactCards(poll) {
   </section>`;
 }
 
+// ===== Pack 602: tally/nominations expansion (delimited block) =====
+function p602Faq(title, items) {
+  return `<section class="bb-section"><div class="bb-section-head"><div><p class="eyebrow">FAQ</p><h2>${title}</h2></div></div>${items.map(([q, a]) => `<div class="bb-faq-item"><h3>${q}</h3><p>${a}</p></div>`).join("")}</section>`;
+}
+function p602Profiles(poll, heading) {
+  return storySection("Profiles", heading, poll.textOptions.map((o, i) => `<div class="bb-profile"><h3>${i + 1}. ${o.label}</h3><p class="bb-placing">${o.sub || ""}</p>${o.image ? renderStoryPhoto(o.image, o.label, `${o.label}`) : ""}<p>${o.label} sits on <strong>${poll.voteDistribution[o.id].toLocaleString("en-IN")} Open Poll votes</strong> on this tally board. That number is VisitBest fan sentiment, seeded in proportion to this show's voting poll and updated as readers vote — it is not an official count, and no official percentage is published live for this vote. Watch this number against the standings table above: movement here between galas is the earliest signal of a storyline turning, a fanbase mobilising, or a twist landing — and because the board re-bases to each new set of nominees, today's profile position is the baseline tomorrow's race is measured from.</p></div>`).join(""));
+}
+function renderP602Sections(poll) {
+  if (poll.slug === "star-academy-14-voting-tally") return (
+    storySection("Sondage — Classement du Jour", "Star Academy voting tally: the ranking today",
+      `<p>This is the live tally board for <strong>Star Academy 14</strong>: the eight remaining élèves ranked the way fans are voting in the VisitBest Open Poll — the <em>sondage</em> and <em>classement</em> French fans search for every day of the week. <strong>Cameron leads the tally</strong>, exactly as he led both published December sondages of the nommés (20.04% for Stars-Actu and 26.16% for EstimationsTV before prime 10), with Zoé second in both. TF1 publishes <strong>no official percentages</strong> — the official vote is a paid SMS to 71500 from France métropolitaine only, and Nikos Aliagas reveals only who is saved, never the numbers. So this board is honestly labelled: it is the VisitBest Open Poll tally, free and worldwide, seeded in proportion to our <a href="/star-academy-14-voting/">Star Academy voting poll</a> and refreshed as readers vote. Last updated Saturday, 12 December 2026, the morning after prime 10, when Kylian was éliminé at the doors of the tournée and the eight tour élèves were confirmed.</p>
+      <div class="table-scroll"><table class="bb-leaderboard-table"><thead><tr><th>Élève</th><th>Open Poll tally</th><th>December sondage evidence</th><th>Reading</th></tr></thead><tbody>
+      <tr><td><strong>Cameron</strong></td><td>Leader</td><td>1st in both sondages</td><td>The gagnant favourite</td></tr>
+      <tr><td><strong>Zoé</strong></td><td>2nd</td><td>2nd in both sondages</td><td>Safe, chasing</td></tr>
+      <tr><td><strong>Isabella</strong></td><td>3rd</td><td>Not polled — tour-qualified</td><td>Critics' #1, public untested</td></tr>
+      <tr><td><strong>Leeloo</strong></td><td>4th</td><td>Not polled — tour-qualified</td><td>Marathon winner</td></tr>
+      <tr><td><strong>Noémie</strong></td><td>5th</td><td>Not polled — tour-qualified</td><td>Steadiest record</td></tr>
+      <tr><td><strong>Félix</strong></td><td>6th</td><td>Middle pack, saved prime 10</td><td>Québec cannot vote officially</td></tr>
+      <tr><td><strong>Maud</strong></td><td>7th</td><td>Middle pack, saved prime 10</td><td>Needs a standout prime</td></tr>
+      <tr><td><strong>Mélina</strong></td><td>8th</td><td>Last in both — survived anyway</td><td>The sondage-proof élève</td></tr>
+      </tbody></table></div>
+      <p>Read the board with the prime 10 lesson in mind: both sondages placed Mélina last of the six nommés, and she was saved first on the night while Kylian — fifth in both — went home. Fan tallies measure noise as well as love, and a motivated fanbase voting by paid SMS is not the same animal as a free online sondage. That is why this page shows the Open Poll ranking, the published sondage evidence and the official mechanism side by side, and never merges them into one invented percentage.</p>`) +
+    storySection("Comment Voter", "How the official vote works — and who is locked out",
+      `<p>The official Star Academy vote is a <strong>paid, France-only SMS vote to save</strong>. When the nommés are announced in the weekday quotidienne, each is assigned a number; you text that number to <strong>71500</strong> or call <strong>3480</strong>, at <strong>€0.99 per vote plus the price of the SMS or call</strong>, with reported caps of 49 votes per day per line and 199 per round. There is no free vote and no app vote — the TF1+ button only prepares the same premium SMS. Voting closes live during the prime when Nikos Aliagas stops the counters, and since prime 9 the public vote alone decides: the élèves no longer save one of their own.</p>
+      <p>The lockout matters for reading any tally. Belgium, Switzerland and Québec cannot vote officially, because TF1's interactive games fall under French regulation and French short codes do not work from foreign operators. Brieuc, the Belgian élève, was éliminé on 5 December while his mother crowdfunded French proxy votes; Leeloo is Franco-Belgian and Félix is the first Québécois in the French show's history, so both play the rest of the season without a home vote. A free worldwide Open Poll therefore flatters exactly the élèves the official vote cannot hear — one more reason this board is labelled sentiment, not a forecast.</p>
+      <p>The next prime is <strong>prime 11 on Saturday, 19 December 2026</strong>. The nommés will be set by the week's évaluations and announced in the quotidienne; the <a href="/star-academy-14-nominations/">nominations page</a> tracks that process, and this tally re-bases to the nommés as soon as they are named. The finale date has not been announced.</p>`) +
+    storySection("Le Classement en Contexte", "What the tally has told us so far this season",
+      `<p>December has given the classement a clear shape. Cameron topped both sondages of the prime 10 nommés and was saved by the public; Zoé was second in both and survived the final face-to-face with Kylian; Maud and Félix sat in the middle pack of both polls and were saved in the middle of the night; Mélina was last in both and was saved first — the single most instructive result of the season for anyone reading estimations. Meanwhile the three élèves who never faced the December public vote — Isabella (17.2/20 tableau on Carmen), Noémie (Top 3 battle winner) and Leeloo (évaluation marathon winner) — qualified for the tournée on teachers' marks alone, so their true public strength is the great unknown of the run-in. Le Figaro's critics rank Isabella first of the promo and Zoé third; season 12 winner Marine has named Cameron her pick to win.</p>
+      <p>That split — public favourite, critics' favourite, teachers' favourites — is exactly what a daily tally page is for. The Open Poll above moves with every reader vote; the standings table and voting graph under it show the same board three ways; and the country graph shows where this audience votes from, which for Star Academy is heavily France with Belgium, Switzerland, Canada and the francophone diaspora behind it. Follow the full set: the <a href="/star-academy-14/">Star Academy hub</a>, <a href="/star-academy-14-winner-prediction/">qui sera le gagnant</a>, <a href="/star-academy-14-contestants/">les candidats</a> and <a href="/star-academy-14-eliminations/">les éliminés</a>.</p>`) +
+    storySection("Les Huit Élèves", "The eight remaining élèves, profiled", renderSa14ProfileBlocks(SA14_REMAINING, 0))
+  );
+  if (poll.slug === "star-academy-14-nominations") return (
+    storySection("Les Nommés", "Star Academy nominations: who is nommé this week?",
+      `<p>As of Saturday, 12 December 2026, <strong>no élèves are nommés yet for prime 11</strong>. Prime 10 on Friday, 11 December closed the tournée race — Kylian was éliminé, and Cameron, Zoé, Maud, Félix and Mélina were saved by the public to join the already-qualified Isabella, Noémie and Leeloo as the eight tour élèves. The eight are back at the château for a new week of cours and évaluations, and the next nommés will be announced in the weekday quotidienne once the teachers have marked the week's performances. The next prime is <strong>prime 11 on Saturday, 19 December 2026</strong> on TF1. This page is updated the moment the nommés are named — until then, the Open Poll above asks the question fans are already arguing about: which of the eight least deserves to be nommé?</p>
+      <p>That honesty matters, because nomination-week search traffic is full of invented lists. The mechanism, though, is fixed and worth knowing before the names land: élèves are marked in évaluations across chant, danse, théâtre and expression scénique; the lowest marks — or the losers of that week's battles and marathons — become the nommés; the public then votes to save by paid SMS to 71500, France métropolitaine only; and since prime 9 there is no élèves' save to rescue anyone. The <a href="/star-academy-14-voting-tally/">voting tally</a> carries the daily classement, and the <a href="/star-academy-14-voting/">voting page</a> explains the SMS vote step by step.</p>`) +
+    storySection("Historique des Nominations", "Every nomination round of the season so far",
+      `<div class="table-scroll"><table class="bb-leaderboard-table"><thead><tr><th>Prime</th><th>Nommés</th><th>Saved</th><th>Éliminé</th></tr></thead><tbody>
+      <tr><td><strong>Prime 3 — 24 Oct</strong></td><td>Brieuc, Elija, Zoé</td><td>Zoé (public), Brieuc (élèves)</td><td>Elija</td></tr>
+      <tr><td><strong>Prime 4 — 31 Oct</strong></td><td>Antoine, Maud, Ydriss</td><td>Maud (public), Ydriss (élèves)</td><td>Antoine</td></tr>
+      <tr><td><strong>Prime 5 — 6 Nov</strong></td><td>Amel, Félix, Morgan</td><td>Félix (public), Amel (élèves)</td><td>Morgan</td></tr>
+      <tr><td><strong>Prime 6 — 14 Nov</strong></td><td>Team week — red team nommées</td><td>Noémie (public), Leeloo (teachers), Amel (élèves)</td><td>Tracy</td></tr>
+      <tr><td><strong>Prime 7 — 20 Nov</strong></td><td>Amel, Kylian, Ydriss</td><td>Kylian (public), Ydriss (élèves)</td><td>Amel</td></tr>
+      <tr><td><strong>Prime 8 — 28 Nov</strong></td><td>Face-à-face duels</td><td>Isabella beat Ydriss in duel</td><td>Ydriss</td></tr>
+      <tr><td><strong>Prime 9 — 5 Dec</strong></td><td>Brieuc, Félix, Kylian</td><td>Félix and Kylian (public only)</td><td>Brieuc</td></tr>
+      <tr><td><strong>Prime 10 — 11 Dec</strong></td><td>Cameron, Félix, Kylian, Maud, Mélina, Zoé</td><td>Mélina, Cameron, Félix, Maud, Zoé (public)</td><td>Kylian</td></tr>
+      </tbody></table></div>
+      <p>Two structural changes run through that table. First, the élèves' save — the house rescuing one nommé each week — shaped primes 3 to 7, repeatedly protecting Ydriss and Amel, and its removal from prime 9 made the public vote absolute: Brieuc fell at the first public-only prime, and Kylian at the second. Second, immunité has been the season's real currency: Isabella (primes 1 and 3, then the 17.2/20 Carmen tableau), Zoé (primes 5 and 7 back to back), Noémie (prime 4, unanimous teachers, then the Top 3 battle) and Leeloo (the three-day évaluation marathon) all converted teachers' marks into safety, and the three tournée places decided without a public vote went to exactly those élèves. Khalil's abandon on 14 October, which cancelled that week's nominations entirely, is the one round that never happened.</p>`) +
+    storySection("Qui Risque la Nomination ?", "Who is at risk in the prime 11 évaluations?",
+      `<p>On December evidence, the risk map is upside down. Mélina has the lowest sondages and the highest ceiling — Mosimann's first 20/20 of the season in October, then a théâtre évaluation she called « la honte de ma vie » in December — so her nomination risk depends entirely on which Mélina walks into the évaluation room. Maud, mid-pack in both sondages, needs a standout performance to break into the front group. Félix sings with a home audience that cannot vote for him. And the three tour-qualified élèves face a new test: Isabella, Noémie and Leeloo have been protected by immunité and qualification for weeks, and a normal nomination round will ask whether the teachers' favourites are also the public's. Cameron and Zoé, first and second in every December measure, start the week as the safest élèves in the château — though prime 10 proved that safe in the sondages and safe on the night are different things.</p>
+      <p>Follow the week across the set: the <a href="/star-academy-14/">hub</a> for the season at a glance, the <a href="/star-academy-14-voting-tally/">tally</a> for the daily classement, <a href="/star-academy-14-winner-prediction/">qui sera le gagnant</a> for the winner race, <a href="/star-academy-14-contestants/">les candidats</a> for all 17 profiles and <a href="/star-academy-14-eliminations/">les éliminés</a> for every departure from Khalil to Kylian.</p>`) +
+    storySection("Les Huit Élèves", "The eight remaining élèves, profiled", renderSa14ProfileBlocks(SA14_REMAINING, 0))
+  );
+  if (poll.slug === "gran-hermano-vip-9-voting-tally") return (
+    storySection("Clasificación de Hoy", "Gran Hermano VIP 9 voting tally: who is most wanted out?",
+      `<p>This is the live tally board for <strong>Gran Hermano VIP 9</strong>: the four current nominados ranked by how strongly fans want each of them <em>expulsado</em> in the VisitBest Open Poll. The official vote is a <strong>free vote-to-evict in the Mediaset Infinity app</strong>, and Telecinco publishes no live percentages — the only official numbers fans ever see are the duel and save figures revealed on gala nights, like Gianmarco Onestini winning the first eviction duel 44.9% against 55.1%, or Karmele Marchante surviving with just 7.1% of the evict vote. So this board is honestly labelled: the VisitBest Open Poll tally, seeded in proportion to our <a href="/gran-hermano-vip-9-voting/">GH VIP 9 voting poll</a>, updated as readers vote, and never the official result. Last updated Saturday, 12 December 2026.</p>
+      <p><strong>Pipi Estrada leads the evict tally</strong> — the nominado fans most want out — after Raquel Bollo's briefcase swap replaced Náyades Lospitao with him in the nominations. Raquel Mosquera, saved first back in round 1, now faces the vote for real and sits second on this board. Lía Romero, the surprise launch-night entry, is third. And the favourite is in danger: Gianmarco Onestini, the Open Poll's winner-prediction leader, is nominado this week and polls lowest on the evict board — which in a vote-to-evict is exactly where a favourite wants to be. Eleven housemates remain after Paloma González walked on 8 December and Carlos Corbacho became the second expulsado on 10 December.</p>`) +
+    storySection("Cómo Votar", "How the official vote works in Spain",
+      `<p>Official voting is <strong>free and vote-to-evict</strong>: open the Mediaset Infinity app, find the Gran Hermano VIP vote, and choose the nominado you want <em>expulsado</em>. There is no SMS vote and no website vote — pages promising either are not official. The season runs three galas a week with Jorge Javier Vázquez and Ion Aramendi, the prize is €100,000, and the briefcase (<em>maletín</em>) twists — Belén Esteban's maletín in Raquel Bollo's hands, the swap that nominated Pipi — have made this the most mechanically volatile Spanish season in years. Because the vote is to evict, the tally above reads upside down compared with save-vote shows: the top of this board is the danger seat, and the bottom is safety.</p>
+      <p>That inversion is why a daily tally matters here. In a save vote, a quiet housemate drifts out unnoticed; in an evict vote, a loud one is hunted. Pipi's position at the top of this board, Raquel Mosquera's slide from first-saved to second-most-wanted-out, and Gianmarco's protected status at the bottom are the three stories of the week — and the Open Poll, the standings table and the voting graph under it let you watch all three move day by day. The country graph shows where this audience votes from: Spain first, with the Spanish-speaking diaspora behind it.</p>`) +
+    storySection("La Semana en Contexto", "The season so far, and what happens next",
+      `<p>Gran Hermano VIP 9 premiered on 18 November 2026 on Telecinco. Cristina Porta was the first expulsada on 3 December with 55.1% in the duel; Karmele Marchante was saved on 6 December with only 7.1% wanting her out; Paloma González walked on 8 December, day 21; and Carlos Corbacho was expulsado on 10 December, leaving eleven. The current nominados — Pipi Estrada, Lía Romero, Gianmarco Onestini and Raquel Mosquera — were confirmed with the briefcase-swap mechanism that has defined the season's nominations. VisitBest's winner-prediction top five runs Gianmarco, Karmele, Raquel Bollo, Arturo Requejo and Raquel Mosquera, which makes this week's board a genuine stress test: if the favourite can be nominated and still poll safest on an evict tally, the prediction holds; if Pipi's swap-nomination turns into a sympathy save, the whole board flips.</p>
+      <p>Follow the full set: the <a href="/gran-hermano-vip-9/">GH VIP 9 hub</a>, the <a href="/gran-hermano-vip-9-voting/">voting page</a>, <a href="/gran-hermano-vip-9-contestants/">contestants</a>, <a href="/gran-hermano-vip-9-evictions/">evictions</a> and the <a href="/gran-hermano-vip-9-winner-prediction/">winner prediction</a>. This tally re-bases to the new nominados after every gala.</p>`) +
+    storySection("Historial de la Temporada", "Every eviction and walk so far",
+      `<div class="table-scroll"><table class="bb-leaderboard-table"><thead><tr><th>Date</th><th>Event</th><th>Official figure</th></tr></thead><tbody>
+      <tr><td><strong>18 Nov 2026</strong></td><td>Premiere on Telecinco</td><td>—</td></tr>
+      <tr><td><strong>3 Dec</strong></td><td>Cristina Porta expulsada</td><td>55.1% in the duel</td></tr>
+      <tr><td><strong>6 Dec</strong></td><td>Karmele Marchante saved</td><td>Only 7.1% wanted her out</td></tr>
+      <tr><td><strong>8 Dec</strong></td><td>Paloma González walks (day 21)</td><td>—</td></tr>
+      <tr><td><strong>10 Dec</strong></td><td>Carlos Corbacho expulsado</td><td>Second expulsado</td></tr>
+      <tr><td><strong>This week</strong></td><td>Nominados: Pipi, Lía, Gianmarco, Raquel Mosquera</td><td>Briefcase swap nominated Pipi</td></tr>
+      </tbody></table></div>
+      <p>That short table explains the board above it. This audience has already shown it will expel a confrontational housemate in a duel, protect an entertainer almost unanimously, and watch a favourite get nominated by a twist rather than by the house. Eleven remain, the prize is €100,000, and the three-gala week means the clasificación can be rewritten twice before the next expulsión. The winner-prediction board — Gianmarco, Karmele, Raquel Bollo, Arturo, Raquel Mosquera — is the long race; this tally is the weekly one, and the two only agree when the favourite is also the safest, which this week he is. Bookmark this page and return after each gala: the board re-bases to the new nominados, the danger seat moves, and the clasificación you see is always the current week's race, never last week's.</p>`) +
+    storySection("Cómo Leer Esta Clasificación", "How to read this tally — and the week ahead",
+      `<p>Three habits make this board useful instead of decorative. First, watch the gap, not the rank: Pipi Estrada's lead over Raquel Mosquera is wide enough that a single gala storyline will not close it, while Lía Romero and Gianmarco Onestini are separated by a margin one bad edit could flip — in a vote-to-evict, the quiet middle is where evictions are actually decided, because the loudest housemate mobilises defenders as well as attackers. Second, remember what the official numbers we do have say about this house: Cristina Porta left with 55.1% in a two-person duel, Karmele survived with only 7.1% wanting her out, and Gianmarco won his duel 44.9% to 55.1% — this audience punishes confrontation and protects entertainment value, which is precisely the pattern the Open Poll board is showing. Third, treat every briefcase twist as a board reset: the maletín mechanics have already replaced one nominado with another this week, and a single swap can move a housemate from safest to most-wanted-out overnight, as Náyades Lospitao's escape and Pipi's nomination proved.</p>
+      <p>The week ahead runs on the season's three-gala rhythm, and each gala is a tally event: nominations harden, the briefcase holder shows a hand, and the evict vote concentrates. If Pipi's number keeps climbing, the story is a coronation of the obvious; if Raquel Mosquera closes the gap, the story is the house turning on a former favourite; and if Gianmarco's safety margin shrinks, the winner prediction itself is in play. This page updates as readers vote and re-bases to the new nominados after every gala, so the clasificación you see is always this week's race — bookmark it alongside the <a href="/gran-hermano-vip-9-voting/">voting page</a> and check both after each gala night. For Spanish readers: esta clasificación es la encuesta abierta de VisitBest, no el voto oficial de Mediaset Infinity, que es gratuito y para expulsar. Vota en la aplicación oficial para decidir la expulsión, y vota aquí para mover la clasificación que sigue la audiencia cada día de gala.</p>`) +
+    p602Profiles(poll, "The four nominados, profiled")
+  );
+  if (poll.slug === "big-brother-vip-kosova-5-voting-tally") return (
+    storySection("Klasifikimi Sot", "Big Brother VIP Kosova 5 voting tally: the ranking today",
+      `<p>This is the live tally board for <strong>Big Brother VIP Kosova 5</strong>: the six Prime 13 nominees ranked the way fans voted to <em>save</em> them in the VisitBest Open Poll — the <em>votimi</em> ranking Kosovo and the diaspora search for after every Prime. The official vote is vote-to-save by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv, and Klan Kosova publishes no live percentages — so this board is honestly labelled: the VisitBest Open Poll tally, seeded in proportion to our <a href="/big-brother-vip-kosova-5-voting/">Kosova 5 voting poll</a>, never the official count. Last updated Saturday, 12 December 2026, the day after Prime 13 produced the season's biggest twist.</p>
+      <p><strong>Nichi leads the tally</strong>, as he has led every VisitBest board this season — Viewers' Favourite twice and the winner-prediction leader. Shqiponja Mustafaj is second, Anjeza Gubetini third: the housemate voted on day 5 to face every regular eviction of the season, who has now survived them all. Akil Varfi and Fuego follow, and at the bottom sits the story of the week: <strong>Sharr Braina</strong>, last on this board, received the fewest official save votes at Prime 13 on Friday, 11 December and was evicted — until Antoneta Koçi used her card, a veto power, to reverse the eviction and bring him back the same night. Nobody left Prime 13, 18 housemates remain, and the next nominations are pending. When a tally board's last place matches the official result, it earns its keep; this one did.</p>`) +
+    storySection("Si të Votoni", "How the official vote works",
+      `<p>Official voting is <strong>vote-to-save</strong>: text your housemate's name or code to <strong>55556 in Kosovo, 55557 in Albania, 141547 in North Macedonia, 9292 in Switzerland or 44144 in Germany</strong>, or vote online at <strong>vote.klankosova.tv</strong>. The diaspora numbers exist because the audience does: Kosovo's emigrant communities in Germany, Switzerland, Italy and Scandinavia watch the Primes on Mondays and Fridays at 21:00 on Klan Kosova and vote in force — the country graph under this tally shows where the VisitBest audience for this show is based, and it is the most diaspora-heavy board we publish. The prize, €200,000 at launch, is reported down to €160,000 after in-house reductions, including the €5,000 Fuego accepted so Donika could become a full housemate on 5 December.</p>
+      <p>Prime 13's six nominees arrived by three different roads, which is why the tally spread was so wide. Sharr was automatically nominated after finishing last in the public vote for the week's captain, which Vjollca Haxhiu won. Akil, Fuego, Nichi and Shqiponja were automatically nominated for rule-breaking. And Anjeza completed the six by the day-5 rule that puts her up every week. A board that mixes punishment nominations with popularity is never a clean popularity ranking — the top of it (Nichi, Shqiponja) is genuine fan strength, while the bottom was a captain-vote loser the house then chose to protect with a veto card.</p>`) +
+    storySection("Sezoni Deri Tani", "The season so far, and what happens next",
+      `<p>Big Brother VIP Kosova 5 premiered on Friday, 30 October 2026 with Alaudin Hamiti and Jonida Vokshi hosting; 28 housemates have entered in total, six have been evicted (Dion Mala, Rron Isufi, Olga Grigorieva, Adrian Kalanderi, Fatjona Krasniqi, Erik Birko) and four have walked (Behare Maksutaj, Valdrina Haziri, Valdet Haziri and Edita Abazi, who left at Prime 12 on 7 December), leaving 18. The finale has not been announced and is expected in early to mid-February 2027 on past seasons' length. The next nominations are pending after Prime 13's reversed eviction — this tally re-bases to the new nominees as soon as Klan Kosova names them, and the <a href="/big-brother-vip-kosova-5-voting/">voting page</a> carries the full Prime 13 result.</p>
+      <p>Follow the full set: the <a href="/big-brother-vip-kosova-5/">Kosova 5 hub</a>, <a href="/big-brother-vip-kosova-5-contestants/">contestants</a>, <a href="/big-brother-vip-kosova-5-evictions/">evictions</a> and the <a href="/big-brother-vip-kosova-5-winner-prediction/">winner prediction</a>, where Nichi's lead is the season's through-line.</p>`) +
+    storySection("Historiku i Sezonit", "Evictions, walks and twists so far",
+      `<div class="table-scroll"><table class="bb-leaderboard-table"><thead><tr><th>Event</th><th>Detail</th></tr></thead><tbody>
+      <tr><td><strong>Premiere</strong></td><td>Friday 30 October 2026, Klan Kosova — house opened 29 October</td></tr>
+      <tr><td><strong>Evicted (6)</strong></td><td>Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko</td></tr>
+      <tr><td><strong>Walked (4)</strong></td><td>Behare Maksutaj · Valdrina Haziri · Valdet Haziri · Edita Abazi (Prime 12, 7 Dec)</td></tr>
+      <tr><td><strong>Day 38</strong></td><td>Donika becomes full housemate; Fuego accepts €5,000 prize cut</td></tr>
+      <tr><td><strong>Prime 13, 11 Dec</strong></td><td>Sharr fewest save votes, evicted, saved by Antoneta's card — 18 remain</td></tr>
+      </tbody></table></div>
+      <p>Twenty-eight housemates entered, eighteen remain, and the season has already spent its biggest twist. What the table cannot show is the voting geography: SMS lines in five countries and an online vote mean the diaspora in Germany and Switzerland can outvote the home audience on a close night, which is why the country graph under this tally is worth checking after every Prime. The finale is unannounced, expected early to mid-February 2027; between now and then, the board above — re-based to each new set of nominees — is the fastest honest read on who Kosovo and its diaspora actually want to keep.</p>`) +
+    storySection("Si ta Lexoni Klasifikimin", "How to read this tally — and the week ahead",
+      `<p>Prime 13 gave this board its first real-world test, and it passed: the Open Poll's last place, Sharr Braina, was the official vote's last place too. That will not always happen — a free worldwide poll and a paid SMS vote across five countries are different electorates — but it shows the shape of the season's fanbase honestly. Nichi's lead is structural: Viewers' Favourite twice, winner-prediction leader, and top of every VisitBest board since launch. Shqiponja's second place is the quiet story, built without a single headline twist. Anjeza's third place, achieved while facing every eviction by rule, may be the most impressive number on the board: no housemate in the season has survived more public votes. Akil and Fuego sit in the punished middle — automatically nominated for rule-breaking, saved comfortably, neither loved nor hunted. And Sharr now plays with a veto card spent on him, which changes his game completely: the house has publicly chosen to keep its least popular nominee, and every housemate knows it.</p>
+      <p>The week ahead starts with pending nominations, and that delay is itself information: after a reversed eviction, production usually lets the house breathe before the next Prime reshuffles the board. When the new nominees are named, this tally re-bases to them and the diaspora vote — Kosovo, Albania, North Macedonia, Switzerland and Germany by SMS, plus vote.klankosova.tv online — does the rest. Watch two things: whether Antoneta's card makes Sharr untouchable or a target, and whether Anjeza's every-week survival streak finally meets a nominee the public loves more. Për lexuesit shqip: ky klasifikim është sondazhi i hapur i VisitBest, jo votimi zyrtar i Klan Kosova.</p>`) +
+    p602Profiles(poll, "The Prime 13 six, profiled")
+  );
+  if (poll.slug === "a-fazenda-18-voting-tally") return (
+    storySection("Parcial de Hoje", "A Fazenda 18 voting tally: who is leading the turbo Roças?",
+      `<p>This is the live tally board for <strong>A Fazenda 18</strong>: the Top 10 ranked by how strongly fans want each peão to <em>stay</em> in the VisitBest Open Poll — the <em>parcial</em> and <em>enquete</em> ranking Brazil searches for through every Roça. The official vote is a <strong>free vote-to-stay on R7, Brazil only</strong>, and Record publishes no live percentages — the only official numbers are the stay percentages revealed on elimination nights, like Ana Bruna Ávila's 9.66% when she was eliminated on 10 December. So this board is honestly labelled: the VisitBest Open Poll tally, seeded in proportion to our <a href="/a-fazenda-18-voting/">A Fazenda voting poll</a>, never the official R7 count. Last updated Saturday, 12 December 2026, as the turbo endgame begins.</p>
+      <p><strong>Sérgio Hondjakoff — Serginho — leads the tally by a distance</strong>, matching the published favouritism enquetes, where he has polled above 60%. Maíra Charken and Ariela Carasso, who both stayed in the 12th Roça on 10 December, hold the next places; Alfredo Amaral, Serginho's closest ally, is fourth. At the bottom, Renata Del Bianco is the danger seat — the former Fazendeira with the lowest favouritism numbers in the Top 10 — with Tina Calamba and Darlin Ferrattry just above her. Mayk Leão, who won the last Prova do Fazendeiro and has never faced a public vote, is the board's great unknown: untested with the public five days from the final.</p>`) +
+    storySection("Como Votar", "The turbo endgame, day by day",
+      `<p>The official vote is <strong>free, vote-to-stay, on R7</strong> — open the A Fazenda voting page on R7 and choose who stays; voting is restricted to Brazil. What makes this week different is the turbo format, confirmed across Brazilian press: on <strong>Saturday, 12 December</strong> the last Prova do Fazendeiro and two special Roças of five put all ten peões in front of the public; <strong>double eliminations follow on Sunday 13, Monday 14 and Tuesday 15 December</strong>, leaving a final four on Tuesday night; the final vote then runs to the <strong>grande final on Thursday, 17 December</strong>, for a prize of <strong>R$ 2 million</strong>. Six peões leave in four nights. A daily tally board is built for exactly this: the danger seat changes every 24 hours, and the standings table and voting graph under the poll show the same board three ways.</p>
+      <p>Read the board against the enquete evidence. Serginho's lead is the season's constant. Maíra topped the 11th Roça save with 37.78% and stayed again in the 12th; Ariela has survived two straight Roças; Fran Grossi topped a recent Roça partial with 48.5% yet polls mid-table here, the classic sign of a vote that mobilises only when she is actually in danger. Renata's last place matches her favouritism numbers, and in a double-elimination week, last place on any honest board is a five-alarm fire.</p>`) +
+    storySection("A Temporada Até Aqui", "The season so far, and the road to 17 December",
+      `<p>The Top 10 was set on 10 December when Ana Bruna Ávila was eliminated with 9.66% of the vote to stay, Ariela and Maíra staying with her percentages unrevealed. Mayk Leão had won the last Prova do Fazendeiro on 9 December, escaping that Roça — but the turbo format removes the Fazendeiro's protection, so his hat is now ceremonial and he faces the public with everyone else. The ten who remain — Alfredo Amaral, Ariela Carasso, Darlin Ferrattry, Eduarda Braum, Fran Grossi, Maíra Charken, Mayk Leão, Renata Del Bianco, Serginho Hondjakoff and Tina Calamba — will be cut to four by Tuesday night. VisitBest's <a href="/a-fazenda-18-winner-prediction/">winner prediction</a> has Serginho first by a wide margin, and this tally will re-base after every double elimination: Sunday's board, Monday's board and Tuesday's final-four board are three different races.</p>
+      <p>Follow the endgame here and on the <a href="/a-fazenda-18-voting/">voting page</a>, which carries the Roça-by-Roça record. The country graph under the tally shows where this audience votes from — Brazil first, with the Brazilian diaspora in the United States, Portugal and Japan behind it.</p>`) +
+    storySection("Como Ler Esta Parcial", "How to read this tally through the turbo week",
+      `<p>Four nights, six eliminations, one board that re-bases after every double. The way to read it: the top is settled, the middle is weather, and the bottom is a countdown. Serginho's lead is large enough that no single Roça storyline closes it — his risk is not elimination but complacency among his own voters, the classic favourite's trap in a vote-to-stay. Maíra and Ariela have both just survived the 12th Roça, which historically buys a peão one safe night and no more. The middle — Alfredo, Eduarda, Fran — is where the turbo format bites: with two Roças of five on Saturday, a mid-table peão can be eliminated without ever polling badly, simply by landing in the stronger group of five. And the bottom three — Darlin, Tina and Renata — need the week of their lives: in a double elimination, second-from-last is last.</p>
+      <p>Mayk Leão deserves his own paragraph, because he is the only peão the public has never judged. Winning the last Prova do Fazendeiro kept him out of the 12th Roça, and his favouritism numbers have always been small — which in this format cuts both ways: no enemies mobilised against him, but no army mobilised for him either. If he survives Saturday, his board position on Sunday morning is the most informative number of the week. This page updates as readers vote and re-bases after the doubles on 13, 14 and 15 December, so the parcial you see is always tonight's race. Para os leitores brasileiros: esta parcial é a enquete aberta da VisitBest, não a votação oficial do R7, que é gratuita e para ficar.</p>`) +
+    p602Profiles(poll, "The Top 10, profiled")
+  );
+  if (poll.slug === "iifa-2027-voting-tally") return (
+    storySection("Who Is Leading?", "IIFA 2027 voting tally: the Best Actor race today",
+      `<p>This is the live tally board for <strong>IIFA 2027</strong>: the Best Actor (Leading Role Male) nominees ranked the way fans are voting in the VisitBest Open Poll — the "who is leading" board for the awards the Gulf is hosting. The official fan vote is live at <strong>gv2027.iifa.com</strong> ahead of the ceremony at <strong>Etihad Arena, Abu Dhabi, on 22–23 January 2027</strong>, and IIFA publishes no live percentages — winners blend industry and public voting, with no deadline announced. So this board is honestly labelled: the VisitBest Open Poll tally, seeded in proportion to our <a href="/iifa-2027-voting/">IIFA 2027 voting poll</a>, never the official count. Last updated Saturday, 12 December 2026.</p>
+      <p><strong>Ranveer Singh leads the tally</strong> for Dhurandhar The Revenge — the defending IIFA Best Actor champion, in the film with 12 nominations and the year's biggest search footprint. <strong>Ranbir Kapoor is a close second</strong> for Ramayana, the year's biggest worldwide grosser, and the gap between them is the race: two fan armies, two event films, six weeks to run. Ajay Devgn (Drishyam The Conclusion) holds third, Pankaj Tripathi (Mirzapur The Movie) fourth, Rajkummar Rao (Prahaar) fifth and Emraan Hashmi (Awarapan 2) sixth. The same shape repeats across the ballot: Dhurandhar The Revenge leads our Best Picture board ahead of Ramayana, Main Vaapas Aaunga carries the most nominations of any film with 14, and Kareena Kapoor Khan leads the Best Actress prediction — the full picture is on the <a href="/iifa-2027-nominees/">nominees page</a>.</p>`) +
+    storySection("How to Vote", "The official vote, and the Gulf angle",
+      `<p>Official voting is at <strong>gv2027.iifa.com</strong> across the 13 Popular Categories; the Technical, Digital and International categories had not been announced at the last check, and no voting deadline has been published. Winners blend the industry vote with the public vote, so a fan tally is a measure of momentum, not a result — which is exactly how this board presents itself. Vote officially there, and vote in the Open Poll above to move this ranking.</p>
+      <p>The venue is the story for readers in the Emirates, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain: IIFA returns to Abu Dhabi's Etihad Arena on 22–23 January 2027, in the middle of the largest Indian diaspora audience on earth — over 4.5 million Indians in the UAE alone. That is why this tally carries a country graph: where the votes on this board come from is a map of the diaspora itself, India first and the Gulf states immediately behind. For fans in Dubai, Abu Dhabi, Sharjah, Riyadh, Doha and Muscat, this is a home awards night, and the daily tally is the scoreboard to follow until the green carpet.</p>`) +
+    storySection("The Race in Context", "What the tally tells us six weeks out",
+      `<p>Three patterns stand out. First, the top two are separating from the field: Ranveer and Ranbir together hold well over a third of this board, and every other category on the site shows the same Dhurandhar-versus-Ramayana gravity. Second, nominations volume is not converting one-to-one into fan votes: Main Vaapas Aaunga leads the nomination count with 14, yet its strength shows up in craft and supporting races more than in the headline acting boards. Third, the returning-franchise vote is real but capped — Ajay Devgn's Vijay Salgaonkar and Emraan Hashmi's Shivam Pandit poll on loyalty, and loyalty has a ceiling against two event-film fanbases in full campaign mode. With no deadline published, expect the official campaigning — and this board — to intensify through January.</p>
+      <p>Follow the full set: the <a href="/iifa-2027/">IIFA 2027 hub</a>, the <a href="/iifa-2027-voting/">voting page</a>, the <a href="/iifa-2027-winner-prediction/">winner prediction</a> and every nominee in all 13 Popular Categories on the <a href="/iifa-2027-nominees/">nominees page</a>. This tally updates as readers vote, through to the Abu Dhabi weekend.</p>`) +
+    storySection("The Ballot at a Glance", "The wider IIFA 2027 race behind this board",
+      `<div class="table-scroll"><table class="bb-leaderboard-table"><thead><tr><th>Category board</th><th>Leader on VisitBest</th><th>Chasing</th></tr></thead><tbody>
+      <tr><td><strong>Best Picture</strong></td><td>Dhurandhar The Revenge (12 nominations)</td><td>Ramayana (8), Main Vaapas Aaunga (14)</td></tr>
+      <tr><td><strong>Best Actor</strong></td><td>Ranveer Singh</td><td>Ranbir Kapoor, Ajay Devgn</td></tr>
+      <tr><td><strong>Best Actress</strong></td><td>Kareena Kapoor Khan</td><td>Tabu, Kriti Sanon</td></tr>
+      <tr><td><strong>Most nominations</strong></td><td>Main Vaapas Aaunga — 14</td><td>Dhurandhar The Revenge — 12</td></tr>
+      </tbody></table></div>
+      <p>Thirteen Popular Categories are open for the official fan vote at gv2027.iifa.com; Technical, Digital and International categories were unannounced at the last check, and no voting deadline has been published. That open-ended calendar is why a daily tally earns its place: campaigns will peak at different moments — a song launch here, a Gulf fan meet there — and the board moves with each one. For readers in the UAE, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain, Abu Dhabi on 22–23 January 2027 is a home fixture; this page, the <a href="/iifa-2027-voting/">voting page</a> and the <a href="/iifa-2027-nominees/">nominees page</a> together are the scoreboard, the ballot guide and the full field.</p>`) +
+    storySection("How to Read This Tally", "Six weeks to Abu Dhabi — what to watch",
+      `<p>A fan tally six weeks out is a momentum map, and this one has a clear geography. The Ranveer–Ranbir gap is narrow enough to flip on a single campaign beat — a trailer drop, a viral performance clip, a hometown rally — and both camps know it, which is why the official vote at gv2027.iifa.com will be pushed hard through January. Below them, the board stratifies by fanbase type: Ajay Devgn polls on franchise loyalty, Pankaj Tripathi on craft respect plus his Digital Awards hosting visibility, Rajkummar Rao on the prestige of playing Ujjwal Nikam, and Emraan Hashmi on a returning-character nostalgia vote. None of those four is out of it — IIFA winners blend industry and public voting, and the industry half has historically rewarded exactly the craft-and-prestige profiles sitting third to sixth here — but on pure fan energy, this is a two-horse race until proven otherwise.</p>
+      <p>For Gulf readers, the practical calendar matters as much as the race: the ceremony weekend is 22–23 January 2027 at Etihad Arena, Abu Dhabi, the official vote has no published deadline, and the Technical, Digital and International categories were still unannounced at the last check — when they land, the nominees page and this tally expand with them. Check the board weekly: if the top-two gap widens past a few points, the campaign is over; if it narrows into January, Abu Dhabi gets the closest Best Actor race in years. And vote in both places — officially at gv2027.iifa.com, and here to move the ranking the diaspora is watching.</p>`) +
+    p602Profiles(poll, "The Best Actor nominees, profiled")
+  );
+  return "";
+}
+function renderP602Faq(poll) {
+  const F = {
+    "star-academy-14-voting-tally": ["Star Academy Sondage — FAQs", [
+      ["Quel est le classement Star Academy aujourd'hui ?", "In the VisitBest Open Poll tally, Cameron leads the eight remaining élèves, ahead of Zoé, Isabella, Leeloo, Noémie, Félix, Maud and Mélina. Cameron also topped both published December sondages of the nommés. This is fan sentiment, updated as readers vote — TF1 publishes no official percentages."],
+      ["Qui va gagner la Star Academy 2026 ?", "Cameron is the favourite on every December measure, with Zoé second. The full winner race, with sondage evidence and the critics' ranking, is on our winner prediction page."],
+      ["Is this the official TF1 vote tally?", "No. The official vote is a paid SMS to 71500 from France métropolitaine only, and TF1 never publishes percentages. This page is the VisitBest Open Poll tally — free, worldwide, sentiment only."],
+      ["Comment voter pour un nommé ?", "Text the nommé's number by SMS to 71500 or call 3480, €0.99 per vote plus SMS/call price, France métropolitaine only. Voting closes live during the prime."],
+      ["When is the next prime?", "Prime 11 is on Saturday, 19 December 2026. The nommés will be announced in the quotidienne during the week; this tally re-bases to them when named."],
+      ["Who was éliminé at prime 10?", "Kylian, on Friday 11 December 2026. Mélina, Cameron, Félix, Maud and Zoé were saved by the public and join Isabella, Noémie and Leeloo as the eight tour élèves."],
+    ]],
+    "star-academy-14-nominations": ["Star Academy Nommés — FAQs", [
+      ["Qui sont les nommés cette semaine ?", "As of 12 December 2026, no élèves are nommés yet for prime 11. The week's évaluations will decide them and TF1 announces the nommés in the quotidienne. This page updates the moment they are named — we do not publish invented lists."],
+      ["When is prime 11?", "Saturday, 19 December 2026 on TF1, presented by Nikos Aliagas from Studio 217."],
+      ["How do nominations work?", "Teachers mark the week's évaluations (chant, danse, théâtre, expression); the lowest marks or battle losers become nommés; the public votes to save by paid SMS to 71500, France only; since prime 9 there is no élèves' save."],
+      ["Who was nommé at prime 10?", "Cameron, Félix, Kylian, Maud, Mélina and Zoé. The public saved five; Kylian was éliminé. Isabella, Noémie and Leeloo were already tour-qualified."],
+      ["Can Belgium or Québec vote to save a nommé?", "No — the official SMS vote works only from France métropolitaine. Belgian fans crowdfunded proxy votes for Brieuc this season; he was still éliminé on 5 December."],
+      ["Who has been nommé most often?", "Ydriss and Amel were each saved by the élèves twice before the save was removed; Félix has faced and survived three public votes (primes 5, 9 and 10)."],
+    ]],
+    "gran-hermano-vip-9-voting-tally": ["GH VIP 9 Tally — FAQs", [
+      ["¿Quién va a ser expulsado de Gran Hermano VIP 9?", "In the VisitBest Open Poll evict tally, Pipi Estrada is the nominado fans most want out, ahead of Raquel Mosquera and Lía Romero; Gianmarco Onestini polls safest. This is fan sentiment — Telecinco publishes no live percentages."],
+      ["Is this the official Mediaset vote?", "No. The official vote is free, vote-to-evict, in the Mediaset Infinity app. This page is the VisitBest Open Poll tally and does not count in the show."],
+      ["Who are the nominados this week?", "Pipi Estrada (by Raquel Bollo's briefcase swap), Lía Romero, Gianmarco Onestini and Raquel Mosquera. Eleven housemates remain."],
+      ["Who has been expulsado so far?", "Cristina Porta on 3 December and Carlos Corbacho on 10 December. Paloma González walked on 8 December."],
+      ["How do I vote officially?", "In the Mediaset Infinity app, free, choosing who you want expulsado. There is no SMS or website vote."],
+      ["What is the prize?", "€100,000. The season premiered on 18 November 2026 on Telecinco with Jorge Javier Vázquez and Ion Aramendi."],
+    ]],
+    "big-brother-vip-kosova-5-voting-tally": ["BBVK 5 Tally — FAQs", [
+      ["Kush kryeson votimin e Big Brother VIP Kosova 5?", "Nichi leads the VisitBest Open Poll tally of the Prime 13 six, ahead of Shqiponja and Anjeza. Sharr Braina was last on this board and received the fewest official save votes at Prime 13 — then Antoneta Koçi's card reversed his eviction."],
+      ["Is this the official Klan Kosova vote?", "No. The official vote-to-save is by SMS (55556 Kosovo, 55557 Albania, 141547 North Macedonia, 9292 Switzerland, 44144 Germany) and at vote.klankosova.tv. This tally is fan sentiment only."],
+      ["What happened at Prime 13?", "On Friday 11 December 2026, Sharr Braina got the fewest save votes and was evicted, then Antoneta Koçi used her veto card to save him. Nobody left; 18 housemates remain."],
+      ["How many housemates remain?", "18 of 28. Six have been evicted and four have walked; the next nominations are pending."],
+      ["When are the Primes?", "Mondays and Fridays at 21:00 on Klan Kosova, hosted by Alaudin Hamiti and Jonida Vokshi."],
+      ["What is the prize?", "€200,000 at launch, reported down to €160,000 after in-house reductions."],
+    ]],
+    "a-fazenda-18-voting-tally": ["A Fazenda 18 Parcial — FAQs", [
+      ["Quem está liderando a votação de A Fazenda 18?", "Sérgio Hondjakoff (Serginho) leads the VisitBest Open Poll stay tally by a wide margin, matching the published favouritism enquetes. Renata Del Bianco is last and in the danger seat. This is fan sentiment — R7 publishes no live percentages."],
+      ["Is this the official R7 vote?", "No. The official vote is free, vote-to-stay, on R7, Brazil only. This tally does not count in the show."],
+      ["What is the turbo endgame?", "Two special Roças of five on Saturday 12 December, then double eliminations on 13, 14 and 15 December leaving a final four, and the grande final on Thursday 17 December for R$ 2 million."],
+      ["Who was eliminated last?", "Ana Bruna Ávila on 10 December, with 9.66% of the official vote to stay. The Top 10 remain."],
+      ["Who has never faced a public vote?", "Mayk Leão — he won the last Prova do Fazendeiro, but the turbo format removes that protection."],
+      ["How do I vote officially?", "On R7's A Fazenda voting page, free, choosing who stays. Voting is restricted to Brazil."],
+    ]],
+    "iifa-2027-voting-tally": ["IIFA 2027 Tally — FAQs", [
+      ["Who is leading the IIFA 2027 Best Actor vote?", "Ranveer Singh leads the VisitBest Open Poll tally for Dhurandhar The Revenge, ahead of Ranbir Kapoor for Ramayana, then Ajay Devgn, Pankaj Tripathi, Rajkummar Rao and Emraan Hashmi. IIFA publishes no live percentages; this is fan sentiment."],
+      ["Where do I vote officially?", "At gv2027.iifa.com, across the 13 Popular Categories. No deadline has been published, and winners blend industry and public voting."],
+      ["When and where is IIFA 2027?", "Etihad Arena, Abu Dhabi, on 22–23 January 2027."],
+      ["Which film has the most nominations?", "Main Vaapas Aaunga with 14, ahead of Dhurandhar The Revenge with 12 and Drishyam The Conclusion with 9."],
+      ["Who leads Best Picture and Best Actress on VisitBest?", "Dhurandhar The Revenge leads our Best Picture board and Kareena Kapoor Khan leads the Best Actress prediction."],
+      ["Is this tally the official result?", "No. It is the VisitBest Open Poll — audience sentiment only, not affiliated with IIFA. Official voting is only at gv2027.iifa.com."],
+    ]],
+  };
+  const f = F[poll.slug];
+  return f ? p602Faq(f[0], f[1]) : "";
+}
+// ===== end Pack 602 block =====
+
 export function renderBiggBossPollPage(poll) {
   if (poll.pollType === "journey") return renderBiggBossJourneyPage(poll);
   if (poll.pollType === "captain-page") return renderBiggBossCaptainPage(poll);
@@ -26275,7 +27043,7 @@ export function renderBiggBossPollPage(poll) {
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
     ${poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListSections() : ""}
 
-    ${renderP593Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
+    ${renderP593Sections(poll)}${renderP602Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
 
     ${renderAdSenseUnit("top", "Sponsored / Advertisement")}
 
@@ -26297,7 +27065,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP602Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
   </div>
   `;
 }
