@@ -5734,6 +5734,21 @@ export function getPollStats(poll) {
 }
 
 // Bigg Boss Schema generator
+
+// Pack 603 (12 Dec 2026): Google Discover clean cover. og:image/twitter/schema
+// use a clean 1200x675 no-text composite (cover-discover.jpg, top-4 verified
+// portraits of the family) instead of the 1200x566 typography cover, which
+// auto-crops faces at 2.12:1 and is text-heavy. Typography covers keep their
+// URLs and social role; featured cover still not shown in body. Hindi bb20-new
+// excluded: its portraits carry baked-in name text. New families: generate the
+// composite, add the folder here.
+export const DISCOVER_COVER_FOLDERS = new Set(["bb-albania6", "bb-amidol", "bb-bangla3", "bb-bbau17", "bb-bbauw", "bb-bbb27", "bb-bbbw", "bb-bbmzansi7", "bb-bbmzw", "bb-bbptas", "bb-bbptw", "bb-dwtsi10", "bb-fazenda18", "bb-ghcl3", "bb-ghuy1", "bb-ghuyw", "bb-ghvip9", "bb-iac26", "bb-iifa2027", "bb-kosova5", "bb-malayalam8", "bb-mrtrot4", "bb-pbb-collab3", "bb-seasons", "bb-staracademy14", "bb-strictly24", "bb-tamil10", "bb-telugu10", "bb-vidbir27", "bb-voice30"]);
+export function discoverImageFor(poll) {
+  if (!poll || !poll.image) return null;
+  const folder = poll.image.split("/")[2];
+  return DISCOVER_COVER_FOLDERS.has(folder) ? `/assets/${folder}/cover-discover.jpg` : poll.image;
+}
+
 export function biggBossSchema(item, isContestantsPage = false, isRulesPage = false) {
   const baseUri = "https://visitbest.in";
   if (item && item.pollType === "journey") {
@@ -5743,7 +5758,7 @@ export function biggBossSchema(item, isContestantsPage = false, isRulesPage = fa
       name: item.title,
       description: item.lead,
       url: `${baseUri}/${item.slug}/`,
-      ...(item.image ? { image: `${baseUri}${item.image}` } : {}),
+      ...(item.image ? { image: `${baseUri}${discoverImageFor(item)}` } : {}),
     };
   }
   if (item && item.pollType === "captain-page") {
@@ -5753,7 +5768,7 @@ export function biggBossSchema(item, isContestantsPage = false, isRulesPage = fa
       name: item.title,
       description: item.lead,
       url: `${baseUri}/${item.slug}/`,
-      ...(item.image ? { image: `${baseUri}${item.image}` } : {}),
+      ...(item.image ? { image: `${baseUri}${discoverImageFor(item)}` } : {}),
     };
   }
   if (item && item.pollType === "top5") {
@@ -5763,7 +5778,7 @@ export function biggBossSchema(item, isContestantsPage = false, isRulesPage = fa
       name: item.title,
       description: item.lead,
       url: `${baseUri}/${item.slug}/`,
-      ...(item.image ? { image: `${baseUri}${item.image}` } : {}),
+      ...(item.image ? { image: `${baseUri}${discoverImageFor(item)}` } : {}),
     };
   }
   if (item && item.pollType === "trend") {
@@ -5773,7 +5788,7 @@ export function biggBossSchema(item, isContestantsPage = false, isRulesPage = fa
       name: item.title,
       description: item.lead,
       url: `${baseUri}/${item.slug}/`,
-      ...(item.image ? { image: `${baseUri}${item.image}` } : {}),
+      ...(item.image ? { image: `${baseUri}${discoverImageFor(item)}` } : {}),
     };
   }
   if (item && item.pollType === "finale") {
@@ -5783,7 +5798,7 @@ export function biggBossSchema(item, isContestantsPage = false, isRulesPage = fa
       name: item.title,
       description: item.lead,
       url: `${baseUri}/${item.slug}/`,
-      ...(item.image ? { image: `${baseUri}${item.image}` } : {}),
+      ...(item.image ? { image: `${baseUri}${discoverImageFor(item)}` } : {}),
     };
   }
   if (isRulesPage) {
@@ -5863,7 +5878,7 @@ export function biggBossSchema(item, isContestantsPage = false, isRulesPage = fa
         operatingSystem: "All",
         url: `${baseUri}/${item.slug}/`,
         description: item.lead,
-        ...(item.image ? { image: `${baseUri}${item.image}` } : {}),
+        ...(item.image ? { image: `${baseUri}${discoverImageFor(item)}` } : {}),
       },
       {
         "@type": "FAQPage",
