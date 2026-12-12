@@ -12833,5 +12833,16 @@
         "linkUrl": "https://dpskurukshetra.com/"
       }
     ]
+  },
+  {
+    "slug": "dmca",
+    "title": "DMCA / Copyright Policy",
+    "category": "Site",
+    "type": "policy",
+    "imageCluster": "privacy",
+    "summary": "VisitBest copyright position: independent editorial site, not affiliated with any broadcaster; how rights holders can request removal within 48 hours.",
+    "editorial": "Effective 12 December 2026.",
+    "items": [],
+    "criteria": []
   }
 ]
