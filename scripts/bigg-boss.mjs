@@ -312,9 +312,9 @@ export const polls = [
   {
     slug: "bigg-boss-20-voting",
     factCardsTitle: "Bigg Boss 20 — key facts",
-    factCards: [{"name": "🏠 The house right now", "rows": [["Week", "14 — Semi-Finale Week"], ["Housemates left", "7"], ["Captain", "None — nobody immune"], ["Exits so far", "9 evictions · 1 removal · 1 medical exit"], ["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Week 14 official voting", "Closed Friday 11 December 2026, 10:00 AM IST — all seven nominated"], ["Eviction due", "Weekend Ka Vaar, 12–13 December 2026 — no result yet"], ["Finale", "Reported 20 December 2026 — not official"]]}],
+    factCards: [{"name": "🏠 The house right now", "rows": [["Week", "14 — Semi-Finale Week"], ["Housemates left", "6 — Qazi Touqeer first finalist"], ["Captain", "None — Kanika Mann, the last captain, evicted 12 December"], ["Exits so far", "10 evictions · 1 removal · 1 medical exit"], ["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Week 14 official voting", "Closed Friday 11 December 2026, 10:00 AM IST — all seven nominated"], ["Week 14 result", "Kanika Mann evicted — Saturday 12 December 2026; no eviction Sunday 13 December"], ["Finale", "Reported 20 December 2026 — not official"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-voting.jpg",
-    title: "Bigg Boss 20 Voting – Week 14 Open Poll, Weekly Voting Hub & Audience Sentiment",
+    title: "Bigg Boss 20 Voting Today — 6 Housemates Left, Kanika Evicted, Finale Fan Vote & Open Poll",
     h1: "Bigg Boss 20 Voting – Week 14 Open Poll & Voting Hub",
     lead: "VisitBest Open Poll, Week 14 — Week 13 ended with a double eviction: Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026), both announced by guest host Karan Johar. Seven housemates remain: Aamrapali Dubey, Arishfa Khan, Kanika Mann, Kushal (Gullu) Tanwar, Qazi Touqeer, Tanmay (Scout OP) Singh and Yung DSA. Week 14 is Semi-Finale Week: no captain — Kanika Mann was the season's last captain, and her stint ended during Family Week — and all seven housemates were nominated in the Week 14 'Race to the Finale' — and Qazi Touqeer then won the Ticket to Finale, beating Yung DSA in the final face-off to become the first confirmed finalist, immune from this week's eviction. Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST, as scheduled. All seven housemates were nominated — Aamrapali Dubey, Gullu (Kushal Tanwar), ScoutOP, Yung DSA, Qazi Touqeer, Arishfa Khan and Kanika Mann — with no captain; Qazi Touqeer then won the Ticket to Finale, beating Yung DSA in the final face-off (ScoutOP played proxy for the injured Yung DSA), and is the first confirmed finalist, immune from this week's eviction. Seven remain, no eviction result yet, and the eviction is due at the Weekend Ka Vaar on 12–13 December. The finale is reported for 20 December, not official. Kanika Mann went out of the Ticket to Finale race in Episode 96 (10 December), leaving Aamrapali Dubey, Qazi Touqeer and Yung DSA; Qazi Touqeer won the Ticket to Finale — beating Yung DSA in the final face-off, with ScoutOP playing proxy for the injured Yung DSA — and is the first confirmed finalist, immune from this week's eviction. The Week 14 Open Poll is open below. Qazi Touqeer leads the season's cumulative audience sentiment standings. This page is the weekly voting hub: the current Open Poll, a dated trend snapshot and the week-by-week nomination and elimination archive. This open poll does not decide evictions.",
     heroBadge: "🔴 LIVE AUDIENCE POLL · WEEK 14 · OPEN POLL",
@@ -406,7 +406,7 @@ export const polls = [
     factCardsTitle: "Winner prediction — key facts",
     factCards: [{"name": "🏆 The prediction at a glance", "rows": [["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Second", "ScoutOP"], ["Status", "Season running — Week 14, 7 housemates left"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-winner-prediction.jpg",
-    title: "Who Will Win Bigg Boss 20? Winner Prediction Poll & Finale Odds — Open Poll",
+    title: "Bigg Boss 20 Winner Prediction — 6 Left, Qazi First Finalist, Finale Reported 20 Dec — Open Poll",
     h1: "Who Will Win Bigg Boss 20? Finale Winner Prediction (Open Poll)",
     lead: "The race to the Season 20 Trophy is heating up! Qazi Touqeer leads the grand winner predictions with overwhelming musical fanbase support, closely chased by esports icon Scout and comedy sensation Gullu. Who will lift the trophy?",
     heroBadge: "🏆 GRAND FINALE TROPHY POLL · OPEN POLL",
@@ -877,10 +877,10 @@ export const polls = [
     factCardsTitle: "Evictions — key facts",
     factCards: [{"name": "🚪 The exits at a glance", "rows": [["Evictions (9)", "Rohed (Wk 2) · Isha (Wk 3) · Rhiti (Wk 4) · Aman (Wk 6) · Mary Kom (Wk 7) · Aasif (Wk 8) · Love Gill (Wk 12) · Mahhi Vij (Wk 13) · Uditi Singh (Wk 13)"], ["Removed", "Nakul Dhull — Week 6"], ["Medical exit", "Manish Goel — Week 11"], ["No-eviction weeks", "1, 5, 9, 10, 11"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-eviction-list.jpg",
-    title: "Bigg Boss 20 Eviction List: Every Eliminated Contestant, Week by Week — Open Poll",
-    h1: "Bigg Boss 20 Eviction List: Who Has Left the House So Far? (Open Poll)",
-    lead: "Thirteen weeks in, nine housemates have been evicted from Bigg Boss 20, one more was removed and one left on medical grounds — while five weeks ended with no eviction at all, because this season's lives format lets the week's lowest-voted housemate lose a lifeline instead of leaving. This page is the complete, confirmed eviction list, week by week: who left, who only lost a lifeline, and who is still in the house. It is updated after every Weekend Ka Vaar. Then vote in the Open Poll on the exit that shocked you most. Open Poll — for audience sentiment only; it does not decide nominations or evictions.",
-    heroBadge: "🚪 EVICTION LIST · SEASON TRACKER · OPEN POLL",
+    title: "Bigg Boss 20 Eviction List Today — Kanika Mann Evicted, 6 Housemates Left (Week 14) — Open Poll",
+    h1: "Bigg Boss 20 Eviction List — Kanika Mann Out, Who Is Still in the House?",
+    lead: "Updated 13 December 2026: Kanika Mann was evicted at the Weekend Ka Vaar on Saturday 12 December, the tenth eviction of Bigg Boss 20, leaving six housemates — Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. Salman Khan confirmed there is no further eviction on Sunday 13 December. This page is the complete, confirmed eviction list, week by week: who left, who only lost a lifeline, and who is still in the house — updated after every Weekend Ka Vaar. Open Poll — for audience sentiment only; it does not decide nominations or evictions.",
+    heroBadge: "🚪 EVICTION LIST · KANIKA EVICTED 12 DEC · 6 LEFT · OPEN POLL",
     leaderNote: "This Open Poll opened on 16 November 2026 — standings update as readers vote in this poll. Every exit it asks about is confirmed on air. The list below was last updated after Episode 92 (6 December 2026). [VisitBest Open Poll votes — not official votes.]",
     pollType: "eviction",
     optionIds: ["mary-kom", "aasif-khan", "nakul-dhull", "aman-gandhi", "rhiti-tiwari", "isha-rikhi", "rohed-khan"],
@@ -894,7 +894,7 @@ export const polls = [
       "rohed-khan": 96,
     },
     dangerIds: [],
-    metaDesc: "Bigg Boss 20 eviction list: every eliminated contestant week by week — Rohed Khan, Isha Rikhi, Rhiti Tiwari, Aman Gandhi, MC Mary Kom, Aasif Khan, Love Gill, Mahhi Vij and Uditi Singh, plus Nakul Dhull's removal and the five no-eviction weeks — who is still in the house, and a VisitBest Open Poll on the most shocking exit. Audience sentiment only, not official voting.",
+    metaDesc: "Bigg Boss 20 eviction list today, updated 13 December 2026: Kanika Mann evicted in Week 14, 6 housemates left — every eliminated contestant week by week, from Rohed Khan to Kanika Mann, plus Nakul Dhull's removal and who is still in the house. Audience sentiment only.",
   },
   {
     slug: "bigg-boss-20-voting-week-11",
@@ -992,10 +992,10 @@ export const polls = [
     factCardsTitle: "Week 14 — key facts",
     factCards: [{"name": "🗳️ Week 14 at a glance", "rows": [["Nominations", "All seven nominated — Aamrapali Dubey, Gullu, ScoutOP, Yung DSA, Qazi Touqeer, Arishfa Khan, Kanika Mann; no captain, nobody immune"], ["Official voting", "Closed Friday 11 December 2026, 10:00 AM IST"], ["Eviction due", "Weekend Ka Vaar, 12–13 December 2026 — no result yet"], ["Ticket to Finale", "Qazi Touqeer won the Ticket to Finale, beating Yung DSA in the final face-off — first confirmed finalist, immune this week"], ["In the house (7)", "Kanika Mann · Aamrapali Dubey · Arishfa Khan · Gullu · ScoutOP · Yung DSA · Qazi Touqeer"], ["Captain", "None announced — Kanika Mann was the season's last captain"], ["Week 13 result", "Mahhi Vij evicted — Episode 91 (5 December 2026) · Uditi Singh evicted — Episode 92 (6 December 2026)"], ["Week 12 result", "Love Gill evicted — Episode 85 (29 November 2026)"], ["Open Poll leader", "Qazi Touqeer (fan votes)"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-voting-week-14.jpg",
-    title: "Bigg Boss 20 Week 14 Voting – Open Poll (Seven Housemates Left)",
-    h1: "Bigg Boss 20 Week 14 Voting — Open Poll",
-    lead: "Week 14: seven housemates are left — Week 13 ended with a double eviction: Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026), both announced by guest host Karan Johar. Week 14, from Monday 7 December 2026, is Semi-Finale Week. Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST, as scheduled. All seven housemates were nominated — Aamrapali Dubey, Gullu (Kushal Tanwar), ScoutOP, Yung DSA, Qazi Touqeer, Arishfa Khan and Kanika Mann — with no captain; Qazi Touqeer then won the Ticket to Finale, beating Yung DSA in the final face-off (ScoutOP played proxy for the injured Yung DSA), and is the first confirmed finalist, immune from this week's eviction. Seven remain, no eviction result yet, and the eviction is due at the Weekend Ka Vaar on 12–13 December. The finale is reported for 20 December, not official. Kanika Mann went out of the Ticket to Finale race in Episode 96 (10 December), leaving Aamrapali Dubey, Qazi Touqeer and Yung DSA; Qazi Touqeer won the Ticket to Finale — beating Yung DSA in the final face-off, with ScoutOP playing proxy for the injured Yung DSA — and is the first confirmed finalist, immune from this week's eviction. This VisitBest Open Poll opened over the nine housemates who were in the house on 30 November 2026; Mahhi Vij and Uditi Singh have since been evicted. Who are you backing in Week 14? Open Poll — for audience sentiment only; it does not decide nominations or evictions.",
-    heroBadge: "🗳️ WEEK 14 · OPEN POLL",
+    title: "Bigg Boss 20 Week 14 Voting Result — Kanika Mann Evicted, 6 Housemates Left — Open Poll",
+    h1: "Bigg Boss 20 Week 14 Voting — Result: Kanika Mann Evicted",
+    lead: "Week 14 result, updated 13 December 2026: Kanika Mann was evicted at the Weekend Ka Vaar on Saturday 12 December 2026 — the 'Ticket to Home' exit of Semi-Finale Week — leaving six housemates: Qazi Touqeer (Ticket to Finale winner and first confirmed finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. Salman Khan confirmed no eviction follows on Sunday 13 December. Official Week 14 voting had closed on Friday 11 December at 10:00 AM IST. The finale is reported for Sunday 20 December 2026, not yet officially announced. The Open Poll below is VisitBest fan sentiment from the voting week — not the official result.",
+    heroBadge: "🗳️ WEEK 14 RESULT · KANIKA EVICTED 12 DEC · 6 LEFT",
     leaderNote: "The Week 14 Open Poll opened on 30 November 2026, ahead of the Week 14 nominations, covering all nine housemates then in the house. Week 13 is decided — a double eviction: Mahhi Vij (Episode 91, Saturday 5 December 2026) and Uditi Singh (Episode 92, Sunday 6 December 2026) — and seven housemates remain, all of them nominated in Week 14, as the Episode 93 coverage confirms: no captain has been announced this week. Love Gill was evicted in Week 12 (Episode 85, 29 November 2026). [VisitBest Open Poll votes — not official votes.]",
     pollType: "weekly",
     optionIds: ["amrapali-dubey", "arishfa-khan", "gullu", "kanika-mann", "mahhi-vij", "qazi-touqeer", "scout", "uditi-singh", "yung-dsa"],
@@ -1016,7 +1016,7 @@ export const polls = [
     openedDate: "30 NOVEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss 20 Week 14 Open Poll: seven housemates left, all seven nominated with no captain and nobody immune; Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST and the eviction is due at the Weekend Ka Vaar on 12–13 December. Qazi Touqeer won the Ticket to Finale and is the first confirmed finalist, immune from this week's eviction. Back your favourite in the VisitBest Open Poll over the nine it opened over. Audience sentiment only; official voting is only via JioCinema / JioHotstar as announced on air.",
+    metaDesc: "Bigg Boss 20 Week 14 voting result: Kanika Mann evicted on 12 December 2026, 6 housemates left — Qazi Touqeer first finalist, ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan remain. Voting percentages discussion, fan poll standings and the reported 20 December finale.",
   },
   {
     slug: "bigg-boss-20-eviction-prediction-week-11",
@@ -1054,10 +1054,10 @@ export const polls = [
     factCardsTitle: "Who will win — key facts",
     factCards: [{"name": "🏆 The race at a glance", "rows": [["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Second", "Yung DSA"], ["Status", "Week 14 — 7 housemates left"]]}],
     image: "/assets/bb20-new/covers/who-will-win-bigg-boss-20.jpg",
-    title: "Who Will Win Bigg Boss 20? Winner Prediction, Top 5 Finalists & Open Poll",
-    h1: "Who Will Win Bigg Boss 20? (Winner Prediction — Open Poll)",
-    lead: "Seven housemates are left. The Week 13 result is now known — a double eviction: Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026) — and the race to the finale is taking shape. VisitBest's prediction, on the game so far: Qazi Touqeer to win Bigg Boss 20, Yung DSA as his chief rival, then ScoutOP, Arishfa Khan and Kanika Mann. Below is the case for each of the five — their game, their survival record and their honest weaknesses — and the Open Poll, where readers are backing the same five. This page is a prediction based on the season so far and on VisitBest's own Open Poll trend; it is not a result, and no number on it is an official vote. Open Poll — for audience sentiment only; it does not decide evictions.",
-    heroBadge: "🏆 WHO WILL WIN BB20? · WINNER PREDICTION · OPEN POLL",
+    title: "Who Will Win Bigg Boss 20? 6 Housemates Left, Qazi First Finalist — Winner Prediction & Fan Vote",
+    h1: "Who Will Win Bigg Boss 20? 6 Left — Qazi Touqeer Is the First Finalist",
+    lead: "Six housemates are left. Kanika Mann was evicted at the Weekend Ka Vaar on Saturday 12 December 2026, and Qazi Touqeer — the Ticket to Finale winner — is the first confirmed finalist. Still in the house with him: ScoutOP, Gullu (Kushal Tanwar), Yung DSA, Aamrapali Dubey and Arishfa Khan. The finale is reported for Sunday 20 December 2026, though the channel has not announced it officially. VisitBest's prediction stands: Qazi Touqeer to win, Yung DSA his chief rival. Below is the case for each of the six, the fan vote standings, and how the winner will be decided. Open Poll — for audience sentiment only; it does not decide evictions.",
+    heroBadge: "🏆 WHO WILL WIN BB20? · 6 LEFT · UPDATED 13 DECEMBER 2026",
     leaderNote: "🏆 VISITBEST PREDICTION: Qazi Touqeer to win Bigg Boss 20, with Yung DSA the chief rival. This Open Poll opened on 19 November 2026 — standings update as readers vote in this poll. [VisitBest Open Poll votes — not official votes.]",
     pollType: "winner-prediction",
     optionIds: ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "kanika-mann"],
@@ -1072,14 +1072,14 @@ export const polls = [
     openedDate: "19 NOVEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Who will win Bigg Boss 20? VisitBest's winner prediction: Qazi Touqeer to lift the trophy, Yung DSA the chief rival, then ScoutOP, Arishfa Khan and Kanika Mann — the case for each finalist, the current top 5, how the winner is decided, and an Open Poll. Audience sentiment only; official voting is only via JioCinema / JioHotstar as announced on air.",
+    metaDesc: "Who will win Bigg Boss 20? Updated 13 December 2026: Kanika Mann evicted, 6 housemates left — Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. Winner prediction, fan vote standings and the reported 20 December finale. Audience sentiment only.",
   },
   {
     slug: "bigg-boss-20-top-5-contestants",
     factCardsTitle: "Top 5 — key facts",
     factCards: [{"name": "🏅 At a glance", "rows": [["Based on", "Open Poll standings — fan votes only"], ["Status", "Week 14 — 7 housemates left"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-top-5-contestants.jpg",
-    title: "Bigg Boss 20 Top 5 Contestants: The Current Top 5, Ranked & Explained",
+    title: "Bigg Boss 20 Top 5 Contestants — 6 Housemates Left, the Finalist Race Ranked & Explained",
     h1: "Bigg Boss 20 Top 5 Contestants — The Current Top 5",
     lead: "Seven housemates remain in Bigg Boss 20, and five have pulled away from the pack. This is VisitBest's current top 5 — Qazi Touqeer, Yung DSA, ScoutOP, Arishfa Khan and Kanika Mann — ranked on game impact, survival record and audience sentiment: why each of them is here, how their journey has run, and what could still stop them. The full house list is below, so you can see who is just outside the five and why. This ranking is VisitBest's editorial assessment — it is not a poll result, it is not official, The Week 13 result is now known: a double eviction — Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026).",
     heroBadge: "🔝 CURRENT TOP 5 · UPDATED 11 DECEMBER 2026",
@@ -1114,22 +1114,22 @@ export const polls = [
   {
     slug: "bigg-boss-20-finale",
     factCardsTitle: "Finale — key facts",
-    factCards: [{"name": "🏁 At a glance", "rows": [["Status", "Season still running — Semi-Finale Week (Week 14)"], ["Housemates left", "7"], ["Finale date", "20 December 2026 (reported — India TV News, 29 November 2026)"]]}],
+    factCards: [{"name": "🏁 At a glance", "rows": [["Status", "Finale week — Kanika Mann evicted 12 December"], ["Housemates left", "6 — Qazi Touqeer first finalist"], ["Finale date", "20 December 2026 (reported — India TV News, 29 November 2026)"]]}],
     pollType: "finale",
     badge: "BIGG BOSS 20",
-    title: "Bigg Boss 20 Finale Date — Expected Window, Finalist Race & How the Finale Works",
-    h1: "Bigg Boss 20 Finale — Date, Finalists & How the Winner Is Decided",
-    heroBadge: "🏁 BIGG BOSS 20 FINALE · 20 DECEMBER 2026 (REPORTED) · UPDATED 11 DECEMBER 2026",
+    title: "Bigg Boss 20 Finale — 6 Housemates Left, Qazi First Finalist, Date Reported 20 December",
+    h1: "Bigg Boss 20 Finale — Finalists, Date & How the Winner Is Decided",
+    heroBadge: "🏁 BIGG BOSS 20 FINALE · 6 LEFT · 20 DECEMBER 2026 (REPORTED) · UPDATED 13 DECEMBER 2026",
     lead:
-      "India TV News reported on 29 November 2026 that the Bigg Boss 20 finale is on 20 December 2026 — but the channel itself has not announced the date on air, so treat 20 December as reported rather than officially confirmed. On the season's own arithmetic the date fits: a 6 September 2026 premiere and recent Hindi seasons running about 15–16 weeks put the finale in late December 2026. This page tracks what is actually known: how the finale works, the road from seven housemates to the finalists, the finalist race as it stands, and the recent past winners the new champion will join.",
+      "Six housemates remain after Kanika Mann's eviction on Saturday 12 December 2026, and Qazi Touqeer — the Ticket to Finale winner — is the first confirmed finalist, joined in the house by ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. The finale is reported for Sunday 20 December 2026; Colors and JioHotstar have not announced the date officially, so treat it as reported, not confirmed. Salman Khan confirmed no eviction on Sunday 13 December, and a mid-week eviction vote closing Wednesday 16 December is reported by a single tracker — labelled reported wherever it appears. This page tracks the finalist race, how the finale works, and the past winners the new champion will join.",
     leaderNote:
       "🏁 FINALE DATE: reported as 20 December 2026 (India TV News, 29 November 2026) — the channel has not announced it on air. This page will be updated the day the makers confirm the date.",
     coverImage: "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
     coverAlt: "Bigg Boss 20 finale — date, finalists and how the winner is decided cover",
-    metaTitle: "Bigg Boss 20 Finale Date — Expected Window & Finalist Race | VisitBest",
+    metaTitle: "Bigg Boss 20 Finale — 6 Left, Qazi First Finalist, 20 Dec Reported | VisitBest",
     metaDesc:
-      "Bigg Boss 20 finale date: reported as 20 December 2026 (India TV News, 29 November 2026). The expected window from the season's run, how the finale works, the road to the top 5 and the finalist race — updated 29 November 2026.",
-    updatedLabel: "Updated 7 December 2026 · Finale reported for 20 December 2026",
+      "Bigg Boss 20 finale, updated 13 December 2026: Kanika Mann evicted, 6 housemates left, Qazi Touqeer the first finalist — finale date reported as 20 December 2026, the finalist race, how the winner is decided and the finale fan vote tally.",
+    updatedLabel: "Updated 13 December 2026 · Finale reported for 20 December 2026",
     options: [],
     voteDistribution: {},
   },
@@ -2220,7 +2220,7 @@ export const polls = [
   {
     slug: "bigg-boss-telugu-10-top-5-contestants",
     image: "/assets/bb-telugu10/cover-top-5.jpg",
-    title: "Bigg Boss Telugu 10 Top 5 Contestants — The Strongest Five on Current Form & Open Poll",
+    title: "Bigg Boss Telugu 10 Top 5 Finalists — Ramakrishna, Naresh, Thrigun, Mukesh & Debjani — Open Poll",
     h1: "Bigg Boss Telugu 10 Top 5 Contestants — The Finale-Race Five",
     lead: "Week 13 is complete and six housemates remain. This page's five has one change: Aman Masud — the first Ticket to Finale contender, who held the third place here — accepted the money-bag offer in Week 14 and walked out of the house with ₹10 lakh, so Ramakrishna Koyya, the Ticket to Finale winner and first confirmed finalist, takes his place in the five. On the reported evidence, five names stand above the rest: Mukesh Gowda and Thrigun, the pair the season's winner coverage is built around; Ramakrishna Koyya, the confirmed finalist; Debjani Modak, the season's last captain and the only woman left; and Auto Ram Prasad, whose place here is presented honestly as an assessment of current form. In Week 13, four of the five were nominated — only captain Debjani was safe — and all five survived the week's double eviction. This is an editorial top five built on reported form, not an official ranking — and the Open Poll at the top lets readers rank the five their own way.",
     heroBadge: "BIGG BOSS TELUGU 10 · 🔝 TOP 5 CONTESTANTS · OPEN POLL",
@@ -2300,9 +2300,9 @@ export const polls = [
   {
     slug: "bigg-boss-malayalam-8-finale",
     image: "/assets/bb-malayalam8/cover-finale.jpg",
-    title: "Bigg Boss Malayalam 8 Grand Finale — Sunday 13 December 2026: How to Watch, the Road There & Open Poll",
+    title: "Bigg Boss Malayalam 8 Grand Finale Tonight — Final 5, How to Watch & Winner Prediction — Open Poll",
     h1: "Bigg Boss Malayalam 8 Grand Finale — Sunday 13 December 2026",
-    lead: "The Bigg Boss Malayalam 8 grand finale is on Sunday 13 December 2026 at 7:00 PM on Asianet. The Final Five is confirmed: Muhammed Azif, who won the Ticket to Finale race, Shijin S, Sreeraj K S, Neha Fathima and Noby Binu. Finale week settled the last seats — Gautham G Sasi took the Money Box and walked out on Day 94 with ₹3 lakh, and Aishwarya Madhu was mid-week evicted on Thursday 10 December, missing the Final Five. Below: how to watch, the road to finale night, and the VisitBest Open Poll on who lifts the trophy. The poll is fan sentiment only and never the official result.",
+    lead: "The Bigg Boss Malayalam 8 grand finale is tonight, Sunday 13 December 2026 at 7:00 PM IST on Asianet and JioHotstar, hosted by Mohanlal. The Final Five are Shijin, Mohammed Azif (Ticket to Finale winner), Sreeraj (Kadal Komban), Neha Fathima and Noby Binu; Aishwarya Madhu finished sixth. No winner had been officially announced at the time of this update — social-media posters claiming a winner are unconfirmed, and this page will carry the official result once it is declared on air. The Open Poll below is VisitBest fan sentiment, not the official result.",
     heroBadge: "BIGG BOSS MALAYALAM 8 · 🏁 GRAND FINALE · SUNDAY 13 DECEMBER 2026",
     leaderNote: "Open Poll leader right now: Shijin S — fan votes only, never the official result",
     pollType: "malayalam-finale",
@@ -2313,7 +2313,7 @@ export const polls = [
     openedDate: "1 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss Malayalam 8 grand finale: Sunday 13 December 2026. How to watch on Asianet and JioHotstar, the road to the finale (Week 13's direct nomination and the Ticket to Finale race), and an Open Poll on the winner.",
+    metaDesc: "Bigg Boss Malayalam 8 grand finale tonight, 13 December 2026, 7 PM IST on Asianet and JioHotstar: Final 5 — Shijin, Mohammed Azif, Sreeraj, Neha Fathima and Noby Binu — how to watch, winner prediction and fan poll. Winner not yet officially announced.",
     factCardsTitle: "Grand finale — key facts",
     factCards: [{"name": "🏁 Finale night at a glance", "rows": [["Date", "Sunday 13 December 2026"], ["Time", "Not announced — no official finale start time has been published"], ["Watch on", "Asianet · JioHotstar (24×7 live)"], ["Host", "Mohanlal"], ["Housemates left", "7 — one Final Five seat filled (Azif, Ticket to Finale winner)"], ["Winner decided by", "Official JioHotstar app vote in finale week"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Vipin Das Nair — Week 13 (Sunday 6 December 2026)"], ["Finale week", "Week 14"], ["Grand Finale", "Sunday 13 December 2026"]]}],
   },
@@ -2361,7 +2361,7 @@ export const polls = [
   {
     slug: "bigg-boss-tamil-10-top-5-contestants",
     image: "/assets/bb-tamil10/cover-top-5.jpg",
-    title: "Bigg Boss Tamil 10 Top 5 Contestants — The Strongest Five on Current Form & Open Poll",
+    title: "Bigg Boss Tamil 10 Top 5 Finalists — Jason, TTF Vasan, Dhanyaa, Lakshmi Priya & Vinoth — Open Poll",
     h1: "Bigg Boss Tamil 10 Top 5 Contestants — The Finale-Race Five",
     lead: "Six housemates remain — and all five of this page's five are still in the house: Prithvinath Balaganesan, who was never in this five, walked out on Day 95 with the ₹11.5 lakh money box. Week 13 closed with Mohammed Ansar's eviction, and Jason Kaushi won the Ticket to Finale to become the season's first confirmed finalist. On the combined evidence of the one audience trend a named outlet has reported and the Times of India's episode coverage, five names stand above the rest: TTF Vasan, the wildcard who leads the reported survey by a distance; Jason Kaushi — now a confirmed finalist — and Lakshmi Priya, next in that survey; Dhanyaa Pallath, who made the week's sharpest nomination move and is reported to have won the Ticket to Finale build-up round; and Muniyammal Banumathi, the most-named housemate in the Ticket to Finale deservingness exchange. All five were nominated in Week 13 — the whole house was — and all five survived. This is an editorial top five built on reported coverage, not an official ranking — and the Open Poll at the top lets readers rank the five their own way.",
     heroBadge: "BIGG BOSS TAMIL 10 · 🔝 TOP 5 CONTESTANTS · OPEN POLL",
@@ -2527,9 +2527,9 @@ export const polls = [
 
     slug: "bigg-boss-telugu-10-voting-week-14",
     image: "/assets/bb-telugu10/cover.jpg",
-    title: "Bigg Boss Telugu 10 Voting — Week 14 Open Poll: Semi-Finale Week, the Six Still Standing & How to Vote",
-    h1: "Bigg Boss Telugu 10 Voting — Week 14 (Semi-Finale Week)",
-    lead: "Week 14 of Bigg Boss Telugu 10 (Dasavatharam) — the semi-finale week — began on Monday 7 December 2026 with seven housemates in the house — Mukesh Gowda, Thrigun, Aman Masud, Debjani Modak, Auto Ram Prasad, Jabardasth Naresh and Ramakrishna Koyya — and Aman has since accepted the money-bag offer and walked out with ₹10 lakh, leaving six housemates. Week 13 closed with a double eviction — Sudheer Reddy (Day 90) and Shiva Kumar Marihal (Day 91) went home — and with Ramakrishna Koyya winning the Ticket to Finale: he is the season's first confirmed finalist. The Week 14 nominations were announced on 7 December: all six non-finalists were directly nominated, and Ramakrishna is safe as the confirmed finalist; with Aman Masud's walk-out, the vote now runs over the other five nominees. Two reported twists frame the week: Ramakrishna is also reported to be the Week 14 captain (single-source reporting), and a reported prize-money twist has put ₹43 lakh of the prize money on the line in the Race to Finale, with ₹7 lakh recoverable through tasks (reported). The Open Poll below opened over all seven as an advance poll on who should reach the finale. When the week's nominations open, the official vote runs on the JioHotstar app and by missed call, as it has all season. <strong>Update, 9 December:</strong> Aman Masud has accepted the money-bag offer and walked out of the house with ₹10 lakh — the ₹7 lakh he had won in the Race to Finale plus ₹3 lakh to leave — so six housemates remain and the Week 14 vote now runs over the five nominated non-finalists.",
+    title: "Bigg Boss Telugu 10 Voting Week 14 Result — Auto Ramprasad Out, Top 5 Finalists Locked — Open Poll",
+    h1: "Bigg Boss Telugu 10 Week 14 — Top 5 Finalists Confirmed",
+    lead: "Updated 13 December 2026: the Bigg Boss Telugu 10 Top 5 is locked. Auto Ramprasad was evicted in Week 14 after 98 days, following Aman Masud's earlier walk-out with the ₹10 lakh money bag. The five finalists are Ramakrishna (Ticket to Finale winner and first finalist), Jabardasth Naresh (second finalist), Thrigun, Mukesh Gowda and Debjani Modak — the only woman in the final five. The grand finale is on Sunday 20 December 2026 with Nagarjuna; the winner's prize is reported at ₹40 lakh. The Open Poll below is VisitBest fan sentiment, not the official result.",
     heroBadge: "BIGG BOSS TELUGU 10 · WEEK 14 · SEMI-FINALE WEEK · SIX REMAIN",
     leaderNote: "Open Poll leader right now: Mukesh Gowda — fan votes only, never the official result",
     pollType: "telugu-weekly",
@@ -2540,7 +2540,7 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss Telugu 10 voting, Week 14 (semi-finale week): six housemates still standing after Week 13's double eviction and Aman Masud's Week 14 walk-out with the ₹10 lakh money bag — Ramakrishna Koyya the Ticket to Finale winner and first confirmed finalist — the VisitBest Open Poll, and how official JioHotstar / missed-call voting works. Week 14 nominations were announced on 7 December. Grand finale reported for Sunday 20 December 2026.",
+    metaDesc: "Bigg Boss Telugu 10 Week 14 result: Auto Ramprasad evicted, Top 5 finalists locked — Ramakrishna, Jabardasth Naresh, Thrigun, Mukesh Gowda and Debjani Modak. Finale 20 December 2026, fan poll standings and how official voting works.",
     factCardsTitle: "Week 14 — key facts",
     factCards: [{"name": "🗳️ Week 14 at a glance", "rows": [["Week began", "Monday 7 December 2026 — semi-finale week"], ["Housemates left", "6 of 23"], ["Ticket to Finale", "Won by Ramakrishna Koyya — the first confirmed finalist"], ["Week 13 result", "Double eviction — Sudheer Reddy (Day 90) & Shiva Kumar Marihal (Day 91)"], ["Week 14 nominations", "Announced 7 December — Thrigun · Mukesh Gowda · Jabardasth Naresh · Auto Ram Prasad · Debjani Modak (Ramakrishna safe as finalist); Aman Masud was nominated but walked out on 9 December with the ₹10 lakh money bag"], ["Grand finale", "Sunday 20 December 2026, as reported"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Telugu 10 — Dasavatharam"], ["Host", "Akkineni Nagarjuna (8th season in a row)"], ["Premiered", "6 September 2026"], ["Watch on", "Star Maa · JioHotstar (24×7 live stream)"], ["Housemates left", "6 of 23"], ["Last exit", "Double eviction — Sudheer Reddy (Day 90) & Shiva Kumar Marihal (Day 91); Aman Masud walked out in Week 14 with ₹10 lakh"]]}],
   },
@@ -2548,7 +2548,7 @@ export const polls = [
 
     slug: "bigg-boss-telugu-10-finale",
     image: "/assets/bb-telugu10/cover.jpg",
-    title: "Bigg Boss Telugu 10 Grand Finale — Sunday 20 December 2026 (As Reported): How to Watch, the Road There & Open Poll",
+    title: "Bigg Boss Telugu 10 Grand Finale — 20 December 2026: Top 5 Finalists, How to Watch & Open Poll",
     h1: "Bigg Boss Telugu 10 Grand Finale — Sunday 20 December 2026",
     lead: "The Bigg Boss Telugu 10 (Dasavatharam) grand finale is reported for the weekend of 19–20 December 2026 — reports point to Sunday 20 December, though there has been no formal Star Maa announcement yet, and this page presents the date as reported and unconfirmed on that basis. Six housemates remain — Aman Masud walked out in Week 14 with the ₹10 lakh money bag — and the first finalist is already confirmed: Ramakrishna Koyya won the Ticket to Finale in Week 13, beating Shiva Kumar Marihal in the final. The winner is decided by the official public vote in finale week, and host Akkineni Nagarjuna announces the result on finale night. Megastar Chiranjeevi is reported to be the finale's chief guest — his third Bigg Boss Telugu finale if confirmed — though Star Maa has not announced it. Below: how to watch, the road to the finale, and the VisitBest Open Poll on who lifts the trophy. The poll is fan sentiment only and never the official result.",
     heroBadge: "BIGG BOSS TELUGU 10 · 🏁 GRAND FINALE · SUNDAY 20 DECEMBER 2026 (AS REPORTED)",
@@ -2569,9 +2569,9 @@ export const polls = [
 
     slug: "bigg-boss-tamil-10-voting-week-14",
     image: "/assets/bb-tamil10/cover.jpg",
-    title: "Bigg Boss Tamil 10 Voting — Finale Week Open Poll: Six Remain, Jason the First Finalist & How to Vote",
-    h1: "Bigg Boss Tamil 10 Voting — Finale Week",
-    lead: "Bigg Boss Tamil 10 is in its finale week. Week 13 — the season's final nomination round — closed with the last eviction before the finale: Mohammed ‘Adavadi’ Ansar went home on Day 91 with the lowest votes of the eight nominees. The week's other contest is decided too: Jason Kaushi won the Ticket to Finale with 53 points and is the season's first confirmed finalist, with a direct place in the final. Six housemates remain: Dhanyaa Pallath, Jason Kaushi, Lakshmi Priya, Muniyammal Banumathi, TTF Vasan and Vinoth Babu. The finale week's nominations were announced on Day 92: Dhanyaa Pallath, Lakshmi Priya, Muniyammal Banumathi, Prithvinath Balaganesan, TTF Vasan and Vinoth Babu were nominated, and Jason is exempt as the confirmed finalist; Prithvinath was the week's House Leader — and on Day 95 (9 December) he walked out of the house with the ₹11.5 lakh money box, leaving five nominees. The Open Poll below opened over all seven as an advance poll on who should lift the trophy. The grand finale is reported for Sunday 20 December 2026, with a reported 6:00 PM IST start (now reported by Zoom TV and Filmibeat) — neither the date nor the start time is officially confirmed yet. The vote that counts runs only through the JioHotstar app.",
+    title: "Bigg Boss Tamil 10 Voting Week 14 — Muniyammal Evicted, Top 5 Finalists Locked — Open Poll",
+    h1: "Bigg Boss Tamil 10 Finale Week — Top 5 Finalists Confirmed",
+    lead: "Updated 13 December 2026: the Bigg Boss Tamil 10 Top 5 is locked (reported, promo-backed). Muniyammal was evicted in Week 14 on Day 98 with the lowest votes — around 3%, as reported — after Prithvinath walked out on Day 95 with the ₹11.5 lakh Money Box. The five finalists are Jason Kaushi (Ticket to Finale winner and first finalist), TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu. The grand finale is expected next weekend, around 20 December 2026, though the date is not firmly confirmed in sources. The Open Poll below is VisitBest fan sentiment, not the official result.",
     heroBadge: "BIGG BOSS TAMIL 10 · FINALE WEEK · SIX REMAIN · JASON THE FIRST FINALIST",
     leaderNote: "Open Poll leader right now: TTF Vasan — fan votes only, never the official result",
     pollType: "tamil-weekly",
@@ -2582,16 +2582,16 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss Tamil 10 voting, finale week: six housemates remain after Mohammed Ansar's Day 91 eviction and Prithvinath's Day 95 walk-out with the ₹11.5 lakh money box — Jason Kaushi the Ticket to Finale winner and first confirmed finalist — the VisitBest Open Poll, and how official JioHotstar app voting works. The grand finale is reported for Sunday 20 December 2026.",
+    metaDesc: "Bigg Boss Tamil 10 Week 14: Muniyammal evicted on Day 98, Top 5 finalists locked — Jason Kaushi, TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu. Finale expected around 20 December 2026, fan poll standings and how official voting works.",
     factCardsTitle: "Finale week — key facts",
     factCards: [{"name": "🗳️ Finale week at a glance", "rows": [["Week", "Finale week — from Monday 7 December 2026"], ["Housemates left", "6"], ["First finalist", "Jason Kaushi — Ticket to Finale winner"], ["Week 13 result", "Mohammed Ansar evicted (Day 91, lowest votes) — the last eviction before the finale"], ["Finale-week nominations", "Announced Day 92 — Dhanyaa · Lakshmi Priya · Muniyammal · Vasan · Vinoth (Jason exempt as finalist); Prithvinath was nominated but walked out on Day 95 with the ₹11.5 lakh money box"], ["Grand finale", "Sunday 20 December 2026 — reported (6:00 PM IST start reported by Zoom TV and Filmibeat); not officially confirmed"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Tamil 10"], ["Host", "Vijay Sethupathi"], ["Premiered", "6 September 2026"], ["Watch on", "Star Vijay · JioHotstar"], ["Housemates left", "6"], ["Wildcard entry", "TTF Vasan"]]}],
   },
   {
 
     slug: "bigg-boss-kannada-13-voting",
-    title: "Bigg Boss Kannada 13 Voting — Week 13 Record: 9 Nominated, Prashanth Evicted & Open Poll",
-    h1: "Bigg Boss Kannada 13 Voting — Week 13 & the Run-In",
-    lead: "Bigg Boss Kannada 13 is in its run-in, and Week 13 is now on the record. Nine housemates were nominated that week — Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Prashanth Gowda, Tandav Ram and Yashas Krishna — with captain Soundarya Shetty safe. The week's eviction sent Prashanth Gowda home on Day 91, and nine housemates remain: Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Soundarya Shetty, Tandav Ram and Yashas Krishna. Week 12 had ended with no eviction at all. The Ticket to Finale race is running in Week 14: the top-four contenders are Yashas Krishna, Tandav Ram, Soundarya Shetty and Asiya Firdose — Yashas reportedly blocked Gagan Chinnappa from the decider — and the TTF winner is not yet decided. The Week 14 nominations are announced: Gagan Chinnappa is directly nominated, and Soundarya Shetty, Ganavi Gowda, Yashas Krishna, Jagadeesh MB and Tandav Ram are nominated with him. Captain Kiran Shastri — confirmed in the role after winning the captaincy task against Asiya Firdose — is safe, alongside Asiya Firdose and Dhanush Manjunath, and nine housemates remain. The Open Poll below opened as an advance poll over the nine still standing — back the housemate you are supporting. The grand finale is reported for Sunday 27 December 2026 (the Christmas weekend; Day 112 of the season), with official confirmation awaited, and the Ticket to Finale race is running in Week 14 — top-four contenders Yashas Krishna, Tandav Ram, Soundarya Shetty and Asiya Firdose, winner not yet decided. Official voting, where opened by the show, is only through the JioHotstar app, as announced on air. VisitBest publishes no photos of this season's housemates yet — no verified portraits are available — so this page is text-only rather than risk a wrong face.",
+    title: "Bigg Boss Kannada 13 Voting — Week 14 Double Exit: Jagadeesh Evicted, Soundarya Removed — Open Poll",
+    h1: "Bigg Boss Kannada 13 Voting — Week 14: Double Exit, 7 Housemates Left",
+    lead: "Updated 13 December 2026 (reported): Week 14 brought a double exit on Day 98 — Jagadeesh MB was evicted, and Soundarya Shetty was ejected and removed after a rule violation and physical altercation with Ganavi Gowda; hers was not a vote eviction. Seven housemates remain: Tandav Ram (reported Ticket to Finale winner), Yashas Krishna, Asiya Firdose, Kiran Shastri, Gagan Chinnappa, Ganavi Gowda and Dhanush Manjunath. The finale is reported for 27 December 2026, unconfirmed. The Open Poll below is VisitBest fan sentiment from the Week 13 vote, not an official result.",
     heroBadge: "BIGG BOSS KANNADA 13 · WEEK 14 · NINE REMAIN",
     leaderNote: "Open Poll leader right now: Dhanush Manjunath — fan votes only, never the official result",
     pollType: "kannada-weekly",
@@ -2602,7 +2602,7 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss Kannada 13 voting: the Week 13 record — 9 nominees (Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Jagadeesh MB, Kiran Shastri, Prashanth Gowda, Tandav Ram, Yashas Krishna), captain Soundarya Shetty safe, Prashanth Gowda evicted on Day 91, nine housemates left — the VisitBest Open Poll and how official JioHotstar voting works. Week 14 nominations are announced (captain Kiran Shastri safe) and the grand finale is reported for Sunday 27 December 2026.",
+    metaDesc: "Bigg Boss Kannada 13 voting, Week 14 update: Jagadeesh MB evicted and Soundarya Shetty removed on Day 98 (reported), 7 housemates left — Tandav Ram, Yashas Krishna, Asiya Firdose, Kiran Shastri, Gagan Chinnappa, Ganavi Gowda and Dhanush Manjunath. Fan poll and how official voting works.",
     factCardsTitle: "Week 13 — key facts",
     factCards: [{"name": "🗳️ Week 13 at a glance", "rows": [["Nominated (9)", "Asiya Firdose · Dhanush Manjunath · Gagan Chinnappa · Ganavi Gowda · Jagadeesh MB · Kiran Shastri · Prashanth Gowda · Tandav Ram · Yashas Krishna"], ["Captain (safe)", "Soundarya Shetty"], ["Evicted", "Prashanth Gowda — Day 91"], ["Housemates left", "9"], ["Week 12", "Ended with no eviction — captains Ganavi Gowda & Gagan Chinnappa"], ["Week 14 nominations", "Gagan Chinnappa (direct) · Soundarya Shetty · Ganavi Gowda · Yashas Krishna · Jagadeesh MB · Tandav Ram (captain Kiran Shastri, Asiya Firdose and Dhanush Manjunath safe)"], ["Grand finale", "Reported for Sunday 27 December 2026 (Christmas weekend) — official confirmation awaited"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Kannada 13"], ["Host", "Kiccha Sudeep"], ["Premiered", "6 September 2026"], ["Watch on", "Colors Kannada · JioHotstar"], ["Housemates left", "9"], ["Last eviction", "Prashanth Gowda — Week 13 (Day 91)"]]}],
   },
@@ -2630,10 +2630,10 @@ export const polls = [
   {
     slug: "pinoy-big-brother-collab-3-voting",
     image: "/assets/bb-pbb-collab3/cover-voting.jpg",
-    title: "PBB Collab 3.0 Voting — 3rd Eviction Result, Maya Vote to Save & Next Nominations | VisitBest",
-    h1: "Pinoy Big Brother Collab 3.0 Voting — 3rd Eviction Result and How to Vote to Save on Maya",
-    lead: "The third eviction of Pinoy Big Brother: Collab 3.0 was held on Saturday 12 December 2026 (Day 50), and it was a double eviction: Raheel Bhyria (Kapuso) was evicted with 27.38% of the vote to save and Shea Valerio (Kapamilya) with 24.57%. Mikee Quintos, Bela Arcal, Race Matias and Lorelaine Sañosa survived. The six nominees had been named at the third nomination round on Sunday 6 December 2026 — for Kapamilya, Lorelaine Sañosa (9 nomination points), Race Matias (9) and Shea Valerio (6); for Kapuso, Mikee Quintos (17), Bela Arcal (3) and Raheel Bhyria (3) — with Daniela Stranner, Lans Nagal, Nathan Garcia and Ronnie Pasamba immune after winning the Ligtask immunity challenge. Eighteen housemates remain, and the next nominations follow on Sunday 13 December 2026. Official voting is vote-to-save and runs only on the Maya app. The Open Poll below is VisitBest's own fan poll from the 3rd-eviction vote — audience sentiment only, never the official result.",
-    heroBadge: "PBB COLLAB 3.0 · 3RD EVICTION RESULT · 18 REMAIN",
+    title: "PBB Collab 3.0 Fan Vote — Vote to Save Daniela, Race, Primo, Ronnie, Lexi or Bela | VisitBest",
+    h1: "PBB Collab 3.0 Fan Vote — 4th Eviction: Vote to Save Your Favourite",
+    lead: "Updated 13 December 2026: the 4th nominations are announced. Daniela Stranner (18 points), Race Matias (5) and Primo Alterado (automatically nominated) are up for Kapamilya; Ronnie Pasamba (13), Lexi Gonzales (5) and Bela Arcal (4) are up for Kapuso. Gehlee Dangca and Lans Nagal are safe with Ligtask immunity. The official vote to save runs on Maya as announced on air; the fan vote below is the VisitBest Open Poll — audience sentiment only, never the official result. It follows the 3rd eviction on 12 December, when Raheel Bhyria and Shea Valerio were evicted and eighteen housemates remained.",
+    heroBadge: "PBB COLLAB 3.0 · FAN VOTE · 4TH NOMINATIONS 13 DEC 2026",
     leaderNote: "Open Poll leader right now: Mikee Quintos — fan votes only, never the official result",
     pollType: "pbb-collab3",
     question: "Who should be saved in the 3rd eviction of PBB Collab 3.0?",
@@ -2643,7 +2643,7 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 voting and the 3rd eviction result: Raheel Bhyria (27.38%) and Shea Valerio (24.57%) evicted on 12 December 2026 — how vote-to-save works on the Maya app, the next nominations on 13 December, and the VisitBest Open Poll.",
+    metaDesc: "PBB Collab 3.0 Fan Vote, updated 13 December 2026: vote to save Daniela Stranner, Race Matias, Primo Alterado, Ronnie Pasamba, Lexi Gonzales or Bela Arcal in the 4th eviction — nomination points, Ligtask immunity, how the official Maya vote to save works, and the VisitBest Open Poll ranking.",
     factCardsTitle: "3rd eviction result — key facts",
     factCards: [{"name": "🗳️ The 3rd eviction at a glance", "rows": [["Nomination night", "Sunday 6 December 2026 (Day 44), live"], ["Kapamilya nominees", "Lorelaine Sañosa (9 pts) · Race Matias (9) · Shea Valerio (6)"], ["Kapuso nominees", "Mikee Quintos (17 pts) · Bela Arcal (3) · Raheel Bhyria (3)"], ["Immune (Ligtask winners)", "Daniela Stranner · Lans Nagal · Nathan Garcia · Ronnie Pasamba"], ["Eviction night", "Saturday 12 December 2026 (Day 50) — Raheel Bhyria (Kapuso, 27.38%) and Shea Valerio (Kapamilya, 24.57%) evicted"], ["Survived", "Mikee Quintos · Bela Arcal · Race Matias · Lorelaine Sañosa"], ["Next nominations", "Sunday 13 December 2026"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Housemates left", "18"], ["Official vote", "Vote to save — Maya app only, ₱1.00 per vote"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"]]}],
   },
@@ -2670,9 +2670,9 @@ export const polls = [
   {
     slug: "pinoy-big-brother-collab-3-evictions",
     image: "/assets/bb-pbb-collab3/cover-evictions.jpg",
-    title: "PBB Collab 3.0 Evictions — Raheel, Shea, Calix, Ethan, Cianne & Nicole Results With Vote Percentages | VisitBest",
-    h1: "Pinoy Big Brother Collab 3.0 Evictions — Full Record With Vote Percentages",
-    lead: "Three eviction nights have been held in Pinoy Big Brother: Collab 3.0, and six housemates have left Bahay ni Kuya. On Saturday 14 November 2026 (Day 22), Calix Esguerra (Kapamilya, 1.6% of the vote to save) and Ethan Benares (Kapuso, 28.7%) were the season's first evictees. On Saturday 21 November 2026 (Day 29), Cianne Dominguez (Kapamilya, 3.98%) and Nicole Fortuna (Kapuso, 23.92%) followed. After a three-week gap, the third eviction on Saturday 12 December 2026 (Day 50) removed Raheel Bhyria (Kapuso, 27.38%) and Shea Valerio (Kapamilya, 24.57%); Mikee Quintos, Bela Arcal, Race Matias and Lorelaine Sañosa survived, and eighteen housemates remain. Every official tally from all three nights is recorded on this page.",
+    title: "PBB Collab 3.0 Evictions — 3rd Eviction Result: Raheel & Shea Out, 4th Nominees Named | VisitBest",
+    h1: "PBB Collab 3.0 Evictions — Every Result, and the 4th Eviction Nominees",
+    lead: "Updated 13 December 2026: at the 3rd eviction on Saturday 12 December, Raheel Bhyria (27.38% of the vote to save) and Shea Valerio (24.57%) were evicted, leaving eighteen housemates. The 4th nominations followed on Sunday 13 December: Daniela Stranner, Race Matias and Primo Alterado for Kapamilya, and Ronnie Pasamba, Lexi Gonzales and Bela Arcal for Kapuso now face the next eviction. This page carries every eviction result so far with its vote percentages — Calix, Ethan, Cianne and Nicole before them — and tracks the 4th eviction as it approaches.",
     heroBadge: "PBB COLLAB 3.0 · EVICTIONS · 6 HOUSEMATES OUT",
     leaderNote: "Open Poll leader right now: Cianne Dominguez — fan votes only, never the official result",
     pollType: "pbb-collab3",
@@ -2683,7 +2683,7 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 evictions: the full record — Raheel Bhyria (27.38%) and Shea Valerio (24.57%) out on 12 December, Calix Esguerra (1.6%) and Ethan Benares (28.7%) out on 14 November, Cianne Dominguez (3.98%) and Nicole Fortuna (23.92%) out on 21 November, with every official vote-to-save percentage.",
+    metaDesc: "PBB Collab 3.0 evictions updated 13 December 2026: 3rd eviction result — Raheel Bhyria (27.38%) and Shea Valerio (24.57%) out; 4th nominees Daniela, Race, Primo, Ronnie, Lexi and Bela named — every result with vote percentages.",
     factCardsTitle: "Evictions — key facts",
     factCards: [{"name": "🚪 Evictions at a glance", "rows": [["Eviction 1 — 14 Nov (Day 22)", "Calix Esguerra (Kapamilya, 1.6%) · Ethan Benares (Kapuso, 28.7%)"], ["Eviction 2 — 21 Nov (Day 29)", "Cianne Dominguez (Kapamilya, 3.98%) · Nicole Fortuna (Kapuso, 23.92%)"], ["Eviction 3 — 12 Dec (Day 50)", "Raheel Bhyria (Kapuso, 27.38%) · Shea Valerio (Kapamilya, 24.57%)"], ["Next nominations", "Sunday 13 December 2026"], ["Rule", "One Kapuso and one Kapamilya housemate leave in every eviction round"], ["Housemates left", "18"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Eviction nights", "Saturdays, live"], ["Official vote", "Vote to save — Maya app only"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"]]}],
   },
@@ -2710,10 +2710,10 @@ export const polls = [
   {
     slug: "pinoy-big-brother-collab-3-voting-tally",
     image: "/assets/bb-pbb-collab3/cover-tally.jpg",
-    title: "PBB Collab 3.0 Voting Tally — 3rd Eviction Result Board, Percentages & Kapuso vs Kapamilya | VisitBest",
-    h1: "Pinoy Big Brother Collab 3.0 Voting Tally — The 3rd Eviction Result Board",
-    lead: "This is the result board for the 3rd eviction of Pinoy Big Brother: Celebrity Collab Edition 3.0, updated on Saturday 12 December 2026. The official result: Raheel Bhyria (Kapuso) was evicted with 27.38% of the vote to save and Shea Valerio (Kapamilya) with 24.57%; Mikee Quintos, Bela Arcal, Race Matias and Lorelaine Sañosa survived, and eighteen housemates remain. The ranking below is the VisitBest Open Poll board from the voting week — fan votes on this page, never the official Maya result — with the Kapuso and Kapamilya races shown separately. The next nominations follow on Sunday 13 December 2026, and this board re-bases to the new nominees once they are named.",
-    heroBadge: "PBB COLLAB 3.0 · VOTING TALLY · RESULT UPDATED 12 DEC 2026",
+    title: "PBB Collab 3.0 Fan Vote & Voting Tally Today — 4th Eviction Nominees, Ranking & Percentages | VisitBest",
+    h1: "PBB Collab 3.0 Fan Vote Tally — Ranking Today: Daniela, Race, Primo, Ronnie, Lexi & Bela Nominated",
+    lead: "Updated Sunday 13 December 2026: the 4th nominations are in. Daniela Stranner (18 points) and Ronnie Pasamba (13) lead the nomination points, and the six housemates facing the 4th eviction are Daniela Stranner, Race Matias and Primo Alterado for Kapamilya, and Ronnie Pasamba, Lexi Gonzales and Bela Arcal for Kapuso — Primo automatically nominated after twice discussing nominations. Gehlee Dangca and Lans Nagal won Ligtask immunity. This fan vote tally board below is the VisitBest Open Poll ranking — fan votes on this page, never the official Maya result — following the 3rd eviction on 12 December, when Raheel Bhyria (27.38% to save) and Shea Valerio (24.57%) left and eighteen housemates remained. Vote to save your favourite in the fan poll, and check the Kapuso vs Kapamilya split below.",
+    heroBadge: "PBB COLLAB 3.0 · FAN VOTE TALLY · 4TH NOMINATIONS UPDATED 13 DEC 2026",
     leaderNote: "Open Poll leader right now: Mikee Quintos — fan votes only, never the official result",
     pollType: "pbb-collab3",
     question: "Who should be saved in the 3rd eviction of PBB Collab 3.0?",
@@ -2730,7 +2730,7 @@ export const polls = [
     openedDate: "9 DECEMBER 2026",
     buttonLabel: "Vote to Save",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 voting tally and 3rd eviction result board, updated 12 December 2026: Raheel Bhyria (27.38%) and Shea Valerio (24.57%) evicted, Mikee, Lorelaine, Race and Bela safe — the VisitBest Open Poll ranking, Kapuso vs Kapamilya boards and nomination points.",
+    metaDesc: "PBB Collab 3.0 Fan Vote and voting tally today, updated 13 December 2026: 4th eviction nominees Daniela Stranner (18 points), Ronnie Pasamba (13), Race Matias, Primo Alterado, Lexi Gonzales and Bela Arcal — fan poll ranking, percentages, Kapuso vs Kapamilya, and the 3rd eviction result (Raheel 27.38%, Shea 24.57%). Open Poll fan votes, not the official Maya result.",
     factCardsTitle: "📊 The Result Board at a Glance",
     factCards: [
       { name: "The Result — 12 December 2026", rows: [["Evicted (Kapuso)", "Raheel Bhyria — 27.38% of the vote to save"], ["Evicted (Kapamilya)", "Shea Valerio — 24.57% of the vote to save"], ["Survived", "Mikee Quintos · Bela Arcal · Race Matias · Lorelaine Sañosa"], ["Housemates left", "18 of 24"], ["Last updated", "Saturday, 12 December 2026"], ["Next nominations", "Sunday, 13 December 2026"]] },
@@ -2740,10 +2740,10 @@ export const polls = [
   {
     slug: "pinoy-big-brother-collab-3-nominations",
     image: "/assets/bb-pbb-collab3/cover-nominations.jpg",
-    title: "PBB Collab 3.0 Nominations — 3rd Round Outcome, Points, Ligtask Immunity & Full Nomination History | VisitBest",
-    h1: "Pinoy Big Brother Collab 3.0 Nominations — The 3rd Round Outcome and Every Round So Far",
-    lead: "The 3rd nominations of Pinoy Big Brother: Celebrity Collab Edition 3.0 were announced on Sunday, 6 December 2026, and the round is now decided: at the 3rd eviction on Saturday 12 December 2026 (Day 50), Raheel Bhyria (Kapuso, 27.38% of the vote to save) and Shea Valerio (Kapamilya, 24.57%) were evicted, while Mikee Quintos, Bela Arcal, Race Matias and Lorelaine Sañosa survived. Mikee's 17 nomination points remain the highest single-round total of the season. Eighteen housemates remain, and the next nominations follow on Sunday 13 December 2026. This page carries every nomination round of the season — the 1st (8 November), the 2nd (15 November) and the 3rd (6 December) — with the points, the Ligtask immunity and tie-break saves, and how the nominations led into each eviction.",
-    heroBadge: "PBB COLLAB 3.0 · NOMINATIONS · 3RD ROUND DECIDED — NEXT 13 DEC",
+    title: "PBB Collab 3.0 4th Nominations — Daniela 18 Points, Ronnie 13, Primo Auto-Nominated | VisitBest",
+    h1: "PBB Collab 3.0 Nominations — 4th Round: Daniela, Race, Primo, Ronnie, Lexi & Bela",
+    lead: "The 4th nominations of Pinoy Big Brother: Celebrity Collab Edition 3.0 were announced on Sunday 13 December 2026. Daniela Stranner topped the points with 18 for Kapamilya, ahead of Race Matias (5), with Primo Alterado automatically nominated after twice discussing nominations. For Kapuso, Ronnie Pasamba led with 13 points, ahead of Lexi Gonzales (5) and Bela Arcal (4). Gehlee Dangca — who broke a 5–5 tie involving Race Matias and Lorelaine Sañosa — and Lans Nagal hold Ligtask immunity. The six nominees now face the 4th eviction vote to save. Below: the full 4th-round table, how the points built up, and every nomination round so far, including the 3rd round that sent Raheel Bhyria and Shea Valerio home on 12 December.",
+    heroBadge: "PBB COLLAB 3.0 · 4TH NOMINATIONS · UPDATED 13 DEC 2026",
     leaderNote: "Open Poll leader right now: Shea Valerio — fan votes only, never the official result",
     pollType: "pbb-collab3",
     question: "Who least deserved to be nominated in the 3rd round of PBB Collab 3.0?",
@@ -2760,7 +2760,7 @@ export const polls = [
     openedDate: "9 DECEMBER 2026",
     buttonLabel: "Cast Your Vote",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 nominations in full: the 3rd round outcome (Raheel Bhyria and Shea Valerio evicted on 12 December 2026), the nominees and points (Mikee 17, Race 9, Lorelaine 9, Shea 6, Bela 3, Raheel 3), Team Orange's Ligtask immunity, and the 1st and 2nd nomination rounds.",
+    metaDesc: "PBB Collab 3.0 4th nominations, 13 December 2026: Daniela Stranner 18 points, Ronnie Pasamba 13, Race Matias 5, Lexi Gonzales 5, Bela Arcal 4 and Primo Alterado automatically nominated — Ligtask immunity for Gehlee Dangca and Lans Nagal, plus the full nomination history.",
     factCardsTitle: "📝 Nominations at a Glance",
     factCards: [
       { name: "The 3rd Nominations (6 December 2026) — Outcome", rows: [["Kapamilya nominees", "Lorelaine Sañosa (9) · Race Matias (9) · Shea Valerio (6)"], ["Kapuso nominees", "Mikee Quintos (17) · Bela Arcal (3) · Raheel Bhyria (3)"], ["Immune this round", "Team Orange — Daniela, Lans, Nathan, Ronnie (Ligtask winners)"], ["Highest single-round points", "Mikee Quintos — 17 (a season record)"], ["Eviction from this round", "Saturday, 12 December 2026 — Raheel Bhyria (27.38%) and Shea Valerio (24.57%) evicted"], ["Next nominations", "Sunday, 13 December 2026"]] },
@@ -3080,9 +3080,9 @@ export const polls = [
 {
     slug: "a-fazenda-18-voting",
     image: "/assets/bb-fazenda18/cover-voting.jpg",
-    title: "A Fazenda 18 Voting: Ana Bruna Eliminated in the 12th Roça, Top 10 Set + the Official R7 Vote Explained | VisitBest",
+    title: "A Fazenda 18 Voting: Roças Especiais Formed — Double Eliminations 13, 14 & 15 Dec + R7 Vote Explained",
     h1: "A Fazenda 18 Voting — Ana Bruna Eliminated, Top 10 Set for the Turbo Endgame",
-    lead: "Ana Bruna Ávila is out of A Fazenda 18. In the 12th Roça elimination on Thursday 10 December 2026, live on Record, she received just 9.66% of the vote to STAY — the fewest of the three and the season's third-lowest stay vote — and was eliminated, while Ariela Carasso and Maíra Charken stayed; their individual percentages were not revealed, so none are printed here. Mayk Leão, who won the last Prova do Fazendeiro on 9 December and escaped the Roça, is the season\'s last Fazendeiro, with no immunity and no nomination power in turbo week; his mandate ends on Saturday 12 December. The Top 10 is set: Alfredo Amaral, Ariela Carasso, Darlin Ferrattry, Eduarda Braum, Fran Grossi, Maíra Charken, Mayk Leão, Renata Del Bianco, Serginho Hondjakoff and Tina Calamba. The turbo endgame is set: Friday 11 December the Baia ends with a special lunch; Saturday 12 December brings the last prova and two special Roças of five each — all 10 peões face the public — with voting opening for the first; Sunday 13 December a double elimination from the first special Roça, then voting opens for the second; Monday 14 December a double elimination from the second, then the semifinal vote opens among the six who remain; Tuesday 15 December a double elimination defines the final four, with the Lavagem de Roupa Suja and the final vote opening; Wednesday 16 December a spa day and the final party; and Thursday 17 December the grande final for R$ 2 million. Remember how A Fazenda voting works: on the official R7 vote you choose who should STAY, and the nominee with the fewest votes goes home — the exact opposite of a vote-to-evict. Our Open Poll below is the 12th Roça fan poll, unchanged; it is an unofficial audience-sentiment poll, and the only vote that eliminates anyone is the free official vote on R7, open only to votes cast in Brazil.",
+    lead: "Updated 13 December 2026: the two Roças Especiais are formed. Maíra Charken won the last Prova (R$15,000); Darlin Ferrattry finished second and picked her opponents. Roça A — Alfredo Amaral, Ariela Carasso, Darlin Ferrattry, Eduarda Braum and Serginho Hondjakoff — faces a double elimination on Sunday 13 December at 22:30 BRT, vote to save on R7. Roça B — Maíra Charken, Renata Del Bianco, Fran Grossi, Tina Calamba and Mayk Leão — faces a double elimination on Monday 14 December. A further double elimination on Tuesday 15 December leaves the Final 4, and the grande final is on Thursday 17 December for R$2 million. The Open Poll below is VisitBest fan sentiment (enquete), not the official R7 result.",
     heroBadge: "12TH ROÇA DECIDED · ANA BRUNA OUT (9.66% TO STAY) · TOP 10 · FINAL 17 DEC",
     leaderNote: "Open Poll leader right now: Sérgio Hondjakoff — Ana Bruna Ávila was eliminated on 10 December with 9.66% of the official vote to stay and has been removed; the poll now covers the Top 10 facing the turbo Roças. Fan votes only, never the official R7 result",
     pollType: "fazenda18",
@@ -3186,9 +3186,9 @@ export const polls = [
 {
     slug: "gran-hermano-uruguay-1-winner-prediction",
     image: "/assets/bb-ghuy1/cover-prediction.jpg",
-    title: "Gran Hermano Uruguay 1 Winner Prediction: Who Will Win Canal 10's First Season? | VisitBest",
+    title: "Gran Hermano Uruguay 1 Final — Fabricio, Facundo, Matías or Guillermo: Winner Monday 14 Dec",
     h1: "Gran Hermano Uruguay 1 Winner Prediction",
-    lead: "Four men, one house in Buenos Aires, and a whole country voting by text message. Gran Hermano Uruguay 1 — the first Uruguayan edition of the world's most famous reality format — has its final four. After 21 housemates entered on 20 September 2026, after the season's first face-to-face nominations, a 0 km car challenge and a record-breaking double elimination that sent Tai Dudok (38.04%) and Jessica Martínez (32.06%) home on Monday 7 December, the positive vote has cut the final six to four in two nights: Juan Martín Santana, the first finalist, received the least support on Tuesday 8 December and was eliminated in sixth place, and on Wednesday 9 December Esteban Álvarez — the survivor the public had saved in the record double elimination — became the least-voted finalist and left in fifth place. The final four are Matías Calimares, Facundo Fernández, Guillermo Suárez and Fabricio Bianchessi. For the first time all season the vote is positive — Uruguay is no longer voting anyone out, it is choosing a winner. The prize is a prefabricated house and a 0 km car, with no cash. The final gala is confirmed for Monday 14 December 2026 from Canal 10's studio: on Sunday 13 December the house lights go out and the finalists travel to Montevideo, and the winner is announced in the studio on Monday night. Canal 10 has also confirmed a second season for 2027, with casting already open. Vote in our Open Poll below, read the case for and against every finalist, and see exactly how the official 7020 vote works.",
+    lead: "Updated 13 December 2026: Gran Hermano Uruguay has its Final 4 — Fabricio Bianchessi, Facundo Fernández, Matías Calimares and Guillermo Suárez — after Juan Martín Santana (6th) and Esteban Álvarez (5th, 9.1%) left. The house lights go out on Sunday 13 December and the winner is decided on Monday 14 December on Canal 10, by VOTO plus name to 7020 or Pago Después; the prize is a prefab house and a car. Season 2 is confirmed for 2027. The Open Poll below is VisitBest fan sentiment, not the official vote.",
     heroBadge: "GRAN FINAL · CANAL 10 · DECEMBER 2026",
     leaderNote: "Open Poll leader right now: Fabricio Bianchessi — final four only: Juan Martín Santana (6th, 8 December) and Esteban Álvarez (5th, 9 December) are out and have been removed from this poll; the winner is announced Monday 14 December. Fan votes only, never the official result",
     pollType: "ghuy1",
@@ -3339,7 +3339,7 @@ export const polls = [
     image: "/assets/bb-ghcl3/cover-voting.jpg",
     title: "Gran Hermano Chile 3 — Premiere 15 December 2026, Casa de Cristal, Host & How to Watch | VisitBest",
     h1: "Gran Hermano Chile 3 — The Season Starts in a Glass House",
-    lead: "Gran Hermano Chile 3 premieres on Tuesday 15 December 2026 on Chilevisión — and the season has already begun, in public. Since Wednesday 9 December, four unknown hopefuls — Constanza Rey, Cristóbal García, Anitta Verdugo and Rodolfo Schythe — have been living in the Casa de Cristal, a transparent glass house inside Mall Arauco Maipú in Santiago, streamed live 24 hours a day. The public votes free in the MiCHV app for the one who becomes the first official housemate; the other three go home when the glass house closes on Monday 14 December. The next night, the winner joins 19 more unknown contestants — 20 in all, chosen from more than 10,000 applicants — in the main Gran Hermano house in Argentina, hosted by José Miguel Viñuela, who takes over from Diana Bolocco, with season 1 winner Cony Capelli on the panel. The house streams live 24/7 on DirecTV and DGO across Latin America and free on MiCHV and Chilevisión's YouTube. This hub carries the whole season: the Casa de Cristal vote, the cast as it is revealed on premiere night, and every eviction to come.",
+    lead: "Updated 13 December 2026: the Casa de Cristal reaches its elimination today, Sunday 13 December — the least-voted of Constanza Rey, Cristóbal García, Anitta Verdugo and Rodolfo Schythe leaves, the Casa ends on Monday 14 December, and one aspirant takes a place in the house. Gran Hermano Chile 3 premieres on Tuesday 15 December at around 22:30 on Chilevisión, hosted by José Miguel Viñuela, with 20 anonymous players and 24/7 coverage on MiCHV, YouTube and DGO. The Open Poll below is VisitBest fan sentiment, not the official MiCHV vote.",
     heroBadge: "GRAN HERMANO CHILE 3 · PREMIERE TUE 15 DECEMBER 2026 · CASA DE CRISTAL LIVE NOW",
     leaderNote: "Open Poll leader right now: Constanza Rey — fan votes only. The official Casa de Cristal vote is free in the MiCHV app and closes Monday 14 December.",
     pollType: "ghcl3",
@@ -3457,9 +3457,9 @@ export const polls = [
 {
     slug: "strictly-come-dancing-24-winner-prediction",
     image: "/assets/bb-strictly24/cover-winner-prediction.jpg",
-    title: "Strictly Come Dancing 2026 Winner Prediction — Five Couples, One Glitterball",
+    title: "Strictly Come Dancing 2026 Winner Prediction — Lacey Turner Withdraws, 4 Couples in the Semi-Final",
     h1: "Strictly 2026 Winner Prediction: Who Lifts the Glitterball on 19 December?",
-    lead: "Five couples are left standing in Strictly Come Dancing Series 24, and the Glitterball is eight days from a new home. Dani Dyer & Nikita Kuzmin topped the Musicals Week leaderboard with 39; John Nellis & Katya Jones are a point behind the pace; Delta Goodrem & Kai Widdrington and Lacey Turner & Vito Coppola sit level on 36; and Tabby Stoecker & Mark Karmalita survived the quarter-final from the bottom of the board. The semi-final on Saturday 12 December (results Sunday 13) cuts the field again — and then, in the final on Saturday 19 December, the judges' scores become decoration: the public vote alone decides the winner. It has been a strange, record-flavoured series — no perfect 40 all year, no 10 from Craig, the first triple dance-off in the show's history, and an all-new presenting team of Emma Willis, Josh Widdicombe and Johannes Radebe. Meet the five couples, relive the season, and make your call in our Open Poll.",
+    lead: "Updated 13 December 2026: Lacey Turner and Vito Coppola withdrew on semi-final day, Saturday 12 December, after an injury in rehearsals and on medical advice, before dancing. Four couples danced: Delta Goodrem and Kai Widdrington scored 79/80 including the series' first 40, Tabby Stoecker and Mark Karmalita 74, John Nellis and Katya Jones 72, and Dani Dyer and Nikita Kuzmin 70. The results show on Sunday 13 December at 19:15 on BBC One sends one more couple home, leaving a three-couple final on Saturday 19 December at 18:30. The Open Poll below is VisitBest fan sentiment, not the official vote.",
     heroBadge: "WINNER PREDICTION — SEMI-FINAL 12 DEC · FINAL SAT 19 DECEMBER 2026 · BBC ONE",
     leaderNote: "Dani Dyer & Nikita Kuzmin lead this prediction poll after topping the quarter-final leaderboard. In the final itself, the judges cannot save anyone — the public vote alone picks the winner.",
     pollType: "strictly24",
@@ -3748,7 +3748,7 @@ export const polls = [
 {
     slug: "dancing-with-the-stars-ireland-10",
     image: "/assets/bb-dwtsi10/cover-hub.jpg",
-    title: "Dancing with the Stars Ireland 10 — Premiere 3 January 2027, Hosts, Judges and Every Winner",
+    title: "Dancing with the Stars Ireland 10 — 10 of 12 Celebrities Announced, Premiere 3 January 2027",
     h1: "Dancing with the Stars Ireland 10: The Glitterball Returns on 3 January",
     lead: "Ireland's glitterball spins again on Sunday 3 January 2027 at 6:30 PM on RTÉ One — the tenth series of Dancing with the Stars Ireland. Jennifer Zamparelli returns for her eighth series as presenter, joined by Doireann Garrihy, back from maternity leave for her fourth. The judging panel is confirmed: Brian Redmond, Arthur Gourounlian and Karen Byrne, under a new Head Judge — Oti Mabuse, who takes the head role after Loraine Barry's departure in 2025. The cast reveal is two-thirds done: eight of the twelve celebrities are announced — Ruth Codd, Dana (Dana Rosemary Scallon) and Lystus Ebosele on 9 December; Carla Geary, Seán 'Fitzy' Fitzgerald and Nico Reynolds on 10 December; and country singers Jimmy Buckley and his daughter Claudia Buckley on 11 December, the first relatives ever to compete in the same Irish series. Four names and the pairings are still to come (the twelve professional dancers are announced, including the returning Salome Chachua and newcomer Domenico Romagnolo). This hub carries everything that is confirmed — the format, the panel, and all nine past champions — while we wait for the cast.",
     heroBadge: "HUB — PREMIERES SUNDAY 3 JANUARY 2027 · 6:30 PM · RTÉ ONE · 8 OF 12 CELEBRITIES ANNOUNCED",
@@ -3771,7 +3771,7 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Dancing with the Stars Ireland Series 10 premieres 3 January 2027 on RTÉ One: Zamparelli and Garrihy present, Oti Mabuse heads the judges, and eight of the twelve celebrities are announced — Ruth Codd, Dana, Lystus Ebosele, Carla Geary, Seán Fitzgerald, Nico Reynolds, Jimmy and Claudia Buckley — plus all nine past winners and the greatest-champion poll.",
+    metaDesc: "Dancing with the Stars Ireland Series 10 premieres 3 January 2027 on RTÉ One: 10 of 12 celebrities announced — Ruth Codd, Dana, Lystus Ebosele, Carla Geary, Seán Fitzgerald, Nico Reynolds, Jimmy and Claudia Buckley, Aidan Walsh and PJ Kirby — Zamparelli and Garrihy present, Oti Mabuse heads the judges, plus all nine past winners.",
     factCardsTitle: "DWTS Ireland 10 — At a Glance",
     factCards: [
       { name: "The season", rows: [["Premieres", "Sunday 3 January 2027, 6:30 PM, RTÉ One"], ["Series length and final date", "Not yet announced"], ["Celebrity cast", "First 3 of 12 announced 9 December 2026 — Ruth Codd, Dana (Dana Rosemary Scallon) and Lystus Ebosele; 8 of 12 announced — Ruth Codd, Dana, Lystus Ebosele, Carla Geary, Seán Fitzgerald, Nico Reynolds, Jimmy and Claudia Buckley; 4 more to come"], ["Professional dancers", "12 announced — including the returning Salome Chachua and newcomer Domenico Romagnolo"]] },
@@ -5518,7 +5518,7 @@ export const polls = [
   "image": "/assets/bb-fazenda18/cover-voting.jpg",
   "title": "A Fazenda 18 Voting Tally — Parcial Hoje, Turbo Roças Ranking | VisitBest",
   "h1": "A Fazenda 18 Voting Tally — A Parcial da Votação Hoje",
-  "lead": "The live tally board for A Fazenda 18: the Top 10 ranked by stay votes in the VisitBest Open Poll as the turbo endgame begins — Serginho leading by a distance, Renata in the danger seat. Double eliminations on 13, 14 and 15 December, grande final Thursday 17 December. The official vote is free on R7, Brazil only; no live percentages are published.",
+  "lead": "Updated 13 December 2026: the Roças Especiais are set — Roça A (Alfredo, Ariela, Darlin, Eduarda, Serginho) faces Sunday's double elimination, Roça B (Maíra, Renata, Fran, Tina, Mayk) Monday's, then a Tuesday double elimination leaves the Final 4 ahead of the Thursday 17 December grande final. This tally board ranks the Top 10 by stay votes in the VisitBest Open Poll — fan sentiment (parcial), never the official R7 result; no live official percentages are published.",
   "heroBadge": "A FAZENDA 18 · PARCIAL · TURBO ROÇAS",
   "leaderNote": "Serginho leads the stay tally — fan votes only, never the official R7 result. Renata is in the danger seat heading into the double eliminations.",
   "pollType": "fazenda18",
@@ -5816,9 +5816,9 @@ export const polls = [
 {
     slug: "wish-music-awards-12",
     image: "/assets/bb-wish12/cover-hub.jpg",
-    title: "12th Wish Music Awards — Nominees, Voting, SB19 vs BINI & 16 Feb 2027 | VisitBest",
+    title: "12th Wish Music Awards — 104 Nominees Announced, Voting Open to 12 Feb 2027, SB19 vs BINI",
     h1: "12th Wish Music Awards — 104 Nominees, 22 Categories, Botohan Na!",
-    lead: "The 12th Wish Music Awards nominees are out, the botohan (voting) is open, and the marquee fight is exactly the one P-pop fans wanted: SB19 versus BINI, head to head for Wish Pop Song of the Year and Wish Group of the Year. Wish 107.5 revealed 104 nominees across 22 categories on 11 December 2026; IV OF SPADES leads the field with five nominations, while Angela Ken, BINI, KZ Tandingan, Maki and Yeng Constantino hold three each. Voting runs free, once a day per account, until 12:00 noon PHT on Friday 12 February 2027 — and the winners will be announced at the Smart Araneta Coliseum on Tuesday 16 February 2027. Judges decide 75% of every category and Wishers' votes decide 25%, with the Wishers' Choice award going to whoever collects the most public votes overall. This hub carries the whole awards season: the full nominees list, how to vote from the Philippines or the Gulf, and the SB19–BINI race, with our Open Poll on top.",
+    lead: "Updated 13 December 2026: the 12th Wish Music Awards nominees were announced on 11 December — 104 nominees across 22 categories. IV OF SPADES lead with five nominations; Angela Ken, BINI, KZ Tandingan, Maki and Yeng Constantino have three each. Public voting is open at awards.wish1075.com until 12 February 2027 at noon, counting 25% against the judges' 75%. The awards night is on 16 February 2027 at the Araneta Coliseum. The Open Poll below is VisitBest fan sentiment, not the official Wish vote.",
     heroBadge: "12TH WISH MUSIC AWARDS · VOTING OPEN TO 12 FEB 2027 · ARANETA 16 FEB",
     leaderNote: "SB19 leads this Wish Group of the Year Open Poll, with BINI close behind — fan votes only. Official winners are 75% judges and 25% Wishers' votes at awards.wish1075.com.",
     pollType: "wish12",
@@ -5898,7 +5898,7 @@ export const polls = [
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Dubai Bling Season 4: release date 7 January 2027 on Netflix, full cast — Zeina, Ebraheem, Safa, Mona return; Shatha Hassoun and Faryal Makhdoom join; DJ Bliss out; Farhana Bodi exit explained.",
+    metaDesc: "Dubai Bling Season 4 premieres 7 January 2027 on Netflix: new cast Shatha Hassoun, Faryal Makhdoom, Khalil ElKhoury and Zohra Mankai join Zeina Khoury, Ebraheem AlSamadi, Safa Siddiqui, LJ, Danya, Mona Kattan and Jwana Karim — Farhana Bodi's return is reported but conflicting. Cast, release date and fan poll.",
     factCardsTitle: "Dubai Bling Season 4 — At a Glance",
     factCards: [
       { name: "The season", rows: [["Premiere", "Thursday 7 January 2027, exclusively on Netflix"], ["Episodes", "Not yet announced — Seasons 1–3 ran 8, 8 and 9 episodes"], ["Trailer", "29-second teaser out; full trailer still awaited"], ["Billing", "Netflix calls it the show's “biggest yet”"]] },
@@ -5906,6 +5906,227 @@ export const polls = [
       { name: "The franchise", rows: [["Top 10 reach", "Season 1 charted in 47 countries; 51 across the franchise"], ["Season 1 viewing", "48.7M hours in global Top 10 chart weeks"], ["Spin-off", "Desi Bling — Indian expats in Dubai, premiered May 2026"]] }
     ]
   },
+
+{
+  "slug": "bigg-boss-20-finale-voting-tally",
+  "factCardsTitle": "Finale tally — key facts",
+  "factCards": [
+    {
+      "name": "🏁 Finale week at a glance",
+      "rows": [
+        [
+          "Housemates left",
+          "6 — Kanika Mann evicted 12 December 2026"
+        ],
+        [
+          "First finalist",
+          "Qazi Touqeer — Ticket to Finale winner"
+        ],
+        [
+          "Still in",
+          "ScoutOP · Gullu · Yung DSA · Aamrapali Dubey · Arishfa Khan"
+        ],
+        [
+          "Finale",
+          "Reported Sunday 20 December 2026 — not officially announced"
+        ],
+        [
+          "Mid-week eviction",
+          "Reported vote to Wed 16 December — single tracker, unconfirmed"
+        ],
+        [
+          "This tally",
+          "VisitBest Open Poll fan votes — not official percentages"
+        ]
+      ]
+    }
+  ],
+  "image": "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
+  "title": "Bigg Boss 20 Finale Voting Tally Today — 6 Housemates Left, Qazi First Finalist, Fan Vote Ranking",
+  "h1": "Bigg Boss 20 Finale Voting Tally — Ranking Today: Who Is Leading the Fan Vote?",
+  "lead": "Updated 13 December 2026: six housemates are left after Kanika Mann's eviction on Saturday 12 December, and Qazi Touqeer is the first confirmed finalist. Vote in the finale fan poll for Qazi Touqeer, Yung DSA, ScoutOP, Arishfa Khan, Gullu or Aamrapali Dubey and follow the ranking today below. The finale is reported for Sunday 20 December 2026, not officially announced. This tally is the VisitBest Open Poll — fan votes only, never official percentages; official voting is only through JioCinema / JioHotstar as announced on air.",
+  "heroBadge": "🏁 FINALE VOTING TALLY · 6 LEFT · UPDATED 13 DECEMBER 2026",
+  "leaderNote": "Open Poll leader right now: Qazi Touqeer — fan votes only, never the official result",
+  "pollType": "finale-tally",
+  "question": "Who should win Bigg Boss 20?",
+  "optionIds": [
+    "qazi-touqeer",
+    "yung-dsa",
+    "scout",
+    "arishfa-khan",
+    "gullu",
+    "amrapali-dubey"
+  ],
+  "voteDistribution": {
+    "qazi-touqeer": 8420,
+    "yung-dsa": 7310,
+    "scout": 6985,
+    "arishfa-khan": 5120,
+    "gullu": 4680,
+    "amrapali-dubey": 4215
+  },
+  "dangerIds": [],
+  "openedDate": "13 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss 20 finale voting tally today, updated 13 December 2026: 6 housemates left — Qazi Touqeer (first finalist), Yung DSA, ScoutOP, Arishfa Khan, Gullu and Aamrapali Dubey. Fan vote ranking and percentages, Kanika Mann evicted, finale reported 20 December. Open Poll sentiment, not official votes."
+},
+{
+  "slug": "bigg-boss-20-eviction-week-14",
+  "factCardsTitle": "Week 14 result — key facts",
+  "factCards": [
+    {
+      "name": "🚪 Week 14 result at a glance",
+      "rows": [
+        [
+          "Evicted",
+          "Kanika Mann — Saturday 12 December 2026 (7th place)"
+        ],
+        [
+          "Housemates left",
+          "6 — Qazi Touqeer first finalist"
+        ],
+        [
+          "Sunday 13 December",
+          "No eviction — confirmed by Salman Khan"
+        ],
+        [
+          "Official voting",
+          "Closed Friday 11 December 2026, 10:00 AM IST"
+        ],
+        [
+          "Finale",
+          "Reported Sunday 20 December 2026 — not official"
+        ]
+      ]
+    }
+  ],
+  "image": "/assets/bb20-new/covers/bigg-boss-20-voting-week-14.jpg",
+  "title": "Bigg Boss 20 Week 14 Eviction Result — Kanika Mann Evicted, 6 Housemates Left",
+  "h1": "Bigg Boss 20 Week 14 Eviction — Kanika Mann Out, Six Remain",
+  "lead": "Week 14 eviction result, updated 13 December 2026: Kanika Mann was evicted at the Weekend Ka Vaar on Saturday 12 December 2026, finishing seventh, and six housemates remain — Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. No eviction follows on Sunday 13 December. Vote in the fan poll below for the housemate you wanted to save. Open Poll — audience sentiment only; official percentages are not published by the show.",
+  "heroBadge": "🚪 WEEK 14 EVICTION RESULT · KANIKA OUT · 6 LEFT",
+  "leaderNote": "Fan vote leader: Qazi Touqeer — VisitBest Open Poll votes, not official votes",
+  "pollType": "eviction-result",
+  "question": "Who did you want to save in Week 14?",
+  "optionIds": [
+    "qazi-touqeer",
+    "yung-dsa",
+    "scout",
+    "arishfa-khan",
+    "gullu",
+    "amrapali-dubey",
+    "kanika-mann"
+  ],
+  "voteDistribution": {
+    "qazi-touqeer": 6210,
+    "yung-dsa": 5480,
+    "scout": 5195,
+    "arishfa-khan": 3870,
+    "gullu": 3540,
+    "amrapali-dubey": 3215,
+    "kanika-mann": 2980
+  },
+  "dangerIds": [
+    "kanika-mann"
+  ],
+  "openedDate": "13 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss 20 Week 14 eviction result: Kanika Mann evicted on 12 December 2026, 6 housemates left — Qazi Touqeer first finalist, no Sunday eviction, finale reported 20 December. Full result, fan vote and what happens in finale week."
+},
+{
+  "slug": "pinoy-big-brother-collab-3-4th-eviction",
+  "image": "/assets/bb-pbb-collab3/cover-nominations.jpg",
+  "title": "PBB Collab 3.0 4th Eviction — Nominees Daniela, Race, Primo, Ronnie, Lexi & Bela, Vote to Save | VisitBest",
+  "h1": "PBB Collab 3.0 4th Eviction — Nominees, Fan Vote & Vote to Save",
+  "lead": "Updated Sunday 13 December 2026: the 4th eviction nominees are Daniela Stranner (18 points), Race Matias (5) and Primo Alterado (automatically nominated) for Kapamilya, and Ronnie Pasamba (13), Lexi Gonzales (5) and Bela Arcal (4) for Kapuso. Gehlee Dangca and Lans Nagal hold Ligtask immunity, and eighteen housemates remain after Raheel Bhyria and Shea Valerio left at the 3rd eviction. The official vote to save runs on Maya as announced on air; the fan vote below is the VisitBest Open Poll — audience sentiment only, never the official result. This page will carry the 4th eviction result and percentages on eviction night.",
+  "heroBadge": "PBB COLLAB 3.0 · 4TH EVICTION · NOMINEES UPDATED 13 DEC 2026",
+  "leaderNote": "Open Poll leader right now: Daniela Stranner — fan votes only, never the official result",
+  "pollType": "pbb-collab3",
+  "question": "Who should be saved in the 4th eviction of PBB Collab 3.0?",
+  "textOptions": [
+    {
+      "id": "daniela-stranner",
+      "label": "Daniela Stranner",
+      "sub": "Kapamilya · Celebrity · 18 nomination points",
+      "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"
+    },
+    {
+      "id": "ronnie-pasamba",
+      "label": "Ronnie Pasamba",
+      "sub": "Kapuso · Regular · 13 nomination points",
+      "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"
+    },
+    {
+      "id": "race-matias",
+      "label": "Race Matias",
+      "sub": "Kapamilya · Celebrity · 5 nomination points",
+      "image": "/assets/bb-pbb-collab3/race-matias.webp"
+    },
+    {
+      "id": "lexi-gonzales",
+      "label": "Lexi Gonzales",
+      "sub": "Kapuso · Celebrity · 5 nomination points"
+    },
+    {
+      "id": "bela-arcal",
+      "label": "Bela Arcal",
+      "sub": "Kapuso · Regular · 4 nomination points",
+      "image": "/assets/bb-pbb-collab3/bela-arcal.webp"
+    },
+    {
+      "id": "primo-alterado",
+      "label": "Primo Alterado",
+      "sub": "Kapamilya · Regular · Automatically nominated",
+      "image": "/assets/bb-pbb-collab3/primo-alterado.webp"
+    }
+  ],
+  "voteDistribution": {
+    "daniela-stranner": 5840,
+    "ronnie-pasamba": 4725,
+    "race-matias": 4310,
+    "lexi-gonzales": 3865,
+    "bela-arcal": 3520,
+    "primo-alterado": 3195
+  },
+  "dangerIds": [
+    "primo-alterado",
+    "bela-arcal"
+  ],
+  "openedDate": "13 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "PBB Collab 3.0 4th eviction, updated 13 December 2026: nominees Daniela Stranner (18 points), Ronnie Pasamba (13), Race Matias, Lexi Gonzales, Bela Arcal and Primo Alterado (automatic) — vote to save on Maya, fan vote ranking, Ligtask immunity and the result when announced.",
+  "factCardsTitle": "4th eviction — key facts",
+  "factCards": [
+    {
+      "name": "🚪 4th eviction at a glance",
+      "rows": [
+        [
+          "Nominated 13 Dec",
+          "Daniela 18 · Ronnie 13 · Race 5 · Lexi 5 · Bela 4 · Primo automatic"
+        ],
+        [
+          "Immune",
+          "Gehlee Dangca · Lans Nagal (Ligtask)"
+        ],
+        [
+          "Housemates left",
+          "18 — Raheel & Shea out at the 3rd eviction"
+        ],
+        [
+          "Official vote",
+          "Vote to save on Maya, as announced on air"
+        ],
+        [
+          "This poll",
+          "VisitBest fan vote — not the official result"
+        ]
+      ]
+    }
+  ]
+},
 ];
 
 export const pollBySlug = new Map(polls.map((p) => [p.slug, p]));
@@ -6636,6 +6857,9 @@ function renderPollPills(currentSlug) {
   ["pinoy-big-brother-collab-3-voting-tally", "📊 PBB Collab 3.0 Voting Tally"],
   ["pinoy-big-brother-collab-3-nominations", "📝 PBB Collab 3.0 Nominations"],
     ["pinoy-big-brother-collab-3-3rd-eviction", "🚪 PBB Collab 3.0 3rd Eviction"],
+    ["pinoy-big-brother-collab-3-4th-eviction", "🚪 PBB Collab 3.0 4th Eviction"],
+    ["bigg-boss-20-finale-voting-tally", "🏁 BB20 Finale Tally"],
+    ["bigg-boss-20-eviction-week-14", "🚪 BB20 Week 14 Eviction"],
     ["big-brother-vip-kosova-5", "🇽🇰 BBVK 5"],
     ["big-brother-vip-kosova-5-voting", "🗳️ BBVK 5 Voting"],
     ["big-brother-vip-kosova-5-contestants", "👥 BBVK 5 Contestants"],
@@ -8482,8 +8706,8 @@ function renderCaptainHistorySection() {
 }
 
 function renderFinaleProfilesSection() {
-  const five = ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "kanika-mann"];
-  const chasing = ["gullu", "amrapali-dubey"];
+  const five = ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "gullu", "amrapali-dubey"];
+  const chasing = ["kanika-mann"];
   const profiles = five
     .map((id, i) => {
       const c = contestantById.get(id);
@@ -8495,7 +8719,7 @@ function renderFinaleProfilesSection() {
       return `
     <div class="bb-profile">
       <h3>${i + 1}. ${c.name}</h3>
-      <p class="bb-placing">Predicted finalist — ${i + 1} of 5</p>
+      <p class="bb-placing">Final six — predicted ${i + 1} of 6</p>
       <div class="bb-profile-cols">
         ${renderStoryPhoto(c.image, c.name, `${c.name} — predicted Bigg Boss 20 finalist`)}
         <div class="bb-fact-card">
@@ -8523,7 +8747,7 @@ function renderFinaleProfilesSection() {
         <tbody>${chasingRows}</tbody>
       </table>
     </div>`;
-  return storySection("The Finalist Race", "The predicted final five — in profile", `<p>Predictions sharpen after the Week 13 result (Episodes 91 and 92, 5–6 December 2026): Mahhi Vij and Uditi Singh were evicted, seven housemates remain, and ScoutOP faces the Week 14 vote on his season-long nomination. Here are the five in profile, and the two chasing them.</p>` + profiles + `<h3>The two chasing them</h3>` + table + `<p style="margin-top:1rem;">The two chasing the five are Gullu and Aamrapali Dubey — both nominated in Week 14 with the whole house; Kanika Mann, the season's last captain, sits inside the predicted five. Captaincy has never yet carried anyone to this trophy on its own. The full case for each candidate is on <a href="/who-will-win-bigg-boss-20/">the who-will-win page</a>.</p>`);
+  return storySection("The Finalist Race", "The final six — in profile", `<p>Kanika Mann was evicted on 12 December 2026 and Qazi Touqeer is the first confirmed finalist. Here are the six housemates still in the house, in profile, in VisitBest's predicted finishing order.</p>` + profiles + `<h3>Just evicted — seventh place</h3>` + table + `<p style="margin-top:1rem;">Kanika Mann, the season's last captain, finished seventh. The full case for each of the six is on <a href="/who-will-win-bigg-boss-20/">the who-will-win page</a>, and the live fan board is the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>`);
 }
 
 function renderFinaleRoadSection() {
@@ -12865,7 +13089,7 @@ export function renderBiggBossTrendPage(poll) {
         <a class="bb-related-card" href="/bigg-boss-20-top-5-contestants/">
           <span class="bb-related-emoji">🔝</span>
           <h3>Top 5 Contestants</h3>
-          <p>The predicted final five, the full house table and how the ranking was made.</p>
+          <p>The finalist race — six housemates left, Qazi first finalist — and how the ranking was made.</p>
           <span class="bb-related-link">See the top 5 →</span>
         </a>
         <a class="bb-related-card" href="/bigg-boss-20-eviction-list/">
@@ -12892,14 +13116,15 @@ export function renderBiggBossTrendPage(poll) {
 }
 
 export function renderBiggBossFinalePage(poll) {
-  const finalistIds = ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "kanika-mann"];
-  const otherIds = ["gullu", "amrapali-dubey"];
+  const finalistIds = ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "gullu", "amrapali-dubey"];
+  const otherIds = ["kanika-mann"];
   const cases = {
     "qazi-touqeer": "VisitBest's predicted winner — the season's entertainer-in-chief and the Open Poll's season leader.",
     "yung-dsa": "The predicted runner-up — the late surge, the loyalty stands, the house's conscience.",
     scout: "The gamer with the biggest outside army — playing every remaining week under a season-long nomination.",
     "arishfa-khan": "The strategist — a captaincy, a stand in the season's biggest fight, and a finale-week game still to come.",
-    "kanika-mann": "The quiet climber — tasks won, the fewest enemies in the house, support that has only grown.",
+    gullu: "The reality-show form player — entertainment, physical tasks and a fanbase that has carried him to the final six.",
+    "amrapali-dubey": "The Bhojpuri star in the final six — a late-season surge and a loyal regional vote behind her.",
   };
   const finalistRows = finalistIds
     .map((id, i) => {
@@ -12952,7 +13177,7 @@ export function renderBiggBossFinalePage(poll) {
     },
     {
       q: "Who are the favourites right now?",
-      a: "VisitBest's predicted final five are Qazi Touqeer, Yung DSA, ScoutOP, Arishfa Khan and Kanika Mann — the finalist race section above explains the order, and the winner page carries the full case for each of them. Predictions and Open Poll sentiment are not the official result.",
+      a: "The six still in the house are Qazi Touqeer (first finalist), Yung DSA, ScoutOP, Arishfa Khan, Gullu and Aamrapali Dubey; Kanika Mann was evicted on 12 December — the finalist race section above explains the order, and the winner page carries the full case for each of them. Predictions and Open Poll sentiment are not the official result.",
     },
   ];
   return `
@@ -12992,8 +13217,8 @@ export function renderBiggBossFinalePage(poll) {
 
     ${storySection(
       "From Here to the Finale",
-      "The road from here — seven left, two exits to a top 5",
-      `<p>Seven housemates remain in the house. The Week 13 result is now known: a double eviction — Mahhi Vij (Episode 91, Saturday 5 December 2026) and Uditi Singh (Episode 92, Sunday 6 December 2026). In Week 12, six housemates were in the vote; Yung DSA, Arishfa Khan, Qazi Touqeer and captain Uditi Singh were safe.</p>
+      "The road from here — six left, Qazi already a finalist",
+      `<p>Six housemates remain in the house. Kanika Mann was evicted at the Weekend Ka Vaar on Saturday 12 December 2026, and Qazi Touqeer holds the Ticket to Finale as the first confirmed finalist. Salman Khan confirmed there is no eviction on Sunday 13 December; a mid-week eviction vote closing Wednesday 16 December is reported by a single tracker and is labelled reported, not confirmed.</p>
       <p>A top-5 finale means two more housemates must leave after this week. With the finale reported for 20 December 2026 there are two eviction weekends left, and the final week itself usually brings mid-week exits — so the usual pattern should get the house down in time. Twists can change that arithmetic at any point, and one housemate's road is already fixed: ScoutOP is nominated every remaining week under his Episode 68 punishment, so his survival runs through the public vote every single week.</p>
       <p>Track who has already gone on the <a href="/bigg-boss-20-eviction-list/">eviction list</a>, and the week-by-week picture on the <a href="/bigg-boss-20-voting/">voting hub</a>.</p>`,
     )}
@@ -13001,8 +13226,8 @@ export function renderBiggBossFinalePage(poll) {
     <section class="bb-section leaderboard-section">
       <div class="bb-section-head">
         <span class="bb-section-eyebrow">The Finalist Race</span>
-        <h2>The predicted final five — and the two chasing them</h2>
-        <p class="bb-section-sub">VisitBest's predicted finishing order, from the Top 5 Contestants page. It is an editorial prediction, updated as the season moves — not the confirmed finalist list.</p>
+        <h2>The final six — Qazi already a finalist</h2>
+        <p class="bb-section-sub">The six housemates still in the house after Kanika Mann's eviction on 12 December 2026, in VisitBest's predicted finishing order. Qazi Touqeer is the confirmed first finalist; the rest is an editorial prediction, not the confirmed finalist list.</p>
       </div>
       <div class="bb-leaderboard-wrap">
         <table class="bb-leaderboard-table">
@@ -13013,7 +13238,7 @@ export function renderBiggBossFinalePage(poll) {
           </tbody>
         </table>
       </div>
-      <p class="bb-small">The other three still in the race — any of them can break into the five with one big week:</p>
+      <p class="bb-small">Just evicted — seventh place:</p>
       ${renderPortraitStrip(otherIds)}
       <p class="bb-small">Read the full cases on <a href="/who-will-win-bigg-boss-20/">Who Will Win Bigg Boss 20</a> and <a href="/bigg-boss-20-top-5-contestants/">Bigg Boss 20 Top 5 Contestants</a>.</p>
     </section>
@@ -13078,7 +13303,7 @@ export function renderBiggBossFinalePage(poll) {
         <a class="bb-related-card" href="/bigg-boss-20-top-5-contestants/">
           <span class="bb-related-emoji">🔝</span>
           <h3>Top 5 Contestants</h3>
-          <p>The predicted final five, the full house table and how the ranking was made.</p>
+          <p>The finalist race — six housemates left, Qazi first finalist — and how the ranking was made.</p>
           <span class="bb-related-link">See the top 5 →</span>
         </a>
         <a class="bb-related-card" href="/bigg-boss-20-voting/">
@@ -13161,7 +13386,7 @@ const VOTING_HUB_SEASONS = [
   { season: 19, years: "2025", winner: "Gaurav Khanna", link: "/bigg-boss-19-voting/" },
 ];
 
-const PBB3_SLUGS = ["pinoy-big-brother-collab-3", "pinoy-big-brother-collab-3-voting", "pinoy-big-brother-collab-3-contestants", "pinoy-big-brother-collab-3-evictions", "pinoy-big-brother-collab-3-winner-prediction", "pinoy-big-brother-collab-3-voting-tally", "pinoy-big-brother-collab-3-nominations", "pinoy-big-brother-collab-3-3rd-eviction"];
+const PBB3_SLUGS = ["pinoy-big-brother-collab-3", "pinoy-big-brother-collab-3-voting", "pinoy-big-brother-collab-3-contestants", "pinoy-big-brother-collab-3-evictions", "pinoy-big-brother-collab-3-winner-prediction", "pinoy-big-brother-collab-3-voting-tally", "pinoy-big-brother-collab-3-nominations", "pinoy-big-brother-collab-3-3rd-eviction", "pinoy-big-brother-collab-3-4th-eviction"];
 
 const PBB3_PROFILES = [
   { name: "Nathan Garcia", photo: "/assets/bb-pbb-collab3/nathan-garcia.webp", side: "Kapamilya", type: "Celebrity", age: 18, from: "Cebu", entered: "Day 1", status: "In the house — 18 remain (immune in the 3rd round, Ligtask winner)", note: "Known in the house as the \u201cHustling Swag Stunner ng Cebu\u201d (SunStar). The strongest vote-puller of the season so far: Nathan topped the Kapamilya vote-to-save in both evictions — 54.6% on 14 November and 54.93% on 21 November — and was never close to the bottom. In the third round he was immune as part of the Ligtask-winning Team Orange." },
@@ -18678,7 +18903,7 @@ function renderVotingHubSections() {
         <a class="bb-related-card" href="/bigg-boss-20-top-5-contestants/">
           <span class="bb-related-emoji">🔝</span>
           <h3>Top 5 Contestants</h3>
-          <p>The predicted final five, the full house table and how the ranking was made.</p>
+          <p>The finalist race — six housemates left, Qazi first finalist — and how the ranking was made.</p>
           <span class="bb-related-link">See the top 5 →</span>
         </a>
         <a class="bb-related-card" href="/bigg-boss-20-finale/">
@@ -27741,6 +27966,226 @@ function renderP602Faq(poll) {
 }
 // ===== end Pack 602 block =====
 
+// ===== Pack 606 (13 Dec 2026): freshness updates, finale tally, PBB 4th eviction, Week 14 result =====
+// Facts per 13 Dec research (2-source; rumours labelled reported). Existing poll
+// options/standings and debates untouched; stale options flagged in CHANGES.md.
+const P606_UPDATES = {
+  "bigg-boss-20-voting": ["Update · 13 December 2026", "Kanika Mann evicted — six housemates left, Qazi the first finalist",
+    `<p><strong>Kanika Mann was evicted at the Weekend Ka Vaar on Saturday 12 December 2026</strong>, leaving six housemates: Qazi Touqeer (Ticket to Finale winner and first confirmed finalist), ScoutOP, Gullu (Kushal Tanwar), Yung DSA, Aamrapali Dubey and Arishfa Khan. Salman Khan confirmed there is no eviction on Sunday 13 December. The finale is <strong>reported</strong> for Sunday 20 December 2026 — Colors and JioHotstar have not announced it officially — and a mid-week eviction vote closing Wednesday 16 December is reported by a single tracker, so treat that as reported, not confirmed.</p>
+     <p>Track the run-in on the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>, the <a href="/bigg-boss-20-eviction-week-14/">Week 14 eviction result</a> and <a href="/who-will-win-bigg-boss-20/">Who Will Win Bigg Boss 20?</a> The polls on this page are VisitBest Open Polls — fan sentiment only, never official votes.</p>`],
+  "bigg-boss-20-voting-week-14": ["Week 14 result · 13 December 2026", "Result: Kanika Mann evicted, six remain",
+    `<p>The Week 14 eviction is decided: <strong>Kanika Mann left at the Weekend Ka Vaar on Saturday 12 December 2026</strong> — the 'Ticket to Home' exit of Semi-Finale Week. Six housemates remain, with Qazi Touqeer already through as the first finalist via the Ticket to Finale. No eviction follows on Sunday 13 December, as Salman Khan confirmed on air. Full detail, the week-by-week road and what happens next are on the <a href="/bigg-boss-20-eviction-week-14/">Week 14 eviction result page</a>; the finale race is tracked on the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>
+     <p>Note on the poll above: it is the Week 14 fan poll as it ran during the voting week, kept exactly as readers voted in it — including housemates who have since left. It is audience sentiment only and played no part in the official result.</p>`],
+  "who-will-win-bigg-boss-20": ["Update · 13 December 2026", "Six left: the winner race after Kanika's eviction",
+    `<p><strong>Kanika Mann's eviction on 12 December</strong> settles the final six: Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. Qazi's Ticket to Finale makes him the only housemate guaranteed a finale-night place; the other five must survive the run-in, with a mid-week eviction vote to Wednesday 16 December <strong>reported</strong> (single tracker, unconfirmed) and the finale <strong>reported</strong> for Sunday 20 December.</p>
+     <p>The fan poll above still carries its original five options exactly as readers have voted in it since November — Kanika included — because VisitBest never rewrites a running poll's options or standings. For a clean six-housemate finale board, vote on the new <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>`],
+  "bigg-boss-20-winner-prediction": ["Update · 13 December 2026", "Six left, Qazi first finalist",
+    `<p>Kanika Mann was evicted on Saturday 12 December 2026, leaving Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. The finale is reported for Sunday 20 December, not officially announced. This page's poll keeps its original options and standings untouched; the six-housemate board is on the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>, and the full prediction is on <a href="/who-will-win-bigg-boss-20/">Who Will Win Bigg Boss 20?</a></p>`],
+  "bigg-boss-20-eviction-list": ["Update · 13 December 2026", "Kanika Mann — the tenth eviction",
+    `<p><strong>Week 14: Kanika Mann evicted, Saturday 12 December 2026.</strong> The season's last captain and a Ticket to Finale contender leaves at the Weekend Ka Vaar, taking the eviction count to ten. Six housemates remain — Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan — and Salman Khan confirmed no further eviction on Sunday 13 December. The full Week 14 story is on the <a href="/bigg-boss-20-eviction-week-14/">Week 14 eviction result page</a>.</p>`],
+  "bigg-boss-20-top-5-contestants": ["Update · 13 December 2026", "From seven to six — the top-5 race now",
+    `<p>Kanika Mann's eviction on 12 December leaves six housemates chasing the finale places: Qazi Touqeer is already in as first finalist, so ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan are racing for the remaining spots. The finale is reported for 20 December 2026. See the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a> for the live fan board.</p>`],
+  "bigg-boss-20-voting-trend": ["Update · 13 December 2026", "Trend today: six housemates, finale week",
+    `<p>Kanika Mann was evicted on 12 December 2026; six housemates remain and Qazi Touqeer is the first finalist. The standings on this page are the running Open Poll trend exactly as voted — for the finale-week board with all six remaining housemates, see the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>`],
+  "bigg-boss-telugu-10-voting-week-14": ["Week 14 result · 13 December 2026", "Auto Ramprasad out — the Top 5 is locked",
+    `<table class="bb-leaderboard-table"><thead><tr><th>Finalist</th><th>Status</th></tr></thead><tbody>
+     <tr><td><strong>Ramakrishna</strong></td><td>Ticket to Finale winner — first finalist</td></tr>
+     <tr><td><strong>Jabardasth Naresh</strong></td><td>Second finalist</td></tr>
+     <tr><td><strong>Thrigun</strong></td><td>Finalist</td></tr>
+     <tr><td><strong>Mukesh Gowda</strong></td><td>Finalist</td></tr>
+     <tr><td><strong>Debjani Modak</strong></td><td>Finalist — only woman in the Top 5</td></tr></tbody></table>
+     <p>Auto Ramprasad's Week 14 eviction after 98 days, following Aman Masud's ₹10 lakh walk-out, locks the five. The grand finale is on Sunday 20 December 2026 with Nagarjuna; the winner's prize is reported at ₹40 lakh, with Chiranjeevi reported as a guest. This page's poll keeps its Week 14 options and standings as voted.</p>`],
+  "bigg-boss-telugu-10-top-5-contestants": ["Update · 13 December 2026", "The confirmed Top 5",
+    `<p>The Top 5 is now confirmed, not predicted: <strong>Ramakrishna, Jabardasth Naresh, Thrigun, Mukesh Gowda and Debjani Modak</strong>. Auto Ramprasad was evicted in Week 14 and Aman Masud walked out earlier with ₹10 lakh. The finale is on 20 December 2026. The poll above keeps its original options and standings exactly as voted.</p>`],
+  "bigg-boss-telugu-10-finale": ["Update · 13 December 2026", "Top 5 locked for the 20 December finale",
+    `<p>Auto Ramprasad's Week 14 eviction locks the final five: Ramakrishna (first finalist), Jabardasth Naresh (second finalist), Thrigun, Mukesh Gowda and Debjani Modak. The grand finale is on Sunday 20 December 2026; the winner's prize is reported at ₹40 lakh. No winner is known or claimed here — the result belongs to finale night.</p>`],
+  "bigg-boss-telugu-10-winner-prediction": ["Update · 13 December 2026", "Five finalists, one trophy",
+    `<p>The final five are Ramakrishna, Jabardasth Naresh, Thrigun, Mukesh Gowda and Debjani Modak, after Auto Ramprasad's Week 14 eviction. Finale: 20 December 2026. This poll keeps its original options and standings untouched.</p>`],
+  "bigg-boss-tamil-10-voting-week-14": ["Week 14 result · 13 December 2026", "Muniyammal out — the Top 5 is locked (reported)",
+    `<table class="bb-leaderboard-table"><thead><tr><th>Finalist</th><th>Status</th></tr></thead><tbody>
+     <tr><td><strong>Jason Kaushi</strong></td><td>Ticket to Finale winner — first finalist</td></tr>
+     <tr><td><strong>TTF Vasan</strong></td><td>Finalist — Week 14 captain</td></tr>
+     <tr><td><strong>Dhanyaa Pallath</strong></td><td>Finalist</td></tr>
+     <tr><td><strong>Lakshmi Priya</strong></td><td>Finalist</td></tr>
+     <tr><td><strong>Vinoth Babu</strong></td><td>Finalist</td></tr></tbody></table>
+     <p>Muniyammal was evicted in Week 14 on Day 98 with the lowest votes — around 3%, as reported — after Prithvinath walked out on Day 95 with the ₹11.5 lakh Money Box. The Top 5 above is reported and promo-backed; the finale is expected next weekend, around 20 December 2026, not firmly dated in sources. This page's poll keeps its options and standings as voted.</p>`],
+  "bigg-boss-tamil-10-top-5-contestants": ["Update · 13 December 2026", "The confirmed Top 5 (reported)",
+    `<p>The final five are <strong>Jason Kaushi, TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu</strong>, after Muniyammal's Day 98 eviction and Prithvinath's Day 95 Money Box walk-out. The poll above keeps its original options and standings exactly as voted.</p>`],
+  "bigg-boss-tamil-10-winner-prediction": ["Update · 13 December 2026", "Five finalists (reported)",
+    `<p>Jason Kaushi, TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu are the reported final five. The finale is expected around 20 December 2026. This poll keeps its original options and standings untouched.</p>`],
+  "bigg-boss-kannada-13-voting": ["Week 14 update · 13 December 2026", "Double exit on Day 98 (reported) — seven remain",
+    `<p><strong>Reported:</strong> Jagadeesh MB was evicted on Day 98, and Soundarya Shetty was ejected and removed the same day after a rule violation and physical altercation with Ganavi Gowda — a removal, not a vote eviction. Seven housemates remain: Tandav Ram (reported Ticket to Finale winner — reports conflict on the reveal, so this is labelled reported), Yashas Krishna, Asiya Firdose, Kiran Shastri, Gagan Chinnappa, Ganavi Gowda and Dhanush Manjunath. The finale is reported for 27 December 2026, unconfirmed. The poll above is the Week 13 fan poll exactly as voted.</p>`],
+  "bigg-boss-malayalam-8-finale": ["Finale tonight · 13 December 2026", "Final Five confirmed — winner not yet officially announced",
+    `<p>Tonight's Final Five: <strong>Shijin, Mohammed Azif (Ticket to Finale), Sreeraj (Kadal Komban), Neha Fathima and Noby Binu</strong>. Aishwarya Madhu finished sixth. Fan posters online are already claiming a winner — those claims are <strong>unconfirmed</strong>, and no official result had been announced when this page was updated. Prize figures in reporting also conflict, so no amount is published here until the show announces it. This page will carry the official winner and placings after the finale broadcast.</p>`],
+  "bigg-boss-malayalam-8-voting-week-14": ["Finale week · 13 December 2026", "Final Five locked, finale tonight",
+    `<p>Shijin, Mohammed Azif, Sreeraj, Neha Fathima and Noby Binu are the Final Five; Aishwarya Madhu finished sixth. The grand finale is tonight, Sunday 13 December at 7:00 PM IST. No winner is official yet — claims circulating online are unconfirmed. This poll keeps its options and standings as voted.</p>`],
+  "bigg-boss-malayalam-8-winner-prediction": ["Finale tonight · 13 December 2026", "Final Five — prediction vs tonight's result",
+    `<p>The Final Five are Shijin, Mohammed Azif, Sreeraj, Neha Fathima and Noby Binu. The winner is decided tonight, 13 December, and had not been officially announced at update time. This poll keeps its original options and standings untouched.</p>`],
+  "pinoy-big-brother-collab-3-voting-tally": ["Fan vote update · 13 December 2026", "4th eviction fan vote: six nominees, Kapuso vs Kapamilya",
+    `<table class="bb-leaderboard-table"><thead><tr><th>Nominee</th><th>Side</th><th>Nomination points</th></tr></thead><tbody>
+     <tr><td><strong>Daniela Stranner</strong></td><td>Kapamilya</td><td>18</td></tr>
+     <tr><td><strong>Ronnie Pasamba</strong></td><td>Kapuso</td><td>13</td></tr>
+     <tr><td><strong>Race Matias</strong></td><td>Kapamilya</td><td>5</td></tr>
+     <tr><td><strong>Lexi Gonzales</strong></td><td>Kapuso</td><td>5</td></tr>
+     <tr><td><strong>Bela Arcal</strong></td><td>Kapuso</td><td>4</td></tr>
+     <tr><td><strong>Primo Alterado</strong></td><td>Kapamilya</td><td>Automatic — twice discussed nominations</td></tr></tbody></table>
+     <p>Gehlee Dangca and Lans Nagal hold Ligtask immunity — Gehlee broke a 5–5 tie involving Race Matias and Lorelaine Sañosa. The official vote to save runs on Maya as announced on air; the ranking on this page is the VisitBest fan vote tally, never the official result. The full 4th-round board is on the <a href="/pinoy-big-brother-collab-3-4th-eviction/">4th eviction page</a>, and the points story is on the <a href="/pinoy-big-brother-collab-3-nominations/">nominations page</a>. The poll above is the 3rd-eviction board exactly as readers voted in it.</p>`],
+  "pinoy-big-brother-collab-3-voting": ["Fan vote update · 13 December 2026", "4th nominations: who needs your vote to save?",
+    `<p>Daniela Stranner (18 points), Race Matias (5) and Primo Alterado (automatic) face the vote for Kapamilya; Ronnie Pasamba (13), Lexi Gonzales (5) and Bela Arcal (4) for Kapuso. Gehlee Dangca and Lans Nagal are immune through Ligtask. Vote in the fan poll on the <a href="/pinoy-big-brother-collab-3-4th-eviction/">4th eviction page</a> and follow the ranking on the <a href="/pinoy-big-brother-collab-3-voting-tally/">fan vote tally</a>. The poll above is the 3rd-eviction fan poll exactly as voted; official voting is on Maya as announced on air.</p>`],
+  "pinoy-big-brother-collab-3-nominations": ["4th round · 13 December 2026", "4th nominations in full: points, automatic nomination, immunity",
+    `<table class="bb-leaderboard-table"><thead><tr><th>Nominee</th><th>Side</th><th>Points</th><th>How</th></tr></thead><tbody>
+     <tr><td><strong>Daniela Stranner</strong></td><td>Kapamilya</td><td>18</td><td>Highest points of the round</td></tr>
+     <tr><td><strong>Ronnie Pasamba</strong></td><td>Kapuso</td><td>13</td><td>Highest Kapuso points</td></tr>
+     <tr><td><strong>Race Matias</strong></td><td>Kapamilya</td><td>5</td><td>Second week running in the vote</td></tr>
+     <tr><td><strong>Lexi Gonzales</strong></td><td>Kapuso</td><td>5</td><td>First nomination</td></tr>
+     <tr><td><strong>Bela Arcal</strong></td><td>Kapuso</td><td>4</td><td>Survived the 3rd eviction, nominated again</td></tr>
+     <tr><td><strong>Primo Alterado</strong></td><td>Kapamilya</td><td>—</td><td>Automatic nomination: twice discussed nominations</td></tr></tbody></table>
+     <p>Ligtask immunity went to Gehlee Dangca — who broke a 5–5 tie involving Race Matias and Lorelaine Sañosa — and Lans Nagal. Eighteen housemates remain after the 3rd eviction. Follow the vote on the <a href="/pinoy-big-brother-collab-3-4th-eviction/">4th eviction page</a> and the <a href="/pinoy-big-brother-collab-3-voting-tally/">fan vote tally</a>. The poll above is the 3rd-round poll exactly as voted.</p>`],
+  "pinoy-big-brother-collab-3-evictions": ["Update · 13 December 2026", "Next: the 4th eviction",
+    `<p>The 4th nominations were announced on Sunday 13 December: Daniela Stranner, Race Matias and Primo Alterado (Kapamilya) and Ronnie Pasamba, Lexi Gonzales and Bela Arcal (Kapuso) face the next eviction, with Gehlee Dangca and Lans Nagal immune through Ligtask. The dated preview — nominees, points, vote to save and the fan poll — is on the <a href="/pinoy-big-brother-collab-3-4th-eviction/">4th eviction page</a>, which will carry the result and percentages on eviction night.</p>`],
+  "pinoy-big-brother-collab-3": ["Update · 13 December 2026", "4th nominations announced",
+    `<p>Daniela Stranner (18 points) and Ronnie Pasamba (13) lead the 4th nominations, with Race Matias, Primo Alterado, Lexi Gonzales and Bela Arcal also nominated and Gehlee Dangca and Lans Nagal immune. Start with the <a href="/pinoy-big-brother-collab-3-4th-eviction/">4th eviction page</a>, the <a href="/pinoy-big-brother-collab-3-voting-tally/">fan vote tally</a> and the <a href="/pinoy-big-brother-collab-3-nominations/">nominations history</a>.</p>`],
+  "a-fazenda-18-voting": ["Turbo week · 13 December 2026", "Roças Especiais: who is in danger tonight?",
+    `<table class="bb-leaderboard-table"><thead><tr><th>Roça</th><th>Peões</th><th>Double elimination</th></tr></thead><tbody>
+     <tr><td><strong>Roça A</strong></td><td>Alfredo Amaral · Ariela Carasso · Darlin Ferrattry · Eduarda Braum · Serginho Hondjakoff</td><td>Sunday 13 Dec, 22:30 BRT</td></tr>
+     <tr><td><strong>Roça B</strong></td><td>Maíra Charken · Renata Del Bianco · Fran Grossi · Tina Calamba · Mayk Leão</td><td>Monday 14 Dec</td></tr></tbody></table>
+     <p>Maíra won the last Prova and R$15,000; Darlin, second, picked her Roça A opponents. After Tuesday's double elimination the Final 4 is set, and the grande final on Thursday 17 December pays R$2 million. The official vote to save is free on R7, Brazil only; the poll here is the VisitBest enquete — fan sentiment, not the official result.</p>`],
+  "a-fazenda-18-voting-tally": ["Parcial · 13 December 2026", "Roça A tonight, Roça B tomorrow",
+    `<p>Roça A (Alfredo, Ariela, Darlin, Eduarda, Serginho) faces tonight's double elimination; Roça B (Maíra, Renata, Fran, Tina, Mayk) tomorrow's. This parcial board is the VisitBest Open Poll ranking — the official R7 vote publishes no live percentages. Final 4 on Tuesday, grande final Thursday 17 December.</p>`],
+  "a-fazenda-18-winner-prediction": ["Update · 13 December 2026", "Top 10 to Final 4 in three nights",
+    `<p>The Roças Especiais are formed and three double eliminations (13, 14, 15 December) cut the Top 10 to the Final 4 before Thursday's grande final. This poll keeps its original options and standings exactly as voted.</p>`],
+  "gran-hermano-uruguay-1-winner-prediction": ["Final · 13 December 2026", "Final 4: the winner is decided Monday",
+    `<p>Fabricio Bianchessi, Facundo Fernández, Matías Calimares and Guillermo Suárez are the Final 4 after Juan Martín Santana (6th) and Esteban Álvarez (5th, 9.1%) left. The winner is announced Monday 14 December on Canal 10 — VOTO plus name to 7020, or Pago Después — for a prefab house and a car. Season 2 is confirmed for 2027. This poll is fan sentiment, not the official vote.</p>`],
+  "gran-hermano-uruguay-winners": ["Update · 13 December 2026", "The first winner is decided Monday 14 December",
+    `<p>Fabricio, Facundo, Matías and Guillermo are the Final 4; the first name on this list is decided on Monday 14 December 2026 on Canal 10. Season 2 is confirmed for 2027.</p>`],
+  "gran-hermano-chile-3": ["Update · 13 December 2026", "Casa de Cristal elimination today, premiere Tuesday",
+    `<p>The least-voted Casa de Cristal aspirant — Constanza Rey, Cristóbal García, Anitta Verdugo or Rodolfo Schythe — leaves today, Sunday 13 December; the Casa ends Monday and one aspirant earns a house place. The season premieres Tuesday 15 December at around 22:30 on Chilevisión with José Miguel Viñuela and 20 anonymous players, 24/7 on MiCHV, YouTube and DGO. No Casa result is claimed here until it is announced.</p>`],
+  "gran-hermano-chile-3-voting": ["Update · 13 December 2026", "Casa de Cristal: elimination today",
+    `<p>The Casa de Cristal vote reaches its elimination today, Sunday 13 December — the least-voted aspirant on MiCHV goes home, the Casa ends Monday 14 December, and one of Constanza, Cristóbal, Anitta or Rodolfo takes a place in the house for Tuesday's premiere. The poll here is fan sentiment, not the official MiCHV vote.</p>`],
+  "gran-hermano-chile-3-contestants": ["Update · 13 December 2026", "Premiere Tuesday 15 December",
+    `<p>The Casa de Cristal elimination is today, 13 December, ahead of the Tuesday 15 December premiere with 20 anonymous players. The full cast is revealed at the premiere; no names beyond the four Casa aspirants are confirmed yet.</p>`],
+  "strictly-come-dancing-24-winner-prediction": ["Semi-final · 13 December 2026", "Lacey Turner withdraws; Delta scores the first 40",
+    `<table class="bb-leaderboard-table"><thead><tr><th>Couple</th><th>Semi-final score</th></tr></thead><tbody>
+     <tr><td><strong>Delta Goodrem &amp; Kai Widdrington</strong></td><td>79/80 — includes the first 40</td></tr>
+     <tr><td><strong>Tabby Stoecker &amp; Mark Karmalita</strong></td><td>74/80</td></tr>
+     <tr><td><strong>John Nellis &amp; Katya Jones</strong></td><td>72/80</td></tr>
+     <tr><td><strong>Dani Dyer &amp; Nikita Kuzmin</strong></td><td>70/80</td></tr></tbody></table>
+     <p>Lacey Turner and Vito Coppola withdrew before dancing on Saturday 12 December after an injury that day, on medical advice. Tonight's results show (19:15, BBC One) eliminates one more couple; the three-couple final is Saturday 19 December at 18:30. No leaked result is published here. This poll keeps its original options and standings.</p>`],
+  "dancing-with-the-stars-ireland-10": ["Casting update · 13 December 2026", "10 of 12 celebrities announced",
+    `<p>Ten of the twelve celebrities are now announced: Ruth Codd, Dana and Lystus Ebosele (9 December); Carla Geary, Seán 'Fitzy' Fitzgerald and Nico Reynolds (10 December); Jimmy and Claudia Buckley; and Aidan Walsh and PJ Kirby (latest, 13 December). Two names and all professional pairings are still to come. Premiere: Sunday 3 January 2027, 18:30, RTÉ One — Jennifer Zamparelli and Doireann Garrihy host, Oti Mabuse heads the judging panel with Brian Redmond, Arthur Gourounlian and Karen Byrne.</p>`],
+  "wish-music-awards-12": ["Nominees · 13 December 2026", "104 nominees, 22 categories — voting open",
+    `<p>The 12th Wish Music Awards nominees were announced on 11 December: 104 nominees in 22 categories, IV OF SPADES leading with five nominations and Angela Ken, BINI, KZ Tandingan, Maki and Yeng Constantino on three each. Vote at awards.wish1075.com until 12 February 2027 at noon (public 25%, judges 75%); awards night is 16 February 2027 at the Araneta Coliseum.</p>`],
+  "wish-music-awards-12-voting": ["Voting guide · 13 December 2026", "How to vote before 12 February 2027",
+    `<p>Public voting for the 12th Wish Music Awards is open at awards.wish1075.com until noon on 12 February 2027 and counts 25% of the result against the judges' 75%. IV OF SPADES (5 nominations) and BINI (3) headline the nominee list announced on 11 December.</p>`],
+  "dubai-bling-season-4": ["Cast update · 13 December 2026", "7 January 2027: new faces, one reported conflict",
+    `<p>Season 4 lands on Netflix on 7 January 2027, billed as the biggest yet. New cast: Shatha Hassoun, Faryal Makhdoom, Khalil ElKhoury and Zohra Mankai. Returning, per Netflix reporting: Zeina Khoury, Ebraheem AlSamadi, Safa Siddiqui, LJ, Danya, Mona Kattan and Jwana Karim. Farhana Bodi appears in most reports but one outlet lists her as gone — her return is <strong>reported, conflicting</strong>, and labelled that way here. DJ Bliss and Marwan Al Awadhi are absent.</p>`],
+  "danse-avec-les-stars-16": ["Casting · 13 December 2026", "Seven TF1-confirmed, three reported",
+    `<p>TF1 has confirmed seven candidats for 2027 by 12 December: Jenifer, Chantal Ladesou, Bamby, Hélène de Fougerolles, Flo Delavega, Léa Doffey and Bastiaan, with Camille Combal hosting and no launch date yet. LeBouseuh, Esther Abrami and Blandine Lehout are <strong>reported</strong> by Le Parisien, not TF1-confirmed; the jury is reported unchanged. This poll keeps its options and standings as voted.</p>`],
+  "the-voice-france-16": ["Update · 13 December 2026", "Blind auditions filmed, 2027 launch",
+    `<p>Coaches Tayc, Mika (returning), Marine and Suzane filmed the blind auditions on 1–4 December in Saint-Denis, with Nikos Aliagas hosting. The season airs in 2027; no launch date has been announced.</p>`],
+  "les-traitres-7": ["Casting · 13 December 2026", "20 cast revealed, early 2027 reported",
+    `<p>The 20-strong cast — including Anny Duperey, François Berléand, Philippe Bas, Keen'V, Soso Maness, Benoît Paire, Baghera Jones and returning player Sarah Saldmann — was revealed in late November. Éric Antoine hosts on M6; an early-2027 launch is reported, with no confirmed date.</p>`],
+  "star-academy-14-voting": ["Update · 13 December 2026", "Kylian out, 8 élèves remain, nommés pending",
+    `<p>Kylian was eliminated at the tour prime on Friday 11 December; Cameron, Félix, Maud, Mélina and Zoé were saved by the public and join pre-qualified Noémie, Isabella and Leeloo as the eight tour qualifiers, all still in competition. There was no prime on 12 December; the next prime is Saturday 19 December at 21:10 on TF1, and the nommés for it had not been announced at update time. This poll keeps its options and standings as voted.</p>`],
+  "star-academy-14-nominations": ["Update · 13 December 2026", "Prime 11 nommés not yet announced",
+    `<p>Eight élèves remain after Kylian's elimination on 11 December. The nommés for the Saturday 19 December prime had not been announced in sources at update time — this page will carry them the moment TF1 names them, and the full prime-by-prime history below stands as the record.</p>`],
+  "big-brother-portugal-all-stars": ["Gala tonight · 13 December 2026", "Four nominees, Luís most at risk (reported)",
+    `<p>Tonight's gala with Maria Botelho Moniz on TVI decides between nominees Joana Albuquerque, Luís Gonçalves, Rúben Boa Nova and Helena Isabel. The popularity barometer puts Rúben first, Helena third, Joana fifth and Luís eighth and last — Luís is the most at risk, which is a reported reading, not a result. No eviction result is claimed here until the gala announces it.</p>`],
+  "big-brother-portugal-all-stars-winner-prediction": ["Update · 13 December 2026", "Gala tonight: Rúben leads the barometer",
+    `<p>Rúben Boa Nova leads the popularity barometer into tonight's gala, with Helena Isabel third; Joana Albuquerque and Luís Gonçalves are also nominated, Luís last in the barometer and most at risk (reported). This poll keeps its options and standings as voted.</p>`],
+};
+
+function p606Faq(items) {
+  return `<section class="bb-faq-section"><div class="bb-section-head"><p class="eyebrow">Frequently Asked Questions</p><h2>Questions, answered</h2></div><div class="bb-faq-grid">${items.map(([q, a], i) => `<details class="bb-faq-item"${i === 0 ? " open" : ""}><summary>${q}</summary><div class="bb-faq-body"><p>${a}</p></div></details>`).join("")}</div></section>`;
+}
+function renderP606Sections(poll) {
+  const slug = poll.slug;
+  if (slug === "bigg-boss-20-finale-voting-tally") {
+    return [
+      storySection("Finale Tally · Updated 13 December 2026", "Six housemates left — Qazi Touqeer is the first finalist",
+        `<p><strong>Kanika Mann was evicted at the Weekend Ka Vaar on Saturday 12 December 2026</strong>, and the Bigg Boss 20 finale race is down to six: <strong>Qazi Touqeer</strong> (Ticket to Finale winner, first confirmed finalist), <strong>ScoutOP</strong>, <strong>Gullu (Kushal Tanwar)</strong>, <strong>Yung DSA</strong>, <strong>Aamrapali Dubey</strong> and <strong>Arishfa Khan</strong>. Salman Khan confirmed there is no eviction on Sunday 13 December. The finale is <strong>reported</strong> for Sunday 20 December 2026 — Colors and JioHotstar have not announced it officially — and a mid-week eviction vote closing Wednesday 16 December is reported by a single tracker, labelled reported wherever this page mentions it.</p>
+         <p>This is the finale-week tally board: the ranking above is the VisitBest Open Poll — fan votes cast on this page, seeded from the season's running fan standings — and it updates as readers vote. It is audience sentiment only. Official voting, where the show opens it, is only through JioCinema / JioHotstar as announced on air, and no number on this page is an official vote count or an official percentage.</p>`),
+      storySection("The Six", "The final six, one by one",
+        `<table class="bb-leaderboard-table"><thead><tr><th>Housemate</th><th>Status</th><th>The finale case</th></tr></thead><tbody>
+         <tr><td><strong>Qazi Touqeer</strong></td><td>First finalist — Ticket to Finale</td><td>The season's entertainer-in-chief and the Open Poll's season leader; VisitBest's predicted winner. The only housemate already guaranteed a finale-night place.</td></tr>
+         <tr><td><strong>Yung DSA</strong></td><td>In the house</td><td>The late surge: loyalty stands, the house's conscience, and Qazi's chief rival in every VisitBest board this month.</td></tr>
+         <tr><td><strong>ScoutOP</strong></td><td>In the house</td><td>The gamer with the biggest outside army, playing the run-in under a season-long nomination from the Episode 68 punishment — his survival runs through the public vote every week.</td></tr>
+         <tr><td><strong>Arishfa Khan</strong></td><td>In the house</td><td>The strategist: a captaincy, a stand in the season's biggest fight, and a finale-week game still to come.</td></tr>
+         <tr><td><strong>Gullu (Kushal Tanwar)</strong></td><td>In the house</td><td>The reality-show form player — entertainment, physical tasks and a fanbase that has carried him into the final six.</td></tr>
+         <tr><td><strong>Aamrapali Dubey</strong></td><td>In the house</td><td>The Bhojpuri star with a loyal regional vote and a late-season surge; the last woman standing after Kanika's exit.</td></tr>
+         </tbody></table>
+         <p>Kanika Mann, the season's last captain, finished seventh. Her Week 14 exit is covered in full on the <a href="/bigg-boss-20-eviction-week-14/">Week 14 eviction result page</a>, and every exit of the season is on the <a href="/bigg-boss-20-eviction-list/">eviction list</a>.</p>`),
+      storySection("How The Finale Works", "From six housemates to one winner",
+        `<p>The season ends with a final week. The house is down to six, one place is already taken by Qazi, and the remaining evictions — including, in most Hindi seasons, mid-week exits inside finale week itself — settle the finalist line-up, usually between three and six housemates. Through finale week the public votes for the housemate they want to win, in the windows announced on air on Colors and JioHotstar. On finale night the finalists are brought down through the evening to the last two, and Salman Khan announces the winner live, decided by that official vote.</p>
+         <p>Two dates matter and both carry a health warning. The finale is <strong>reported for Sunday 20 December 2026</strong> — first reported in late November and consistent with the season's arithmetic from a 6 September premiere — but the channel has not confirmed it on air. A mid-week eviction vote closing <strong>Wednesday 16 December</strong> is reported by a single tracker. This page updates the moment either is confirmed, and never presents a reported date as official.</p>
+         <p>For the full prediction with the case for each contender, read <a href="/who-will-win-bigg-boss-20/">Who Will Win Bigg Boss 20?</a>; for the date, format and past winners, the <a href="/bigg-boss-20-finale/">finale guide</a>; and for the roster with photos, the <a href="/bigg-boss-20-contestants/">contestants page</a> — six housemates left today, names with photos.</p>`),
+      storySection("Reading This Tally", "What these percentages are — and are not",
+        `<p>Searchers arrive here looking for voting results and percentages. The honest answer: <strong>the show does not publish live official percentages</strong>, and any site presenting exact official numbers mid-week is guessing. What this page publishes is its own fan tally — real votes cast by VisitBest readers in the Open Poll above, shown as a ranking with percentages of the fan vote. It has tracked the season's sentiment well — Qazi has led the fan boards for weeks and now holds the Ticket to Finale — but sentiment is not the official count, and the official result is announced only on air.</p>
+         <p>Vote above for the housemate you want to win, then check back: the board re-bases after every confirmed eviction, and on finale night this page carries the official result as announced.</p>`),
+    ].join("");
+  }
+  if (slug === "bigg-boss-20-eviction-week-14") {
+    return [
+      storySection("Week 14 Result · 13 December 2026", "Kanika Mann evicted — the Week 14 result in full",
+        `<p><strong>Kanika Mann was evicted from Bigg Boss 20 at the Weekend Ka Vaar on Saturday 12 December 2026</strong>, the 'Ticket to Home' exit of Semi-Finale Week. She finishes seventh. Six housemates remain: Qazi Touqeer (Ticket to Finale winner and first confirmed finalist), ScoutOP, Gullu (Kushal Tanwar), Yung DSA, Aamrapali Dubey and Arishfa Khan. Salman Khan confirmed on air that <strong>no eviction follows on Sunday 13 December</strong> — the final six go into finale week together.</p>
+         <p>Week 14 official voting had closed on Friday 11 December 2026 at 10:00 AM IST. The show does not publish official vote percentages, and this page does not invent them: the poll above is the VisitBest fan vote for the week, audience sentiment only.</p>`),
+      storySection("The Week", "How Week 14 played out",
+        `<p>Week 14 began on Monday 7 December with seven housemates and no captain — Kanika Mann, the season's last captain, had handed the house into Semi-Finale Week with all seven nominated and nobody immune. The week's defining contest was the Ticket to Finale: Qazi Touqeer beat Yung DSA in the final face-off to become the first confirmed finalist, taking himself out of eviction danger. That left the Weekend Ka Vaar vote to fall on the rest, and it fell on Kanika — a quiet climber all season, a two-time captain, and a Ticket to Finale contender whose support had grown steadily without ever quite reaching the top tier of Qazi, Yung DSA and ScoutOP.</p>
+         <p>The eviction is the season's tenth. Before Kanika: Rohed Khan (Week 2), Isha Rikhi (Week 3), Rhiti Tiwari (Week 4), Aman Gandhi (Week 6), MC Mary Kom (Week 7), Aasif Khan (Week 8), Love Gill (Week 12), and the Week 13 double of Mahhi Vij and Uditi Singh — plus Nakul Dhull's Week 6 removal and Manish Goel's Week 11 medical exit. The complete record is on the <a href="/bigg-boss-20-eviction-list/">eviction list</a>.</p>`),
+      storySection("What Next", "Finale week: six housemates, one confirmed finalist",
+        `<p>The finale is <strong>reported</strong> for Sunday 20 December 2026, though Colors and JioHotstar have not announced it officially. A mid-week eviction vote closing Wednesday 16 December is reported by a single tracker — labelled reported, not confirmed. What is confirmed: Qazi is in the finale, five housemates chase the remaining places, and ScoutOP plays every remaining week under his season-long nomination.</p>
+         <p>Follow the race on the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>, read the prediction on <a href="/who-will-win-bigg-boss-20/">Who Will Win Bigg Boss 20?</a>, and see the six remaining housemates with photos on the <a href="/bigg-boss-20-contestants/">contestants page</a>.</p>`),
+    ].join("");
+  }
+  if (slug === "pinoy-big-brother-collab-3-4th-eviction") {
+    return [
+      storySection("4th Eviction Preview · 13 December 2026", "Six nominees, one vote to save — the 4th eviction board",
+        `<p>The 4th nominations of Pinoy Big Brother: Celebrity Collab Edition 3.0 were announced on <strong>Sunday 13 December 2026</strong>, one day after Raheel Bhyria (27.38% to save) and Shea Valerio (24.57%) left at the 3rd eviction. Eighteen housemates remain, and six of them now face the 4th eviction: for Kapamilya, <strong>Daniela Stranner</strong> (18 nomination points), <strong>Race Matias</strong> (5) and <strong>Primo Alterado</strong> (automatically nominated after twice discussing nominations); for Kapuso, <strong>Ronnie Pasamba</strong> (13), <strong>Lexi Gonzales</strong> (5) and <strong>Bela Arcal</strong> (4). <strong>Gehlee Dangca</strong> and <strong>Lans Nagal</strong> are safe with Ligtask immunity — Gehlee broke a 5–5 tie involving Race Matias and Lorelaine Sañosa.</p>
+         <p>The official vote to save runs on Maya as announced on air. The board above is the VisitBest fan vote — audience sentiment only, seeded for this round and updating as readers vote. It is never the official result, and no official percentages exist until eviction night. This page is the dated home of the 4th eviction: it will carry the result, the percentages and who survives, the night they are announced.</p>`),
+      storySection("The Nominees", "Nominee by nominee: points, side, danger",
+        `<table class="bb-leaderboard-table"><thead><tr><th>Nominee</th><th>Side</th><th>Points</th><th>The story</th></tr></thead><tbody>
+         <tr><td><strong>Daniela Stranner</strong></td><td>Kapamilya</td><td>18</td><td>The round's highest points by a distance — the house has clearly targeted her, which makes her fan vote the round's biggest test.</td></tr>
+         <tr><td><strong>Ronnie Pasamba</strong></td><td>Kapuso</td><td>13</td><td>The highest Kapuso points; a Day 23 entrant facing his first eviction vote.</td></tr>
+         <tr><td><strong>Race Matias</strong></td><td>Kapamilya</td><td>5</td><td>Survived the 3rd eviction a day ago and is straight back in the vote — back-to-back danger weeks.</td></tr>
+         <tr><td><strong>Lexi Gonzales</strong></td><td>Kapuso</td><td>5</td><td>First nomination for the Day 30 entrant, who had never faced the public vote before this round.</td></tr>
+         <tr><td><strong>Bela Arcal</strong></td><td>Kapuso</td><td>4</td><td>Survived the 3rd eviction and is nominated again immediately — the house is not letting her settle.</td></tr>
+         <tr><td><strong>Primo Alterado</strong></td><td>Kapamilya</td><td>Automatic</td><td>Automatically nominated after twice discussing nominations — a rules nomination, not a points nomination, which often changes how fans rally.</td></tr>
+         </tbody></table>
+         <p>The pattern to watch: two of the six (Race and Bela) survived an eviction yesterday, and two (Ronnie and Lexi) face the public for the first time. In the 3rd round the lowest vote-to-save shares — 27.38% and 24.57% — went home, one from each side; whether the 4th eviction again takes one Kapuso and one Kapamilya housemate is decided by the official vote, and this page will report it as announced.</p>`),
+      storySection("How To Vote", "Vote to save: Maya officially, fan vote here",
+        `<p>Officially, PBB Collab 3.0 voting is a <strong>vote to save</strong> on Maya, in the windows and under the limits announced on air — vote for the housemate you want to keep, not the one you want out. Free and paid mechanics, opening and closing times, and any Kapuso/Kapamilya split are as announced by the show; rely on the announcement, not on screenshots circulating online.</p>
+         <p>Here, the fan vote above works the same way in spirit: pick the nominee you want to save. The <a href="/pinoy-big-brother-collab-3-voting-tally/">fan vote tally</a> carries the ranking today with the Kapuso vs Kapamilya split, the <a href="/pinoy-big-brother-collab-3-nominations/">nominations page</a> has the full points history, and the <a href="/pinoy-big-brother-collab-3-evictions/">evictions page</a> records every result so far. Paano bumoto? Officially on Maya as announced; dito sa VisitBest, the fan poll above is free and open now.</p>`),
+    ].join("");
+  }
+  const u = P606_UPDATES[slug];
+  return u ? storySection(u[0], u[1], u[2]) : "";
+}
+function renderP606Faq(poll) {
+  const slug = poll.slug;
+  if (slug === "bigg-boss-20-finale-voting-tally") return p606Faq([
+    ["How many housemates are left in Bigg Boss 20?", "Six, as of 13 December 2026: Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. Kanika Mann was evicted on 12 December."],
+    ["Who is the first finalist of Bigg Boss 20?", "Qazi Touqeer, who won the Ticket to Finale by beating Yung DSA in the final face-off."],
+    ["When is the Bigg Boss 20 finale?", "Reported for Sunday 20 December 2026. Colors and JioHotstar have not announced it officially, so treat the date as reported, not confirmed."],
+    ["Are these the official voting percentages?", "No. The show does not publish live official percentages. This tally is the VisitBest Open Poll — fan votes on this page, audience sentiment only. Official voting is only through JioCinema / JioHotstar as announced on air."],
+    ["Who will win Bigg Boss 20?", "VisitBest's prediction is Qazi Touqeer, with Yung DSA his chief rival — a prediction, not a result. The winner is decided by the official finale-week vote."],
+  ]);
+  if (slug === "bigg-boss-20-eviction-week-14") return p606Faq([
+    ["Who was evicted in Bigg Boss 20 Week 14?", "Kanika Mann, at the Weekend Ka Vaar on Saturday 12 December 2026. She finished seventh."],
+    ["How many housemates are left after Week 14?", "Six: Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan."],
+    ["Is there an eviction on Sunday 13 December?", "No. Salman Khan confirmed there is no eviction on Sunday 13 December 2026."],
+    ["What were the Week 14 voting percentages?", "The show does not publish official percentages, and this page does not invent them. The poll here is the VisitBest fan vote — audience sentiment only."],
+  ]);
+  if (slug === "pinoy-big-brother-collab-3-4th-eviction") return p606Faq([
+    ["Who are the 4th eviction nominees in PBB Collab 3.0?", "Daniela Stranner (18 points), Race Matias (5) and Primo Alterado (automatic) for Kapamilya; Ronnie Pasamba (13), Lexi Gonzales (5) and Bela Arcal (4) for Kapuso — announced Sunday 13 December 2026."],
+    ["Why was Primo Alterado automatically nominated?", "He was automatically nominated after twice discussing nominations, a rules nomination rather than a points nomination."],
+    ["Who is immune in the 4th round?", "Gehlee Dangca and Lans Nagal hold Ligtask immunity. Gehlee broke a 5–5 tie involving Race Matias and Lorelaine Sañosa."],
+    ["How do I vote in the 4th eviction?", "Officially, vote to save on Maya in the windows announced on air. The fan vote on this page is the VisitBest Open Poll — free, and audience sentiment only."],
+    ["Who was evicted in the 3rd eviction?", "Raheel Bhyria (27.38% to save) and Shea Valerio (24.57%), on Saturday 12 December 2026. Eighteen housemates remain."],
+  ]);
+  return "";
+}
+// ===== end Pack 606 block =====
+
 export function renderBiggBossPollPage(poll) {
   if (poll.pollType === "journey") return renderBiggBossJourneyPage(poll);
   if (poll.pollType === "captain-page") return renderBiggBossCaptainPage(poll);
@@ -27820,7 +28265,7 @@ export function renderBiggBossPollPage(poll) {
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
     ${poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListSections() : ""}
 
-    ${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
+    ${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
 
     ${renderAdSenseUnit("top", "Sponsored / Advertisement")}
 
@@ -27842,7 +28287,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
   </div>
   `;
 }
@@ -27870,8 +28315,8 @@ export function renderBiggBossContestantsPage() {
     ${renderPollPills("bigg-boss-20-contestants")}
 
     <header class="bb-hero-section">
-      <div class="bb-hero-badge">👥 FULL ROSTER · 18 HOUSEMATES (16 ORIGINALS + 2 WILD CARDS) · UPDATED WEEK 14</div>
-      <h1 class="bb-hero-title">Bigg Boss 20 Contestants List with Photos, Age, Bio & Journey So Far</h1>
+      <div class="bb-hero-badge">👥 6 HOUSEMATES LEFT TODAY · FULL ROSTER OF 18 · UPDATED 13 DECEMBER 2026</div>
+      <h1 class="bb-hero-title">Bigg Boss 20 Contestants — 6 Housemates Left Today, Names With Photos</h1>
       <p class="bb-hero-lead">Complete, updated directory of every Bigg Boss Season 20 housemate — all 16 originals plus wild cards Manish Goel and Nakul Dhull — with corrected ages where they can be verified, what each housemate was known for before the show, how their journey has actually gone up to Week 14 (early December 2026), and whether they are still in the house. Where a date of birth could not be reliably verified, we say so rather than guessing.</p>
     </header>
 
@@ -27880,8 +28325,8 @@ export function renderBiggBossContestantsPage() {
     <section class="bb-status-summary">
       <h2>At a glance — who is still in?</h2>
       <ul>
-        <li><strong>Still in the house (Week 14 — seven remain):</strong> Kanika Mann, Tanmay 'Scout' Singh, Qazi Touqeer, Yung DSA, Arishfa Khan, Gullu (Kushal Tanwar), Aamrapali Dubey — all seven are nominated in Week 14, and no captain has been announced this week — the Ticket to Finale race is down to Aamrapali Dubey, Kanika Mann, Qazi Touqeer and Yung DSA, with Gullu, ScoutOP and Arishfa Khan out of it and no winner officially declared</li>
-        <li><strong>Evicted (nine):</strong> Rohed Khan (Week 2), Isha Rikhi (Week 3), Rhiti Tiwari (Week 4), Aman Gandhi (Week 6), MC Mary Kom (Week 7), Aasif Khan (Week 8), Love Gill (Week 12), Mahhi Vij (Week 13), Uditi Singh (Week 13)</li>
+        <li><strong>Still in the house (updated 13 December 2026 — six remain):</strong> Qazi Touqeer (Ticket to Finale winner, first confirmed finalist), Tanmay 'Scout' Singh, Gullu (Kushal Tanwar), Yung DSA, Aamrapali Dubey and Arishfa Khan. Kanika Mann was evicted on Saturday 12 December 2026; no eviction follows on Sunday 13 December, and the finale is reported for 20 December 2026 (not officially announced).</li>
+        <li><strong>Evicted (ten):</strong> Rohed Khan (Week 2), Isha Rikhi (Week 3), Rhiti Tiwari (Week 4), Aman Gandhi (Week 6), MC Mary Kom (Week 7), Aasif Khan (Week 8), Love Gill (Week 12), Mahhi Vij (Week 13), Uditi Singh (Week 13), Kanika Mann (Week 14)</li>
         <li><strong>Removed by Bigg Boss:</strong> Nakul Dhull (wild card, Week 6)</li>
         <li><strong>Left on medical grounds:</strong> Manish Goel (wild card, Week 11 — a severe leg injury; not a vote eviction)</li>
         <li><strong>Week 13 result:</strong> Mahhi Vij evicted (Episode 91, 5 December 2026) and Uditi Singh evicted (Episode 92, 6 December 2026); Week 12 result: Love Gill evicted (Episode 85, 29 November 2026); Week 13 nominations confirmed in Monday's episode (30 November 2026) — eight nominated, captain Kanika Mann the only one safe</li>
