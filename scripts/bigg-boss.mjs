@@ -2305,9 +2305,9 @@ export const polls = [
     openedDate: "1 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss Malayalam 8 grand finale tonight, 13 December 2026, 7 PM IST on Asianet and JioHotstar: Final 5 — Shijin, Mohammed Azif, Sreeraj, Neha Fathima and Noby Binu — how to watch, winner prediction and fan poll. Shijin S won; Azif first runner-up.",
+    metaDesc: "Bigg Boss Malayalam 8 finale result, Sunday 13 December 2026: Shijin S won the trophy and a brand-new car, becoming the first commoner winner; Muhammed Azif was first runner-up and Player of the Season, Sreeraj K S (Kadal Komban) second runner-up, Neha Fathima fourth and Noby Binu fifth. Final 5 placings and fan poll.",
     factCardsTitle: "Grand finale — key facts",
-    factCards: [{"name": "🏁 Finale night at a glance", "rows": [["Date", "Sunday 13 December 2026"], ["Time", "Not announced — no official finale start time has been published"], ["Watch on", "Asianet · JioHotstar (24×7 live)"], ["Host", "Mohanlal"], ["Housemates left", "7 — one Final Five seat filled (Azif, Ticket to Finale winner)"], ["Winner decided by", "Official JioHotstar app vote in finale week"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Vipin Das Nair — Week 13 (Sunday 6 December 2026)"], ["Finale week", "Week 14"], ["Grand Finale", "Sunday 13 December 2026"]]}],
+    factCards: [{"name": "🏁 Finale night at a glance", "rows": [["Date", "Sunday 13 December 2026"], ["Time", "7:00 PM IST — finale held Sunday 13 December 2026"], ["Watch on", "Asianet · JioHotstar (24×7 live)"], ["Host", "Mohanlal"], ["Winner", "Shijin S — first commoner winner; Muhammed Azif 1st runner-up, Sreeraj K S 2nd runner-up, Neha Fathima 4th, Noby Binu 5th"], ["Prize", "Trophy and a brand-new car (prize-money reports conflict, so no amount is published here)"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Malayalam 8"], ["Host", "Mohanlal"], ["Watch on", "Asianet · JioHotstar"], ["Last eviction", "Vipin Das Nair — Week 13 (Sunday 6 December 2026)"], ["Finale week", "Week 14"], ["Grand Finale", "Sunday 13 December 2026"]]}],
   },
   {
     slug: "bigg-boss-tamil-10-voting",
@@ -3058,11 +3058,11 @@ export const polls = [
 {
     slug: "a-fazenda-18-voting",
     image: "/assets/bb-fazenda18/cover-voting.jpg",
-    title: "A Fazenda 18 Voting: Roças Especiais Formed — Double Eliminations 13, 14 & 15 Dec + R7 Vote Explained",
-    h1: "A Fazenda 18 Voting — Ana Bruna Eliminated, Top 10 Set for the Turbo Endgame",
-    lead: "Updated 13 December 2026: the two Roças Especiais are formed. Maíra Charken won the last Prova (R$15,000); Darlin Ferrattry finished second and picked her opponents. Roça A — Alfredo Amaral, Ariela Carasso, Darlin Ferrattry, Eduarda Braum and Serginho Hondjakoff — faces a double elimination on Sunday 13 December at 22:30 BRT, vote to save on R7. Roça B — Maíra Charken, Renata Del Bianco, Fran Grossi, Tina Calamba and Mayk Leão — faces a double elimination on Monday 14 December. A further double elimination on Tuesday 15 December leaves the Final 4, and the grande final is on Thursday 17 December for R$2 million. The Open Poll below is VisitBest fan sentiment (enquete), not the official R7 result.",
-    heroBadge: "12TH ROÇA DECIDED · ANA BRUNA OUT (9.66% TO STAY) · TOP 10 · FINAL 17 DEC",
-    leaderNote: "Open Poll leader right now: Sérgio Hondjakoff — Ana Bruna Ávila was eliminated on 10 December with 9.66% of the official vote to stay and has been removed; the poll now covers the Top 10 facing the turbo Roças. Fan votes only, never the official R7 result",
+    title: "A Fazenda 18 Voting: Alfredo & Darlin Eliminated in Roça Especial A — Top 8, Roça B Double Elimination Tonight | VisitBest",
+    h1: "A Fazenda 18 Voting — Alfredo Amaral & Darlin Ferrattry Eliminated, Top 8 Remain",
+    lead: "Updated 14 December 2026: the first Roça Especial double elimination is decided. On Sunday 13 December, Alfredo Amaral was eliminated with 12.26% of the vote to stay and Darlin Ferrattry with 1.39%; Eduarda Braum was saved first, and Serginho Hondjakoff and Ariela Carasso also stayed. Eight peões remain: Ariela, Eduarda and Serginho, plus the Roça B five — Fran Almeida, Maíra Charken, Mayk Leão, Renata Del Bianco and Tina Calamba — who face tonight's (Monday 14 December) double elimination. A further double elimination on Tuesday 15 December leaves the Final 4, and the grande final is on Thursday 17 December for R$2 million. The Open Poll below is VisitBest fan sentiment (enquete), not the official R7 result.",
+    heroBadge: "ROÇA ESPECIAL A RESULT · ALFREDO OUT (12.26% TO STAY) · DARLIN OUT (1.39%) · TOP 8 · FINAL 17 DEC",
+    leaderNote: "Open Poll leader right now: Sérgio Hondjakoff. Alfredo Amaral and Darlin Ferrattry were eliminated on 13 December (12.26% and 1.39% to stay) — the poll above keeps its original options and standings exactly as readers voted. Fan votes only, never the official R7 result",
     pollType: "fazenda18",
     question: "Turbo endgame: who do you want to STAY in A Fazenda 18?",
     textOptions: [{"id":"sergio-hondjakoff","label":"Sérgio Hondjakoff","sub":"Serginho — the enquete favourite heading into the turbo Roças","image":"/assets/bb-fazenda18/serginho-hondjakoff.webp"}, {"id":"maira-charken","label":"Maíra Charken","sub":"Stayed in the 12th Roça · topped the 11th Roça save with 37.78%","image":"/assets/bb-fazenda18/maira-charken.webp"}, {"id":"ariela-carasso","label":"Ariela Carasso","sub":"Stayed in the 12th Roça · survived two straight Roças","image":"/assets/bb-fazenda18/ariela-carasso.webp"}, {"id":"alfredo-amaral","label":"Alfredo Amaral","sub":"Serginho's closest ally · former Fazendeiro","image":"/assets/bb-fazenda18/alfredo-amaral.webp"}, {"id":"eduarda-braum","label":"Eduarda Braum","sub":"Duda — survived three Roças","image":"/assets/bb-fazenda18/eduarda-braum.webp"}, {"id":"fran-almeida","label":"Fran Almeida","sub":"Fran Grossi — topped a recent Roça partial with 48.5%","image":"/assets/bb-fazenda18/fran-almeida.webp"}, {"id":"mayk-leao","label":"Mayk Leão","sub":"Won the last Prova do Fazendeiro · never faced a public vote yet","image":"/assets/bb-fazenda18/mayk-leao.webp"}, {"id":"darlin-ferrattry","label":"Darlin Ferrattry","sub":"The house's biggest late-game fighter","image":"/assets/bb-fazenda18/darlin-ferrattry.webp"}, {"id":"tina-calamba","label":"Tina Calamba","sub":"Quiet game, still standing in the Top 10","image":"/assets/bb-fazenda18/tina-calamba.webp"}, {"id":"renata-del-bianco","label":"Renata Del Bianco","sub":"Former Fazendeira · lowest in the favouritism enquetes"}],
@@ -3071,18 +3071,18 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "A Fazenda 18 voting: Ana Bruna Ávila was eliminated in the 12th Roça on Thursday 10 December 2026 with 9.66% of the vote to stay; Ariela Carasso and Maíra Charken stayed and the Top 10 is set. Turbo endgame to the finale on Thu 17 Dec, R$ 2 million. On R7 you vote to STAY.",
+    metaDesc: "A Fazenda 18 voting, updated 14 December 2026: Alfredo Amaral (12.26% to stay) and Darlin Ferrattry (1.39%) were eliminated in the Roça Especial A double elimination on Sunday 13 December; Eduarda Braum, Serginho Hondjakoff and Ariela Carasso were saved. Top 8 remain, Roça B double elimination tonight, Final 4 on Tuesday, grande final Thursday 17 December for R$2 million. On R7 you vote to STAY.",
     factCardsTitle: "A Fazenda 18 — Top 10 and turbo endgame in facts",
-    factCards: [{"name": "🐄 The field", "rows": [["Peões left", "10 — of 26 who started on 14 September (12 eliminations, 3 walk-outs, 1 expulsion so far)"], ["12th Roça result (10 Dec)", "Ana Bruna Ávila eliminated — 9.66% of the vote to stay (fewest); Ariela Carasso and Maíra Charken stayed, their individual % not revealed"], ["Top 10", "Alfredo Amaral, Ariela Carasso, Darlin Ferrattry, Eduarda Braum, Fran Grossi, Maíra Charken, Mayk Leão, Renata Del Bianco, Serginho Hondjakoff and Tina Calamba"], ["Last Fazendeiro", "Mayk Leão — won the season's last Prova do Fazendeiro on 9 December, beating Maíra and Ariela; the hat carries no immunity in turbo week, only the chores rota. Eduarda \"Duda\" Braum was the last Fazendeira with full powers."]]}, {"name": "🗳️ The vote", "rows": [["Vote to STAY", "On R7 the lowest score is eliminated — Erthal went home with 28.09%, Thaíde with just 3.81%"], ["Lampião power", "Serginho Hondjakoff kept the Red Flame power and used it to swap Renata Del Bianco out of the Roça for Mayk Leão; Alfredo Amaral's Yellow power immunised himself and Serginho in the Resta Um"], ["Turbo endgame", "Fri 11 Dec Baia ends/special lunch · Sat 12 last prova + two special Roças of five (all 10 face the public), first voting opens · Sun 13 double elimination, second voting opens · Mon 14 double elimination, semifinal vote opens among six · Tue 15 double elimination, final four defined, Lavagem de Roupa Suja, final vote opens · Wed 16 spa + final party · Thu 17 grande final"], ["Final", "Thursday 17 December 2026 — R$ 2 million"], ["Prize", "R$ 2 million, plus R$ 500k in extra prizes given out across the season"]]}]
+    factCards: [{"name": "🐄 The field", "rows": [["Peões left", "8 — of 26 who started on 14 September (14 eliminations, 3 walk-outs, 1 expulsion so far)"], ["12th Roça result (10 Dec)", "Ana Bruna Ávila eliminated — 9.66% of the vote to stay (fewest); Ariela Carasso and Maíra Charken stayed, their individual % not revealed"], ["Top 8", "Ariela Carasso, Eduarda Braum, Serginho Hondjakoff, Fran Almeida, Maíra Charken, Mayk Leão, Renata Del Bianco and Tina Calamba — Alfredo Amaral (12.26% to stay) and Darlin Ferrattry (1.39%) eliminated in Roça Especial A on 13 December"], ["Last Fazendeiro", "Mayk Leão — won the season's last Prova do Fazendeiro on 9 December, beating Maíra and Ariela; the hat carries no immunity in turbo week, only the chores rota. Eduarda \"Duda\" Braum was the last Fazendeira with full powers."]]}, {"name": "🗳️ The vote", "rows": [["Vote to STAY", "On R7 the lowest score is eliminated — Erthal went home with 28.09%, Thaíde with just 3.81%"], ["Lampião power", "Serginho Hondjakoff kept the Red Flame power and used it to swap Renata Del Bianco out of the Roça for Mayk Leão; Alfredo Amaral's Yellow power immunised himself and Serginho in the Resta Um"], ["Turbo endgame", "Fri 11 Dec Baia ends/special lunch · Sat 12 last prova + two special Roças of five (all 10 face the public), first voting opens · Sun 13 double elimination, second voting opens · Mon 14 double elimination, semifinal vote opens among six · Tue 15 double elimination, final four defined, Lavagem de Roupa Suja, final vote opens · Wed 16 spa + final party · Thu 17 grande final"], ["Final", "Thursday 17 December 2026 — R$ 2 million"], ["Prize", "R$ 2 million, plus R$ 500k in extra prizes given out across the season"]]}]
   },
   {
     slug: "a-fazenda-18-winner-prediction",
     image: "/assets/bb-fazenda18/cover-prediction.jpg",
-    title: "A Fazenda 18 Winner Prediction: Who Will Win the R$ 2 Million? Serginho Leads the Enquetes | VisitBest",
-    h1: "A Fazenda 18 Winner Prediction — Who Will Win the R$ 2 Million?",
-    lead: "Seven days, six eliminations, one cheque for R$ 2 million. A Fazenda 18 ends on Thursday, 17 December 2026, and ten peões are still standing in Itapecerica da Serra after Ana Bruna Ávila was eliminated in the 12th Roça on Thursday 10 December with 9.66% of the vote to stay, while Ariela Carasso and Maíra Charken stayed. The Top 10: Alfredo Amaral, Ariela Carasso, Darlin Ferrattry, Eduarda Braum, Fran Grossi, Maíra Charken, Mayk Leão, Renata Del Bianco, Serginho Hondjakoff and Tina Calamba. Every published sign points the same way: Sérgio \u2018Serginho\u2019 Hondjakoff, the 42-year-old actor whose comeback season has delivered three Lampião wins and a string of Roça survivals, led Notícias da TV\'s favouritism enquete with 62.30% — a number no rival came close to splitting. But A Fazenda finals are not coronations. The winner is decided by a single public vote on R7 on finale night, and the turbo endgame — special Roças of five on Saturday 12 December, double eliminations on Sunday 13, Monday 14 and Tuesday 15 December to define the final four — will eliminate six of these ten before that vote closes. Mayk Leão is the last Fazendeiro, with no immunity in turbo week. Our Open Poll below is unchanged and still includes Ana Bruna; it is an unofficial audience-sentiment poll, and after the finale on 17 December this page will be updated with the confirmed winner and the official final result.",
-    heroBadge: "PREDICTION · TOP 10 · TURBO ENDGAME · FINAL THU 17 DEC · R$ 2 MILLION",
-    leaderNote: "Open Poll leader right now: Sérgio Hondjakoff — Ana Bruna Ávila was eliminated on 10 December (9.66% vote to stay) and has been removed; the Top 10 remain. Fan votes only, never the official R7 result",
+    title: "A Fazenda 18 Winner Prediction: Top 8 After Alfredo & Darlin's Elimination — Who Wins the R$ 2 Million? | VisitBest",
+    h1: "A Fazenda 18 Winner Prediction — Top 8: Who Will Win the R$ 2 Million?",
+    lead: "Updated 14 December 2026: the Top 8 is set. Alfredo Amaral (12.26% of the vote to stay) and Darlin Ferrattry (1.39%) were eliminated in the Roça Especial A double elimination on Sunday 13 December, while Eduarda Braum was saved first and Serginho Hondjakoff and Ariela Carasso also stayed. The eight who remain — Ariela Carasso, Eduarda Braum, Serginho Hondjakoff, Fran Almeida, Maíra Charken, Mayk Leão, Renata Del Bianco and Tina Calamba — face two more double eliminations (Roça B tonight, Monday 14 December, then Tuesday 15 December) to define the Final 4 before the grande final on Thursday 17 December 2026 for R$2 million. Sérgio 'Serginho' Hondjakoff still leads the published enquetes. Our Open Poll below keeps its original options and standings exactly as voted; it is fan sentiment only, never the official R7 result.",
+    heroBadge: "PREDICTION · TOP 8 · ROÇA B TONIGHT · FINAL THU 17 DEC · R$ 2 MILLION",
+    leaderNote: "Open Poll leader right now: Sérgio Hondjakoff. Alfredo Amaral and Darlin Ferrattry were eliminated on 13 December — the poll keeps its original options and standings as voted. Fan votes only, never the official R7 result",
     pollType: "fazenda18",
     question: "Who will WIN A Fazenda 18?",
     textOptions: [{"id":"sergio-hondjakoff","label":"Sérgio Hondjakoff","sub":"The enquete favourite — 62.30% in Notícias da TV's favouritism poll","image":"/assets/bb-fazenda18/serginho-hondjakoff.webp"}, {"id":"alfredo-amaral","label":"Alfredo Amaral","sub":"Serginho's closest ally · former Fazendeiro","image":"/assets/bb-fazenda18/alfredo-amaral.webp"}, {"id":"eduarda-braum","label":"Eduarda Braum","sub":"Survived three Roças","image":"/assets/bb-fazenda18/eduarda-braum.webp"}, {"id":"fran-almeida","label":"Fran Almeida","sub":"Topped a recent Roça partial with 48.5%","image":"/assets/bb-fazenda18/fran-almeida.webp"}, {"id":"maira-charken","label":"Maíra Charken","sub":"Stayed in the 12th Roça · top saver in Votalhada's consolidation","image":"/assets/bb-fazenda18/maira-charken.webp"}, {"id":"ariela-carasso","label":"Ariela Carasso","sub":"Stayed in the 12th Roça · survived two straight Roças","image":"/assets/bb-fazenda18/ariela-carasso.webp"}, {"id":"darlin-ferrattry","label":"Darlin Ferrattry","sub":"The house's biggest late-game fighter","image":"/assets/bb-fazenda18/darlin-ferrattry.webp"}, {"id":"tina-calamba","label":"Tina Calamba","sub":"Quiet game, still standing in the Top 10","image":"/assets/bb-fazenda18/tina-calamba.webp"}, {"id":"mayk-leao","label":"Mayk Leão","sub":"Won the last Prova do Fazendeiro · 4.84% in the favouritism enquete","image":"/assets/bb-fazenda18/mayk-leao.webp"}, {"id":"renata-del-bianco","label":"Renata Del Bianco","sub":"Former Fazendeira"}],
@@ -3091,18 +3091,18 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "A Fazenda 18 winner prediction: Sérgio Hondjakoff leads every published enquete (62.30% in Notícias da TV) ahead of Alfredo Amaral, Eduarda Braum and Fran Almeida. Ten peões remain after Ana Bruna Ávila's elimination on 10 December; the turbo endgame runs to the final on Thursday 17 December 2026, and the R$ 2 million winner is decided by the official R7 vote.",
+    metaDesc: "A Fazenda 18 winner prediction, updated 14 December 2026: Top 8 remain after Alfredo Amaral (12.26% to stay) and Darlin Ferrattry (1.39%) were eliminated in Roça Especial A on 13 December. Serginho Hondjakoff leads the enquetes; Roça B double elimination tonight, Final 4 Tuesday, R$2 million grande final Thursday 17 December decided by the official R7 vote.",
     factCardsTitle: "A Fazenda 18 — the race in facts",
     factCards: [{"name": "🏆 The final", "rows": [["Final", "Thursday 17 December 2026, live on Record with Adriane Galisteu — the winner is chosen by the public's R7 vote on the night"], ["Prize", "R$ 2 million, plus R$ 500k already handed out in season prizes"], ["The road", "10 peões → 1: Sat 12 Dec two special Roças of five · double eliminations Sun 13, Mon 14 and Tue 15 Dec define the final four · Wed 16 spa/final party · Thu 17 grande final"]]}, {"name": "📊 The favourite", "rows": [["Serginho Hondjakoff", "62.30% in Notícias da TV's favouritism enquete (23 Nov) — the widest lead of the season; three Lampião wins"], ["No official odds", "Enquetes are fan thermometers only — the R7 final vote decides the champion"], ["Started", "14 September 2026 — 26 peões entered (22 originals + 4 visitantes voted into the cast)"]]}]
   },
 {
     slug: "big-brother-portugal-all-stars",
     image: "/assets/bb-bbptas/cover-hub.jpg",
-    title: "Big Brother Portugal All Stars: Top 8, Evictions, Voting & Winner Race — Finale 31 December",
-    h1: "Big Brother All Stars Portugal — Top 8 Housemates, Every Eviction & How to Vote",
-    lead: "Portugal's first-ever Big Brother All Stars is down to its final eight. TVI brought 26 of the biggest names in Portuguese reality television back into the famous Malveira house on Sunday 6 September 2026 — seven of them former winners — and after 14 public evictions, two production ejections and two walk-outs, just eight remain in the race for the €50,000 prize and the unique champion's trophy that has stood in the house since day one. The latest exit was Ana Sousa, expelled at the gala of Sunday 6 December 2026: she finished on 30% in the vote-to-save, behind Joana Albuquerque (first saved, 37%), Miguel Vicente (39%) and Jéssica Gomes (31%). The season ends with a live final on New Year's Eve, Thursday 31 December 2026, and the run-in starts now: four of the eight — Helena Isabel, Joana Albuquerque, Luís Gonçalves and Ruben Boa Nova — are nominated for the 15th eviction at the gala of Sunday 13 December, in a week that has put the season's most popular housemate, Ruben, up for the public vote for the very first time. Below you will find the VisitBest Open Poll on the final eight, the complete eviction history with the official save percentages, a profile of every remaining housemate, and the exact official TVI voting routes — paid phone lines and the TVI Reality app — so you can support your favourite the way that actually counts.",
-    heroBadge: "FINALE 31 DECEMBER 2026 · TVI",
-    leaderNote: "Ruben Boa Nova leads this Open Poll, mirroring TVI's own Week 13 popularity ranking (64% likes, published 3 December) — but he faces his first-ever public save vote at the gala of Sunday 13 December. Vote for your favourite above, then read the full eviction history and the official voting guide below.",
+    title: "Big Brother Portugal All Stars: Rúben Boa Nova Expelled, Catarina Miranda First Finalist — 7 Housemates Remain, Finale 31 December",
+    h1: "Big Brother All Stars Portugal — Rúben Expelled, Catarina First Finalist, 7 Housemates Remain",
+    lead: "Updated 14 December 2026: Rúben Boa Nova was expelled at the gala of Sunday 13 December 2026 — the season's 15th expulsion, in his first public save vote. The nominees were Helena Isabel (first saved, 35%), Joana Albuquerque, Luís Gonçalves and Rúben. The same gala crowned the first finalist: Catarina Miranda won the first Passaporte para a Final, beating Jéssica Gomes and Maria in the final duel, and is guaranteed a place on finale night, 31 December/1 January. Seven housemates remain: Catarina Miranda (finalist), Helena Isabel, Joana Albuquerque, Luís Gonçalves, Miguel Vicente, Renata Reis and Jéssica Gomes. Below: the VisitBest Open Poll (fan sentiment only), the complete eviction history and the official TVI voting routes.",
+    heroBadge: "RÚBEN BOA NOVA EXPELLED 13 DEC · CATARINA MIRANDA FIRST FINALIST · 7 REMAIN · FINALE 31 DECEMBER 2026 · TVI",
+    leaderNote: "Rúben Boa Nova still leads this Open Poll as readers voted it — but he was expelled on 13 December in his first save vote, and Catarina Miranda is now the first finalist. The poll keeps its original options and standings; fan sentiment only, never the official TVI result.",
     pollType: "bbptas",
     question: "Who is your favourite to win Big Brother All Stars Portugal?",
     textOptions: [
@@ -3120,24 +3120,24 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother All Stars Portugal: the final 8, the complete eviction history with save percentages, the 13 December nominees and how official TVI voting works. Finale 31 December 2026.",
+    metaDesc: "Big Brother All Stars Portugal, updated 14 December 2026: Rúben Boa Nova expelled at the Sunday 13 December gala (15th expulsion; Helena Isabel first saved on 35%), Catarina Miranda won the first Passaporte para a Final and is the first finalist. Seven housemates remain; finale night 31 December/1 January. Eviction history and official TVI voting explained.",
     factCardsTitle: "Big Brother All Stars Portugal — At a Glance",
     factCards: [
       { name: "First All Stars in Portugal", rows: [["Edition", "TVI's first Big Brother All Stars — a new edition, not a Desafio Final"], ["Premiere", "Sunday 6 September 2026"], ["Finale", "Thursday 31 December 2026 — New Year's Eve"]] },
       { name: "Prize & house", rows: [["Prize", "€50,000 plus a unique champion's trophy"], ["The house", "The Malveira house (Mafra, near Ericeira)"], ["Produced by", "Endemol Portugal for TVI"]] },
       { name: "The team", rows: [["Host (Galas & Especial)", "Maria Botelho Moniz"], ["Extra", "Marta Cardoso"], ["Diários", "Nuno Eiró"]] },
-      { name: "Cast & exits", rows: [["Entered", "26 — 18 at launch, 8 later entrants"], ["Champions in the cast", "7 former winners; 15 were finalists in their own editions"], ["Gone", "18 — 14 evictions, 2 ejections, 2 walk-outs"], ["Still in", "8 — 4 nominated for the 15th eviction on Sunday 13 December"]] },
+      { name: "Cast & exits", rows: [["Entered", "26 — 18 at launch, 8 later entrants"], ["Champions in the cast", "7 former winners; 15 were finalists in their own editions"], ["Gone", "19 — 15 evictions, 2 ejections, 2 walk-outs"], ["Still in", "7 — Catarina Miranda is the first finalist (Passaporte para a Final, 13 December); Rúben Boa Nova expelled 13 December"]] },
       { name: "Official vote", rows: [["Type", "Vote to SAVE — fewest votes is expelled"], ["By phone", "Individual 761 20 20 numbers — €1 + VAT per call, 18+"], ["By app", "TVI Reality app vote packs from €0.99"], ["Free or SMS vote", "None in this edition"]] }
     ]
   },
 {
     slug: "big-brother-portugal-all-stars-winner-prediction",
     image: "/assets/bb-bbptas/cover-prediction.jpg",
-    title: "Big Brother Portugal All Stars Winner Prediction: Ruben Leads, but the Vote Is Untested",
-    h1: "Who Will Win Big Brother All Stars Portugal? Our Prediction, the Evidence & Your Vote",
-    lead: "Ana Sousa was expelled at the gala of Sunday 6 December 2026, finishing on 30% in the vote-to-save (Joana Albuquerque first saved on 37%, Miguel Vicente 39%, Jéssica Gomes 31%) — the Top 8 is confirmed, and Helena Isabel, Joana Albuquerque, Luís Gonçalves and Rúben Boa Nova are the new nominees for the gala of Sunday 13 December. Three weeks out from the New Year's Eve final, Portugal's first Big Brother All Stars has a clear public favourite and a genuinely open race underneath him. Ruben Boa Nova tops TVI's own popularity ranking with 64% \"likes\" — a number no rival comes close to — yet he has never survived a public save vote, because until this week he had never been nominated. Behind him, Catarina Miranda and Miguel Vicente combine high popularity with proven vote-winning records, Helena Isabel carries the pundits' blessing, and Luís Gonçalves owns the strongest save percentages of the season despite the weakest \"likes\" of the final eight. This page weighs the published evidence — TVI's rankings, every save vote of the season and the picks of the people who have left the house — ranks the five realistic winners, and opens the VisitBest prediction poll so you can call it too. The official disclaimer stands: only TVI's paid phone lines and the TVI Reality app decide the real result; our Open Poll is for audience sentiment only.",
-    heroBadge: "WINNER PREDICTION · FINAL 31 DECEMBER 2026",
-    leaderNote: "Ruben Boa Nova leads this prediction Open Poll on the strength of TVI's own popularity ranking — with the honest caveat that his public vote has never been counted. The 13 December gala, his first save vote, will confirm or break the favourite's case.",
+    title: "Big Brother Portugal All Stars Winner Prediction: Rúben Expelled, Catarina First Finalist — Who Wins Now?",
+    h1: "Who Will Win Big Brother All Stars Portugal? Rúben Out, Catarina in the Final",
+    lead: "Updated 14 December 2026: the favourite is out. Rúben Boa Nova — who led TVI's own popularity ranking on 64% 'likes' — was expelled at the gala of Sunday 13 December 2026, the 15th expulsion, in his first public save vote; Helena Isabel was first saved on 35%, with Joana Albuquerque and Luís Gonçalves also surviving. Catarina Miranda won the first Passaporte para a Final, beating Jéssica Gomes and Maria in the final duel, and is the first confirmed finalist for finale night, 31 December/1 January. Seven housemates remain: Catarina (finalist), Helena, Joana, Luís, Miguel Vicente, Renata Reis and Jéssica Gomes. This page re-weighs the winner race without Rúben; the Open Poll below keeps its original options and standings exactly as voted — audience sentiment only, never the official TVI result.",
+    heroBadge: "WINNER PREDICTION · CATARINA FIRST FINALIST · 7 REMAIN · FINAL 31 DECEMBER 2026",
+    leaderNote: "Rúben Boa Nova still leads this prediction Open Poll as voted — but he was expelled on 13 December. Catarina Miranda is the first finalist. Fan sentiment only; only TVI's official vote decides the winner.",
     pollType: "bbptas",
     question: "Who do you predict will win Big Brother All Stars Portugal on 31 December?",
     textOptions: [
@@ -3152,12 +3152,12 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother All Stars Portugal winner prediction: Ruben Boa Nova leads TVI's own ranking on 64% but faces his first save vote on 13 December. The evidence, the challengers and the dark horse.",
+    metaDesc: "Big Brother All Stars Portugal winner prediction, updated 14 December 2026: Rúben Boa Nova expelled on 13 December despite leading TVI's ranking on 64%; Catarina Miranda won the first Passaporte para a Final and is the first finalist. Seven housemates remain — the evidence and the new favourite.",
     factCardsTitle: "The Prediction at a Glance",
     factCards: [
-      { name: "The favourite", rows: [["Name", "Ruben Boa Nova"], ["Evidence", "64% likes in TVI's Week 13 ranking (3 December) — the only housemate above 50%"], ["The catch", "Never faced a public save vote until this week"]] },
-      { name: "The challengers", rows: [["Catarina Miranda", "2nd in TVI's ranking; immune this week (Poder do Escudo)"], ["Miguel Vicente", "Top of the final closed vote on 6 December with 39%"], ["Helena Isabel", "Cristina Ferreira's pick on Dois às 10"]] },
-      { name: "The dark horse", rows: [["Name", "Luís Gonçalves"], ["Evidence", "First saved four times — shares up to 48%"], ["The catch", "Last of the final eight in TVI's likes ranking"]] },
+      { name: "The favourite", rows: [["Name", "Ruben Boa Nova — EXPELLED 13 December"], ["Evidence", "64% likes in TVI's Week 13 ranking (3 December) — the only housemate above 50%"], ["The catch", "His first public save vote, on 13 December, expelled him — likes are not save votes"]] },
+      { name: "The challengers", rows: [["Catarina Miranda", "2nd in TVI's ranking; won the first Passaporte para a Final on 13 December — first finalist"], ["Miguel Vicente", "Top of the final closed vote on 6 December with 39%"], ["Helena Isabel", "Cristina Ferreira's pick on Dois às 10"]] },
+      { name: "The dark horse", rows: [["Name", "Luís Gonçalves"], ["Evidence", "First saved four times — shares up to 48%"], ["The catch", "Last in TVI's likes ranking — but survived the 13 December gala"]] },
       { name: "The decision", rows: [["Finale", "Thursday 31 December 2026, TVI"], ["Prize", "€50,000 + champion's trophy"], ["Official vote", "Paid — 761 20 20 phone lines (€1 + VAT) or TVI Reality app packs"]] }
     ]
   },
@@ -3315,11 +3315,11 @@ export const polls = [
 {
     slug: "gran-hermano-chile-3",
     image: "/assets/bb-ghcl3/cover-voting.jpg",
-    title: "Gran Hermano Chile 3 — Premiere 15 December 2026, Casa de Cristal, Host & How to Watch | VisitBest",
-    h1: "Gran Hermano Chile 3 — The Season Starts in a Glass House",
-    lead: "Updated 13 December 2026: the Casa de Cristal reaches its elimination today, Sunday 13 December — the least-voted of Constanza Rey, Cristóbal García, Anitta Verdugo and Rodolfo Schythe leaves, the Casa ends on Monday 14 December, and one aspirant takes a place in the house. Gran Hermano Chile 3 premieres on Tuesday 15 December at around 22:30 on Chilevisión, hosted by José Miguel Viñuela, with 20 anonymous players and 24/7 coverage on MiCHV, YouTube and DGO. The Open Poll below is VisitBest fan sentiment, not the official MiCHV vote.",
-    heroBadge: "GRAN HERMANO CHILE 3 · PREMIERE TUE 15 DECEMBER 2026 · CASA DE CRISTAL LIVE NOW",
-    leaderNote: "Open Poll leader right now: Constanza Rey — fan votes only. The official Casa de Cristal vote is free in the MiCHV app and closes Monday 14 December.",
+    title: "Gran Hermano Chile 3 — Constanza Rey Eliminated from Casa de Cristal, Three Remain, Premiere 15 December 2026 | VisitBest",
+    h1: "Gran Hermano Chile 3 — Constanza Eliminated, Three Casa de Cristal Aspirantes Remain",
+    lead: "Updated 14 December 2026: Constanza Rey was the first aspirante eliminated from the Casa de Cristal, on Sunday 13 December. Three remain — Anitta Verdugo (saved first), Cristóbal García (saved second) and Rodolfo Schythe (saved third) — and the winner of the single house place is decided today, Monday 14 December. Gran Hermano Chile 3 premieres on Tuesday 15 December on Chilevisión, hosted by José Miguel Viñuela, with 20 anonymous players and 24/7 coverage on MiCHV, YouTube and DGO. The Open Poll below is VisitBest fan sentiment, not the official MiCHV vote.",
+    heroBadge: "GRAN HERMANO CHILE 3 · CONSTANZA ELIMINATED 13 DEC · THREE REMAIN · PREMIERE TUE 15 DECEMBER 2026",
+    leaderNote: "Constanza Rey still leads this Open Poll as voted — but she was eliminated from the Casa de Cristal on 13 December. Three aspirantes remain; the poll keeps its original options and standings. Fan votes only, not the official MiCHV vote.",
     pollType: "ghcl3",
     question: "Who is your early favourite to win Gran Hermano Chile 3?",
     textOptions: [
@@ -3333,7 +3333,7 @@ export const polls = [
     openedDate: "11 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano Chile 3 hub: premiere Tuesday 15 December 2026 on Chilevisión, the Casa de Cristal vote live until 14 December (Constanza, Cristóbal, Anitta, Rodolfo), host José Miguel Viñuela, 20 unknown housemates, how to watch 24/7 and vote free on MiCHV.",
+    metaDesc: "Gran Hermano Chile 3 hub, updated 14 December 2026: Constanza Rey eliminated from the Casa de Cristal on 13 December; Anitta Verdugo, Cristóbal García and Rodolfo Schythe remain, house place decided 14 December. Premiere Tuesday 15 December 2026 on Chilevisión, host José Miguel Viñuela, 20 unknown housemates, how to watch 24/7 and vote free on MiCHV.",
     factCardsTitle: "Gran Hermano Chile 3 — At a Glance",
     factCards: [
       { name: "The season", rows: [["Premiere", "Tuesday 15 December 2026 on Chilevisión (prime time; hour not yet announced)"], ["Host", "José Miguel Viñuela — takes over from Diana Bolocco"], ["Panel", "Cony Capelli confirmed; Pincoya and Gala Caldirola reported"], ["Cast", "20 unknown contestants, from 10,000+ applicants"]] },
@@ -3344,11 +3344,11 @@ export const polls = [
 {
     slug: "gran-hermano-chile-3-voting",
     image: "/assets/bb-ghcl3/cover-voting.jpg",
-    title: "Gran Hermano Chile 3 Voting: Casa de Cristal Candidates Constanza, Cristóbal, Anitta & Rodolfo — Vote Free on MiCHV | VisitBest",
-    h1: "Gran Hermano Chile 3 Voting — Casa de Cristal: Vote for the First Housemate",
-    lead: "Gran Hermano Chile is back — and this time the public picks a housemate before the season even starts. On Wednesday 9 December 2026 at 19:00, Chilevisión opened the Casa de Cristal, a transparent glass house in the Monte Tabor sector of Mall Arauco Maipú in Santiago, and revealed the four hopefuls who will live in it, in full public view, until Monday 14 December: Constanza Rey, 26, a student and young mother from the Valparaíso Region; Cristóbal García, 32, a Santiago model and entrepreneur; Anitta Verdugo, 31, a psychiatric nurse from Santiago Centro; and Rodolfo Schythe, 35, a concierge who has worked since he was 14 and dreams of becoming a communicator. Every minute of their stay streams live, 24 hours a day, on Chilevisión's YouTube channel and in the MiCHV app, with the main season also live 24/7 on DirecTV and DGO across Latin America — and the vote is already open. This is a positive vote, not an elimination: you vote in the free MiCHV app for the one candidate you want to see walk into the main Gran Hermano house in Argentina, and only the most-voted of the four becomes the first confirmed housemate of Gran Hermano Chile 3. The other three go home. The season itself premieres on Tuesday 15 December 2026 — 20 unknown contestants, hosted by José Miguel Viñuela, who takes over from Diana Bolocco, with a panel of season 1 winner Cony Capelli, season 1 finalist Jennifer \"Pincoya\" Galvarini and Gala Caldirola, while Claudio Michaux fronts the daily Casa de Cristal react from the mall. Chile has never opened a season this way: the glass-house format, famous from Big Brother Brazil since 2009 and since used in Colombia and Portugal, makes its Chilean debut — and it makes the audience, not the producers, the casting director for housemate number one.",
-    heroBadge: "CASA DE CRISTAL LIVE · CONSTANZA · CRISTÓBAL · ANITTA · RODOLFO · VOTE FREE ON MICHV",
-    leaderNote: "Open Poll leader right now: Constanza Rey, the first candidate through the glass door — fan votes only. The official vote is free, in the MiCHV app, and runs until the Casa de Cristal closes on Monday 14 December.",
+    title: "Gran Hermano Chile 3 Voting: Constanza Eliminated — Anitta, Cristóbal & Rodolfo Fight for the House Place | VisitBest",
+    h1: "Gran Hermano Chile 3 Voting — Casa de Cristal: Three Remain for One House Place",
+    lead: "Updated 14 December 2026: the Casa de Cristal has its first elimination. Constanza Rey left on Sunday 13 December; Anitta Verdugo was saved first, Cristóbal García second and Rodolfo Schythe third, and the three remaining aspirantes learn today, Monday 14 December, who wins the single place in the Gran Hermano Chile 3 house. The season premieres on Tuesday 15 December 2026 on Chilevisión, hosted by José Miguel Viñuela, with 20 unknown contestants. The official Casa vote runs free in the MiCHV app as announced; the Open Poll below is VisitBest fan sentiment only and keeps its original options and standings as voted.",
+    heroBadge: "CASA DE CRISTAL · CONSTANZA ELIMINATED 13 DEC · ANITTA · CRISTÓBAL · RODOLFO · HOUSE PLACE DECIDED 14 DEC",
+    leaderNote: "Open Poll leader right now: Constanza Rey as voted — but she was eliminated on 13 December. Anitta, Cristóbal and Rodolfo remain. Fan votes only; the official vote is free in the MiCHV app.",
     pollType: "ghcl3",
     question: "Who should become the FIRST official housemate of Gran Hermano Chile 3?",
     textOptions: [
@@ -3362,10 +3362,10 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano Chile 3 Casa de Cristal: Constanza Rey, Cristóbal García, Anitta Verdugo and Rodolfo Schythe live in the glass house at Mall Arauco Maipú until 14 December 2026. Vote free in the MiCHV app for the first housemate — profiles, how the vote works, and the 15 December premiere.",
+    metaDesc: "Gran Hermano Chile 3 Casa de Cristal voting, updated 14 December 2026: Constanza Rey eliminated on 13 December; Anitta Verdugo (saved first), Cristóbal García and Rodolfo Schythe remain for the single house place, decided 14 December. Vote free in the MiCHV app; premiere 15 December on Chilevisión.",
     factCardsTitle: "Casa de Cristal — At a Glance",
     factCards: [
-      { name: "The pre-show", rows: [["Started", "Wednesday 9 December 2026, 19:00 (Chile time) — live until Monday 14 December"], ["Where", "Mall Arauco Maipú, Santiago — Monte Tabor sector, by Monte Tabor station, Metro Line 5"], ["Candidates", "Constanza Rey (26) · Cristóbal García (32) · Anitta Verdugo (31) · Rodolfo Schythe (35)"], ["The prize", "ONE place as the first confirmed housemate of Gran Hermano Chile 3"]] },
+      { name: "The pre-show", rows: [["Started", "Wednesday 9 December 2026, 19:00 (Chile time) — live until Monday 14 December"], ["Where", "Mall Arauco Maipú, Santiago — Monte Tabor sector, by Monte Tabor station, Metro Line 5"], ["Candidates", "Anitta Verdugo (31) · Cristóbal García (32) · Rodolfo Schythe (35) remain — Constanza Rey (26) eliminated 13 December"], ["The prize", "ONE place as the first confirmed housemate of Gran Hermano Chile 3"]] },
       { name: "The official vote", rows: [["Where", "Free, in the MiCHV app — open from the first minute of the broadcast"], ["Type", "Positive: vote FOR who should enter — nobody is being eliminated"], ["Watch live 24/7", "Chilevisión on YouTube + MiCHV app; daily segment in Plan Perfecto"], ["Daily react", "Claudio Michaux, live from Arauco Maipú, 18:00–19:00 on CHV digital"]] },
       { name: "The main season", rows: [["Host", "José Miguel Viñuela — takes over for season 3"], ["Panel", "Cony Capelli · Jennifer \"Pincoya\" Galvarini · Gala Caldirola"], ["Cast", "20 unknown contestants"], ["Premiere", "Tuesday 15 December 2026 on Chilevisión — announced at the Casa de Cristal launch"]] }
     ]
@@ -4661,11 +4661,11 @@ export const polls = [
 {
   "slug": "gran-hermano-chile-3-contestants",
   "image": "/assets/bb-ghcl3/cover-contestants.jpg",
-  "title": "Gran Hermano Chile 3 Contestants — Participantes & Casa de Cristal | VisitBest",
-  "h1": "Gran Hermano Chile 3 Contestants (Participantes): Casa de Cristal Four & Open Poll",
-  "lead": "Gran Hermano Chile 3 premieres on Tuesday 15 December 2026 in prime time on Chilevisión with 20 unknown participantes (jugadores). Only four names are public so far: Constanza Rey, Cristóbal García, Anitta Verdugo and Rodolfo Schythe, the Casa de Cristal aspirantes competing at Mall Arauco Maipú for the first place in the house. Vote for your early favourite below, then read each profile and what is — and is not — confirmed about the other 19 jugadores.",
-  "heroBadge": "PARTICIPANTES · CASA DE CRISTAL · PREMIERE 15 DECEMBER",
-  "leaderNote": "Constanza Rey leads the early-favourite Open Poll. Official Casa de Cristal voting is in the MiCHV app; this poll is audience sentiment only.",
+  "title": "Gran Hermano Chile 3 Contestants — Participantes: Constanza Eliminated, Three Casa de Cristal Aspirantes Remain | VisitBest",
+  "h1": "Gran Hermano Chile 3 Contestants (Participantes): Three Casa de Cristal Aspirantes Remain",
+  "lead": "Updated 14 December 2026: Gran Hermano Chile 3 premieres on Tuesday 15 December 2026 in prime time on Chilevisión with 20 unknown participantes (jugadores). Of the four Casa de Cristal aspirantes, Constanza Rey was eliminated on Sunday 13 December; Anitta Verdugo (saved first), Cristóbal García (saved second) and Rodolfo Schythe (saved third) remain, and one of the three takes the house place decided today, Monday 14 December. Read each profile below, plus what is — and is not — confirmed about the other jugadores. The Open Poll keeps its original options and standings as voted; fan sentiment only.",
+  "heroBadge": "PARTICIPANTES · CONSTANZA ELIMINATED 13 DEC · THREE REMAIN · PREMIERE 15 DECEMBER",
+  "leaderNote": "Constanza Rey still leads the early-favourite Open Poll as voted, but she was eliminated on 13 December. Official Casa de Cristal voting is in the MiCHV app; this poll is audience sentiment only.",
   "pollType": "ghcl3",
   "question": "Who is your early favourite among the Casa de Cristal participantes?",
   "textOptions": [
@@ -4706,7 +4706,7 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Gran Hermano Chile 3 participantes: Constanza Rey, Cristóbal García, Anitta Verdugo and Rodolfo Schythe profiled, plus the 20 unknown jugadores and premiere details.",
+  "metaDesc": "Gran Hermano Chile 3 participantes, updated 14 December 2026: Constanza Rey eliminated from the Casa de Cristal on 13 December; Anitta Verdugo, Cristóbal García and Rodolfo Schythe remain for the house place. Profiles, the 20 unknown jugadores and premiere details.",
   "factCardsTitle": "Gran Hermano Chile 3 Contestants (Participantes) — At a Glance",
   "factCards": [
     {
@@ -4753,11 +4753,11 @@ export const polls = [
 {
   "slug": "gran-hermano-chile-3-evictions",
   "image": "/assets/bb-ghcl3/cover-evictions.jpg",
-  "title": "Gran Hermano Chile 3 Evictions — Eliminado & Placa de Eliminación | VisitBest",
-  "h1": "Gran Hermano Chile 3 Evictions (Eliminado): Placa de Eliminación, Nominados & Open Poll",
-  "lead": "The first Gran Hermano Chile 3 eliminado comes before the main premiere: on Sunday 13 December, the least-voted Casa de Cristal aspirante leaves the glass house at Mall Arauco Maipú. The Casa experience ends on Monday 14 December and the winner enters the main house first at the Tuesday 15 December premiere. This page tracks every elimination from that first cut, explains nominados, the placa de eliminación and the noche de salvación honestly — separating confirmed Season 3 facts from past-season mechanics — and asks who should survive the first cut.",
-  "heroBadge": "ELIMINADO · FIRST CUT 13 DECEMBER · PLACA DE ELIMINACIÓN",
-  "leaderNote": "Cristóbal García leads the survival Open Poll before the 13 December cut. Official voting is in the MiCHV app; this poll does not decide who leaves.",
+  "title": "Gran Hermano Chile 3 Evictions — Constanza Rey First Eliminado, Three Remain | VisitBest",
+  "h1": "Gran Hermano Chile 3 Evictions (Eliminado): Constanza Out, Three Casa Aspirantes Remain",
+  "lead": "Updated 14 December 2026: the first Gran Hermano Chile 3 eliminado is Constanza Rey, eliminated from the Casa de Cristal on Sunday 13 December. Anitta Verdugo was saved first, Cristóbal García second and Rodolfo Schythe third; the winner of the single house place is decided today, Monday 14 December, ahead of the Tuesday 15 December premiere on Chilevisión. This page tracks every elimination from that first cut, explains nominados, the placa de eliminación and the noche de salvación, and keeps its Open Poll options and standings exactly as voted — fan sentiment only, never the official MiCHV result.",
+  "heroBadge": "ELIMINADO · CONSTANZA ELIMINATED 13 DEC · THREE REMAIN · PLACA DE ELIMINACIÓN",
+  "leaderNote": "Cristóbal García leads the survival Open Poll as voted. Constanza Rey was eliminated on 13 December; the poll keeps its original options and standings. Official voting is in the MiCHV app.",
   "pollType": "ghcl3",
   "question": "Who should survive the first Casa de Cristal elimination?",
   "textOptions": [
@@ -4798,7 +4798,7 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Gran Hermano Chile 3 eliminado guide: Casa de Cristal first elimination on 13 December, nominados, placa de eliminación, noche de salvación and the live eviction table.",
+  "metaDesc": "Gran Hermano Chile 3 eliminado guide, updated 14 December 2026: Constanza Rey was the first Casa de Cristal elimination on 13 December; Anitta Verdugo, Cristóbal García and Rodolfo Schythe remain. Nominados, placa de eliminación, noche de salvación and the live eviction table.",
   "factCardsTitle": "Gran Hermano Chile 3 Evictions (Eliminado) — At a Glance",
   "factCards": [
     {
@@ -4806,7 +4806,7 @@ export const polls = [
       "rows": [
         [
           "First eliminado",
-          "Sun 13 Dec 2026 — Least-voted Casa de Cristal aspirante leaves; result not known in advance"
+          "Constanza Rey — eliminated Sun 13 Dec 2026; Anitta Verdugo saved first, Cristóbal García second, Rodolfo Schythe third"
         ],
         [
           "Casa ends",
@@ -4845,11 +4845,11 @@ export const polls = [
 {
   "slug": "gran-hermano-chile-3-winner-prediction",
   "image": "/assets/bb-ghcl3/cover-winner-prediction.jpg",
-  "title": "Gran Hermano Chile 3 Winner Prediction & Open Poll | VisitBest",
-  "h1": "Gran Hermano Chile 3 Winner Prediction: Open Poll, Casa de Cristal Favourites & Past Winners",
-  "lead": "Who wins Gran Hermano Chile 3? The full field of 20 unknown participantes is not public until the Tuesday 15 December premiere, so the only honest early prediction is among the four Casa de Cristal aspirantes already living in public at Mall Arauco Maipú. Vote below, then compare their profiles with the two past champions — Cony Capelli and Michelle Carvalho — and the voting patterns that decided Seasons 1 and 2.",
-  "heroBadge": "WINNER PREDICTION · CASA DE CRISTAL FOUR · 20 PARTICIPANTES",
-  "leaderNote": "Constanza Rey leads the early winner-prediction Open Poll. It is audience sentiment only; the other 19 participantes are not yet public.",
+  "title": "Gran Hermano Chile 3 Winner Prediction: Constanza Eliminated, Three Casa Aspirantes Remain | VisitBest",
+  "h1": "Gran Hermano Chile 3 Winner Prediction: Three Casa de Cristal Aspirantes Remain",
+  "lead": "Updated 14 December 2026: who wins Gran Hermano Chile 3? The full field of 20 unknown participantes is not public until the Tuesday 15 December premiere, and the Casa de Cristal race has narrowed: Constanza Rey was eliminated on Sunday 13 December, leaving Anitta Verdugo, Cristóbal García and Rodolfo Schythe fighting for the single house place decided today, Monday 14 December. Vote below, then compare their profiles with the two past champions — Cony Capelli and Michelle Carvalho. The Open Poll keeps its original options and standings as voted; fan sentiment only.",
+  "heroBadge": "WINNER PREDICTION · CONSTANZA ELIMINATED 13 DEC · THREE REMAIN · 20 PARTICIPANTES",
+  "leaderNote": "Constanza Rey still leads the early winner-prediction Open Poll as voted, but she was eliminated on 13 December. Audience sentiment only; the other participantes are not yet public.",
   "pollType": "ghcl3",
   "question": "Which Casa de Cristal aspirante is most likely to win Gran Hermano Chile 3?",
   "textOptions": [
@@ -4890,7 +4890,7 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Gran Hermano Chile 3 winner prediction: Open Poll on the Casa de Cristal four, past winners Cony Capelli and Michelle Carvalho, and what wins the Chilean house.",
+  "metaDesc": "Gran Hermano Chile 3 winner prediction, updated 14 December 2026: Constanza Rey eliminated from the Casa de Cristal on 13 December; Anitta Verdugo, Cristóbal García and Rodolfo Schythe remain. Open Poll, past winners Cony Capelli and Michelle Carvalho, and what wins the Chilean house.",
   "factCardsTitle": "Gran Hermano Chile 3 Winner Prediction — At a Glance",
   "factCards": [
     {
@@ -5493,11 +5493,11 @@ export const polls = [
 {
   "slug": "a-fazenda-18-voting-tally",
   "image": "/assets/bb-fazenda18/cover-voting.jpg",
-  "title": "A Fazenda 18 Voting Tally — Parcial Hoje, Turbo Roças Ranking | VisitBest",
-  "h1": "A Fazenda 18 Voting Tally — A Parcial da Votação Hoje",
-  "lead": "Updated 13 December 2026: the Roças Especiais are set — Roça A (Alfredo, Ariela, Darlin, Eduarda, Serginho) faces Sunday's double elimination, Roça B (Maíra, Renata, Fran, Tina, Mayk) Monday's, then a Tuesday double elimination leaves the Final 4 ahead of the Thursday 17 December grande final. This tally board ranks the Top 10 by stay votes in the VisitBest Open Poll — fan sentiment (parcial), never the official R7 result; no live official percentages are published.",
-  "heroBadge": "A FAZENDA 18 · PARCIAL · TURBO ROÇAS",
-  "leaderNote": "Serginho leads the stay tally — fan votes only, never the official R7 result. Renata is in the danger seat heading into the double eliminations.",
+  "title": "A Fazenda 18 Voting Tally — Parcial Hoje: Top 8 After Roça A, Roça B Tonight | VisitBest",
+  "h1": "A Fazenda 18 Voting Tally — A Parcial da Votação Hoje: Top 8",
+  "lead": "Updated 14 December 2026: Roça Especial A has eliminated Alfredo Amaral (12.26% of the vote to stay) and Darlin Ferrattry (1.39%) on Sunday 13 December, with Eduarda Braum saved first and Serginho Hondjakoff and Ariela Carasso also staying — the Top 8 is set. Tonight the Roça B five (Fran Almeida, Maíra Charken, Mayk Leão, Renata Del Bianco and Tina Calamba) face a double elimination; Tuesday's double elimination leaves the Final 4 ahead of the Thursday 17 December grande final. This tally board is the VisitBest Open Poll ranking — fan sentiment (parcial), never the official R7 result; no live official percentages are published.",
+  "heroBadge": "A FAZENDA 18 · PARCIAL · TOP 8 · ROÇA B DOUBLE ELIMINATION TONIGHT",
+  "leaderNote": "Serginho leads the stay tally — fan votes only, never the official R7 result. Alfredo and Darlin were eliminated on 13 December; the board keeps its original options and standings as voted.",
   "pollType": "fazenda18",
   "question": "Quem fica — who leads the stay tally in A Fazenda 18 today?",
   "textOptions": [
@@ -5579,7 +5579,7 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "A Fazenda 18 voting tally and parcial hoje: Serginho leads the Top 10 stay ranking ahead of Maíra and Ariela, Renata in danger, through the turbo double eliminations to the 17 December final — VisitBest Open Poll.",
+  "metaDesc": "A Fazenda 18 voting tally and parcial hoje, updated 14 December 2026: Alfredo Amaral (12.26%) and Darlin Ferrattry (1.39%) eliminated in Roça Especial A, Top 8 remain, Roça B double elimination tonight, Final 4 Tuesday, grande final Thursday 17 December — VisitBest Open Poll fan sentiment, not the official R7 result.",
   "factCardsTitle": "📊 The Tally at a Glance",
   "factCards": [
     {
@@ -5591,7 +5591,7 @@ export const polls = [
         ],
         [
           "Last updated",
-          "Saturday, 12 December 2026"
+          "Monday, 14 December 2026"
         ],
         [
           "This tally",
@@ -10120,12 +10120,13 @@ const MALAYALAM8_CONTENDERS = [
   { name: "Noby Binu", placing: "🟢 In the house — Week 14", status: "In the house — out of the race; back from the Secret Room", noteLabel: "The backing", note: "2nd in Task 1 (Star Hunt) with Gautham G Sasi", journey: "Noby Binu was not nominated in Week 12's last classic round and began the race in form — second in Task 1, Star Hunt, with Gautham G Sasi — but lost the Task 2 challenge to Neha Fathima and is out of the race. On Day 88 he went to the Secret Room; he was not evicted, returned to the house on Day 90, and at the Week 13 eviction he stood in the last two with Vipin Das Nair — and was saved.", winCase: ["Second in Task 1 — out of the race, but the Secret Room twist kept him at the centre of the season.", "Survived the last two at the Week 13 eviction — his vote base has been tested at the sharpest moment.", "The winner is decided by the audience vote in finale week — the race was never the only road to the trophy."] },
 ];
 
-function renderMalayalam8ContenderBlocks(poll, withCase, nowline) {
+function renderMalayalam8ContenderBlocks(poll, withCase, nowline, statusOverrides) {
   const fmt = (n) => n.toLocaleString("en-IN");
   const imgByLabel = {};
   for (const o of poll.textOptions || []) imgByLabel[o.label] = o.image;
   const total = MALAYALAM8_CONTENDERS.length;
-  const blocks = MALAYALAM8_CONTENDERS.map((p, i) => {
+  const blocks = MALAYALAM8_CONTENDERS.map((p0, i) => {
+    const p = statusOverrides && statusOverrides[p0.name] ? { ...p0, ...statusOverrides[p0.name] } : p0;
     const opt = (poll.textOptions || []).find((o) => o.label === p.name);
     const votes = opt ? (poll.voteDistribution || {})[opt.id] || 0 : 0;
     const ranked = [...MALAYALAM8_CONTENDERS].sort((a, b) => {
@@ -10576,7 +10577,15 @@ function renderMalayalam8FinaleProfiles(poll) {
   return storySection(
     "The Housemates, Profiled",
     "The contenders — the Final Five, and those who left in finale week",
-    renderMalayalam8ContenderBlocks(poll, false, "<strong>Finale night:</strong> the grand finale is on Sunday 13 December 2026. Azif is already a finalist; Vipin Das Nair was evicted in Week 13. This page's Open Poll is fan sentiment only; official voting is only through the JioHotstar app."),
+    renderMalayalam8ContenderBlocks(poll, false, "<strong>Finale result (13 December 2026):</strong> Shijin S won the trophy and a brand-new car — the first commoner winner. Muhammed Azif was first runner-up and Player of the Season, Sreeraj K S second runner-up, Neha Fathima fourth and Noby Binu fifth. This page's Open Poll is fan sentiment only.", {
+      "Shijin S": { placing: "🏆 Winner — Bigg Boss Malayalam 8 (first commoner winner)", status: "Winner — grand finale, 13 December 2026" },
+      "Muhammed Azif": { placing: "🥈 1st runner-up — Player of the Season", status: "1st runner-up — grand finale, 13 December 2026" },
+      "Sreeraj K S": { placing: "🥉 2nd runner-up — ‘Kadal Komban’", status: "2nd runner-up — grand finale, 13 December 2026" },
+      "Neha Fathima": { placing: "4th place — Final Five", status: "4th — grand finale, 13 December 2026" },
+      "Noby Binu": { placing: "5th place — Final Five", status: "5th — grand finale, 13 December 2026" },
+      "Aiswarya Madhu": { placing: "6th — mid-week evicted in finale week", status: "Evicted — finale week (10 December 2026)" },
+      "Gautham G Sasi": { placing: "Walked — took the ₹3 lakh Money Box (Day 94)", status: "Walked out — Money Box, Day 94" },
+    }),
   );
 }
 
@@ -10584,8 +10593,8 @@ function renderMalayalam8FinaleSections() {
   return (
     storySection(
       "The Date",
-      "Sunday 13 December 2026",
-      `<p><strong>The grand finale of Bigg Boss Malayalam 8 is on Sunday 13 December 2026.</strong></p>
+      "Sunday 13 December 2026 — Shijin S won",
+      `<p><strong>The grand finale of Bigg Boss Malayalam 8 was held on Sunday 13 December 2026, and Shijin S won</strong> — the first commoner contestant ever to win Bigg Boss Malayalam, lifting the trophy and a brand-new car.</p>
     <p>One scheduling clue points the same way: Asianet has confirmed its new serial <em>Kireedam – Vilkkappetta Swapnangal</em> launches on Monday 14 December 2026, the day after the finale — the slot a finished Bigg Boss season leaves behind. The finale starts at <strong>7:00 PM</strong>: Asianet's published weekend schedule carries the grand finale on Sunday at 7:00 PM on Asianet and Asianet HD, and the channel's own winner coverage confirms the 7 PM start.</p>`
     ) +
     storySection(
@@ -10601,25 +10610,25 @@ function renderMalayalam8FinaleSections() {
       "The Road to the Finale",
       "From eight housemates to the Final Five",
       `<p>Week 12 closed the season's last classic nomination round with a <strong>double eviction</strong> — Mridhula Vijai out on Day 83 and Rahul Easwar on Day 84 — leaving eight housemates. Week 13 then opened with Bigg Boss <strong>directly nominating all eight</strong> on Day 85, and closed with <strong>Vipin Das Nair evicted</strong> at the weekend (Sunday 6 December 2026).</p>
-    <p>Running across the same days (85 to 89) was the <strong>Ticket to Finale race</strong>: Sreeraj K S beat Neha Fathima in their challenge to join Aiswarya Madhu and Muhammed Azif in the race's final, and in the Day 91 final <strong>Muhammed Azif won the ticket</strong> — the first seat in the Final Five, skipping every eviction. The remaining Final Five places went to Shijin S, Sreeraj K S, Neha Fathima and Noby Binu after Gautham G Sasi took the ₹3 lakh Money Box on Day 94 and Aishwarya Madhu was mid-week evicted on 10 December. The season ends at the grand finale on Sunday 13 December 2026.</p>`
+    <p>Running across the same days (85 to 89) was the <strong>Ticket to Finale race</strong>: Sreeraj K S beat Neha Fathima in their challenge to join Aiswarya Madhu and Muhammed Azif in the race's final, and in the Day 91 final <strong>Muhammed Azif won the ticket</strong> — the first seat in the Final Five, skipping every eviction. The remaining Final Five places went to Shijin S, Sreeraj K S, Neha Fathima and Noby Binu after Gautham G Sasi took the ₹3 lakh Money Box on Day 94 and Aishwarya Madhu was mid-week evicted on 10 December. The season ended at the grand finale on Sunday 13 December 2026, won by Shijin S.</p>`
     ) +
     storySection(
       "The Final Five, Explained",
       "One seat is raced for — the rest are voted for",
       `<p>The Final Five is this season's finishing group, and it is formed two ways. <strong>One seat</strong> belongs to the winner of the Ticket to Finale race — decided by tasks inside the house, and the only seat that cannot be taken away by an eviction. <strong>The other seats</strong> belong to the housemates still standing when the run-in's eviction votes are done.</p>
-    <p>One seat is filled: <strong>Muhammed Azif</strong> won the Ticket to Finale final on Day 91 and is the first confirmed finalist. The Week 13 eviction sent Vipin Das Nair home, and Week 14 — with all seven remaining housemates nominated by Bigg Boss — settles the rest of the Final Five on the run-in's votes. The finalists will be profiled on this page as they are confirmed.</p>`
+    <p>One seat was filled first: <strong>Muhammed Azif</strong> won the Ticket to Finale final on Day 91 and was the first confirmed finalist. The Week 13 eviction sent Vipin Das Nair home, and Week 14 settled the rest of the Final Five. All five finalists are profiled on this page with their final placings.</p>`
     ) +
     storySection(
       "The Money Box",
       "The finale-week twist — take the cash and quit",
-      `<p><strong>The Money Box twist is running in finale week:</strong> a cash box is on offer inside the house — a housemate can take the money and quit before the finale. The previews have teased briefcases of ₹3 lakh and, on 9 December, three boxes of ₹9 lakh, ₹3 lakh and ₹12 lakh; the task runs across Days 93–94. No housemate has been confirmed to have taken the money — names circulating in speculation pieces are exactly that, speculation.</p>
+      `<p><strong>The Money Box twist ran in finale week:</strong> a cash box was on offer inside the house — a housemate could take the money and quit before the finale. The previews teased briefcases of ₹3 lakh and, on 9 December, three boxes of ₹9 lakh, ₹3 lakh and ₹12 lakh; the task ran across Days 93–94.</p>
     <p>The twist found its taker: Gautham G Sasi chose the decorated box and walked out on Day 94 with ₹3 lakh.</p>`
     ) +
     storySection(
       "The Result",
-      "🏆 The result — updated here after the finale",
-      `<p><strong>The winner of Bigg Boss Malayalam 8 has not been announced yet.</strong> The result is declared at the grand finale — on Sunday 13 December 2026 — and the winner's name will be updated here after the broadcast, from the show itself.</p>
-    <p>This page carries no result before it is announced on air.</p>`
+      "🏆 The result — Shijin S wins Bigg Boss Malayalam 8",
+      `<p><strong>Shijin S is the winner of Bigg Boss Malayalam 8</strong>, announced at the grand finale on Sunday 13 December 2026, hosted by Mohanlal. Shijin — the first commoner contestant ever to win Bigg Boss Malayalam — lifted the trophy and a brand-new car. <strong>Muhammed Azif</strong> finished as first runner-up and was named Player of the Season; <strong>Sreeraj K S (Kadal Komban)</strong> was second runner-up, <strong>Neha Fathima</strong> finished fourth and <strong>Noby Binu</strong> fifth. Prize-money figures in reporting conflict, so no amount is published here.</p>
+    <p>The Open Poll on this page is fan sentiment only and played no part in the official result.</p>`
     ) +
     storySection(
       "Keep Reading",
@@ -10647,7 +10656,7 @@ function renderMalayalam8FinaleFaq() {
       <details class="bb-faq-item" open>
         <summary>When is the Bigg Boss Malayalam 8 Grand Finale?</summary>
         <div class="bb-faq-body">
-          <p>Sunday 13 December 2026, starting at 7:00 PM on Asianet. Week 14 is the finale week, and this page will carry the result after the broadcast.</p>
+          <p>Sunday 13 December 2026, starting at 7:00 PM on Asianet. Shijin S won, with Muhammed Azif first runner-up — the full placings are in the result section above.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -15920,12 +15929,12 @@ const FAZENDA18_SLUGS = ["a-fazenda-18-voting", "a-fazenda-18-winner-prediction"
 
 const FAZENDA18_PROFILES = [
   { name: "Sérgio Hondjakoff", photo: "/assets/bb-fazenda18/serginho-hondjakoff.webp", age: 42, known: "Actor — \"Serginho\", the enquete favourite", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game — holds the last Lampião do Poder", note: "The season's story: a former teen-soap star (\"Cabeção\" of Malhação fame) whose comeback arc, three Lampião wins and repeated Roça survival have made him the runaway enquete favourite — 62.30% in Notícias da TV's late-November favouritism poll. His season has also carried its most serious controversy: in September, Ana Bruna accused him of inappropriate behaviour in the Aponta Peão dynamic and Galisteu formally warned him on air (he denied intent; production said no expulsion case at that time). The episode did not dent his polling." },
-  { name: "Alfredo Amaral", photo: "/assets/bb-fazenda18/alfredo-amaral.webp", age: 37, known: "Businessman from Contagem-MG — Serginho's closest ally", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game — former Fazendeiro", note: "Serginho's closest ally and the fan-projected final-three member of the \"Serginho–Alfredo–Duda\" trio. Alfredo has won a Prova do Fazendeiro this season and plays the house's social centre of gravity. His route to the prize: if the endgame forces the allies to split the vote, or if Serginho falls in a turbo Roça, Alfredo inherits the season's biggest voting bloc almost intact." },
+  { name: "Alfredo Amaral", photo: "/assets/bb-fazenda18/alfredo-amaral.webp", age: 37, known: "Businessman from Contagem-MG — Serginho's closest ally", entered: "Day 1 (14 September 2026)", exited: "13 December 2026", status: "Eliminated — Roça Especial A, 13 December 2026 (12.26% to stay)", note: "Serginho's closest ally and the fan-projected final-three member of the \"Serginho–Alfredo–Duda\" trio. Alfredo has won a Prova do Fazendeiro this season and plays the house's social centre of gravity. His route to the prize: if the endgame forces the allies to split the vote, or if Serginho falls in a turbo Roça, Alfredo inherits the season's biggest voting bloc almost intact." },
   { name: "Eduarda Braum", photo: "/assets/bb-fazenda18/eduarda-braum.webp", age: 25, known: "Model from Afonso Cláudio-ES — \"Duda\", the last Fazendeira with full powers", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game — last Fazendeira with full powers", note: "Eduarda survived three Roças (4th, 7th, 11th — the last by winning the Farmer's test herself in 2m56s) and wore the hat for the 12th Roça formation, nominating Ana Bruna Ávila directly — her declared target, with Fran Almeida as second option. Mayk's Prova win on 9 December made him the season's last Fazendeiro, but with no immunity or nomination power attached: Duda was the last holder of the hat with its full powers. She was caught in the 6 December peacock-feather incident alongside Mayk, which brought a formal production warning." },
   { name: "Fran Almeida", photo: "/assets/bb-fazenda18/fran-almeida.webp", age: 36, known: "Influencer from Santa Rosa-RS — ex-BBB Franciele Grossi", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game — Top 10", note: "The strongest poller in the danger zone: in the most recent published Roça partial she led the field with 48.5% of save votes, ahead of Serginho himself. Duda named her only as a second option and did not nominate her, so she reached the Top 10 untouched when Ana Bruna Ávila was eliminated on 10 December. The enquetes still say she is very hard to beat in a save vote." },
   { name: "Maíra Charken", photo: "/assets/bb-fazenda18/maira-charken.webp", age: 48, known: "Actress and presenter — the house's sharpest comic game", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game — survived the 12th Roça, Top 10", note: "Maíra survived the 11th Roça as the enquetes' top saver — 37.78% in Votalhada's consolidation of 551,453 votes. She used Daniel Erthal's Eliminated's Inheritance (the right to immunise a peão from the Baia) on herself, which kept her out of the Baia despite losing the Prova de Fogo final to Serginho. She came within one question of escaping the 12th Roça through the Prova do Fazendeiro — Mayk answered the decider faster — and then survived the public vote on Thursday 10 December, when Ana Bruna Ávila was eliminated with 9.66% to stay; Maíra's individual percentage was not revealed." },
   { name: "Ariela Carasso", photo: "/assets/bb-fazenda18/ariela-carasso.webp", age: 38, known: "Events producer from São Paulo — back-to-back Roça survivor", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game — survived the 12th Roça, Top 10", note: "Ariela survived the 11th Roça alongside Maíra, beating Daniel Erthal — Votalhada put her on 37.41% to stay, a whisker behind Maíra. In the 12th Roça she was left unsaved in the Resta Um chain, used her veto to keep Ana Bruna out of the Prova do Fazendeiro, and was first out of that Prova — then survived the public vote on Thursday 10 December, when Ana Bruna was eliminated with 9.66% to stay; Ariela's individual percentage was not revealed." },
-  { name: "Darlin Ferrattry", photo: "/assets/bb-fazenda18/darlin-ferrattry.webp", age: 47, known: "Businesswoman from Belém-PA — the late game's biggest fighter", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game", note: "The house's most confrontational player of the late game. Darlin openly said her will to play would end if Ariela and Maíra both returned from the 11th Roça — they did — yet she is still standing in the Top 10, with a loyal niche and a ceiling capped by her confrontational style in a save vote." },
+  { name: "Darlin Ferrattry", photo: "/assets/bb-fazenda18/darlin-ferrattry.webp", age: 47, known: "Businesswoman from Belém-PA — the late game's biggest fighter", entered: "Day 1 (14 September 2026)", exited: "13 December 2026", status: "Eliminated — Roça Especial A, 13 December 2026 (1.39% to stay)", note: "The house's most confrontational player of the late game. Darlin openly said her will to play would end if Ariela and Maíra both returned from the 11th Roça — they did — yet she is still standing in the Top 10, with a loyal niche and a ceiling capped by her confrontational style in a save vote." },
   { name: "Tina Calamba", photo: "/assets/bb-fazenda18/tina-calamba.webp", age: 33, known: "Angolan model — the quiet game", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game", note: "Tina has survived quietly to the Top 10 without ever owning a week — the kind of game that rarely wins finals but often reaches them. She sat out Sunday's Prova de Fogo draw (yellow ball) along with Darlin." },
   { name: "Mayk Leão", photo: "/assets/bb-fazenda18/mayk-leao.webp", age: 32, known: "Influencer from Campo Largo-PR — the last Fazendeiro, escaped the Roça", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game — last Fazendeiro (no immunity in turbo week), Top 10", note: "The escape of the season. Mayk entered the 12th Roça by power, not by vote — Serginho's Red Flame scroll swapped Renata out for him — carrying the week's worst headlines: on 6 December he was filmed during animal chores stepping on a peacock's tail to pull out feathers, and production responded with a formal on-screen warning. He had never faced a public vote and polled just 4.84% in Notícias da TV's favouritism enquete. Then, on Wednesday night, he won the last Prova do Fazendeiro of the season — a memory test on the season's viral moments, beating Ariela in the first stage and Maíra in the decider — and walked out of the Roça without ever facing the vote, into the Top 10, as the season's last Fazendeiro. The hat carries no immunity and no nomination power in turbo week; what it carries is survival into the Top 10." },
   { name: "Renata Del Bianco", photo: null, age: 41, known: "Actress from São Paulo — last week's Fazendeira", entered: "Day 1 (14 September 2026)", exited: "—", status: "In the game — Top 10", note: "The former child actress was last week's Fazendeira — the woman whose direct nomination of Eduarda started the chain that ended with Duda taking her hat. Renata has been to the Roça before and survived, but her support has never topped a published partial, and in a Baia where the Lampião power can swap the third seat, she is exactly the kind of player a power-holder sacrifices: respected, expendable, and short of a loud torcida. That is exactly what happened — Maíra pulled her from the Baia, and Serginho used the Red Flame power to take her out of the Roça and put Mayk in her place." },
@@ -16162,14 +16171,14 @@ function renderFazenda18ExitedProfiles() {
 const BBPTAS_SLUGS = ["big-brother-portugal-all-stars", "big-brother-portugal-all-stars-winner-prediction"];
 
 const BBPTAS_PROFILES = [
-  { name: "Ruben Boa Nova", photo: "/assets/bb-bbptas/ruben-boa-nova.webp", known: "Espinho barber — Big Brother 2022 finalist, entered 18 October", entered: "18 October 2026 (late entrant)", status: "In the house — NOMINATED for the first time (15th eviction, 13 December)", note: "The people's favourite, on trial at last. Ruben only entered on 18 October — and has led every published popularity ranking since, reaching 64% \"likes\" in TVI's Week 13 ranking, the only housemate above 50%. But likes are not save votes, and Ruben has never once been tested in one: Renata's direct nomination means the 13 December gala is his first public vote of the entire season." },
+  { name: "Ruben Boa Nova", photo: "/assets/bb-bbptas/ruben-boa-nova.webp", known: "Espinho barber — Big Brother 2022 finalist, entered 18 October", entered: "18 October 2026 (late entrant)", status: "Expelled — 15th expulsion, gala of 13 December 2026 (first save vote)", note: "The people's favourite, on trial at last. Ruben only entered on 18 October — and has led every published popularity ranking since, reaching 64% \"likes\" in TVI's Week 13 ranking, the only housemate above 50%. But likes are not save votes, and Ruben has never once been tested in one: Renata's direct nomination means the 13 December gala is his first public vote of the entire season." },
   { name: "Catarina Miranda", photo: "/assets/bb-bbptas/catarina-miranda.webp", known: "Big Brother Verão 2025 finalist — the season's great escape artist", entered: "6 September 2026 (launch night)", status: "In the house — immune this week (Poder do Escudo)", note: "Catarina has lived on the edge of the vote all series — saved with 33% on 4 October and 44% on 22 November — and this week she holds the strongest card in the house: the Poder do Escudo (Shield Power), which she used to make herself immune. TVI's own ranking puts her second only to Ruben in public popularity, and on Dois às 10 Cristina Ferreira named her one of the housemates who would each be a deserved winner." },
   { name: "Miguel Vicente", photo: "/assets/bb-bbptas/miguel-vicente.webp", known: "Big Brother 2022 winner — the house's most divisive player", entered: "6 September 2026 (launch night)", status: "In the house", note: "Teresa Silva was ejected for throwing a glass towards him in week 2, and Miguel has been at the centre of the season's arguments ever since. The public, though, keeps saving him — first saved with 37% on 25 October and top of the final closed vote with 39% on 6 December. Two evicted housemates, David Diamond and Carlos Sousa, both named him their winner." },
-  { name: "Helena Isabel", photo: "/assets/bb-bbptas/helena-isabel.webp", known: "Secret Story 6 winner — the veteran", entered: "6 September 2026 (launch night)", status: "In the house — NOMINATED (15th eviction, 13 December)", note: "Helena plays All Stars with a lawyer's patience: in week 2 the house learned she was leading the public popularity ranking with 73%, and she has been saved in vote after vote since (23% on 18 October, 21% on 8 November). This week, though, she took the most nominations of anyone — seven — and faces the 13 December gala in real danger. She is Cristina Ferreira's personal pick to win, called \"the most surprising of all\"." },
-  { name: "Joana Albuquerque", photo: "/assets/bb-bbptas/joana-albuquerque.webp", known: "Big Brother – Duplo Impacto winner — the \"Beta de Cascais\"", entered: "6 September 2026 (launch night)", status: "In the house — NOMINATED (15th eviction, 13 December)", note: "Famous since 2021 for a game built on nerve, Joana was first saved at the suspended stage on 6 December with 37% — but she is back on the block this week with four nominations, and in a four-way save vote against Helena, Luís and Ruben, nobody's percentage is safe." },
+  { name: "Helena Isabel", photo: "/assets/bb-bbptas/helena-isabel.webp", known: "Secret Story 6 winner — the veteran", entered: "6 September 2026 (launch night)", status: "In the house — first saved at the 13 December gala (35%)", note: "Helena plays All Stars with a lawyer's patience: in week 2 the house learned she was leading the public popularity ranking with 73%, and she has been saved in vote after vote since (23% on 18 October, 21% on 8 November). This week, though, she took the most nominations of anyone — seven — and faces the 13 December gala in real danger. She is Cristina Ferreira's personal pick to win, called \"the most surprising of all\"." },
+  { name: "Joana Albuquerque", photo: "/assets/bb-bbptas/joana-albuquerque.webp", known: "Big Brother – Duplo Impacto winner — the \"Beta de Cascais\"", entered: "6 September 2026 (launch night)", status: "In the house — survived the 13 December gala", note: "Famous since 2021 for a game built on nerve, Joana was first saved at the suspended stage on 6 December with 37% — but she is back on the block this week with four nominations, and in a four-way save vote against Helena, Luís and Ruben, nobody's percentage is safe." },
   { name: "Renata Reis", photo: "/assets/bb-bbptas/renata-reis.webp", known: "Late entrant — this week's leader, the power player of the final stretch", entered: "11 October 2026 (late entrant)", status: "In the house — this week's leader", note: "Renata was first saved with 40% on 22 November, and this week, as leader, she made the boldest move of the season: directly nominating Ruben Boa Nova, the runaway popularity leader who had never faced the vote. Whatever happens on 13 December, Renata has already shaped the final." },
   { name: "Jéssica Gomes", photo: "/assets/bb-bbptas/jessica-maria-gomes.webp", known: "Casa dos Segredos original — full name Jéssica Maria Gomes", entered: "6 September 2026 (launch night)", status: "In the house", note: "Jéssica's All Stars run nearly ended in the cruellest twist of the season: on 6 December production staged her fake eviction, then made her hand the real expulsion card to Ana Sousa after she survived the final closed vote 31% to 30%. She sits seventh in TVI's popularity ranking and needs the vote to keep breaking her way." },
-  { name: "Luís Gonçalves", photo: "/assets/bb-bbptas/luis-goncalves.webp", known: "The reigning Big Brother 2025 champion", entered: "6 September 2026 (launch night)", status: "In the house — NOMINATED (15th eviction, 13 December)", note: "Luís won Big Brother 2025 only months before entering All Stars, and his save-vote numbers are the best in this house — first saved with 43% in week 1, 48% on 4 October, and first saved again and again through the autumn. The paradox of his season is that TVI's \"likes\" ranking puts him only eighth of the final nine. This week Ruben's volte-face put him up; his voters have never let him down yet." },
+  { name: "Luís Gonçalves", photo: "/assets/bb-bbptas/luis-goncalves.webp", known: "The reigning Big Brother 2025 champion", entered: "6 September 2026 (launch night)", status: "In the house — survived the 13 December gala", note: "Luís won Big Brother 2025 only months before entering All Stars, and his save-vote numbers are the best in this house — first saved with 43% in week 1, 48% on 4 October, and first saved again and again through the autumn. The paradox of his season is that TVI's \"likes\" ranking puts him only eighth of the final nine. This week Ruben's volte-face put him up; his voters have never let him down yet." },
   { name: "Maria Botelho Moniz", photo: "/assets/bb-bbptas/maria-botelho-moniz.webp", known: "Host of Big Brother All Stars on TVI", entered: "Presenter", status: "Host — Galas & Especial", note: "Maria Botelho Moniz presents the Sunday Galas and the Especial, with Marta Cardoso presenting Extra and Nuno Eiró the Diários. The show is produced by Endemol Portugal for TVI from the Malveira house." }
 ];
 
@@ -16217,7 +16226,7 @@ function renderBbptasHubSections() {
     <p>The season caught fire almost immediately. The first public vote, on Sunday 13 September, sent David Maurício home with just 10% of the save vote — and within 48 hours the house produced its first scandal, when Teresa Silva threw a glass towards Miguel Vicente, was called to the confessional and never came back: the season's first ejection, on Tuesday 15 September. September closed with a double-gala weekend (Pedro Fonseca out on the Saturday with 9%, Vera Cláudia on the Sunday with 20%) and then a second ejection, as Érica Silva — a winner, and one of the season's biggest characters — threw chairs and kicked the confessional doorbell after a row with Diogo Marcelino and was expelled on Wednesday 30 September. Diogo himself followed her out of the door four days later, beaten in the public vote on 4 October, and within days Diogo Cunha had walked, telling the show the house's content "was not what he came for".</p>
     <p>TVI kept the pressure on by feeding new blood into the house: dancer Daniela Santos arrived on 20 September; Noélia Pereira and 63-year-old stylist Kina entered together on 26 September; Carlos Sousa, <strong>Renata Reis</strong> and Hélder Teixeira came in on 11 October; and Sandrina Pratas and barber <strong>Ruben Boa Nova</strong> completed the cast of 26 on 18 October. It is one of those late entrants who has come to define the season's final stretch. Ruben — a finalist of Big Brother 2022 who arrived seven weeks in — built the biggest public following of anyone in the house: TVI's own popularity rankings had him first in November with 59% "likes", and by the Week 13 ranking published on 3 December he stood at 64%, the only housemate above 50%, with a clear gap to Catarina Miranda in second and Miguel Vicente in third.</p>
     <p>The autumn galas, meanwhile, thinned the field relentlessly. David Diamond (11 October, 15%), Daniela Santos (18 October, 20%), Kina (25 October, just 5%), Hélder Teixeira (1 November, 14%) and Carlos Sousa (8 November, a brutal 4%) all fell, and then the season lost its biggest name of all in the cruellest way: on Thursday 12 November, after ten weeks, Francisco Monteiro walked out of his own accord — psychologically exhausted and missing his girlfriend — forfeiting a reported fee of more than €50,000 in the process. Sandrina Pratas (15 November, 7%), the record-breaking nomination magnet Noélia Pereira (22 November, 5%) and Sónia Jesus (29 November, 4%) followed, before the cruel 6 December gala at which production staged a fake eviction of Jéssica Gomes, then made her hand the real expulsion card to Ana Sousa — out after 91 days, beaten by a single point, 31% to 30%, in the final closed vote.</p>
-    <p>Which brings the season to this week. In the Especial of Monday 7 December the nominations for the 15th eviction were closed, and they are the most consequential of the season: Helena Isabel (seven nominations), Joana Albuquerque (four), Luís Gonçalves — put up by Ruben's volte-face — and Ruben Boa Nova himself, directly nominated by this week's leader, Renata Reis, and facing the public vote for the first time in the entire series. Catarina Miranda sits the week out immune, protected by the Poder do Escudo. One of the four goes home on Sunday 13 December, and with the final fixed for New Year's Eve, every remaining gala is now a straight fight for a place in the last week of Portugal's first All Stars. Our <a href="/big-brother-portugal-all-stars-winner-prediction/"><strong>winner prediction page</strong></a> weighs who takes the trophy.</p>`
+    <p>Which brings the season to this week. In the Especial of Monday 7 December the nominations for the 15th eviction were closed, and they are the most consequential of the season: Helena Isabel (seven nominations), Joana Albuquerque (four), Luís Gonçalves — put up by Ruben's volte-face — and Ruben Boa Nova himself, directly nominated by this week's leader, Renata Reis, and facing the public vote for the first time in the entire series. Catarina Miranda sits the week out immune, protected by the Poder do Escudo. One of the four went home on Sunday 13 December — Rúben Boa Nova, expelled in his first save vote, while Catarina Miranda won the first Passaporte para a Final the same night (see the 14 December update). With the final fixed for New Year's Eve, every remaining gala is now a straight fight for a place in the last week of Portugal's first All Stars. Our <a href="/big-brother-portugal-all-stars-winner-prediction/"><strong>winner prediction page</strong></a> weighs who takes the trophy.</p>`
     ) +
     storySection(
       "The Format",
@@ -16374,7 +16383,7 @@ function renderBbptasHubFaq() {
     ["When is the Big Brother All Stars Portugal final?", "Thursday 31 December 2026 — New Year's Eve — live on TVI."],
     ["What is the prize?", "€50,000 plus a unique champion's trophy that has been on display in the house since launch night."],
     ["Who is still in the house?", "Eight housemates: Catarina Miranda, Helena Isabel, Jéssica Gomes, Joana Albuquerque, Luís Gonçalves, Miguel Vicente, Renata Reis and Ruben Boa Nova."],
-    ["Who is nominated this week?", "Helena Isabel, Joana Albuquerque, Luís Gonçalves and Ruben Boa Nova face the 15th eviction at the gala of Sunday 13 December. Catarina Miranda is immune through the Poder do Escudo."],
+    ["Who is nominated this week?", "Helena Isabel, Joana Albuquerque, Luís Gonçalves and Ruben Boa Nova faced the 15th eviction at the gala of Sunday 13 December: Rúben was expelled, Helena was first saved on 35%, and Catarina Miranda won the first Passaporte para a Final to become the first finalist. Seven housemates remain."],
     ["How many housemates have left?", "Eighteen: 14 public evictions, 2 ejections (Teresa Silva and Érica Silva) and 2 walk-outs (Diogo Cunha and Francisco Monteiro), from a cast of 26."],
     ["How do I vote officially?", "Vote to save by phone on your favourite's 761 20 20 number (€1 + VAT per call, 18+) or with vote packs in the TVI Reality app (from €0.99). There is no free or SMS vote."],
     ["Is the VisitBest poll official?", "No. The Open Poll on this page is a free, unofficial audience-sentiment poll; it is not connected to TVI or Endemol and does not affect any result."],
@@ -27710,7 +27719,7 @@ function renderP593Faq(poll) {
       ]);
     case "gran-hermano-chile-3-contestants":
       return p593Faq("Gran Hermano Chile 3 Participantes — FAQs", [
-        ["Who are the Gran Hermano Chile 3 participantes?", "Four Casa de Cristal postulantes are public — Constanza Rey, Cristóbal García, Anitta Verdugo and Rodolfo Schythe. The main cast is 20 unknown participantes; the other 19 are revealed around the 15 December premiere."],
+        ["Who are the Gran Hermano Chile 3 participantes?", "Four Casa de Cristal postulantes were public — Constanza Rey (eliminated 13 December), Cristóbal García, Anitta Verdugo and Rodolfo Schythe, the three who remain. The main cast is 20 unknown participantes; the other 19 are revealed around the 15 December premiere."],
         ["When does Gran Hermano Chile 3 start?", "Tuesday 15 December 2026 in prime time on Chilevisión. Exact start time was reported around 22:30 CLT but not confirmed in the official announcement found."],
         ["Who hosts and who is on the panel?", "José Miguel Viñuela hosts. Announced panellists are Cony Capelli, Pincoya and Gala Caldirola. Hugo Valencia was reported, not confirmed."],
         ["How many applications were there?", "More than 10,000 postulaciones were reported by Chilevisión/Viñuela."],
@@ -27718,7 +27727,7 @@ function renderP593Faq(poll) {
       ]);
     case "gran-hermano-chile-3-evictions":
       return p593Faq("Gran Hermano Chile 3 Eliminado — FAQs", [
-        ["Who is the first eliminado of Gran Hermano Chile 3?", "Not known in advance. The least-voted Casa de Cristal aspirant leaves on Sunday 13 December 2026; the result is added only when announced."],
+        ["Who is the first eliminado of Gran Hermano Chile 3?", "Constanza Rey was eliminated on Sunday 13 December 2026, the first Casa de Cristal elimination. Anitta Verdugo was saved first, Cristóbal García second and Rodolfo Schythe third; the house place is decided on Monday 14 December."],
         ["What is the placa de eliminación?", "In past Chilean seasons, the placa de eliminación was the slate of nominados facing the public vote. Season 3 detailed mechanics are not yet confirmed."],
         ["What is the noche de salvación?", "Salvation night in past seasons, when a nominee could be saved, often involving the líder de la semana. It is not confirmed as a Season 3 rule yet."],
         ["How do I votar in the Casa de Cristal?", "Vote for a favourite in the MiCHV app. Secondary reporting describes the Casa vote as free; limits, registration and geography were unconfirmed at the 12 December check."],
@@ -27993,8 +28002,8 @@ const P606_UPDATES = {
     `<p>Jason Kaushi, TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu are the reported final five. The finale is expected around 20 December 2026. This poll keeps its original options and standings untouched.</p>`],
   "bigg-boss-kannada-13-voting": ["Week 14 update · 13 December 2026", "Double exit on Day 98 (reported) — seven remain",
     `<p><strong>Reported:</strong> Jagadeesh MB was evicted on Day 98, and Soundarya Shetty was ejected and removed the same day after a rule violation and physical altercation with Ganavi Gowda — a removal, not a vote eviction. Seven housemates remain: Tandav Ram (reported Ticket to Finale winner — reports conflict on the reveal, so this is labelled reported), Yashas Krishna, Asiya Firdose, Kiran Shastri, Gagan Chinnappa, Ganavi Gowda and Dhanush Manjunath. The finale is reported for 27 December 2026, unconfirmed. The poll above is the Week 13 fan poll exactly as voted.</p>`],
-  "bigg-boss-malayalam-8-finale": ["Finale tonight · 13 December 2026", "Final Five confirmed — winner not yet officially announced",
-    `<p>Tonight's Final Five: <strong>Shijin, Mohammed Azif (Ticket to Finale), Sreeraj (Kadal Komban), Neha Fathima and Noby Binu</strong>. Aishwarya Madhu finished sixth. Fan posters online are already claiming a winner — those claims are <strong>unconfirmed</strong>, and no official result had been announced when this page was updated. Prize figures in reporting also conflict, so no amount is published here until the show announces it. This page will carry the official winner and placings after the finale broadcast.</p>`],
+  "bigg-boss-malayalam-8-finale": ["Finale · 13 December 2026", "Final Five contested the Sunday finale",
+    `<p>The Final Five were: <strong>Shijin, Mohammed Azif (Ticket to Finale), Sreeraj (Kadal Komban), Neha Fathima and Noby Binu</strong>. Aishwarya Madhu finished sixth. The official result and placings are in the result section on this page. Prize-money figures in reporting conflict, so no amount is published here.</p>`],
   "bigg-boss-malayalam-8-voting-week-14": ["Finale week · 13 December 2026", "Final Five locked, finale tonight",
     `<p>Shijin, Mohammed Azif, Sreeraj, Neha Fathima and Noby Binu are the Final Five; Aishwarya Madhu finished sixth. The grand finale is tonight, Sunday 13 December at 7:00 PM IST. No winner is official yet — claims circulating online are unconfirmed. This poll keeps its options and standings as voted.</p>`],
   "bigg-boss-malayalam-8-winner-prediction": ["Finale tonight · 13 December 2026", "Final Five — prediction vs tonight's result",
@@ -28023,25 +28032,25 @@ const P606_UPDATES = {
     `<p>The 4th nominations were announced on Sunday 13 December: Daniela Stranner, Race Matias and Primo Alterado (Kapamilya) and Ronnie Pasamba, Lexi Gonzales and Bela Arcal (Kapuso) face the next eviction, with Gehlee Dangca and Lans Nagal immune through Ligtask. The dated preview — nominees, points, vote to save and the fan poll — is on the <a href="/pinoy-big-brother-collab-3-4th-eviction/">4th eviction page</a>, which will carry the result and percentages on eviction night.</p>`],
   "pinoy-big-brother-collab-3": ["Update · 13 December 2026", "4th nominations announced",
     `<p>Daniela Stranner (18 points) and Ronnie Pasamba (13) lead the 4th nominations, with Race Matias, Primo Alterado, Lexi Gonzales and Bela Arcal also nominated and Gehlee Dangca and Lans Nagal immune. Start with the <a href="/pinoy-big-brother-collab-3-4th-eviction/">4th eviction page</a>, the <a href="/pinoy-big-brother-collab-3-voting-tally/">fan vote tally</a> and the <a href="/pinoy-big-brother-collab-3-nominations/">nominations history</a>.</p>`],
-  "a-fazenda-18-voting": ["Turbo week · 13 December 2026", "Roças Especiais: who is in danger tonight?",
+  "a-fazenda-18-voting": ["Turbo week · 13 December 2026", "Roças Especiais formed: Roça A and Roça B",
     `<table class="bb-leaderboard-table"><thead><tr><th>Roça</th><th>Peões</th><th>Double elimination</th></tr></thead><tbody>
      <tr><td><strong>Roça A</strong></td><td>Alfredo Amaral · Ariela Carasso · Darlin Ferrattry · Eduarda Braum · Serginho Hondjakoff</td><td>Sunday 13 Dec, 22:30 BRT</td></tr>
      <tr><td><strong>Roça B</strong></td><td>Maíra Charken · Renata Del Bianco · Fran Grossi · Tina Calamba · Mayk Leão</td><td>Monday 14 Dec</td></tr></tbody></table>
      <p>Maíra won the last Prova and R$15,000; Darlin, second, picked her Roça A opponents. After Tuesday's double elimination the Final 4 is set, and the grande final on Thursday 17 December pays R$2 million. The official vote to save is free on R7, Brazil only; the poll here is the VisitBest enquete — fan sentiment, not the official result.</p>`],
-  "a-fazenda-18-voting-tally": ["Parcial · 13 December 2026", "Roça A tonight, Roça B tomorrow",
-    `<p>Roça A (Alfredo, Ariela, Darlin, Eduarda, Serginho) faces tonight's double elimination; Roça B (Maíra, Renata, Fran, Tina, Mayk) tomorrow's. This parcial board is the VisitBest Open Poll ranking — the official R7 vote publishes no live percentages. Final 4 on Tuesday, grande final Thursday 17 December.</p>`],
+  "a-fazenda-18-voting-tally": ["Parcial · 13 December 2026", "Roça A on Sunday, Roça B on Monday",
+    `<p>Roça A (Alfredo, Ariela, Darlin, Eduarda, Serginho) faced Sunday's double elimination; Roça B (Maíra, Renata, Fran, Tina, Mayk) faces Monday's. This parcial board is the VisitBest Open Poll ranking — the official R7 vote publishes no live percentages. Final 4 on Tuesday, grande final Thursday 17 December.</p>`],
   "a-fazenda-18-winner-prediction": ["Update · 13 December 2026", "Top 10 to Final 4 in three nights",
-    `<p>The Roças Especiais are formed and three double eliminations (13, 14, 15 December) cut the Top 10 to the Final 4 before Thursday's grande final. This poll keeps its original options and standings exactly as voted.</p>`],
+    `<p>The Roças Especiais were formed on 12 December, and three double eliminations (13, 14, 15 December) cut the Top 10 to the Final 4 before Thursday's grande final. This poll keeps its original options and standings exactly as voted.</p>`],
   "gran-hermano-uruguay-1-winner-prediction": ["Final · 13 December 2026", "Final 4: the winner is decided Monday",
     `<p>Fabricio Bianchessi, Facundo Fernández, Matías Calimares and Guillermo Suárez are the Final 4 after Juan Martín Santana (6th) and Esteban Álvarez (5th, 9.1%) left. The winner is announced Monday 14 December on Canal 10 — VOTO plus name to 7020, or Pago Después — for a prefab house and a car. Season 2 is confirmed for 2027. This poll is fan sentiment, not the official vote.</p>`],
   "gran-hermano-uruguay-winners": ["Update · 13 December 2026", "The first winner is decided Monday 14 December",
     `<p>Fabricio, Facundo, Matías and Guillermo are the Final 4; the first name on this list is decided on Monday 14 December 2026 on Canal 10. Season 2 is confirmed for 2027.</p>`],
-  "gran-hermano-chile-3": ["Update · 13 December 2026", "Casa de Cristal elimination today, premiere Tuesday",
-    `<p>The least-voted Casa de Cristal aspirant — Constanza Rey, Cristóbal García, Anitta Verdugo or Rodolfo Schythe — leaves today, Sunday 13 December; the Casa ends Monday and one aspirant earns a house place. The season premieres Tuesday 15 December at around 22:30 on Chilevisión with José Miguel Viñuela and 20 anonymous players, 24/7 on MiCHV, YouTube and DGO. No Casa result is claimed here until it is announced.</p>`],
-  "gran-hermano-chile-3-voting": ["Update · 13 December 2026", "Casa de Cristal: elimination today",
-    `<p>The Casa de Cristal vote reaches its elimination today, Sunday 13 December — the least-voted aspirant on MiCHV goes home, the Casa ends Monday 14 December, and one of Constanza, Cristóbal, Anitta or Rodolfo takes a place in the house for Tuesday's premiere. The poll here is fan sentiment, not the official MiCHV vote.</p>`],
+  "gran-hermano-chile-3": ["Update · 13 December 2026", "Casa de Cristal elimination on Sunday, premiere Tuesday",
+    `<p>The Casa de Cristal elimination fell on Sunday 13 December (see the 14 December result update below); the Casa ends Monday and one aspirant earns a house place. The season premieres Tuesday 15 December at around 22:30 on Chilevisión with José Miguel Viñuela and 20 anonymous players, 24/7 on MiCHV, YouTube and DGO.</p>`],
+  "gran-hermano-chile-3-voting": ["Update · 13 December 2026", "Casa de Cristal: first elimination on Sunday",
+    `<p>The Casa de Cristal vote reached its first elimination on Sunday 13 December (result in the 14 December update below); the Casa ends Monday 14 December, and one of the three remaining aspirantes takes a place in the house for Tuesday's premiere. The poll here is fan sentiment, not the official MiCHV vote.</p>`],
   "gran-hermano-chile-3-contestants": ["Update · 13 December 2026", "Premiere Tuesday 15 December",
-    `<p>The Casa de Cristal elimination is today, 13 December, ahead of the Tuesday 15 December premiere with 20 anonymous players. The full cast is revealed at the premiere; no names beyond the four Casa aspirants are confirmed yet.</p>`],
+    `<p>The Casa de Cristal elimination fell on 13 December (result in the 14 December update below), ahead of the Tuesday 15 December premiere with 20 anonymous players. The full cast is revealed at the premiere.</p>`],
   "strictly-come-dancing-24-winner-prediction": ["Semi-final · 13 December 2026", "Lacey Turner withdraws; Delta scores the first 40",
     `<table class="bb-leaderboard-table"><thead><tr><th>Couple</th><th>Semi-final score</th></tr></thead><tbody>
      <tr><td><strong>Delta Goodrem &amp; Kai Widdrington</strong></td><td>79/80 — includes the first 40</td></tr>
@@ -28067,10 +28076,10 @@ const P606_UPDATES = {
     `<p>Kylian was eliminated at the tour prime on Friday 11 December; Cameron, Félix, Maud, Mélina and Zoé were saved by the public and join pre-qualified Noémie, Isabella and Leeloo as the eight tour qualifiers, all still in competition. There was no prime on 12 December; the next prime is Saturday 19 December at 21:10 on TF1, and the nommés for it had not been announced at update time. This poll keeps its options and standings as voted.</p>`],
   "star-academy-14-nominations": ["Update · 13 December 2026", "Prime 11 nommés not yet announced",
     `<p>Eight élèves remain after Kylian's elimination on 11 December. The nommés for the Saturday 19 December prime had not been announced in sources at update time — this page will carry them the moment TF1 names them, and the full prime-by-prime history below stands as the record.</p>`],
-  "big-brother-portugal-all-stars": ["Gala tonight · 13 December 2026", "Four nominees, Luís most at risk (reported)",
-    `<p>Tonight's gala with Maria Botelho Moniz on TVI decides between nominees Joana Albuquerque, Luís Gonçalves, Rúben Boa Nova and Helena Isabel. The popularity barometer puts Rúben first, Helena third, Joana fifth and Luís eighth and last — Luís is the most at risk, which is a reported reading, not a result. No eviction result is claimed here until the gala announces it.</p>`],
-  "big-brother-portugal-all-stars-winner-prediction": ["Update · 13 December 2026", "Gala tonight: Rúben leads the barometer",
-    `<p>Rúben Boa Nova leads the popularity barometer into tonight's gala, with Helena Isabel third; Joana Albuquerque and Luís Gonçalves are also nominated, Luís last in the barometer and most at risk (reported). This poll keeps its options and standings as voted.</p>`],
+  "big-brother-portugal-all-stars": ["Gala · 13 December 2026", "Four nominees went into the Sunday gala",
+    `<p>The Sunday gala with Maria Botelho Moniz on TVI decided between nominees Joana Albuquerque, Luís Gonçalves, Rúben Boa Nova and Helena Isabel — the result is in the 14 December update below. Going in, the popularity barometer put Rúben first, Helena third, Joana fifth and Luís eighth and last.</p>`],
+  "big-brother-portugal-all-stars-winner-prediction": ["Update · 13 December 2026", "Gala night: Rúben led the barometer",
+    `<p>Rúben Boa Nova led the popularity barometer into the Sunday gala, with Helena Isabel third; Joana Albuquerque and Luís Gonçalves were also nominated, Luís last in the barometer. The result is in the 14 December update below. This poll keeps its options and standings as voted.</p>`],
 };
 
 function p606Faq(items) {
@@ -28164,6 +28173,63 @@ function renderP606Faq(poll) {
 }
 // ===== end Pack 606 block =====
 
+// ===== Pack 609 targeted freshness (14 December 2026) =====
+const P609_UPDATES = {
+  "a-fazenda-18-voting": ["Roça Especial A result · Updated 14 December 2026", "Alfredo and Darlin eliminated — Top 8, Roça B tonight",
+    `<table class="bb-leaderboard-table"><thead><tr><th>Peão</th><th>Roça Especial A result (13 Dec)</th></tr></thead><tbody>
+     <tr><td><strong>Eduarda Braum</strong></td><td>Saved first</td></tr>
+     <tr><td><strong>Serginho Hondjakoff</strong></td><td>Saved</td></tr>
+     <tr><td><strong>Ariela Carasso</strong></td><td>Saved</td></tr>
+     <tr><td><strong>Alfredo Amaral</strong></td><td>Eliminated — 12.26% of the vote to stay</td></tr>
+     <tr><td><strong>Darlin Ferrattry</strong></td><td>Eliminated — 1.39% of the vote to stay</td></tr></tbody></table>
+     <p>Eight peões remain. Tonight, Monday 14 December, the Roça B five — Fran Almeida, Maíra Charken, Mayk Leão, Renata Del Bianco and Tina Calamba — face their double elimination; Tuesday 15 December's double elimination leaves the Final 4, and the grande final on Thursday 17 December pays R$2 million. The official vote to save is free on R7, Brazil only; the poll on this page is the VisitBest Open Poll — fan sentiment (enquete), never the official result, and it keeps its original options and standings exactly as readers voted.</p>`],
+  "a-fazenda-18-voting-tally": ["Parcial · Updated 14 December 2026", "Top 8 after Roça A — Roça B tonight",
+    `<p>Alfredo Amaral (12.26% to stay) and Darlin Ferrattry (1.39%) were eliminated in Roça Especial A on Sunday 13 December; Eduarda Braum was saved first, with Serginho Hondjakoff and Ariela Carasso also staying. The Top 8 is set, and tonight the Roça B five — Fran Almeida, Maíra Charken, Mayk Leão, Renata Del Bianco and Tina Calamba — face a double elimination. This parcial board is the VisitBest Open Poll ranking, kept exactly as voted — the official R7 vote publishes no live percentages. Final 4 on Tuesday, grande final Thursday 17 December.</p>`],
+  "a-fazenda-18-winner-prediction": ["Update · 14 December 2026", "Top 8: Alfredo and Darlin out, Serginho still the favourite",
+    `<p>Roça Especial A eliminated Alfredo Amaral (12.26% of the vote to stay) and Darlin Ferrattry (1.39%) on Sunday 13 December; Eduarda Braum was saved first, and Serginho Hondjakoff and Ariela Carasso stayed. Eight peões remain, with the Roça B double elimination tonight and the Final 4 defined on Tuesday ahead of Thursday's R$2 million grande final. Alfredo was Serginho's closest ally and the enquetes' second name, so his exit widens the favourite's road — but two double eliminations still stand between every survivor and the final vote. This poll keeps its original options and standings exactly as voted; fan sentiment only.</p>`],
+  "big-brother-portugal-all-stars": ["Gala result · Updated 14 December 2026", "Rúben Boa Nova expelled; Catarina Miranda first finalist — 7 remain",
+    `<table class="bb-leaderboard-table"><thead><tr><th>Housemate</th><th>Sunday 13 December gala</th></tr></thead><tbody>
+     <tr><td><strong>Rúben Boa Nova</strong></td><td>Expelled — 15th expulsion, in his first public save vote</td></tr>
+     <tr><td><strong>Helena Isabel</strong></td><td>First saved — 35%</td></tr>
+     <tr><td><strong>Joana Albuquerque</strong></td><td>Saved</td></tr>
+     <tr><td><strong>Luís Gonçalves</strong></td><td>Saved</td></tr>
+     <tr><td><strong>Catarina Miranda</strong></td><td>Won the first Passaporte para a Final (beat Jéssica Gomes and Maria in the final duel) — first finalist</td></tr></tbody></table>
+     <p>Seven housemates remain: Catarina Miranda (finalist), Helena Isabel, Joana Albuquerque, Luís Gonçalves, Miguel Vicente, Renata Reis and Jéssica Gomes. Finale night is 31 December/1 January on TVI. The Open Poll on this page keeps its original options and standings exactly as readers voted — fan sentiment only, never the official TVI result.</p>`],
+  "big-brother-portugal-all-stars-winner-prediction": ["Update · 14 December 2026", "The favourite is out: Rúben expelled, Catarina in the final",
+    `<p>Rúben Boa Nova was expelled at the gala of Sunday 13 December 2026 — the 15th expulsion — in his first public save vote, despite leading TVI's popularity ranking on 64% 'likes'. Helena Isabel was first saved on 35%; Joana Albuquerque and Luís Gonçalves also survived. Catarina Miranda won the first Passaporte para a Final, beating Jéssica Gomes and Maria in the final duel, and is the first confirmed finalist for finale night, 31 December/1 January. Seven housemates remain, and the winner race is now genuinely open: Catarina holds the only guaranteed finale place, while Miguel Vicente and Luís Gonçalves carry the proven save-vote records. This poll keeps its original options and standings as voted; audience sentiment only.</p>`],
+  "gran-hermano-chile-3": ["Casa de Cristal result · Updated 14 December 2026", "Constanza Rey eliminated — three remain, house place decided today",
+    `<table class="bb-leaderboard-table"><thead><tr><th>Aspirante</th><th>Casa de Cristal, Sunday 13 December</th></tr></thead><tbody>
+     <tr><td><strong>Anitta Verdugo</strong></td><td>Saved first — still in</td></tr>
+     <tr><td><strong>Cristóbal García</strong></td><td>Saved second — still in</td></tr>
+     <tr><td><strong>Rodolfo Schythe</strong></td><td>Saved third — still in</td></tr>
+     <tr><td><strong>Constanza Rey</strong></td><td>Eliminated — first Casa de Cristal elimination</td></tr></tbody></table>
+     <p>Three aspirantes remain, and the winner of the single house place is decided today, Monday 14 December. The season premieres Tuesday 15 December on Chilevisión with José Miguel Viñuela and 20 anonymous players, 24/7 on MiCHV, YouTube and DGO. The Open Poll on this page keeps its original options and standings as voted — fan sentiment, not the official MiCHV vote.</p>`],
+  "gran-hermano-chile-3-voting": ["Casa de Cristal result · Updated 14 December 2026", "Constanza eliminated; Anitta, Cristóbal and Rodolfo remain",
+    `<p>Constanza Rey was eliminated from the Casa de Cristal on Sunday 13 December. Anitta Verdugo was saved first, Cristóbal García second and Rodolfo Schythe third, and the three remaining aspirantes learn today, Monday 14 December, who wins the single place in the house for Tuesday's premiere. The official vote runs free in the MiCHV app as announced; the poll here is VisitBest fan sentiment only, with its original options and standings kept exactly as voted.</p>`],
+  "gran-hermano-chile-3-contestants": ["Update · 14 December 2026", "Constanza eliminated — three Casa aspirantes remain",
+    `<p>Constanza Rey was the first Casa de Cristal elimination, on Sunday 13 December. Anitta Verdugo (saved first), Cristóbal García (saved second) and Rodolfo Schythe (saved third) remain, and one of the three takes the house place decided today, Monday 14 December, ahead of the Tuesday 15 December premiere with 20 anonymous players. The full cast is revealed at the premiere. This page's Open Poll keeps its original options and standings as voted.</p>`],
+  "gran-hermano-chile-3-evictions": ["First eliminado · Updated 14 December 2026", "Constanza Rey out — three remain",
+    `<table class="bb-leaderboard-table"><thead><tr><th>Date</th><th>Eliminado</th><th>Detail</th></tr></thead><tbody>
+     <tr><td>Sunday 13 December 2026</td><td><strong>Constanza Rey</strong></td><td>First Casa de Cristal elimination. Saved, in order: Anitta Verdugo, Cristóbal García, Rodolfo Schythe.</td></tr></tbody></table>
+     <p>Three aspirantes remain, and the single house place is decided today, Monday 14 December, before the Tuesday 15 December premiere on Chilevisión. Every further elimination will be added to this table as announced. The Open Poll above keeps its original options and standings as voted — fan sentiment only, never the official MiCHV result.</p>`],
+  "gran-hermano-chile-3-winner-prediction": ["Update · 14 December 2026", "Constanza out — the early prediction narrows to three",
+    `<p>Constanza Rey, the early Open Poll favourite on this page, was eliminated from the Casa de Cristal on Sunday 13 December. Anitta Verdugo, Cristóbal García and Rodolfo Schythe remain, with the single house place decided today, Monday 14 December, and the 20-player season premiering Tuesday 15 December. The poll keeps its original options and standings exactly as voted — a record of the early race, and fan sentiment only.</p>`],
+  "bigg-boss-malayalam-8-finale": ["Finale result · Updated 14 December 2026", "Shijin S wins — first commoner winner",
+    `<table class="bb-leaderboard-table"><thead><tr><th>Placing</th><th>Housemate</th></tr></thead><tbody>
+     <tr><td><strong>Winner</strong></td><td><strong>Shijin S</strong> — first commoner winner; trophy and a brand-new car</td></tr>
+     <tr><td>1st runner-up</td><td>Muhammed Azif — also named Player of the Season</td></tr>
+     <tr><td>2nd runner-up</td><td>Sreeraj K S (Kadal Komban)</td></tr>
+     <tr><td>4th</td><td>Neha Fathima</td></tr>
+     <tr><td>5th</td><td>Noby Binu</td></tr></tbody></table>
+     <p>The grand finale was held on Sunday 13 December 2026, hosted by Mohanlal. Prize-money figures in reporting conflict, so no amount is published here. The Open Poll on this page keeps its original options and standings exactly as readers voted — fan sentiment only, never the official result.</p>`],
+};
+function renderP609Sections(poll) {
+  const u = P609_UPDATES[poll.slug];
+  return u ? storySection(u[0], u[1], u[2]) : "";
+}
+// ===== end Pack 609 block =====
+
+
 export function renderBiggBossPollPage(poll) {
   if (poll.pollType === "journey") return renderBiggBossJourneyPage(poll);
   if (poll.pollType === "captain-page") return renderBiggBossCaptainPage(poll);
@@ -28243,7 +28309,7 @@ export function renderBiggBossPollPage(poll) {
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
     ${poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListSections() : ""}
 
-    ${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
+    ${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderP609Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
 
     ${renderAdSenseUnit("top", "Sponsored / Advertisement")}
 
