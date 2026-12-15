@@ -749,17 +749,17 @@ export const polls = [
   {
     slug: "bigg-boss-20-contestant-journey",
     factCardsTitle: "Journeys — key facts",
-    factCards: [{"name": "🛤️ The season at a glance", "rows": [["Housemates who entered", "18"], ["Still in the house", "7"], ["Out", "11 — 9 evicted, 1 removed, 1 medical exit"]]}],
+    factCards: [{"name": "🛤️ The season at a glance", "rows": [["Housemates who entered", "18"], ["Still in the house", "6"], ["Out", "12 — 10 evicted, 1 removed, 1 medical exit"], ["First finalist", "Qazi Touqeer — Ticket to Finale (Week 14)"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-contestant-journey.jpg",
     title: "Bigg Boss 20 Contestant Journey: Week-by-Week Safe, Nominated, Captain & Evicted Matrix",
     h1: "Bigg Boss 20 Contestant Journey — Week by Week",
-    lead: "Every housemate's season at a glance: who was safe, who was nominated, who captained the house and who went home, week by week from Week 1 to Week 12. The matrix is built only from VisitBest's own season records — the nomination and elimination archives and contestant records kept on this site. Where those records do not establish a week for a housemate, the cell is left blank rather than guessed. Updated weekly.",
-    heroBadge: "🗓️ CONTESTANT JOURNEY · WEEKS 1–12",
-    leaderNote: "The journey matrix is updated weekly from VisitBest's own nomination and elimination archives. Week 12 is now included: Love Gill was evicted at the Weekend Ka Vaar in Episode 85 (29 November 2026). Weeks 10 and 11 both ended with no vote eviction, and Manish Goel's Week 11 medical exit is recorded.",
+    lead: "Every housemate's season at a glance: who was safe, who was nominated, who captained the house and who went home, week by week from Week 1 to Week 14. The matrix is built only from VisitBest's own season records — the nomination and elimination archives and contestant records kept on this site. Where those records do not establish a week for a housemate, the cell is left blank rather than guessed. Updated weekly.",
+    heroBadge: "🗓️ CONTESTANT JOURNEY · WEEKS 1–14",
+    leaderNote: "Updated 14 December 2026: the matrix now runs to Week 14. Week 13 ended in a double eviction — Mahhi Vij and Uditi Singh out, captain Kanika Mann the only safe housemate. In Week 14 all seven remaining housemates were nominated, Qazi Touqeer won the Ticket to Finale to become the first finalist, and Kanika Mann was evicted at the Weekend Ka Vaar, leaving six housemates.",
     pollType: "journey",
     voteDistribution: {},
     dangerIds: [],
-    metaDesc: "Bigg Boss 20 contestant journey matrix: week-by-week Safe, Nominated, Captain and Evicted status for all 18 housemates across Weeks 1–12, built from VisitBest's own season archives. Updated weekly.",
+    metaDesc: "Bigg Boss 20 contestant journey matrix complete to Week 14: week-by-week Safe, Nominated, Captain, Evicted and Ticket to Finale status for all 18 housemates — Mahhi Vij and Uditi Singh out in Week 13, Qazi Touqeer first finalist and Kanika Mann evicted in Week 14, six remain.",
   },
   {
     slug: "bigg-boss-20-scout-vs-kaashvi",
@@ -11601,26 +11601,26 @@ function renderNextCaptainExplainer() {
 // not pin their captaincies to one specific week, so their rows follow
 // the nomination lists and the page text says so.
 export const journeyMatrix = {
-  weeks: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  weeks: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
   rows: {
-    "gullu": ["na", "na", "na", "na", "na", "na", "nominated", "nominated", "safe", "nominated", "nominated", "nominated"],
-    "qazi-touqeer": ["na", "na", "na", "na", "na", "na", "safe", "safe", "safe", "nominated", "nominated", "safe"],
-    "scout": ["na", "na", "na", "na", "na", "na", "captain", "nominated", "nominated", "nominated", "nominated", "nominated"],
-    "mary-kom": ["na", "na", "na", "na", "na", "nominated", "evicted", "na", "na", "na", "na", "na"],
-    "yung-dsa": ["captain", "na", "na", "na", "na", "na", "safe", "safe", "safe", "nominated", "nominated", "safe"],
-    "kanika-mann": ["na", "na", "na", "na", "na", "na", "safe", "nominated", "safe", "nominated", "nominated", "nominated"],
-    "amrapali-dubey": ["na", "na", "na", "na", "na", "na", "nominated", "nominated", "nominated", "nominated", "nominated", "nominated"],
-    "aasif-khan": ["na", "na", "na", "na", "captain", "na", "safe", "evicted", "na", "na", "na", "na"],
-    "mahhi-vij": ["na", "na", "na", "na", "na", "na", "safe", "safe", "nominated", "nominated", "nominated", "nominated"],
-    "arishfa-khan": ["na", "na", "na", "na", "na", "na", "nominated", "safe", "nominated", "captain", "safe", "safe"],
-    "aman-gandhi": ["na", "na", "na", "na", "nominated", "evicted", "na", "na", "na", "na", "na", "na"],
-    "rohed-khan": ["na", "evicted", "na", "na", "na", "na", "na", "na", "na", "na", "na", "na"],
-    "isha-rikhi": ["na", "na", "evicted", "na", "na", "na", "na", "na", "na", "na", "na", "na"],
-    "love-gill": ["na", "na", "na", "na", "na", "na", "nominated", "nominated", "safe", "nominated", "nominated", "evicted"],
-    "rhiti-tiwari": ["na", "na", "na", "evicted", "na", "na", "na", "na", "na", "na", "na", "na"],
-    "uditi-singh": ["nominated", "na", "na", "na", "na", "nominated", "nominated", "safe", "nominated", "nominated", "captain", "captain"],
-    "manish-goel": ["na", "na", "na", "na", "na", "na", "nominated", "safe", "nominated", "nominated", "left", "na"],
-    "nakul-dhull": ["na", "na", "na", "na", "na", "removed", "na", "na", "na", "na", "na", "na"],
+    "gullu": ["na", "na", "na", "na", "na", "na", "nominated", "nominated", "safe", "nominated", "nominated", "nominated", "nominated", "nominated"],
+    "qazi-touqeer": ["na", "na", "na", "na", "na", "na", "safe", "safe", "safe", "nominated", "nominated", "safe", "nominated", "finalist"],
+    "scout": ["na", "na", "na", "na", "na", "na", "captain", "nominated", "nominated", "nominated", "nominated", "nominated", "nominated", "nominated"],
+    "mary-kom": ["na", "na", "na", "na", "na", "nominated", "evicted", "na", "na", "na", "na", "na", "na", "na"],
+    "yung-dsa": ["captain", "na", "na", "na", "na", "na", "safe", "safe", "safe", "nominated", "nominated", "safe", "nominated", "nominated"],
+    "kanika-mann": ["na", "na", "na", "na", "na", "na", "safe", "nominated", "safe", "nominated", "nominated", "nominated", "captain", "evicted"],
+    "amrapali-dubey": ["na", "na", "na", "na", "na", "na", "nominated", "nominated", "nominated", "nominated", "nominated", "nominated", "nominated", "nominated"],
+    "aasif-khan": ["na", "na", "na", "na", "captain", "na", "safe", "evicted", "na", "na", "na", "na", "na", "na"],
+    "mahhi-vij": ["na", "na", "na", "na", "na", "na", "safe", "safe", "nominated", "nominated", "nominated", "nominated", "evicted", "na"],
+    "arishfa-khan": ["na", "na", "na", "na", "na", "na", "nominated", "safe", "nominated", "captain", "safe", "safe", "nominated", "nominated"],
+    "aman-gandhi": ["na", "na", "na", "na", "nominated", "evicted", "na", "na", "na", "na", "na", "na", "na", "na"],
+    "rohed-khan": ["na", "evicted", "na", "na", "na", "na", "na", "na", "na", "na", "na", "na", "na", "na"],
+    "isha-rikhi": ["na", "na", "evicted", "na", "na", "na", "na", "na", "na", "na", "na", "na", "na", "na"],
+    "love-gill": ["na", "na", "na", "na", "na", "na", "nominated", "nominated", "safe", "nominated", "nominated", "evicted", "na", "na"],
+    "rhiti-tiwari": ["na", "na", "na", "evicted", "na", "na", "na", "na", "na", "na", "na", "na", "na", "na"],
+    "uditi-singh": ["nominated", "na", "na", "na", "na", "nominated", "nominated", "safe", "nominated", "nominated", "captain", "captain", "evicted", "na"],
+    "manish-goel": ["na", "na", "na", "na", "na", "na", "nominated", "safe", "nominated", "nominated", "left", "na", "na", "na"],
+    "nakul-dhull": ["na", "na", "na", "na", "na", "removed", "na", "na", "na", "na", "na", "na", "na", "na"],
   },
 };
 
@@ -11631,6 +11631,7 @@ const JOURNEY_CELL_LABELS = {
   evicted: "❌ Evicted",
   removed: "⛔ Removed",
   left: "⬅️ Left the house",
+  finalist: "🏆 Finalist — Ticket to Finale",
   na: "—",
 };
 
@@ -11680,6 +11681,22 @@ export const WEEK13_STATUS = {
   "mahhi-vij": ["Evicted — Week 13", "Evicted at the Weekend Ka Vaar in Episode 91 (Saturday 5 December 2026) — guest host Karan Johar announced her exit on low audience votes, a day after her emotional Family Week reunion with her children Tara, Khushi and Rajveer and ex-husband Jay Bhanushali. She was nominated in Week 13, confirmed in Monday's episode (30 November 2026)."],
   "gullu": ["Nominated — Week 13", "Nominated in Week 13 — confirmed in Monday's episode (30 November 2026); he was nominated in Week 12 too. Captain Kanika Mann is the only safe housemate."],
   "amrapali-dubey": ["Nominated — Week 13", "Nominated in Week 13 — confirmed in Monday's episode (30 November 2026); she was nominated in Week 12 too. Captain Kanika Mann is the only safe housemate."],
+};
+
+// Week 14 status (updated 14 December 2026). All seven remaining
+// housemates were nominated in Week 14 with no captain (Episode 93
+// coverage; Wikipedia nomination archive). Qazi Touqeer won the Ticket
+// to Finale, which cancelled his nomination and made him the first
+// finalist (India TV, Telegraph India, Pinkvilla). Kanika Mann was
+// evicted at the Weekend Ka Vaar (Saturday episode; India TV and
+// Telegraph India reported the exit, six remain).
+export const WEEK14_STATUS = {
+  "qazi-touqeer": ["Finalist — Ticket to Finale (Week 14)", "Nominated with all seven housemates in Week 14, then won the Ticket to Finale — his nomination was cancelled and he became the season's first confirmed finalist. Six housemates remain after Kanika Mann's Weekend Ka Vaar eviction."],
+  "scout": ["Nominated — Week 14", "Nominated in Week 14 with all seven remaining housemates — and, under his Episode 68 punishment, nominated for the rest of the season. He survived the Week 14 vote; Kanika Mann was evicted and six housemates remain."],
+  "gullu": ["Nominated — Week 14", "Nominated in Week 14 with all seven remaining housemates. He survived the Week 14 vote; Kanika Mann was evicted and six housemates remain."],
+  "yung-dsa": ["Nominated — Week 14", "Nominated in Week 14 with all seven remaining housemates, and a Ticket to Finale contender until Qazi Touqeer won it. He survived the Week 14 vote; Kanika Mann was evicted and six housemates remain."],
+  "amrapali-dubey": ["Nominated — Week 14", "Nominated in Week 14 with all seven remaining housemates, and a Ticket to Finale contender until Qazi Touqeer won it. She survived the Week 14 vote; Kanika Mann was evicted and six housemates remain."],
+  "arishfa-khan": ["Nominated — Week 14", "Nominated in Week 14 with all seven remaining housemates. She survived the Week 14 vote; Kanika Mann was evicted and six housemates remain."],
 };
 
 function renderRegistryProfiles(ids) {
@@ -11808,16 +11825,16 @@ function renderLoveStoryProfiles() {
   );
 }
 
-function renderStillStandingSection(eyebrow = "Still Standing", heading = "The seven still standing — Week 14") {
-  const order = ["kanika-mann", "qazi-touqeer", "scout", "gullu", "yung-dsa", "amrapali-dubey", "arishfa-khan"];
+function renderStillStandingSection(eyebrow = "Still Standing", heading = "The six still standing — after Week 14", finale = false) {
+  const order = finale ? ["qazi-touqeer", "scout", "gullu", "yung-dsa", "amrapali-dubey", "arishfa-khan"] : ["kanika-mann", "qazi-touqeer", "scout", "gullu", "yung-dsa", "amrapali-dubey", "arishfa-khan"];
   const profiles = order
     .map((id, i) => {
       const c = contestants.find((x) => x.id === id);
       if (!c) return "";
-      const st = WEEK13_STATUS[id] || ["In the house", ""];
+      const st = (finale ? WEEK14_STATUS[id] : WEEK13_STATUS[id]) || ["In the house", ""];
       const bio = [["Known for", c.role], ["From", c.city]];
       if (c.age) bio.push(["Age", String(c.age)]);
-      bio.push(["Week 13 status", st[0]]);
+      bio.push([finale ? "Week 14 status" : "Week 13 status", st[0]]);
       const bullets = [c.highlight, c.trend].filter(Boolean).map((b) => `<li>${b}</li>`).join("");
       return `
     <div class="bb-profile">
@@ -11836,14 +11853,17 @@ function renderStillStandingSection(eyebrow = "Still Standing", heading = "The s
     </div>`;
     })
     .join("");
-  return storySection(eyebrow, heading, `<p>Eighteen housemates have played this season; these seven are still in the house. One of them — ScoutOP — is nominated for the rest of the season. Week 13 ended with a double eviction: Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026). In Week 14 all seven are nominated — confirmed in the Episode 93 coverage — and no captain has been announced — Kanika Mann was the season's last captain, and her stint ended during Family Week.</p>` + profiles);
+  const intro = finale
+    ? `<p>Eighteen housemates have played this season; these <strong>six</strong> are still in the house after Week 14. Week 13 ended with a double eviction — Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026) — with captain Kanika Mann the only safe housemate. In Week 14 all seven remaining housemates were nominated and there was no captain; <strong>Qazi Touqeer won the Ticket to Finale</strong> and became the first finalist, and <strong>Kanika Mann was evicted</strong> at the Weekend Ka Vaar. ScoutOP remains nominated for the rest of the season under his Episode 68 punishment.</p>`
+    : `<p>Eighteen housemates have played this season; these seven are still in the house. One of them — ScoutOP — is nominated for the rest of the season. Week 13 ended with a double eviction: Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026). In Week 14 all seven are nominated — confirmed in the Episode 93 coverage — and no captain has been announced — Kanika Mann was the season's last captain, and her stint ended during Family Week.</p>`;
+  return storySection(eyebrow, heading, intro + profiles);
 }
 
 function renderJourneyStorySection() {
   return storySection(
     "Season Story",
-    "The season so far — eighteen entered, seven remain",
-    `<p>Bigg Boss 20 began with sixteen housemates, and two wild cards — Manish Goel and Nakul Dhull — joined in Week 5, taking the total to eighteen. Thirteen weeks in, <strong>seven housemates remain</strong>, and the exits tell the season's story: nine evictions, one removal and one medical exit, across five weeks in which nobody went home at all (Weeks 1, 5, 9, 10 and 11).</p>
+    "The season so far — eighteen entered, six remain",
+    `<p>Bigg Boss 20 began with sixteen housemates, and two wild cards — Manish Goel and Nakul Dhull — joined in Week 5, taking the total to eighteen. Fourteen weeks in, <strong>six housemates remain</strong>, and the exits tell the season's story: ten evictions, one removal and one medical exit, across five weeks in which nobody went home at all (Weeks 1, 5, 9, 10 and 11).</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -11861,11 +11881,12 @@ function renderJourneyStorySection() {
           <tr><td>Week 12</td><td><strong>Love Gill</strong></td><td>Evicted</td></tr>
           <tr><td>Week 13</td><td><strong>Mahhi Vij</strong></td><td>Evicted</td></tr>
           <tr><td>Week 13</td><td><strong>Uditi Singh</strong></td><td>Evicted</td></tr>
+          <tr><td>Week 14</td><td><strong>Kanika Mann</strong></td><td>Evicted — Qazi Touqeer won the Ticket to Finale and became the first finalist</td></tr>
         </tbody>
       </table>
     </div>
     <p style="margin-top:1rem;"><strong>The captaincy thread:</strong> Yung DSA (Week 1), Aasif Khan (Week 5) and Scout (Week 7) held the chair early; Mahhi Vij and Kanika Mann followed; Arishfa Khan captained in Week 10; <strong>Uditi Singh</strong> captained from Episode 74; and <strong>Kanika Mann</strong> took over on 27 November 2026 for her second stint. The season's harshest twist sits inside that thread: in Episode 68, ScoutOP was punished with nomination for the rest of the season and a bar on the captaincy — he has played every week since then with no safety net.</p>
-    <p><strong>Where the matrix stops:</strong> it covers Weeks 1–12. Week 13 is decided — a double eviction: Mahhi Vij in Episode 91 (5 December 2026) and Uditi Singh in Episode 92 (6 December 2026), and seven housemates remain; the Week 13 nominations were confirmed, with eight nominated and captain Kanika Mann the only one safe — on the <a href="/bigg-boss-20-voting-week-13/"><strong>Week 13 voting page</strong></a>.</p>`
+    <p><strong>The matrix is complete to Week 14.</strong> Week 13 was a double eviction — Mahhi Vij in Episode 91 (5 December 2026) and Uditi Singh in Episode 92 (6 December 2026) — with eight housemates nominated and captain Kanika Mann the only one safe. Week 14 nominated all seven remaining housemates with no captain; Qazi Touqeer won the Ticket to Finale, cancelling his nomination and becoming the first finalist, and Kanika Mann was evicted at the Weekend Ka Vaar, leaving six. See the <a href="/bigg-boss-20-voting-week-14/"><strong>Week 14 voting page</strong></a> and the <a href="/bigg-boss-20-eviction-week-14/"><strong>Week 14 eviction page</strong></a>.</p>`
   );
 }
 
@@ -11889,11 +11910,11 @@ function renderBiggBossJourneyPage(poll) {
     <section class="bb-leaderboard-section bb-journey">
       <div class="bb-section-head">
         <div>
-          <p class="eyebrow">Journey Matrix · Weeks 1–12</p>
+          <p class="eyebrow">Journey Matrix · Weeks 1–14</p>
           <h2>Safe, Nominated, Captain, Evicted — Every Housemate, Every Week</h2>
-          <p>How to read this matrix: <strong>🟢 Safe</strong> = in the house and not nominated that week · <strong>🔴 Nominated</strong> = on that week's nomination list · <strong>👑 Captain</strong> = captained the house that week · <strong>❌ Evicted</strong> / <strong>⛔ Removed</strong> = left the house that week · <strong>—</strong> = VisitBest's season records do not establish that week for that housemate, so nothing is claimed.</p>
-          <p>Two honest notes. First, the full nomination lists for Weeks 1–6 were not published consistently while the season's lives format was running (the same reason the hub's nomination archive starts at Week 7), so early-season cells are filled only where a record establishes them — an eviction, a captaincy, or a documented bottom-three. Second, Captain cells are marked only where our records tie a captaincy to one specific week: Yung DSA (Week 1), Aasif Khan (Week 5), Scout (Week 7) and Arishfa Khan (Week 10). Mahhi Vij (captain after Scout, until 28 October) and Kanika Mann (captain from 28 October) also served as captains; because their captaincies are not pinned to a single week in our records, their rows follow the nomination lists instead.</p>
-          <p>Manish Goel and Nakul Dhull entered as wild cards in Week 5, so their earlier weeks are blank by definition. Week 10 ended with no eviction, and Week 11 also ended with no vote eviction — Manish Goel left on medical grounds (severe leg injury) at the Weekend Ka Vaar of 21 November 2026. Week 12 ended with Love Gill's eviction at the Weekend Ka Vaar of 29 November 2026 (Episode 85). This page is updated weekly.</p>
+          <p>How to read this matrix: <strong>🟢 Safe</strong> = in the house and not nominated that week · <strong>🔴 Nominated</strong> = on that week's nomination list · <strong>👑 Captain</strong> = captained the house that week · <strong>🏆 Finalist — Ticket to Finale</strong> = won the Ticket to Finale that week (Week 14: Qazi Touqeer, whose nomination was cancelled) · <strong>❌ Evicted</strong> / <strong>⛔ Removed</strong> = left the house that week · <strong>—</strong> = VisitBest's season records do not establish that week for that housemate, so nothing is claimed.</p>
+          <p>Two honest notes. First, the full nomination lists for Weeks 1–6 were not published consistently while the season's lives format was running (the same reason the hub's nomination archive starts at Week 7), so early-season cells are filled only where a record establishes them — an eviction, a captaincy, or a documented bottom-three. Second, Captain cells are marked only where our records tie a captaincy to one specific week: Yung DSA (Week 1), Aasif Khan (Week 5), Scout (Week 7), Arishfa Khan (Week 10), Uditi Singh (Weeks 11–12) and Kanika Mann (Week 13, the season's last captain). Mahhi Vij (captain after Scout, until 28 October) also served as captain; because that captaincy is not pinned to a single week in our records, her row follows the nomination lists instead.</p>
+          <p>Manish Goel and Nakul Dhull entered as wild cards in Week 5, so their earlier weeks are blank by definition. Week 10 ended with no eviction, and Week 11 also ended with no vote eviction — Manish Goel left on medical grounds (severe leg injury) at the Weekend Ka Vaar of 21 November 2026. Week 12 ended with Love Gill's eviction at the Weekend Ka Vaar of 29 November 2026 (Episode 85). Week 13 was a double eviction — Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026) — with captain Kanika Mann the only safe housemate among nine. Week 14 nominated all seven remaining housemates with no captain; Qazi Touqeer won the Ticket to Finale and became the first finalist, and Kanika Mann was evicted at the Weekend Ka Vaar, leaving six housemates. This page is updated weekly.</p>
         </div>
       </div>
       <div class="table-scroll">
@@ -11918,7 +11939,7 @@ function renderBiggBossJourneyPage(poll) {
       <p>Sources: VisitBest's own <a href="/bigg-boss-20-voting/">Weekly Voting Hub</a> (nomination and elimination archives) and the <a href="/bigg-boss-20-contestants/">contestant records</a> on this site. Reported-but-unaired developments are never entered in this matrix — cells change only after events are confirmed on air. For this week's Open Polls, see the <a href="/bigg-boss-20-voting/">voting hub</a>.</p>
     </section>
 
-    ${renderStillStandingSection()}
+    ${renderStillStandingSection("Still Standing", "The six still standing — after Week 14", true)}
 
     ${renderJourneyStorySection()}
 
