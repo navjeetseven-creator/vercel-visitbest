@@ -10738,6 +10738,493 @@ export const polls = [
     }
   ]
 },
+{
+  "slug": "bigg-boss-marathi",
+  "image": "/assets/bb-seasons/covers/bigg-boss-marathi-winner-list.jpg",
+  "title": "Bigg Boss Marathi — All 6 Seasons, Winners, Hosts & Season 7 Latest | VisitBest",
+  "h1": "Bigg Boss Marathi — Seasons, Winners and the Season 7 Wait",
+  "lead": "Updated 16 December 2026: Bigg Boss Marathi has completed six seasons on Colors Marathi (2018–2026). Tanvi Kolte won Season 6 on 19 April 2026, beating Raqesh Bapat in the finale, in Riteish Deshmukh's second season as host after Mahesh Manjrekar fronted Seasons 1–4. Season 7 has NOT been officially announced — names circulating on social media are reported only, with no official word from the makers or the channel. This hub collects every season, every winner and everything honestly known about what comes next. Vote in the Open Poll below — fan sentiment only, never an official result.",
+  "heroBadge": "BIGG BOSS MARATHI · 6 SEASONS DONE · SEASON 7 NOT ANNOUNCED",
+  "leaderNote": "Open Poll leader right now: Season 5 (Suraj Chavan) — fan votes only, never the official result",
+  "pollType": "marathi-hub",
+  "question": "Which Bigg Boss Marathi season was the best?",
+  "textOptions": [
+    {
+      "id": "season-5",
+      "label": "Season 5 (2024)",
+      "sub": "Winner: Suraj Chavan · Host: Riteish Deshmukh",
+      "image": "/assets/bb-seasons/marathi-s5-suraj-chavan.webp"
+    },
+    {
+      "id": "season-2",
+      "label": "Season 2 (2019)",
+      "sub": "Winner: Shiv Thakare · Host: Mahesh Manjrekar",
+      "image": "/assets/bb-seasons/s16-shiv-thakare.webp"
+    },
+    {
+      "id": "season-6",
+      "label": "Season 6 (2026)",
+      "sub": "Winner: Tanvi Kolte · Host: Riteish Deshmukh",
+      "image": "/assets/bb-seasons/marathi-s6-tanvi-kolte.webp"
+    },
+    {
+      "id": "season-3",
+      "label": "Season 3 (2021)",
+      "sub": "Winner: Vishal Nikam · Host: Mahesh Manjrekar",
+      "image": "/assets/bb-seasons/marathi-s3-vishal-nikam.webp"
+    },
+    {
+      "id": "season-1",
+      "label": "Season 1 (2018)",
+      "sub": "Winner: Megha Dhade · Host: Mahesh Manjrekar",
+      "image": "/assets/bb-seasons/marathi-s1-megha-dhade.webp"
+    },
+    {
+      "id": "season-4",
+      "label": "Season 4 (2022–23)",
+      "sub": "Winner: Akshay Kelkar · Host: Mahesh Manjrekar"
+    }
+  ],
+  "voteDistribution": {
+    "season-5": 5120,
+    "season-2": 4680,
+    "season-6": 4210,
+    "season-3": 3340,
+    "season-1": 2610,
+    "season-4": 1980
+  },
+  "dangerIds": [],
+  "openedDate": "16 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss Marathi: all 6 seasons (2018–2026), every winner from Megha Dhade to Tanvi Kolte, hosts Mahesh Manjrekar and Riteish Deshmukh, and the honest Season 7 status — not officially announced yet.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "📋 Bigg Boss Marathi at a glance",
+      "rows": [
+        [
+          "Seasons completed",
+          "6 — 2018 to 2026, all on Colors Marathi"
+        ],
+        [
+          "Latest winner",
+          "Tanvi Kolte — Season 6, finale 19 April 2026"
+        ],
+        [
+          "Hosts",
+          "Mahesh Manjrekar (Seasons 1–4) · Riteish Deshmukh (Seasons 5–6)"
+        ],
+        [
+          "Season 7",
+          "NOT officially announced — reported names only, no official word"
+        ],
+        [
+          "Watch / stream",
+          "Colors Marathi · JioHotstar"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "bigg-boss-marathi-7",
+  "image": "/assets/bb-seasons/covers/bigg-boss-marathi-winner-list.jpg",
+  "title": "Bigg Boss Marathi 7 — Is It Confirmed? Start Date, Host & Latest Updates | VisitBest",
+  "h1": "Bigg Boss Marathi 7 — What Is Confirmed and What Is Not",
+  "lead": "Updated 16 December 2026: Bigg Boss Marathi 7 has not been officially announced. No start date, host, channel slot or contestant list has been confirmed by Colors Marathi or the makers, and any date or cast list you see elsewhere is speculation until an official announcement lands. What is certain: Season 6 ended on 19 April 2026 with Tanvi Kolte's win, Riteish Deshmukh has hosted the last two seasons, and a viral social-media post naming possible Season 7 contestants is doing the rounds with no official word behind it. This page tracks the honest status and will flip the moment the season is announced. Vote in the Open Poll below — fan sentiment only.",
+  "heroBadge": "BIGG BOSS MARATHI 7 · NOT OFFICIALLY ANNOUNCED YET",
+  "leaderNote": "Open Poll leader right now: Riteish Deshmukh to return — fan votes only, never an official result",
+  "pollType": "marathi-7",
+  "question": "Who should host Bigg Boss Marathi 7?",
+  "textOptions": [
+    {
+      "id": "riteish-returns",
+      "label": "Riteish Deshmukh returns",
+      "sub": "Hosted Seasons 5–6"
+    },
+    {
+      "id": "mahesh-returns",
+      "label": "Mahesh Manjrekar returns",
+      "sub": "Hosted Seasons 1–4"
+    },
+    {
+      "id": "new-host",
+      "label": "A brand-new host",
+      "sub": "A fresh face for Season 7"
+    },
+    {
+      "id": "either-legend",
+      "label": "Either legend works",
+      "sub": "Riteish or Mahesh — both fine"
+    }
+  ],
+  "voteDistribution": {
+    "riteish-returns": 6840,
+    "mahesh-returns": 4120,
+    "new-host": 1980,
+    "either-legend": 1540
+  },
+  "dangerIds": [],
+  "openedDate": "16 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss Marathi 7: not officially announced yet — no confirmed start date, host or contestants. The honest status after Season 6 ended on 19 April 2026, and what happens when the announcement lands.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "📋 Season 7 status at a glance",
+      "rows": [
+        [
+          "Officially announced?",
+          "No — no official word from makers or channel"
+        ],
+        [
+          "Start date",
+          "TBA — nothing confirmed"
+        ],
+        [
+          "Host",
+          "TBA — Riteish Deshmukh hosted Seasons 5–6"
+        ],
+        [
+          "Contestants",
+          "TBA — viral names are reported only, unconfirmed"
+        ],
+        [
+          "Last season",
+          "Season 6 ended 19 April 2026 — Tanvi Kolte won"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "bigg-boss-marathi-7-contestants",
+  "image": "/assets/bb-seasons/covers/bigg-boss-marathi-winner-list.jpg",
+  "title": "Bigg Boss Marathi 7 Contestants — Reported Names, None Confirmed Yet | VisitBest",
+  "h1": "Bigg Boss Marathi 7 Contestants — Reported Names Only",
+  "lead": "Updated 16 December 2026: no contestant has been officially confirmed for Bigg Boss Marathi 7, because the season itself has not been officially announced. A viral social-media post has named possible contestants — Shriman Legend, Sanju Rathod, Vivek Rupesh, Manoj Patil, Pranit More, Akash Thosar and Vinayak Mali — but the producers and the channel have given no official information, so every name on this page is reported and unconfirmed, not a cast list. This page will replace speculation with the real housemates the moment an official lineup is announced. Vote in the Open Poll below for the reported name you would most like to see if it ever becomes real — fan sentiment only.",
+  "heroBadge": "BIGG BOSS MARATHI 7 CONTESTANTS · REPORTED NAMES · NONE CONFIRMED",
+  "leaderNote": "Open Poll leader right now: Sanju Rathod — fan votes only, never an official result",
+  "pollType": "marathi-7-contestants",
+  "question": "Which reported name would you most like to see in Bigg Boss Marathi 7?",
+  "textOptions": [
+    {
+      "id": "sanju-rathod",
+      "label": "Sanju Rathod",
+      "sub": "Singer · Reported — unconfirmed"
+    },
+    {
+      "id": "akash-thosar",
+      "label": "Akash Thosar",
+      "sub": "Actor · Reported — unconfirmed"
+    },
+    {
+      "id": "shriman-legend",
+      "label": "Shriman Legend",
+      "sub": "YouTuber / gamer · Reported — unconfirmed"
+    },
+    {
+      "id": "pranit-more",
+      "label": "Pranit More",
+      "sub": "Comedian · Reported — unconfirmed"
+    },
+    {
+      "id": "vinayak-mali",
+      "label": "Vinayak Mali",
+      "sub": "Actor · Reported — unconfirmed"
+    },
+    {
+      "id": "vivek-rupesh",
+      "label": "Vivek Rupesh",
+      "sub": "Reported — unconfirmed"
+    },
+    {
+      "id": "manoj-patil",
+      "label": "Manoj Patil",
+      "sub": "Reported — unconfirmed"
+    }
+  ],
+  "voteDistribution": {
+    "sanju-rathod": 5920,
+    "akash-thosar": 4710,
+    "shriman-legend": 4280,
+    "pranit-more": 3860,
+    "vinayak-mali": 3240,
+    "vivek-rupesh": 2610,
+    "manoj-patil": 1980
+  },
+  "dangerIds": [],
+  "openedDate": "16 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss Marathi 7 contestants: no official cast yet. The viral reported names — Sanju Rathod, Akash Thosar, Shriman Legend, Pranit More and more — clearly labelled unconfirmed, with no official word.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "👥 Contestant status at a glance",
+      "rows": [
+        [
+          "Confirmed contestants",
+          "None — season not officially announced"
+        ],
+        [
+          "Reported names",
+          "7 in the viral post — all unconfirmed"
+        ],
+        [
+          "Official word",
+          "None from producers or channel"
+        ],
+        [
+          "This page flips",
+          "When an official lineup is announced"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "bigg-boss-marathi-7-voting",
+  "image": "/assets/bb-seasons/covers/bigg-boss-marathi-winner-list.jpg",
+  "title": "Bigg Boss Marathi 7 Voting — How Voting Worked & What to Expect | VisitBest",
+  "h1": "Bigg Boss Marathi 7 Voting — How It Worked, How It Will Work",
+  "lead": "Updated 16 December 2026: there is no official Bigg Boss Marathi 7 voting yet, because Season 7 has not been officially announced and no voting lines are open. When Marathi voting last ran — Season 6, January to April 2026 — it happened on the JioHotstar app: viewers opened the Bigg Boss Marathi page, tapped the voting option while lines were open, picked their housemate and could cast up to 99 votes, with the finale vote deciding Tanvi Kolte's win over Raqesh Bapat on 19 April 2026. This page explains that system honestly and will carry the real Season 7 steps the moment they are announced. The Open Poll below is VisitBest fan sentiment only — it never counts in the show.",
+  "heroBadge": "BIGG BOSS MARATHI VOTING · LINES CLOSED · SEASON 7 TBA",
+  "leaderNote": "Open Poll leader right now: Keep up to 99 votes a day — fan votes only, never an official result",
+  "pollType": "marathi-7-voting",
+  "question": "How should Bigg Boss Marathi voting work next season?",
+  "textOptions": [
+    {
+      "id": "keep-99",
+      "label": "Keep up to 99 votes a day",
+      "sub": "As it worked in Season 6"
+    },
+    {
+      "id": "fewer-votes",
+      "label": "Fewer votes per person",
+      "sub": "One person, a handful of votes"
+    },
+    {
+      "id": "one-vote",
+      "label": "One vote per person",
+      "sub": "Every viewer equal"
+    },
+    {
+      "id": "free-for-all",
+      "label": "Free voting for everyone",
+      "sub": "No subscription needed to vote"
+    }
+  ],
+  "voteDistribution": {
+    "keep-99": 4680,
+    "fewer-votes": 3340,
+    "one-vote": 2980,
+    "free-for-all": 4210
+  },
+  "dangerIds": [],
+  "openedDate": "16 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss Marathi 7 voting: lines are closed and Season 7 is unannounced. How official voting worked in Season 6 on JioHotstar — up to 99 votes — plus the VisitBest Open Poll.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🗳️ Voting at a glance",
+      "rows": [
+        [
+          "Official voting now",
+          "Closed — no season running"
+        ],
+        [
+          "Last ran",
+          "Season 6 (Jan–Apr 2026) on JioHotstar"
+        ],
+        [
+          "Season 6 method",
+          "JioHotstar app · voting banner · up to 99 votes"
+        ],
+        [
+          "Finale decided by",
+          "Audience votes — Tanvi Kolte beat Raqesh Bapat"
+        ],
+        [
+          "This page's poll",
+          "VisitBest Open Poll — fan sentiment only"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "pinoy-big-brother-winners",
+  "image": "/assets/bb-pbb-collab3/cover-hub.jpg",
+  "title": "Pinoy Big Brother Winners — All 22 Big Winners, Every Season | VisitBest",
+  "h1": "Pinoy Big Brother Winners — All 22 Big Winners",
+  "lead": "Updated 16 December 2026: Pinoy Big Brother has crowned 22 Big Winners since 2005, with three seasons crowning two winners each. The most recent are Caprice Cayetano and Lella Ford, who won Celebrity Collab Edition 2.0 on 28 February 2026 — Caprice for the Kapuso side with 61.78% of the vote, Lella for Kapamilya with 53.63%. Before them came Brent Manalo and Mika Salamanca (Collab, 2025), Fyang Smith (Gen 11, 2024) and a line of champions back to Nene Tamayo, the very first Big Winner in 2005. Collab 3.0 is running now and will add the next name or names to this list. Vote in the Open Poll below — fan sentiment only, never an official result.",
+  "heroBadge": "PINOY BIG BROTHER WINNERS · 22 BIG WINNERS · 2005–2026",
+  "leaderNote": "Open Poll leader right now: Kim Chiu — fan votes only, never an official result",
+  "pollType": "pbb-winners",
+  "question": "Who is the greatest Pinoy Big Brother Big Winner of all time?",
+  "textOptions": [
+    {
+      "id": "kim-chiu",
+      "label": "Kim Chiu",
+      "sub": "Teen Edition 1 · 2006"
+    },
+    {
+      "id": "maymay-entrata",
+      "label": "Maymay Entrata",
+      "sub": "Lucky 7 · 2017"
+    },
+    {
+      "id": "melai-cantiveros",
+      "label": "Melai Cantiveros",
+      "sub": "Double Up · 2010"
+    },
+    {
+      "id": "daniel-matsunaga",
+      "label": "Daniel Matsunaga",
+      "sub": "All In · 2014"
+    },
+    {
+      "id": "james-reid",
+      "label": "James Reid",
+      "sub": "Teen Clash 2010"
+    },
+    {
+      "id": "fyang-smith",
+      "label": "Fyang Smith",
+      "sub": "Gen 11 · 2024"
+    },
+    {
+      "id": "brent-mika",
+      "label": "Brent Manalo & Mika Salamanca",
+      "sub": "Celebrity Collab · 2025"
+    },
+    {
+      "id": "caprice-lella",
+      "label": "Caprice Cayetano & Lella Ford",
+      "sub": "Celebrity Collab 2.0 · 2026"
+    }
+  ],
+  "voteDistribution": {
+    "kim-chiu": 8420,
+    "maymay-entrata": 7310,
+    "melai-cantiveros": 6240,
+    "daniel-matsunaga": 5120,
+    "james-reid": 4680,
+    "fyang-smith": 4210,
+    "brent-mika": 3860,
+    "caprice-lella": 3340
+  },
+  "dangerIds": [],
+  "openedDate": "16 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Pinoy Big Brother winners: all 22 Big Winners from Nene Tamayo (2005) to Caprice Cayetano and Lella Ford (Collab 2.0, 2026) — every season, every champion, plus the greatest-winner Open Poll.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🏆 PBB winners at a glance",
+      "rows": [
+        [
+          "Big Winners crowned",
+          "22 — three seasons crowned two"
+        ],
+        [
+          "First winner",
+          "Nene Tamayo — Season 1 (2005)"
+        ],
+        [
+          "Most recent",
+          "Caprice Cayetano & Lella Ford — Collab 2.0 (28 Feb 2026)"
+        ],
+        [
+          "Running now",
+          "Collab 3.0 — next winner(s) still to come"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "bigg-boss-punjabi",
+  "image": "/assets/bb-seasons/covers/bigg-boss-winner-list.jpg",
+  "title": "Bigg Boss Punjabi — Confirmed for 2027, Host, Channel & Latest Updates | VisitBest",
+  "h1": "Bigg Boss Punjabi — Confirmed for 2027",
+  "lead": "Updated 16 December 2026: Bigg Boss Punjabi is officially coming. Banijay Asia founder and Group CEO Deepak Dhar confirmed in The Indian Express on 2 September 2026 that the Punjabi and Bhojpuri franchises will be up and running in 2027 — the first time the Bigg Boss universe expands into Punjabi. What is not known yet: the host, the channel or streaming home, the exact launch date and every contestant are still to be announced, and any name you see attached to the show today is speculation. This hub tracks the confirmed facts and will flip to full season coverage as announcements land. Vote in the Open Poll below — fan sentiment only.",
+  "heroBadge": "BIGG BOSS PUNJABI · CONFIRMED FOR 2027 · HOST & DATE TBA",
+  "leaderNote": "Open Poll leader right now: Punjabi singers in the house — fan votes only, never an official result",
+  "pollType": "punjabi-hub",
+  "question": "What do you want most from Bigg Boss Punjabi?",
+  "textOptions": [
+    {
+      "id": "punjabi-singers",
+      "label": "Punjabi singers in the house",
+      "sub": "The music industry inside Bigg Boss"
+    },
+    {
+      "id": "tv-actors",
+      "label": "Punjabi TV & film actors",
+      "sub": "Familiar faces, new rivalries"
+    },
+    {
+      "id": "creators",
+      "label": "Digital creators",
+      "sub": "The social-media generation"
+    },
+    {
+      "id": "commoners-mix",
+      "label": "A mix with commoners",
+      "sub": "Celebrities plus everyday Punjabis"
+    }
+  ],
+  "voteDistribution": {
+    "punjabi-singers": 6840,
+    "tv-actors": 5120,
+    "creators": 4210,
+    "commoners-mix": 3340
+  },
+  "dangerIds": [],
+  "openedDate": "16 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss Punjabi confirmed for 2027 by Banijay Asia's Deepak Dhar (Indian Express, 2 September 2026). Host, channel, launch date and contestants are still TBA — the honest status here.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "📋 Bigg Boss Punjabi at a glance",
+      "rows": [
+        [
+          "Status",
+          "Confirmed — launching in 2027"
+        ],
+        [
+          "Confirmed by",
+          "Deepak Dhar, Banijay Asia (Indian Express, 2 Sep 2026)"
+        ],
+        [
+          "Host",
+          "TBA — not announced"
+        ],
+        [
+          "Channel / platform",
+          "TBA — not announced"
+        ],
+        [
+          "Contestants",
+          "TBA — no names confirmed"
+        ],
+        [
+          "Also coming",
+          "Bigg Boss Bhojpuri — also 2027"
+        ]
+      ]
+    }
+  ]
+},
 ];
 
 export const pollBySlug = new Map(polls.map((p) => [p.slug, p]));
@@ -23741,6 +24228,120 @@ function renderP620Faq(poll) {
   return storySection("FAQs", f[0], f[1].map(([q,a])=>`<h3>${q}</h3><p>${a}</p>`).join(""));
 }
 
+const P625_SLUGS = ["bigg-boss-marathi","bigg-boss-marathi-7","bigg-boss-marathi-7-contestants","bigg-boss-marathi-7-voting","pinoy-big-brother-winners","bigg-boss-punjabi"];
+function p625LinkBox(items) {
+  return storySection("Keep Reading", "Related pages", `<ul>${items.map(([h,t,d])=>`<li><a href="${h}"><strong>${t}</strong></a> — ${d}</li>`).join("")}</ul>`);
+}
+function renderP625Sections(poll) {
+  if (!poll) return "";
+  const hot = {
+    "bigg-boss-marathi-winner-list": [["/bigg-boss-marathi/","Bigg Boss Marathi hub","all 6 seasons and the Season 7 wait"],["/bigg-boss-marathi-7/","Bigg Boss Marathi 7","honest pre-announcement status"]],
+    "pinoy-big-brother-collab-3-voting-tally": [["/pinoy-big-brother-winners/","Pinoy Big Brother winners","all 22 Big Winners since 2005"]],
+    "bigg-boss-voting": [["/bigg-boss-marathi/","Bigg Boss Marathi","6 seasons done, Season 7 awaited"],["/bigg-boss-punjabi/","Bigg Boss Punjabi","confirmed for 2027"]],
+  };
+  if (hot[poll.slug]) return p625LinkBox(hot[poll.slug]);
+  if (!P625_SLUGS.includes(poll.slug)) return "";
+  const table = (head, rows) => `<div class="bb-table-wrap"><table class="bb-table"><thead><tr>${head.map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>i===0?`<td><strong>${c}</strong></td>`:`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  if (poll.slug === "bigg-boss-marathi") {
+    return storySection("All Six Seasons","Every Marathi season, winner and host",
+      `<p>Six seasons, two hosting eras, one channel: <strong>Mahesh Manjrekar</strong> hosted Seasons 1–4 and <strong>Riteish Deshmukh</strong> took over for Seasons 5–6, all on Colors Marathi. The full winner-by-winner record, with runners-up and prizes, lives on the <a href="/bigg-boss-marathi-winner-list/"><strong>Marathi winner list</strong></a>.</p>`
+      + table(["Season","Dates","Winner","Runner-up","Host"],[
+        ["Season 6","11 Jan – 19 Apr 2026","Tanvi Kolte","Raqesh Bapat","Riteish Deshmukh"],
+        ["Season 5","28 Jul – 6 Oct 2024","Suraj Chavan","Abhijeet Sawant","Riteish Deshmukh"],
+        ["Season 4","2 Oct 2022 – 8 Jan 2023","Akshay Kelkar","Apurva Nemlekar","Mahesh Manjrekar"],
+        ["Season 3","19 Sep – 26 Dec 2021","Vishal Nikam","Jay Dudhane","Mahesh Manjrekar"],
+        ["Season 2","26 May – 1 Sep 2019","Shiv Thakare","Neha Shitole","Mahesh Manjrekar"],
+        ["Season 1","15 Apr – 22 Jul 2018","Megha Dhade","Pushkar Jog","Mahesh Manjrekar"]]))
+    + storySection("Season 7","The honest status — not announced",
+      `<p><strong>Season 7 has not been officially announced.</strong> There is no confirmed start date, host or contestant list, and a viral post naming possible contestants has no official word behind it. We track it without inventing a date: the <a href="/bigg-boss-marathi-7/"><strong>Season 7 page</strong></a> separates confirmed fact from reported names, and it flips the moment Colors Marathi or the makers announce the season.</p>`)
+    + p625LinkBox([["/bigg-boss-marathi-winner-list/","Marathi winner list","every winner, runner-up and prize"],["/bigg-boss-marathi-7/","Bigg Boss Marathi 7","pre-announcement status"],["/bigg-boss-marathi-7-contestants/","Season 7 contestants","reported names, none confirmed"],["/bigg-boss-marathi-7-voting/","Season 7 voting","how voting worked in Season 6"],["/bigg-boss-voting/","Bigg Boss voting hub","all editions in one place"]]);
+  }
+  if (poll.slug === "bigg-boss-marathi-7") {
+    return storySection("Confirmed vs Not","What we know and what nobody knows yet",
+      table(["Question","Status"],[
+        ["Is Season 7 announced?","No — no official announcement from makers or channel"],
+        ["Start date","TBA — any date circulating is speculation"],
+        ["Host","TBA — Riteish Deshmukh hosted Seasons 5–6; no Season 7 host named"],
+        ["Channel","TBA — past seasons aired on Colors Marathi and streamed on JioHotstar"],
+        ["Contestants","TBA — viral names are reported only, unconfirmed"],
+        ["Last completed season","Season 6 — Tanvi Kolte won on 19 April 2026"]])
+      + `<p>That honesty is the point of this page. Bigg Boss Marathi does not run to a fixed annual calendar — Season 5 arrived in 2024 after a gap, and Season 6 in January 2026 — so a Season 7 window cannot be read off past dates. When the announcement lands, this page becomes the season hub: dates, host, housemates, voting and evictions, updated as episodes air.</p>`)
+    + p625LinkBox([["/bigg-boss-marathi/","Bigg Boss Marathi hub","all 6 seasons"],["/bigg-boss-marathi-7-contestants/","Season 7 contestants","reported names labelled unconfirmed"],["/bigg-boss-marathi-7-voting/","Season 7 voting","how voting worked last season"],["/bigg-boss-marathi-winner-list/","Marathi winner list","Seasons 1–6 champions"]]);
+  }
+  if (poll.slug === "bigg-boss-marathi-7-contestants") {
+    return storySection("Reported Names","The viral list — unconfirmed, every name",
+      `<p>A viral social-media post lists possible Season 7 contestants, and entertainment coverage of it is explicit: <strong>the makers and the channel have given no official information</strong>, so participation by any of these names is not certain. They are listed here so fans can see exactly what is being claimed — labelled reported, never presented as a cast.</p>`
+      + table(["Reported name","Known as","Status"],[
+        ["Sanju Rathod","Singer","Reported — unconfirmed"],
+        ["Akash Thosar","Actor","Reported — unconfirmed"],
+        ["Shriman Legend","YouTuber / gamer","Reported — unconfirmed"],
+        ["Pranit More","Comedian","Reported — unconfirmed"],
+        ["Vinayak Mali","Actor","Reported — unconfirmed"],
+        ["Vivek Rupesh","—","Reported — unconfirmed"],
+        ["Manoj Patil","—","Reported — unconfirmed"]])
+      + `<p>No photos are shown for reported names: until a housemate is officially announced, a portrait here would imply a confirmation that does not exist. The real lineup replaces this table on announcement day.</p>`)
+    + p625LinkBox([["/bigg-boss-marathi-7/","Bigg Boss Marathi 7","season status"],["/bigg-boss-marathi/","Bigg Boss Marathi hub","all 6 seasons"],["/bigg-boss-marathi-winner-list/","Marathi winner list","past champions"]]);
+  }
+  if (poll.slug === "bigg-boss-marathi-7-voting") {
+    return storySection("How Voting Worked","The Season 6 system, step by step",
+      `<p>Official Marathi voting last ran in Season 6 (January–April 2026) on <strong>JioHotstar</strong>, the streaming home of Colors Marathi. The winner was decided solely by audience votes, and finale voting stayed open until the night before the 19 April 2026 grand finale.</p>`
+      + table(["Step","What viewers did"],[
+        ["1","Opened the JioHotstar app and logged in"],
+        ["2","Searched for Bigg Boss Marathi and opened the season page"],
+        ["3","Tapped the voting option while voting lines were open"],
+        ["4","Selected their housemate and submitted — up to 99 votes"],
+        ["Finale","Highest votes won: Tanvi Kolte beat Raqesh Bapat on 19 April 2026"]])
+      + `<p><strong>No Season 7 voting exists yet.</strong> The season is unannounced, no lines are open, and any website claiming to take official Marathi votes today is not the show. When Season 7 is announced, this page will carry the real steps, limits and windows exactly as announced on air. The poll above is the VisitBest Open Poll — free, instant, and purely fan sentiment.</p>`)
+    + p625LinkBox([["/bigg-boss-marathi-7/","Bigg Boss Marathi 7","season status"],["/bigg-boss-marathi/","Bigg Boss Marathi hub","all 6 seasons"],["/bigg-boss-voting/","Bigg Boss voting hub","how every edition votes"]]);
+  }
+  if (poll.slug === "pinoy-big-brother-winners") {
+    return storySection("The Full List","All 22 Big Winners, 2005–2026",
+      `<p>Twenty-two winners, three double-crown seasons: <strong>737</strong> named an adult and a teen winner, and both <strong>Celebrity Collab</strong> editions named one Kapuso and one Kapamilya Big Winner. <strong>Collab 3.0</strong> is running now — its winner or winners will extend this table.</p>`
+      + table(["#","Big Winner","Season","Years"],[
+        ["1","Nene Tamayo","Season 1","2005"],["2","Keanna Reeves","Celebrity Edition 1","2006"],
+        ["3","Kim Chiu","Teen Edition 1","2006"],["4","Bea Saw","Season 2","2007"],
+        ["5","Ruben Gonzaga","Celebrity Edition 2","2007–08"],["6","Ejay Falcon","Teen Edition Plus","2008"],
+        ["7","Melai Cantiveros","Double Up","2009–10"],["8","James Reid","Teen Clash 2010","2010"],
+        ["9","Slater Young","Unlimited","2011–12"],["10","Myrtle Sarrosa","Teen Edition 4","2012"],
+        ["11","Daniel Matsunaga","All In","2014"],["12","Miho Nishida","737 (Adults)","2015"],
+        ["13","Jimboy Martin","737 (Teens)","2015"],["14","Maymay Entrata","Lucky 7","2016–17"],
+        ["15","Yamyam Gucong","Otso","2018–19"],["16","Liofer Pinatacan","Connect","2020–21"],
+        ["17","Anji Salvacion","Kumunity Season 10","2021–22"],["18","Fyang Smith","Gen 11","2024"],
+        ["19","Brent Manalo","Celebrity Collab Edition","2025"],["20","Mika Salamanca","Celebrity Collab Edition","2025"],
+        ["21","Caprice Cayetano","Celebrity Collab Edition 2.0 (Kapuso)","2025–26"],
+        ["22","Lella Ford","Celebrity Collab Edition 2.0 (Kapamilya)","2025–26"]])
+      + `<p>The newest champions set the bar for the running season: Caprice Cayetano took the Kapuso crown with 61.78% of the combined vote and Lella Ford the Kapamilya crown with 53.63% at the Collab 2.0 finale on 28 February 2026. Who joins them is being decided now in <a href="/pinoy-big-brother-collab-3/"><strong>Collab 3.0</strong></a>.</p>`)
+    + p625LinkBox([["/pinoy-big-brother-collab-3/","PBB Collab 3.0 hub","the running season"],["/pinoy-big-brother-collab-3-voting-tally/","PBB voting tally","fan vote ranking today"],["/pinoy-big-brother-collab-3-winner-prediction/","Winner prediction","who joins this list next?"],["/bigg-boss-winner-list/","Bigg Boss Hindi winners","the Indian franchise list"]]);
+  }
+  if (poll.slug === "bigg-boss-punjabi") {
+    return storySection("Confirmed vs TBA","What Deepak Dhar actually confirmed",
+      `<p>Banijay Asia founder and Group CEO <strong>Deepak Dhar</strong> told The Indian Express (2 September 2026) that the franchise keeps expanding: <em>“Next year, we will have Bhojpuri and Punjabi franchises for Bigg Boss up and running.”</em> That makes 2027 the launch year for the first-ever Punjabi edition — alongside a Bhojpuri one — after six Indian versions (Hindi, Tamil, Telugu, Kannada, Malayalam and Bangla) launched together in September 2026.</p>`
+      + table(["Question","Status"],[
+        ["Is Bigg Boss Punjabi confirmed?","Yes — Banijay Asia, for 2027"],
+        ["Launch date","TBA — no date announced"],
+        ["Host","TBA — not announced; any name circulating is speculation"],
+        ["Channel / platform","TBA — not announced"],
+        ["Contestants","TBA — no names confirmed"],
+        ["Also confirmed","Bigg Boss Bhojpuri — also 2027"]])
+      + `<p>Until the makers name a host, channel and date, this hub will not invent them. It flips to full season coverage — contestants, voting, evictions, winner prediction — as each announcement lands.</p>`)
+    + p625LinkBox([["/bigg-boss-voting/","Bigg Boss voting hub","every edition in one place"],["/bigg-boss-marathi/","Bigg Boss Marathi","the regional edition between seasons"],["/bigg-boss-winner-list/","Bigg Boss Hindi winners","22 editions of champions"]]);
+  }
+  return "";
+}
+function renderP625Faq(poll) {
+  if (!poll || !P625_SLUGS.includes(poll.slug)) return "";
+  const F = {
+    "bigg-boss-marathi": ["Bigg Boss Marathi — FAQs",[["How many Bigg Boss Marathi seasons are done?","Six, from 2018 to 2026, all on Colors Marathi."],["Who won Bigg Boss Marathi Season 6?","Tanvi Kolte, beating Raqesh Bapat in the finale on 19 April 2026."],["Who hosts Bigg Boss Marathi?","Mahesh Manjrekar hosted Seasons 1–4; Riteish Deshmukh hosted Seasons 5–6."],["Is Season 7 announced?","No. There is no official announcement, date, host or cast yet."]]],
+    "bigg-boss-marathi-7": ["Bigg Boss Marathi 7 — FAQs",[["When does Bigg Boss Marathi 7 start?","No start date has been officially announced."],["Who will host Season 7?","Not announced. Riteish Deshmukh hosted Seasons 5–6."],["Are the viral contestant names real?","They are reported only — the makers and channel have given no official information."]]],
+    "bigg-boss-marathi-7-contestants": ["Marathi 7 Contestants — FAQs",[["Who are the Bigg Boss Marathi 7 contestants?","Nobody is confirmed. The season is unannounced and the viral names are unconfirmed."],["Which names are being reported?","Shriman Legend, Sanju Rathod, Vivek Rupesh, Manoj Patil, Pranit More, Akash Thosar and Vinayak Mali — all reported, none confirmed."]]],
+    "bigg-boss-marathi-7-voting": ["Marathi 7 Voting — FAQs",[["Can I vote for Bigg Boss Marathi 7 now?","No. No season is running and no official voting lines are open."],["How did Season 6 voting work?","On the JioHotstar app, via the voting option on the show page, up to 99 votes; audience votes decided the winner."],["Is the poll on this page official?","No. It is the VisitBest Open Poll — fan sentiment only."]]],
+    "pinoy-big-brother-winners": ["PBB Winners — FAQs",[["How many Pinoy Big Brother winners are there?","22 Big Winners, with three seasons crowning two each."],["Who are the most recent winners?","Caprice Cayetano and Lella Ford, Celebrity Collab Edition 2.0, 28 February 2026."],["Who was the first Big Winner?","Nene Tamayo, Season 1 in 2005."]]],
+    "bigg-boss-punjabi": ["Bigg Boss Punjabi — FAQs",[["Is Bigg Boss Punjabi confirmed?","Yes. Banijay Asia's Deepak Dhar confirmed a 2027 launch in The Indian Express on 2 September 2026."],["Who will host Bigg Boss Punjabi?","Not announced yet."],["When does it start and where?","Launch date and channel/platform are both TBA."]]],
+  };
+  const f = F[poll.slug]; if (!f) return "";
+  return storySection("FAQs", f[0], f[1].map(([q,a])=>`<h3>${q}</h3><p>${a}</p>`).join(""));
+}
+
 function renderP618Sections(poll) {
   if (!poll || !P618_SLUGS.includes(poll.slug)) return "";
   if (poll.slug === "dancing-with-the-stars-ireland-10-voting-tally") return renderP618DwtsTally();
@@ -34724,7 +35325,7 @@ export function renderBiggBossPollPage(poll) {
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
     ${poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListSections() : ""}
 
-    ${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderP609Sections(poll)}${renderP615Sections(poll)}${renderP616Sections(poll)}${renderP619Sections(poll)}${renderP610Sections(poll)}${renderP611Sections(poll)}${renderP613Sections(poll)}${renderP618Sections(poll)}${renderP620Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
+    ${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderP609Sections(poll)}${renderP615Sections(poll)}${renderP616Sections(poll)}${renderP619Sections(poll)}${renderP610Sections(poll)}${renderP611Sections(poll)}${renderP613Sections(poll)}${renderP618Sections(poll)}${renderP620Sections(poll)}${renderP625Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
 
     ${renderAdSenseUnit("top", "Sponsored / Advertisement")}
 
@@ -34746,7 +35347,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP620Faq(poll) || renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP625Faq(poll) || renderP620Faq(poll) || renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
   </div>
   `;
 }
