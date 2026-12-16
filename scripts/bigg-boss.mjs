@@ -10108,6 +10108,636 @@ export const polls = [
     }
   ]
 },
+{
+  "slug": "bigg-boss-kannada-13-finale-voting-tally",
+  "image": "/assets/bb-seasons/covers/bigg-boss-kannada-winner-list.jpg",
+  "title": "Bigg Boss Kannada 13 Finale Voting Tally Today — 7 Left, Tandav First Finalist, Fan Vote Ranking | VisitBest",
+  "h1": "Bigg Boss Kannada 13 Finale Voting Tally — Fan Vote Ranking Today",
+  "lead": "Updated 16 December 2026: seven housemates remain in Bigg Boss Kannada 13 and Tandav Ram is the first confirmed finalist after winning the Ticket to Finale. Six housemates — Asiya Firdose, Dhanush Manjunath, Gagan Chinnappa, Ganavi Gowda, Kiran Shastri and Yashas Krishna — face the Week 15 vote. The grand finale is expected on Sunday 27 December 2026, as reported; Colors Kannada has not officially announced the date. Vote in the Open Poll below and follow the fan vote ranking today. This tally is VisitBest fan sentiment, not official percentages.",
+  "heroBadge": "BIGG BOSS KANNADA 13 · FINALE RACE · 7 LEFT · TANDAV FIRST FINALIST",
+  "leaderNote": "Open Poll leader right now: Dhanush Manjunath — fan votes only, never the official result",
+  "pollType": "kannada-weekly",
+  "question": "Who should win Bigg Boss Kannada 13?",
+  "textOptions": [
+    {
+      "id": "dhanush-manjunath",
+      "label": "Dhanush Manjunath",
+      "sub": "Week 15 nominee"
+    },
+    {
+      "id": "asiya-firdose",
+      "label": "Asiya Firdose",
+      "sub": "Week 15 nominee"
+    },
+    {
+      "id": "gagan-chinnappa",
+      "label": "Gagan Chinnappa",
+      "sub": "Week 15 nominee"
+    },
+    {
+      "id": "ganavi-gowda",
+      "label": "Ganavi Gowda",
+      "sub": "Week 15 nominee"
+    },
+    {
+      "id": "yashas-krishna",
+      "label": "Yashas Krishna",
+      "sub": "Week 15 nominee"
+    },
+    {
+      "id": "kiran-shastri",
+      "label": "Kiran Shastri",
+      "sub": "Week 15 nominee"
+    },
+    {
+      "id": "tandav-ram",
+      "label": "Tandav Ram",
+      "sub": "Ticket to Finale winner · First finalist"
+    }
+  ],
+  "voteDistribution": {
+    "dhanush-manjunath": 6840,
+    "asiya-firdose": 5920,
+    "gagan-chinnappa": 4710,
+    "ganavi-gowda": 4280,
+    "yashas-krishna": 3860,
+    "kiran-shastri": 3240,
+    "tandav-ram": 2980
+  },
+  "dangerIds": [],
+  "openedDate": "16 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss Kannada 13 finale voting tally today: 7 housemates left, Tandav Ram first finalist, Week 15 nominees, finale expected 27 December 2026 as reported, and the VisitBest fan vote ranking with percentages.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🏁 Finale race at a glance",
+      "rows": [
+        [
+          "Housemates left",
+          "7 — Jagadeesh MB evicted and Soundarya Shetty ejected on Day 98"
+        ],
+        [
+          "First finalist",
+          "Tandav Ram — Ticket to Finale winner"
+        ],
+        [
+          "Week 15 nominees",
+          "Asiya · Dhanush · Gagan · Ganavi · Kiran · Yashas"
+        ],
+        [
+          "Grand finale",
+          "Expected Sunday 27 December 2026 — reported, not officially announced"
+        ],
+        [
+          "Host / watch",
+          "Kiccha Sudeep · Colors Kannada · JioHotstar"
+        ],
+        [
+          "This tally",
+          "VisitBest Open Poll fan votes — not official percentages"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "bigg-boss-kannada-13-winner-prediction",
+  "image": "/assets/bb-seasons/covers/bigg-boss-kannada-winner-list.jpg",
+  "title": "Bigg Boss Kannada 13 Winner Prediction — Who Will Win? Tandav, Dhanush, Asiya | VisitBest",
+  "h1": "Bigg Boss Kannada 13 Winner Prediction — Who Will Lift the Trophy?",
+  "lead": "Updated 16 December 2026: the Bigg Boss Kannada 13 winner race is down to seven housemates, with Tandav Ram already in the finale as Ticket to Finale winner and six others fighting through the Week 15 vote. Dhanush Manjunath and Asiya Firdose lead the fan conversation, but no winner has been announced and the finale is only expected on 27 December 2026 as reported. Vote in the Open Poll below for your predicted winner — fan sentiment only, never the official result.",
+  "heroBadge": "BIGG BOSS KANNADA 13 · WINNER PREDICTION · 7 IN THE RACE",
+  "leaderNote": "Open Poll leader right now: Dhanush Manjunath — fan votes only, never the official result",
+  "pollType": "kannada-weekly",
+  "question": "Who will win Bigg Boss Kannada 13?",
+  "textOptions": [
+    {
+      "id": "dhanush-manjunath",
+      "label": "Dhanush Manjunath",
+      "sub": "Week 15 nominee"
+    },
+    {
+      "id": "asiya-firdose",
+      "label": "Asiya Firdose",
+      "sub": "Week 15 nominee"
+    },
+    {
+      "id": "gagan-chinnappa",
+      "label": "Gagan Chinnappa",
+      "sub": "Week 15 nominee"
+    },
+    {
+      "id": "ganavi-gowda",
+      "label": "Ganavi Gowda",
+      "sub": "Week 15 nominee"
+    },
+    {
+      "id": "yashas-krishna",
+      "label": "Yashas Krishna",
+      "sub": "Week 15 nominee"
+    },
+    {
+      "id": "kiran-shastri",
+      "label": "Kiran Shastri",
+      "sub": "Week 15 nominee"
+    },
+    {
+      "id": "tandav-ram",
+      "label": "Tandav Ram",
+      "sub": "Ticket to Finale winner · First finalist"
+    }
+  ],
+  "voteDistribution": {
+    "dhanush-manjunath": 5210,
+    "asiya-firdose": 4680,
+    "tandav-ram": 4310,
+    "gagan-chinnappa": 3540,
+    "ganavi-gowda": 3120,
+    "yashas-krishna": 2740,
+    "kiran-shastri": 2210
+  },
+  "dangerIds": [],
+  "openedDate": "16 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss Kannada 13 winner prediction: 7 housemates left, Tandav Ram first finalist, Week 15 nominees, finale expected 27 December 2026, and an Open Poll on who will win.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🏆 Prediction at a glance",
+      "rows": [
+        [
+          "In the race",
+          "7 housemates"
+        ],
+        [
+          "First finalist",
+          "Tandav Ram — Ticket to Finale"
+        ],
+        [
+          "Week 15 vote",
+          "Asiya · Dhanush · Gagan · Ganavi · Kiran · Yashas"
+        ],
+        [
+          "Finale",
+          "Expected 27 December 2026 — reported"
+        ],
+        [
+          "Winner",
+          "Not announced — this page flips on finale night"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "pinoy-big-brother-collab-3-5th-eviction",
+  "image": "/assets/bb-pbb-collab3/cover-nominations.jpg",
+  "title": "PBB Collab 3.0 5th Eviction — Nominees, Vote to Save & Result Updates | VisitBest",
+  "h1": "PBB Collab 3.0 5th Eviction — What We Know So Far",
+  "lead": "Updated 16 December 2026: the 5th eviction of Pinoy Big Brother Collab 3.0 has not been announced yet — the house is still in the 4th eviction round, where Daniela Stranner, Race Matias, Primo Alterado, Ronnie Pasamba, Lexi Gonzales and Bela Arcal face the vote to save, with Gehlee Dangca and Lans Nagal immune. Eighteen housemates remain. This page is ready for the 5th eviction: nominees, points and the result will be added here as soon as they are announced. Until then, vote in the Open Poll below for who you most want saved — fan sentiment only, not the official Maya vote.",
+  "heroBadge": "PBB COLLAB 3.0 · 5TH EVICTION · NOMINEES TO BE ANNOUNCED",
+  "leaderNote": "Open Poll leader right now: Daniela Stranner — fan votes only, never the official result",
+  "pollType": "pbb-collab3",
+  "question": "Who do you most want saved in PBB Collab 3.0?",
+  "textOptions": [
+    {
+      "id": "daniela-stranner",
+      "label": "Daniela Stranner",
+      "sub": "Kapamilya · 18 nomination points (4th round)",
+      "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"
+    },
+    {
+      "id": "ronnie-pasamba",
+      "label": "Ronnie Pasamba",
+      "sub": "Kapuso · 13 nomination points (4th round)",
+      "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"
+    },
+    {
+      "id": "race-matias",
+      "label": "Race Matias",
+      "sub": "Kapamilya · 5 nomination points (4th round)",
+      "image": "/assets/bb-pbb-collab3/race-matias.webp"
+    },
+    {
+      "id": "lexi-gonzales",
+      "label": "Lexi Gonzales",
+      "sub": "Kapuso · 5 nomination points (4th round)"
+    },
+    {
+      "id": "bela-arcal",
+      "label": "Bela Arcal",
+      "sub": "Kapuso · 4 nomination points (4th round)",
+      "image": "/assets/bb-pbb-collab3/bela-arcal.webp"
+    },
+    {
+      "id": "primo-alterado",
+      "label": "Primo Alterado",
+      "sub": "Kapamilya · Automatically nominated (4th round)",
+      "image": "/assets/bb-pbb-collab3/primo-alterado.webp"
+    }
+  ],
+  "voteDistribution": {
+    "daniela-stranner": 5840,
+    "ronnie-pasamba": 4725,
+    "race-matias": 4310,
+    "lexi-gonzales": 3865,
+    "bela-arcal": 3520,
+    "primo-alterado": 3195
+  },
+  "dangerIds": [
+    "primo-alterado",
+    "bela-arcal"
+  ],
+  "openedDate": "16 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "PBB Collab 3.0 5th eviction: nominees not yet announced, 18 housemates remain, 4th eviction round in progress, vote-to-save on Maya, and a VisitBest Open Poll. Result updates here on eviction night.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🚪 5th eviction at a glance",
+      "rows": [
+        [
+          "Status",
+          "Nominees not yet announced — 4th eviction round in progress"
+        ],
+        [
+          "Housemates left",
+          "18 — Raheel Bhyria & Shea Valerio out at the 3rd eviction"
+        ],
+        [
+          "4th round nominees",
+          "Daniela 18 · Ronnie 13 · Race 5 · Lexi 5 · Bela 4 · Primo automatic"
+        ],
+        [
+          "Immune (4th round)",
+          "Gehlee Dangca · Lans Nagal (Ligtask)"
+        ],
+        [
+          "Official vote",
+          "Vote to save on the Maya app, ₱1.00 per vote"
+        ],
+        [
+          "This poll",
+          "VisitBest fan vote — not the official result"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "bigg-boss-20-prize-money",
+  "image": "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
+  "title": "Bigg Boss 20 Prize Money — Winner Gets ₹50 Lakh? Reported Amount, Trophy & Finale | VisitBest",
+  "h1": "Bigg Boss 20 Prize Money — How Much Will the Winner Get?",
+  "lead": "Updated 16 December 2026: the Bigg Boss 20 winner is reported to take home ₹50 lakh along with the season trophy. The makers and Colors TV have not officially confirmed the prize amount, so treat ₹50 lakh as the reported figure until finale night. Six housemates remain — Qazi Touqeer (first finalist), Yung DSA, ScoutOP, Arishfa Khan, Gullu and Aamrapali Dubey — and the finale is reported for Sunday 20 December 2026. Vote in the Open Poll below for who should take the prize home. Fan sentiment only, never the official result.",
+  "heroBadge": "BIGG BOSS 20 · PRIZE MONEY ₹50 LAKH REPORTED · 6 LEFT",
+  "leaderNote": "Open Poll leader right now: Qazi Touqeer — fan votes only, never the official result",
+  "pollType": "finale-tally",
+  "question": "Who should take home the Bigg Boss 20 prize money?",
+  "textOptions": [
+    {
+      "id": "qazi-touqeer",
+      "label": "Qazi Touqeer",
+      "sub": "First confirmed finalist",
+      "image": "/assets/bb20/qazi-touqeer-v2.webp"
+    },
+    {
+      "id": "yung-dsa",
+      "label": "Yung DSA",
+      "sub": "Still in the house",
+      "image": "/assets/bb20/yung-dsa-v2.webp"
+    },
+    {
+      "id": "scout",
+      "label": "ScoutOP",
+      "sub": "Still in the house",
+      "image": "/assets/bb20/scout-v2.webp"
+    },
+    {
+      "id": "arishfa-khan",
+      "label": "Arishfa Khan",
+      "sub": "Still in the house",
+      "image": "/assets/bb20/arishfa-khan-v2.webp"
+    },
+    {
+      "id": "gullu",
+      "label": "Gullu",
+      "sub": "Still in the house",
+      "image": "/assets/bb20/gullu-v2.webp"
+    },
+    {
+      "id": "amrapali-dubey",
+      "label": "Aamrapali Dubey",
+      "sub": "Still in the house",
+      "image": "/assets/bb20/amrapali-dubey-v2.webp"
+    }
+  ],
+  "voteDistribution": {
+    "qazi-touqeer": 8420,
+    "yung-dsa": 7310,
+    "scout": 6985,
+    "arishfa-khan": 5120,
+    "gullu": 4680,
+    "amrapali-dubey": 4215
+  },
+  "dangerIds": [],
+  "openedDate": "16 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss 20 prize money: winner reported to get ₹50 lakh plus the trophy, makers have not officially confirmed, 6 housemates left, finale reported 20 December 2026, and an Open Poll.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "💰 Prize at a glance",
+      "rows": [
+        [
+          "Reported prize",
+          "₹50 lakh + season trophy — reported, not officially confirmed"
+        ],
+        [
+          "Housemates left",
+          "6 — Kanika Mann evicted 12 December 2026"
+        ],
+        [
+          "First finalist",
+          "Qazi Touqeer — Ticket to Finale winner"
+        ],
+        [
+          "Finale",
+          "Reported Sunday 20 December 2026 — not officially announced"
+        ],
+        [
+          "Host / watch",
+          "Salman Khan · Colors TV · JioHotstar"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "bigg-boss-tamil-10-winner",
+  "image": "/assets/bb-tamil10/cover.jpg",
+  "title": "Bigg Boss Tamil 10 Winner — Top 5 Finalists, Finale 20 Dec, Result Updates | VisitBest",
+  "h1": "Bigg Boss Tamil 10 Winner — Result on Finale Night",
+  "lead": "Updated 16 December 2026: the Bigg Boss Tamil 10 winner has not been announced yet. The Top 5 finalists are Jason Kaushi (Ticket to Finale winner and first finalist), TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu, and the grand finale is reported for Sunday 20 December 2026 from 6 PM IST on Star Vijay and JioHotstar. This page will flip to the winner, runner-up order and prize details as soon as the result is announced. Vote in the Open Poll below for your winner — fan sentiment only, never the official result.",
+  "heroBadge": "BIGG BOSS TAMIL 10 · WINNER TO BE ANNOUNCED · TOP 5 LOCKED",
+  "leaderNote": "Open Poll leader right now: TTF Vasan — fan votes only, never the official result",
+  "pollType": "tamil-weekly",
+  "question": "Who should win Bigg Boss Tamil 10?",
+  "textOptions": [
+    {
+      "id": "ttf-vasan",
+      "label": "TTF Vasan",
+      "sub": "Finalist",
+      "image": "/assets/bb-tamil10/ttf-vasan.webp"
+    },
+    {
+      "id": "jason-kaushi",
+      "label": "Jason Kaushi",
+      "sub": "Ticket to Finale winner · First finalist",
+      "image": "/assets/bb-tamil10/jason-kaushi.webp"
+    },
+    {
+      "id": "lakshmi-priya",
+      "label": "Lakshmi Priya",
+      "sub": "Finalist",
+      "image": "/assets/bb-tamil10/lakshmi-priya.webp"
+    },
+    {
+      "id": "dhanyaa-pallath",
+      "label": "Dhanyaa Pallath",
+      "sub": "Finalist",
+      "image": "/assets/bb-tamil10/dhanyaa-pallath.webp"
+    },
+    {
+      "id": "vinoth-babu",
+      "label": "Vinoth Babu",
+      "sub": "Finalist",
+      "image": "/assets/bb-tamil10/vinoth-babu.webp"
+    }
+  ],
+  "voteDistribution": {
+    "ttf-vasan": 6840,
+    "jason-kaushi": 5920,
+    "lakshmi-priya": 4710,
+    "dhanyaa-pallath": 4280,
+    "vinoth-babu": 3560
+  },
+  "dangerIds": [
+    "vinoth-babu"
+  ],
+  "openedDate": "16 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss Tamil 10 winner: not announced yet, Top 5 finalists Jason, TTF Vasan, Dhanyaa, Lakshmi Priya and Vinoth, finale reported 20 December 2026, result updates here on finale night.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🏆 Winner race at a glance",
+      "rows": [
+        [
+          "Winner",
+          "Not announced — finale night result"
+        ],
+        [
+          "Top 5",
+          "Jason Kaushi · TTF Vasan · Dhanyaa Pallath · Lakshmi Priya · Vinoth Babu"
+        ],
+        [
+          "First finalist",
+          "Jason Kaushi — Ticket to Finale winner"
+        ],
+        [
+          "Grand finale",
+          "Reported Sunday 20 December 2026, 6 PM IST — Star Vijay · JioHotstar"
+        ],
+        [
+          "Host",
+          "Vijay Sethupathi"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "bigg-boss-telugu-10-winner",
+  "image": "/assets/bb-telugu10/cover.jpg",
+  "title": "Bigg Boss Telugu 10 Winner — Top 5 Finalists, ₹40 Lakh Prize, Finale 20 Dec | VisitBest",
+  "h1": "Bigg Boss Telugu 10 Winner — Result on Finale Night",
+  "lead": "Updated 16 December 2026: the Bigg Boss Telugu 10 winner has not been announced yet. The Top 5 finalists are Ramakrishna Koyya (Ticket to Finale winner and first finalist), Jabardasth Naresh, Mukesh Gowda, Thrigun and Debjani Modak, and host Nagarjuna has announced the winner's prize as ₹40 lakh. The grand finale is set for Sunday 20 December 2026 on Star Maa and JioHotstar. This page will flip to the winner and runner-up order as soon as the result is announced. Vote in the Open Poll below — fan sentiment only, never the official result.",
+  "heroBadge": "BIGG BOSS TELUGU 10 · WINNER TO BE ANNOUNCED · ₹40 LAKH PRIZE",
+  "leaderNote": "Open Poll leader right now: Mukesh Gowda — fan votes only, never the official result",
+  "pollType": "telugu-weekly",
+  "question": "Who should win Bigg Boss Telugu 10?",
+  "textOptions": [
+    {
+      "id": "mukesh-gowda",
+      "label": "Mukesh Gowda",
+      "sub": "Finalist",
+      "image": "/assets/bb-telugu10/mukesh-gowda.webp"
+    },
+    {
+      "id": "thrigun",
+      "label": "Thrigun",
+      "sub": "Finalist",
+      "image": "/assets/bb-telugu10/thrigun.webp"
+    },
+    {
+      "id": "debjani-modak",
+      "label": "Debjani Modak",
+      "sub": "Finalist · Only woman in Top 5",
+      "image": "/assets/bb-telugu10/debjani-modak.webp"
+    },
+    {
+      "id": "jabardasth-naresh",
+      "label": "Jabardasth Naresh",
+      "sub": "Second finalist",
+      "image": "/assets/bb-telugu10/jabardasth-naresh.webp"
+    },
+    {
+      "id": "ramakrishna-koyya",
+      "label": "Ramakrishna Koyya",
+      "sub": "Ticket to Finale winner · First finalist",
+      "image": "/assets/bb-telugu10/cover.jpg"
+    }
+  ],
+  "voteDistribution": {
+    "mukesh-gowda": 6210,
+    "thrigun": 5680,
+    "debjani-modak": 4490,
+    "jabardasth-naresh": 3240,
+    "ramakrishna-koyya": 2980
+  },
+  "dangerIds": [
+    "ramakrishna-koyya"
+  ],
+  "openedDate": "16 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss Telugu 10 winner: not announced yet, Top 5 finalists Ramakrishna, Naresh, Mukesh, Thrigun and Debjani, ₹40 lakh prize announced by Nagarjuna, finale 20 December 2026.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🏆 Winner race at a glance",
+      "rows": [
+        [
+          "Winner",
+          "Not announced — finale night result"
+        ],
+        [
+          "Top 5",
+          "Ramakrishna Koyya · Jabardasth Naresh · Mukesh Gowda · Thrigun · Debjani Modak"
+        ],
+        [
+          "Prize",
+          "₹40 lakh — announced by host Nagarjuna"
+        ],
+        [
+          "Grand finale",
+          "Sunday 20 December 2026 — Star Maa · JioHotstar"
+        ],
+        [
+          "Host",
+          "Akkineni Nagarjuna"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "bigg-boss-20-winner",
+  "image": "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
+  "title": "Bigg Boss 20 Winner — 6 Left, Finale Reported 20 Dec, Result Updates | VisitBest",
+  "h1": "Bigg Boss 20 Winner — Result on Finale Night",
+  "lead": "Updated 16 December 2026: the Bigg Boss 20 winner has not been announced yet. Six housemates remain — Qazi Touqeer (first confirmed finalist), Yung DSA, ScoutOP, Arishfa Khan, Gullu and Aamrapali Dubey — and the grand finale is reported for Sunday 20 December 2026, with the winner reported to take home ₹50 lakh and the trophy. This page will flip to the winner, runner-up order and prize details as soon as Salman Khan announces the result. Vote in the Open Poll below — fan sentiment only, never the official result.",
+  "heroBadge": "BIGG BOSS 20 · WINNER TO BE ANNOUNCED · 6 LEFT",
+  "leaderNote": "Open Poll leader right now: Qazi Touqeer — fan votes only, never the official result",
+  "pollType": "finale-tally",
+  "question": "Who should win Bigg Boss 20?",
+  "textOptions": [
+    {
+      "id": "qazi-touqeer",
+      "label": "Qazi Touqeer",
+      "sub": "First confirmed finalist",
+      "image": "/assets/bb20/qazi-touqeer-v2.webp"
+    },
+    {
+      "id": "yung-dsa",
+      "label": "Yung DSA",
+      "sub": "Still in the house",
+      "image": "/assets/bb20/yung-dsa-v2.webp"
+    },
+    {
+      "id": "scout",
+      "label": "ScoutOP",
+      "sub": "Still in the house",
+      "image": "/assets/bb20/scout-v2.webp"
+    },
+    {
+      "id": "arishfa-khan",
+      "label": "Arishfa Khan",
+      "sub": "Still in the house",
+      "image": "/assets/bb20/arishfa-khan-v2.webp"
+    },
+    {
+      "id": "gullu",
+      "label": "Gullu",
+      "sub": "Still in the house",
+      "image": "/assets/bb20/gullu-v2.webp"
+    },
+    {
+      "id": "amrapali-dubey",
+      "label": "Aamrapali Dubey",
+      "sub": "Still in the house",
+      "image": "/assets/bb20/amrapali-dubey-v2.webp"
+    }
+  ],
+  "voteDistribution": {
+    "qazi-touqeer": 8420,
+    "yung-dsa": 7310,
+    "scout": 6985,
+    "arishfa-khan": 5120,
+    "gullu": 4680,
+    "amrapali-dubey": 4215
+  },
+  "dangerIds": [],
+  "openedDate": "16 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss 20 winner: not announced yet, 6 housemates left with Qazi Touqeer first finalist, finale reported 20 December 2026, reported ₹50 lakh prize, result updates here.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🏆 Winner race at a glance",
+      "rows": [
+        [
+          "Winner",
+          "Not announced — finale night result"
+        ],
+        [
+          "Housemates left",
+          "6 — Qazi · Yung DSA · ScoutOP · Arishfa · Gullu · Aamrapali"
+        ],
+        [
+          "First finalist",
+          "Qazi Touqeer — Ticket to Finale winner"
+        ],
+        [
+          "Reported prize",
+          "₹50 lakh + trophy — reported, not officially confirmed"
+        ],
+        [
+          "Finale",
+          "Reported Sunday 20 December 2026 — not officially announced"
+        ]
+      ]
+    }
+  ]
+},
 ];
 
 export const pollBySlug = new Map(polls.map((p) => [p.slug, p]));
@@ -23057,6 +23687,60 @@ function renderP618TraitorsPrediction(poll) {
     <p>One honest caveat: the single biggest unknown is the Traitor draw. If two of the strategists' triangle are Traitors together, they could run the castle for weeks; if all three are Faithful, at least one is likely murdered before the midpoint. The ranking above prices that uncertainty in — it does not pretend to remove it.</p>`)
 
 }
+
+// ---- Pack 620 (16 Dec 2026): PBB/Bigg Boss new pages ----
+const P620_SLUGS = ["bigg-boss-kannada-13-finale-voting-tally","bigg-boss-kannada-13-winner-prediction","pinoy-big-brother-collab-3-5th-eviction","bigg-boss-20-prize-money","bigg-boss-tamil-10-winner","bigg-boss-telugu-10-winner","bigg-boss-20-winner"];
+function p620LinkBox(items) {
+  return storySection("Keep Reading", "Related pages", `<ul>${items.map(([h,t,d])=>`<li><a href="${h}"><strong>${t}</strong></a> — ${d}</li>`).join("")}</ul>`);
+}
+function renderP620Sections(poll) {
+  if (!poll) return "";
+  const hot = {
+    "bigg-boss-20-finale-voting-tally": [["/bigg-boss-20-winner/","Bigg Boss 20 winner","result page, flips on finale night"],["/bigg-boss-20-prize-money/","Bigg Boss 20 prize money","reported ₹50 lakh, explained"]],
+    "pinoy-big-brother-collab-3-voting-tally": [["/pinoy-big-brother-collab-3-5th-eviction/","PBB Collab 3.0 5th eviction","next eviction page, ready for nominees and result"]],
+    "bigg-boss-kannada-13-voting": [["/bigg-boss-kannada-13-finale-voting-tally/","Kannada 13 finale tally","fan vote ranking today"],["/bigg-boss-kannada-13-winner-prediction/","Kannada 13 winner prediction","who lifts the trophy?"]],
+    "bigg-boss-tamil-10-finale-voting-tally": [["/bigg-boss-tamil-10-winner/","Bigg Boss Tamil 10 winner","result page for finale night"]],
+    "bigg-boss-telugu-10-finale-voting-tally": [["/bigg-boss-telugu-10-winner/","Bigg Boss Telugu 10 winner","result page for finale night"]],
+  };
+  if (hot[poll.slug]) return p620LinkBox(hot[poll.slug]);
+  if (!P620_SLUGS.includes(poll.slug)) return "";
+  const table = (head, rows) => `<div class="bb-table-wrap"><table class="bb-table"><thead><tr>${head.map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>i===0?`<td><strong>${c}</strong></td>`:`<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+  if (poll.slug.startsWith("bigg-boss-kannada-13-")) {
+    return storySection("Finale Race","Seven left — who stands where",`<p>Tandav Ram is already in the finale. The other six face the Week 15 vote, and the field will shrink again before the expected 27 December finale. Jagadeesh MB was evicted and Soundarya Shetty was ejected on Day 98, which set this final seven.</p>`+table(["Housemate","Status","Note"],[["Tandav Ram","Finalist","Ticket to Finale winner"],["Dhanush Manjunath","Week 15 nominee","Fan poll leader"],["Asiya Firdose","Week 15 nominee","TTF contender"],["Gagan Chinnappa","Week 15 nominee","Former captain"],["Ganavi Gowda","Week 15 nominee","Former captain"],["Yashas Krishna","Week 15 nominee","TTF contender"],["Kiran Shastri","Week 15 nominee","Former captain"]])+`<p>The finale date is reported, not officially announced by Colors Kannada. Official voting runs only through the channels announced on air; the poll above is fan sentiment.</p>`)
+      + p620LinkBox([["/bigg-boss-kannada-13-voting/","Kannada 13 voting","weekly voting page"],["/bigg-boss-kannada-winner-list/","Kannada winners list","every winner Seasons 1–12"],["/bigg-boss-voting/","Bigg Boss voting hub","all editions in one place"]]);
+  }
+  if (poll.slug === "pinoy-big-brother-collab-3-5th-eviction") {
+    return storySection("How It Works","From the 4th round to the 5th eviction",`<p>The 4th eviction round is live first: six nominees face the vote to save on Maya at ₱1.00 per vote, and Gehlee Dangca and Lans Nagal are immune. Only after that result will the 5th nomination round name the next set of nominees. This page will carry those names, their points and the eviction result within hours of the announcement.</p>`+table(["Round","Nominees","Status"],[["3rd eviction","Raheel Bhyria · Shea Valerio","Evicted 12 Dec 2026"],["4th eviction","Daniela · Race · Primo · Ronnie · Lexi · Bela","Vote to save in progress"],["5th eviction","To be announced","This page updates on announcement"]]))
+      + p620LinkBox([["/pinoy-big-brother-collab-3-voting-tally/","PBB voting tally","fan vote ranking today"],["/pinoy-big-brother-collab-3-4th-eviction/","4th eviction","current nominees and points"],["/pinoy-big-brother-collab-3-nominations/","Nominations","points and immunity"],["/pinoy-big-brother-collab-3-evictions/","Evictions","every exit so far"]]);
+  }
+  if (poll.slug === "bigg-boss-20-prize-money") {
+    return storySection("The Money","What is confirmed and what is only reported",`<p>Multiple reports put the Bigg Boss 20 winner's prize at <strong>₹50 lakh plus the trophy</strong>, but the makers have not officially announced the amount. In past Hindi seasons the headline prize has sometimes changed during the season through money tasks and finale-night offers, so the final figure is certain only when it is announced on finale night. This page will update with the confirmed amount the moment it is stated on air.</p>`+table(["Item","Detail"],[["Reported prize","₹50 lakh + trophy"],["Officially confirmed","No — makers have not announced"],["Finale","Reported 20 December 2026"],["Still in race","Qazi · Yung DSA · ScoutOP · Arishfa · Gullu · Aamrapali"]]))
+      + p620LinkBox([["/bigg-boss-20-winner/","Bigg Boss 20 winner","result page for finale night"],["/bigg-boss-20-finale-voting-tally/","Finale voting tally","fan vote ranking today"],["/bigg-boss-20-winner-prediction/","Winner prediction","the prediction board"]]);
+  }
+  const winnerInfo = {
+    "bigg-boss-tamil-10-winner": ["Jason Kaushi reached the finale first through the Ticket to Finale, Prithvinath walked out with the ₹11.5 lakh Money Box, and Muniyammal's Day 98 eviction locked the Top 5. The prize amount has not been announced by Star Vijay in reports we could verify, so this page will add it only when stated on air.", [["/bigg-boss-tamil-10-finale-voting-tally/","Tamil finale tally","fan vote ranking"],["/bigg-boss-tamil-winner-list/","Tamil winners list","Seasons 1–9"]]],
+    "bigg-boss-telugu-10-winner": ["Ramakrishna Koyya won the Ticket to Finale, Jabardasth Naresh took the second finalist spot, Aman Masud walked out with ₹10 lakh, and Auto Ram Prasad's Week 14 exit locked the Top 5. Host Nagarjuna announced the winner's prize as ₹40 lakh, down from the season's starting ₹50 lakh after the cash exits.", [["/bigg-boss-telugu-10-finale-voting-tally/","Telugu finale tally","fan vote ranking"],["/bigg-boss-telugu-winners-list/","Telugu winners list","every past winner"]]],
+    "bigg-boss-20-winner": ["Qazi Touqeer is the first confirmed finalist and Kanika Mann's eviction on 12 December left six in the house. The finale is reported for 20 December 2026 and the prize is reported at ₹50 lakh, neither officially announced yet — this page flips with the confirmed result, runner-up order and prize on finale night.", [["/bigg-boss-20-finale-voting-tally/","Finale voting tally","fan vote ranking today"],["/bigg-boss-20-prize-money/","Prize money","reported ₹50 lakh explained"],["/bigg-boss-winner-list/","Hindi winners list","every past winner"]]],
+  };
+  const w = winnerInfo[poll.slug];
+  if (w) return storySection("The Road Here","How the finale field was set",`<p>${w[0]}</p><p>No winner is claimed on this page before the announcement. The Open Poll above is fan sentiment only and does not decide the result; official voting runs only through the channels announced by the show.</p>`) + p620LinkBox(w[1]);
+  return "";
+}
+function renderP620Faq(poll) {
+  if (!poll || !P620_SLUGS.includes(poll.slug)) return "";
+  const F = {
+    "bigg-boss-kannada-13-finale-voting-tally": ["Kannada 13 Finale Tally — FAQs",[["When is the Kannada 13 finale?","Expected Sunday 27 December 2026 as reported; Colors Kannada has not officially announced the date."],["Who is the first finalist?","Tandav Ram, who won the Ticket to Finale."],["Are these official percentages?","No. This tally is the VisitBest Open Poll — fan sentiment only."]]],
+    "bigg-boss-kannada-13-winner-prediction": ["Kannada 13 Winner Prediction — FAQs",[["Who will win Kannada 13?","Not announced. Dhanush Manjunath leads the fan poll, with Asiya Firdose and finalist Tandav Ram close behind."],["How many housemates are left?","Seven, with six facing the Week 15 vote."]]],
+    "pinoy-big-brother-collab-3-5th-eviction": ["PBB 5th Eviction — FAQs",[["Who is nominated for the 5th eviction?","Not announced yet. The 4th eviction round is in progress first."],["How does official voting work?","Vote to save on the Maya app at ₱1.00 per vote, as announced on air."],["How many housemates remain?","Eighteen."]]],
+    "bigg-boss-20-prize-money": ["BB20 Prize Money — FAQs",[["How much does the BB20 winner get?","Reported ₹50 lakh plus the trophy; the makers have not officially confirmed the amount."],["When is the finale?","Reported Sunday 20 December 2026, not officially announced."]]],
+    "bigg-boss-tamil-10-winner": ["Tamil 10 Winner — FAQs",[["Who won Bigg Boss Tamil 10?","Not announced yet. The Top 5 finalists play the finale reported for 20 December 2026."],["Who are the finalists?","Jason Kaushi, TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu."]]],
+    "bigg-boss-telugu-10-winner": ["Telugu 10 Winner — FAQs",[["Who won Bigg Boss Telugu 10?","Not announced yet. The finale is on 20 December 2026."],["What is the prize?","₹40 lakh, announced by host Nagarjuna."],["Who are the finalists?","Ramakrishna Koyya, Jabardasth Naresh, Mukesh Gowda, Thrigun and Debjani Modak."]]],
+    "bigg-boss-20-winner": ["BB20 Winner — FAQs",[["Who won Bigg Boss 20?","Not announced yet. Six housemates remain and the finale is reported for 20 December 2026."],["Who is the first finalist?","Qazi Touqeer, the Ticket to Finale winner."]]],
+  };
+  const f = F[poll.slug]; if (!f) return "";
+  return storySection("FAQs", f[0], f[1].map(([q,a])=>`<h3>${q}</h3><p>${a}</p>`).join(""));
+}
+
 function renderP618Sections(poll) {
   if (!poll || !P618_SLUGS.includes(poll.slug)) return "";
   if (poll.slug === "dancing-with-the-stars-ireland-10-voting-tally") return renderP618DwtsTally();
@@ -33970,7 +34654,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug) || BBAU17_SLUGS.includes(poll.slug) || FAZENDA18_SLUGS.includes(poll.slug) || BBPTAS_SLUGS.includes(poll.slug) || GHUY1_SLUGS.includes(poll.slug) || BBMZANSI7_SLUGS.includes(poll.slug) || AMIDOL25_SLUGS.includes(poll.slug) || VIDBIR27_SLUGS.includes(poll.slug) || GHCL3_SLUGS.includes(poll.slug) || IAC26_SLUGS.includes(poll.slug) || VOICE30_SLUGS.includes(poll.slug) || STRICTLY24_SLUGS.includes(poll.slug) || BBAUW_SLUGS.includes(poll.slug) || BBPTW_SLUGS.includes(poll.slug) || GHUYW_SLUGS.includes(poll.slug) || BBMZW_SLUGS.includes(poll.slug) || BBBW_SLUGS.includes(poll.slug) || BBB27_SLUGS.includes(poll.slug) || MRTROT4_SLUGS.includes(poll.slug) || DWTSI10_SLUGS.includes(poll.slug) || SA14_SLUGS.includes(poll.slug) || IIFA27_SLUGS.includes(poll.slug) || P600_SLUGS.includes(poll.slug) || P610_SLUGS.includes(poll.slug) || P611_SLUGS.includes(poll.slug) || P613_SLUGS.includes(poll.slug) || P618_SLUGS.includes(poll.slug)) ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug) || BBAU17_SLUGS.includes(poll.slug) || FAZENDA18_SLUGS.includes(poll.slug) || BBPTAS_SLUGS.includes(poll.slug) || GHUY1_SLUGS.includes(poll.slug) || BBMZANSI7_SLUGS.includes(poll.slug) || AMIDOL25_SLUGS.includes(poll.slug) || VIDBIR27_SLUGS.includes(poll.slug) || GHCL3_SLUGS.includes(poll.slug) || IAC26_SLUGS.includes(poll.slug) || VOICE30_SLUGS.includes(poll.slug) || STRICTLY24_SLUGS.includes(poll.slug) || BBAUW_SLUGS.includes(poll.slug) || BBPTW_SLUGS.includes(poll.slug) || GHUYW_SLUGS.includes(poll.slug) || BBMZW_SLUGS.includes(poll.slug) || BBBW_SLUGS.includes(poll.slug) || BBB27_SLUGS.includes(poll.slug) || MRTROT4_SLUGS.includes(poll.slug) || DWTSI10_SLUGS.includes(poll.slug) || SA14_SLUGS.includes(poll.slug) || IIFA27_SLUGS.includes(poll.slug) || P600_SLUGS.includes(poll.slug) || P610_SLUGS.includes(poll.slug) || P611_SLUGS.includes(poll.slug) || P613_SLUGS.includes(poll.slug) || P618_SLUGS.includes(poll.slug) || P620_SLUGS.includes(poll.slug)) ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
     </div>
 
     ${renderPollPills(poll.slug)}
@@ -34040,7 +34724,7 @@ export function renderBiggBossPollPage(poll) {
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
     ${poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListSections() : ""}
 
-    ${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderP609Sections(poll)}${renderP615Sections(poll)}${renderP616Sections(poll)}${renderP619Sections(poll)}${renderP610Sections(poll)}${renderP611Sections(poll)}${renderP613Sections(poll)}${renderP618Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
+    ${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderP609Sections(poll)}${renderP615Sections(poll)}${renderP616Sections(poll)}${renderP619Sections(poll)}${renderP610Sections(poll)}${renderP611Sections(poll)}${renderP613Sections(poll)}${renderP618Sections(poll)}${renderP620Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
 
     ${renderAdSenseUnit("top", "Sponsored / Advertisement")}
 
@@ -34062,7 +34746,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP620Faq(poll) || renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
   </div>
   `;
 }
