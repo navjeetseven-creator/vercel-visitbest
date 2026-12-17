@@ -1040,7 +1040,7 @@ for (const entry of legacyPages) {
   await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: renderLegacyHtml(entry), datePublished: buildDate, dateModified: buildDate, category: entry.category === "Site" ? null : entry.category, image: editorialImage(entry.imageCluster, entry.slug), type: entry.type === "policy" ? "page" : "article" }));
 }
 
-for (const entry of astrologerPages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceAstrologerPoll(enhanceAstrologerArticle(entry), entry.slug), datePublished: "2026-12-16", dateModified: "2026-12-17", category: null, image: { src: `/assets/astrologers/cover-${entry.slug}.webp`, alt: entry.title }, type: "page" })); }
+for (const entry of astrologerPages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceAstrologerPoll(enhanceAstrologerArticle(entry), entry.slug), datePublished: "2026-12-16", dateModified: "2026-12-17", category: null, image: { src: `/assets/astrologers/cover-${entry.slug}-v2.webp`, alt: entry.title }, type: "page" })); }
 for (const entry of guestPages) {
   await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: entry.html, datePublished: "2026-12-16", dateModified: "2026-12-17", category: null, image: null, type: "page" }));
 }
