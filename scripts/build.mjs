@@ -933,32 +933,142 @@ function astroServiceNotes(spec) {
 }
 
 const ASTRO_PHOTOS = {"Aalok Parrouha": "aalok-parrouha.webp", "Amee Shivram": "amee-shivram.webp", "AstroGuru Amrit Kaur": "astroguru-amrit-kaur.webp", "Bharat Patni": "bharat-patni.webp", "Dr Rachna Sharma": "dr-rachna-sharma.webp", "Dr. Jai Madaan": "dr-jai-madaan.webp", "G.D. Vashist": "g-d-vashist.webp", "Geo Vastu \u2014 Dr. Rajendra Kumar Jain": "rajendra-jain.webp", "Jyotishacharya Sunil Sharma": "jyotishacharya-sunil-sharma.webp", "Neera Sareen": "neera-sareen.webp", "Ombatham Bhavam Astrology": "ombatham-bhavam-astrology.webp", "Prof. Mehta": "prof-mehta.webp", "Pt. Sohan Lal Shastri": "pt-sohan-lal-shastri.webp", "Shree Devi Jyotish": "shree-devi-jyotish.webp", "Swetta Jumaani": "swetta-jumaani.webp", "Thangam KP Stellar Astrologer": "thangam-kp-stellar-astrologer.webp", "Anjjan Joti Baishya": "anjjan-baishya.webp", "Astro Maagic \u2014 Dr. Kanimozhi Santhosh": "astro-maagic-dr-kanimozhi-santhosh.webp", "Deepak Kapoor": "deepak-kapoor.webp", "Dr Bhabani Shankar Mohapatra": "dr-bhabani-shankar-mohapatra.webp", "Dr. Prem Kumar Sharma": "dr-prem-kumar-sharma.webp", "Omkkaar Astroworld \u2014 Mukesh Gupta": "omkkaar-astroworld-mukesh-gupta.webp", "Pt. Ajai Bhambi": "pt-ajai-bhambi.webp", "Rajinder Malhotra \u2014 Kundali Sarathi": "rajinder-malhotra-kundali-sarathi.webp", "Shri Ram Jyotish Kendra \u2014 Acharya Anoop Tripathi": "shri-ram-jyotish-kendra-acharya-anoop-tripathi.webp", "Taara Malhotra": "taara-malhotra.webp", "Anupam V. Kapil": "anupam-v-kapil.webp", "AstroVedic Vision \u2014 Sivakumar": "astrovedic-vision-sivakumar.webp", "Dev Astro World \u2014 Dr. Devangini Dave": "dev-astro-world-dr-devangini-dave.webp", "Dr Hemang Sastri": "dr-hemang-sastri.webp", "Dr. Sohini Sastri": "dr-sohini-sastri.webp", "Gayatri Jyotish": "gayatri-jyotish.webp", "Jitendra Motiyani": "jitendra-motiyani.webp", "K.N. Rao": "k-n-rao.webp", "Lavinaa Shrishrimal": "lavinaa-shrishrimal.webp", "Maharaj Kapil": "maharaj-kapil.webp", "Pt. Jayant Kumar Sahoo": "pt-jayant-kumar-sahoo.webp", "Pt. Umesh Chandra Pant": "pt-umesh-chandra-pant.webp", "Sanjay B. Jumaani": "sanjay-b-jumaani.webp", "Shreenath Ji Jyotish": "shreenath-ji-jyotish.webp", "Sushanta Kumar Nath": "sushanta-kumar-nath.webp", "Tathastu Jyotishalay": "tathastu-jyotishalay.webp", "Dr Kartick Chakraborty": "dr-kartick-chakraborty.webp", "Dr. Hemant Barua": "dr-hemant-barua.webp", "Dr. Sundeep Kochar": "dr-sundeep-kochar.webp", "Munisha Khatwani": "munisha-khatwani.webp", "Prof. Gurdeep Arora": "prof-gurdeep-arora.webp", "Pt. Sanjay Rath": "pt-sanjay-rath.webp", "SD Jyotish Kendra \u2014 Acharya Shubh Darshan": "sd-jyotish-kendra-acharya-shubh-darshan.webp", "Sheelaa M Bajaj": "sheelaa-m-bajaj.webp"};
+// Pack 632 (17 Dec 2026): astrologer pages rebuilt in the Traitors contestants
+// format — short intro, Open Poll, ranking table, one detailed profile card
+// per listing (photo left, at-a-glance fact card right, detailed text below),
+// how-to-choose once, interesting facts, FAQ once at the end, internal links.
+// The old entry.html already carried FAQ/how-to-choose sections and the
+// Pack 629 enhancer appended second copies; this rebuild parses the original
+// sections and merges them, so every heading appears exactly once.
+// Poll names/counts/order, v2 covers and dates are untouched. No invented
+// fees, ratings or credentials.
 function enhanceAstrologerArticle(entry) {
-  const rows = [...entry.html.matchAll(/<tr><td>(\d+)<\/td><td><strong>([^<]+)<\/strong><\/td>([\s\S]*?)<\/tr>/g)]
-    .map((m) => ({ rank: m[1], name: m[2], cells: [...m[3].matchAll(/<td>([^<]*)<\/td>/g)].map((c) => c[1]) }));
+  const sections = [...entry.html.matchAll(/<section[^>]*>[\s\S]*?<\/section>/g)].map((m) => m[0]);
+  const headingOf = (sec) => {
+    const h = sec.match(/<h2[^>]*>([\s\S]*?)<\/h2>/);
+    return h ? h[1].replace(/<[^>]+>/g, "").trim() : "";
+  };
+  const bodyOf = (sec) => sec.replace(/^<section[^>]*>/, "").replace(/<\/section>$/, "").replace(/<h2[^>]*>[\s\S]*?<\/h2>/, "");
   const cityMatch = entry.slug.match(/best-astrologer-in-(.+)/);
   const place = cityMatch ? cityMatch[1].replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()) : "India";
-  const seenNames = new Set(); const uniqRows = rows.filter((r) => !seenNames.has(r.name) && seenNames.add(r.name));
-  const profiles = uniqRows.map((r) => {
-    const area = r.cells[0] || place;
-    const spec = r.cells[1] || r.cells[0] || "Astrology";
-    const known = r.cells[2] ? `<p><strong>Known for:</strong> ${r.cells[2]}.</p>` : "";
-    const services = astroServiceNotes(spec + " " + (r.cells[2] || "")).map((n) => `<p>${n}</p>`).join("");
+
+  // --- ranking rows, mapped by the table's own headers ---
+  const headers = [...entry.html.matchAll(/<th[^>]*>([^<]*)<\/th>/g)].map((m) => m[1].trim().toLowerCase());
+  const seenNames = new Set();
+  const rows = [...entry.html.matchAll(/<tr><td>(\d+)<\/td><td><strong>([^<]+)<\/strong><\/td>([\s\S]*?)<\/tr>/g)]
+    .map((m) => ({ rank: m[1], name: m[2], cells: [...m[3].matchAll(/<td>([^<]*)<\/td>/g)].map((c) => c[1]) }))
+    .filter((r) => !seenNames.has(r.name) && seenNames.add(r.name))
+    .map((r) => {
+      const byHeader = {};
+      headers.slice(2).forEach((h, i) => { byHeader[h] = r.cells[i] || ""; });
+      return {
+        rank: r.rank,
+        name: r.name,
+        spec: byHeader["specialisation"] || r.cells[r.cells.length - 1] || "Astrology",
+        base: byHeader["base"] || byHeader["area"] || place,
+        known: byHeader["known for"] || "",
+      };
+    });
+
+  // --- classify original sections ---
+  let intro = "";
+  let poll = "";
+  let rankingHeading = "";
+  let rankingTable = "";
+  let howOriginal = "";
+  let faqOriginal = "";
+  let extraNote = "";
+  const linkSections = [];
+  for (const sec of sections) {
+    const h = headingOf(sec);
+    const hl = h.toLowerCase();
+    if (/data-vote=/.test(sec)) { poll = sec; continue; }
+    if (hl.startsWith("frequently asked questions")) { faqOriginal = bodyOf(sec); continue; }
+    if (hl.startsWith("how to choose")) { howOriginal = bodyOf(sec); continue; }
+    if (hl === "profiles") continue; // short duplicate list — replaced by profile cards
+    if (/by city|more cities|city guides/.test(hl)) { linkSections.push(sec); continue; }
+    if (/<table/.test(sec)) {
+      const table = sec.match(/<table[\s\S]*?<\/table>/)[0];
+      const seenTr = new Set();
+      rankingTable = table.replace(/<tr><td>\d+<\/td><td><strong>([^<]+)<\/strong><\/td>[\s\S]*?<\/tr>/g,
+        (m, n) => (seenTr.has(n) ? "" : (seenTr.add(n), m)));
+      rankingHeading = h;
+      const beforeTable = bodyOf(sec).split("<table")[0].trim();
+      if (beforeTable && !intro) { intro = `<section class="content-section"><h2>${h}</h2>${beforeTable}</section>`; rankingHeading = `${h} — ranking at a glance`; }
+      continue;
+    }
+    if (/online or in person/.test(hl)) { extraNote = bodyOf(sec); continue; }
+    if (!h && /<figure/.test(sec)) continue; // featured cover stays out of the body
+    if (!intro) { intro = sec; continue; }
+    extraNote += bodyOf(sec);
+  }
+  if (!rankingHeading) rankingHeading = place === "India" ? "Ranking at a glance" : `${place} astrologers at a glance`;
+
+  // --- profile cards (Traitors contestants format) ---
+  const initialsImg = (name) => {
+    const initials = name.replace(/[^A-Za-z ]/g, " ").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase() || "VB";
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf6ec"/><stop offset="1" stop-color="#f3e9f0"/></linearGradient></defs><rect width="520" height="520" fill="url(#g)"/><circle cx="260" cy="215" r="105" fill="#1b2a4a"/><text x="260" y="248" font-family="Georgia,serif" font-size="92" fill="#f5d97e" text-anchor="middle">${initials}</text><text x="260" y="410" font-family="Georgia,serif" font-size="34" fill="#1b2a4a" text-anchor="middle">${name.replace(/&/g, "&amp;").slice(0, 34)}</text></svg>`;
+    return `data:image/svg+xml,${encodeURIComponent(svg)}`;
+  };
+  const profiles = rows.map((r) => {
     const photo = ASTRO_PHOTOS[r.name];
-    const visual = photo ? `<figure style="margin:0 0 .8rem"><img src="/assets/astrologers/${photo}" alt="${r.name}" loading="lazy" style="width:100%;max-height:340px;object-fit:cover;object-position:top;border-radius:10px"></figure>` : `<div aria-hidden="true" style="height:120px;border-radius:10px;background:linear-gradient(135deg,#24334f,#d9a441);display:flex;align-items:center;justify-content:center;color:#fff;font-size:2rem;font-weight:800;margin-bottom:.8rem">${r.name.replace(/[^A-Za-z ]/g," ").split(/\s+/).filter(Boolean).slice(0,2).map((w)=>w[0]).join("").toUpperCase()}</div>`;
-    return `<article class="content-section" style="border:1px solid #e8ddc8;border-radius:14px;padding:1rem 1.1rem;margin:.8rem 0;background:#fffdf7">${visual}<h3>${r.rank}. ${r.name}</h3><p><strong>Area / base:</strong> ${area}${place !== "India" ? ", " + place : ""}. <strong>Specialisation:</strong> ${spec}.</p>${known}${services}<p><strong>Why listed:</strong> ${r.name} is placed at No. ${r.rank} in this editorial list for ${spec.toLowerCase()} work connected with ${area}. The ranking is an editorial comparison of specialisation, local presence and public visibility — it is not a certification, and India has no official regulator for astrologers.</p><p><strong>Fees &amp; consultation format:</strong> VisitBest does not hold a verified fee for ${r.name}, so no price is quoted here. Confirm the fee, session length, language and whether the consultation is in person, by phone or by video directly before booking, and get the total in writing if remedies or gemstones are suggested.</p><p><strong>Before you book, ask:</strong> What birth details do you need? Which system do you follow? Will remedies cost extra? Can I record or take notes during the session?</p></article>`;
-  }).join("");
-  const cityLinks = ["delhi","mumbai","bangalore","chennai","hyderabad","pune","ahmedabad","lucknow","surat","indore","bhopal","patna","kochi","coimbatore","nagpur","vadodara","ludhiana","amritsar","guwahati","bhubaneswar","jaipur","kolkata","chandigarh","mohali"]
+    const imgSrc = photo ? `/assets/astrologers/${photo}` : initialsImg(r.name);
+    const services = astroServiceNotes(r.spec + " " + r.known).map((n) => `<p>${n}</p>`).join("");
+    const knownPara = r.known ? `<p><strong>${r.name}</strong> is listed here for ${r.known.charAt(0).toLowerCase() + r.known.slice(1)}. Based in ${r.base}, the practice focus is ${r.spec}.</p>` : `<p><strong>${r.name}</strong> is based in ${r.base}, with a practice focus on ${r.spec}.</p>`;
+    return `<div class="astro-profile">
+<h3>${r.rank}. ${r.name}</h3>
+<p class="astro-placing">${r.spec} · ${r.base}</p>
+<div class="astro-profile-cols">
+<figure class="astro-profile-photo"><img src="${imgSrc}" alt="${r.name}" loading="lazy" decoding="async"><figcaption>${r.name} — ${r.base}</figcaption></figure>
+<div class="astro-fact-card"><h3>At a glance — ${r.name}</h3>
+<div class="astro-fact-row"><span class="astro-fact-k">Rank on this list</span><span class="astro-fact-v">#${r.rank}</span></div>
+<div class="astro-fact-row"><span class="astro-fact-k">Specialisation</span><span class="astro-fact-v">${r.spec}</span></div>
+<div class="astro-fact-row"><span class="astro-fact-k">${place === "India" ? "Base" : "Area / base"}</span><span class="astro-fact-v">${r.base}</span></div>${r.known ? `
+<div class="astro-fact-row"><span class="astro-fact-k">Known for</span><span class="astro-fact-v">${r.known}</span></div>` : ""}
+<div class="astro-fact-row"><span class="astro-fact-k">Fees</span><span class="astro-fact-v">Not held by VisitBest — confirm directly before booking</span></div>
+</div>
+</div>
+${knownPara}${services}<p><strong>Before you book ${r.name}:</strong> confirm the exact fee and session length, the language of the consultation, whether it is in person in ${r.base} or by phone/video, and which birth details to carry. Ask which system the reading follows, how remedies are priced if any are suggested, and whether a written summary is provided. A clear, unhurried answer to these basics is a better sign than any promise about results.</p><p>Verify credentials, fees and consultation format directly before booking; no outcome can be guaranteed.</p>
+</div>`;
+  }).join("\n");
+
+  // --- FAQ merged once: original questions first, then the Pack 629 set,
+  //     skipping near-duplicates (same opening words / cost question) ---
+  const genericFaq = [
+    [`How much does an astrologer consultation cost${place !== "India" ? " in " + place : ""}?`, `Fees vary widely by practitioner, city and format, and VisitBest does not hold verified fees for the astrologers listed here, so this page quotes no price. Always confirm the total fee, session length and any extra remedy cost directly before booking.`],
+    [`What details do I need for a consultation?`, `For kundli-based systems: date of birth, exact time of birth and place of birth. If your birth time is unknown, say so honestly — some astrologers rectify the chart from life events, while tarot and numerology do not need a birth time at all.`],
+    [`Is online consultation as good as in person?`, `For chart-based systems the reading itself is the same, because it depends on birth data, not physical presence. In-person visits suit Vastu site work and Nadi leaf readings, where the place or the leaves themselves are part of the process.`],
+    [`How is this ranking decided?`, `Editorially, from specialisation, local presence and public visibility. The Open Poll on this page is audience sentiment only and does not change the ranking. No astrologer pays to be listed here.`],
+    [`Can an astrologer guarantee results?`, `No. Anyone guaranteeing a specific outcome — a job, a marriage, a cure — should be avoided. Use a reading as one input for reflection, alongside practical, medical, legal and financial advice where relevant.`],
+  ];
+  const faqKey = (q) => q.toLowerCase().replace(/[^a-z ]/g, "").split(/\s+/).slice(0, 5).join(" ");
+  const seenQ = new Set([...faqOriginal.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/g)].map((m) => faqKey(m[1].replace(/<[^>]+>/g, ""))));
+  const hasCostQ = /cost|charge|fee/i.test(faqOriginal.replace(/<[^>]+>/g, " ").split("?")[0] || "") || [...seenQ].some((k) => /cost/.test(k));
+  const extraFaq = genericFaq
+    .filter(([q]) => !seenQ.has(faqKey(q)) && !(hasCostQ && /cost/.test(q)))
+    .map(([q, a]) => `<h3>${q}</h3><p>${a}</p>`).join("\n");
+
+  const cityLinks = ["delhi","mumbai","bangalore","chennai","hyderabad","pune","ahmedabad","lucknow","surat","indore","bhopal","patna","kochi","coimbatore","nagpur","vadodara","ludhiana","amritsar","guwahati","bhubaneswar"]
     .map((c) => `<a href="/best-astrologer-in-${c}/">Best astrologer in ${c.replace(/\b\w/g, (x) => x.toUpperCase())}</a>`).join(" · ");
-  const extra = `
-<section class="content-section"><h2>Detailed profiles — ${place === "India" ? "every astrologer on this list" : "astrologers in " + place}</h2><p>Each profile below expands the ranking table with the astrologer's area, specialisation, what that specialisation actually involves in a consultation, why they are listed here, and the fee position stated honestly. Where VisitBest does not hold a verified fee, rating or credential, none is invented.</p>${profiles}</section>
+
+  const style = `<style>.astro-profile{border-top:2px solid #e8ddc8;padding-top:1.25rem;margin-top:1.25rem}.astro-placing{color:#8a6d1f;font-weight:600;margin:.2rem 0 .6rem}.astro-profile-cols{display:grid;grid-template-columns:minmax(0,290px) 1fr;gap:1.1rem;align-items:start;margin-bottom:.4rem}.astro-profile-photo{margin:0;text-align:center}.astro-profile-photo img{width:100%;aspect-ratio:1/1;object-fit:contain;background:linear-gradient(180deg,#fdf6ec 0%,#f3e9f0 100%);border-radius:12px;display:block}.astro-profile-photo figcaption{font-size:.85rem;color:#5b6b7a;margin-top:.45rem}.astro-fact-card{background:#fffdf7;border:1px solid #e8ddc8;border-left:5px solid #c9a227;border-radius:12px;padding:.9rem 1rem}.astro-fact-card h3{margin-top:0}.astro-fact-row{display:flex;gap:.8rem;padding:.35rem 0;border-top:1px solid #f0e6d2}.astro-fact-k{flex:0 0 9.5rem;font-weight:700;color:#1b2a4a}.astro-fact-v{flex:1}@media(max-width:640px){.astro-profile-cols{grid-template-columns:1fr}.astro-fact-k{flex-basis:7.5rem}}</style>`;
+
+  return `${style}
+${intro}
+${poll}
+<section class="content-section"><h2>${rankingHeading}</h2>${rankingTable}</section>
+<section class="content-section"><h2>Detailed profiles — ${place === "India" ? "every astrologer on this list" : "astrologers in " + place}</h2><p>Each profile below expands the ranking table with the astrologer's photo, area, specialisation and what a consultation in that tradition usually involves. Fees are not quoted because VisitBest does not hold verified fees — confirm directly with the practitioner.</p>
+${profiles}
+</section>
 <section class="content-section"><h2>How to choose an astrologer${place !== "India" ? " in " + place : ""} — a practical checklist</h2>
-<p><strong>1. Match the specialisation to your question.</strong> Marriage matching, career timing, Vastu correction, name numerology and tarot are different crafts. A famous name in one is not automatically the right choice for another, which is why every profile above states the specialisation first.</p>
-<p><strong>2. Check the basics before paying.</strong> Confirm the exact fee, session length, language, location or video link, and what birth details are needed. A genuine practitioner will state these clearly; pressure to pay immediately for a "special remedy" is a warning sign.</p>
+${howOriginal}${extraNote}
+<p><strong>1. Match the specialisation to your question.</strong> Marriage matching, career timing, Vastu correction, name numerology and tarot are different crafts. A famous name in one is not automatically the right choice for another.</p>
+<p><strong>2. Check the basics before paying.</strong> Confirm the exact fee, session length, language, location or video link, and what birth details are needed. A genuine practitioner will state these clearly; pressure to pay immediately is a warning sign.</p>
 <p><strong>3. Ask which system they follow.</strong> Parashara, Jaimini, KP, Lal Kitab, Nadi and Western astrology can give different readings from the same chart. Knowing the system helps you compare two astrologers fairly.</p>
-<p><strong>4. Treat guarantees as a red flag.</strong> No astrologer can guarantee a job, marriage, lottery result or medical outcome. Astrology in India is unregulated — there is no licensing body — so judge by clarity, honesty about limits, and whether the advice is practical.</p>
-<p><strong>5. Keep remedies optional and priced.</strong> Gemstones, pujas and yantras should always be optional, with the cost stated before you agree. Never borrow money for a remedy, and never delay medical, legal or financial decisions only because of a reading.</p>
-<p><strong>6. Prepare your questions.</strong> Carry your birth date, exact birth time and birth place, plus two or three specific questions. Vague questions produce vague answers in every tradition, from kundli reading to tarot.</p></section>
+<p><strong>4. Treat guarantees as a red flag.</strong> No astrologer can guarantee a job, marriage, lottery result or medical outcome. Astrology in India is unregulated — there is no licensing body — so judge by clarity, experience and transparency, not promises.</p>
+<p><strong>5. Keep remedies optional and priced.</strong> Gemstones, pujas and yantras should always be optional, with the cost stated before you agree. Never borrow money for a remedy, and never delay medical, legal or financial decisions for a reading.</p>
+<p><strong>6. Prepare your questions.</strong> Carry your birth date, exact birth time and birth place, plus two or three specific questions. Vague questions produce vague answers in every tradition, from kundli reading to tarot.</p>
+</section>
 <section class="content-section"><h2>Interesting facts about astrology in India</h2>
 <ul>
 <li>Jyotish is traditionally counted among the six Vedangas, the auxiliary disciplines of the Vedas, and originally served calendar-making and ritual timing as much as personal prediction.</li>
@@ -969,18 +1079,12 @@ function enhanceAstrologerArticle(entry) {
 <li>Kundli matching for marriage traditionally scores 36 gunas across eight categories; families increasingly ask astrologers to explain the score rather than accept a pass/fail verdict.</li>
 </ul></section>
 <section class="content-section"><h2>Frequently asked questions</h2>
-<h3>How much does an astrologer consultation cost${place !== "India" ? " in " + place : ""}?</h3><p>Fees vary widely by practitioner, city and format, and VisitBest does not hold verified fees for the astrologers listed here, so this page quotes no price. Always confirm the total fee, session length and any extra remedy cost directly before booking.</p>
-<h3>What details do I need for a consultation?</h3><p>For kundli-based systems: date of birth, exact time of birth and place of birth. If your birth time is unknown, say so honestly — some astrologers rectify the chart from life events, while tarot and numerology do not need a birth time at all.</p>
-<h3>Is online consultation as good as in person?</h3><p>For chart-based systems the reading itself is the same, because it depends on birth data, not physical presence. In-person visits suit Vastu site work and Nadi leaf matching. Choose the format in which you can ask questions comfortably and take notes.</p>
-<h3>How is this ranking decided?</h3><p>Editorially, from specialisation, local presence and public visibility. The Open Poll on this page is audience sentiment only and does not change the ranking. No astrologer pays to be listed here.</p>
-<h3>Can an astrologer guarantee results?</h3><p>No. Anyone guaranteeing a specific outcome — a job, a marriage, a cure — should be avoided. Use a reading as one input for reflection, alongside practical, medical, legal and financial advice where relevant.</p></section>
+${faqOriginal}
+${extraFaq}
+</section>
 <section class="content-section"><h2>Explore more astrologer guides</h2>
 <p><a href="/astrologers-in-india/">Astrologers in India hub</a> · <a href="/best-astrologers-in-india/">Best astrologers in India</a> · <a href="/vedic-astrologers-in-india/">Vedic astrologers</a> · <a href="/tarot-readers-in-india/">Tarot readers</a> · <a href="/numerologists-in-india/">Numerologists</a> · <a href="/best-astrologer-near-me/">Best astrologer near me</a></p>
 <p>${cityLinks}</p></section>`;
-  let html = entry.html.replace(/<section class="content-section"><h2>Profiles<\/h2>[\s\S]*?<\/section>/, "");
-  const seenTr = new Set();
-  html = html.replace(/<tr><td>\d+<\/td><td><strong>([^<]+)<\/strong><\/td>[\s\S]*?<\/tr>/g, (m, n) => seenTr.has(n) ? "" : (seenTr.add(n), m));
-  return html + extra;
 }
 
 function renderSearch() {
