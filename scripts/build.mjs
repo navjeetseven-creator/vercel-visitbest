@@ -648,7 +648,8 @@ function renderArticle({ slug, title, summary, html, datePublished, dateModified
   const articleSchema = type === "page" ? { "@context": "https://schema.org", "@type": "WebPage", name: titleText, description, url: new URL(routePath(canonical), origin).href } : renderArticleSchema({ title: titleText, description, canonical, datePublished, dateModified, image });
   const categoryHref = category ? `/category/${slugify(category)}/` : null;
   const meta = `<div class="article-meta"><span>${categoryHref ? `<a class="pill" href="${categoryHref}">${escapeHtml(category)}</a>` : ""}</span><span>Updated <strong>${escapeHtml(humanDate(dateModified || datePublished || buildDate))}</strong></span><span><strong>${readingTime(prepared.html)} min read</strong></span></div>`;
-  const figure = image ? `<figure class="article-figure"><img src="${image.src}" alt="${escapeHtml(image.alt || titleText)}" loading="eager" decoding="async"><figcaption>${image.credit ? `${escapeHtml(image.credit)}${image.sourcePage ? ` · <a href="${image.sourcePage}" rel="nofollow noopener" target="_blank">Image source</a>` : ""}` : "Image used inside the guide."}</figcaption></figure>` : "";
+  const figureImage = image ? (typeof image === "string" ? { src: image } : image) : null;
+  const figure = figureImage && figureImage.src ? `<figure class="article-figure"><img src="${figureImage.src}" alt="${escapeHtml(figureImage.alt || titleText)}" loading="eager" decoding="async">${figureImage.credit ? `<figcaption>${escapeHtml(figureImage.credit)}${figureImage.sourcePage ? ` · <a href="${figureImage.sourcePage}" rel="nofollow noopener" target="_blank">Image source</a>` : ""}</figcaption>` : ""}</figure>` : "";
   const related = renderRelated(relatedEntries(slug, category));
   const body = `${breadcrumbs([{ href: categoryHref, label: category || "Guide" }, { label: titleText }])}<div class="article-layout"><article class="article-card"><p class="eyebrow">VisitBest guide</p><h1 class="article-title">${escapeHtml(titleText)}</h1><p class="article-dek">${escapeHtml(description)}</p>${meta}${renderMobileToc(prepared.headings)}${figure}${renderAdBanner("intro")}<div class="prose">${prepared.html}</div>${renderAdBanner("outro")}${renderAuthor()}${related}</article>${renderToc(prepared.headings)}</div>`;
   return renderPage({ title: titleText, description, canonical, currentPath: canonical, body, schema: articleSchema, image });
@@ -882,8 +883,101 @@ function renderHome() {
   return renderPage({ title: "Visit-Best - Explore Best In India", description: "Trusted guides on brands, products, companies, culture, and more across India.", canonical: "/", currentPath: "/", body, schema: { "@context": "https://schema.org", "@type": "WebSite", name: "Visit-Best", url: `${origin}/`, potentialAction: { "@type": "SearchAction", target: `${origin}/search/?q={search_term_string}`, "query-input": "required name=search_term_string" } } });
 }
 
+
+// Pack 629 (17 Dec 2026): astrologer + guest-post pages in site search (both indexes).
+const moduleSearchEntries = [
+  ...astrologerPages.map((item) => ({ title: item.title, summary: item.summary, href: urlFor(item.slug), category: "Astrologers" })),
+  ...guestPages.map((item) => ({ title: item.title, summary: item.summary, href: urlFor(item.slug), category: "Guest Post" })),
+];
+
+// Pack 629: upgrade plain astrologer poll lists to tally-style cards/bars/%.
+// Seeded names, counts and order are preserved exactly; vote persists in
+// localStorage under the existing vb-poll-<slug> key and re-renders on load.
+function enhanceAstrologerPoll(html, slug) {
+  return html.replace(/<ul(?: class="astro-poll")?>(<li><button type="button" data-vote="[^"]+">[\s\S]*?<\/li>)<\/ul><script>\(function\(\)\{var k="vb-poll-[^"]+";[\s\S]*?<\/script>/, (whole, items) => {
+    const opts = [...items.matchAll(/<li><button type="button" data-vote="([^"]+)">[^<]*<\/button> <span data-count="[^"]+">([\d,]+)<\/span><\/li>/g)]
+      .map((m) => ({ name: m[1], count: Number(m[2].replace(/,/g, "")) }));
+    if (!opts.length) return whole;
+    const total = opts.reduce((a, o) => a + o.count, 0);
+    const cards = opts.map((o, i) => {
+      const pct = total ? (o.count / total) * 100 : 0;
+      const initials = o.name.replace(/[^A-Za-z ]/g, " ").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase() || "VB";
+      return `<div class="vb-poll-card" data-poll-card="${o.name}"><span class="vb-poll-avatar" aria-hidden="true">${initials}</span><div class="vb-poll-main"><div class="vb-poll-row"><strong>${o.name}</strong><span class="vb-poll-pct" data-poll-pct>${pct.toFixed(1)}%</span></div><div class="vb-poll-bar"><span data-poll-bar style="width:${pct.toFixed(1)}%"></span></div><div class="vb-poll-row vb-poll-sub"><span><span data-count="${o.name}">${o.count.toLocaleString("en-IN")}</span> votes</span><button type="button" class="vb-poll-vote" data-vote="${o.name}">Vote</button></div></div></div>`;
+    }).join("");
+    const style = `<style>.vb-poll{display:grid;gap:.7rem;margin:1rem 0}.vb-poll-card{display:flex;gap:.8rem;align-items:center;background:#fffdf7;border:1px solid #e8ddc8;border-radius:14px;padding:.8rem 1rem;box-shadow:0 1px 4px rgba(36,51,79,.06)}.vb-poll-avatar{flex:0 0 52px;width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#f6e7c8,#e9d29a);color:#6b4e12;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1rem}.vb-poll-main{flex:1;min-width:0}.vb-poll-row{display:flex;justify-content:space-between;gap:1rem;align-items:center}.vb-poll-pct{font-weight:800;color:#24334f}.vb-poll-bar{height:10px;background:#f0e8d8;border-radius:99px;overflow:hidden;margin:.45rem 0}.vb-poll-bar span{display:block;height:100%;background:linear-gradient(90deg,#d9a441,#24334f);border-radius:99px;transition:width .4s}.vb-poll-sub{font-size:.88rem;color:#5b6472}.vb-poll-vote{border:0;border-radius:99px;background:#24334f;color:#fff;font-weight:700;padding:.45rem 1.1rem;cursor:pointer}.vb-poll-vote[disabled]{background:#b9c0cc;cursor:default}.vb-poll-card.vb-voted{outline:2px solid #d9a441}</style>`;
+    const script = `<script>(function(){var k="vb-poll-${slug}";var root=document.currentScript.previousElementSibling;function render(){var cards=[].slice.call(root.querySelectorAll("[data-poll-card]"));var total=cards.reduce(function(a,c){return a+parseInt(c.querySelector("[data-count]").textContent.replace(/,/g,""),10)},0);cards.forEach(function(c){var n=parseInt(c.querySelector("[data-count]").textContent.replace(/,/g,""),10);var pct=total?n/total*100:0;c.querySelector("[data-poll-pct]").textContent=pct.toFixed(1)+"%";c.querySelector("[data-poll-bar]").style.width=pct.toFixed(1)+"%";});}function apply(v){if(!v)return;var c=root.querySelector('[data-poll-card="'+v+'"]');if(!c)return;var s=c.querySelector("[data-count]");s.textContent=(parseInt(s.textContent.replace(/,/g,""),10)+1).toLocaleString("en-IN");c.classList.add("vb-voted");root.querySelectorAll("[data-vote]").forEach(function(b){b.disabled=true;if(b.dataset.vote===v)b.textContent="Voted ✓";});render();}apply(localStorage.getItem(k));root.querySelectorAll("[data-vote]").forEach(function(b){b.onclick=function(){if(localStorage.getItem(k))return;localStorage.setItem(k,b.dataset.vote);apply(b.dataset.vote);};});})();</script>`;
+    return `${style}<div class="vb-poll">${cards}</div>${script}`;
+  });
+}
+
+
+// Pack 629 (17 Dec 2026): expand every astrologer article from its own table
+// data — detailed profiles, how-to-choose, facts, FAQ, internal links.
+// No invented fees, ratings or credentials: fees are stated as not held.
+function astroServiceNotes(spec) {
+  const t = String(spec || "").toLowerCase();
+  const notes = [];
+  if (/vedic|jyotish|kundli|kundali|horoscope|parashara|jaimini|ashtakavarga|nakshatra/.test(t)) notes.push("Vedic Jyotish readings typically work from your birth date, exact birth time and birth place to cast a kundli, then examine planetary periods (dasha), transits and yogas before discussing marriage, career, health or finance questions.");
+  if (/vastu|vasthu|vastushastra/.test(t)) notes.push("Vastu consultations look at the direction, layout and room placement of a home or workplace and usually suggest corrections that do not require demolition first.");
+  if (/numerolog|numbers|name correction/.test(t)) notes.push("Numerology sessions examine birth-date and name numbers and may discuss name spelling, favourable dates or number choices; ask which system (for example Cheiro or Pythagorean) the practitioner follows.");
+  if (/tarot/.test(t)) notes.push("Tarot readings use a 78-card deck and a question-led spread; the quality of the question usually decides the quality of the session, so prepare one clear question instead of many vague ones.");
+  if (/nadi|naadi/.test(t)) notes.push("Nadi astrology is a South Indian palm-leaf tradition: the reader first matches identifying details from the leaves before reading the chapter that is said to belong to you.");
+  if (/\bkp\b|krishnamurti|stellar/.test(t)) notes.push("KP (Krishnamurti Paddhati) is a stellar system that uses sub-lords of nakshatras and is often chosen for precise event-timing questions.");
+  if (/lal kitab/.test(t)) notes.push("Lal Kitab is a distinct North Indian tradition with its own remedies and house interpretations, different from classical Parashara Jyotish.");
+  if (/palmistry|palm/.test(t)) notes.push("Palmistry readings examine the lines, mounts and shape of the hand alongside, or instead of, a birth chart.");
+  if (/marriage|match/.test(t)) notes.push("For marriage matching, carry both partners' birth details and ask how doshas such as Manglik are assessed and what remedies, if any, are actually necessary.");
+  if (/gemstone|gems|rudraksha/.test(t)) notes.push("If gemstones or rudraksha are suggested, ask for the reasoning from your chart, the expected budget range in writing, and whether buying from the astrologer is optional.");
+  if (/prashna/.test(t)) notes.push("Prashna Kundali answers a specific question from the chart of the moment the question is asked, so it suits one focused decision rather than a full life reading.");
+  if (!notes.length) notes.push("General astrology consultations usually cover the main life areas — career, relationships, family and finances — from your birth chart; tell the astrologer your top two or three questions at the start so the session stays focused.");
+  return notes;
+}
+
+function enhanceAstrologerArticle(entry) {
+  const rows = [...entry.html.matchAll(/<tr><td>(\d+)<\/td><td><strong>([^<]+)<\/strong><\/td>([\s\S]*?)<\/tr>/g)]
+    .map((m) => ({ rank: m[1], name: m[2], cells: [...m[3].matchAll(/<td>([^<]*)<\/td>/g)].map((c) => c[1]) }));
+  const cityMatch = entry.slug.match(/best-astrologer-in-(.+)/);
+  const place = cityMatch ? cityMatch[1].replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()) : "India";
+  const profiles = rows.map((r) => {
+    const area = r.cells[0] || place;
+    const spec = r.cells[1] || r.cells[0] || "Astrology";
+    const known = r.cells[2] ? `<p><strong>Known for:</strong> ${r.cells[2]}.</p>` : "";
+    const services = astroServiceNotes(spec + " " + (r.cells[2] || "")).map((n) => `<p>${n}</p>`).join("");
+    return `<article class="content-section" style="border:1px solid #e8ddc8;border-radius:14px;padding:1rem 1.1rem;margin:.8rem 0;background:#fffdf7"><h3>${r.rank}. ${r.name}</h3><p><strong>Area / base:</strong> ${area}${place !== "India" ? ", " + place : ""}. <strong>Specialisation:</strong> ${spec}.</p>${known}${services}<p><strong>Why listed:</strong> ${r.name} is placed at No. ${r.rank} in this editorial list for ${spec.toLowerCase()} work connected with ${area}. The ranking is an editorial comparison of specialisation, local presence and public visibility — it is not a certification, and India has no official regulator for astrologers.</p><p><strong>Fees &amp; consultation format:</strong> VisitBest does not hold a verified fee for ${r.name}, so no price is quoted here. Confirm the fee, session length, language and whether the consultation is in person, by phone or by video directly before booking, and get the total in writing if remedies or gemstones are suggested.</p><p><strong>Before you book, ask:</strong> What birth details do you need? Which system do you follow? Will remedies cost extra? Can I record or take notes during the session?</p></article>`;
+  }).join("");
+  const cityLinks = ["delhi","mumbai","bangalore","chennai","hyderabad","pune","ahmedabad","lucknow","surat","indore","bhopal","patna","kochi","coimbatore","nagpur","vadodara","ludhiana","amritsar","guwahati","bhubaneswar","jaipur","kolkata","chandigarh","mohali"]
+    .map((c) => `<a href="/best-astrologer-in-${c}/">Best astrologer in ${c.replace(/\b\w/g, (x) => x.toUpperCase())}</a>`).join(" · ");
+  const extra = `
+<section class="content-section"><h2>Detailed profiles — ${place === "India" ? "every astrologer on this list" : "astrologers in " + place}</h2><p>Each profile below expands the ranking table with the astrologer's area, specialisation, what that specialisation actually involves in a consultation, why they are listed here, and the fee position stated honestly. Where VisitBest does not hold a verified fee, rating or credential, none is invented.</p>${profiles}</section>
+<section class="content-section"><h2>How to choose an astrologer${place !== "India" ? " in " + place : ""} — a practical checklist</h2>
+<p><strong>1. Match the specialisation to your question.</strong> Marriage matching, career timing, Vastu correction, name numerology and tarot are different crafts. A famous name in one is not automatically the right choice for another, which is why every profile above states the specialisation first.</p>
+<p><strong>2. Check the basics before paying.</strong> Confirm the exact fee, session length, language, location or video link, and what birth details are needed. A genuine practitioner will state these clearly; pressure to pay immediately for a "special remedy" is a warning sign.</p>
+<p><strong>3. Ask which system they follow.</strong> Parashara, Jaimini, KP, Lal Kitab, Nadi and Western astrology can give different readings from the same chart. Knowing the system helps you compare two astrologers fairly.</p>
+<p><strong>4. Treat guarantees as a red flag.</strong> No astrologer can guarantee a job, marriage, lottery result or medical outcome. Astrology in India is unregulated — there is no licensing body — so judge by clarity, honesty about limits, and whether the advice is practical.</p>
+<p><strong>5. Keep remedies optional and priced.</strong> Gemstones, pujas and yantras should always be optional, with the cost stated before you agree. Never borrow money for a remedy, and never delay medical, legal or financial decisions only because of a reading.</p>
+<p><strong>6. Prepare your questions.</strong> Carry your birth date, exact birth time and birth place, plus two or three specific questions. Vague questions produce vague answers in every tradition, from kundli reading to tarot.</p></section>
+<section class="content-section"><h2>Interesting facts about astrology in India</h2>
+<ul>
+<li>Jyotish is traditionally counted among the six Vedangas, the auxiliary disciplines of the Vedas, and originally served calendar-making and ritual timing as much as personal prediction.</li>
+<li>The Nadi tradition of Tamil Nadu preserves readings on palm leaves said to be centuries old; readers first verify identity details from the leaves before opening a chapter.</li>
+<li>KP astrology was developed in the 20th century by Prof. K. S. Krishnamurti and divides each nakshatra into sub-divisions ruled by different planets.</li>
+<li>A tarot deck has 78 cards — 22 Major Arcana and 56 Minor Arcana — and modern readers use it as much for reflection and decision-making as for prediction.</li>
+<li>Numerology in India commonly follows Cheiro's Chaldean system for name numbers, while many Western practitioners use the Pythagorean system, so the same name can produce different numbers.</li>
+<li>Kundli matching for marriage traditionally scores 36 gunas across eight categories; families increasingly ask astrologers to explain the score rather than accept a pass/fail verdict.</li>
+</ul></section>
+<section class="content-section"><h2>Frequently asked questions</h2>
+<h3>How much does an astrologer consultation cost${place !== "India" ? " in " + place : ""}?</h3><p>Fees vary widely by practitioner, city and format, and VisitBest does not hold verified fees for the astrologers listed here, so this page quotes no price. Always confirm the total fee, session length and any extra remedy cost directly before booking.</p>
+<h3>What details do I need for a consultation?</h3><p>For kundli-based systems: date of birth, exact time of birth and place of birth. If your birth time is unknown, say so honestly — some astrologers rectify the chart from life events, while tarot and numerology do not need a birth time at all.</p>
+<h3>Is online consultation as good as in person?</h3><p>For chart-based systems the reading itself is the same, because it depends on birth data, not physical presence. In-person visits suit Vastu site work and Nadi leaf matching. Choose the format in which you can ask questions comfortably and take notes.</p>
+<h3>How is this ranking decided?</h3><p>Editorially, from specialisation, local presence and public visibility. The Open Poll on this page is audience sentiment only and does not change the ranking. No astrologer pays to be listed here.</p>
+<h3>Can an astrologer guarantee results?</h3><p>No. Anyone guaranteeing a specific outcome — a job, a marriage, a cure — should be avoided. Use a reading as one input for reflection, alongside practical, medical, legal and financial advice where relevant.</p></section>
+<section class="content-section"><h2>Explore more astrologer guides</h2>
+<p><a href="/astrologers-in-india/">Astrologers in India hub</a> · <a href="/best-astrologers-in-india/">Best astrologers in India</a> · <a href="/vedic-astrologers-in-india/">Vedic astrologers</a> · <a href="/tarot-readers-in-india/">Tarot readers</a> · <a href="/numerologists-in-india/">Numerologists</a> · <a href="/best-astrologer-near-me/">Best astrologer near me</a></p>
+<p>${cityLinks}</p></section>`;
+  return entry.html + extra;
+}
+
 function renderSearch() {
-  const searchIndex = [...posts.map((item) => ({ title: decodeEntities(item.title?.rendered), summary: truncate(item.excerpt?.rendered || item.content?.rendered), href: urlFor(item.slug), category: taxonomyLabel(item)[0] || "Guide" })), ...legacyPages.map((item) => ({ title: item.title, summary: item.summary, href: urlFor(item.slug), category: item.category })), ...business.map((item) => ({ title: decodeEntities(item.title?.rendered), summary: truncate(item.excerpt?.rendered || item.content?.rendered), href: urlFor(item.slug, "/business"), category: taxonomyLabel(item, "business_category")[0] || "Business" }))];
+  const searchIndex = [...posts.map((item) => ({ title: decodeEntities(item.title?.rendered), summary: truncate(item.excerpt?.rendered || item.content?.rendered), href: urlFor(item.slug), category: taxonomyLabel(item)[0] || "Guide" })), ...legacyPages.map((item) => ({ title: item.title, summary: item.summary, href: urlFor(item.slug), category: item.category })), ...business.map((item) => ({ title: decodeEntities(item.title?.rendered), summary: truncate(item.excerpt?.rendered || item.content?.rendered), href: urlFor(item.slug, "/business"), category: taxonomyLabel(item, "business_category")[0] || "Business" })), ...moduleSearchEntries];
   const body = `<div class="container search-page">${breadcrumbs([{ label: "Search" }])}<section class="page-intro"><p class="eyebrow">Find a guide</p><h1>Search VisitBest</h1><p>Search articles, restored guides, and business-directory profiles.</p></section><section class="section"><form class="search-form" id="search-form"><input id="search-query" name="q" type="search" placeholder="Try watches, pharma companies, chocolate…" aria-label="Search VisitBest"><button class="button button-primary" type="submit">Search</button></form><p class="search-result-count" id="search-count"></p><div class="search-results" id="search-results"></div></section></div><script>window.__VISITBEST_SEARCH__=${jsonLd(searchIndex)};</script>`;
   return renderPage({ title: "Search VisitBest Guides", description: "Search VisitBest articles and business-directory profiles.", canonical: "/search/", currentPath: "/search/", body });
 }
@@ -939,9 +1033,9 @@ for (const entry of legacyPages) {
   await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: renderLegacyHtml(entry), datePublished: buildDate, dateModified: buildDate, category: entry.category === "Site" ? null : entry.category, image: editorialImage(entry.imageCluster, entry.slug), type: entry.type === "policy" ? "page" : "article" }));
 }
 
-for (const entry of astrologerPages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: entry.html, datePublished: buildDate, dateModified: buildDate, category: null, image: "/assets/astrologers/astrologers-cover.webp", type: "page" })); }
+for (const entry of astrologerPages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceAstrologerPoll(enhanceAstrologerArticle(entry), entry.slug), datePublished: "2026-12-16", dateModified: "2026-12-17", category: null, image: { src: "/assets/astrologers/astrologers-cover.webp", alt: entry.title }, type: "page" })); }
 for (const entry of guestPages) {
-  await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: entry.html, datePublished: buildDate, dateModified: buildDate, category: null, image: null, type: "page" }));
+  await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: entry.html, datePublished: "2026-12-16", dateModified: "2026-12-17", category: null, image: null, type: "page" }));
 }
 
 for (const item of business) await writeRoute(urlFor(item.slug, "/business"), renderBusinessDetail(item));
@@ -1344,6 +1438,7 @@ const searchIndex = [
   ...listPolls.map((item) => ({ title: item.h1, summary: item.metaDesc, href: urlFor(item.slug), category: "Entertainment" })),
   { title: "Bigg Boss 20 Contestants List with Photos & Bio", summary: "Complete list of all 18 Bigg Boss Season 20 contestants with photos, bios and journey so far.", href: urlFor("bigg-boss-20-contestants"), category: "Bigg Boss 20" },
   { title: "Bigg Boss 20 Voting Rules & Timings", summary: "How official Bigg Boss 20 voting works on JioCinema / JioHotstar — rules and timings.", href: urlFor("bigg-boss-20-voting-rules"), category: "Bigg Boss 20" },
+  ...moduleSearchEntries,
   ...(contentPackManifest.pages || []).map((p) => ({
     title: p.title,
     summary: p.kind === "article" ? `${p.title} research guide and dataset.` : `${p.title} directory hub.`,
