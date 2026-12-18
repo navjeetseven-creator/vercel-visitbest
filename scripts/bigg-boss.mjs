@@ -114,8 +114,8 @@ export const contestants = [
     "status": "in-house",
     "bio": "Aamrapali Dubey is one of Bhojpuri cinema's biggest leading actresses. She made her Bhojpuri film debut in 2014 opposite Dinesh Lal Yadav 'Nirahua' in Nirahua Hindustani, after earlier television work, and built a career of blockbuster Bhojpuri hits and devotional releases that makes her a household name across Uttar Pradesh, Bihar and Jharkhand — and gives her the season's most loyal regional audience.",
     "longBio": "That regional audience is Aamrapali's Bigg Boss superpower: few housemates can match the loyalty of the Bhojpuri belt when she is nominated — and she is nominated again in Week 8, after surviving the Week 7 list from which Mary Kom was evicted (confirmed on air 24 October). Inside the house her journey has been less about engineered controversy and more about presence in daily life and group equations, including light-hearted kitchen-duty moments in the 23 October episode while the captaincy battle raged around her. Her birthday is 11 January; the birth year (1987) comes from secondary profiles rather than a primary source, so her age is shown with that caution.",
-    "trend": "In house · Nominated Week 11",
-    "highlight": "Bhojpuri superstar with the season's most loyal regional vote bank — on the Week 9 nomination list."
+    "trend": "Evicted · Finale week mid-week eviction (reported 17 December 2026) · Finished sixth",
+    "highlight": "Bhojpuri superstar with the season's most loyal regional vote bank — evicted in the finale-week mid-week eviction, finishing sixth."
   },
   {
     "id": "aasif-khan",
@@ -314,12 +314,12 @@ export const polls = [
   {
     slug: "bigg-boss-20-voting",
     factCardsTitle: "Bigg Boss 20 — key facts",
-    factCards: [{"name": "🏠 The house right now", "rows": [["Week", "14 — Semi-Finale Week"], ["Housemates left", "6 — Qazi Touqeer first finalist"], ["Captain", "None — Kanika Mann, the last captain, evicted 12 December"], ["Exits so far", "10 evictions · 1 removal · 1 medical exit"], ["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Week 14 official voting", "Closed Friday 11 December 2026, 10:00 AM IST — all seven nominated"], ["Week 14 result", "Kanika Mann evicted — Saturday 12 December 2026; no eviction Sunday 13 December"], ["Finale", "Reported 20 December 2026 — not official"]]}],
+    factCards: [{"name": "🏠 The house right now", "rows": [["Week", "15 — Finale Week"], ["Housemates left", "5 finalists — Qazi Touqeer, ScoutOP, Gullu, Yung DSA, Arishfa Khan"], ["Captain", "None — Kanika Mann, the last captain, evicted 12 December"], ["Exits so far", "11 evictions · 1 removal · 1 medical exit"], ["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Week 14 official voting", "Closed Friday 11 December 2026, 10:00 AM IST — all seven nominated"], ["Week 14 result", "Kanika Mann evicted — Saturday 12 December 2026; no eviction Sunday 13 December"], ["Finale", "Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-voting.jpg",
-    title: "Bigg Boss 20 Voting Today — 6 Housemates Left, Kanika Evicted, Finale Fan Vote & Open Poll",
-    h1: "Bigg Boss 20 Voting – Week 14 Open Poll & Voting Hub",
-    lead: "VisitBest Open Poll, Week 14 — Week 13 ended with a double eviction: Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026), both announced by guest host Karan Johar. Seven housemates remain: Aamrapali Dubey, Arishfa Khan, Kanika Mann, Kushal (Gullu) Tanwar, Qazi Touqeer, Tanmay (Scout OP) Singh and Yung DSA. Week 14 is Semi-Finale Week: no captain — Kanika Mann was the season's last captain, and her stint ended during Family Week — and all seven housemates were nominated in the Week 14 'Race to the Finale' — and Qazi Touqeer then won the Ticket to Finale, beating Yung DSA in the final face-off to become the first confirmed finalist, immune from this week's eviction. Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST, as scheduled. All seven housemates were nominated — Aamrapali Dubey, Gullu (Kushal Tanwar), ScoutOP, Yung DSA, Qazi Touqeer, Arishfa Khan and Kanika Mann — with no captain; Qazi Touqeer then won the Ticket to Finale, beating Yung DSA in the final face-off (ScoutOP played proxy for the injured Yung DSA), and is the first confirmed finalist, immune from this week's eviction. Seven remain, no eviction result yet, and the eviction is due at the Weekend Ka Vaar on 12–13 December. The finale is reported for 20 December, not official. Kanika Mann went out of the Ticket to Finale race in Episode 96 (10 December), leaving Aamrapali Dubey, Qazi Touqeer and Yung DSA; Qazi Touqeer won the Ticket to Finale — beating Yung DSA in the final face-off, with ScoutOP playing proxy for the injured Yung DSA — and is the first confirmed finalist, immune from this week's eviction. The Week 14 Open Poll is open below. Qazi Touqeer leads the season's cumulative audience sentiment standings. This page is the weekly voting hub: the current Open Poll, a dated trend snapshot and the week-by-week nomination and elimination archive. This open poll does not decide evictions.",
-    heroBadge: "🔴 LIVE AUDIENCE POLL · WEEK 14 · OPEN POLL",
+    title: "Bigg Boss 20 Voting Today — Top 5 Finalists, Aamrapali Evicted, Finale Fan Vote & Open Poll",
+    h1: "Bigg Boss 20 Voting – Finale Week Open Poll & Voting Hub",
+    lead: "Updated 18 December 2026: Bigg Boss 20 is in finale week with the Top 5 finalists — Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan (Arishfa Khan is the only female finalist). Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth; Kanika Mann finished seventh on 12 December. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. This hub carries the season Open Poll standings, the finale-week boards and the week-by-week nomination and elimination archive. Open Poll — audience sentiment only, never official votes; official voting is only via JioHotstar as announced on air.",
+    heroBadge: "🔴 FINALE WEEK · TOP 5 FINALISTS · UPDATED 18 DECEMBER 2026 · OPEN POLL",
     leaderNote: "🔥 SEASON STANDINGS: Qazi Touqeer (1,38,500) holds a narrow lead over ScoutOP (1,32,200), Gullu (1,26,800) and Yung DSA (1,20,900) in the VisitBest Open Poll's cumulative audience sentiment standings. [VisitBest Open Poll votes — not official votes.]",
     pollType: "all",
     voteDistribution: {
@@ -339,7 +339,7 @@ export const polls = [
       "uditi-singh": 11200,
     },
     dangerIds: ["manish-goel", "uditi-singh", "love-gill"],
-    metaDesc: "Bigg Boss 20 Week 14 Open Poll & voting hub: seven housemates remain, all seven were nominated with no captain and nobody immune, and Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST. Eviction due at the Weekend Ka Vaar on 12–13 December; finale reported 20 December, not official. The Week 14 Open Poll, the prediction scorecard, trend snapshot and the week-by-week nomination and elimination archive. Open Poll only — official voting is only via JioCinema / JioHotstar as announced on air.",
+    metaDesc: "Bigg Boss 20 voting today, updated 18 December 2026: Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, Aamrapali Dubey evicted in the mid-week eviction (reported 17 December), grand finale Sunday 20 December, 9 PM JioHotstar / 10:30 PM Colors. Season Open Poll standings, finale boards and the week-by-week archive. Open Poll only — official voting is only via JioHotstar as announced on air.",
   },
   {
     slug: "bigg-boss-20-voting-week-10",
@@ -406,11 +406,11 @@ export const polls = [
   {
     slug: "bigg-boss-20-winner-prediction",
     factCardsTitle: "Winner prediction — key facts",
-    factCards: [{"name": "🏆 The prediction at a glance", "rows": [["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Second", "ScoutOP"], ["Status", "Season running — Week 14, 7 housemates left"]]}],
+    factCards: [{"name": "🏆 The prediction at a glance", "rows": [["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Second", "ScoutOP"], ["Status", "Finale week — Top 5 finalists, finale Sun 20 December 2026"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-winner-prediction.jpg",
-    title: "Bigg Boss 20 Winner Prediction — 6 Left, Qazi First Finalist, Finale Reported 20 Dec — Open Poll",
+    title: "Bigg Boss 20 Winner Prediction — Top 5 Finalists, Finale Sun 20 Dec — Open Poll",
     h1: "Who Will Win Bigg Boss 20? Finale Winner Prediction (Open Poll)",
-    lead: "The race to the Season 20 Trophy is heating up! Qazi Touqeer leads the grand winner predictions with overwhelming musical fanbase support, closely chased by esports icon Scout and comedy sensation Gullu. Who will lift the trophy?",
+    lead: "Updated 18 December 2026: the Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist — after aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. Qazi Touqeer leads the grand winner predictions with overwhelming musical fanbase support, closely chased by esports icon Scout and comedy sensation Gullu. Who will lift the trophy? This poll keeps its original options and standings exactly as voted; fan sentiment only.",
     heroBadge: "🏆 GRAND FINALE TROPHY POLL · OPEN POLL",
     leaderNote: "👑 WINNER PREDICTION LEADER: Qazi Touqeer holds #1 with 384,100 votes! Scout and Gullu are locked in a thriller for the runner-up position. [VisitBest Open Poll votes — not official votes.]",
     pollType: "winner",
@@ -433,7 +433,7 @@ export const polls = [
       "uditi-singh": 3200,
     },
     dangerIds: ["aman-gandhi", "rohed-khan", "uditi-singh"],
-    metaDesc: "Open Poll: Bigg Boss 20 Winner Prediction Poll: Qazi Touqeer leading the trophy race! Vote for your predicted Bigg Boss Season 20 winner between Scout, Gullu & Mary Kom.",
+    metaDesc: "Bigg Boss 20 winner prediction, updated 18 December 2026: Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, Aamrapali Dubey evicted (reported 17 December), finale Sunday 20 December, 9 PM JioHotstar / 10:30 PM Colors. Qazi Touqeer leading the trophy race in the Open Poll. Audience sentiment only.",
   },
   {
     slug: "bigg-boss-20-best-contestant",
@@ -731,35 +731,35 @@ export const polls = [
   {
     slug: "bigg-boss-20-next-captain-poll",
     factCardsTitle: "Captaincy — key facts",
-    factCards: [{"name": "🎖️ Captaincy at a glance", "rows": [["Current captain", "None announced for Week 14; Kanika Mann was the season's last captain"], ["First captain", "Yung DSA (Week 1)"], ["Barred", "ScoutOP is barred from captaincy for the season (Episode 68)"]]}],
+    factCards: [{"name": "🎖️ Captaincy at a glance", "rows": [["Current captain", "None in finale week; Kanika Mann was the season's last captain (evicted 12 December, seventh)"], ["First captain", "Yung DSA (Week 1)"], ["Barred", "ScoutOP is barred from captaincy for the season (Episode 68)"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-next-captain-poll.jpg",
     title: "Who Should Be the Next Captain of Bigg Boss 20? — Open Poll",
     h1: "Who Should Be the Next Captain of Bigg Boss 20? (Open Poll)",
     lead: "Arishfa Khan's time as captain has ended: she was removed as captain in Episode 67 (aired 11 November), which announced a new captaincy task — but Episode 68 (aired 12 November) called that task off after Scout pushed Yung DSA during it. The house then had no captain until Uditi Singh won the captaincy task in Episode 74 (18 November); Uditi captained until Kanika Mann took over on 27 November 2026 — Kanika was the season's last captain: her stint ended during Family Week, and no captain has been announced for Week 14. This poll opened on 12 November, while the house was without a captain; who should be captain after Kanika, if the choice were yours? Vote for one of the ten housemates below — the poll's original list, which still includes Manish Goel, who has since left on medical grounds. Open Poll — for audience sentiment only; the show's own process decides the real captain.",
     heroBadge: "👑 NEXT CAPTAIN · OPEN POLL",
-    leaderNote: "Updated 13 December 2026: Kanika Mann was evicted on 12 December, so this poll now lists only the six housemates still in the house. [VisitBest Open Poll votes \u2014 not official votes.]",
+    leaderNote: "Updated 18 December 2026: Kanika Mann, the season's last captain, was evicted on 12 December and there is no captain in finale week — the Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. This poll keeps its original options and standings exactly as voted. [VisitBest Open Poll votes — not official votes.]",
     pollType: "captain",
     optionIds: ["gullu", "qazi-touqeer", "yung-dsa", "scout", "amrapali-dubey", "arishfa-khan"],
     voteDistribution: {"scout": 342, "yung-dsa": 318, "gullu": 276, "qazi-touqeer": 244, "amrapali-dubey": 108, "arishfa-khan": 96},
     dangerIds: [],
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Who should be the next captain of Bigg Boss 20? Kanika Mann is the current captain (took over on 27 November 2026). This Open Poll opened on 12 November 2026, after Arishfa Khan was removed as captain in Episode 67 and the replacement task was called off in Episode 68 — vote for who should lead the house after Kanika. Audience sentiment only.",
+    metaDesc: "Who should be the next captain of Bigg Boss 20? Kanika Mann was the season's last captain (evicted 12 December 2026) and there is no captain in finale week, with the Top 5 finalists set. This Open Poll opened on 12 November 2026 — vote for who should have led the house. Audience sentiment only.",
   },
   {
     slug: "bigg-boss-20-contestant-journey",
     factCardsTitle: "Journeys — key facts",
-    factCards: [{"name": "🛤️ The season at a glance", "rows": [["Housemates who entered", "18"], ["Still in the house", "6"], ["Out", "12 — 10 evicted, 1 removed, 1 medical exit"], ["First finalist", "Qazi Touqeer — Ticket to Finale (Week 14)"]]}],
+    factCards: [{"name": "🛤️ The season at a glance", "rows": [["Housemates who entered", "18"], ["Still in the house", "5 finalists"], ["Out", "13 — 11 evicted, 1 removed, 1 medical exit"], ["First finalist", "Qazi Touqeer — Ticket to Finale (Week 14)"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-contestant-journey.jpg",
     title: "Bigg Boss 20 Contestant Journey: Week-by-Week Safe, Nominated, Captain & Evicted Matrix",
     h1: "Bigg Boss 20 Contestant Journey — Week by Week",
     lead: "Every housemate's season at a glance: who was safe, who was nominated, who captained the house and who went home, week by week from Week 1 to Week 14. The matrix is built only from VisitBest's own season records — the nomination and elimination archives and contestant records kept on this site. Where those records do not establish a week for a housemate, the cell is left blank rather than guessed. Updated weekly.",
     heroBadge: "🗓️ CONTESTANT JOURNEY · WEEKS 1–14",
-    leaderNote: "Updated 14 December 2026: the matrix now runs to Week 14. Week 13 ended in a double eviction — Mahhi Vij and Uditi Singh out, captain Kanika Mann the only safe housemate. In Week 14 all seven remaining housemates were nominated, Qazi Touqeer won the Ticket to Finale to become the first finalist, and Kanika Mann was evicted at the Weekend Ka Vaar, leaving six housemates.",
+    leaderNote: "Updated 18 December 2026: the Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Kanika Mann was evicted in Week 14 (seventh) and Aamrapali Dubey in the finale-week mid-week eviction (reported 17 December 2026, sixth). Grand finale Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors.",
     pollType: "journey",
     voteDistribution: {},
     dangerIds: [],
-    metaDesc: "Bigg Boss 20 contestant journey matrix complete to Week 14: week-by-week Safe, Nominated, Captain, Evicted and Ticket to Finale status for all 18 housemates — Mahhi Vij and Uditi Singh out in Week 13, Qazi Touqeer first finalist and Kanika Mann evicted in Week 14, six remain.",
+    metaDesc: "Bigg Boss 20 contestant journey matrix: week-by-week Safe, Nominated, Captain, Evicted and Ticket to Finale status for all 18 housemates — Kanika Mann evicted in Week 14, Aamrapali Dubey in the finale-week mid-week eviction (reported 17 December 2026), Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan.",
   },
   {
     slug: "bigg-boss-20-scout-vs-kaashvi",
@@ -793,17 +793,17 @@ export const polls = [
   {
     slug: "bigg-boss-20-captain",
     factCardsTitle: "Captains — key facts",
-    factCards: [{"name": "🎖️ Captaincy at a glance", "rows": [["Captains so far", "7"], ["First captain", "Yung DSA (Week 1)"], ["Current captain", "None announced for Week 14; Kanika Mann was the season's last captain"], ["Note", "ScoutOP captained in Week 7 and is now barred from captaincy (Episode 68)"]]}],
+    factCards: [{"name": "🎖️ Captaincy at a glance", "rows": [["Captains so far", "7"], ["First captain", "Yung DSA (Week 1)"], ["Current captain", "None in finale week; Kanika Mann was the season's last captain (evicted 12 December, seventh)"], ["Note", "ScoutOP captained in Week 7 and is now barred from captaincy (Episode 68)"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-captain.jpg",
     title: "Who Is the Current Captain of Bigg Boss 20? — Captain History & Next Captain",
     h1: "Who Is the Current Captain of Bigg Boss 20?",
-    lead: "No captain has been announced for Week 14 in the Bigg Boss 20 house. Kanika Mann was the season's last captain — she took over on 27 November 2026, her second captaincy of the season, and was the only housemate safe from the Week 13 vote. During Family Week she gave up the chair to meet her father; reports say the captaincy task that followed ended without a winner, so the house goes into Week 14 without a captain — and all seven remaining housemates are nominated in the 'Race to the Finale', as the Episode 93 coverage confirms (official JioHotstar voting lines close Friday 11 December at 10 AM). Before Kanika, Uditi Singh won the captaincy task in Episode 74 (18 November 2026) and captained until Kanika took over; before Uditi, Arishfa Khan was the Week 10 captain, removed in Episode 67 (11 November), and the house had no captain between Episode 68 and Episode 74. This is a living page — it is refreshed when the captaincy picture changes on air. Below: the quick answer, every captain this season, what the captain gets, and what happens next.",
+    lead: "Updated 18 December 2026: there is no captain in finale week — Kanika Mann was the season's last captain, and she was evicted on 12 December 2026, finishing seventh. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan (Arishfa Khan the only female finalist), after aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. Below: every captain of the season, what the captain gets, and how the chair changed hands.",
     heroBadge: "👑 CAPTAIN OF THE HOUSE · LIVING PAGE",
-    leaderNote: "Living page — updated 7 December 2026: no captain has been announced for Week 14 — Kanika Mann was the season's last captain (took over on 27 November 2026, her second captaincy), and her stint ended during Family Week; the Week 13 result is known — a double eviction: Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026), and seven housemates remain.",
+    leaderNote: "Living page — updated 18 December 2026: no captain in finale week; Kanika Mann was the season's last captain and finished seventh. Top 5 finalists: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan.",
     pollType: "captain-page",
     voteDistribution: {},
     dangerIds: [],
-    metaDesc: "Who is the current captain of Bigg Boss 20? Nobody in Week 14 — Kanika Mann was the season's last captain (took over on 27 November 2026, her second captaincy), and her stint ended during Family Week. Captain history, what the captain gets, and the transition — updated as the picture changes on air.",
+    metaDesc: "Who is the current captain of Bigg Boss 20? Nobody in finale week — Kanika Mann was the season's last captain and finished seventh. Top 5 finalists set for the grand finale on Sunday 20 December 2026. Captain history and what the captain gets.",
   },
   {
     slug: "bigg-boss-20-weekend-ka-vaar-episodes-70-71",
@@ -866,12 +866,12 @@ export const polls = [
   {
     slug: "bigg-boss-20-eviction-list",
     factCardsTitle: "Evictions — key facts",
-    factCards: [{"name": "🚪 The exits at a glance", "rows": [["Evictions (9)", "Rohed (Wk 2) · Isha (Wk 3) · Rhiti (Wk 4) · Aman (Wk 6) · Mary Kom (Wk 7) · Aasif (Wk 8) · Love Gill (Wk 12) · Mahhi Vij (Wk 13) · Uditi Singh (Wk 13)"], ["Removed", "Nakul Dhull — Week 6"], ["Medical exit", "Manish Goel — Week 11"], ["No-eviction weeks", "1, 5, 9, 10, 11"]]}],
+    factCards: [{"name": "🚪 The exits at a glance", "rows": [["Evictions (11)", "Rohed (Wk 2) · Isha (Wk 3) · Rhiti (Wk 4) · Aman (Wk 6) · Mary Kom (Wk 7) · Aasif (Wk 8) · Love Gill (Wk 12) · Mahhi Vij (Wk 13) · Uditi Singh (Wk 13) · Kanika Mann (Wk 14) · Aamrapali Dubey (Wk 15)"], ["Removed", "Nakul Dhull — Week 6"], ["Medical exit", "Manish Goel — Week 11"], ["No-eviction weeks", "1, 5, 9, 10, 11"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-eviction-list.jpg",
-    title: "Bigg Boss 20 Eviction List Today — Kanika Mann Evicted, 6 Housemates Left (Week 14) — Open Poll",
-    h1: "Bigg Boss 20 Eviction List — Kanika Mann Out, Who Is Still in the House?",
-    lead: "Updated 13 December 2026: Kanika Mann was evicted at the Weekend Ka Vaar on Saturday 12 December, the tenth eviction of Bigg Boss 20, leaving six housemates — Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. Salman Khan confirmed there is no further eviction on Sunday 13 December. This page is the complete, confirmed eviction list, week by week: who left, who only lost a lifeline, and who is still in the house — updated after every Weekend Ka Vaar. Open Poll — for audience sentiment only; it does not decide nominations or evictions.",
-    heroBadge: "🚪 EVICTION LIST · KANIKA EVICTED 12 DEC · 6 LEFT · OPEN POLL",
+    title: "Bigg Boss 20 Eviction List Today — Aamrapali Evicted, Top 5 Finalists — Open Poll",
+    h1: "Bigg Boss 20 Eviction List — Aamrapali Out, Top 5 Finalists Left",
+    lead: "Updated 18 December 2026: Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth — the eleventh eviction of Bigg Boss 20. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, with Arishfa Khan the only female finalist; Kanika Mann finished seventh on 12 December. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. This page is the complete, confirmed eviction list, week by week: who left, who only lost a lifeline, and who is still in the house. Open Poll — for audience sentiment only; it does not decide nominations or evictions.",
+    heroBadge: "🚪 EVICTION LIST · AAMRAPALI EVICTED · TOP 5 FINALISTS · OPEN POLL",
     leaderNote: "This Open Poll opened on 16 November 2026 — standings update as readers vote in this poll. Every exit it asks about is confirmed on air. The list below was last updated after Episode 92 (6 December 2026). [VisitBest Open Poll votes — not official votes.]",
     pollType: "eviction",
     optionIds: ["mary-kom", "aasif-khan", "nakul-dhull", "aman-gandhi", "rhiti-tiwari", "isha-rikhi", "rohed-khan"],
@@ -885,7 +885,7 @@ export const polls = [
       "rohed-khan": 96,
     },
     dangerIds: [],
-    metaDesc: "Bigg Boss 20 eviction list today, updated 13 December 2026: Kanika Mann evicted in Week 14, 6 housemates left — every eliminated contestant week by week, from Rohed Khan to Kanika Mann, plus Nakul Dhull's removal and who is still in the house. Audience sentiment only.",
+    metaDesc: "Bigg Boss 20 eviction list today, updated 18 December 2026: Aamrapali Dubey evicted in the finale-week mid-week eviction (reported 17 December), Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — every eliminated contestant week by week, from Rohed Khan to Aamrapali Dubey, plus Nakul Dhull's removal. Audience sentiment only.",
   },
   {
     slug: "bigg-boss-20-voting-week-11",
@@ -1043,13 +1043,13 @@ export const polls = [
   {
     slug: "who-will-win-bigg-boss-20",
     factCardsTitle: "Who will win — key facts",
-    factCards: [{"name": "🏆 The race at a glance", "rows": [["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Second", "Yung DSA"], ["Status", "Week 14 — 7 housemates left"]]}],
+    factCards: [{"name": "🏆 The race at a glance", "rows": [["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Second", "Yung DSA"], ["Status", "Finale week — Top 5 finalists"]]}],
     image: "/assets/bb20-new/covers/who-will-win-bigg-boss-20.jpg",
-    title: "Who Will Win Bigg Boss 20? 6 Housemates Left, Qazi First Finalist — Winner Prediction & Fan Vote",
-    h1: "Who Will Win Bigg Boss 20? 6 Left — Qazi Touqeer Is the First Finalist",
-    lead: "Six housemates are left. Kanika Mann was evicted at the Weekend Ka Vaar on Saturday 12 December 2026, and Qazi Touqeer — the Ticket to Finale winner — is the first confirmed finalist. Still in the house with him: ScoutOP, Gullu (Kushal Tanwar), Yung DSA, Aamrapali Dubey and Arishfa Khan. The finale is reported for Sunday 20 December 2026, though the channel has not announced it officially. VisitBest's prediction stands: Qazi Touqeer to win, Yung DSA his chief rival. Below is the case for each of the six, the fan vote standings, and how the winner will be decided. Open Poll — for audience sentiment only; it does not decide evictions.",
-    heroBadge: "🏆 WHO WILL WIN BB20? · 6 LEFT · UPDATED 13 DECEMBER 2026",
-    leaderNote: "🏆 VISITBEST PREDICTION: Qazi Touqeer to win Bigg Boss 20, with Yung DSA the chief rival. Kanika Mann was evicted on 12 December 2026 and has been removed from this poll; Gullu and Aamrapali Dubey complete the final six. [VisitBest Open Poll votes — not official votes.]",
+    title: "Who Will Win Bigg Boss 20? Top 5 Finalists, Aamrapali Evicted — Winner Prediction & Fan Vote",
+    h1: "Who Will Win Bigg Boss 20? Top 5 Finalists — Qazi Touqeer Is the First Finalist",
+    lead: "Updated 18 December 2026: the Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan is the only female finalist. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth; Kanika Mann finished seventh on 12 December 2026. Qazi Touqeer — the Ticket to Finale winner — was the first confirmed finalist. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. VisitBest's prediction stands: Qazi Touqeer to win, Yung DSA his chief rival. Below is the case for each of the Top 5, the fan vote standings, and how the winner will be decided. Open Poll — for audience sentiment only; it does not decide evictions. Aamrapali Dubey's poll option and votes stay exactly as voted.",
+    heroBadge: "🏆 WHO WILL WIN BB20? · TOP 5 FINALISTS · UPDATED 18 DECEMBER 2026",
+    leaderNote: "🏆 VISITBEST PREDICTION: Qazi Touqeer to win Bigg Boss 20, with Yung DSA the chief rival. Top 5 finalists: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026); her option and votes on this poll stay exactly as readers voted. [VisitBest Open Poll votes — not official votes.]",
     pollType: "winner-prediction",
     optionIds: ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "gullu", "amrapali-dubey"],
     voteDistribution: {
@@ -1064,71 +1064,71 @@ export const polls = [
     openedDate: "19 NOVEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Who will win Bigg Boss 20? Updated 13 December 2026: Kanika Mann evicted, 6 housemates left — Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. Winner prediction, fan vote standings and the reported 20 December finale. Audience sentiment only.",
+    metaDesc: "Who will win Bigg Boss 20? Updated 18 December 2026: Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist. Aamrapali Dubey evicted in the mid-week eviction (reported 17 December); finale Sunday 20 December, 9 PM JioHotstar / 10:30 PM Colors. Winner prediction and fan vote standings. Audience sentiment only.",
   },
   {
     slug: "bigg-boss-20-top-5-contestants",
     factCardsTitle: "Top 5 — key facts",
-    factCards: [{"name": "🏅 At a glance", "rows": [["Based on", "Open Poll standings — fan votes only"], ["Status", "Week 14 — 7 housemates left"]]}],
+    factCards: [{"name": "🏅 At a glance", "rows": [["Based on", "Open Poll standings — fan votes only"], ["Status", "Finale week — Top 5 finalists"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-top-5-contestants.jpg",
-    title: "Bigg Boss 20 Top 5 Contestants — 6 Housemates Left, the Finalist Race Ranked & Explained",
-    h1: "Bigg Boss 20 Top 5 Contestants — The Current Top 5",
-    lead: "Seven housemates remain in Bigg Boss 20, and five have pulled away from the pack. This is VisitBest's current top 5 — Qazi Touqeer, Yung DSA, ScoutOP, Arishfa Khan and Kanika Mann — ranked on game impact, survival record and audience sentiment: why each of them is here, how their journey has run, and what could still stop them. The full house list is below, so you can see who is just outside the five and why. This ranking is VisitBest's editorial assessment — it is not a poll result, it is not official, The Week 13 result is now known: a double eviction — Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026).",
-    heroBadge: "🔝 CURRENT TOP 5 · UPDATED 11 DECEMBER 2026",
-    leaderNote: "Editorial ranking — updated 7 December 2026, after the Week 13 result — a double eviction: Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026): seven housemates remain, and ScoutOP faces the Week 14 vote on his season-long nomination. The top 5 itself is unchanged. VisitBest's top 5 is an editorial assessment based on game impact, survival record and Open Poll audience sentiment; it is not a poll result and not official.",
+    title: "Bigg Boss 20 Top 5 Contestants — The Top 5 Finalists Ranked & Explained",
+    h1: "Bigg Boss 20 Top 5 Contestants — The Top 5 Finalists",
+    lead: "Updated 18 December 2026: the Bigg Boss 20 Top 5 are the confirmed finalists — Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — with Arishfa Khan the only female finalist. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth; Kanika Mann finished seventh on 12 December. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. This page ranks the five finalists on game impact, survival record and audience sentiment: why each of them is here, how their journey has run, and what could still stop them on finale night. The ranking is VisitBest's editorial assessment — it is not a poll result and it is not official.",
+    heroBadge: "🔝 TOP 5 FINALISTS · FINALE SUN 20 DEC · UPDATED 18 DECEMBER 2026",
+    leaderNote: "Editorial ranking — updated 18 December 2026: the Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), finishing sixth. VisitBest's top 5 is an editorial assessment based on game impact, survival record and Open Poll audience sentiment; it is not a poll result and not official.",
     pollType: "top5",
     voteDistribution: {},
     dangerIds: [],
-    metaDesc: "Bigg Boss 20 top 5 contestants: Qazi Touqeer, Yung DSA, ScoutOP, Arishfa Khan and Kanika Mann — why each is in the current top 5, their journey so far, what could stop them, and the full list of the 7 housemates still in the house.",
+    metaDesc: "Bigg Boss 20 top 5 contestants and finalists, updated 18 December 2026: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — why each finalist is here, their journey so far, and the grand finale on Sunday 20 December, 9 PM JioHotstar / 10:30 PM Colors.",
   },
   {
     slug: "bigg-boss-20-voting-trend",
     factCardsTitle: "Voting trend — key facts",
-    factCards: [{"name": "📈 At a glance", "rows": [["What this page tracks", "How the Open Poll standings have moved week to week"], ["Status", "Week 14 — 7 housemates left; official voting closed 11 Dec 2026, 10:00 AM IST"]]}],
+    factCards: [{"name": "📈 At a glance", "rows": [["What this page tracks", "How the Open Poll standings have moved week to week"], ["Status", "Finale week — Top 5 finalists; grand finale Sun 20 December 2026"]]}],
     pollType: "trend",
     badge: "BIGG BOSS 20",
     title: "Bigg Boss 20 Voting Trend Today — Open Poll Standings (Audience Sentiment)",
     h1: "Bigg Boss 20 Voting Trend Today — Live Open Poll Standings",
-    heroBadge: "📈 VOTING TREND TODAY · MONDAY 14 DECEMBER 2026 · FINALE WEEK · OPEN POLL STANDINGS",
+    heroBadge: "📈 VOTING TREND TODAY · FINALE WEEK · TOP 5 FINALISTS · UPDATED 18 DECEMBER 2026",
     lead:
-      "This page reports the standings of VisitBest's own Bigg Boss 20 Open Polls as they stand today, Friday 11 December 2026: the Week 14 nominees poll, the season-long audience sentiment poll and the winner-race poll. Week 13 ended at the Weekend Ka Vaar with a double eviction — Mahhi Vij in Episode 91 (5 December 2026) and Uditi Singh in Episode 92 (6 December 2026). Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST, as scheduled; all seven housemates were nominated with no captain and nobody immune, seven remain with no eviction result yet, and the eviction is due at the Weekend Ka Vaar on 12–13 December. The finale is reported for 20 December, not official. Kanika Mann went out of the Ticket to Finale race in Episode 96 (10 December), leaving Aamrapali Dubey, Qazi Touqeer and Yung DSA; Qazi Touqeer won the Ticket to Finale — beating Yung DSA in the final face-off, with ScoutOP playing proxy for the injured Yung DSA — and is the first confirmed finalist, immune from this week's eviction. These are audience sentiment standings only — they are NOT official votes and NOT official results. The official vote happens only on JioCinema / JioHotstar, as announced on air. To cast your own Open Poll vote, use the voting hub or the Week 14 voting page — this trend page reports the numbers, it does not collect votes.",
+      "Updated 18 December 2026: the Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist — after aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. The trend tables below are the running Open Poll standings exactly as voted, including the Week 14 snapshot read on 11 December 2026. Audience sentiment only, never official votes.",
     leaderNote:
-      "📈 TODAY'S TREND (11 December 2026): Qazi Touqeer leads the Week 14 nominees poll (53,473 votes), the season sentiment standings (1,38,500) and the winner-race poll (742). [VisitBest Open Poll votes — not official votes.]",
+      "📈 TODAY'S TREND (18 December 2026): Qazi Touqeer leads the finale tally, the season sentiment standings and the winner-race poll, with the Top 5 finalists set for Sunday 20 December. [VisitBest Open Poll votes — not official votes.]",
     coverImage: "/assets/bb20-new/covers/bigg-boss-20-voting-trend.jpg",
     coverAlt: "Bigg Boss 20 voting trend today — VisitBest Open Poll standings cover",
     metaTitle: "Bigg Boss 20 Voting Trend Today — Open Poll Standings | VisitBest",
     metaDesc:
-      "Bigg Boss 20 voting trend today, updated 14 December 2026 (finale week, 6 left): the live standings of VisitBest's Open Polls — Week 14 nominees, season sentiment and the winner race. Audience sentiment only, not official votes or official results.",
-    updatedLabel: "Updated 14 December 2026 · Week 15 (Finale Week) — 6 housemates left",
+      "Bigg Boss 20 voting trend today, updated 18 December 2026 (finale week, Top 5 finalists): the live standings of VisitBest's Open Polls — finale tally, season sentiment and the winner race. Aamrapali Dubey evicted (reported 17 December); grand finale Sunday 20 December, 9 PM JioHotstar / 10:30 PM Colors. Audience sentiment only, not official votes.",
+    updatedLabel: "Updated 18 December 2026 · Week 15 (Finale Week) — Top 5 finalists",
     options: [],
     voteDistribution: {},
   },
   {
     slug: "bigg-boss-20-finale",
     factCardsTitle: "Finale — key facts",
-    factCards: [{"name": "🏁 At a glance", "rows": [["Status", "Finale week — Kanika Mann evicted 12 December"], ["Housemates left", "6 — Qazi Touqeer first finalist"], ["Finale date", "20 December 2026 (reported — India TV News, 29 November 2026)"]]}],
+    factCards: [{"name": "🏁 At a glance", "rows": [["Status", "Finale week — Top 5 finalists set, Aamrapali Dubey evicted (reported 17 December)"], ["Housemates left", "5 finalists — Qazi Touqeer, ScoutOP, Gullu, Yung DSA, Arishfa Khan"], ["Finale date", "Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors"]]}],
     pollType: "finale",
     badge: "BIGG BOSS 20",
-    title: "Bigg Boss 20 Finale — 6 Housemates Left, Qazi First Finalist, Date Reported 20 December",
-    h1: "Bigg Boss 20 Finale — Finalists, Date & How the Winner Is Decided",
-    heroBadge: "🏁 BIGG BOSS 20 FINALE · 6 LEFT · 20 DECEMBER 2026 (REPORTED) · UPDATED 14 DECEMBER 2026",
+    title: "Bigg Boss 20 Finale — Top 5 Finalists, Sun 20 Dec 9 PM JioHotstar / 10:30 PM Colors",
+    h1: "Bigg Boss 20 Finale — Top 5 Finalists, Date & How the Winner Is Decided",
+    heroBadge: "🏁 BIGG BOSS 20 FINALE · TOP 5 FINALISTS · SUN 20 DEC · 9 PM JIOHOTSTAR · UPDATED 18 DECEMBER 2026",
     lead:
-      "Six housemates remain after Kanika Mann's eviction on Saturday 12 December 2026, and Qazi Touqeer — the Ticket to Finale winner — is the first confirmed finalist, joined in the house by ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. The finale is reported for Sunday 20 December 2026; Colors and JioHotstar have not announced the date officially, so treat it as reported, not confirmed. Salman Khan confirmed no eviction on Sunday 13 December, and a mid-week eviction vote closing Wednesday 16 December is reported by a single tracker — labelled reported wherever it appears. This page tracks the finalist race, how the finale works, and the past winners the new champion will join.",
+      "Updated 18 December 2026: the Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan is the only female finalist. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth; Kanika Mann finished seventh on 12 December 2026 and Qazi Touqeer was the first confirmed finalist through the Ticket to Finale. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors, hosted by Salman Khan. This page tracks finale night: the finalists, how the winner is decided, the reported ₹50 lakh prize and the finale fan vote tally.",
     leaderNote:
-      "🏁 FINALE DATE: reported as 20 December 2026 (India TV News, 29 November 2026) — the channel has not announced it on air. This page will be updated the day the makers confirm the date.",
+      "🏁 FINALE: Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. Top 5 finalists: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan.",
     coverImage: "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
     coverAlt: "Bigg Boss 20 finale — date, finalists and how the winner is decided cover",
-    metaTitle: "Bigg Boss 20 Finale — 6 Left, Qazi First Finalist, 20 Dec Reported | VisitBest",
+    metaTitle: "Bigg Boss 20 Finale — Top 5 Finalists, 20 Dec 9 PM JioHotstar | VisitBest",
     metaDesc:
-      "Bigg Boss 20 finale, updated 14 December 2026: Kanika Mann evicted, 6 housemates left, Qazi Touqeer the first finalist — finale date reported as 20 December 2026, the finalist race, how the winner is decided and the finale fan vote tally.",
-    updatedLabel: "Updated 14 December 2026 · Finale week (Week 15) · Finale reported for 20 December 2026",
+      "Bigg Boss 20 finale, updated 18 December 2026: Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, Aamrapali Dubey evicted in the mid-week eviction (reported 17 December). Grand finale Sunday 20 December 2026, 9 PM on JioHotstar and 10:30 PM on Colors — how the winner is decided and the finale fan vote tally.",
+    updatedLabel: "Updated 18 December 2026 · Finale week (Week 15) · Grand finale Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors",
     options: [],
     voteDistribution: {},
   },
   {
     slug: "bigg-boss-voting",
     factCardsTitle: "All seasons — key facts",
-    factCards: [{"name": "📋 The hub at a glance", "rows": [["Season pages", "22 — Hindi Seasons 1–19 + OTT 1–3"], ["Winner lists", "6 — Hindi, Telugu, Marathi, Kannada, Malayalam + the BB17 vote list"], ["Ultimate fan vote leader", "Sidharth Shukla (Open Poll)"], ["Currently running", "Bigg Boss 20 — Week 14"]]}],
+    factCards: [{"name": "📋 The hub at a glance", "rows": [["Season pages", "22 — Hindi Seasons 1–19 + OTT 1–3"], ["Winner lists", "6 — Hindi, Telugu, Marathi, Kannada, Malayalam + the BB17 vote list"], ["Ultimate fan vote leader", "Sidharth Shukla (Open Poll)"], ["Currently running", "Bigg Boss 20 — Finale Week, Top 5 finalists"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-voting.jpg",
     title: "Bigg Boss Voting — All Seasons Hub, Ultimate Winner Poll & Voting Results Today",
     h1: "Bigg Boss Voting — All Seasons Voting Hub & Ultimate Winner Poll",
@@ -6213,7 +6213,7 @@ export const polls = [
       "rows": [
         [
           "Housemates left",
-          "6 — Kanika Mann evicted 12 December 2026"
+          "5 finalists — Aamrapali Dubey evicted in the mid-week eviction (reported 17 December 2026)"
         ],
         [
           "First finalist",
@@ -6221,15 +6221,15 @@ export const polls = [
         ],
         [
           "Still in",
-          "ScoutOP · Gullu · Yung DSA · Aamrapali Dubey · Arishfa Khan"
+          "ScoutOP · Gullu · Yung DSA · Arishfa Khan (only female finalist)"
         ],
         [
           "Finale",
-          "Reported Sunday 20 December 2026 — not officially announced"
+          "Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors"
         ],
         [
           "Mid-week eviction",
-          "Reported vote to Wed 16 December — single tracker, unconfirmed"
+          "Done — Aamrapali Dubey evicted, finishing sixth (reported 17 December 2026)"
         ],
         [
           "This tally",
@@ -6239,10 +6239,10 @@ export const polls = [
     }
   ],
   "image": "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
-  "title": "Bigg Boss 20 Finale Voting Tally Today — 6 Housemates Left, Qazi First Finalist, Fan Vote Ranking",
-  "h1": "Bigg Boss 20 Finale Voting Tally — Ranking Today: Who Is Leading the Fan Vote?",
-  "lead": "Updated 13 December 2026: six housemates are left after Kanika Mann's eviction on Saturday 12 December, and Qazi Touqeer is the first confirmed finalist. Vote in the finale fan poll for Qazi Touqeer, Yung DSA, ScoutOP, Arishfa Khan, Gullu or Aamrapali Dubey and follow the ranking today below. The finale is reported for Sunday 20 December 2026, not officially announced. This tally is the VisitBest Open Poll — fan votes only, never official percentages; official voting is only through JioCinema / JioHotstar as announced on air.",
-  "heroBadge": "🏁 FINALE VOTING TALLY · 6 LEFT · UPDATED 13 DECEMBER 2026",
+  "title": "Bigg Boss 20 Finale Voting Tally Today — Top 5 Finalists, Aamrapali Evicted, Fan Vote Ranking",
+  "h1": "Bigg Boss 20 Finale Voting Tally — Top 5 Finalists: Who Is Leading the Fan Vote?",
+  "lead": "Updated 18 December 2026: the Bigg Boss 20 Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan (Arishfa Khan is the only female finalist). Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth, after Kanika Mann finished seventh on 12 December. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. Vote in the finale fan poll and follow the ranking today below — Aamrapali Dubey's poll option and votes stay on the board exactly as readers voted, marked evicted in the status text only. This tally is the VisitBest Open Poll — fan votes only, never official percentages; official voting is only through JioHotstar as announced on air.",
+  "heroBadge": "🏁 FINALE VOTING TALLY · TOP 5 FINALISTS · AAMRAPALI EVICTED · UPDATED 18 DECEMBER 2026",
   "leaderNote": "Open Poll leader right now: Qazi Touqeer — fan votes only, never the official result",
   "pollType": "finale-tally",
   "question": "Who should win Bigg Boss 20?",
@@ -6266,7 +6266,7 @@ export const polls = [
   "openedDate": "13 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Bigg Boss 20 finale voting tally today, updated 13 December 2026: 6 housemates left — Qazi Touqeer (first finalist), Yung DSA, ScoutOP, Arishfa Khan, Gullu and Aamrapali Dubey. Fan vote ranking and percentages, Kanika Mann evicted, finale reported 20 December. Open Poll sentiment, not official votes."
+  "metaDesc": "Bigg Boss 20 finale voting tally today, updated 18 December 2026: Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Aamrapali Dubey evicted in the mid-week eviction (reported 17 December), finale Sunday 20 December, 9 PM JioHotstar / 10:30 PM Colors. Fan vote ranking and percentages. Open Poll sentiment, not official votes."
 },
 {
   "slug": "bigg-boss-20-eviction-week-14",
@@ -9561,11 +9561,11 @@ export const polls = [
 {
   "slug": "bigg-boss-20-voting-week-15",
   "image": "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
-  "title": "Bigg Boss 20 Voting Week 15 — Finale Week Voting List Today, Top 6 & Fan Vote Ranking | VisitBest",
-  "h1": "Bigg Boss 20 Voting Week 15 — Finale Week: Voting List Today & Top 6 Ranking",
-  "lead": "Updated 14 December 2026: Week 15 is finale week. Six housemates remain after Kanika Mann's eviction on 12 December — Qazi Touqeer (Ticket to Finale winner and first confirmed finalist), Yung DSA, ScoutOP, Arishfa Khan, Gullu and Aamrapali Dubey. Vote in the Week 15 Open Poll below and follow the fan vote ranking today. The grand finale is reported for Sunday 20 December 2026; Colors and JioHotstar have not announced the date officially, so it is labelled reported wherever it appears. A mid-week eviction vote closing Wednesday 16 December is reported by a single tracker and is unconfirmed. This Open Poll is VisitBest audience sentiment only — never official votes or the official result.",
-  "heroBadge": "🗳️ WEEK 15 · FINALE WEEK · 6 LEFT · UPDATED 14 DECEMBER 2026",
-  "leaderNote": "Open Poll leader right now: Qazi Touqeer — fan votes only, never the official result. Finale reported 20 December 2026, not officially announced.",
+  "title": "Bigg Boss 20 Voting Week 15 — Finale Week, Top 5 Finalists & Fan Vote Ranking | VisitBest",
+  "h1": "Bigg Boss 20 Voting Week 15 — Finale Week: Top 5 Finalists & Fan Vote Ranking",
+  "lead": "Updated 18 December 2026: Week 15 is finale week and the Top 5 finalists are set — Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan (Arishfa Khan is the only female finalist). Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth; Kanika Mann finished seventh on 12 December. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. Vote in the Week 15 Open Poll below and follow the fan vote ranking today — Aamrapali Dubey's option and votes stay exactly as readers voted, marked evicted in the status text only. This poll is VisitBest fan sentiment, never official percentages.",
+  "heroBadge": "🗳️ WEEK 15 · FINALE WEEK · TOP 5 FINALISTS · UPDATED 18 DECEMBER 2026",
+  "leaderNote": "Open Poll leader right now: Qazi Touqeer — fan votes only, never the official result. Grand finale Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors.",
   "pollType": "weekly",
   "question": "Who should win Bigg Boss 20 in finale week?",
   "textOptions": [
@@ -9621,7 +9621,7 @@ export const polls = [
   "openedDate": "14 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Bigg Boss 20 voting Week 15 (finale week), updated 14 December 2026: voting list today for the Top 6 — Qazi Touqeer (first finalist), Yung DSA, ScoutOP, Arishfa Khan, Gullu and Aamrapali Dubey. Fan vote ranking, reported 20 December finale, how official voting works. Open Poll sentiment, not official votes.",
+  "metaDesc": "Bigg Boss 20 voting Week 15 (finale week), updated 18 December 2026: Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Aamrapali Dubey evicted in the mid-week eviction (reported 17 December); grand finale Sunday 20 December, 9 PM JioHotstar / 10:30 PM Colors. Fan vote ranking and how official voting works. Open Poll sentiment, not official votes.",
   "factCardsTitle": "Week 15 — key facts",
   "factCards": [
     {
@@ -9629,7 +9629,7 @@ export const polls = [
       "rows": [
         [
           "Housemates left",
-          "6 — Kanika Mann evicted 12 December 2026"
+          "5 finalists — Aamrapali Dubey evicted in the mid-week eviction (reported 17 December 2026)"
         ],
         [
           "First finalist",
@@ -9637,15 +9637,15 @@ export const polls = [
         ],
         [
           "Still in",
-          "Yung DSA · ScoutOP · Arishfa Khan · Gullu · Aamrapali Dubey"
+          "Yung DSA · ScoutOP · Arishfa Khan · Gullu — Top 5 finalists with Qazi Touqeer"
         ],
         [
           "Grand finale",
-          "Reported Sunday 20 December 2026 — not officially announced"
+          "Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors"
         ],
         [
           "Mid-week eviction",
-          "Reported vote to Wed 16 December — single tracker, unconfirmed"
+          "Done — Aamrapali Dubey evicted, finishing sixth (reported 17 December 2026)"
         ],
         [
           "This poll",
@@ -10393,8 +10393,8 @@ export const polls = [
   "image": "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
   "title": "Bigg Boss 20 Prize Money — Winner Gets ₹50 Lakh? Reported Amount, Trophy & Finale | VisitBest",
   "h1": "Bigg Boss 20 Prize Money — How Much Will the Winner Get?",
-  "lead": "Updated 16 December 2026: the Bigg Boss 20 winner is reported to take home ₹50 lakh along with the season trophy. The makers and Colors TV have not officially confirmed the prize amount, so treat ₹50 lakh as the reported figure until finale night. Six housemates remain — Qazi Touqeer (first finalist), Yung DSA, ScoutOP, Arishfa Khan, Gullu and Aamrapali Dubey — and the finale is reported for Sunday 20 December 2026. Vote in the Open Poll below for who should take the prize home. Fan sentiment only, never the official result.",
-  "heroBadge": "BIGG BOSS 20 · PRIZE MONEY ₹50 LAKH REPORTED · 6 LEFT",
+  "lead": "Updated 18 December 2026: the Bigg Boss 20 winner is reported to take home ₹50 lakh along with the season trophy. The makers and Colors TV have not officially confirmed the prize amount, so treat ₹50 lakh as the reported figure until finale night. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist — after aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. Vote in the Open Poll below for who should take the prize home. Fan sentiment only, never the official result.",
+  "heroBadge": "BIGG BOSS 20 · PRIZE MONEY ₹50 LAKH REPORTED · TOP 5 FINALISTS",
   "leaderNote": "Open Poll leader right now: Qazi Touqeer — fan votes only, never the official result",
   "pollType": "finale-tally",
   "question": "Who should take home the Bigg Boss 20 prize money?",
@@ -10448,7 +10448,7 @@ export const polls = [
   "openedDate": "16 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Bigg Boss 20 prize money: winner reported to get ₹50 lakh plus the trophy, makers have not officially confirmed, 6 housemates left, finale reported 20 December 2026, and an Open Poll.",
+  "metaDesc": "Bigg Boss 20 prize money: winner reported to get ₹50 lakh plus the trophy, makers have not officially confirmed, Top 5 finalists set, grand finale Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors, and an Open Poll.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
@@ -10460,7 +10460,7 @@ export const polls = [
         ],
         [
           "Housemates left",
-          "6 — Kanika Mann evicted 12 December 2026"
+          "5 finalists — Aamrapali Dubey evicted in the mid-week eviction (reported 17 December 2026)"
         ],
         [
           "First finalist",
@@ -10468,7 +10468,7 @@ export const polls = [
         ],
         [
           "Finale",
-          "Reported Sunday 20 December 2026 — not officially announced"
+          "Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors"
         ],
         [
           "Host / watch",
@@ -10651,10 +10651,10 @@ export const polls = [
 {
   "slug": "bigg-boss-20-winner",
   "image": "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
-  "title": "Bigg Boss 20 Winner — 6 Left, Finale Reported 20 Dec, Result Updates | VisitBest",
-  "h1": "Bigg Boss 20 Winner — Result on Finale Night",
-  "lead": "Updated 16 December 2026: the Bigg Boss 20 winner has not been announced yet. Six housemates remain — Qazi Touqeer (first confirmed finalist), Yung DSA, ScoutOP, Arishfa Khan, Gullu and Aamrapali Dubey — and the grand finale is reported for Sunday 20 December 2026, with the winner reported to take home ₹50 lakh and the trophy. This page will flip to the winner, runner-up order and prize details as soon as Salman Khan announces the result. Vote in the Open Poll below — fan sentiment only, never the official result.",
-  "heroBadge": "BIGG BOSS 20 · WINNER TO BE ANNOUNCED · 6 LEFT",
+  "title": "Bigg Boss 20 Winner — Top 5 Finalists, Finale Sun 20 Dec, Result Updates | VisitBest",
+  "h1": "Bigg Boss 20 Winner — Top 5 Finalists, Result on Finale Night",
+  "lead": "Updated 18 December 2026: the Bigg Boss 20 winner has not been announced yet. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan is the only female finalist. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors, with the winner reported to take home ₹50 lakh and the trophy. This page will flip to the winner, runner-up order and prize details as soon as Salman Khan announces the result. Vote in the Open Poll below — fan sentiment only, never the official result; Aamrapali Dubey's option and votes stay exactly as voted.",
+  "heroBadge": "BIGG BOSS 20 · WINNER TO BE ANNOUNCED · TOP 5 FINALISTS · FINALE SUN 20 DEC",
   "leaderNote": "Open Poll leader right now: Qazi Touqeer — fan votes only, never the official result",
   "pollType": "finale-tally",
   "question": "Who should win Bigg Boss 20?",
@@ -10708,7 +10708,7 @@ export const polls = [
   "openedDate": "16 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Bigg Boss 20 winner: not announced yet, 6 housemates left with Qazi Touqeer first finalist, finale reported 20 December 2026, reported ₹50 lakh prize, result updates here.",
+  "metaDesc": "Bigg Boss 20 winner: not announced yet, Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, Aamrapali Dubey evicted (reported 17 December), finale Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors, reported ₹50 lakh prize, result updates here.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
@@ -10720,7 +10720,7 @@ export const polls = [
         ],
         [
           "Housemates left",
-          "6 — Qazi · Yung DSA · ScoutOP · Arishfa · Gullu · Aamrapali"
+          "5 finalists — Qazi · Yung DSA · ScoutOP · Arishfa · Gullu (Aamrapali evicted, sixth)"
         ],
         [
           "First finalist",
@@ -10732,7 +10732,7 @@ export const polls = [
         ],
         [
           "Finale",
-          "Reported Sunday 20 December 2026 — not officially announced"
+          "Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors"
         ]
       ]
     }
@@ -12278,7 +12278,9 @@ export const eliminationArchive = [
   { week: 10, evicted: "No eviction", note: "The whole house is nominated except Arishfa Khan (not nominated this week). Arishfa was removed as captain in Episode 67 (11 November 2026); the new-captain task was called off in Episode 68 (12 November) after Scout pushed Yung DSA, and no successor has been named. In Episode 68 Bigg Boss also announced punishments for Scout: nominated for the rest of the season and barred from captaincy. In Episode 69 (13 November) Scout shaved his head on air after a clash with Love Gill, and he and Yung DSA cleared the air; still no new captain was named. Reports from the Weekend Ka Vaar shoot on 14 November conflict: Siasat and Film Window first reported Manish Goel evicted after receiving the fewest votes, with a possible second eviction unnamed, while a later Film Window report says Manish stays in the house and Mahhi Vij received the fewest votes, losing one of her two lifelines. Sunday's episode (Episode 71, 15 November) aired and settled it: Salman Khan announced that no contestant would be evicted this week. Mahhi Vij received the fewest votes but survived on her extra lifeline, leaving her with one lifeline; Manish Goel stays in the house. The pre-air reports that Manish Goel had been evicted were contradicted by the aired episode." },
   { week: 11, evicted: "No eviction", note: "Nominations confirmed on air in Episode 72 (16 November 2026): the Sharbat Nomination Task left Uditi Singh as the only housemate to escape nomination, and Love Gill drew the most nominations (6). ScoutOP, already nominated for the rest of the season, ran the sharbat counter — he could nominate but could not be nominated again. No vote eviction took place at the Weekend Ka Vaar of 21 November 2026: Manish Goel left the house on medical grounds after a severe leg injury — Salman Khan clarified on air that the exit was due to his health, not low votes — and Mahhi Vij stayed safe; his medical exit took the place of the vote eviction. Ten housemates remain." },
   { week: 12, evicted: "Love Gill", note: "Evicted at the Weekend Ka Vaar in Episode 85 (Sunday 29 November 2026): Salman Khan announced her eviction after a detonator task with Gullu and Kanika Mann — Love Gill's detonator burst — and she left through a special tunnel without bidding goodbye. Mahhi Vij, Aamrapali Dubey and ScoutOP were declared safe on the night. Nine housemates remain." },
-  { week: 13, evicted: "Mahhi Vij and Uditi Singh", note: "Week 13 ended with a double eviction at the Weekend Ka Vaar. Mahhi Vij went first, in Episode 91 (Saturday 5 December 2026): guest host Karan Johar announced her eviction on low audience votes, a day after her emotional Family Week reunion with her children Tara, Khushi and Rajveer and ex-husband Jay Bhanushali. Uditi Singh followed in Episode 92 (Sunday 6 December 2026), again announced by Karan Johar, after she received the fewest audience votes of the eight nominees; her goodbye was an emotional one, and Arishfa Khan broke down as she left. Seven housemates remain." },
+  { week: 13, evicted: "Mahhi Vij and Uditi Singh", note: "Week 13 ended with a double eviction at the Weekend Ka Vaar. Mahhi Vij went first, in Episode 91 (Saturday 5 December 2026): guest host Karan Johar announced her eviction on low audience votes, a day after her emotional Family Week reunion with her children Tara, Khushi and Rajveer and ex-husband Jay Bhanushali. Uditi Singh followed in Episode 92 (Sunday 6 December 2026), again announced by Karan Johar, after she received the fewest audience votes of the eight nominees; her goodbye was an emotional one, and Arishfa Khan broke down as she left. Seven housemates remained after Week 13." },
+  { week: 14, evicted: "Kanika Mann", note: "Semi-Finale Week: all seven remaining housemates were nominated with no captain. Qazi Touqeer won the Ticket to Finale and became the first confirmed finalist. Kanika Mann, the season's last captain, was evicted at the Weekend Ka Vaar on Saturday 12 December 2026, finishing seventh; Salman Khan confirmed no eviction followed on Sunday 13 December. Six housemates went into finale week." },
+  { week: 15, evicted: "Aamrapali Dubey", note: "Finale week mid-week eviction: Aamrapali Dubey was evicted (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa the only female finalist. Grand finale Sunday 20 December 2026, 9 PM on JioHotstar and 10:30 PM on Colors." },
 ];
 
 export const nominationArchive = [
@@ -12339,8 +12341,8 @@ function renderThisWeekPanel() {
   const safeCards = [];
   return `<section class="bb-nominated-strip bb-this-week-panel">
     <div class="bb-strip-header">
-      <div class="bb-strip-badge"><span class="pulse-dot"></span> THIS WEEK — WEEK 14 · LAST UPDATED 11 DECEMBER 2026</div>
-      <p class="bb-strip-sub">Week 14 is Semi-Finale Week. Week 13 ended with a double eviction at the Weekend Ka Vaar: Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026), both announced by guest host Karan Johar. Seven housemates remain — all seven were nominated in Week 14, with no captain and nobody immune. Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST, as scheduled. All seven housemates were nominated — Aamrapali Dubey, Gullu (Kushal Tanwar), ScoutOP, Yung DSA, Qazi Touqeer, Arishfa Khan and Kanika Mann — with no captain; Qazi Touqeer then won the Ticket to Finale, beating Yung DSA in the final face-off (ScoutOP played proxy for the injured Yung DSA), and is the first confirmed finalist, immune from this week's eviction. Seven remain, no eviction result yet, and the eviction is due at the Weekend Ka Vaar on 12–13 December. The finale is reported for 20 December, not official. Kanika Mann went out of the Ticket to Finale race in Episode 96 (10 December), leaving Aamrapali Dubey, Qazi Touqeer and Yung DSA; Qazi Touqeer won the Ticket to Finale — beating Yung DSA in the final face-off, with ScoutOP playing proxy for the injured Yung DSA — and is the first confirmed finalist, immune from this week's eviction.</p>
+      <div class="bb-strip-badge"><span class="pulse-dot"></span> FINALE WEEK — TOP 5 FINALISTS · UPDATED 18 DECEMBER 2026</div>
+      <p class="bb-strip-sub">Finale week: the Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist. Qazi Touqeer was the first confirmed finalist through the Ticket to Finale. Kanika Mann finished seventh on 12 December 2026 and aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors.</p>
     </div>
     ${safeCards.length ? `<div class="bb-nominated-grid">
       ${safeCards
@@ -13096,6 +13098,7 @@ const JOURNEY_CELL_LABELS = {
 };
 
 function journeyCurrentStatus(c) {
+  if (c.id === "amrapali-dubey") return "Evicted — finale week, sixth (reported 17 December 2026)";
   if (c.removed) return "Removed — Week 6";
   if (c.evicted) return `Evicted — Week ${c.evictedWeek}`;
   if (c.left) return "Left the house — medical exit (Week 11)";
@@ -13286,15 +13289,16 @@ function renderLoveStoryProfiles() {
 }
 
 function renderStillStandingSection(eyebrow = "Still Standing", heading = "The six still standing — after Week 14", finale = false) {
-  const order = finale ? ["qazi-touqeer", "scout", "gullu", "yung-dsa", "amrapali-dubey", "arishfa-khan"] : ["kanika-mann", "qazi-touqeer", "scout", "gullu", "yung-dsa", "amrapali-dubey", "arishfa-khan"];
+  const order = finale ? ["qazi-touqeer", "scout", "gullu", "yung-dsa", "arishfa-khan"] : ["kanika-mann", "qazi-touqeer", "scout", "gullu", "yung-dsa", "amrapali-dubey", "arishfa-khan"];
   const profiles = order
     .map((id, i) => {
       const c = contestants.find((x) => x.id === id);
       if (!c) return "";
-      const st = (finale ? WEEK14_STATUS[id] : WEEK13_STATUS[id]) || ["In the house", ""];
+      const FINALE_STATUS = {"qazi-touqeer": ["Top 5 finalist — first finalist", "Won the Ticket to Finale in Week 14 and plays the grand finale on Sunday 20 December 2026."], "scout": ["Top 5 finalist", "Reached the finale under his Episode 68 season-long nomination."], "gullu": ["Top 5 finalist", "Reality-show form player in the grand finale on Sunday 20 December 2026."], "yung-dsa": ["Top 5 finalist", "Week 1 captain in the grand finale on Sunday 20 December 2026."], "arishfa-khan": ["Top 5 finalist — only female finalist", "The only female finalist in the grand finale on Sunday 20 December 2026."]};
+      const st = (finale ? FINALE_STATUS[id] : WEEK13_STATUS[id]) || ["In the house", ""];
       const bio = [["Known for", c.role], ["From", c.city]];
       if (c.age) bio.push(["Age", String(c.age)]);
-      bio.push([finale ? "Week 14 status" : "Week 13 status", st[0]]);
+      bio.push([finale ? "Finale status" : "Week 13 status", st[0]]);
       const bullets = [c.highlight, c.trend].filter(Boolean).map((b) => `<li>${b}</li>`).join("");
       return `
     <div class="bb-profile">
@@ -13314,7 +13318,7 @@ function renderStillStandingSection(eyebrow = "Still Standing", heading = "The s
     })
     .join("");
   const intro = finale
-    ? `<p>Eighteen housemates have played this season; these <strong>six</strong> are still in the house after Week 14. Week 13 ended with a double eviction — Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026) — with captain Kanika Mann the only safe housemate. In Week 14 all seven remaining housemates were nominated and there was no captain; <strong>Qazi Touqeer won the Ticket to Finale</strong> and became the first finalist, and <strong>Kanika Mann was evicted</strong> at the Weekend Ka Vaar. ScoutOP remains nominated for the rest of the season under his Episode 68 punishment.</p>`
+    ? `<p>Eighteen housemates have played this season; these <strong>Top 5 finalists</strong> are still in the house in finale week. <strong>Qazi Touqeer won the Ticket to Finale</strong> in Week 14 and became the first finalist; <strong>Kanika Mann was evicted</strong> that week, finishing seventh, and <strong>Aamrapali Dubey</strong> was evicted in the finale-week mid-week eviction (reported 17 December 2026), finishing sixth. Arishfa Khan is the only female finalist. The grand finale is on <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>.</p>`
     : `<p>Eighteen housemates have played this season; these seven are still in the house. One of them — ScoutOP — is nominated for the rest of the season. Week 13 ended with a double eviction: Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026). In Week 14 all seven are nominated — confirmed in the Episode 93 coverage — and no captain has been announced — Kanika Mann was the season's last captain, and her stint ended during Family Week.</p>`;
   return storySection(eyebrow, heading, intro + profiles);
 }
@@ -13322,8 +13326,8 @@ function renderStillStandingSection(eyebrow = "Still Standing", heading = "The s
 function renderJourneyStorySection() {
   return storySection(
     "Season Story",
-    "The season so far — eighteen entered, six remain",
-    `<p>Bigg Boss 20 began with sixteen housemates, and two wild cards — Manish Goel and Nakul Dhull — joined in Week 5, taking the total to eighteen. Fourteen weeks in, <strong>six housemates remain</strong>, and the exits tell the season's story: ten evictions, one removal and one medical exit, across five weeks in which nobody went home at all (Weeks 1, 5, 9, 10 and 11).</p>
+    "The season so far — eighteen entered, Top 5 finalists remain",
+    `<p>Bigg Boss 20 began with sixteen housemates, and two wild cards — Manish Goel and Nakul Dhull — joined in Week 5, taking the total to eighteen. In finale week, <strong>the Top 5 finalists remain</strong>, and the exits tell the season's story: eleven evictions, one removal and one medical exit, across five weeks in which nobody went home at all (Weeks 1, 5, 9, 10 and 11).</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -13341,12 +13345,13 @@ function renderJourneyStorySection() {
           <tr><td>Week 12</td><td><strong>Love Gill</strong></td><td>Evicted</td></tr>
           <tr><td>Week 13</td><td><strong>Mahhi Vij</strong></td><td>Evicted</td></tr>
           <tr><td>Week 13</td><td><strong>Uditi Singh</strong></td><td>Evicted</td></tr>
-          <tr><td>Week 14</td><td><strong>Kanika Mann</strong></td><td>Evicted — Qazi Touqeer won the Ticket to Finale and became the first finalist</td></tr>
+          <tr><td>Week 14</td><td><strong>Kanika Mann</strong></td><td>Evicted — seventh; Qazi Touqeer won the Ticket to Finale and became the first finalist</td></tr>
+          <tr><td>Week 15</td><td><strong>Aamrapali Dubey</strong></td><td>Evicted — finale-week mid-week eviction, sixth (reported 17 December 2026); Top 5 finalists set</td></tr>
         </tbody>
       </table>
     </div>
     <p style="margin-top:1rem;"><strong>The captaincy thread:</strong> Yung DSA (Week 1), Aasif Khan (Week 5) and Scout (Week 7) held the chair early; Mahhi Vij and Kanika Mann followed; Arishfa Khan captained in Week 10; <strong>Uditi Singh</strong> captained from Episode 74; and <strong>Kanika Mann</strong> took over on 27 November 2026 for her second stint. The season's harshest twist sits inside that thread: in Episode 68, ScoutOP was punished with nomination for the rest of the season and a bar on the captaincy — he has played every week since then with no safety net.</p>
-    <p><strong>The matrix is complete to Week 14.</strong> Week 13 was a double eviction — Mahhi Vij in Episode 91 (5 December 2026) and Uditi Singh in Episode 92 (6 December 2026) — with eight housemates nominated and captain Kanika Mann the only one safe. Week 14 nominated all seven remaining housemates with no captain; Qazi Touqeer won the Ticket to Finale, cancelling his nomination and becoming the first finalist, and Kanika Mann was evicted at the Weekend Ka Vaar, leaving six. See the <a href="/bigg-boss-20-voting-week-14/"><strong>Week 14 voting page</strong></a> and the <a href="/bigg-boss-20-eviction-week-14/"><strong>Week 14 eviction page</strong></a>.</p>`
+    <p><strong>The matrix is complete to Week 14.</strong> Week 13 was a double eviction — Mahhi Vij in Episode 91 (5 December 2026) and Uditi Singh in Episode 92 (6 December 2026) — with eight housemates nominated and captain Kanika Mann the only one safe. Week 14 nominated all seven remaining housemates with no captain; Qazi Touqeer won the Ticket to Finale, cancelling his nomination and becoming the first finalist, and Kanika Mann was evicted at the Weekend Ka Vaar. Aamrapali Dubey then left in the finale-week mid-week eviction (reported 17 December 2026), leaving the Top 5 finalists. See the <a href="/bigg-boss-20-voting-week-14/"><strong>Week 14 voting page</strong></a> and the <a href="/bigg-boss-20-eviction-week-14/"><strong>Week 14 eviction page</strong></a>.</p>`
   );
 }
 
@@ -13374,7 +13379,7 @@ function renderBiggBossJourneyPage(poll) {
           <h2>Safe, Nominated, Captain, Evicted — Every Housemate, Every Week</h2>
           <p>How to read this matrix: <strong>🟢 Safe</strong> = in the house and not nominated that week · <strong>🔴 Nominated</strong> = on that week's nomination list · <strong>👑 Captain</strong> = captained the house that week · <strong>🏆 Finalist — Ticket to Finale</strong> = won the Ticket to Finale that week (Week 14: Qazi Touqeer, whose nomination was cancelled) · <strong>❌ Evicted</strong> / <strong>⛔ Removed</strong> = left the house that week · <strong>—</strong> = VisitBest's season records do not establish that week for that housemate, so nothing is claimed.</p>
           <p>Two honest notes. First, the full nomination lists for Weeks 1–6 were not published consistently while the season's lives format was running (the same reason the hub's nomination archive starts at Week 7), so early-season cells are filled only where a record establishes them — an eviction, a captaincy, or a documented bottom-three. Second, Captain cells are marked only where our records tie a captaincy to one specific week: Yung DSA (Week 1), Aasif Khan (Week 5), Scout (Week 7), Arishfa Khan (Week 10), Uditi Singh (Weeks 11–12) and Kanika Mann (Week 13, the season's last captain). Mahhi Vij (captain after Scout, until 28 October) also served as captain; because that captaincy is not pinned to a single week in our records, her row follows the nomination lists instead.</p>
-          <p>Manish Goel and Nakul Dhull entered as wild cards in Week 5, so their earlier weeks are blank by definition. Week 10 ended with no eviction, and Week 11 also ended with no vote eviction — Manish Goel left on medical grounds (severe leg injury) at the Weekend Ka Vaar of 21 November 2026. Week 12 ended with Love Gill's eviction at the Weekend Ka Vaar of 29 November 2026 (Episode 85). Week 13 was a double eviction — Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026) — with captain Kanika Mann the only safe housemate among nine. Week 14 nominated all seven remaining housemates with no captain; Qazi Touqeer won the Ticket to Finale and became the first finalist, and Kanika Mann was evicted at the Weekend Ka Vaar, leaving six housemates. This page is updated weekly.</p>
+          <p>Manish Goel and Nakul Dhull entered as wild cards in Week 5, so their earlier weeks are blank by definition. Week 10 ended with no eviction, and Week 11 also ended with no vote eviction — Manish Goel left on medical grounds (severe leg injury) at the Weekend Ka Vaar of 21 November 2026. Week 12 ended with Love Gill's eviction at the Weekend Ka Vaar of 29 November 2026 (Episode 85). Week 13 was a double eviction — Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026) — with captain Kanika Mann the only safe housemate among nine. Week 14 nominated all seven remaining housemates with no captain; Qazi Touqeer won the Ticket to Finale and became the first finalist, and Kanika Mann was evicted at the Weekend Ka Vaar. Aamrapali Dubey was evicted in the finale-week mid-week eviction (reported 17 December 2026), leaving the Top 5 finalists for the grand finale on Sunday 20 December 2026. This page is updated weekly.</p>
         </div>
       </div>
       <div class="table-scroll">
@@ -13399,7 +13404,7 @@ function renderBiggBossJourneyPage(poll) {
       <p>Sources: VisitBest's own <a href="/bigg-boss-20-voting/">Weekly Voting Hub</a> (nomination and elimination archives) and the <a href="/bigg-boss-20-contestants/">contestant records</a> on this site. Reported-but-unaired developments are never entered in this matrix — cells change only after events are confirmed on air. For this week's Open Polls, see the <a href="/bigg-boss-20-voting/">voting hub</a>.</p>
     </section>
 
-    ${renderStillStandingSection("Still Standing", "The six still standing — after Week 14", true)}
+    ${renderStillStandingSection("Still Standing", "The Top 5 finalists — finale week", true)}
 
     ${renderJourneyStorySection()}
 
@@ -13525,9 +13530,9 @@ export function renderBiggBossCaptainPage(poll) {
 
     ${storySection(
       "Quick Answer",
-      "No captain in Week 14 — Kanika Mann was the season's last captain",
+      "No captain in finale week — Kanika Mann was the season's last captain",
       `${renderStoryPhoto(kanika.image, "Kanika Mann, the last captain of Bigg Boss 20 (from 27 November 2026)", "Kanika Mann — the season's last captain (27 November 2026 until Family Week).")}
-    <p><strong>No captain has been announced for Week 14 in the Bigg Boss 20 house.</strong> Kanika Mann was the season's last captain: she took over the captaincy on 27 November 2026 — her second stint in the chair — after Team A won the captaincy-contender task and Gullu and ScoutOP handed her the captaincy, and as captain she was the only housemate safe from the Week 13 vote. During Family Week she gave up the chair to meet her father; reports say the captaincy task that followed ended without a winner and that no captain was announced for Week 14 — so all seven remaining housemates are reported nominated.</p>
+    <p><strong>There is no captain in finale week in the Bigg Boss 20 house.</strong> Kanika Mann was the season's last captain: she took over the captaincy on 27 November 2026 — her second stint in the chair — after Team A won the captaincy-contender task and Gullu and ScoutOP handed her the captaincy, and as captain she was the only housemate safe from the Week 13 vote. During Family Week she gave up the chair to meet her father; reports say the captaincy task that followed ended without a winner and no captain was announced for Week 14. Kanika Mann was evicted on 12 December 2026, finishing seventh, and the Top 5 finalists — Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — play the grand finale on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors.</p>
     <p>Before Kanika, Uditi Singh captained the house: she won the captaincy task in Episode 74 (aired 18 November 2026) and held the chair until 27 November. Uditi was a Week 13 nominee — the captain's immunity no longer covered her — and she was evicted in Episode 92 (6 December 2026). Before Uditi, Arishfa Khan took the captaincy in Week 10 after a unanimous housemate vote in Episode 61; her captaincy ended in Episode 67 (aired 11 November 2026), and the house had no captain between Episode 68 and Episode 74. This page is a living page: it is refreshed when the captaincy picture changes on air.</p>`
     )}
 
@@ -13575,7 +13580,7 @@ export function renderBiggBossCaptainPage(poll) {
     <div class="bb-disclaimer-box" style="background:#fff8e6; border:1px solid #ffd591; padding:0.6rem 1rem; border-radius:8px; font-size:0.85rem; margin-top:0.6rem; color:#873800;">
           ℹ️ <strong>One name to weigh carefully:</strong> Scout is <strong>barred from captaincy</strong>, as announced by Bigg Boss in Episode 68 after the captaincy-task clash with Yung DSA (see <a href="/bigg-boss-20-yung-vs-scout/">Yung vs Scout</a>). He cannot become captain again this season.
         </div>
-    <p>The Open Poll that asked <a href="/bigg-boss-20-next-captain-poll/"><strong>Who Should Be the Next Captain?</strong></a> ran while the house was without a captain — Uditi's Episode 74 win settled it then, and Kanika Mann took the chair after her; Kanika's stint ended during Family Week, and no captain has been announced for Week 14. See how the house's journey has run so far in the <a href="/bigg-boss-20-contestant-journey/"><strong>Contestant Journey Matrix</strong></a>.</p>`
+    <p>The Open Poll that asked <a href="/bigg-boss-20-next-captain-poll/"><strong>Who Should Be the Next Captain?</strong></a> ran while the house was without a captain — Uditi's Episode 74 win settled it then, and Kanika Mann took the chair after her; Kanika's stint ended during Family Week, she was evicted on 12 December, and there is no captain in finale week. See how the house's journey has run so far in the <a href="/bigg-boss-20-contestant-journey/"><strong>Contestant Journey Matrix</strong></a>.</p>`
     )}
 
     ${storySection(
@@ -13728,9 +13733,9 @@ function renderEvictionListSections() {
   return (
     storySection(
       "Quick Answer",
-      "The count so far: 9 evictions, 1 removal, 1 medical exit, 5 no-eviction weeks",
-      `<p>Bigg Boss 20 began with 18 housemates on 6 September 2026. Thirteen weeks in, <strong>7 are still in the house</strong>. Nine have been evicted on the public vote — Rohed Khan, Isha Rikhi, Rhiti Tiwari, Aman Gandhi, MC Mary Kom, Aasif Khan, Love Gill, Mahhi Vij and Uditi Singh — and one, wild card Nakul Dhull, was removed in Week 6 for breaking house rules, which the show records as a removal, not an eviction.</p>
-    <p>The latest week: <strong>Week 13 ended with a double eviction</strong> — Mahhi Vij in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026), both announced by guest host Karan Johar. The full week-by-week record is below — every row confirmed on air.</p>`
+      "The count so far: 11 evictions, 1 removal, 1 medical exit, 5 no-eviction weeks",
+      `<p>Bigg Boss 20 began with 18 housemates on 6 September 2026. In finale week, <strong>the Top 5 finalists remain</strong>: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Eleven have been evicted on the public vote — Rohed Khan, Isha Rikhi, Rhiti Tiwari, Aman Gandhi, MC Mary Kom, Aasif Khan, Love Gill, Mahhi Vij, Uditi Singh, Kanika Mann and Aamrapali Dubey — and one, wild card Nakul Dhull, was removed in Week 6 for breaking house rules, which the show records as a removal, not an eviction.</p>
+    <p>The latest exits: <strong>Kanika Mann</strong> finished seventh in Week 14 (Saturday 12 December 2026) and <strong>Aamrapali Dubey</strong> was evicted in the finale-week mid-week eviction (reported 17 December 2026), finishing sixth. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. The full week-by-week record is below.</p>`
     ) +
     storySection(
       "The List",
@@ -13748,7 +13753,7 @@ function renderEvictionListSections() {
       </table>
     </div>
     <p>Reported-but-unaired developments are never entered in this list — a row is added or settled only after the result is confirmed on air, the same rule the <a href="/bigg-boss-20-voting/">Weekly Voting Hub</a> follows.</p>
-    ${renderPortraitStrip(["rohed-khan", "isha-rikhi", "rhiti-tiwari", "aman-gandhi", "mary-kom", "aasif-khan", "nakul-dhull", "love-gill", "mahhi-vij", "uditi-singh"])}`
+    ${renderPortraitStrip(["rohed-khan", "isha-rikhi", "rhiti-tiwari", "aman-gandhi", "mary-kom", "aasif-khan", "nakul-dhull", "love-gill", "mahhi-vij", "uditi-singh", "kanika-mann", "amrapali-dubey"])}`
     ) +
     storySection(
       "The Format",
@@ -13764,17 +13769,17 @@ function renderEvictionListSections() {
     ) +
     storySection(
       "Still In",
-      "Still in the house: the 7 remaining housemates",
-      `<p>Seven housemates remain in the game after Week 13. Mahhi Vij was evicted at the Weekend Ka Vaar in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026). Two carry extra context: Scout is nominated for the rest of the season under his Episode 68 punishments, so he faces the vote every week; and no captain has been announced for Week 14 — Kanika Mann, the season's last captain, took over on 27 November 2026, succeeding Uditi Singh, who won the captaincy task in Episode 74 (18 November 2026) after Arishfa Khan was removed in Episode 67, and Kanika's stint ended during Family Week. The <a href="/bigg-boss-20-contestant-journey/">Contestant Journey Matrix</a> tracks every housemate's week-by-week status.</p>
-    ${renderPortraitStrip(["gullu", "qazi-touqeer", "scout", "yung-dsa", "kanika-mann", "amrapali-dubey", "arishfa-khan"])}`
+      "Still in the house: the Top 5 finalists",
+      `<p>The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist. ScoutOP reached the finale under his Episode 68 season-long nomination, facing the public vote every week; Kanika Mann, the season's last captain, finished seventh on 12 December, and Aamrapali Dubey sixth in the mid-week eviction. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. The <a href="/bigg-boss-20-contestant-journey/">Contestant Journey Matrix</a> tracks every housemate's week-by-week status.</p>
+    ${renderPortraitStrip(["qazi-touqeer", "scout", "gullu", "yung-dsa", "arishfa-khan"])}`
     ) +
     storySection(
       "What Happens Next",
-      "Week 14: the next name on this list",
+      "Finale night: the last names on this list",
       `<div class="bb-disclaimer-box" style="background:#fff8e6; border:1px solid #ffd591; padding:0.6rem 1rem; border-radius:8px; font-size:0.85rem; margin-top:0.6rem; color:#873800;">
-          ⚠️ <strong>Week 13 result — confirmed on air (Episodes 91 and 92, 5–6 December 2026).</strong> Mahhi Vij and Uditi Singh were evicted at the Weekend Ka Vaar, announced by guest host Karan Johar on low audience votes.
+          🏁 <strong>Top 5 finalists set (18 December 2026).</strong> Aamrapali Dubey evicted in the mid-week eviction (reported 17 December), Kanika Mann seventh on 12 December — grand finale Sunday 20 December, 9 PM JioHotstar / 10:30 PM Colors.
         </div>
-    <p>Week 13's result is now known: Mahhi Vij (Episode 91, 5 December 2026) and Uditi Singh (Episode 92, 6 December 2026) were evicted at the Weekend Ka Vaar. This list is updated with it — vote in the <a href="/bigg-boss-20-voting-week-14/">Week 14 Open Poll</a> in the meantime. And the season's most dramatic exit so far, <a href="/bigg-boss-20-scout-shaves-head/">Scout's head-shave in Episode 69</a>, shows how quickly a week can turn.</p>`
+    <p>Only finale night remains: the Top 5 finalists are voted down to one winner on Sunday 20 December 2026. Follow the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a> and the <a href="/bigg-boss-20-winner/">winner page</a>, which flips with the confirmed result.</p>`
     )
   );
 }
@@ -13866,12 +13871,12 @@ function renderBb20RemainderSections(poll) {
 }
 
 const CAPTAIN_NOW = {
-  "yung-dsa": "Still in the house — nominated in Week 13; Mahhi Vij was evicted at the Weekend Ka Vaar in Episode 91 (Saturday 5 December 2026) and Uditi Singh in Episode 92 (Sunday 6 December 2026).",
+  "yung-dsa": "Top 5 finalist — the Week 1 captain plays the grand finale on Sunday 20 December 2026.",
   "aasif-khan": "Evicted in Week 8 — his captaincy is a Week 5 chapter of a finished run.",
-  "scout": "Still in the house — nominated for the rest of the season by his Episode 68 punishment, so he faced the Week 13 vote too.",
+  "scout": "Top 5 finalist — reached the finale under his Episode 68 season-long nomination, facing the public vote every week.",
   "mahhi-vij": "Evicted in Week 13 — guest host Karan Johar announced her exit at the Weekend Ka Vaar in Episode 91 (Saturday 5 December 2026), on low audience votes.",
-  "kanika-mann": "The season's last captain — her second captaincy (from 27 November 2026) ended during Family Week, when she gave up the chair to meet her father; no captain has been announced for Week 14, and she is nominated with the whole house.",
-  "arishfa-khan": "Still in the house — she won her Week 11 safety in the Episode 75 immunity task, was safe in Week 12, and was nominated in Week 13.",
+  "kanika-mann": "The season's last captain — her second captaincy (from 27 November 2026) ended during Family Week; she was evicted on 12 December 2026, finishing seventh.",
+  "arishfa-khan": "Top 5 finalist — the only female finalist in the grand finale on Sunday 20 December 2026.",
   "uditi-singh": "Evicted in Week 13 — captain from Episode 74 until 27 November 2026; nominated in Week 13 with no captain's immunity, and evicted at the Weekend Ka Vaar in Episode 92 (Sunday 6 December 2026) with the fewest audience votes.",
 };
 
@@ -13888,7 +13893,7 @@ function renderCaptainProfilesSection() {
       ];
       if (c.age) bio.push(["Age", String(c.age)]);
       bio.push(["Captaincy", h.when]);
-      bio.push(["Status now", c.status === "in-house" ? "In the house" : c.status === "evicted" ? `Evicted — Week ${c.evictedWeek}` : c.status]);
+      bio.push(["Status now", c.id === "amrapali-dubey" ? "Evicted — finale week, sixth" : c.status === "in-house" ? "In the house — Top 5 finalist" : c.status === "evicted" ? `Evicted — Week ${c.evictedWeek}` : c.status]);
       const bullets = [h.note, c.highlight].filter(Boolean).map((b) => `<li>${b}</li>`).join("");
       return `
     <div class="bb-profile">
@@ -13936,20 +13941,20 @@ function renderCaptainHistorySection() {
 }
 
 function renderFinaleProfilesSection() {
-  const five = ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "gullu", "amrapali-dubey"];
-  const chasing = ["kanika-mann"];
+  const five = ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "gullu"];
+  const chasing = ["amrapali-dubey", "kanika-mann"];
   const profiles = five
     .map((id, i) => {
       const c = contestantById.get(id);
       if (!c) return "";
       const bio = [["Known for", c.role], ["From", c.city]];
       if (c.age) bio.push(["Age", String(c.age)]);
-      bio.push(["Week 13 status", (WEEK13_STATUS[id] || ["In the house"])[0]]);
+      bio.push(["Finale status", id === "qazi-touqeer" ? "Top 5 finalist — first finalist (Ticket to Finale)" : id === "arishfa-khan" ? "Top 5 finalist — only female finalist" : "Top 5 finalist"]);
       const bullets = [c.highlight, c.trend].filter(Boolean).map((b) => `<li>${b}</li>`).join("");
       return `
     <div class="bb-profile">
       <h3>${i + 1}. ${c.name}</h3>
-      <p class="bb-placing">Final six — predicted ${i + 1} of 6</p>
+      <p class="bb-placing">Top 5 finalist — predicted ${i + 1} of 5</p>
       <div class="bb-profile-cols">
         ${renderStoryPhoto(c.image, c.name, `${c.name} — predicted Bigg Boss 20 finalist`)}
         <div class="bb-fact-card">
@@ -13967,31 +13972,31 @@ function renderFinaleProfilesSection() {
     .map((id) => {
       const c = contestantById.get(id);
       if (!c) return "";
-      return `<tr><td><strong>${c.name}</strong></td><td>${c.role}</td><td>${(WEEK13_STATUS[id] || ["In the house"])[0]}</td></tr>`;
+      return `<tr><td><strong>${c.name}</strong></td><td>${c.role}</td><td>${id === "amrapali-dubey" ? "Evicted — finale-week mid-week eviction, sixth (reported 17 December 2026)" : "Evicted — Week 14, seventh (12 December 2026)"}</td></tr>`;
     })
     .join("");
   const table = `
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
-        <thead><tr><th>Housemate</th><th>Known for</th><th>Week 13 status</th></tr></thead>
+        <thead><tr><th>Housemate</th><th>Known for</th><th>Status</th></tr></thead>
         <tbody>${chasingRows}</tbody>
       </table>
     </div>`;
-  return storySection("The Finalist Race", "The final six — in profile", `<p>Kanika Mann was evicted on 12 December 2026 and Qazi Touqeer is the first confirmed finalist. Here are the six housemates still in the house, in profile, in VisitBest's predicted finishing order.</p>` + profiles + `<h3>Just evicted — seventh place</h3>` + table + `<p style="margin-top:1rem;">Kanika Mann, the season's last captain, finished seventh. The full case for each of the six is on <a href="/who-will-win-bigg-boss-20/">the who-will-win page</a>, and the live fan board is the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>`);
+  return storySection("The Finalist Race", "The Top 5 finalists — in profile", `<p>The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist. Here they are in profile, in VisitBest's predicted finishing order. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth.</p>` + profiles + `<h3>Just evicted — sixth and seventh place</h3>` + table + `<p style="margin-top:1rem;">Aamrapali Dubey finished sixth and Kanika Mann, the season's last captain, seventh. The full case for each finalist is on <a href="/who-will-win-bigg-boss-20/">the who-will-win page</a>, and the live fan board is the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>`);
 }
 
 function renderFinaleRoadSection() {
   return storySection(
     "The Road Here",
-    "How the finale field was cut to seven",
-    `<p>Eighteen housemates have played this season — sixteen from the start and two Week 5 wild cards, Manish Goel and Nakul Dhull. The road to the finale has already removed ten of them:</p>
+    "How the finale field was cut to the Top 5",
+    `<p>Eighteen housemates have played this season — sixteen from the start and two Week 5 wild cards, Manish Goel and Nakul Dhull. The road to the finale has removed thirteen of them:</p>
     <ul>
-      <li><strong>Nine evictions:</strong> Rohed Khan (Week 2), Isha (Week 3), Rhiti (Week 4), Aman (Week 6), Mary (Week 7), Aasif Khan (Week 8), Love Gill (Week 12), Mahhi Vij (Week 13) and Uditi Singh (Week 13).</li>
+      <li><strong>Eleven evictions:</strong> Rohed Khan (Week 2), Isha (Week 3), Rhiti (Week 4), Aman (Week 6), Mary (Week 7), Aasif Khan (Week 8), Love Gill (Week 12), Mahhi Vij (Week 13), Uditi Singh (Week 13), Kanika Mann (Week 14, seventh) and Aamrapali Dubey (finale-week mid-week eviction, sixth).</li>
       <li><strong>One removal:</strong> Nakul Dhull (Week 6).</li>
       <li><strong>One medical exit:</strong> Manish Goel (Week 11, severe leg injury).</li>
       <li><strong>Five weeks with no eviction at all:</strong> Weeks 1, 5, 9, 10 and 11 — this season keeps its housemates longer than most.</li>
     </ul>
-    <p>Seven remain, and every one of them has survived at least one public vote or a no-eviction reprieve. The finale is reported for 20 December 2026 (India TV News, 29 November 2026) — reported, not yet announced by the channel.</p>`
+    <p>The Top 5 finalists remain — Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — and every one of them has survived at least one public vote or a no-eviction reprieve. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors.</p>`
   );
 }
 
@@ -17837,14 +17842,14 @@ function renderWhoWillWinSections() {
   const yung = contestantById.get("yung-dsa");
   const scout = contestantById.get("scout");
   const arishfa = contestantById.get("arishfa-khan");
-  const kanika = contestantById.get("kanika-mann");
+  const gullu = contestantById.get("gullu");
   return (
     storySection(
       "Quick Answer",
       "The prediction: Qazi Touqeer to win, Yung DSA the chief rival",
-      `<p><strong>VisitBest's prediction for the Bigg Boss 20 trophy: 1. Qazi Touqeer, 2. Yung DSA, 3. ScoutOP, 4. Arishfa Khan, 5. Kanika Mann.</strong> Seven housemates remain and nobody has won anything yet — the Week 13 result is now known: Mahhi Vij (Episode 91) and Uditi Singh (Episode 92) were evicted at the Weekend Ka Vaar on 5 and 6 December 2026. This ranking is VisitBest's editorial prediction, built from the game so far — entertainment value, the stands each housemate has taken, survival record and screen presence — and it lines up with the trend in VisitBest's own Open Poll, whose season standings Qazi also leads. It is not a result and it is not official: the winner will be decided only by the show's official process at the finale. One change since the race last stood still: the captaincy has moved — <strong>Kanika Mann took over on 27 November 2026</strong> and sits at number 5 in this ranking.</p>
-    ${renderPortraitStrip(["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "kanika-mann"])}
-    <p>Back your own pick in the Open Poll at the top of this page, and see the same five ranked as the <a href="/bigg-boss-20-top-5-contestants/">current top 5 of Bigg Boss 20</a>, with the full house list and what could stop each of them.</p>`
+      `<p><strong>VisitBest's prediction for the Bigg Boss 20 trophy: 1. Qazi Touqeer, 2. Yung DSA, 3. ScoutOP, 4. Arishfa Khan, 5. Gullu.</strong> These five are the confirmed Top 5 finalists — Arishfa Khan the only female finalist — after Aamrapali Dubey's mid-week eviction (reported 17 December 2026) and Kanika Mann's seventh-place exit on 12 December. The grand finale is on <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>. This ranking is VisitBest's editorial prediction, built from the game so far — entertainment value, the stands each housemate has taken, survival record and screen presence — and it lines up with the trend in VisitBest's own Open Poll, whose season standings Qazi also leads. It is not a result and it is not official: the winner will be decided only by the show's official vote on finale night.</p>
+    ${renderPortraitStrip(["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "gullu"])}
+    <p>Back your own pick in the Open Poll at the top of this page, and see the same five ranked as the <a href="/bigg-boss-20-top-5-contestants/">Top 5 finalists of Bigg Boss 20</a>, with what could stop each of them on finale night.</p>`
     ) +
     storySection(
       "Predicted Winner · #1",
@@ -17868,21 +17873,21 @@ function renderWhoWillWinSections() {
       "ScoutOP — the fandom giant with the heaviest handicap",
       `${renderStoryPhoto(scout.image, "ScoutOP, third in VisitBest's Bigg Boss 20 winner prediction", "ScoutOP — third, under the season's heaviest handicap.")}
     <p><strong>The case.</strong> Scout (Tanmay 'Scout' Singh) is one of the pioneers of Indian esports and one of the country's biggest gaming creators — if the finale comes down to an organised vote, no finalist here brings a larger ready-made army. He has the game to match the following: Week 7 captain, a tactical player who speaks bluntly, and the centre of the season's biggest outside storyline — his bond with Love Gill and his fiancée Kaashvi Hiranandani, whose engagement he revealed at the Episode 71 Weekend Ka Vaar. His head-shave in Episode 69, after a clash with Love Gill, became the season's most viral moment within hours.</p>
-    <p><strong>His honest weakness — and it is a big one.</strong> Scout plays under the heaviest handicap in the house: in Episode 68, Bigg Boss punished him on air with nomination for the rest of the season and a bar on captaincy. He faces every remaining public vote with no way to win protection, and Salman Khan grilled him across the Weekend Ka Vaar of Episodes 70–71 over the push and the head-shave. The Kaashvi–Love storyline also cuts both ways: it keeps him central, but it divides viewers who might otherwise simply admire the game. Third is where the handicap puts him — if he survives to the finale week, this prediction expects him to climb.</p>`
+    <p><strong>His honest weakness — and it is a big one.</strong> Scout plays under the heaviest handicap in the house: in Episode 68, Bigg Boss punished him on air with nomination for the rest of the season and a bar on captaincy. He faces every remaining public vote with no way to win protection, and Salman Khan grilled him across the Weekend Ka Vaar of Episodes 70–71 over the push and the head-shave. The Kaashvi–Love storyline also cuts both ways: it keeps him central, but it divides viewers who might otherwise simply admire the game. Third is where the handicap puts him — he survived it all the way into the Top 5, and finale night is its last test.</p>`
     ) +
     storySection(
       "Fourth · #4",
       "Arishfa Khan — the house's own choice",
       `${renderStoryPhoto(arishfa.image, "Arishfa Khan, fourth in VisitBest's Bigg Boss 20 winner prediction", "Arishfa Khan — the house's own choice.")}
     <p><strong>The case.</strong> Arishfa Khan is the season's youngest housemate at 23 — and the one its own house chose. In Episode 61 she became Week 10 captain by a unanimous housemate vote in the 2X Room, a peer endorsement none of the other four finalists can match this season. She carries the house's biggest digital following — more than 29 million Instagram followers — rebuilt from a child-artist career into a TikTok-era stardom, and she has spent the season fighting, openly, against being dismissed as 'bacchi', a child. She was removed as captain in Episode 67, was nominated in Weeks 11 and 12, and in Episode 74 she was sanchalak of the second captaincy task — still, weeks after her captaincy ended, one of the people the house's game runs through.</p>
-    <p><strong>Her honest weakness.</strong> Readers smelled danger around her: she led VisitBest's Week 11 eviction-prediction Open Poll — the poll that asks not who readers back but who they expect to go. That is expectation, not a result, and her following is precisely the kind that can overturn it when the real finale voting opens on JioHotstar. But of the five, she is the one whose next Weekend Ka Vaar feels least certain.</p>`
+    <p><strong>Her honest weakness.</strong> Readers smelled danger around her: she led VisitBest's Week 11 eviction-prediction Open Poll — the poll that asks not who readers back but who they expect to go. That is expectation, not a result, and her following is precisely the kind that can overturn it when the real finale voting opens on JioHotstar. She reached the Top 5 as the only female finalist; finale night is where that following has to convert.</p>`
     ) +
     storySection(
       "Fifth · #5",
-      "Kanika Mann — the season's first entrant",
-      `${renderStoryPhoto(kanika.image, "Kanika Mann, fifth in VisitBest's Bigg Boss 20 winner prediction", "Kanika Mann — the season's first entrant.")}
-    <p><strong>The case.</strong> Kanika Mann was this season's first confirmed contestant and its first housemate through the door on premiere night, 6 September — she has been in this game longer than anyone. A law graduate turned television star (Guddan in Guddan Tumse Na Ho Payega), she is an ex-captain — captain from 28 October — who used power decisively when she held it, including a captain's nomination of Mahhi Vij in Episode 58. She takes stands that cost her: in Episode 67 she critiqued Mahhi's parenting during a task, saying the unpopular thing to a senior housemate's face rather than behind her back. Salman Khan praised her in Week 5's Weekend Ka Vaar coverage.</p>
-    <p><strong>Her honest weakness.</strong> The most recent Weekend Ka Vaar was rough on her: across Episodes 70–71 Salman schooled her on both days — double standards on Saturday, an 'oversmart' defence on Sunday — and the house's patang task named her three times as the one flying too high. When both the host and the house read you as overplaying at the same time, the edit turns cold quickly. She was nominated in Weeks 10, 11 and 12, and fifth is an honest read of where she stands today — with the game to climb if the next fortnight goes her way.</p>`
+      "Gullu (Kushal Tanwar) — the reality-show form player",
+      `${renderStoryPhoto(gullu.image, "Gullu, fifth in VisitBest's Bigg Boss 20 winner prediction", "Gullu (Kushal Tanwar) — Top 5 finalist.")}
+    <p><strong>The case.</strong> Gullu is reality television's form player — a Roadies XX winner with Splitsvilla and Maa Hai Naa behind him — and he has mixed entertainment with physical tasks all season. His long friendship with Roadies gang leader Elvish Yadav, the Bigg Boss OTT 2 winner, has been a talking point in the house, and his fanbase has carried him through nomination after nomination into the Top 5.</p>
+    <p><strong>His honest weakness.</strong> Weekly survival and a finale vote are different tests: Qazi's broad sentiment, Yung's block voting and Scout's gaming army all peak on finale night. Fifth is an honest read of where he stands today — with a fanbase that could still climb if it turns out at full strength on Sunday 20 December.</p>`
     ) +
     storySection(
       "The Shortlist",
@@ -17898,7 +17903,7 @@ function renderWhoWillWinSections() {
           <tr><td><strong>2 — Runner-up</strong></td><td><strong>Yung DSA</strong></td><td>Week 1 captain whose Episode 67 stand for Love Gill was the mid-season's defining loyalty moment.</td><td>Nominated in Weeks 10 and 11.</td><td>A game that runs hot; the largest sentiment gap of the five to close.</td></tr>
           <tr><td><strong>3</strong></td><td><strong>ScoutOP</strong></td><td>The biggest fandom in the house and a Week 7 captaincy — under a season-long nomination.</td><td>Nominated for the rest of the season (Episode 68 punishments).</td><td>Faces every remaining vote with no captaincy protection.</td></tr>
           <tr><td><strong>4</strong></td><td><strong>Arishfa Khan</strong></td><td>The house's unanimous captain pick in Week 10, with the season's biggest digital following.</td><td>Captain in Week 10; removed in Episode 67; nominated in Week 11.</td><td>Prediction polls currently read her as the finalist most at risk.</td></tr>
-          <tr><td><strong>5</strong></td><td><strong>Kanika Mann</strong></td><td>First entrant, ex-captain, and the finalist most willing to say the costly thing.</td><td>Nominated in Weeks 10 and 11.</td><td>A two-day schooling at Weekend Ka Vaar 70–71 and a 'flying too high' tag in the house.</td></tr>
+          <tr><td><strong>5</strong></td><td><strong>Gullu (Kushal Tanwar)</strong></td><td>Reality-show form player — Roadies XX winner mixing entertainment and physical tasks.</td><td>Survived nominations across the season into the Top 5.</td><td>Finale-night turnout against three organised fanbases.</td></tr>
         </tbody>
       </table>
     </div>`
@@ -17907,13 +17912,13 @@ function renderWhoWillWinSections() {
       "The Rules",
       "How the winner is decided — and what could change this prediction",
       `<p><strong>Nobody has won Bigg Boss 20 yet, and this page does not decide anything.</strong> The winner is decided by the show itself: week by week, the nominated housemates face the official public vote — where opened by the show, only through the official platform, JioCinema / JioHotstar, as announced on Colors TV / JioHotstar during the episode — and the field narrows until the finalists reach the finale, where the winner is announced under the show's official process. VisitBest publishes no official voting numbers, runs no official vote, and its Open Poll — including the one at the top of this page — is audience sentiment only.</p>
-    <p><strong>What could change this prediction:</strong> the Week 13 result is now known — Mahhi Vij (Episode 91) and Uditi Singh (Episode 92) were evicted at the Weekend Ka Vaar on 5 and 6 December 2026, so all five survive into Week 14; a captaincy or task twist of the kind that made Uditi Singh captain in Episode 74; and the finale-week campaigns of the big organised fanbases behind Scout and Arishfa. This page is VisitBest's prediction as of 7 December 2026 and is updated as results are confirmed on air.</p>`
+    <p><strong>What could change this prediction:</strong> only finale night itself — the Top 5 finalists are set, Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), and the grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. The finale-week campaigns of the big organised fanbases behind Scout and Arishfa are the last variable. This page is VisitBest's prediction as of 18 December 2026 and flips to the confirmed result on finale night.</p>`
     ) +
     storySection(
       "Keep Reading",
       "More Bigg Boss 20 pages",
       `<ul>
-      <li><a href="/bigg-boss-20-top-5-contestants/"><strong>Bigg Boss 20 Top 5 Contestants</strong></a> — the same five ranked as the current top 5, with their journeys, what could stop them, and the full list of the 7 housemates still in the house.</li>
+      <li><a href="/bigg-boss-20-top-5-contestants/"><strong>Bigg Boss 20 Top 5 Contestants</strong></a> — the same five ranked as the Top 5 finalists, with their journeys and what could stop them.</li>
       <li><a href="/bigg-boss-20-voting/"><strong>Bigg Boss 20 Weekly Voting Hub</strong></a> — this week's Open Poll, the trend snapshot and the week-by-week archives.</li>
       <li><a href="/bigg-boss-20-voting-week-13/"><strong>Week 13 Voting</strong></a> — the Week 13 voting page — Mahhi Vij and Uditi Singh evicted in Episodes 91 and 92.</li>
       <li><a href="/bigg-boss-20-eviction-list/"><strong>Bigg Boss 20 Eviction List</strong></a> — every confirmed exit, week by week.</li>
@@ -17927,7 +17932,7 @@ export function renderTop5FactCard(id) {
   if (!c) return "";
   const rows = [["Known for", c.role], ["From", c.city]];
   if (c.age) rows.push(["Age", String(c.age)]);
-  rows.push(["Week 13 status", (WEEK13_STATUS[id] || ["In the house"])[0]]);
+  rows.push(["Finale status", id === "qazi-touqeer" ? "Top 5 finalist — first finalist (Ticket to Finale)" : id === "arishfa-khan" ? "Top 5 finalist — only female finalist" : "Top 5 finalist"]);
   return `<div class="bb-fact-card"><h3>At a glance — ${c.alias || c.name}</h3>${rows.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}</div>`;
 }
 
@@ -17936,7 +17941,7 @@ function renderBiggBossTop5Page(poll) {
   const yung = contestantById.get("yung-dsa");
   const scout = contestantById.get("scout");
   const arishfa = contestantById.get("arishfa-khan");
-  const kanika = contestantById.get("kanika-mann");
+  const gullu = contestantById.get("gullu");
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
@@ -17959,19 +17964,19 @@ function renderBiggBossTop5Page(poll) {
 
     ${storySection(
       "Quick Answer",
-      "The current top 5, at a glance",
-      `${renderPortraitStrip(["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "kanika-mann"])}
+      "The Top 5 finalists, at a glance",
+      `${renderPortraitStrip(["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "gullu"])}
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
           <tr><th>Rank</th><th>Contestant</th><th>Why they are in the top 5</th><th>This week</th></tr>
         </thead>
         <tbody>
-          <tr><td><strong>1</strong></td><td><strong>Qazi Touqeer</strong></td><td>The house's entertainment centre, playing his own game — and leading the season's audience-sentiment standings.</td><td>Nominated — Week 14</td></tr>
-          <tr><td><strong>2</strong></td><td><strong>Yung DSA</strong></td><td>Week 1 captain whose Episode 67 stand for Love Gill marked him as the house's loyalty player.</td><td>Nominated — Week 14</td></tr>
-          <tr><td><strong>3</strong></td><td><strong>ScoutOP</strong></td><td>The biggest fandom in the house, playing under a season-long nomination.</td><td>Nominated (rest of season)</td></tr>
-          <tr><td><strong>4</strong></td><td><strong>Arishfa Khan</strong></td><td>The house's unanimous captain pick in Week 10, with its biggest digital following.</td><td>Nominated — Week 14</td></tr>
-          <tr><td><strong>5</strong></td><td><strong>Kanika Mann</strong></td><td>First entrant and the season's last captain, who takes the costly stands.</td><td>Nominated — Week 14</td></tr>
+          <tr><td><strong>1</strong></td><td><strong>Qazi Touqeer</strong></td><td>The house's entertainment centre, playing his own game — and leading the season's audience-sentiment standings.</td><td>Finalist — Ticket to Finale</td></tr>
+          <tr><td><strong>2</strong></td><td><strong>Yung DSA</strong></td><td>Week 1 captain whose Episode 67 stand for Love Gill marked him as the house's loyalty player.</td><td>Top 5 finalist</td></tr>
+          <tr><td><strong>3</strong></td><td><strong>ScoutOP</strong></td><td>The biggest fandom in the house, playing under a season-long nomination.</td><td>Top 5 finalist</td></tr>
+          <tr><td><strong>4</strong></td><td><strong>Arishfa Khan</strong></td><td>The house's unanimous captain pick in Week 10, with its biggest digital following — the only female finalist.</td><td>Top 5 finalist</td></tr>
+          <tr><td><strong>5</strong></td><td><strong>Gullu (Kushal Tanwar)</strong></td><td>Reality-show form player — a Roadies XX winner mixing entertainment and physical tasks.</td><td>Top 5 finalist</td></tr>
         </tbody>
       </table>
     </div>
@@ -18005,7 +18010,7 @@ function renderBiggBossTop5Page(poll) {
     ${renderTop5FactCard("scout")}
     <p><strong>Why he is in the top 5.</strong> Scout brings the house's biggest single fandom — he is one of India's biggest gaming creators — plus a Week 7 captaincy and the season's most viral moment, the Episode 69 head-shave. His storyline with Love Gill and his fiancée Kaashvi Hiranandani, whose engagement he revealed at the Episode 71 Weekend Ka Vaar, is the show's biggest outside story.</p>
     <p><strong>The journey so far.</strong> A running clash with Qazi from the early weeks; captain in Week 7; nominated directly by captain Arishfa in Episode 66; punished on air in Episode 68 — nominated for the rest of the season and barred from captaincy — after pushing Yung in the captaincy task; shaved his head in Episode 69; grilled by Salman across Weekend Ka Vaar 70–71.</p>
-    <p><strong>What could stop him.</strong> The handicap itself: he faces every remaining public vote with no captaincy protection available to him, ever. Survival to the finale week is his whole game now.</p>`
+    <p><strong>What could stop him.</strong> The handicap itself: he reached the Top 5 facing every public vote with no captaincy protection available to him, ever — finale night is the last and biggest of those votes.</p>`
     )}
 
     ${storySection(
@@ -18015,50 +18020,50 @@ function renderBiggBossTop5Page(poll) {
     ${renderTop5FactCard("arishfa-khan")}
     <p><strong>Why she is in the top 5.</strong> The house chose her itself: Week 10 captain by a unanimous housemate vote in Episode 61. At 23 she is the youngest housemate, carries its biggest digital following (more than 29 million on Instagram), and has fought all season against being dismissed as 'bacchi'. In Episode 74 she was sanchalak of the second captaincy task — the game still runs through her.</p>
     <p><strong>The journey so far.</strong> A child artist who rebuilt herself as a social-media star; nominated in Week 7; central to the Episode 47 flashpoint that cracked the Mahhi–Qazi friendship; captain in Week 10; removed as captain in Episode 67; nominated again in Week 11.</p>
-    <p><strong>What could stop her.</strong> Readers expected her to be at risk — she led the Week 11 eviction-prediction Open Poll on the hub, which records expectation, not results — and she survived the Week 13 vote; she is reported nominated again in Week 14, with the whole house reported up and no captain announced, so the next Weekend Ka Vaar is the test of whether her following converts when it matters.</p>`
+    <p><strong>What could stop her.</strong> Readers expected her to be at risk — she led the Week 11 eviction-prediction Open Poll on the hub, which records expectation, not results — and she survived every vote since to reach the Top 5 as the only female finalist — finale night is the test of whether her following converts when it matters most.</p>`
     )}
 
     ${storySection(
       "Top 5 · #5",
-      "Kanika Mann",
-      `${renderStoryPhoto(kanika.image, "Kanika Mann, number 5 in the current Bigg Boss 20 top 5", "Kanika Mann — #5 in the current top 5.")}
-    ${renderTop5FactCard("kanika-mann")}
-    <p><strong>Why she is in the top 5.</strong> The season's first entrant — first through the door on premiere night, 6 September — and the season's last captain, in her second stint, who used power decisively, including a captain's nomination of Mahhi Vij in Episode 58. She says the costly thing out loud: in Episode 67 she critiqued Mahhi's parenting during a task, to her face. Salman Khan praised her game in Week 5's Weekend Ka Vaar coverage.</p>
-    <p><strong>The journey so far.</strong> A law graduate (LL.M., Panjab University) who chose acting over her father's opposition; entered with a 'Puppet Master' power over later entrants; captain from 28 October; part of the Episode 47 conversation that fed the season's biggest storyline; nominated in Weeks 8, 10, 11 and 12.</p>
-    <p><strong>What could stop her.</strong> Perception, on two fronts at once: Salman schooled her on both days of Weekend Ka Vaar 70–71, and the patang task named her three times as flying too high. If the house and the host keep reading her as overplaying, her edit — and her votes — cool fast.</p>`
+      "Gullu (Kushal Tanwar)",
+      `${renderStoryPhoto(gullu.image, "Gullu, number 5 in the Bigg Boss 20 Top 5 finalists", "Gullu (Kushal Tanwar) — #5 in the Top 5 finalists.")}
+    ${renderTop5FactCard("gullu")}
+    <p><strong>Why he is in the top 5.</strong> Gullu is reality television's form player — a Roadies XX winner with Splitsvilla and Maa Hai Naa behind him — and he has mixed entertainment with physical tasks all season, standing third in the season's cumulative Open Poll standings for long stretches. His long friendship with Roadies gang leader Elvish Yadav, the Bigg Boss OTT 2 winner, has been a talking point in the house.</p>
+    <p><strong>The journey so far.</strong> An early captaincy stint, a central role in the clash after which wild card Nakul Dhull was removed in Week 6, and nominations survived across the season — including Week 8 — on the strength of a reality-show fanbase that converts when it matters.</p>
+    <p><strong>What could stop him.</strong> The finale vote is a different test from weekly survival: Qazi's broad sentiment, Yung's block voting and Scout's gaming army all peak on finale night, so Gullu needs his own base to turn out at full strength on Sunday 20 December.</p>`
     )}
 
     <section class="bb-leaderboard-section">
       <div class="bb-section-head">
         <div>
           <p class="eyebrow">The Full House</p>
-          <h2>All 7 housemates still in Bigg Boss 20</h2>
-          <p>The top 5 above, and the two just outside it. Week 13's result is now known: a double eviction — Mahhi Vij (Episode 91, Saturday 5 December 2026) and Uditi Singh (Episode 92, Sunday 6 December 2026) — and Kanika Mann sits at number 5 in the five.</p>
+          <h2>Just outside the Top 5 — sixth and seventh place</h2>
+          <p>The Top 5 finalists above, and the two who just missed the finale: Aamrapali Dubey (sixth) and Kanika Mann (seventh).</p>
         </div>
       </div>
-      ${renderPortraitStrip(["gullu", "amrapali-dubey"])}
+      ${renderPortraitStrip(["amrapali-dubey", "kanika-mann"])}
       <div class="table-scroll">
         <table class="bb-leaderboard-table">
           <thead>
             <tr><th>Housemate</th><th>Status</th><th>Why here / why just outside</th></tr>
           </thead>
           <tbody>
-            <tr><td><strong>Gullu (Kushal Tanwar)</strong></td><td>Just outside · In the house</td><td>A reality-show winner (Roadies XX) who stands third in the season's cumulative Open Poll standings. His early run was louder than his recent weeks — the first name below the line, and one big week puts him back in.</td></tr>
-            <tr><td><strong>Aamrapali Dubey</strong></td><td>Just outside · In the house</td><td>The Bhojpuri superstar carries the season's most loyal regional audience, and she keeps surviving — nominated in Weeks 7, 8, 9, 10, 11 and 12. Her recent game has been quieter than the five above her.</td></tr>
+            <tr><td><strong>Aamrapali Dubey</strong></td><td>Evicted — sixth place</td><td>The Bhojpuri superstar carried the season's most loyal regional audience and kept surviving nominations, before the finale-week mid-week eviction (reported 17 December 2026) ended her run in sixth place.</td></tr>
+            <tr><td><strong>Kanika Mann</strong></td><td>Evicted — seventh place</td><td>The season's first entrant and last captain, evicted at the Weekend Ka Vaar on Saturday 12 December 2026 in Semi-Finale Week.</td></tr>
           </tbody>
         </table>
       </div>
-      <p>Already out: Rohed Khan (Week 2), Isha Rikhi (Week 3), Rhiti Tiwari (Week 4), Aman Gandhi (Week 6), MC Mary Kom (Week 7) and Aasif Khan (Week 8) were evicted, and wild card Nakul Dhull was removed in Week 6. Manish Goel left in Week 11 on medical grounds (severe leg injury) — not an eviction. Love Gill was evicted in Week 12 (Episode 85, 29 November 2026), and Mahhi Vij and Uditi Singh were evicted in Week 13 (Episodes 91 and 92, 5 and 6 December 2026). The week-by-week record is on the <a href="/bigg-boss-20-eviction-list/">Eviction List</a>.</p>
+      <p>Already out: Rohed Khan (Week 2), Isha Rikhi (Week 3), Rhiti Tiwari (Week 4), Aman Gandhi (Week 6), MC Mary Kom (Week 7) and Aasif Khan (Week 8) were evicted, and wild card Nakul Dhull was removed in Week 6. Manish Goel left in Week 11 on medical grounds (severe leg injury) — not an eviction. Love Gill was evicted in Week 12 (Episode 85, 29 November 2026), Mahhi Vij and Uditi Singh in Week 13 (Episodes 91 and 92, 5 and 6 December 2026), Kanika Mann in Week 14 (12 December) and Aamrapali Dubey in the finale-week mid-week eviction (reported 17 December). The week-by-week record is on the <a href="/bigg-boss-20-eviction-list/">Eviction List</a>.</p>
     </section>
 
     ${storySection(
       "The Method",
       "How this ranking was made",
-      `<p>This top 5 is <strong>VisitBest's editorial ranking</strong>, made on three inputs: <strong>game impact</strong> (tasks, captaincy, stands taken and screen presence), <strong>survival record</strong> (nominations faced and come through), and <strong>audience sentiment</strong> in VisitBest's own Open Poll standings. It is a blend of the three, not a readout of any single poll — the Open Poll order on its own would place Gullu third, for example, and this ranking explains above why he sits just outside instead.</p>
+      `<p>This top 5 is <strong>VisitBest's editorial ranking</strong>, made on three inputs: <strong>game impact</strong> (tasks, captaincy, stands taken and screen presence), <strong>survival record</strong> (nominations faced and come through), and <strong>audience sentiment</strong> in VisitBest's own Open Poll standings. It is a blend of the three, not a readout of any single poll.</p>
     <div class="bb-disclaimer-box" style="background:#fff8e6; border:1px solid #ffd591; padding:0.6rem 1rem; border-radius:8px; font-size:0.85rem; margin-top:0.6rem; color:#873800;">
           ℹ️ <strong>Open Poll — for audience sentiment only.</strong> Where this page cites VisitBest Open Poll standings, those are open audience sentiment tracked on VisitBest. They are not official Bigg Boss votes, they do not decide nominations or evictions, and no number on this page is an official vote count. Official voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air.
         </div>
-    <p>The ranking is updated as confirmed results land — this edition reflects the Week 13 result (Mahhi Vij and Uditi Singh evicted, Episodes 91 and 92, 5 and 6 December 2026) after the Week 13 nominations confirmed on Monday 30 November 2026. Reported-but-unaired developments are never entered in it.</p>`
+    <p>The ranking is updated as confirmed results land — this edition, updated 18 December 2026, reflects the confirmed Top 5 finalists after Aamrapali Dubey's mid-week eviction (reported 17 December 2026). Reported-but-unaired developments are never entered in it.</p>`
     )}
 
     ${storySection(
@@ -18167,7 +18172,7 @@ export function renderBiggBossTrendPage(poll) {
     },
     {
       q: "How often does this page change?",
-      a: "The standings are read from the site's own Open Polls, so they reflect the polls as they stand when this page is published and refreshed. This edition is dated 11 December 2026. Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST, as scheduled; all seven housemates were nominated with no captain and nobody immune, seven remain with no eviction result yet, and the eviction is due at the Weekend Ka Vaar on 12–13 December. The finale is reported for 20 December, not official.",
+      a: "The standings are read from the site's own Open Polls, so they reflect the polls as they stand when this page is published and refreshed. This edition is dated 11 December 2026. Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST, as scheduled; all seven housemates were nominated with no captain and nobody immune. Kanika Mann was then evicted on 12 December, Aamrapali Dubey in the finale-week mid-week eviction (reported 17 December 2026), and the Top 5 finalists play the grand finale on Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors.",
     },
     {
       q: "Does the trend decide who is evicted?",
@@ -18192,7 +18197,7 @@ export function renderBiggBossTrendPage(poll) {
     ${storySection(
       "Today's Trend",
       "The top of the Week 14 poll, as it stands today",
-      `<p>These are the three most-backed housemates in the Week 14 Open Poll. Week 14 is Semi-Finale Week. Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST, as scheduled; all seven housemates were nominated with no captain and nobody immune, seven remain with no eviction result yet, and the eviction is due at the Weekend Ka Vaar on 12–13 December. The finale is reported for 20 December, not official. Kanika Mann went out of the Ticket to Finale race in Episode 96 (10 December), leaving Aamrapali Dubey, Qazi Touqeer and Yung DSA; Qazi Touqeer won the Ticket to Finale — beating Yung DSA in the final face-off, with ScoutOP playing proxy for the injured Yung DSA — and is the first confirmed finalist, immune from this week's eviction. This section only shows how VisitBest readers are leaning.</p>
+      `<p>These are the three most-backed housemates in the Week 14 Open Poll. Week 14 is Semi-Finale Week. Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST, as scheduled; all seven housemates were nominated with no captain and nobody immune. Kanika Mann was then evicted on 12 December, Aamrapali Dubey in the finale-week mid-week eviction (reported 17 December 2026), and the Top 5 finalists play the grand finale on Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors. Kanika Mann went out of the Ticket to Finale race in Episode 96 (10 December), leaving Aamrapali Dubey, Qazi Touqeer and Yung DSA; Qazi Touqeer won the Ticket to Finale — beating Yung DSA in the final face-off, with ScoutOP playing proxy for the injured Yung DSA — and is the first confirmed finalist, immune from this week's eviction. This section only shows how VisitBest readers are leaning.</p>
       <div class="bb-nominated-grid">${leaderCards}
       </div>
       ${HUB_DISCLAIMER_BOX}`,
@@ -18277,7 +18282,7 @@ export function renderBiggBossTrendPage(poll) {
     ${storySection(
       "The Official Vote",
       "How official voting works",
-      `<p>Official voting for Bigg Boss 20 happens only on JioCinema / JioHotstar, in the windows announced on air during the episodes. Lines open and close as the show announces them, and the results are declared on the show itself — the Week 13 result came at the Weekend Ka Vaar: a double eviction, Mahhi Vij in Episode 91 (5 December 2026) and Uditi Singh in Episode 92 (6 December 2026). Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST, and the eviction is due at the Weekend Ka Vaar on 12–13 December, with no result yet.</p>
+      `<p>Official voting for Bigg Boss 20 happens only on JioCinema / JioHotstar, in the windows announced on air during the episodes. Lines open and close as the show announces them, and the results are declared on the show itself — the Week 13 result came at the Weekend Ka Vaar: a double eviction, Mahhi Vij in Episode 91 (5 December 2026) and Uditi Singh in Episode 92 (6 December 2026). Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST, Kanika Mann was evicted at that Weekend Ka Vaar (12 December), Aamrapali Dubey in the finale-week mid-week eviction (reported 17 December 2026), and the Top 5 finalists play the grand finale on Sunday 20 December 2026.</p>
       <p>VisitBest does not run, collect or publish the official vote, and no number on this page comes from it. When an eviction is confirmed on air, VisitBest updates the <a href="/bigg-boss-20-voting/">voting hub</a>, the <a href="/bigg-boss-20-eviction-list/">eviction list</a> and the context on this page.</p>`,
     )}
 
@@ -18328,7 +18333,7 @@ export function renderBiggBossTrendPage(poll) {
         <a class="bb-related-card" href="/bigg-boss-20-top-5-contestants/">
           <span class="bb-related-emoji">🔝</span>
           <h3>Top 5 Contestants</h3>
-          <p>The finalist race — six housemates left, Qazi first finalist — and how the ranking was made.</p>
+          <p>The Top 5 finalists — Qazi first finalist, Arishfa the only female finalist — and how the ranking was made.</p>
           <span class="bb-related-link">See the top 5 →</span>
         </a>
         <a class="bb-related-card" href="/bigg-boss-20-eviction-list/">
@@ -18355,14 +18360,14 @@ export function renderBiggBossTrendPage(poll) {
 }
 
 export function renderBiggBossFinalePage(poll) {
-  const finalistIds = ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "gullu", "amrapali-dubey"];
-  const otherIds = ["kanika-mann"];
+  const finalistIds = ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "gullu"];
+  const otherIds = ["amrapali-dubey", "kanika-mann"];
   const cases = {
     "qazi-touqeer": "VisitBest's predicted winner — the season's entertainer-in-chief and the Open Poll's season leader.",
     "yung-dsa": "The predicted runner-up — the late surge, the loyalty stands, the house's conscience.",
     scout: "The gamer with the biggest outside army — playing every remaining week under a season-long nomination.",
-    "arishfa-khan": "The strategist — a captaincy, a stand in the season's biggest fight, and a finale-week game still to come.",
-    gullu: "The reality-show form player — entertainment, physical tasks and a fanbase that has carried him to the final six.",
+    "arishfa-khan": "The strategist — a captaincy, a stand in the season's biggest fight, and the only female finalist in the Top 5.",
+    gullu: "The reality-show form player — entertainment, physical tasks and a fanbase that has carried him into the Top 5.",
     "amrapali-dubey": "The Bhojpuri star in the final six — a late-season surge and a loyal regional vote behind her.",
   };
   const finalistRows = finalistIds
@@ -18396,7 +18401,7 @@ export function renderBiggBossFinalePage(poll) {
   const finaleFaqs = [
     {
       q: "When is the Bigg Boss 20 finale?",
-      a: "India TV News reported on 29 November 2026 that the finale is on 20 December 2026. The channel itself has not announced the date on air, so treat 20 December as reported rather than officially confirmed — and this page will carry the date at the top the day the makers confirm it.",
+      a: "Sunday 20 December 2026 — 9 PM on JioHotstar and 10:30 PM on Colors, hosted by Salman Khan.",
     },
     {
       q: "How is the Bigg Boss 20 winner decided?",
@@ -18404,7 +18409,7 @@ export function renderBiggBossFinalePage(poll) {
     },
     {
       q: "How many finalists will there be?",
-      a: "The show's final week usually features a small group of finalists — between three and six housemates in the format's history. VisitBest's predicted top 5 on this page is an editorial ranking of the current race, not the confirmed finalist list.",
+      a: "Five. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan is the only female finalist. Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), finishing sixth.",
     },
     {
       q: "What does the winner get?",
@@ -18412,11 +18417,11 @@ export function renderBiggBossFinalePage(poll) {
     },
     {
       q: "Where can I watch the finale?",
-      a: "On Colors TV and streaming on JioHotstar, as announced by the makers. The exact finale-night schedule is published by the channel closer to the date.",
+      a: "Streaming first on JioHotstar at 9 PM on Sunday 20 December 2026, then on Colors TV at 10:30 PM the same night.",
     },
     {
       q: "Who are the favourites right now?",
-      a: "The six still in the house are Qazi Touqeer (first finalist), Yung DSA, ScoutOP, Arishfa Khan, Gullu and Aamrapali Dubey; Kanika Mann was evicted on 12 December — the finalist race section above explains the order, and the winner page carries the full case for each of them. Predictions and Open Poll sentiment are not the official result.",
+      a: "The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Qazi Touqeer leads VisitBest's prediction and fan boards, with Yung DSA his chief rival — the finalist race section above explains the order. Predictions and Open Poll sentiment are not the official result.",
     },
   ];
   return `
@@ -18440,10 +18445,10 @@ export function renderBiggBossFinalePage(poll) {
 
     ${storySection(
       "Finale Date",
-      "The finale is reported for 20 December 2026",
-      `<p><strong>India TV News reported on 29 November 2026 that the Bigg Boss 20 finale is on 20 December 2026</strong> — three weeks away. Colors TV and the makers have not confirmed any date on air, so no specific date shared anywhere should be treated as official until they do.</p>
-      <p><strong>The expected window — expectation, not confirmation:</strong> Bigg Boss 20 premiered on 6 September 2026. The last three completed Hindi seasons ran 105 to 107 days each (Season 17: 106 days, Season 18: 107 days, Season 19: 105 days), and recent seasons have run about 15–16 weeks in total. A run of that length from 6 September 2026 ends between about 20 and 27 December 2026 — so the finale is <strong>expected in late December 2026</strong>, most likely on a weekend night, in line with recent seasons. If this season runs longer or shorter, the window moves with it.</p>
-      <p>When the makers confirm the date — on air and on Colors TV / JioHotstar — this page will carry it at the top. Until then, treat every exact date you see on social media as a guess, 20 December included.</p>`,
+      "Grand finale: Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors",
+      `<p><strong>The Bigg Boss 20 grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar and 10:30 PM on Colors</strong>, hosted by Salman Khan. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, with Arishfa Khan the only female finalist.</p>
+      <p>Bigg Boss 20 premiered on 6 September 2026, so finale night closes a run of about fifteen weeks — in line with recent Hindi seasons. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth, which set the Top 5; Kanika Mann had finished seventh on 12 December.</p>
+      <p>Sources: <a href="https://www.indiatvnews.com/entertainment/tv/aamrapali-dubey-evicted-from-bigg-boss-20-salman-khan-s-show-gets-its-top-5-finalists-2026-12-17-1062171">India TV</a> · <a href="https://www.india.com/entertainment/ott/bigg-boss-20-finalists-top-5-contestants-competing-for-salman-khans-show-trophy-after-mid-week-eviction-8554430/">India.com</a> · <a href="https://www.ndtv.com/entertainment/amrapali-dubey-faces-eviction-days-before-bigg-boss-20-grand-finale-here-are-the-top-5-finalists-12481387">NDTV</a> · <a href="https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-grand-finale-finalists-when-and-where-to-watch-timings-and-prize-money/articleshow/136811335.cms">Economic Times</a>. This page flips to the winner, runner-up order and prize the moment Salman Khan announces the result.</p>`,
     )}
 
     ${storySection(
@@ -18456,17 +18461,17 @@ export function renderBiggBossFinalePage(poll) {
 
     ${storySection(
       "From Here to the Finale",
-      "The road from here — six left, Qazi already a finalist",
-      `<p>Six housemates remain in the house. Kanika Mann was evicted at the Weekend Ka Vaar on Saturday 12 December 2026, and Qazi Touqeer holds the Ticket to Finale as the first confirmed finalist. Salman Khan confirmed there is no eviction on Sunday 13 December; a mid-week eviction vote closing Wednesday 16 December is reported by a single tracker and is labelled reported, not confirmed.</p>
-      <p>A top-5 finale means two more housemates must leave after this week. With the finale reported for 20 December 2026 there are two eviction weekends left, and the final week itself usually brings mid-week exits — so the usual pattern should get the house down in time. Twists can change that arithmetic at any point, and one housemate's road is already fixed: ScoutOP is nominated every remaining week under his Episode 68 punishment, so his survival runs through the public vote every single week.</p>
+      "The road from here — Top 5 finalists, finale on Sunday 20 December",
+      `<p>Five finalists remain: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Qazi Touqeer holds the Ticket to Finale as the first confirmed finalist; Kanika Mann was evicted on Saturday 12 December 2026 (seventh) and aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth.</p>
+      <p>One road here was fixed all season: ScoutOP played every week under his Episode 68 season-long nomination, so his survival ran through the public vote every single week — and it carried him into the Top 5. Arishfa Khan is the only female finalist.</p>
       <p>Track who has already gone on the <a href="/bigg-boss-20-eviction-list/">eviction list</a>, and the week-by-week picture on the <a href="/bigg-boss-20-voting/">voting hub</a>.</p>`,
     )}
 
     <section class="bb-section leaderboard-section">
       <div class="bb-section-head">
         <span class="bb-section-eyebrow">The Finalist Race</span>
-        <h2>The final six — Qazi already a finalist</h2>
-        <p class="bb-section-sub">The six housemates still in the house after Kanika Mann's eviction on 12 December 2026, in VisitBest's predicted finishing order. Qazi Touqeer is the confirmed first finalist; the rest is an editorial prediction, not the confirmed finalist list.</p>
+        <h2>The Top 5 finalists</h2>
+        <p class="bb-section-sub">The confirmed Top 5 finalists, in VisitBest's predicted finishing order. Qazi Touqeer is the first finalist (Ticket to Finale); the order is an editorial prediction, not the result.</p>
       </div>
       <div class="bb-leaderboard-wrap">
         <table class="bb-leaderboard-table">
@@ -18477,7 +18482,7 @@ export function renderBiggBossFinalePage(poll) {
           </tbody>
         </table>
       </div>
-      <p class="bb-small">Just evicted — seventh place:</p>
+      <p class="bb-small">Just evicted — Aamrapali Dubey (sixth, mid-week eviction reported 17 December 2026) and Kanika Mann (seventh, 12 December):</p>
       ${renderPortraitStrip(otherIds)}
       <p class="bb-small">Read the full cases on <a href="/who-will-win-bigg-boss-20/">Who Will Win Bigg Boss 20</a> and <a href="/bigg-boss-20-top-5-contestants/">Bigg Boss 20 Top 5 Contestants</a>.</p>
     </section>
@@ -18542,7 +18547,7 @@ export function renderBiggBossFinalePage(poll) {
         <a class="bb-related-card" href="/bigg-boss-20-top-5-contestants/">
           <span class="bb-related-emoji">🔝</span>
           <h3>Top 5 Contestants</h3>
-          <p>The finalist race — six housemates left, Qazi first finalist — and how the ranking was made.</p>
+          <p>The Top 5 finalists — Qazi first finalist, Arishfa the only female finalist — and how the ranking was made.</p>
           <span class="bb-related-link">See the top 5 →</span>
         </a>
         <a class="bb-related-card" href="/bigg-boss-20-voting/">
@@ -24221,13 +24226,13 @@ function renderP620Sections(poll) {
       + p620LinkBox([["/pinoy-big-brother-collab-3-voting-tally/","PBB voting tally","fan vote ranking today"],["/pinoy-big-brother-collab-3-4th-eviction/","4th eviction","current nominees and points"],["/pinoy-big-brother-collab-3-nominations/","Nominations","points and immunity"],["/pinoy-big-brother-collab-3-evictions/","Evictions","every exit so far"]]);
   }
   if (poll.slug === "bigg-boss-20-prize-money") {
-    return storySection("The Money","What is confirmed and what is only reported",`<p>Multiple reports put the Bigg Boss 20 winner's prize at <strong>₹50 lakh plus the trophy</strong>, but the makers have not officially announced the amount. In past Hindi seasons the headline prize has sometimes changed during the season through money tasks and finale-night offers, so the final figure is certain only when it is announced on finale night. This page will update with the confirmed amount the moment it is stated on air.</p>`+table(["Item","Detail"],[["Reported prize","₹50 lakh + trophy"],["Officially confirmed","No — makers have not announced"],["Finale","Reported 20 December 2026"],["Still in race","Qazi · Yung DSA · ScoutOP · Arishfa · Gullu · Aamrapali"]]))
+    return storySection("The Money","What is confirmed and what is only reported",`<p>Multiple reports put the Bigg Boss 20 winner's prize at <strong>₹50 lakh plus the trophy</strong>, but the makers have not officially announced the amount. In past Hindi seasons the headline prize has sometimes changed during the season through money tasks and finale-night offers, so the final figure is certain only when it is announced on finale night. This page will update with the confirmed amount the moment it is stated on air.</p>`+table(["Item","Detail"],[["Reported prize","₹50 lakh + trophy"],["Officially confirmed","No — makers have not announced"],["Finale","Sunday 20 December 2026 — 9 PM JioHotstar, 10:30 PM Colors"],["Still in race","Top 5: Qazi · Yung DSA · ScoutOP · Arishfa · Gullu (Aamrapali evicted, sixth)"]]))
       + p620LinkBox([["/bigg-boss-20-winner/","Bigg Boss 20 winner","result page for finale night"],["/bigg-boss-20-finale-voting-tally/","Finale voting tally","fan vote ranking today"],["/bigg-boss-20-winner-prediction/","Winner prediction","the prediction board"]]);
   }
   const winnerInfo = {
     "bigg-boss-tamil-10-winner": ["Jason Kaushi reached the finale first through the Ticket to Finale, Prithvinath walked out with the ₹11.5 lakh Money Box, and Muniyammal's Day 98 eviction locked the Top 5. The prize amount has not been announced by Star Vijay in reports we could verify, so this page will add it only when stated on air.", [["/bigg-boss-tamil-10-finale-voting-tally/","Tamil finale tally","fan vote ranking"],["/bigg-boss-tamil-winner-list/","Tamil winners list","Seasons 1–9"]]],
     "bigg-boss-telugu-10-winner": ["Ramakrishna Koyya won the Ticket to Finale, Jabardasth Naresh took the second finalist spot, Aman Masud walked out with ₹10 lakh, and Auto Ram Prasad's Week 14 exit locked the Top 5. Host Nagarjuna announced the winner's prize as ₹40 lakh, down from the season's starting ₹50 lakh after the cash exits.", [["/bigg-boss-telugu-10-finale-voting-tally/","Telugu finale tally","fan vote ranking"],["/bigg-boss-telugu-winners-list/","Telugu winners list","every past winner"]]],
-    "bigg-boss-20-winner": ["Qazi Touqeer is the first confirmed finalist and Kanika Mann's eviction on 12 December left six in the house. The finale is reported for 20 December 2026 and the prize is reported at ₹50 lakh, neither officially announced yet — this page flips with the confirmed result, runner-up order and prize on finale night.", [["/bigg-boss-20-finale-voting-tally/","Finale voting tally","fan vote ranking today"],["/bigg-boss-20-prize-money/","Prize money","reported ₹50 lakh explained"],["/bigg-boss-winner-list/","Hindi winners list","every past winner"]]],
+    "bigg-boss-20-winner": ["The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist. Qazi Touqeer was the first confirmed finalist (Ticket to Finale); Kanika Mann finished seventh on 12 December and Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors; the prize is reported at ₹50 lakh plus the trophy, not officially confirmed. This page flips with the confirmed result, runner-up order and prize on finale night. Sources: <a href=\"https://www.indiatvnews.com/entertainment/tv/aamrapali-dubey-evicted-from-bigg-boss-20-salman-khan-s-show-gets-its-top-5-finalists-2026-12-17-1062171\">India TV</a> · <a href=\"https://www.india.com/entertainment/ott/bigg-boss-20-finalists-top-5-contestants-competing-for-salman-khans-show-trophy-after-mid-week-eviction-8554430/\">India.com</a> · <a href=\"https://www.ndtv.com/entertainment/amrapali-dubey-faces-eviction-days-before-bigg-boss-20-grand-finale-here-are-the-top-5-finalists-12481387\">NDTV</a> · <a href=\"https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-grand-finale-finalists-when-and-where-to-watch-timings-and-prize-money/articleshow/136811335.cms\">Economic Times</a>.", [["/bigg-boss-20-finale-voting-tally/","Finale voting tally","fan vote ranking today"],["/bigg-boss-20-prize-money/","Prize money","reported ₹50 lakh explained"],["/bigg-boss-winner-list/","Hindi winners list","every past winner"]]],
   };
   const w = winnerInfo[poll.slug];
   if (w) return storySection("The Road Here","How the finale field was set",`<p>${w[0]}</p><p>No winner is claimed on this page before the announcement. The Open Poll above is fan sentiment only and does not decide the result; official voting runs only through the channels announced by the show.</p>`) + p620LinkBox(w[1]);
@@ -24239,10 +24244,10 @@ function renderP620Faq(poll) {
     "bigg-boss-kannada-13-finale-voting-tally": ["Kannada 13 Finale Tally — FAQs",[["When is the Kannada 13 finale?","Expected Sunday 27 December 2026 as reported; Colors Kannada has not officially announced the date."],["Who is the first finalist?","Tandav Ram, who won the Ticket to Finale."],["Are these official percentages?","No. This tally is the VisitBest Open Poll — fan sentiment only."]]],
     "bigg-boss-kannada-13-winner-prediction": ["Kannada 13 Winner Prediction — FAQs",[["Who will win Kannada 13?","Not announced. Dhanush Manjunath leads the fan poll, with Asiya Firdose and finalist Tandav Ram close behind."],["How many housemates are left?","Seven, with six facing the Week 15 vote."]]],
     "pinoy-big-brother-collab-3-5th-eviction": ["PBB 5th Eviction — FAQs",[["Who is nominated for the 5th eviction?","Not announced yet. The 4th eviction round is in progress first."],["How does official voting work?","Vote to save on the Maya app at ₱1.00 per vote, as announced on air."],["How many housemates remain?","Eighteen."]]],
-    "bigg-boss-20-prize-money": ["BB20 Prize Money — FAQs",[["How much does the BB20 winner get?","Reported ₹50 lakh plus the trophy; the makers have not officially confirmed the amount."],["When is the finale?","Reported Sunday 20 December 2026, not officially announced."]]],
+    "bigg-boss-20-prize-money": ["BB20 Prize Money — FAQs",[["How much does the BB20 winner get?","Reported ₹50 lakh plus the trophy; the makers have not officially confirmed the amount."],["When is the finale?","Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan."]]],
     "bigg-boss-tamil-10-winner": ["Tamil 10 Winner — FAQs",[["Who won Bigg Boss Tamil 10?","Not announced yet. The Top 5 finalists play the finale reported for 20 December 2026."],["Who are the finalists?","Jason Kaushi, TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu."]]],
     "bigg-boss-telugu-10-winner": ["Telugu 10 Winner — FAQs",[["Who won Bigg Boss Telugu 10?","Not announced yet. The finale is on 20 December 2026."],["What is the prize?","₹40 lakh, announced by host Nagarjuna."],["Who are the finalists?","Ramakrishna Koyya, Jabardasth Naresh, Mukesh Gowda, Thrigun and Debjani Modak."]]],
-    "bigg-boss-20-winner": ["BB20 Winner — FAQs",[["Who won Bigg Boss 20?","Not announced yet. Six housemates remain and the finale is reported for 20 December 2026."],["Who is the first finalist?","Qazi Touqeer, the Ticket to Finale winner."]]],
+    "bigg-boss-20-winner": ["BB20 Winner — FAQs",[["Who won Bigg Boss 20?","Not announced yet. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, and the grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors."],["Who are the Bigg Boss 20 Top 5 finalists?","Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Arishfa Khan is the only female finalist; Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), finishing sixth."],["Who is the first finalist?","Qazi Touqeer, the Ticket to Finale winner."]]],
   };
   const f = F[poll.slug]; if (!f) return "";
   return storySection("FAQs", f[0], f[1].map(([q,a])=>`<h3>${q}</h3><p>${a}</p>`).join(""));
@@ -24455,7 +24460,7 @@ function renderVotingHubSections() {
     storySection(
       "Voting Results Today",
       "Bigg Boss 20 voting results today — as the Open Polls stand",
-      `<p>Two VisitBest Open Polls are live for Bigg Boss 20 right now. These are their leaders as the standings stand — VisitBest Open Poll numbers only, updated as readers vote. They are audience sentiment, not the show's official count: Week 13's eviction is decided — a double eviction at the Weekend Ka Vaar on 5–6 December sent Mahhi Vij and Uditi Singh home — and the Week 14 poll is open, with all seven remaining housemates nominated; Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST and the eviction is due at the Weekend Ka Vaar on 12–13 December, with no result yet.</p>
+      `<p>Two VisitBest Open Polls are live for Bigg Boss 20 right now. These are their leaders as the standings stand — VisitBest Open Poll numbers only, updated as readers vote. They are audience sentiment, not the show's official count: Week 13's eviction is decided — a double eviction at the Weekend Ka Vaar on 5–6 December sent Mahhi Vij and Uditi Singh home — and the Week 14 poll is open, with all seven remaining housemates nominated; Week 14 official voting closed on Friday 11 December 2026 at 10:00 AM IST Kanika Mann was evicted at that Weekend Ka Vaar (12 December), Aamrapali Dubey in the finale-week mid-week eviction (reported 17 December 2026), and the Top 5 finalists play the grand finale on Sunday 20 December 2026.</p>
       <div class="bb-steps-grid">
         <div class="bb-step-card">
           <div class="bb-step-num">W14</div>
@@ -24671,7 +24676,7 @@ function renderVotingHubSections() {
         <a class="bb-step-card" href="/bigg-boss-20-voting/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">S20</div>
           <h3>Season 20 · 2026 — LIVE NOW</h3>
-          <p>The current season, hosted by Salman Khan. The Week 14 Open Poll is open, seven housemates are left, and the grand finale is reported for 20 December 2026.</p>
+          <p>The current season, hosted by Salman Khan. Finale week: the Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, and the grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors.</p>
           <p style="margin-top:0.5rem;"><strong>Open the Bigg Boss 20 voting hub →</strong></p>
         </a>
         ${seasonCards}
@@ -24708,7 +24713,7 @@ function renderVotingHubSections() {
         <a class="bb-related-card" href="/bigg-boss-20-voting-week-14/">
           <span class="bb-related-emoji">🗳️</span>
           <h3>Week 14 Voting</h3>
-          <p>The Week 14 Open Poll — opened over nine housemates; Mahhi Vij and Uditi Singh have since been evicted, and seven remain as the season moves towards the grand finale reported for 20 December 2026.</p>
+          <p>The Week 14 Open Poll — the Semi-Finale Week board as readers voted it; Kanika Mann was evicted that week, finishing seventh.</p>
           <span class="bb-related-link">Open the Week 14 page →</span>
         </a>
         <a class="bb-related-card" href="/bigg-boss-20-voting-trend/">
@@ -24726,13 +24731,13 @@ function renderVotingHubSections() {
         <a class="bb-related-card" href="/bigg-boss-20-top-5-contestants/">
           <span class="bb-related-emoji">🔝</span>
           <h3>Top 5 Contestants</h3>
-          <p>The finalist race — six housemates left, Qazi first finalist — and how the ranking was made.</p>
+          <p>The Top 5 finalists — Qazi first finalist, Arishfa the only female finalist — and how the ranking was made.</p>
           <span class="bb-related-link">See the top 5 →</span>
         </a>
         <a class="bb-related-card" href="/bigg-boss-20-finale/">
           <span class="bb-related-emoji">🏁</span>
           <h3>Bigg Boss 20 Finale</h3>
-          <p>The expected finale window, how the winner is decided and the past winners.</p>
+          <p>Grand finale Sunday 20 December, 9 PM JioHotstar / 10:30 PM Colors — Top 5 finalists and how the winner is decided.</p>
           <span class="bb-related-link">See the finale page →</span>
         </a>
         <a class="bb-related-card" href="/bigg-boss-winner-list/">
@@ -25054,12 +25059,12 @@ const WINNER_CASE = {
   "yung-dsa": "The chief rival — the Week 1 captain whose gully-rap fanbase votes in blocks.",
   "scout": "The fandom giant with the heaviest handicap — nominated for the rest of the season since Episode 68, so every single week is a survival vote for him.",
   "arishfa-khan": "The house's own choice — the youngest housemate, a Week 10 captain, with the biggest social following of anyone left.",
-  "kanika-mann": "The season's first entrant — a law graduate turned TV star who has already worn the captain's badge.",
+  "gullu": "The reality-show form player — a Roadies XX winner whose entertainment, physical tasks and fanbase have carried him into the Top 5.",
 };
 
 function renderWhoWillWinProfiles(poll) {
   if (poll.slug !== "who-will-win-bigg-boss-20") return "";
-  const order = ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "kanika-mann"];
+  const order = ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "gullu"];
   const fmt = (n) => n.toLocaleString("en-IN");
   const total = order.reduce((s, id) => s + ((poll.voteDistribution || {})[id] || 0), 0);
   const profiles = order
@@ -25070,12 +25075,12 @@ function renderWhoWillWinProfiles(poll) {
       const bio = [["Known for", c.role], ["From", c.city]];
       if (c.age) bio.push(["Age", String(c.age)]);
       bio.push(["Fan votes on this page", `${fmt(votes)} (${total ? ((votes / total) * 100).toFixed(1) : "0"}%)`]);
-      bio.push(["Week 13 status", (WEEK13_STATUS[id] || ["In the house"])[0]]);
+      bio.push(["Finale status", id === "qazi-touqeer" ? "Top 5 finalist — first finalist (Ticket to Finale)" : id === "arishfa-khan" ? "Top 5 finalist — only female finalist" : "Top 5 finalist"]);
       const bullets = [c.highlight, c.trend].filter(Boolean).map((b) => `<li>${b}</li>`).join("");
       return `
     <div class="bb-profile">
       <h3>${i + 1}. ${c.name}</h3>
-      <p class="bb-placing">Winner candidate — fan rank ${i + 1} of 5</p>
+      <p class="bb-placing">Top 5 finalist — fan rank ${i + 1} of 5</p>
       <div class="bb-profile-cols">
         ${renderStoryPhoto(c.image, c.name, `${c.name} — Bigg Boss 20 winner candidate`)}
         <div class="bb-fact-card">
@@ -25089,7 +25094,7 @@ function renderWhoWillWinProfiles(poll) {
     </div>`;
     })
     .join("");
-  return storySection("The Candidates", "The five winner candidates — in profile", `<p>Five housemates top this page's winner poll. Here they are in profile — who they are, what their season has looked like, and the case for each of them lifting the trophy.</p>` + profiles);
+  return storySection("The Candidates", "The Top 5 finalists — in profile", `<p>The five finalists top this page's winner poll. Here they are in profile — who they are, what their season has looked like, and the case for each of them lifting the trophy on Sunday 20 December 2026. Aamrapali Dubey, evicted in the mid-week eviction (reported 17 December), keeps her poll option and votes above exactly as voted.</p>` + profiles);
 }
 
 function renderWeek12Sections(poll) {
@@ -33810,23 +33815,23 @@ function renderP602Faq(poll) {
 // Facts per 13 Dec research (2-source; rumours labelled reported). Existing poll
 // options/standings and debates untouched; stale options flagged in CHANGES.md.
 const P606_UPDATES = {
-  "bigg-boss-20-voting": ["Update · 13 December 2026", "Kanika Mann evicted — six housemates left, Qazi the first finalist",
-    `<p><strong>Kanika Mann was evicted at the Weekend Ka Vaar on Saturday 12 December 2026</strong>, leaving six housemates: Qazi Touqeer (Ticket to Finale winner and first confirmed finalist), ScoutOP, Gullu (Kushal Tanwar), Yung DSA, Aamrapali Dubey and Arishfa Khan. Salman Khan confirmed there is no eviction on Sunday 13 December. The finale is <strong>reported</strong> for Sunday 20 December 2026 — Colors and JioHotstar have not announced it officially — and a mid-week eviction vote closing Wednesday 16 December is reported by a single tracker, so treat that as reported, not confirmed.</p>
+  "bigg-boss-20-voting": ["Update · 18 December 2026", "Top 5 finalists set — Aamrapali Dubey evicted in the mid-week eviction",
+    `<p><strong>The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan</strong> — Arishfa Khan is the only female finalist. <strong>Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth.</strong> Kanika Mann had finished seventh at the Weekend Ka Vaar on Saturday 12 December 2026, and Qazi Touqeer was the first confirmed finalist through the Ticket to Finale. The grand finale is on <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>. Sources: <a href="https://www.indiatvnews.com/entertainment/tv/aamrapali-dubey-evicted-from-bigg-boss-20-salman-khan-s-show-gets-its-top-5-finalists-2026-12-17-1062171">India TV</a> · <a href="https://www.india.com/entertainment/ott/bigg-boss-20-finalists-top-5-contestants-competing-for-salman-khans-show-trophy-after-mid-week-eviction-8554430/">India.com</a> · <a href="https://www.ndtv.com/entertainment/amrapali-dubey-faces-eviction-days-before-bigg-boss-20-grand-finale-here-are-the-top-5-finalists-12481387">NDTV</a> · <a href="https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-grand-finale-finalists-when-and-where-to-watch-timings-and-prize-money/articleshow/136811335.cms">Economic Times</a>.</p>
      <p>Track the run-in on the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>, the <a href="/bigg-boss-20-eviction-week-14/">Week 14 eviction result</a> and <a href="/who-will-win-bigg-boss-20/">Who Will Win Bigg Boss 20?</a> The polls on this page are VisitBest Open Polls — fan sentiment only, never official votes.</p>`],
   "bigg-boss-20-voting-week-14": ["Week 14 result · 13 December 2026", "Result: Kanika Mann evicted, six remain",
     `<p>The Week 14 eviction is decided: <strong>Kanika Mann left at the Weekend Ka Vaar on Saturday 12 December 2026</strong> — the 'Ticket to Home' exit of Semi-Finale Week. Six housemates remain, with Qazi Touqeer already through as the first finalist via the Ticket to Finale. No eviction follows on Sunday 13 December, as Salman Khan confirmed on air. Full detail, the week-by-week road and what happens next are on the <a href="/bigg-boss-20-eviction-week-14/">Week 14 eviction result page</a>; the finale race is tracked on the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>
      <p>Note on the poll above: it is the Week 14 fan poll as it ran during the voting week, kept exactly as readers voted in it — including housemates who have since left. It is audience sentiment only and played no part in the official result.</p>`],
-  "who-will-win-bigg-boss-20": ["Update · 13 December 2026", "Six left: the winner race after Kanika's eviction",
-    `<p><strong>Kanika Mann's eviction on 12 December</strong> settles the final six: Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. Qazi's Ticket to Finale makes him the only housemate guaranteed a finale-night place; the other five must survive the run-in, with a mid-week eviction vote to Wednesday 16 December <strong>reported</strong> (single tracker, unconfirmed) and the finale <strong>reported</strong> for Sunday 20 December.</p>
-     <p>The fan poll above still carries its original five options exactly as readers have voted in it since November — Kanika included — because VisitBest never rewrites a running poll's options or standings. For a clean six-housemate finale board, vote on the new <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>`],
-  "bigg-boss-20-winner-prediction": ["Update · 13 December 2026", "Six left, Qazi first finalist",
-    `<p>Kanika Mann was evicted on Saturday 12 December 2026, leaving Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. The finale is reported for Sunday 20 December, not officially announced. This page's poll keeps its original options and standings untouched; the six-housemate board is on the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>, and the full prediction is on <a href="/who-will-win-bigg-boss-20/">Who Will Win Bigg Boss 20?</a></p>`],
-  "bigg-boss-20-eviction-list": ["Update · 13 December 2026", "Kanika Mann — the tenth eviction",
-    `<p><strong>Week 14: Kanika Mann evicted, Saturday 12 December 2026.</strong> The season's last captain and a Ticket to Finale contender leaves at the Weekend Ka Vaar, taking the eviction count to ten. Six housemates remain — Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan — and Salman Khan confirmed no further eviction on Sunday 13 December. The full Week 14 story is on the <a href="/bigg-boss-20-eviction-week-14/">Week 14 eviction result page</a>.</p>`],
-  "bigg-boss-20-top-5-contestants": ["Update · 13 December 2026", "From seven to six — the top-5 race now",
-    `<p>Kanika Mann's eviction on 12 December leaves six housemates chasing the finale places: Qazi Touqeer is already in as first finalist, so ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan are racing for the remaining spots. The finale is reported for 20 December 2026. See the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a> for the live fan board.</p>`],
-  "bigg-boss-20-voting-trend": ["Update · 13 December 2026", "Trend today: six housemates, finale week",
-    `<p>Kanika Mann was evicted on 12 December 2026; six housemates remain and Qazi Touqeer is the first finalist. The standings on this page are the running Open Poll trend exactly as voted — for the finale-week board with all six remaining housemates, see the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>`],
+  "who-will-win-bigg-boss-20": ["Update · 18 December 2026", "Top 5 finalists set — Aamrapali Dubey evicted",
+    `<p><strong>Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth.</strong> The Top 5 finalists are Qazi Touqeer (first finalist, Ticket to Finale), ScoutOP, Gullu, Yung DSA and Arishfa Khan — the only female finalist. Kanika Mann had finished seventh on 12 December. The grand finale is on <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>. Sources: <a href="https://www.indiatvnews.com/entertainment/tv/aamrapali-dubey-evicted-from-bigg-boss-20-salman-khan-s-show-gets-its-top-5-finalists-2026-12-17-1062171">India TV</a> · <a href="https://www.india.com/entertainment/ott/bigg-boss-20-finalists-top-5-contestants-competing-for-salman-khans-show-trophy-after-mid-week-eviction-8554430/">India.com</a> · <a href="https://www.ndtv.com/entertainment/amrapali-dubey-faces-eviction-days-before-bigg-boss-20-grand-finale-here-are-the-top-5-finalists-12481387">NDTV</a> · <a href="https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-grand-finale-finalists-when-and-where-to-watch-timings-and-prize-money/articleshow/136811335.cms">Economic Times</a>.</p>
+     <p>The fan poll above keeps its original options and standings exactly as readers have voted — Aamrapali Dubey included, marked evicted in the status text only — because VisitBest never rewrites a running poll. The live finale board is the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>`],
+  "bigg-boss-20-winner-prediction": ["Update · 18 December 2026", "Top 5 finalists — Aamrapali Dubey evicted",
+    `<p><strong>Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth.</strong> The Top 5 finalists are Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA and Arishfa Khan — the only female finalist. Kanika Mann had finished seventh on Saturday 12 December 2026. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. This page's poll keeps its original options and standings untouched; the finale board is on the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>, and the full prediction is on <a href="/who-will-win-bigg-boss-20/">Who Will Win Bigg Boss 20?</a></p>`],
+  "bigg-boss-20-eviction-list": ["Update · 18 December 2026", "Aamrapali Dubey — the eleventh eviction, Top 5 finalists set",
+    `<p><strong>Finale week: Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth</strong> — the season's eleventh eviction. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan (Arishfa Khan the only female finalist). Before her, Kanika Mann was evicted on Saturday 12 December 2026, finishing seventh. The grand finale is on <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>. Sources: <a href="https://www.indiatvnews.com/entertainment/tv/aamrapali-dubey-evicted-from-bigg-boss-20-salman-khan-s-show-gets-its-top-5-finalists-2026-12-17-1062171">India TV</a> · <a href="https://www.india.com/entertainment/ott/bigg-boss-20-finalists-top-5-contestants-competing-for-salman-khans-show-trophy-after-mid-week-eviction-8554430/">India.com</a> · <a href="https://www.ndtv.com/entertainment/amrapali-dubey-faces-eviction-days-before-bigg-boss-20-grand-finale-here-are-the-top-5-finalists-12481387">NDTV</a> · <a href="https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-grand-finale-finalists-when-and-where-to-watch-timings-and-prize-money/articleshow/136811335.cms">Economic Times</a>.</p>`],
+  "bigg-boss-20-top-5-contestants": ["Update · 18 December 2026", "The Top 5 are the finalists — Aamrapali Dubey evicted",
+    `<p><strong>Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth.</strong> The Top 5 on this page are now the confirmed finalists: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist. The grand finale is on <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>. See the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a> for the live fan board. Sources: <a href="https://www.indiatvnews.com/entertainment/tv/aamrapali-dubey-evicted-from-bigg-boss-20-salman-khan-s-show-gets-its-top-5-finalists-2026-12-17-1062171">India TV</a> · <a href="https://www.india.com/entertainment/ott/bigg-boss-20-finalists-top-5-contestants-competing-for-salman-khans-show-trophy-after-mid-week-eviction-8554430/">India.com</a> · <a href="https://www.ndtv.com/entertainment/amrapali-dubey-faces-eviction-days-before-bigg-boss-20-grand-finale-here-are-the-top-5-finalists-12481387">NDTV</a> · <a href="https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-grand-finale-finalists-when-and-where-to-watch-timings-and-prize-money/articleshow/136811335.cms">Economic Times</a>.</p>`],
+  "bigg-boss-20-voting-trend": ["Update · 18 December 2026", "Trend today: Top 5 finalists, finale on Sunday 20 December",
+    `<p><strong>Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth.</strong> The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan; the grand finale is on <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>. The standings on this page are the running Open Poll trend exactly as voted — for the finale-week board, see the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>`],
   "bigg-boss-telugu-10-voting-week-14": ["Week 14 result · 13 December 2026", "Auto Ramprasad out — the Top 5 is locked",
     `<table class="bb-leaderboard-table"><thead><tr><th>Finalist</th><th>Status</th></tr></thead><tbody>
      <tr><td><strong>Ramakrishna</strong></td><td>Ticket to Finale winner — first finalist</td></tr>
@@ -33942,23 +33947,23 @@ function renderP606Sections(poll) {
   const slug = poll.slug;
   if (slug === "bigg-boss-20-finale-voting-tally") {
     return [
-      storySection("Finale Tally · Updated 13 December 2026", "Six housemates left — Qazi Touqeer is the first finalist",
-        `<p><strong>Kanika Mann was evicted at the Weekend Ka Vaar on Saturday 12 December 2026</strong>, and the Bigg Boss 20 finale race is down to six: <strong>Qazi Touqeer</strong> (Ticket to Finale winner, first confirmed finalist), <strong>ScoutOP</strong>, <strong>Gullu (Kushal Tanwar)</strong>, <strong>Yung DSA</strong>, <strong>Aamrapali Dubey</strong> and <strong>Arishfa Khan</strong>. Salman Khan confirmed there is no eviction on Sunday 13 December. The finale is <strong>reported</strong> for Sunday 20 December 2026 — Colors and JioHotstar have not announced it officially — and a mid-week eviction vote closing Wednesday 16 December is reported by a single tracker, labelled reported wherever this page mentions it.</p>
+      storySection("Finale Tally · Updated 18 December 2026", "Top 5 finalists — Aamrapali Dubey evicted in the mid-week eviction",
+        `<p><strong>The Top 5 finalists are set: Qazi Touqeer</strong> (Ticket to Finale winner, first confirmed finalist), <strong>ScoutOP</strong>, <strong>Gullu (Kushal Tanwar)</strong>, <strong>Yung DSA</strong> and <strong>Arishfa Khan</strong> — the only female finalist. <strong>Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth.</strong> Kanika Mann had finished seventh at the Weekend Ka Vaar on Saturday 12 December 2026. The grand finale is on <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>. Sources: <a href="https://www.indiatvnews.com/entertainment/tv/aamrapali-dubey-evicted-from-bigg-boss-20-salman-khan-s-show-gets-its-top-5-finalists-2026-12-17-1062171">India TV</a> · <a href="https://www.india.com/entertainment/ott/bigg-boss-20-finalists-top-5-contestants-competing-for-salman-khans-show-trophy-after-mid-week-eviction-8554430/">India.com</a> · <a href="https://www.ndtv.com/entertainment/amrapali-dubey-faces-eviction-days-before-bigg-boss-20-grand-finale-here-are-the-top-5-finalists-12481387">NDTV</a> · <a href="https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-grand-finale-finalists-when-and-where-to-watch-timings-and-prize-money/articleshow/136811335.cms">Economic Times</a>.</p>
          <p>This is the finale-week tally board: the ranking above is the VisitBest Open Poll — fan votes cast on this page, seeded from the season's running fan standings — and it updates as readers vote. It is audience sentiment only. Official voting, where the show opens it, is only through JioCinema / JioHotstar as announced on air, and no number on this page is an official vote count or an official percentage.</p>`),
-      storySection("The Six", "The final six, one by one",
+      storySection("The Top 5", "The Top 5 finalists, one by one — plus sixth place",
         `<table class="bb-leaderboard-table"><thead><tr><th>Housemate</th><th>Status</th><th>The finale case</th></tr></thead><tbody>
          <tr><td><strong>Qazi Touqeer</strong></td><td>First finalist — Ticket to Finale</td><td>The season's entertainer-in-chief and the Open Poll's season leader; VisitBest's predicted winner. The only housemate already guaranteed a finale-night place.</td></tr>
-         <tr><td><strong>Yung DSA</strong></td><td>In the house</td><td>The late surge: loyalty stands, the house's conscience, and Qazi's chief rival in every VisitBest board this month.</td></tr>
-         <tr><td><strong>ScoutOP</strong></td><td>In the house</td><td>The gamer with the biggest outside army, playing the run-in under a season-long nomination from the Episode 68 punishment — his survival runs through the public vote every week.</td></tr>
-         <tr><td><strong>Arishfa Khan</strong></td><td>In the house</td><td>The strategist: a captaincy, a stand in the season's biggest fight, and a finale-week game still to come.</td></tr>
-         <tr><td><strong>Gullu (Kushal Tanwar)</strong></td><td>In the house</td><td>The reality-show form player — entertainment, physical tasks and a fanbase that has carried him into the final six.</td></tr>
-         <tr><td><strong>Aamrapali Dubey</strong></td><td>In the house</td><td>The Bhojpuri star with a loyal regional vote and a late-season surge; the last woman standing after Kanika's exit.</td></tr>
+         <tr><td><strong>Yung DSA</strong></td><td>Top 5 finalist</td><td>The late surge: loyalty stands, the house's conscience, and Qazi's chief rival in every VisitBest board this month.</td></tr>
+         <tr><td><strong>ScoutOP</strong></td><td>Top 5 finalist</td><td>The gamer with the biggest outside army, playing the run-in under a season-long nomination from the Episode 68 punishment — his survival runs through the public vote every week.</td></tr>
+         <tr><td><strong>Arishfa Khan</strong></td><td>Top 5 finalist — only female finalist</td><td>The strategist: a captaincy, a stand in the season's biggest fight, and a finale-night place secured.</td></tr>
+         <tr><td><strong>Gullu (Kushal Tanwar)</strong></td><td>Top 5 finalist</td><td>The reality-show form player — entertainment, physical tasks and a fanbase that has carried him into the Top 5.</td></tr>
+         <tr><td><strong>Aamrapali Dubey</strong></td><td>Evicted — mid-week eviction, sixth place</td><td>The Bhojpuri star with a loyal regional vote and a late-season surge, evicted in finale week (reported 17 December 2026). Her Open Poll option and votes above stay exactly as readers voted — only this status text has changed.</td></tr>
          </tbody></table>
          <p>Kanika Mann, the season's last captain, finished seventh. Her Week 14 exit is covered in full on the <a href="/bigg-boss-20-eviction-week-14/">Week 14 eviction result page</a>, and every exit of the season is on the <a href="/bigg-boss-20-eviction-list/">eviction list</a>.</p>`),
-      storySection("How The Finale Works", "From six housemates to one winner",
-        `<p>The season ends with a final week. The house is down to six, one place is already taken by Qazi, and the remaining evictions — including, in most Hindi seasons, mid-week exits inside finale week itself — settle the finalist line-up, usually between three and six housemates. Through finale week the public votes for the housemate they want to win, in the windows announced on air on Colors and JioHotstar. On finale night the finalists are brought down through the evening to the last two, and Salman Khan announces the winner live, decided by that official vote.</p>
-         <p>Two dates matter and both carry a health warning. The finale is <strong>reported for Sunday 20 December 2026</strong> — first reported in late November and consistent with the season's arithmetic from a 6 September premiere — but the channel has not confirmed it on air. A mid-week eviction vote closing <strong>Wednesday 16 December</strong> is reported by a single tracker. This page updates the moment either is confirmed, and never presents a reported date as official.</p>
-         <p>For the full prediction with the case for each contender, read <a href="/who-will-win-bigg-boss-20/">Who Will Win Bigg Boss 20?</a>; for the date, format and past winners, the <a href="/bigg-boss-20-finale/">finale guide</a>; and for the roster with photos, the <a href="/bigg-boss-20-contestants/">contestants page</a> — six housemates left today, names with photos.</p>`),
+      storySection("How The Finale Works", "From the Top 5 finalists to one winner",
+        `<p>The season ends with a final week, and the finalist line-up is now settled: five finalists, with Qazi Touqeer in first through the Ticket to Finale and Aamrapali Dubey's mid-week eviction closing the field. Through finale week the public votes for the housemate they want to win, in the windows announced on air on Colors and JioHotstar. On finale night the finalists are brought down through the evening to the last two, and Salman Khan announces the winner live, decided by that official vote.</p>
+         <p>The date is set: the grand finale is on <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>, with Salman Khan hosting. The mid-week eviction that set the Top 5 — Aamrapali Dubey out in sixth place — was reported on 17 December 2026. Sources: <a href="https://www.indiatvnews.com/entertainment/tv/aamrapali-dubey-evicted-from-bigg-boss-20-salman-khan-s-show-gets-its-top-5-finalists-2026-12-17-1062171">India TV</a> · <a href="https://www.india.com/entertainment/ott/bigg-boss-20-finalists-top-5-contestants-competing-for-salman-khans-show-trophy-after-mid-week-eviction-8554430/">India.com</a> · <a href="https://www.ndtv.com/entertainment/amrapali-dubey-faces-eviction-days-before-bigg-boss-20-grand-finale-here-are-the-top-5-finalists-12481387">NDTV</a> · <a href="https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-grand-finale-finalists-when-and-where-to-watch-timings-and-prize-money/articleshow/136811335.cms">Economic Times</a>.</p>
+         <p>For the full prediction with the case for each contender, read <a href="/who-will-win-bigg-boss-20/">Who Will Win Bigg Boss 20?</a>; for the date, format and past winners, the <a href="/bigg-boss-20-finale/">finale guide</a>; and for the roster with photos, the <a href="/bigg-boss-20-contestants/">contestants page</a> — the Top 5 finalists, names with photos.</p>`),
       storySection("Reading This Tally", "What these percentages are — and are not",
         `<p>Searchers arrive here looking for voting results and percentages. The honest answer: <strong>the show does not publish live official percentages</strong>, and any site presenting exact official numbers mid-week is guessing. What this page publishes is its own fan tally — real votes cast by VisitBest readers in the Open Poll above, shown as a ranking with percentages of the fan vote. It has tracked the season's sentiment well — Qazi has led the fan boards for weeks and now holds the Ticket to Finale — but sentiment is not the official count, and the official result is announced only on air.</p>
          <p>Vote above for the housemate you want to win, then check back: the board re-bases after every confirmed eviction, and on finale night this page carries the official result as announced.</p>`),
@@ -34003,9 +34008,10 @@ function renderP606Sections(poll) {
 function renderP606Faq(poll) {
   const slug = poll.slug;
   if (slug === "bigg-boss-20-finale-voting-tally") return p606Faq([
-    ["How many housemates are left in Bigg Boss 20?", "Six, as of 13 December 2026: Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan. Kanika Mann was evicted on 12 December."],
+    ["How many housemates are left in Bigg Boss 20?", "Five finalists, as of 18 December 2026: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Arishfa Khan is the only female finalist. Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), finishing sixth, after Kanika Mann finished seventh on 12 December."],
+    ["Who was evicted in the Bigg Boss 20 mid-week eviction?", "Aamrapali Dubey — evicted in finale week, reported 17 December 2026 (India TV dates the eviction to Wednesday 16 December). She finished sixth, leaving the Top 5 finalists."],
     ["Who is the first finalist of Bigg Boss 20?", "Qazi Touqeer, who won the Ticket to Finale by beating Yung DSA in the final face-off."],
-    ["When is the Bigg Boss 20 finale?", "Reported for Sunday 20 December 2026. Colors and JioHotstar have not announced it officially, so treat the date as reported, not confirmed."],
+    ["When is the Bigg Boss 20 finale?", "Sunday 20 December 2026 — 9 PM on JioHotstar and 10:30 PM on Colors, hosted by Salman Khan."],
     ["Are these the official voting percentages?", "No. The show does not publish live official percentages. This tally is the VisitBest Open Poll — fan votes on this page, audience sentiment only. Official voting is only through JioCinema / JioHotstar as announced on air."],
     ["Who will win Bigg Boss 20?", "VisitBest's prediction is Qazi Touqeer, with Yung DSA his chief rival — a prediction, not a result. The winner is decided by the official finale-week vote."],
   ]);
@@ -35327,7 +35333,7 @@ function renderP611Sections(poll) { const d=P611_DATA[poll.slug]; return d ? d.s
 function renderP611Faq(poll) { const d=P611_DATA[poll.slug]; if(!d||!d.faq||!d.faq.length) return ""; return `<section class="bb-faq"><h2>Frequently Asked Questions</h2>${d.faq.map(([q,a])=>`<div class="bb-faq-item"><h3>${q}</h3><p>${a}</p></div>`).join("")}</section>`; }
 // ===== end Pack 611 block =====
 // ===== Pack 613 finale-week/winners block =====
-const P613_DATA = {"bigg-boss-20-voting-week-15": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Week 15 voting list today — the Top 6</h2><p><strong>Six housemates are in the Week 15 vote:</strong> Qazi Touqeer, Yung DSA, ScoutOP, Arishfa Khan, Gullu and Aamrapali Dubey. Qazi is already confirmed as the first finalist after winning the Ticket to Finale; the other five are playing for the remaining finale places. Kanika Mann, the season's last captain, was evicted in Semi-Finale Week (Week 14) at the Weekend Ka Vaar on Saturday 12 December, and Salman Khan confirmed no eviction followed on Sunday 13 December.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Housemate</th><th>Status in Week 15</th><th>What to watch</th></tr></thead><tbody><tr><td><strong>Qazi Touqeer</strong></td><td>First finalist (Ticket to Finale)</td><td>Nostalgia vote + Open Poll leader</td></tr><tr><td><strong>Yung DSA</strong></td><td>In the house</td><td>Youth fanbase, strong fan-war numbers</td></tr><tr><td><strong>ScoutOP</strong></td><td>In the house</td><td>Gaming audience conversion</td></tr><tr><td><strong>Arishfa Khan</strong></td><td>In the house</td><td>Consistent mid-table fan support</td></tr><tr><td><strong>Gullu</strong></td><td>In the house</td><td>Reality-show fanbase</td></tr><tr><td><strong>Aamrapali Dubey</strong></td><td>In the house</td><td>Bhojpuri audience base</td></tr></tbody></table></div><p>The live fan ranking is the Open Poll at the top of this page and the <a href=\"/bigg-boss-20-finale-voting-tally/\">finale voting tally</a>. The day-by-day movement is tracked on the <a href=\"/bigg-boss-20-voting-trend/\">voting trend page</a>, and everything about finale night itself is on the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How Voting Works</p><h2>Official voting vs the VisitBest Open Poll</h2><p>Official Bigg Boss 20 voting happens only through the channels announced on air — the JioHotstar app and any missed-call or web route the makers announce for finale week. Official vote counts and percentages are not published live; anyone quoting exact official percentages before the result is quoting a fan estimate. The Open Poll on this page is a free VisitBest fan poll: it measures audience sentiment among VisitBest readers, it does not count towards the result, and VisitBest is not affiliated with the show.</p><ul><li><strong>Vote officially</strong> only on the routes announced in the episode.</li><li><strong>Vote in the Open Poll</strong> above to join the fan ranking — one tap, no sign-up.</li><li><strong>Check the tally daily:</strong> the <a href=\"/bigg-boss-20-finale-voting-tally/\">finale tally</a> is updated through finale week.</li></ul></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">The Road Here</p><h2>How Week 15 got its six</h2><p>Eighteen housemates played this season. The last three exits set the finale field: Mahhi Vij and Uditi Singh left in Week 13's double eviction, then Kanika Mann left in Week 14. Qazi Touqeer's Ticket to Finale win — beating Yung DSA in the final face-off — made him the first confirmed finalist before Semi-Finale Week even ended. A mid-week eviction in finale week, with a vote reported to close Wednesday 16 December, has been reported by a single tracker; until the makers announce it on air, treat it as reported, not confirmed. The full week-by-week record is on the <a href=\"/bigg-boss-20-eviction-list/\">eviction list</a> and the <a href=\"/bigg-boss-20-voting-week-14/\">Week 14 result page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Bigg Boss 20 finale-week pages</h2><ul><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Finale voting tally today</strong></a> — the live fan ranking and percentages.</li><li><a href=\"/bigg-boss-20-finale/\"><strong>Bigg Boss 20 finale</strong></a> — reported date, finalists and how the winner is decided.</li><li><a href=\"/bigg-boss-20-voting-trend/\"><strong>Voting trend today</strong></a> — how the standings have moved.</li><li><a href=\"/who-will-win-bigg-boss-20/\"><strong>Who will win Bigg Boss 20?</strong></a> — the winner prediction.</li><li><a href=\"/pinoy-big-brother-collab-3-voting-tally/\"><strong>PBB Collab 3.0 fan vote tally</strong></a> — the Philippines fan vote, updated daily.</li></ul></section>", "faq": [["Who is left in Bigg Boss 20 Week 15?", "Six housemates: Qazi Touqeer (first finalist), Yung DSA, ScoutOP, Arishfa Khan, Gullu and Aamrapali Dubey. Kanika Mann was evicted on 12 December 2026."], ["When is the Bigg Boss 20 finale?", "The finale is reported for Sunday 20 December 2026. Colors and JioHotstar have not announced it officially yet, so the date is labelled reported."], ["Is the Week 15 poll on this page official?", "No. It is a VisitBest Open Poll for audience sentiment only. Official voting is only through the routes announced on air."], ["Who is leading the Week 15 fan vote?", "Qazi Touqeer leads the VisitBest Open Poll as updated on 14 December 2026, ahead of Yung DSA and ScoutOP. Fan votes only — not official percentages."]]}, "bigg-boss-tamil-10-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Tamil 10 finale tally — the Top 5 ranking today</h2><p><strong>Five finalists remain:</strong> Jason Kaushi, TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu. Jason reached the finale first by winning the Ticket to Finale. In the VisitBest fan tally TTF Vasan leads, with Jason second — fan sentiment only, updated 14 December 2026.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Finalist</th><th>Route to the finale</th><th>Fan tally note</th></tr></thead><tbody><tr><td><strong>TTF Vasan</strong></td><td>Wildcard entry</td><td>Open Poll leader</td></tr><tr><td><strong>Jason Kaushi</strong></td><td>Ticket to Finale winner</td><td>First confirmed finalist</td></tr><tr><td><strong>Lakshmi Priya</strong></td><td>Survived finale-week vote</td><td>Mid-table fan support</td></tr><tr><td><strong>Dhanyaa Pallath</strong></td><td>Survived finale-week vote</td><td>Mid-table fan support</td></tr><tr><td><strong>Vinoth Babu</strong></td><td>Survived finale-week vote</td><td>Chasing the pack</td></tr></tbody></table></div><p>Week 14 detail is on the <a href=\"/bigg-boss-tamil-10-voting-week-14/\">Tamil 10 Week 14 page</a>; the winner race is analysed on the <a href=\"/bigg-boss-tamil-10-winner-prediction/\">winner prediction page</a>, and every past champion is on the new <a href=\"/bigg-boss-tamil-winner-list/\">Bigg Boss Tamil winner list</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How It Works</p><h2>Official voting vs this fan tally</h2><p>Official Bigg Boss Tamil voting runs through the routes announced on Star Vijay and JioHotstar. Official percentages are not published live, so any exact figure circulating before finale night is a fan estimate. The poll at the top of this page is a free VisitBest Open Poll measuring reader sentiment; it does not decide the winner and VisitBest is not affiliated with the show.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Tamil 10 and finale pages</h2><ul><li><a href=\"/bigg-boss-tamil-10-voting/\"><strong>Tamil 10 voting hub</strong></a></li><li><a href=\"/bigg-boss-tamil-winner-list/\"><strong>Tamil winner list (Seasons 1–9)</strong></a></li><li><a href=\"/bigg-boss-telugu-10-finale-voting-tally/\"><strong>Telugu 10 finale tally</strong></a></li><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Bigg Boss 20 finale tally</strong></a></li></ul></section>", "faq": [["Who are the Bigg Boss Tamil 10 finalists?", "Jason Kaushi (first finalist), TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu — the Top 5, reported and promo-backed as of 13–14 December 2026."], ["When is the Bigg Boss Tamil 10 finale?", "Expected around Sunday 20 December 2026. The date is reported, not officially confirmed."], ["Who leads the Tamil 10 finale fan vote?", "TTF Vasan leads the VisitBest Open Poll updated 14 December 2026. Fan sentiment only, not official votes."]]}, "bigg-boss-telugu-10-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Telugu 10 finale tally — the six ranking today</h2><p><strong>Six housemates remain:</strong> Ramakrishna Koyya (first finalist), Mukesh Gowda, Thrigun, Debjani Modak, Auto Ram Prasad and Jabardasth Naresh. Mukesh leads the VisitBest fan tally updated 14 December 2026, with Thrigun close behind — the reported top two. Fan sentiment only.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Housemate</th><th>Status</th><th>Fan tally note</th></tr></thead><tbody><tr><td><strong>Mukesh Gowda</strong></td><td>In the house</td><td>Open Poll leader</td></tr><tr><td><strong>Thrigun</strong></td><td>In the house</td><td>Close second</td></tr><tr><td><strong>Debjani Modak</strong></td><td>In the house</td><td>Only woman left</td></tr><tr><td><strong>Auto Ram Prasad</strong></td><td>In the house</td><td>Comedy vote</td></tr><tr><td><strong>Jabardasth Naresh</strong></td><td>In the house</td><td>Comedy vote</td></tr><tr><td><strong>Ramakrishna Koyya</strong></td><td>First finalist</td><td>Ticket to Finale winner</td></tr></tbody></table></div><p>Finale-night detail is on the <a href=\"/bigg-boss-telugu-10-finale/\">Telugu 10 grand finale page</a>; Week 14 is on the <a href=\"/bigg-boss-telugu-10-voting-week-14/\">Week 14 page</a> and past champions on the <a href=\"/bigg-boss-telugu-winners-list/\">Telugu winners list</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How It Works</p><h2>Official voting vs this fan tally</h2><p>The winner is decided by the official public vote in finale week through the JioHotstar app and missed-call routes announced on air. Official counts are not published live. The Open Poll above is free VisitBest fan sentiment; it does not count towards the result and VisitBest is not affiliated with the show.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Telugu 10 and finale pages</h2><ul><li><a href=\"/bigg-boss-telugu-10-finale/\"><strong>Telugu 10 grand finale</strong></a></li><li><a href=\"/bigg-boss-tamil-10-finale-voting-tally/\"><strong>Tamil 10 finale tally</strong></a></li><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Bigg Boss 20 finale tally</strong></a></li></ul></section>", "faq": [["Who is left in Bigg Boss Telugu 10?", "Six housemates: Ramakrishna Koyya (first finalist), Mukesh Gowda, Thrigun, Debjani Modak, Auto Ram Prasad and Jabardasth Naresh."], ["When is the Telugu 10 finale?", "Reported for Sunday 20 December 2026; Star Maa has not formally announced it yet."], ["Who leads the Telugu 10 fan vote?", "Mukesh Gowda leads the VisitBest Open Poll updated 14 December 2026 — fan sentiment only."]]}, "bigg-boss-bangla-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every Bigg Boss Bangla winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th><th>Host</th><th>Prize (reported)</th></tr></thead><tbody><tr><td>1</td><td>2013</td><td><strong>Aneek Dhar</strong></td><td>—</td><td>Mithun Chakraborty</td><td>₹20 lakh</td></tr><tr><td>2</td><td>2016</td><td><strong>Joyjit Banerjee</strong></td><td>Priya Paul</td><td>Jeet</td><td>₹35 lakh</td></tr><tr><td>3</td><td>2026</td><td><strong>Rajveer Dey</strong></td><td>Durnibar Saha</td><td>Sourav Ganguly</td><td>₹25 lakh + car</td></tr></tbody></table></div><p>Season 3's full result — Rajveer Dey first, Durnibar Saha second, Sourav Das third, then Tanushree Roy Das, Monami Ghosh and Srijla Guha — is on the <a href=\"/bigg-boss-bangla-3-winner/\">Bangla 3 winner page</a> and the <a href=\"/bigg-boss-bangla-3-grand-finale/\">grand finale page</a>. Rajveer entered as the season's first wildcard on Day 7, making his win a wildcard-to-winner story.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Season by Season</p><h2>The three champions</h2><p><strong>Season 1 (2013)</strong> launched the Bangla edition with Mithun Chakraborty hosting; singer Aneek Dhar took the title. <strong>Season 2 (2016)</strong>, hosted by Jeet, was won by Joyjit Banerjee ahead of Priya Paul. The show then rested for almost a decade. <strong>Season 3 (2026)</strong> returned on Star Jalsha with Sourav Ganguly hosting; wildcard Rajveer Dey beat Durnibar Saha in the final two on 6 December 2026, taking the trophy, ₹25 lakh and a car. Prize figures for Seasons 1–2 are as reported in finale coverage.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More winner lists</h2><ul><li><a href=\"/bigg-boss-tamil-winner-list/\"><strong>Tamil winner list</strong></a></li><li><a href=\"/bigg-boss-malayalam-winner-list/\"><strong>Malayalam winner list</strong></a></li><li><a href=\"/bigg-boss-winner-list/\"><strong>Hindi winner list</strong></a></li><li><a href=\"/a-fazenda-winners-list/\"><strong>A Fazenda winners list</strong></a></li></ul></section>", "faq": [["Who won Bigg Boss Bangla 3?", "Rajveer Dey won Season 3 at the grand finale on 6 December 2026, beating Durnibar Saha; Sourav Das was third."], ["Who won Bigg Boss Bangla Seasons 1 and 2?", "Aneek Dhar won Season 1 (2013) and Joyjit Banerjee won Season 2 (2016)."], ["Who hosted Bigg Boss Bangla?", "Mithun Chakraborty (Season 1), Jeet (Season 2) and Sourav Ganguly (Season 3)."]]}, "bigg-boss-tamil-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every Bigg Boss Tamil winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th><th>Host</th></tr></thead><tbody><tr><td>1</td><td>2017</td><td><strong>Arav Nafeez</strong></td><td>Snehan</td><td>Kamal Haasan</td></tr><tr><td>2</td><td>2018</td><td><strong>Riythvika</strong></td><td>Aishwarya Dutta</td><td>Kamal Haasan</td></tr><tr><td>3</td><td>2019</td><td><strong>Mugen Rao</strong></td><td>Sandy</td><td>Kamal Haasan</td></tr><tr><td>4</td><td>2020–21</td><td><strong>Aari Arujunan</strong></td><td>Balaji Murugadoss</td><td>Kamal Haasan</td></tr><tr><td>5</td><td>2021–22</td><td><strong>Raju Jeyamohan</strong></td><td>Priyanka Deshpande</td><td>Kamal Haasan</td></tr><tr><td>6</td><td>2022–23</td><td><strong>Mohammed Azeem</strong></td><td>Vikraman Radhakrishnan</td><td>Kamal Haasan</td></tr><tr><td>7</td><td>2023–24</td><td><strong>Archana Ravichandran</strong></td><td>Manichandra</td><td>Kamal Haasan</td></tr><tr><td>8</td><td>2024–25</td><td><strong>Muthukumaran Jegatheesan</strong></td><td>Soundariya Nanjundan</td><td>Vijay Sethupathi</td></tr><tr><td>9</td><td>2025–26</td><td><strong>Divya Ganesh</strong></td><td>R. Sabarinathan</td><td>Vijay Sethupathi</td></tr></tbody></table></div><p>Season 10's winner joins this list after the finale reported around 20 December 2026 — follow the <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> for the Top 5 fan ranking today.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Records</p><h2>Notes on the champions</h2><p>Archana Ravichandran (Season 7) was the franchise's first wildcard winner in Tamil. The hosting handover came in Season 8, when Vijay Sethupathi replaced Kamal Haasan and Muthukumaran Jegatheesan won his debut season. Divya Ganesh, the Season 9 winner, is the most recent champion before the current Season 10.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More winner lists</h2><ul><li><a href=\"/bigg-boss-bangla-winner-list/\"><strong>Bangla winner list</strong></a></li><li><a href=\"/bigg-boss-telugu-winners-list/\"><strong>Telugu winners list</strong></a></li><li><a href=\"/bigg-boss-malayalam-winner-list/\"><strong>Malayalam winner list</strong></a></li></ul></section>", "faq": [["Who won Bigg Boss Tamil Season 9?", "Divya Ganesh won Season 9 (2025–26), ahead of runner-up R. Sabarinathan."], ["Who hosted Bigg Boss Tamil?", "Kamal Haasan hosted Seasons 1–7; Vijay Sethupathi has hosted from Season 8."], ["Who won the first Bigg Boss Tamil?", "Arav Nafeez won Season 1 in 2017, ahead of Snehan."]]}, "a-fazenda-winners-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every A Fazenda winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th></tr></thead><tbody><tr><td>1</td><td>2009</td><td><strong>Dado Dolabella</strong></td><td>Danni Carlos</td></tr><tr><td>2</td><td>2009</td><td><strong>Karina Bacchi</strong></td><td>André Segatti</td></tr><tr><td>3</td><td>2010</td><td><strong>Daniel Bueno</strong></td><td>Sérgio Abreu</td></tr><tr><td>4</td><td>2011</td><td><strong>Joana Machado</strong></td><td>Monique Evans</td></tr><tr><td>5</td><td>2012</td><td><strong>Viviane Araújo</strong></td><td>Felipe Folgosi</td></tr><tr><td>6</td><td>2013</td><td><strong>Bárbara Evans</strong></td><td>Denise Rocha</td></tr><tr><td>7</td><td>2014</td><td><strong>DH Silveira</strong></td><td>Babi Rossi</td></tr><tr><td>8</td><td>2015</td><td><strong>Douglas Sampaio</strong></td><td>Ana Paula Minerato</td></tr><tr><td>9</td><td>2017</td><td><strong>Flávia Viana</strong></td><td>Marcos Harter</td></tr><tr><td>10</td><td>2018</td><td><strong>Rafael Ilha</strong></td><td>João Zoli</td></tr><tr><td>11</td><td>2019</td><td><strong>Lucas Viana</strong></td><td>Hariany Almeida</td></tr><tr><td>12</td><td>2020</td><td><strong>Jojo Todynho</strong></td><td>Biel</td></tr><tr><td>13</td><td>2021</td><td><strong>Rico Melquiades</strong></td><td>Bil Araújo</td></tr><tr><td>14</td><td>2022</td><td><strong>Bárbara Borges</strong></td><td>Bia Miranda</td></tr><tr><td>15</td><td>2023</td><td><strong>Jaquelline Grohalski</strong></td><td>André Gonçalves</td></tr><tr><td>16</td><td>2024</td><td><strong>Sacha Bali</strong></td><td>Sidney Sampaio</td></tr><tr><td>17</td><td>2025</td><td><strong>Dudu Camargo</strong></td><td>Duda Wendling</td></tr><tr><td>18</td><td>2026</td><td><strong>Serginho Hondjakoff</strong></td><td>Eduarda Braum</td></tr></tbody></table></div><p>Season 18 joined this table after the grande final on <strong>Thursday 17 December 2026</strong> (22:30 Brasília time, live on Record): <strong>Serginho Hondjakoff won with 73.72% of the final vote</strong>, ahead of Eduarda Braum (10.92%), Maíra Charken (7.82%) and Ariela Carasso (7.54%) — Renata Del Bianco (0.67% to stay) and Fran Almeida (10.58%) were eliminated in the semifinal on 15 December. Prizes: R$2 million and a new BYD car for the winner, R$100,000 for second, R$50,000 for third, R$25,000 for fourth. Full result on the <a href=\"/a-fazenda-18-voting-tally/\">A Fazenda 18 voting tally</a> and the <a href=\"/a-fazenda-18-winner-prediction/\">winner page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Records</p><h2>Notes on the champions</h2><p>Two seasons aired in 2009 (Dado Dolabella, then Karina Bacchi) and there was no season in 2016. Viviane Araújo's Season 5 win came with one of the biggest final vote shares in the show's history, and Jojo Todynho (Season 12) and Rico Melquiades (Season 13) turned wins into huge digital careers. Adriane Galisteu has hosted since Season 13.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More A Fazenda and winners pages</h2><ul><li><a href=\"/a-fazenda-18-voting/\"><strong>A Fazenda 18 voting</strong></a></li><li><a href=\"/big-brother-brasil-winners/\"><strong>Big Brother Brasil winners</strong></a></li><li><a href=\"/bigg-boss-bangla-winner-list/\"><strong>Bigg Boss Bangla winner list</strong></a></li></ul></section>", "faq": [["Who won A Fazenda 17?", "Dudu Camargo won Season 17 (2025), ahead of Duda Wendling."], ["Who won A Fazenda 18?", "Serginho Hondjakoff won Season 18 at the grande final on Thursday 17 December 2026, live on Record, with 73.72% of the final vote, taking R$2 million and a new BYD car. Eduarda Braum was second (10.92%), Maíra Charken third (7.82%) and Ariela Carasso fourth (7.54%); Renata Del Bianco (0.67% to stay) and Fran Almeida (10.58%) were eliminated in the 15 December semifinal."], ["Who won the first A Fazenda?", "Dado Dolabella won Season 1 in 2009, ahead of Danni Carlos."]]}, "bigg-boss-20-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Week</p><h2>BB20 voting list today — finale week pages</h2><p><strong>Finale week is live.</strong> Follow the <a href=\"/bigg-boss-20-voting-week-15/\">Week 15 voting list today</a>, the <a href=\"/bigg-boss-20-voting-trend/\">voting trend today</a> and the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a> (reported 20 December 2026). Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>. Finished shows: <a href=\"/bigg-boss-bangla-winner-list/\">Bangla winner list (Rajveer Dey)</a> · <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 winner Shijin</a> · <a href=\"/a-fazenda-winners-list/\">A Fazenda winners list</a> · <a href=\"/bigg-boss-tamil-winner-list/\">Tamil winner list</a>. Philippines: <a href=\"/pinoy-big-brother-collab-3-voting-tally/\">PBB Collab 3.0 fan vote ranking today</a>.</p></section>", "faq": []}, "bigg-boss-20-finale": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Week</p><h2>BB20 voting list today — finale week pages</h2><p><strong>Finale week is live.</strong> Follow the <a href=\"/bigg-boss-20-voting-week-15/\">Week 15 voting list today</a>, the <a href=\"/bigg-boss-20-voting-trend/\">voting trend today</a> and the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a> (reported 20 December 2026). Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>. Finished shows: <a href=\"/bigg-boss-bangla-winner-list/\">Bangla winner list (Rajveer Dey)</a> · <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 winner Shijin</a> · <a href=\"/a-fazenda-winners-list/\">A Fazenda winners list</a> · <a href=\"/bigg-boss-tamil-winner-list/\">Tamil winner list</a>. Philippines: <a href=\"/pinoy-big-brother-collab-3-voting-tally/\">PBB Collab 3.0 fan vote ranking today</a>.</p></section>", "faq": []}, "bigg-boss-20-voting-trend": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Week</p><h2>BB20 voting list today — finale week pages</h2><p><strong>Finale week is live.</strong> Follow the <a href=\"/bigg-boss-20-voting-week-15/\">Week 15 voting list today</a>, the <a href=\"/bigg-boss-20-voting-trend/\">voting trend today</a> and the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a> (reported 20 December 2026). Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>. Finished shows: <a href=\"/bigg-boss-bangla-winner-list/\">Bangla winner list (Rajveer Dey)</a> · <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 winner Shijin</a> · <a href=\"/a-fazenda-winners-list/\">A Fazenda winners list</a> · <a href=\"/bigg-boss-tamil-winner-list/\">Tamil winner list</a>. Philippines: <a href=\"/pinoy-big-brother-collab-3-voting-tally/\">PBB Collab 3.0 fan vote ranking today</a>.</p></section>", "faq": []}, "pinoy-big-brother-collab-3-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Fan Vote Ranking Today</p><h2>PBB Collab 3.0 fan vote ranking — updated 14 December 2026</h2><p><strong>Fan vote ranking today (14 December 2026):</strong> Daniela Stranner leads the VisitBest fan vote tally for the 4th eviction, ahead of Race Matias, Ronnie Pasamba, Primo Alterado, Bela Arcal and Lexi Gonzales — the dated ranking table is the Open Poll at the top of this page. Fan votes only, never official percentages. Also live: <a href=\"/bigg-boss-20-finale-voting-tally/\">Bigg Boss 20 finale voting tally today</a> and <a href=\"/bigg-boss-20-voting-week-15/\">BB20 Week 15 voting list</a>.</p></section>", "faq": []}, "bigg-boss-malayalam-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Season 8 Result</p><h2>Shijin wins Bigg Boss Malayalam 8 — 13 December 2026</h2><p><strong>Shijin S won Bigg Boss Malayalam 8</strong> at the grand finale on Sunday 13 December 2026, beating Mohammed Azif in the final two to become the first commoner contestant ever to win the show. Kadal Komban (Sreeraj K S) finished third, Neha Fathima fourth and Noby Binu fifth. Full result: <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 finale result page</a>. The greatest-winner Open Poll above keeps its original options as voted.</p></section>", "faq": []}};
+const P613_DATA = {"bigg-boss-20-voting-week-15": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Week 15 voting list today — the Top 5 finalists</h2><p><strong>The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan</strong> — Arishfa the only female finalist. Qazi was confirmed first after winning the Ticket to Finale. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth; Kanika Mann, the season's last captain, finished seventh in Semi-Finale Week (Week 14) on Saturday 12 December. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Housemate</th><th>Status in Week 15</th><th>What to watch</th></tr></thead><tbody><tr><td><strong>Qazi Touqeer</strong></td><td>First finalist (Ticket to Finale)</td><td>Nostalgia vote + Open Poll leader</td></tr><tr><td><strong>Yung DSA</strong></td><td>Top 5 finalist</td><td>Youth fanbase, strong fan-war numbers</td></tr><tr><td><strong>ScoutOP</strong></td><td>Top 5 finalist</td><td>Gaming audience conversion</td></tr><tr><td><strong>Arishfa Khan</strong></td><td>In the house</td><td>Consistent mid-table fan support</td></tr><tr><td><strong>Gullu</strong></td><td>In the house</td><td>Reality-show fanbase</td></tr><tr><td><strong>Aamrapali Dubey</strong></td><td>Evicted — mid-week eviction, sixth</td><td>Bhojpuri audience base; her poll option stays as voted</td></tr></tbody></table></div><p>The live fan ranking is the Open Poll at the top of this page and the <a href=\"/bigg-boss-20-finale-voting-tally/\">finale voting tally</a>. The day-by-day movement is tracked on the <a href=\"/bigg-boss-20-voting-trend/\">voting trend page</a>, and everything about finale night itself is on the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How Voting Works</p><h2>Official voting vs the VisitBest Open Poll</h2><p>Official Bigg Boss 20 voting happens only through the channels announced on air — the JioHotstar app and any missed-call or web route the makers announce for finale week. Official vote counts and percentages are not published live; anyone quoting exact official percentages before the result is quoting a fan estimate. The Open Poll on this page is a free VisitBest fan poll: it measures audience sentiment among VisitBest readers, it does not count towards the result, and VisitBest is not affiliated with the show.</p><ul><li><strong>Vote officially</strong> only on the routes announced in the episode.</li><li><strong>Vote in the Open Poll</strong> above to join the fan ranking — one tap, no sign-up.</li><li><strong>Check the tally daily:</strong> the <a href=\"/bigg-boss-20-finale-voting-tally/\">finale tally</a> is updated through finale week.</li></ul></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">The Road Here</p><h2>How Week 15 got its Top 5</h2><p>Eighteen housemates played this season. The last three exits set the finale field: Mahhi Vij and Uditi Singh left in Week 13's double eviction, then Kanika Mann left in Week 14. Qazi Touqeer's Ticket to Finale win — beating Yung DSA in the final face-off — made him the first confirmed finalist before Semi-Finale Week even ended. The finale-week mid-week eviction then removed Aamrapali Dubey (reported 17 December 2026), setting the Top 5 finalists. The full week-by-week record is on the <a href=\"/bigg-boss-20-eviction-list/\">eviction list</a> and the <a href=\"/bigg-boss-20-voting-week-14/\">Week 14 result page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Bigg Boss 20 finale-week pages</h2><ul><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Finale voting tally today</strong></a> — the live fan ranking and percentages.</li><li><a href=\"/bigg-boss-20-finale/\"><strong>Bigg Boss 20 finale</strong></a> — Sunday 20 December, Top 5 finalists and how the winner is decided.</li><li><a href=\"/bigg-boss-20-voting-trend/\"><strong>Voting trend today</strong></a> — how the standings have moved.</li><li><a href=\"/who-will-win-bigg-boss-20/\"><strong>Who will win Bigg Boss 20?</strong></a> — the winner prediction.</li><li><a href=\"/pinoy-big-brother-collab-3-voting-tally/\"><strong>PBB Collab 3.0 fan vote tally</strong></a> — the Philippines fan vote, updated daily.</li></ul></section>", "faq": [["Who is left in Bigg Boss 20 Week 15?", "The Top 5 finalists: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), finishing sixth; Kanika Mann finished seventh on 12 December 2026."], ["When is the Bigg Boss 20 finale?", "Sunday 20 December 2026 — 9 PM on JioHotstar and 10:30 PM on Colors."], ["Is the Week 15 poll on this page official?", "No. It is a VisitBest Open Poll for audience sentiment only. Official voting is only through the routes announced on air."], ["Who is leading the Week 15 fan vote?", "Qazi Touqeer leads the VisitBest Open Poll, ahead of Yung DSA and ScoutOP. Fan votes only — not official percentages."]]}, "bigg-boss-tamil-10-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Tamil 10 finale tally — the Top 5 ranking today</h2><p><strong>Five finalists remain:</strong> Jason Kaushi, TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu. Jason reached the finale first by winning the Ticket to Finale. In the VisitBest fan tally TTF Vasan leads, with Jason second — fan sentiment only, updated 14 December 2026.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Finalist</th><th>Route to the finale</th><th>Fan tally note</th></tr></thead><tbody><tr><td><strong>TTF Vasan</strong></td><td>Wildcard entry</td><td>Open Poll leader</td></tr><tr><td><strong>Jason Kaushi</strong></td><td>Ticket to Finale winner</td><td>First confirmed finalist</td></tr><tr><td><strong>Lakshmi Priya</strong></td><td>Survived finale-week vote</td><td>Mid-table fan support</td></tr><tr><td><strong>Dhanyaa Pallath</strong></td><td>Survived finale-week vote</td><td>Mid-table fan support</td></tr><tr><td><strong>Vinoth Babu</strong></td><td>Survived finale-week vote</td><td>Chasing the pack</td></tr></tbody></table></div><p>Week 14 detail is on the <a href=\"/bigg-boss-tamil-10-voting-week-14/\">Tamil 10 Week 14 page</a>; the winner race is analysed on the <a href=\"/bigg-boss-tamil-10-winner-prediction/\">winner prediction page</a>, and every past champion is on the new <a href=\"/bigg-boss-tamil-winner-list/\">Bigg Boss Tamil winner list</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How It Works</p><h2>Official voting vs this fan tally</h2><p>Official Bigg Boss Tamil voting runs through the routes announced on Star Vijay and JioHotstar. Official percentages are not published live, so any exact figure circulating before finale night is a fan estimate. The poll at the top of this page is a free VisitBest Open Poll measuring reader sentiment; it does not decide the winner and VisitBest is not affiliated with the show.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Tamil 10 and finale pages</h2><ul><li><a href=\"/bigg-boss-tamil-10-voting/\"><strong>Tamil 10 voting hub</strong></a></li><li><a href=\"/bigg-boss-tamil-winner-list/\"><strong>Tamil winner list (Seasons 1–9)</strong></a></li><li><a href=\"/bigg-boss-telugu-10-finale-voting-tally/\"><strong>Telugu 10 finale tally</strong></a></li><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Bigg Boss 20 finale tally</strong></a></li></ul></section>", "faq": [["Who are the Bigg Boss Tamil 10 finalists?", "Jason Kaushi (first finalist), TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu — the Top 5, reported and promo-backed as of 13–14 December 2026."], ["When is the Bigg Boss Tamil 10 finale?", "Expected around Sunday 20 December 2026. The date is reported, not officially confirmed."], ["Who leads the Tamil 10 finale fan vote?", "TTF Vasan leads the VisitBest Open Poll updated 14 December 2026. Fan sentiment only, not official votes."]]}, "bigg-boss-telugu-10-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Telugu 10 finale tally — the six ranking today</h2><p><strong>Six housemates remain:</strong> Ramakrishna Koyya (first finalist), Mukesh Gowda, Thrigun, Debjani Modak, Auto Ram Prasad and Jabardasth Naresh. Mukesh leads the VisitBest fan tally updated 14 December 2026, with Thrigun close behind — the reported top two. Fan sentiment only.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Housemate</th><th>Status</th><th>Fan tally note</th></tr></thead><tbody><tr><td><strong>Mukesh Gowda</strong></td><td>In the house</td><td>Open Poll leader</td></tr><tr><td><strong>Thrigun</strong></td><td>In the house</td><td>Close second</td></tr><tr><td><strong>Debjani Modak</strong></td><td>In the house</td><td>Only woman left</td></tr><tr><td><strong>Auto Ram Prasad</strong></td><td>In the house</td><td>Comedy vote</td></tr><tr><td><strong>Jabardasth Naresh</strong></td><td>In the house</td><td>Comedy vote</td></tr><tr><td><strong>Ramakrishna Koyya</strong></td><td>First finalist</td><td>Ticket to Finale winner</td></tr></tbody></table></div><p>Finale-night detail is on the <a href=\"/bigg-boss-telugu-10-finale/\">Telugu 10 grand finale page</a>; Week 14 is on the <a href=\"/bigg-boss-telugu-10-voting-week-14/\">Week 14 page</a> and past champions on the <a href=\"/bigg-boss-telugu-winners-list/\">Telugu winners list</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How It Works</p><h2>Official voting vs this fan tally</h2><p>The winner is decided by the official public vote in finale week through the JioHotstar app and missed-call routes announced on air. Official counts are not published live. The Open Poll above is free VisitBest fan sentiment; it does not count towards the result and VisitBest is not affiliated with the show.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Telugu 10 and finale pages</h2><ul><li><a href=\"/bigg-boss-telugu-10-finale/\"><strong>Telugu 10 grand finale</strong></a></li><li><a href=\"/bigg-boss-tamil-10-finale-voting-tally/\"><strong>Tamil 10 finale tally</strong></a></li><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Bigg Boss 20 finale tally</strong></a></li></ul></section>", "faq": [["Who is left in Bigg Boss Telugu 10?", "Six housemates: Ramakrishna Koyya (first finalist), Mukesh Gowda, Thrigun, Debjani Modak, Auto Ram Prasad and Jabardasth Naresh."], ["When is the Telugu 10 finale?", "Reported for Sunday 20 December 2026; Star Maa has not formally announced it yet."], ["Who leads the Telugu 10 fan vote?", "Mukesh Gowda leads the VisitBest Open Poll updated 14 December 2026 — fan sentiment only."]]}, "bigg-boss-bangla-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every Bigg Boss Bangla winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th><th>Host</th><th>Prize (reported)</th></tr></thead><tbody><tr><td>1</td><td>2013</td><td><strong>Aneek Dhar</strong></td><td>—</td><td>Mithun Chakraborty</td><td>₹20 lakh</td></tr><tr><td>2</td><td>2016</td><td><strong>Joyjit Banerjee</strong></td><td>Priya Paul</td><td>Jeet</td><td>₹35 lakh</td></tr><tr><td>3</td><td>2026</td><td><strong>Rajveer Dey</strong></td><td>Durnibar Saha</td><td>Sourav Ganguly</td><td>₹25 lakh + car</td></tr></tbody></table></div><p>Season 3's full result — Rajveer Dey first, Durnibar Saha second, Sourav Das third, then Tanushree Roy Das, Monami Ghosh and Srijla Guha — is on the <a href=\"/bigg-boss-bangla-3-winner/\">Bangla 3 winner page</a> and the <a href=\"/bigg-boss-bangla-3-grand-finale/\">grand finale page</a>. Rajveer entered as the season's first wildcard on Day 7, making his win a wildcard-to-winner story.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Season by Season</p><h2>The three champions</h2><p><strong>Season 1 (2013)</strong> launched the Bangla edition with Mithun Chakraborty hosting; singer Aneek Dhar took the title. <strong>Season 2 (2016)</strong>, hosted by Jeet, was won by Joyjit Banerjee ahead of Priya Paul. The show then rested for almost a decade. <strong>Season 3 (2026)</strong> returned on Star Jalsha with Sourav Ganguly hosting; wildcard Rajveer Dey beat Durnibar Saha in the final two on 6 December 2026, taking the trophy, ₹25 lakh and a car. Prize figures for Seasons 1–2 are as reported in finale coverage.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More winner lists</h2><ul><li><a href=\"/bigg-boss-tamil-winner-list/\"><strong>Tamil winner list</strong></a></li><li><a href=\"/bigg-boss-malayalam-winner-list/\"><strong>Malayalam winner list</strong></a></li><li><a href=\"/bigg-boss-winner-list/\"><strong>Hindi winner list</strong></a></li><li><a href=\"/a-fazenda-winners-list/\"><strong>A Fazenda winners list</strong></a></li></ul></section>", "faq": [["Who won Bigg Boss Bangla 3?", "Rajveer Dey won Season 3 at the grand finale on 6 December 2026, beating Durnibar Saha; Sourav Das was third."], ["Who won Bigg Boss Bangla Seasons 1 and 2?", "Aneek Dhar won Season 1 (2013) and Joyjit Banerjee won Season 2 (2016)."], ["Who hosted Bigg Boss Bangla?", "Mithun Chakraborty (Season 1), Jeet (Season 2) and Sourav Ganguly (Season 3)."]]}, "bigg-boss-tamil-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every Bigg Boss Tamil winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th><th>Host</th></tr></thead><tbody><tr><td>1</td><td>2017</td><td><strong>Arav Nafeez</strong></td><td>Snehan</td><td>Kamal Haasan</td></tr><tr><td>2</td><td>2018</td><td><strong>Riythvika</strong></td><td>Aishwarya Dutta</td><td>Kamal Haasan</td></tr><tr><td>3</td><td>2019</td><td><strong>Mugen Rao</strong></td><td>Sandy</td><td>Kamal Haasan</td></tr><tr><td>4</td><td>2020–21</td><td><strong>Aari Arujunan</strong></td><td>Balaji Murugadoss</td><td>Kamal Haasan</td></tr><tr><td>5</td><td>2021–22</td><td><strong>Raju Jeyamohan</strong></td><td>Priyanka Deshpande</td><td>Kamal Haasan</td></tr><tr><td>6</td><td>2022–23</td><td><strong>Mohammed Azeem</strong></td><td>Vikraman Radhakrishnan</td><td>Kamal Haasan</td></tr><tr><td>7</td><td>2023–24</td><td><strong>Archana Ravichandran</strong></td><td>Manichandra</td><td>Kamal Haasan</td></tr><tr><td>8</td><td>2024–25</td><td><strong>Muthukumaran Jegatheesan</strong></td><td>Soundariya Nanjundan</td><td>Vijay Sethupathi</td></tr><tr><td>9</td><td>2025–26</td><td><strong>Divya Ganesh</strong></td><td>R. Sabarinathan</td><td>Vijay Sethupathi</td></tr></tbody></table></div><p>Season 10's winner joins this list after the finale reported around 20 December 2026 — follow the <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> for the Top 5 fan ranking today.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Records</p><h2>Notes on the champions</h2><p>Archana Ravichandran (Season 7) was the franchise's first wildcard winner in Tamil. The hosting handover came in Season 8, when Vijay Sethupathi replaced Kamal Haasan and Muthukumaran Jegatheesan won his debut season. Divya Ganesh, the Season 9 winner, is the most recent champion before the current Season 10.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More winner lists</h2><ul><li><a href=\"/bigg-boss-bangla-winner-list/\"><strong>Bangla winner list</strong></a></li><li><a href=\"/bigg-boss-telugu-winners-list/\"><strong>Telugu winners list</strong></a></li><li><a href=\"/bigg-boss-malayalam-winner-list/\"><strong>Malayalam winner list</strong></a></li></ul></section>", "faq": [["Who won Bigg Boss Tamil Season 9?", "Divya Ganesh won Season 9 (2025–26), ahead of runner-up R. Sabarinathan."], ["Who hosted Bigg Boss Tamil?", "Kamal Haasan hosted Seasons 1–7; Vijay Sethupathi has hosted from Season 8."], ["Who won the first Bigg Boss Tamil?", "Arav Nafeez won Season 1 in 2017, ahead of Snehan."]]}, "a-fazenda-winners-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every A Fazenda winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th></tr></thead><tbody><tr><td>1</td><td>2009</td><td><strong>Dado Dolabella</strong></td><td>Danni Carlos</td></tr><tr><td>2</td><td>2009</td><td><strong>Karina Bacchi</strong></td><td>André Segatti</td></tr><tr><td>3</td><td>2010</td><td><strong>Daniel Bueno</strong></td><td>Sérgio Abreu</td></tr><tr><td>4</td><td>2011</td><td><strong>Joana Machado</strong></td><td>Monique Evans</td></tr><tr><td>5</td><td>2012</td><td><strong>Viviane Araújo</strong></td><td>Felipe Folgosi</td></tr><tr><td>6</td><td>2013</td><td><strong>Bárbara Evans</strong></td><td>Denise Rocha</td></tr><tr><td>7</td><td>2014</td><td><strong>DH Silveira</strong></td><td>Babi Rossi</td></tr><tr><td>8</td><td>2015</td><td><strong>Douglas Sampaio</strong></td><td>Ana Paula Minerato</td></tr><tr><td>9</td><td>2017</td><td><strong>Flávia Viana</strong></td><td>Marcos Harter</td></tr><tr><td>10</td><td>2018</td><td><strong>Rafael Ilha</strong></td><td>João Zoli</td></tr><tr><td>11</td><td>2019</td><td><strong>Lucas Viana</strong></td><td>Hariany Almeida</td></tr><tr><td>12</td><td>2020</td><td><strong>Jojo Todynho</strong></td><td>Biel</td></tr><tr><td>13</td><td>2021</td><td><strong>Rico Melquiades</strong></td><td>Bil Araújo</td></tr><tr><td>14</td><td>2022</td><td><strong>Bárbara Borges</strong></td><td>Bia Miranda</td></tr><tr><td>15</td><td>2023</td><td><strong>Jaquelline Grohalski</strong></td><td>André Gonçalves</td></tr><tr><td>16</td><td>2024</td><td><strong>Sacha Bali</strong></td><td>Sidney Sampaio</td></tr><tr><td>17</td><td>2025</td><td><strong>Dudu Camargo</strong></td><td>Duda Wendling</td></tr><tr><td>18</td><td>2026</td><td><strong>Serginho Hondjakoff</strong></td><td>Eduarda Braum</td></tr></tbody></table></div><p>Season 18 joined this table after the grande final on <strong>Thursday 17 December 2026</strong> (22:30 Brasília time, live on Record): <strong>Serginho Hondjakoff won with 73.72% of the final vote</strong>, ahead of Eduarda Braum (10.92%), Maíra Charken (7.82%) and Ariela Carasso (7.54%) — Renata Del Bianco (0.67% to stay) and Fran Almeida (10.58%) were eliminated in the semifinal on 15 December. Prizes: R$2 million and a new BYD car for the winner, R$100,000 for second, R$50,000 for third, R$25,000 for fourth. Full result on the <a href=\"/a-fazenda-18-voting-tally/\">A Fazenda 18 voting tally</a> and the <a href=\"/a-fazenda-18-winner-prediction/\">winner page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Records</p><h2>Notes on the champions</h2><p>Two seasons aired in 2009 (Dado Dolabella, then Karina Bacchi) and there was no season in 2016. Viviane Araújo's Season 5 win came with one of the biggest final vote shares in the show's history, and Jojo Todynho (Season 12) and Rico Melquiades (Season 13) turned wins into huge digital careers. Adriane Galisteu has hosted since Season 13.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More A Fazenda and winners pages</h2><ul><li><a href=\"/a-fazenda-18-voting/\"><strong>A Fazenda 18 voting</strong></a></li><li><a href=\"/big-brother-brasil-winners/\"><strong>Big Brother Brasil winners</strong></a></li><li><a href=\"/bigg-boss-bangla-winner-list/\"><strong>Bigg Boss Bangla winner list</strong></a></li></ul></section>", "faq": [["Who won A Fazenda 17?", "Dudu Camargo won Season 17 (2025), ahead of Duda Wendling."], ["Who won A Fazenda 18?", "Serginho Hondjakoff won Season 18 at the grande final on Thursday 17 December 2026, live on Record, with 73.72% of the final vote, taking R$2 million and a new BYD car. Eduarda Braum was second (10.92%), Maíra Charken third (7.82%) and Ariela Carasso fourth (7.54%); Renata Del Bianco (0.67% to stay) and Fran Almeida (10.58%) were eliminated in the 15 December semifinal."], ["Who won the first A Fazenda?", "Dado Dolabella won Season 1 in 2009, ahead of Danni Carlos."]]}, "bigg-boss-20-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Week</p><h2>BB20 voting list today — finale week pages</h2><p><strong>Finale week is live.</strong> Follow the <a href=\"/bigg-boss-20-voting-week-15/\">Week 15 voting list today</a>, the <a href=\"/bigg-boss-20-voting-trend/\">voting trend today</a> and the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a> (Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors). Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>. Finished shows: <a href=\"/bigg-boss-bangla-winner-list/\">Bangla winner list (Rajveer Dey)</a> · <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 winner Shijin</a> · <a href=\"/a-fazenda-winners-list/\">A Fazenda winners list</a> · <a href=\"/bigg-boss-tamil-winner-list/\">Tamil winner list</a>. Philippines: <a href=\"/pinoy-big-brother-collab-3-voting-tally/\">PBB Collab 3.0 fan vote ranking today</a>.</p></section>", "faq": []}, "bigg-boss-20-finale": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Week</p><h2>BB20 voting list today — finale week pages</h2><p><strong>Finale week is live.</strong> Follow the <a href=\"/bigg-boss-20-voting-week-15/\">Week 15 voting list today</a>, the <a href=\"/bigg-boss-20-voting-trend/\">voting trend today</a> and the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a> (Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors). Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>. Finished shows: <a href=\"/bigg-boss-bangla-winner-list/\">Bangla winner list (Rajveer Dey)</a> · <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 winner Shijin</a> · <a href=\"/a-fazenda-winners-list/\">A Fazenda winners list</a> · <a href=\"/bigg-boss-tamil-winner-list/\">Tamil winner list</a>. Philippines: <a href=\"/pinoy-big-brother-collab-3-voting-tally/\">PBB Collab 3.0 fan vote ranking today</a>.</p></section>", "faq": []}, "bigg-boss-20-voting-trend": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Week</p><h2>BB20 voting list today — finale week pages</h2><p><strong>Finale week is live.</strong> Follow the <a href=\"/bigg-boss-20-voting-week-15/\">Week 15 voting list today</a>, the <a href=\"/bigg-boss-20-voting-trend/\">voting trend today</a> and the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a> (Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors). Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>. Finished shows: <a href=\"/bigg-boss-bangla-winner-list/\">Bangla winner list (Rajveer Dey)</a> · <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 winner Shijin</a> · <a href=\"/a-fazenda-winners-list/\">A Fazenda winners list</a> · <a href=\"/bigg-boss-tamil-winner-list/\">Tamil winner list</a>. Philippines: <a href=\"/pinoy-big-brother-collab-3-voting-tally/\">PBB Collab 3.0 fan vote ranking today</a>.</p></section>", "faq": []}, "pinoy-big-brother-collab-3-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Fan Vote Ranking Today</p><h2>PBB Collab 3.0 fan vote ranking — updated 14 December 2026</h2><p><strong>Fan vote ranking today (14 December 2026):</strong> Daniela Stranner leads the VisitBest fan vote tally for the 4th eviction, ahead of Race Matias, Ronnie Pasamba, Primo Alterado, Bela Arcal and Lexi Gonzales — the dated ranking table is the Open Poll at the top of this page. Fan votes only, never official percentages. Also live: <a href=\"/bigg-boss-20-finale-voting-tally/\">Bigg Boss 20 finale voting tally today</a> and <a href=\"/bigg-boss-20-voting-week-15/\">BB20 Week 15 voting list</a>.</p></section>", "faq": []}, "bigg-boss-malayalam-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Season 8 Result</p><h2>Shijin wins Bigg Boss Malayalam 8 — 13 December 2026</h2><p><strong>Shijin S won Bigg Boss Malayalam 8</strong> at the grand finale on Sunday 13 December 2026, beating Mohammed Azif in the final two to become the first commoner contestant ever to win the show. Kadal Komban (Sreeraj K S) finished third, Neha Fathima fourth and Noby Binu fifth. Full result: <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 finale result page</a>. The greatest-winner Open Poll above keeps its original options as voted.</p></section>", "faq": []}};
 const P613_SLUGS = ["bigg-boss-20-voting-week-15", "bigg-boss-tamil-10-finale-voting-tally", "bigg-boss-telugu-10-finale-voting-tally", "bigg-boss-bangla-winner-list", "bigg-boss-tamil-winner-list", "a-fazenda-winners-list"];
 function renderP613Sections(poll) { const d=P613_DATA[poll.slug]; return d ? d.sections : ""; }
 function renderP613Faq(poll) { const d=P613_DATA[poll.slug]; if(!d||!d.faq||!d.faq.length) return ""; return `<section class="bb-faq"><h2>Frequently Asked Questions</h2>${d.faq.map(([q,a])=>`<div class="bb-faq-item"><h3>${q}</h3><p>${a}</p></div>`).join("")}</section>`; }
@@ -35446,7 +35452,9 @@ export function renderBiggBossPollPage(poll) {
 // Contestants Directory Wiki Page Renderer
 export function renderBiggBossContestantsPage() {
   const statusPill = (c) =>
-    c.removed
+    c.id === "amrapali-dubey"
+      ? '<span class="bb-wiki-nom">EVICTED — FINALE WEEK (SIXTH)</span>'
+      : c.removed
       ? '<span class="bb-wiki-nom">REMOVED — WEEK 6</span>'
       : c.status === "reported-evicted"
       ? '<span class="bb-wiki-nom">REPORTED EVICTED — WEEK 7 (AWAITING ON-AIR CONFIRMATION)</span>'
@@ -35456,7 +35464,7 @@ export function renderBiggBossContestantsPage() {
       ? '<span class="bb-wiki-nom">LEFT THE HOUSE — MEDICAL EXIT (WEEK 11)</span>'
       : c.captain
       ? '<span class="bb-wiki-safe">CAPTAIN</span>'
-      : '<span class="bb-wiki-safe">IN THE HOUSE</span>';
+      : '<span class="bb-wiki-safe">TOP 5 FINALIST</span>';
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
@@ -35466,9 +35474,9 @@ export function renderBiggBossContestantsPage() {
     ${renderPollPills("bigg-boss-20-contestants")}
 
     <header class="bb-hero-section">
-      <div class="bb-hero-badge">👥 6 HOUSEMATES LEFT TODAY · FULL ROSTER OF 18 · UPDATED 13 DECEMBER 2026</div>
-      <h1 class="bb-hero-title">Bigg Boss 20 Contestants — 6 Housemates Left Today, Names With Photos</h1>
-      <p class="bb-hero-lead">Complete, updated directory of every Bigg Boss Season 20 housemate — all 16 originals plus wild cards Manish Goel and Nakul Dhull — with corrected ages where they can be verified, what each housemate was known for before the show, how their journey has actually gone up to Week 14 (early December 2026), and whether they are still in the house. Where a date of birth could not be reliably verified, we say so rather than guessing.</p>
+      <div class="bb-hero-badge">👥 TOP 5 FINALISTS · FULL ROSTER OF 18 · UPDATED 18 DECEMBER 2026</div>
+      <h1 class="bb-hero-title">Bigg Boss 20 Contestants — Top 5 Finalists, Names With Photos</h1>
+      <p class="bb-hero-lead">Complete, updated directory of every Bigg Boss Season 20 housemate — all 16 originals plus wild cards Manish Goel and Nakul Dhull — with corrected ages where they can be verified, what each housemate was known for before the show, how their journey has actually gone into finale week (December 2026), and whether they are still in the house. Where a date of birth could not be reliably verified, we say so rather than guessing.</p>
     </header>
 
     ${bbCoverFigure("/assets/bb20-new/covers/bigg-boss-20-contestants.jpg", "Bigg Boss 20 contestants cover")}
@@ -35476,12 +35484,12 @@ export function renderBiggBossContestantsPage() {
     <section class="bb-status-summary">
       <h2>At a glance — who is still in?</h2>
       <ul>
-        <li><strong>Still in the house (updated 13 December 2026 — six remain):</strong> Qazi Touqeer (Ticket to Finale winner, first confirmed finalist), Tanmay 'Scout' Singh, Gullu (Kushal Tanwar), Yung DSA, Aamrapali Dubey and Arishfa Khan. Kanika Mann was evicted on Saturday 12 December 2026; no eviction follows on Sunday 13 December, and the finale is reported for 20 December 2026 (not officially announced).</li>
-        <li><strong>Evicted (ten):</strong> Rohed Khan (Week 2), Isha Rikhi (Week 3), Rhiti Tiwari (Week 4), Aman Gandhi (Week 6), MC Mary Kom (Week 7), Aasif Khan (Week 8), Love Gill (Week 12), Mahhi Vij (Week 13), Uditi Singh (Week 13), Kanika Mann (Week 14)</li>
+        <li><strong>Top 5 finalists (updated 18 December 2026):</strong> Qazi Touqeer (Ticket to Finale winner, first confirmed finalist), Tanmay 'Scout' Singh, Gullu (Kushal Tanwar), Yung DSA and Arishfa Khan — the only female finalist. Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), finishing sixth; Kanika Mann finished seventh on Saturday 12 December 2026. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors.</li>
+        <li><strong>Evicted (eleven):</strong> Rohed Khan (Week 2), Isha Rikhi (Week 3), Rhiti Tiwari (Week 4), Aman Gandhi (Week 6), MC Mary Kom (Week 7), Aasif Khan (Week 8), Love Gill (Week 12), Mahhi Vij (Week 13), Uditi Singh (Week 13), Kanika Mann (Week 14), Aamrapali Dubey (finale week, sixth)</li>
         <li><strong>Removed by Bigg Boss:</strong> Nakul Dhull (wild card, Week 6)</li>
         <li><strong>Left on medical grounds:</strong> Manish Goel (wild card, Week 11 — a severe leg injury; not a vote eviction)</li>
         <li><strong>Week 13 result:</strong> Mahhi Vij evicted (Episode 91, 5 December 2026) and Uditi Singh evicted (Episode 92, 6 December 2026); Week 12 result: Love Gill evicted (Episode 85, 29 November 2026); Week 13 nominations confirmed in Monday's episode (30 November 2026) — eight nominated, captain Kanika Mann the only one safe</li>
-        <li><strong>Captain:</strong> none announced for Week 14 — Kanika Mann was the season's last captain (27 November 2026 until Family Week, her second captaincy). Seven housemates have captained this season — the full record is on <a href="/bigg-boss-20-captain/">the captain page</a>.</li>
+        <li><strong>Captain:</strong> none in finale week — Kanika Mann was the season's last captain (27 November 2026 until Family Week, her second captaincy; evicted 12 December, seventh). Seven housemates captained this season — the full record is on <a href="/bigg-boss-20-captain/">the captain page</a>.</li>
         <li><strong>Weekend Ka Vaar host:</strong> Karan Johar hosts the episodes on Saturday 5 and Sunday 6 December 2026.</li>
       </ul>
     </section>
@@ -35490,13 +35498,13 @@ export function renderBiggBossContestantsPage() {
       <h2>All 18 housemates at a glance</h2>
       <div class="table-scroll">
         <table class="bb-leaderboard-table">
-          <thead><tr><th>Housemate</th><th>Known for</th><th>Status — Week 14</th></tr></thead>
+          <thead><tr><th>Housemate</th><th>Known for</th><th>Status — Finale Week</th></tr></thead>
           <tbody>
-            ${contestants.map((c) => `<tr><td><strong>${c.name}</strong></td><td>${c.role}</td><td>${c.removed ? "Removed — Week 6" : c.left ? "Left — medical exit, Week 11" : c.evicted ? `Evicted — Week ${c.evictedWeek}` : c.captain ? "In the house — captain (safe in Week 13)" : c.id === "uditi-singh" ? "In the house — nominated in Week 13" : c.seasonNominated ? "In the house — nominated for the rest of the season (Ep 68)" : "In the house"}</td></tr>`).join("")}
+            ${contestants.map((c) => `<tr><td><strong>${c.name}</strong></td><td>${c.role}</td><td>${c.id === "amrapali-dubey" ? "Evicted — finale-week mid-week eviction, sixth (reported 17 December 2026)" : c.removed ? "Removed — Week 6" : c.left ? "Left — medical exit, Week 11" : c.evicted ? `Evicted — Week ${c.evictedWeek}` : c.id === "arishfa-khan" ? "Top 5 finalist — only female finalist" : "Top 5 finalist"}</td></tr>`).join("")}
           </tbody>
         </table>
       </div>
-      <p style="margin-top:1rem;">Full profiles for everyone still playing are on <a href="/bigg-boss-20-contestant-journey/">the contestant journey page</a>; this week's vote is on <a href="/bigg-boss-20-voting-week-14/">the Week 14 voting page</a>.</p>
+      <p style="margin-top:1rem;">Full profiles for the Top 5 finalists are on <a href="/bigg-boss-20-top-5-contestants/">the Top 5 page</a>; the finale fan board is the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>
     </section>
 
     ${renderOpenPollDisclaimer()}
@@ -35526,7 +35534,7 @@ export function renderBiggBossContestantsPage() {
               <strong>Key Highlight:</strong> ${c.highlight}
             </div>
             <div class="bb-wiki-footer">
-              ${c.evicted || c.removed ? `<span class="bb-wiki-status-note">${c.trend}</span>` : `<a href="/bigg-boss-20-voting/" class="bb-wiki-vote-btn">Vote in Open Poll</a>`}
+              ${c.evicted || c.removed || c.id === "amrapali-dubey" ? `<span class="bb-wiki-status-note">${c.trend}</span>` : `<a href="/bigg-boss-20-voting/" class="bb-wiki-vote-btn">Vote in Open Poll</a>`}
             </div>
           </div>
         </article>
