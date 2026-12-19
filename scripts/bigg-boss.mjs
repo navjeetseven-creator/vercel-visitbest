@@ -2629,7 +2629,7 @@ export const polls = [
     leaderNote: "Open Poll leader right now: Daniela Stranner \u2014 fan votes only, never the official result. Raheel Bhyria and Shea Valerio were evicted on 12 December and have been removed from this poll.",
     pollType: "pbb-collab3",
     question: "Who should be saved in the 4th eviction of PBB Collab 3.0?",
-    textOptions: [{"id": "daniela-stranner", "label": "Daniela Stranner", "sub": "Kapamilya · Celebrity · 18 nomination points", "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"}, {"id": "race-matias", "label": "Race Matias", "sub": "Kapamilya · Celebrity · 5 nomination points", "image": "/assets/bb-pbb-collab3/race-matias.webp"}, {"id": "primo-alterado", "label": "Primo Alterado", "sub": "Kapamilya · Regular · Automatically nominated", "image": "/assets/bb-pbb-collab3/primo-alterado.webp"}, {"id": "ronnie-pasamba", "label": "Ronnie Pasamba", "sub": "Kapuso · Regular · 13 nomination points", "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"}, {"id": "lexi-gonzales", "label": "Lexi Gonzales", "sub": "Kapuso · Celebrity · 5 nomination points"}, {"id": "bela-arcal", "label": "Bela Arcal", "sub": "Kapuso · Regular · 4 nomination points", "image": "/assets/bb-pbb-collab3/bela-arcal.webp"}],
+    textOptions: [{"id": "daniela-stranner", "label": "Daniela Stranner", "sub": "Kapamilya · Celebrity · 18 nomination points", "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"}, {"id": "race-matias", "label": "Race Matias", "sub": "Kapamilya · Celebrity · 5 nomination points", "image": "/assets/bb-pbb-collab3/race-matias.webp"}, {"id": "primo-alterado", "label": "Primo Alterado", "sub": "Kapamilya · Regular · Automatically nominated", "image": "/assets/bb-pbb-collab3/primo-alterado.webp"}, {"id": "ronnie-pasamba", "label": "Ronnie Pasamba", "sub": "Kapuso · Regular · 13 nomination points", "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"}, {"id": "lexi-gonzales", "label": "Lexi Gonzales", "sub": "Kapuso · Celebrity · 5 nomination points", "image": "/assets/bb-pbb-collab3/lexi-gonzales.webp" }, {"id": "bela-arcal", "label": "Bela Arcal", "sub": "Kapuso · Regular · 4 nomination points", "image": "/assets/bb-pbb-collab3/bela-arcal.webp"}],
     voteDistribution: {"daniela-stranner": 9120, "race-matias": 7965, "ronnie-pasamba": 7640, "primo-alterado": 6980, "bela-arcal": 5731, "lexi-gonzales": 4310},
     dangerIds: ["lexi-gonzales", "bela-arcal"],
     openedDate: "7 DECEMBER 2026",
@@ -2649,7 +2649,7 @@ export const polls = [
     leaderNote: "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
     pollType: "pbb-collab3",
     question: "Who is your favourite PBB Collab 3.0 housemate?",
-    textOptions: [{"id": "nathan-garcia", "label": "Nathan Garcia", "sub": "Kapamilya · Celebrity · Day 1", "image": "/assets/bb-pbb-collab3/nathan-garcia.webp"}, {"id": "mikee-quintos", "label": "Mikee Quintos", "sub": "Kapuso · Celebrity · Day 1", "image": "/assets/bb-pbb-collab3/mikee-quintos.webp"}, {"id": "primo-alterado", "label": "Primo Alterado", "sub": "Kapamilya · Regular · Day 1", "image": "/assets/bb-pbb-collab3/primo-alterado.webp"}, {"id": "winwyn-marquez", "label": "Winwyn Marquez", "sub": "Kapuso · Celebrity · Day 1", "image": "/assets/bb-pbb-collab3/winwyn-marquez.webp"}, {"id": "gehlee-dangca", "label": "Gehlee Dangca", "sub": "Kapamilya · Celebrity · Day 1", "image": "/assets/bb-pbb-collab3/gehlee-dangca.webp"}, {"id": "lorelaine-sanosa", "label": "Lorelaine Sañosa", "sub": "Kapamilya · Celebrity · Day 23", "image": "/assets/bb-pbb-collab3/lorelaine-sanosa.webp"}, {"id": "race-matias", "label": "Race Matias", "sub": "Kapamilya · Celebrity · Day 30", "image": "/assets/bb-pbb-collab3/race-matias.webp"}, {"id": "bela-arcal", "label": "Bela Arcal", "sub": "Kapuso · Regular · Day 1", "image": "/assets/bb-pbb-collab3/bela-arcal.webp"}, {"id": "allen-ansay", "label": "Allen Ansay", "sub": "Kapuso · Celebrity · Day 23", "image": "/assets/bb-pbb-collab3/allen-ansay.webp"}, {"id": "daniela-stranner", "label": "Daniela Stranner", "sub": "Kapamilya · Celebrity · Day 23", "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"}, {"id": "lans-nagal", "label": "Lans Nagal", "sub": "Kapuso · Regular · Day 1"}, {"id": "anthony-constantino", "label": "Anthony Constantino", "sub": "Kapuso · Celebrity · Day 1", "image": "/assets/bb-pbb-collab3/anthony-constantino.webp"}, {"id": "jeo-ong", "label": "Jeo Ong", "sub": "Kapamilya · Regular · Day 1"}, {"id": "lexi-gonzales", "label": "Lexi Gonzales", "sub": "Kapuso · Celebrity · Day 30"}, {"id": "ronnie-pasamba", "label": "Ronnie Pasamba", "sub": "Kapuso · Regular · Day 23", "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"}, {"id": "eugene-reggio", "label": "Eugene Reggio", "sub": "Kapamilya · Regular · Day 30"}, {"id": "victoria-vargas", "label": "Victoria Vargas", "sub": "Kapamilya · Regular · Day 30"}, {"id": "yza-uy", "label": "Yza Uy", "sub": "Kapuso · Regular · Day 30"}],
+    textOptions: [{"id": "nathan-garcia", "label": "Nathan Garcia", "sub": "Kapamilya · Celebrity · Day 1", "image": "/assets/bb-pbb-collab3/nathan-garcia.webp"}, {"id": "mikee-quintos", "label": "Mikee Quintos", "sub": "Kapuso · Celebrity · Day 1", "image": "/assets/bb-pbb-collab3/mikee-quintos.webp"}, {"id": "primo-alterado", "label": "Primo Alterado", "sub": "Kapamilya · Regular · Day 1", "image": "/assets/bb-pbb-collab3/primo-alterado.webp"}, {"id": "winwyn-marquez", "label": "Winwyn Marquez", "sub": "Kapuso · Celebrity · Day 1", "image": "/assets/bb-pbb-collab3/winwyn-marquez.webp"}, {"id": "gehlee-dangca", "label": "Gehlee Dangca", "sub": "Kapamilya · Celebrity · Day 1", "image": "/assets/bb-pbb-collab3/gehlee-dangca.webp"}, {"id": "lorelaine-sanosa", "label": "Lorelaine Sañosa", "sub": "Kapamilya · Celebrity · Day 23", "image": "/assets/bb-pbb-collab3/lorelaine-sanosa.webp"}, {"id": "race-matias", "label": "Race Matias", "sub": "Kapamilya · Celebrity · Day 30", "image": "/assets/bb-pbb-collab3/race-matias.webp"}, {"id": "bela-arcal", "label": "Bela Arcal", "sub": "Kapuso · Regular · Day 1", "image": "/assets/bb-pbb-collab3/bela-arcal.webp"}, {"id": "allen-ansay", "label": "Allen Ansay", "sub": "Kapuso · Celebrity · Day 23", "image": "/assets/bb-pbb-collab3/allen-ansay.webp"}, {"id": "daniela-stranner", "label": "Daniela Stranner", "sub": "Kapamilya · Celebrity · Day 23", "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"}, {"id": "lans-nagal", "label": "Lans Nagal", "sub": "Kapuso · Regular · Day 1"}, {"id": "anthony-constantino", "label": "Anthony Constantino", "sub": "Kapuso · Celebrity · Day 1", "image": "/assets/bb-pbb-collab3/anthony-constantino.webp"}, {"id": "jeo-ong", "label": "Jeo Ong", "sub": "Kapamilya · Regular · Day 1"}, {"id": "lexi-gonzales", "label": "Lexi Gonzales", "sub": "Kapuso · Celebrity · Day 30", "image": "/assets/bb-pbb-collab3/lexi-gonzales.webp" }, {"id": "ronnie-pasamba", "label": "Ronnie Pasamba", "sub": "Kapuso · Regular · Day 23", "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"}, {"id": "eugene-reggio", "label": "Eugene Reggio", "sub": "Kapamilya · Regular · Day 30"}, {"id": "victoria-vargas", "label": "Victoria Vargas", "sub": "Kapamilya · Regular · Day 30"}, {"id": "yza-uy", "label": "Yza Uy", "sub": "Kapuso · Regular · Day 30"}],
     voteDistribution: {"nathan-garcia": 4214, "mikee-quintos": 3986, "primo-alterado": 3764, "winwyn-marquez": 3402, "gehlee-dangca": 2845, "lorelaine-sanosa": 2690, "race-matias": 2517, "bela-arcal": 2203, "allen-ansay": 1964, "daniela-stranner": 1872, "lans-nagal": 1655, "anthony-constantino": 1508, "jeo-ong": 1240, "lexi-gonzales": 1118, "ronnie-pasamba": 986, "eugene-reggio": 842, "victoria-vargas": 764, "yza-uy": 690},
     dangerIds: [],
     openedDate: "7 DECEMBER 2026",
@@ -2709,7 +2709,7 @@ export const polls = [
     leaderNote: "Open Poll leader right now: Daniela Stranner \u2014 fan votes only, never the official result. Raheel Bhyria and Shea Valerio were evicted on 12 December and have been removed from this tally.",
     pollType: "pbb-collab3",
     question: "Who should be saved in the 4th eviction of PBB Collab 3.0?",
-    textOptions: [{"id": "daniela-stranner", "label": "Daniela Stranner", "sub": "Kapamilya · Celebrity · 18 nomination points", "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"}, {"id": "race-matias", "label": "Race Matias", "sub": "Kapamilya · Celebrity · 5 nomination points", "image": "/assets/bb-pbb-collab3/race-matias.webp"}, {"id": "primo-alterado", "label": "Primo Alterado", "sub": "Kapamilya · Regular · Automatically nominated", "image": "/assets/bb-pbb-collab3/primo-alterado.webp"}, {"id": "ronnie-pasamba", "label": "Ronnie Pasamba", "sub": "Kapuso · Regular · 13 nomination points", "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"}, {"id": "lexi-gonzales", "label": "Lexi Gonzales", "sub": "Kapuso · Celebrity · 5 nomination points"}, {"id": "bela-arcal", "label": "Bela Arcal", "sub": "Kapuso · Regular · 4 nomination points", "image": "/assets/bb-pbb-collab3/bela-arcal.webp"}],
+    textOptions: [{"id": "daniela-stranner", "label": "Daniela Stranner", "sub": "Kapamilya · Celebrity · 18 nomination points", "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"}, {"id": "race-matias", "label": "Race Matias", "sub": "Kapamilya · Celebrity · 5 nomination points", "image": "/assets/bb-pbb-collab3/race-matias.webp"}, {"id": "primo-alterado", "label": "Primo Alterado", "sub": "Kapamilya · Regular · Automatically nominated", "image": "/assets/bb-pbb-collab3/primo-alterado.webp"}, {"id": "ronnie-pasamba", "label": "Ronnie Pasamba", "sub": "Kapuso · Regular · 13 nomination points", "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"}, {"id": "lexi-gonzales", "label": "Lexi Gonzales", "sub": "Kapuso · Celebrity · 5 nomination points", "image": "/assets/bb-pbb-collab3/lexi-gonzales.webp" }, {"id": "bela-arcal", "label": "Bela Arcal", "sub": "Kapuso · Regular · 4 nomination points", "image": "/assets/bb-pbb-collab3/bela-arcal.webp"}],
     voteDistribution: {"daniela-stranner": 5640, "race-matias": 4922, "ronnie-pasamba": 4730, "primo-alterado": 4320, "bela-arcal": 3542, "lexi-gonzales": 2670},
     dangerIds: ["lexi-gonzales", "bela-arcal"],
     openedDate: "9 DECEMBER 2026",
@@ -2732,7 +2732,7 @@ export const polls = [
     leaderNote: "Open Poll leader right now: Lexi Gonzales \u2014 fan votes only, never the official result. This poll now covers the 4th nominations; Raheel Bhyria and Shea Valerio were evicted on 12 December.",
     pollType: "pbb-collab3",
     question: "Who least deserved to be nominated in the 4th round of PBB Collab 3.0?",
-    textOptions: [{"id": "daniela-stranner", "label": "Daniela Stranner", "sub": "Kapamilya · Celebrity · 18 nomination points", "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"}, {"id": "race-matias", "label": "Race Matias", "sub": "Kapamilya · Celebrity · 5 nomination points", "image": "/assets/bb-pbb-collab3/race-matias.webp"}, {"id": "primo-alterado", "label": "Primo Alterado", "sub": "Kapamilya · Regular · Automatically nominated", "image": "/assets/bb-pbb-collab3/primo-alterado.webp"}, {"id": "ronnie-pasamba", "label": "Ronnie Pasamba", "sub": "Kapuso · Regular · 13 nomination points", "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"}, {"id": "lexi-gonzales", "label": "Lexi Gonzales", "sub": "Kapuso · Celebrity · 5 nomination points"}, {"id": "bela-arcal", "label": "Bela Arcal", "sub": "Kapuso · Regular · 4 nomination points", "image": "/assets/bb-pbb-collab3/bela-arcal.webp"}],
+    textOptions: [{"id": "daniela-stranner", "label": "Daniela Stranner", "sub": "Kapamilya · Celebrity · 18 nomination points", "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"}, {"id": "race-matias", "label": "Race Matias", "sub": "Kapamilya · Celebrity · 5 nomination points", "image": "/assets/bb-pbb-collab3/race-matias.webp"}, {"id": "primo-alterado", "label": "Primo Alterado", "sub": "Kapamilya · Regular · Automatically nominated", "image": "/assets/bb-pbb-collab3/primo-alterado.webp"}, {"id": "ronnie-pasamba", "label": "Ronnie Pasamba", "sub": "Kapuso · Regular · 13 nomination points", "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"}, {"id": "lexi-gonzales", "label": "Lexi Gonzales", "sub": "Kapuso · Celebrity · 5 nomination points", "image": "/assets/bb-pbb-collab3/lexi-gonzales.webp" }, {"id": "bela-arcal", "label": "Bela Arcal", "sub": "Kapuso · Regular · 4 nomination points", "image": "/assets/bb-pbb-collab3/bela-arcal.webp"}],
     voteDistribution: {"lexi-gonzales": 4210, "bela-arcal": 3865, "primo-alterado": 3420, "race-matias": 2985, "ronnie-pasamba": 2540, "daniela-stranner": 1875},
     dangerIds: [],
     openedDate: "9 DECEMBER 2026",
@@ -2905,7 +2905,7 @@ export const polls = [
     leaderNote: "Open Poll leader right now: Luiz Ejlli — fan votes only, never the official result",
     pollType: "bbva6",
     question: "Which past winner would you want back in the Big Brother VIP Albania house?",
-    textOptions: [{"id": "luiz-ejlli", "label": "Luiz Ejlli", "sub": "Winner, Season 2 (2022–23)", "image": "/assets/bb-albania6/luiz-ejlli.webp"}, {"id": "gjesti-kelmendi", "label": "Besart “Gjesti” Kelmendi", "sub": "Winner, Season 4 (2024–25)", "image": "/assets/bb-albania6/gjesti-kelmendi.webp"}, {"id": "ilir-shaqiri", "label": "Ilir Shaqiri", "sub": "Winner, Season 1 (2021–22)", "image": "/assets/bb-albania6/ilir-shaqiri.webp"}, {"id": "selin-bollati", "label": "Selin Bollati", "sub": "Winner, Season 5 (2025–26)", "image": "/assets/bb-albania6/selin-bollati.webp"}, {"id": "egla-ceno", "label": "Egla Ceno", "sub": "Winner, Season 3 (2024)"}],
+    textOptions: [{"id": "luiz-ejlli", "label": "Luiz Ejlli", "sub": "Winner, Season 2 (2022–23)", "image": "/assets/bb-albania6/luiz-ejlli.webp"}, {"id": "gjesti-kelmendi", "label": "Besart “Gjesti” Kelmendi", "sub": "Winner, Season 4 (2024–25)", "image": "/assets/bb-albania6/gjesti-kelmendi.webp"}, {"id": "ilir-shaqiri", "label": "Ilir Shaqiri", "sub": "Winner, Season 1 (2021–22)", "image": "/assets/bb-albania6/ilir-shaqiri.webp"}, {"id": "selin-bollati", "label": "Selin Bollati", "sub": "Winner, Season 5 (2025–26)", "image": "/assets/bb-albania6/selin-bollati.webp"}, {"id": "egla-ceno", "label": "Egla Ceno", "sub": "Winner, Season 3 (2024)", "image": "/assets/bb-albania6/egla-ceno.webp" }],
     voteDistribution: {"luiz-ejlli": 10240, "gjesti-kelmendi": 7845, "ilir-shaqiri": 6230, "selin-bollati": 5415, "egla-ceno": 4685},
     dangerIds: [],
     openedDate: "7 DECEMBER 2026",
@@ -2925,7 +2925,7 @@ export const polls = [
     leaderNote: "Open Poll leader right now: Luiz Ejlli — fan votes only, never the official result",
     pollType: "bbva6",
     question: "Who is the greatest Big Brother VIP Albania winner so far?",
-    textOptions: [{"id": "luiz-ejlli", "label": "Luiz Ejlli", "sub": "Season 2 winner · 134 days · beat Krist Aliaj Dragot", "image": "/assets/bb-albania6/luiz-ejlli.webp"}, {"id": "gjesti-kelmendi", "label": "Besart “Gjesti” Kelmendi", "sub": "Season 4 winner · 120 days · beat Rozana Radi", "image": "/assets/bb-albania6/gjesti-kelmendi.webp"}, {"id": "ilir-shaqiri", "label": "Ilir Shaqiri", "sub": "Season 1 winner · 137 days · beat Donald Veshaj", "image": "/assets/bb-albania6/ilir-shaqiri.webp"}, {"id": "selin-bollati", "label": "Selin Bollati", "sub": "Season 5 winner · 120 days · beat Miri Shahini", "image": "/assets/bb-albania6/selin-bollati.webp"}, {"id": "egla-ceno", "label": "Egla Ceno", "sub": "Season 3 winner · 134 days · beat Julian Deda"}],
+    textOptions: [{"id": "luiz-ejlli", "label": "Luiz Ejlli", "sub": "Season 2 winner · 134 days · beat Krist Aliaj Dragot", "image": "/assets/bb-albania6/luiz-ejlli.webp"}, {"id": "gjesti-kelmendi", "label": "Besart “Gjesti” Kelmendi", "sub": "Season 4 winner · 120 days · beat Rozana Radi", "image": "/assets/bb-albania6/gjesti-kelmendi.webp"}, {"id": "ilir-shaqiri", "label": "Ilir Shaqiri", "sub": "Season 1 winner · 137 days · beat Donald Veshaj", "image": "/assets/bb-albania6/ilir-shaqiri.webp"}, {"id": "selin-bollati", "label": "Selin Bollati", "sub": "Season 5 winner · 120 days · beat Miri Shahini", "image": "/assets/bb-albania6/selin-bollati.webp"}, {"id": "egla-ceno", "label": "Egla Ceno", "sub": "Season 3 winner · 134 days · beat Julian Deda", "image": "/assets/bb-albania6/egla-ceno.webp" }],
     voteDistribution: {"luiz-ejlli": 11285, "gjesti-kelmendi": 6930, "ilir-shaqiri": 5875, "selin-bollati": 5210, "egla-ceno": 4420},
     dangerIds: [],
     openedDate: "7 DECEMBER 2026",
@@ -2965,7 +2965,7 @@ export const polls = [
     leaderNote: "Open Poll leader right now: Pipi Estrada — the nominado fans most want evicted; Carlos Corbacho was the expulsado on 10 December and the poll now covers the four current nominados (Pipi, Lía, Gianmarco, Raquel Mosquera). Fan votes only, never the official result",
     pollType: "ghvip9",
     question: "Who should be evicted (expulsado) from Gran Hermano VIP 9 this week?",
-    textOptions: [{"id":"pipi-estrada","label":"Pipi Estrada","sub":"Nominado by the briefcase swap — Raquel Bollo replaced Náyades with him","image":"/assets/bb-ghvip9/pipi-estrada.webp"}, {"id":"raquel-mosquera","label":"Raquel Mosquera","sub":"Nominada — first saved in round 1, now facing the vote","image":"/assets/bb-ghvip9/raquel-mosquera.webp"}, {"id":"lia-romero","label":"Lía Romero","sub":"Nominada — surprise launch-night entry, nurse & model"}, {"id":"gianmarco-onestini","label":"Gianmarco Onestini","sub":"Nominado — won the first eviction duel, the favourite in danger","image":"/assets/bb-ghvip9/gianmarco-onestini.webp"}],
+    textOptions: [{"id":"pipi-estrada","label":"Pipi Estrada","sub":"Nominado by the briefcase swap — Raquel Bollo replaced Náyades with him","image":"/assets/bb-ghvip9/pipi-estrada.webp"}, {"id":"raquel-mosquera","label":"Raquel Mosquera","sub":"Nominada — first saved in round 1, now facing the vote","image":"/assets/bb-ghvip9/raquel-mosquera.webp"}, {"id":"lia-romero","label":"Lía Romero","sub":"Nominada — surprise launch-night entry, nurse & model", "image": "/assets/bb-ghvip9/lia-romero.webp" }, {"id":"gianmarco-onestini","label":"Gianmarco Onestini","sub":"Nominado — won the first eviction duel, the favourite in danger","image":"/assets/bb-ghvip9/gianmarco-onestini.webp"}],
     voteDistribution: {"pipi-estrada": 7840, "raquel-mosquera": 6210, "lia-romero": 5130, "gianmarco-onestini": 3960},
     dangerIds: ["pipi-estrada"],
     openedDate: "8 DECEMBER 2026",
@@ -2985,7 +2985,7 @@ export const polls = [
     leaderNote: "Open Poll leader right now: Gianmarco Onestini — Paloma González (walked 8 December) and Carlos Corbacho (expulsado 10 December) have been removed; the 11 remaining housemates are listed. Fan votes only, never the official result",
     pollType: "ghvip9",
     question: "Who is your favourite Gran Hermano VIP 9 housemate?",
-    textOptions: [{"id":"gianmarco-onestini","label":"Gianmarco Onestini","sub":"Italian reality star · nominado this week","image":"/assets/bb-ghvip9/gianmarco-onestini.webp"}, {"id":"karmele-marchante","label":"Karmele Marchante","sub":"Journalist · the edition's veteran at 80","image":"/assets/bb-ghvip9/karmele-marchante.webp"}, {"id":"raquel-bollo","label":"Raquel Bollo","sub":"TV collaborator · holds the maletín","image":"/assets/bb-ghvip9/raquel-bollo.webp"}, {"id":"arturo-requejo","label":"Arturo Requejo","sub":"GH 11 alumnus · secretly saved in round 2","image":"/assets/bb-ghvip9/arturo-requejo.webp"}, {"id":"raquel-mosquera","label":"Raquel Mosquera","sub":"Hairdresser · nominada this week","image":"/assets/bb-ghvip9/raquel-mosquera.webp"}, {"id":"pipi-estrada","label":"Pipi Estrada","sub":"Sports journalist · nominado by the briefcase swap","image":"/assets/bb-ghvip9/pipi-estrada.webp"}, {"id":"nacho-de-borbon","label":"Nacho de Borbón","sub":"Model · surprise launch-night entry","image":"/assets/bb-ghvip9/nacho-de-borbon.webp"}, {"id":"katrin-ortega","label":"Katrin Ortega","sub":"Mayor of Parauta · left the PSOE to enter","image":"/assets/bb-ghvip9/katrin-ortega.webp"}, {"id":"robert-mendoza","label":"Robert Mendoza","sub":"Violinist · survived the 10 December eviction vote","image":"/assets/bb-ghvip9/robert-mendoza.webp"}, {"id":"nayades-lospitao","label":"Náyades Lospitao","sub":"Law graduate · saved by the briefcase swap","image":"/assets/bb-ghvip9/nayades-lospitao.webp"}, {"id":"lia-romero","label":"Lía Romero","sub":"Nurse & model · nominada this week"}],
+    textOptions: [{"id":"gianmarco-onestini","label":"Gianmarco Onestini","sub":"Italian reality star · nominado this week","image":"/assets/bb-ghvip9/gianmarco-onestini.webp"}, {"id":"karmele-marchante","label":"Karmele Marchante","sub":"Journalist · the edition's veteran at 80","image":"/assets/bb-ghvip9/karmele-marchante.webp"}, {"id":"raquel-bollo","label":"Raquel Bollo","sub":"TV collaborator · holds the maletín","image":"/assets/bb-ghvip9/raquel-bollo.webp"}, {"id":"arturo-requejo","label":"Arturo Requejo","sub":"GH 11 alumnus · secretly saved in round 2","image":"/assets/bb-ghvip9/arturo-requejo.webp"}, {"id":"raquel-mosquera","label":"Raquel Mosquera","sub":"Hairdresser · nominada this week","image":"/assets/bb-ghvip9/raquel-mosquera.webp"}, {"id":"pipi-estrada","label":"Pipi Estrada","sub":"Sports journalist · nominado by the briefcase swap","image":"/assets/bb-ghvip9/pipi-estrada.webp"}, {"id":"nacho-de-borbon","label":"Nacho de Borbón","sub":"Model · surprise launch-night entry","image":"/assets/bb-ghvip9/nacho-de-borbon.webp"}, {"id":"katrin-ortega","label":"Katrin Ortega","sub":"Mayor of Parauta · left the PSOE to enter","image":"/assets/bb-ghvip9/katrin-ortega.webp"}, {"id":"robert-mendoza","label":"Robert Mendoza","sub":"Violinist · survived the 10 December eviction vote","image":"/assets/bb-ghvip9/robert-mendoza.webp"}, {"id":"nayades-lospitao","label":"Náyades Lospitao","sub":"Law graduate · saved by the briefcase swap","image":"/assets/bb-ghvip9/nayades-lospitao.webp"}, {"id":"lia-romero","label":"Lía Romero","sub":"Nurse & model · nominada this week", "image": "/assets/bb-ghvip9/lia-romero.webp" }],
     voteDistribution: {"gianmarco-onestini": 3760, "karmele-marchante": 3415, "raquel-bollo": 3080, "arturo-requejo": 2745, "raquel-mosquera": 2460, "pipi-estrada": 2230, "nacho-de-borbon": 1985, "katrin-ortega": 1760, "robert-mendoza": 1545, "nayades-lospitao": 1340, "lia-romero": 940},
     dangerIds: [],
     openedDate: "8 DECEMBER 2026",
@@ -3065,7 +3065,7 @@ export const polls = [
     leaderNote: "Open Poll leader: Sérgio Hondjakoff — and the official winner too: Serginho took 73.72% of the final vote at the grande final on 17 December 2026, ahead of Eduarda Braum (10.92%), Maíra Charken (7.82%) and Ariela Carasso (7.54%). Renata Del Bianco (0.67% to stay) and Fran Almeida (10.58%) were eliminated in the semifinal on 15 December, after Mayk Leão and Tina Calamba on 14 December — the poll above keeps its original options and standings exactly as readers voted, eliminated names included. Fan votes only, never the official R7 result.",
     pollType: "fazenda18",
     question: "Turbo endgame: who do you want to STAY in A Fazenda 18?",
-    textOptions: [{"id":"sergio-hondjakoff","label":"Sérgio Hondjakoff","sub":"Serginho — the enquete favourite heading into the turbo Roças","image":"/assets/bb-fazenda18/serginho-hondjakoff.webp"}, {"id":"maira-charken","label":"Maíra Charken","sub":"Stayed in the 12th Roça · topped the 11th Roça save with 37.78%","image":"/assets/bb-fazenda18/maira-charken.webp"}, {"id":"ariela-carasso","label":"Ariela Carasso","sub":"Stayed in the 12th Roça · survived two straight Roças","image":"/assets/bb-fazenda18/ariela-carasso.webp"}, {"id":"alfredo-amaral","label":"Alfredo Amaral","sub":"Serginho's closest ally · former Fazendeiro","image":"/assets/bb-fazenda18/alfredo-amaral.webp"}, {"id":"eduarda-braum","label":"Eduarda Braum","sub":"Duda — survived three Roças","image":"/assets/bb-fazenda18/eduarda-braum.webp"}, {"id":"fran-almeida","label":"Fran Almeida","sub":"Fran Grossi — topped a recent Roça partial with 48.5%","image":"/assets/bb-fazenda18/fran-almeida.webp"}, {"id":"mayk-leao","label":"Mayk Leão","sub":"Won the last Prova do Fazendeiro · never faced a public vote yet","image":"/assets/bb-fazenda18/mayk-leao.webp"}, {"id":"darlin-ferrattry","label":"Darlin Ferrattry","sub":"The house's biggest late-game fighter","image":"/assets/bb-fazenda18/darlin-ferrattry.webp"}, {"id":"tina-calamba","label":"Tina Calamba","sub":"Quiet game, still standing in the Top 10","image":"/assets/bb-fazenda18/tina-calamba.webp"}, {"id":"renata-del-bianco","label":"Renata Del Bianco","sub":"Former Fazendeira · lowest in the favouritism enquetes"}],
+    textOptions: [{"id":"sergio-hondjakoff","label":"Sérgio Hondjakoff","sub":"Serginho — the enquete favourite heading into the turbo Roças","image":"/assets/bb-fazenda18/serginho-hondjakoff.webp"}, {"id":"maira-charken","label":"Maíra Charken","sub":"Stayed in the 12th Roça · topped the 11th Roça save with 37.78%","image":"/assets/bb-fazenda18/maira-charken.webp"}, {"id":"ariela-carasso","label":"Ariela Carasso","sub":"Stayed in the 12th Roça · survived two straight Roças","image":"/assets/bb-fazenda18/ariela-carasso.webp"}, {"id":"alfredo-amaral","label":"Alfredo Amaral","sub":"Serginho's closest ally · former Fazendeiro","image":"/assets/bb-fazenda18/alfredo-amaral.webp"}, {"id":"eduarda-braum","label":"Eduarda Braum","sub":"Duda — survived three Roças","image":"/assets/bb-fazenda18/eduarda-braum.webp"}, {"id":"fran-almeida","label":"Fran Almeida","sub":"Fran Grossi — topped a recent Roça partial with 48.5%","image":"/assets/bb-fazenda18/fran-almeida.webp"}, {"id":"mayk-leao","label":"Mayk Leão","sub":"Won the last Prova do Fazendeiro · never faced a public vote yet","image":"/assets/bb-fazenda18/mayk-leao.webp"}, {"id":"darlin-ferrattry","label":"Darlin Ferrattry","sub":"The house's biggest late-game fighter","image":"/assets/bb-fazenda18/darlin-ferrattry.webp"}, {"id":"tina-calamba","label":"Tina Calamba","sub":"Quiet game, still standing in the Top 10","image":"/assets/bb-fazenda18/tina-calamba.webp"}, {"id":"renata-del-bianco","label":"Renata Del Bianco","sub":"Former Fazendeira · lowest in the favouritism enquetes", "image": "/assets/bb-fazenda18/renata-del-bianco.webp" }],
     voteDistribution: {"sergio-hondjakoff": 8940, "maira-charken": 6210, "ariela-carasso": 5730, "alfredo-amaral": 3980, "eduarda-braum": 3420, "fran-almeida": 2960, "mayk-leao": 2410, "darlin-ferrattry": 1870, "tina-calamba": 1430, "renata-del-bianco": 1050},
     dangerIds: ["renata-del-bianco"],
     openedDate: "8 DECEMBER 2026",
@@ -3405,7 +3405,7 @@ export const polls = [
     leaderNote: "Open Poll leader: Sérgio Hondjakoff — the official winner as well, with 73.72% of the final vote on 17 December 2026. Eduarda Braum finished second (10.92%), Maíra Charken third (7.82%) and Ariela Carasso fourth (7.54%). Renata Del Bianco (0.67% to stay) and Fran Almeida (10.58%) were eliminated in the semifinal on 15 December, after Mayk Leão and Tina Calamba on 14 December — the poll keeps its original options and standings as voted, eliminated names included. Fan votes only, never the official R7 result.",
     pollType: "fazenda18",
     question: "Who will WIN A Fazenda 18?",
-    textOptions: [{"id":"sergio-hondjakoff","label":"Sérgio Hondjakoff","sub":"The enquete favourite — 62.30% in Notícias da TV's favouritism poll","image":"/assets/bb-fazenda18/serginho-hondjakoff.webp"}, {"id":"alfredo-amaral","label":"Alfredo Amaral","sub":"Serginho's closest ally · former Fazendeiro","image":"/assets/bb-fazenda18/alfredo-amaral.webp"}, {"id":"eduarda-braum","label":"Eduarda Braum","sub":"Survived three Roças","image":"/assets/bb-fazenda18/eduarda-braum.webp"}, {"id":"fran-almeida","label":"Fran Almeida","sub":"Topped a recent Roça partial with 48.5%","image":"/assets/bb-fazenda18/fran-almeida.webp"}, {"id":"maira-charken","label":"Maíra Charken","sub":"Stayed in the 12th Roça · top saver in Votalhada's consolidation","image":"/assets/bb-fazenda18/maira-charken.webp"}, {"id":"ariela-carasso","label":"Ariela Carasso","sub":"Stayed in the 12th Roça · survived two straight Roças","image":"/assets/bb-fazenda18/ariela-carasso.webp"}, {"id":"darlin-ferrattry","label":"Darlin Ferrattry","sub":"The house's biggest late-game fighter","image":"/assets/bb-fazenda18/darlin-ferrattry.webp"}, {"id":"tina-calamba","label":"Tina Calamba","sub":"Quiet game, still standing in the Top 10","image":"/assets/bb-fazenda18/tina-calamba.webp"}, {"id":"mayk-leao","label":"Mayk Leão","sub":"Won the last Prova do Fazendeiro · 4.84% in the favouritism enquete","image":"/assets/bb-fazenda18/mayk-leao.webp"}, {"id":"renata-del-bianco","label":"Renata Del Bianco","sub":"Former Fazendeira"}],
+    textOptions: [{"id":"sergio-hondjakoff","label":"Sérgio Hondjakoff","sub":"The enquete favourite — 62.30% in Notícias da TV's favouritism poll","image":"/assets/bb-fazenda18/serginho-hondjakoff.webp"}, {"id":"alfredo-amaral","label":"Alfredo Amaral","sub":"Serginho's closest ally · former Fazendeiro","image":"/assets/bb-fazenda18/alfredo-amaral.webp"}, {"id":"eduarda-braum","label":"Eduarda Braum","sub":"Survived three Roças","image":"/assets/bb-fazenda18/eduarda-braum.webp"}, {"id":"fran-almeida","label":"Fran Almeida","sub":"Topped a recent Roça partial with 48.5%","image":"/assets/bb-fazenda18/fran-almeida.webp"}, {"id":"maira-charken","label":"Maíra Charken","sub":"Stayed in the 12th Roça · top saver in Votalhada's consolidation","image":"/assets/bb-fazenda18/maira-charken.webp"}, {"id":"ariela-carasso","label":"Ariela Carasso","sub":"Stayed in the 12th Roça · survived two straight Roças","image":"/assets/bb-fazenda18/ariela-carasso.webp"}, {"id":"darlin-ferrattry","label":"Darlin Ferrattry","sub":"The house's biggest late-game fighter","image":"/assets/bb-fazenda18/darlin-ferrattry.webp"}, {"id":"tina-calamba","label":"Tina Calamba","sub":"Quiet game, still standing in the Top 10","image":"/assets/bb-fazenda18/tina-calamba.webp"}, {"id":"mayk-leao","label":"Mayk Leão","sub":"Won the last Prova do Fazendeiro · 4.84% in the favouritism enquete","image":"/assets/bb-fazenda18/mayk-leao.webp"}, {"id":"renata-del-bianco","label":"Renata Del Bianco","sub":"Former Fazendeira", "image": "/assets/bb-fazenda18/renata-del-bianco.webp" }],
     voteDistribution: {"sergio-hondjakoff": 13500, "alfredo-amaral": 4200, "eduarda-braum": 3400, "fran-almeida": 2900, "maira-charken": 2100, "ariela-carasso": 1700, "darlin-ferrattry": 950, "tina-calamba": 800, "mayk-leao": 700, "renata-del-bianco": 550},
     dangerIds: [],
     openedDate: "8 DECEMBER 2026",
@@ -4404,8 +4404,7 @@ export const polls = [
     {
       "id": "egla-ceno",
       "label": "Egla Ceno",
-      "sub": "Season 3 winner · 2024"
-    }
+      "sub": "Season 3 winner · 2024", "image": "/assets/bb-albania6/egla-ceno.webp" }
   ],
   "voteDistribution": {
     "luiz-ejlli": 6420,
@@ -4502,8 +4501,7 @@ export const polls = [
     {
       "id": "egla-ceno",
       "label": "Egla Ceno",
-      "sub": "Season 3 winner · 2024"
-    }
+      "sub": "Season 3 winner · 2024", "image": "/assets/bb-albania6/egla-ceno.webp" }
   ],
   "voteDistribution": {
     "gjesti-kelmendi": 7115,
@@ -4600,8 +4598,7 @@ export const polls = [
     {
       "id": "egla-ceno",
       "label": "Egla Ceno",
-      "sub": "Season 3 winner · 2024"
-    }
+      "sub": "Season 3 winner · 2024", "image": "/assets/bb-albania6/egla-ceno.webp" }
   ],
   "voteDistribution": {
     "luiz-ejlli": 6035,
@@ -5675,8 +5672,7 @@ export const polls = [
     {
       "id": "lia-romero",
       "label": "Lía Romero",
-      "sub": "Nominada — surprise launch-night entry, nurse & model"
-    },
+      "sub": "Nominada — surprise launch-night entry, nurse & model", "image": "/assets/bb-ghvip9/lia-romero.webp" },
     {
       "id": "gianmarco-onestini",
       "label": "Gianmarco Onestini",
@@ -5878,8 +5874,7 @@ export const polls = [
     {
       "id": "renata-del-bianco",
       "label": "Renata Del Bianco",
-      "sub": "Former Fazendeira · lowest in the favouritism enquetes"
-    }
+      "sub": "Former Fazendeira · lowest in the favouritism enquetes", "image": "/assets/bb-fazenda18/renata-del-bianco.webp" }
   ],
   "voteDistribution": {
     "sergio-hondjakoff": 6068,
@@ -6364,8 +6359,7 @@ export const polls = [
     {
       "id": "lexi-gonzales",
       "label": "Lexi Gonzales",
-      "sub": "Kapuso · Celebrity · 5 nomination points"
-    },
+      "sub": "Kapuso · Celebrity · 5 nomination points", "image": "/assets/bb-pbb-collab3/lexi-gonzales.webp" },
     {
       "id": "bela-arcal",
       "label": "Bela Arcal",
@@ -8745,43 +8739,35 @@ export const polls = [
     {
       "id": "the-greatest-showdown",
       "label": "The Greatest Showdown",
-      "sub": ""
-    },
+      "sub": "", "image": "/assets/bb-mmff2026/vice-ganda.webp" },
     {
       "id": "2nd-miracle-in-cell-no-7",
       "label": "2nd Miracle in Cell No. 7",
-      "sub": ""
-    },
+      "sub": "", "image": "/assets/bb-mmff2026/aga-muhlach.webp" },
     {
       "id": "haunted-carnival",
       "label": "Haunted Carnival",
-      "sub": ""
-    },
+      "sub": "", "image": "/assets/bb-mmff2026/julia-barretto.webp" },
     {
       "id": "a-perfect-marriage",
       "label": "A Perfect Marriage",
-      "sub": ""
-    },
+      "sub": "", "image": "/assets/bb-mmff2026/kim-chiu.webp" },
     {
       "id": "amir",
       "label": "Amir",
-      "sub": ""
-    },
+      "sub": "", "image": "/assets/bb-mmff2026/dennis-trillo.webp" },
     {
       "id": "little-hope",
       "label": "Little Hope",
-      "sub": ""
-    },
+      "sub": "", "image": "/assets/bb-mmff2026/yassi-pressman.webp" },
     {
       "id": "los-salvajes-bravos",
       "label": "Los Salvajes Bravos",
-      "sub": ""
-    },
+      "sub": "", "image": "/assets/bb-mmff2026/ruru-madrid.webp" },
     {
       "id": "seeds-of-peace",
       "label": "Seeds of Peace",
-      "sub": ""
-    }
+      "sub": "", "image": "/assets/bb-mmff2026/zaijian-jaranilla.webp" }
   ],
   "voteDistribution": {
     "the-greatest-showdown": 3420,
@@ -9162,8 +9148,7 @@ export const polls = [
     {
       "id": "chris-gayle",
       "label": "Chris Gayle",
-      "sub": "West Indies · Universe Boss"
-    },
+      "sub": "West Indies · Universe Boss", "image": "/assets/bb-cricketer/chris-gayle.webp" },
     {
       "id": "jos-buttler",
       "label": "Jos Buttler",
@@ -9326,8 +9311,7 @@ export const polls = [
     {
       "id": "vijay",
       "label": "Vijay",
-      "sub": "Ormax #3 · Tamil cinema"
-    },
+      "sub": "Ormax #3 · Tamil cinema", "image": "/assets/bb-actorindia/vijay.webp" },
     {
       "id": "allu-arjun",
       "label": "Allu Arjun",
@@ -10324,8 +10308,7 @@ export const polls = [
     {
       "id": "lexi-gonzales",
       "label": "Lexi Gonzales",
-      "sub": "Kapuso · 5 nomination points (4th round)"
-    },
+      "sub": "Kapuso · 5 nomination points (4th round)", "image": "/assets/bb-pbb-collab3/lexi-gonzales.webp" },
     {
       "id": "bela-arcal",
       "label": "Bela Arcal",
@@ -36277,6 +36260,16 @@ export const css = `
   color: var(--muted);
   margin: 0;
 }
+
+/* Pack 639: raw content tables (fan-war/event sections) */
+.bb-page table:not(.bb-leaderboard-table) { width:100%; border-collapse:collapse; margin:1rem 0 1.5rem; font-size:0.92rem; display:block; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.bb-page table:not(.bb-leaderboard-table) thead th { background:#0f2040; color:#fff; padding:0.7rem 0.9rem; text-align:left; font-weight:800; border:1px solid #0f2040; white-space:nowrap; }
+.bb-page table:not(.bb-leaderboard-table) td { padding:0.65rem 0.9rem; border:1px solid #d9dee8; vertical-align:top; line-height:1.45; min-width:120px; }
+.bb-page table:not(.bb-leaderboard-table) td:first-child { min-width:140px; }
+.bb-page table:not(.bb-leaderboard-table) tbody tr:nth-child(even) td { background:#f6f8fc; }
+.bb-page table:not(.bb-leaderboard-table) td strong { color:var(--ink-strong,#0f2040); }
+@media (max-width:640px){ .bb-page table:not(.bb-leaderboard-table){font-size:0.85rem} .bb-page table:not(.bb-leaderboard-table) td,.bb-page table:not(.bb-leaderboard-table) thead th{padding:0.55rem 0.65rem} }
+
 .bb-leaderboard-table {
   width: 100%;
   border-collapse: collapse;
