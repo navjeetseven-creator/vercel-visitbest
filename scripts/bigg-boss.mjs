@@ -2702,11 +2702,11 @@ export const polls = [
   {
     slug: "pinoy-big-brother-collab-3-voting-tally",
     image: "/assets/bb-pbb-collab3/cover-tally.jpg",
-    title: "PBB Collab 3.0 Fan Vote Ranking Today (19 Dec) — 4th Eviction Night, Daniela Leads Fan Vote Tally | VisitBest",
-    h1: "PBB Collab 3.0 Fan Vote Tally — Ranking Today: Daniela, Race, Primo, Ronnie, Lexi & Bela Nominated",
-    lead: "Updated Saturday 19 December 2026: it is 4th eviction night (Saturday 6:15 PM PHT on GMA/Kapuso Stream). The official blind tally as of 18 December, 5 PM showed anonymous Kapuso shares of 72.30%, 19.27% and 8.43%, and Kapamilya shares of 45.59%, 35.03% and 19.39% — names are not attached to those percentages. The 4th nominations are in. Daniela Stranner (18 points) and Ronnie Pasamba (13) lead the nomination points, and the six housemates facing the 4th eviction are Daniela Stranner, Race Matias and Primo Alterado for Kapamilya, and Ronnie Pasamba, Lexi Gonzales and Bela Arcal for Kapuso — Primo automatically nominated after twice discussing nominations. Gehlee Dangca and Lans Nagal won Ligtask immunity. This fan vote tally board below is the VisitBest Open Poll ranking — fan votes on this page, never the official Maya result — following the 3rd eviction on 12 December, when Raheel Bhyria (27.38% to save) and Shea Valerio (24.57%) left and eighteen housemates remained. Vote to save your favourite in the fan poll, and check the Kapuso vs Kapamilya split below.",
-    heroBadge: "PBB COLLAB 3.0 · FAN VOTE TALLY · 4TH EVICTION NIGHT 19 DEC 2026",
-    leaderNote: "Open Poll leader right now: Daniela Stranner \u2014 fan votes only, never the official result. Raheel Bhyria and Shea Valerio were evicted on 12 December and have been removed from this tally.",
+    title: "PBB Collab 3.0 4th Eviction Result — Daniela Stranner & Ronnie Pasamba Evicted (19 Dec) | VisitBest",
+    h1: "PBB Collab 3.0 4th Eviction Result — Daniela & Ronnie Evicted, 16 Housemates Remain",
+    lead: "Updated Sunday 20 December 2026: Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction night on Saturday 19 December 2026. Daniela received 19.12% of the Kapamilya vote to save and Ronnie 6.6% of the Kapuso vote — the lowest in each group. Bela Arcal (73.81%) and Lexi Gonzales (19.59%) were saved for Kapuso; Primo Alterado (41.23%) and Race Matias (39.66%) were saved for Kapamilya. Sixteen housemates remain. A 5th eviction date had not been announced as of this update. The fan vote tally board below is the VisitBest Open Poll ranking exactly as readers voted — fan sentiment only, never the official Maya result — and its options stay unchanged until the next round is announced.",
+    heroBadge: "PBB COLLAB 3.0 · 4TH EVICTION RESULT · DANIELA & RONNIE EVICTED 19 DEC 2026",
+    leaderNote: "Result: Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) were evicted on 19 December — the Open Poll board below stays exactly as readers voted, fan sentiment only, never the official result.",
     pollType: "pbb-collab3",
     question: "Who should be saved in the 4th eviction of PBB Collab 3.0?",
     textOptions: [{"id": "daniela-stranner", "label": "Daniela Stranner", "sub": "Kapamilya · Celebrity · 18 nomination points", "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"}, {"id": "race-matias", "label": "Race Matias", "sub": "Kapamilya · Celebrity · 5 nomination points", "image": "/assets/bb-pbb-collab3/race-matias.webp"}, {"id": "primo-alterado", "label": "Primo Alterado", "sub": "Kapamilya · Regular · Automatically nominated", "image": "/assets/bb-pbb-collab3/primo-alterado.webp"}, {"id": "ronnie-pasamba", "label": "Ronnie Pasamba", "sub": "Kapuso · Regular · 13 nomination points", "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"}, {"id": "lexi-gonzales", "label": "Lexi Gonzales", "sub": "Kapuso · Celebrity · 5 nomination points", "image": "/assets/bb-pbb-collab3/lexi-gonzales.webp" }, {"id": "bela-arcal", "label": "Bela Arcal", "sub": "Kapuso · Regular · 4 nomination points", "image": "/assets/bb-pbb-collab3/bela-arcal.webp"}],
@@ -2715,7 +2715,7 @@ export const polls = [
     openedDate: "9 DECEMBER 2026",
     buttonLabel: "Vote to Save",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 Fan Vote and voting tally today, updated 13 December 2026: 4th eviction nominees Daniela Stranner (18 points), Ronnie Pasamba (13), Race Matias, Primo Alterado, Lexi Gonzales and Bela Arcal — fan poll ranking, percentages, Kapuso vs Kapamilya, and the 3rd eviction result (Raheel 27.38%, Shea 24.57%). Open Poll fan votes, not the official Maya result.",
+    metaDesc: "PBB Collab 3.0 4th eviction result, updated 20 December 2026: Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) evicted on 19 December — full vote-to-save percentages, Kapuso vs Kapamilya, 16 housemates remain, plus the VisitBest Open Poll fan tally.",
     factCardsTitle: "📊 The Result Board at a Glance",
     factCards: [
       { name: "The Result — 12 December 2026", rows: [["Evicted (Kapuso)", "Raheel Bhyria — 27.38% of the vote to save"], ["Evicted (Kapamilya)", "Shea Valerio — 24.57% of the vote to save"], ["Survived", "Mikee Quintos · Bela Arcal · Race Matias · Lorelaine Sañosa"], ["Housemates left", "18 of 24"], ["Last updated", "Saturday, 12 December 2026"], ["Next nominations", "Sunday, 13 December 2026"]] },
@@ -3755,11 +3755,11 @@ export const polls = [
 {
     slug: "strictly-come-dancing-24-winner-prediction",
     image: "/assets/bb-strictly24/cover-winner-prediction.jpg",
-    title: "Strictly Come Dancing 2026 Winner Prediction — Final Tonight: Delta, Tabby & John, Dani Out | VisitBest",
-    h1: "Strictly 2026 Winner Prediction: Who Lifts the Glitterball on 19 December?",
-    lead: "Updated 19 December 2026: the Strictly Come Dancing 2026 final is tonight, Saturday 19 December from 6.45pm to 9.10pm on BBC One and iPlayer. Dani Dyer and Nikita Kuzmin left in the semi-final dance-off on Sunday 13 December, after Lacey Turner withdrew injured on semi-final day. The three finalists are Delta Goodrem and Kai Widdrington (79/80 in the semi-final, including the series' first perfect 40), Tabby Stoecker and Mark Karmalita (the only finalist never in a dance-off), and John Nellis and Katya Jones. Each couple dances three times; judges' scores are guidance only and the public vote alone decides the winner, crowned at the end of tonight's show. The Open Poll below is VisitBest fan sentiment, not the official vote — Dani's poll option stays on the board exactly as readers voted.",
-    heroBadge: "WINNER PREDICTION — FINAL TONIGHT SAT 19 DECEMBER 2026 · 6.45PM BBC ONE",
-    leaderNote: "Dani Dyer & Nikita Kuzmin are out — they left in the semi-final dance-off on 13 December; their poll option and votes stay unchanged. In tonight's final the judges cannot save anyone — the public vote alone picks the winner.",
+    title: "Strictly Come Dancing 2026 Winner — Tabby Stoecker & Mark Karmalita Win the Final | VisitBest",
+    h1: "Strictly 2026 Winner: Tabby Stoecker & Mark Karmalita Lift the Glitterball",
+    lead: "Updated Sunday 20 December 2026: Tabby Stoecker and Mark Karmalita won Strictly Come Dancing 2026 in the live final on Saturday 19 December on BBC One. All three finalist couples finished level on the judges\u2019 leaderboard with 118 out of 120 — one perfect 40 and two 39s each — so the public vote alone decided the winner. Delta Goodrem and Kai Widdrington and John Nellis and Katya Jones were the other finalists; no second or third place was announced. Dani Dyer and Nikita Kuzmin had left in the semi-final dance-off on 13 December. The Open Poll below is VisitBest fan sentiment exactly as readers voted, not the official vote — Dani\u2019s poll option stays on the board unchanged.",
+    heroBadge: "STRICTLY 2026 WINNERS — TABBY STOECKER & MARK KARMALITA · 19 DECEMBER 2026",
+    leaderNote: "Tabby Stoecker & Mark Karmalita are the Series 24 champions — all three couples scored 118/120 and the public vote decided. The Open Poll below stays exactly as readers voted, including Dani Dyer\u2019s option.",
     pollType: "strictly24",
     question: "Who will win Strictly Come Dancing 2026?",
     textOptions: [
@@ -3773,7 +3773,7 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Strictly Come Dancing 2026: five couples remain before the 12 December semi-final and the 19 December final. Meet them, see every elimination, and vote in the winner prediction poll.",
+    metaDesc: "Strictly Come Dancing 2026 winner: Tabby Stoecker and Mark Karmalita won the 19 December final, all three couples scoring 118/120 with the public vote deciding. Final result, scores and the winner prediction poll.",
     factCardsTitle: "Strictly Series 24 — At a Glance",
     factCards: [
       { name: "The run-in", rows: [["Semi-final", "Saturday 12 December 2026 (results Sunday 13)"], ["Final", "Saturday 19 December 2026, BBC One"], ["Couples left", "5 of the original 15"], ["Final decided by", "Public vote alone — judges' scores do not count"]] },
@@ -5448,7 +5448,7 @@ export const polls = [
   "image": "/assets/bb-staracademy14/cover-voting.jpg",
   "title": "Star Academy 14 Voting Tally — Sondage, Classement & Ranking Today | VisitBest",
   "h1": "Star Academy 14 Voting Tally — Sondage et Classement du Jour",
-  "lead": "The live tally board for Star Academy 14: the eight remaining élèves ranked in the VisitBest Open Poll sondage, with Cameron leading as he led both December estimations. TF1 publishes no official percentages — the official vote is a paid SMS to 71500, France métropolitaine only — so this classement is fan sentiment, updated daily. Prime 11 is tonight, Saturday 19 December 2026 at 21h10 on TF1, with Félix and Mélina nommés and Isabella, Zoé and Noémie contesting the last immunity.",
+  "lead": "Updated Sunday 20 December 2026: Mélina was eliminated at prime 11 on Saturday 19 December, with Félix saved by the public vote and Zoé winning the season\u2019s last immunity. Seven élèves remain — Cameron, Félix, Isabella, Leeloo, Maud, Noémie and Zoé. The tally board below is the VisitBest Open Poll sondage exactly as readers voted, with Cameron leading as he led both December estimations. TF1 publishes no official percentages — the official vote is a paid SMS to 71500, France métropolitaine only — so this classement is fan sentiment, updated daily.",
   "heroBadge": "STAR ACADEMY 14 · SONDAGE · CLASSEMENT DU JOUR",
   "leaderNote": "Cameron leads the tally — fan votes only. TF1 publishes no official percentages; the official vote is a paid SMS to 71500, France only.",
   "pollType": "sa14",
@@ -5520,7 +5520,7 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Star Academy 14 voting tally and sondage classement today: Cameron leads the eight remaining élèves ahead of Zoé and Isabella in the VisitBest Open Poll, with December estimations evidence and the honest note that TF1 publishes no official percentages.",
+  "metaDesc": "Star Academy 14 voting tally and sondage classement today, updated 20 December 2026: Mélina eliminated at prime 11, Félix saved, Zoé immunisée, seven élèves remain. Cameron leads the VisitBest Open Poll; TF1 publishes no official percentages.",
   "factCardsTitle": "📊 The Tally at a Glance",
   "factCards": [
     {
@@ -5549,11 +5549,11 @@ export const polls = [
 {
   "slug": "star-academy-14-nominations",
   "image": "/assets/bb-staracademy14/cover-voting.jpg",
-  "title": "Star Academy 14 Nominations — Les Nommés, Prime 11 & Full History | VisitBest",
+  "title": "Star Academy 14 Nominations — Mélina Éliminée au Prime 11, Félix Sauvé, Zoé Immunisée | VisitBest",
   "h1": "Star Academy 14 Nominations — Les Nommés de la Semaine",
-  "lead": "Updated 19 December 2026: Félix and Mélina are the two nommés for prime 11 tonight, Saturday 19 December at 21h10 on TF1 — announced by director Quentin Mosimann on Wednesday 16 December after the évaluations. Only two nommés this week, and the public vote alone decides who leaves; there is no élèves' save. Isabella, Zoé and Noémie, the top 3 of the évaluations, contest the season's last immunity in the défi des profs. Eight élèves remain — Cameron, Félix, Isabella, Leeloo, Maud, Mélina, Noémie and Zoé — all already qualified for the 2027 tour. This page carries the full nomination history of the season.",
-  "heroBadge": "STAR ACADEMY 14 · NOMMÉS FÉLIX & MÉLINA · PRIME 11 TONIGHT 19 DÉCEMBRE 21H10 TF1",
-  "leaderNote": "Félix and Mélina are nommés for prime 11 tonight — the Open Poll below is unchanged. Fan votes only; the official vote is a paid SMS to 71500, France only, and the public alone decides.",
+  "lead": "Updated Sunday 20 December 2026: Mélina was eliminated at prime 11 on Saturday 19 December 2026 on TF1, after the public vote saved Félix. Zoé won the season\u2019s last immunity in the défi des profs, ahead of Isabella and Noémie in the top 3, scoring five points. Seven élèves remain at the château — Cameron, Félix, Isabella, Leeloo, Maud, Noémie and Zoé — and Mélina keeps her place on the 2027 tour, for which all eight prime-11 élèves had already qualified. No new nominations had been announced as of this update; this page carries the full nomination history of the season.",
+  "heroBadge": "STAR ACADEMY 14 · MÉLINA ÉLIMINÉE · FÉLIX SAUVÉ · ZOÉ IMMUNISÉE",
+  "leaderNote": "Mélina was eliminated at prime 11 and Félix was saved by the public; Zoé holds the last immunity. The Open Poll below is unchanged — fan votes only; the official vote is a paid SMS to 71500, France only.",
   "pollType": "sa14",
   "question": "Qui ne mérite pas d'être nommé — who least deserves nomination this week?",
   "textOptions": [
@@ -5620,7 +5620,7 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Star Academy 14 nominations: no nommés yet for prime 11 on 19 December 2026, the full nomination history prime by prime from Elija to Kylian, how évaluations and immunité work, and who is at risk this week.",
+  "metaDesc": "Star Academy 14 nominations, updated 20 December 2026: Mélina éliminée au prime 11 le 19 décembre, Félix sauvé par le public, Zoé gagne la dernière immunité, sept élèves restent — full nomination history prime by prime.",
   "factCardsTitle": "📊 The Tally at a Glance",
   "factCards": [
     {
@@ -6330,10 +6330,10 @@ export const polls = [
 {
   "slug": "pinoy-big-brother-collab-3-4th-eviction",
   "image": "/assets/bb-pbb-collab3/cover-nominations.jpg",
-  "title": "PBB Collab 3.0 4th Eviction — Nominees Daniela, Race, Primo, Ronnie, Lexi & Bela, Vote to Save | VisitBest",
-  "h1": "PBB Collab 3.0 4th Eviction — Nominees, Fan Vote & Vote to Save",
-  "lead": "Updated Saturday 19 December 2026: it is 4th eviction night (Saturday 6:15 PM PHT). The official blind tally as of 18 December, 5 PM showed anonymous Kapuso shares of 72.30%, 19.27% and 8.43%, and Kapamilya shares of 45.59%, 35.03% and 19.39%. The 4th eviction nominees are Daniela Stranner (18 points), Race Matias (5) and Primo Alterado (automatically nominated) for Kapamilya, and Ronnie Pasamba (13), Lexi Gonzales (5) and Bela Arcal (4) for Kapuso. Gehlee Dangca and Lans Nagal hold Ligtask immunity, and eighteen housemates remain after Raheel Bhyria and Shea Valerio left at the 3rd eviction. The official vote to save runs on Maya as announced on air; the fan vote below is the VisitBest Open Poll — audience sentiment only, never the official result. This page will carry the 4th eviction result and percentages on eviction night.",
-  "heroBadge": "PBB COLLAB 3.0 · 4TH EVICTION NIGHT · 19 DEC 2026",
+  "title": "PBB Collab 3.0 4th Eviction Result — Daniela & Ronnie Evicted, Vote Percentages | VisitBest",
+  "h1": "PBB Collab 3.0 4th Eviction Result — Daniela Stranner & Ronnie Pasamba Evicted",
+  "lead": "Updated Sunday 20 December 2026: Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction night on Saturday 19 December 2026 (6:15 PM PHT). Official vote to save — Kapamilya: Primo Alterado 41.23%, Race Matias 39.66%, Daniela Stranner 19.12% (evicted). Kapuso: Bela Arcal 73.81%, Lexi Gonzales 19.59%, Ronnie Pasamba 6.6% (evicted). Daniela had led the nomination points with 18 and Ronnie with 13; Primo was automatically nominated after twice discussing nominations, and Gehlee Dangca and Lans Nagal held Ligtask immunity. Sixteen housemates remain, and a 5th eviction date had not been announced as of this update. The fan vote below is the VisitBest Open Poll exactly as readers voted — audience sentiment only, never the official Maya result.",
+  "heroBadge": "PBB COLLAB 3.0 · 4TH EVICTION RESULT · 19 DEC 2026",
   "leaderNote": "Open Poll leader right now: Daniela Stranner — fan votes only, never the official result",
   "pollType": "pbb-collab3",
   "question": "Who should be saved in the 4th eviction of PBB Collab 3.0?",
@@ -6388,7 +6388,7 @@ export const polls = [
   "openedDate": "13 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "PBB Collab 3.0 4th eviction, updated 13 December 2026: nominees Daniela Stranner (18 points), Ronnie Pasamba (13), Race Matias, Lexi Gonzales, Bela Arcal and Primo Alterado (automatic) — vote to save on Maya, fan vote ranking, Ligtask immunity and the result when announced.",
+  "metaDesc": "PBB Collab 3.0 4th eviction result, updated 20 December 2026: Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) evicted on 19 December — Bela 73.81%, Primo 41.23%, Race 39.66%, Lexi 19.59% saved, 16 housemates remain.",
   "factCardsTitle": "4th eviction — key facts",
   "factCards": [
     {
@@ -10281,7 +10281,7 @@ export const polls = [
   "image": "/assets/bb-pbb-collab3/cover-nominations.jpg",
   "title": "PBB Collab 3.0 5th Eviction — Nominees, Vote to Save & Result Updates | VisitBest",
   "h1": "PBB Collab 3.0 5th Eviction — What We Know So Far",
-  "lead": "Updated 19 December 2026: the 5th eviction of Pinoy Big Brother Collab 3.0 has not been announced yet — the 4th eviction takes place tonight, Saturday 19 December, with where Daniela Stranner, Race Matias, Primo Alterado, Ronnie Pasamba, Lexi Gonzales and Bela Arcal face the vote to save, with Gehlee Dangca and Lans Nagal immune. Eighteen housemates remain. This page is ready for the 5th eviction: nominees, points and the result will be added here as soon as they are announced. Until then, vote in the Open Poll below for who you most want saved — fan sentiment only, not the official Maya vote.",
+  "lead": "Updated Sunday 20 December 2026: the 5th eviction of Pinoy Big Brother Collab 3.0 has not been announced yet. At the 4th eviction on Saturday 19 December, Daniela Stranner (19.12% to save) and Ronnie Pasamba (6.6%) were evicted, leaving sixteen housemates in the house. This page is ready for the 5th eviction: nominees, points, date and the result will be added here as soon as they are announced. Until then, vote in the Open Poll below for who you most want saved — fan sentiment only, not the official Maya vote, and its options stay unchanged until the next nominees are named.",
   "heroBadge": "PBB COLLAB 3.0 · 5TH EVICTION · NOMINEES TO BE ANNOUNCED",
   "leaderNote": "Open Poll leader right now: Daniela Stranner — fan votes only, never the official result",
   "pollType": "pbb-collab3",
@@ -10337,7 +10337,7 @@ export const polls = [
   "openedDate": "16 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "PBB Collab 3.0 5th eviction: nominees not yet announced, 18 housemates remain, 4th eviction round in progress, vote-to-save on Maya, and a VisitBest Open Poll. Result updates here on eviction night.",
+  "metaDesc": "PBB Collab 3.0 5th eviction: nominees and date not yet announced, 16 housemates remain after Daniela and Ronnie were evicted on 19 December 2026, vote-to-save on Maya, and a VisitBest Open Poll.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
@@ -11275,10 +11275,10 @@ export const polls = [
   "mediaId": 11776,
   "image": "/assets/bb-strictly24/cover-winners.jpg",
   "discoverImage": "/assets/bb-strictly24/cover-winners.jpg",
-  "title": "Strictly Come Dancing Winners — All 23 Champions, Series 1 to 23, Series 24 Final | VisitBest",
-  "h1": "Strictly Come Dancing Winners — Every Champion, Series 1 to 23",
-  "lead": "Updated 19 December 2026: twenty-three couples have lifted the Glitterball Trophy, from Natasha Kaplinsky and Brendan Cole in Series 1 (2004) to Karen Carney and Carlos Gu in Series 23 (2025). The Series 24 final is tonight, Saturday 19 December 2026 on BBC One, with Delta Goodrem and Kai Widdrington, Tabby Stoecker and Mark Karmalita, and John Nellis and Katya Jones dancing for the trophy — the winner joins this list as soon as the public vote decides. Vote in the Open Poll below for the greatest winner ever — audience sentiment only, never an official result.",
-  "heroBadge": "STRICTLY COME DANCING · 23 CHAMPIONS · SERIES 24 FINAL TONIGHT",
+  "title": "Strictly Come Dancing Winners — All 24 Champions, Series 1 to 24, Tabby Stoecker Wins | VisitBest",
+  "h1": "Strictly Come Dancing Winners — Every Champion, Series 1 to 24",
+  "lead": "Updated Sunday 20 December 2026: twenty-four couples have lifted the Glitterball Trophy, from Natasha Kaplinsky and Brendan Cole in Series 1 (2004) to Tabby Stoecker and Mark Karmalita, who won Series 24 in the live final on Saturday 19 December 2026 on BBC One. All three finalist couples scored 118 out of 120 from the judges, and the public vote crowned Tabby and Mark ahead of fellow finalists Delta Goodrem and Kai Widdrington and John Nellis and Katya Jones. Vote in the Open Poll below for the greatest winner ever — audience sentiment only, never an official result.",
+  "heroBadge": "STRICTLY COME DANCING · 24 CHAMPIONS · TABBY & MARK WIN SERIES 24",
   "leaderNote": "Open Poll leader right now: Rose Ayling-Ellis — fan votes only, never an official result",
   "pollType": "strictly24",
   "question": "Who is the greatest Strictly Come Dancing winner ever?",
@@ -11295,9 +11295,9 @@ export const polls = [
   "openedDate": "19 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Strictly Come Dancing winners list: all 23 champions from Natasha Kaplinsky (2004) to Karen Carney (2025), with professional partners, plus the Series 24 final tonight, 19 December 2026.",
+  "metaDesc": "Strictly Come Dancing winners list: all 24 champions from Natasha Kaplinsky (2004) to Tabby Stoecker and Mark Karmalita, who won Series 24 on 19 December 2026, with professional partners.",
   "factCardsTitle": "Key facts",
-  "factCards": [{ "name": "🏆 Winners list at a glance", "rows": [["Champions so far", "23 couples, Series 1 (2004) to Series 23 (2025)"], ["Latest winner", "Karen Carney & Carlos Gu — Series 23, 20 December 2025"], ["First winner", "Natasha Kaplinsky & Brendan Cole — Series 1, 2004"], ["Series 24 final", "Tonight, Saturday 19 December 2026, BBC One — winner to be announced"], ["Finalists", "Delta & Kai · Tabby & Mark · John & Katya"]] }]
+  "factCards": [{ "name": "🏆 Winners list at a glance", "rows": [["Champions so far", "24 couples, Series 1 (2004) to Series 24 (2026)"], ["Latest winner", "Tabby Stoecker & Mark Karmalita — Series 24, 19 December 2026"], ["First winner", "Natasha Kaplinsky & Brendan Cole — Series 1, 2004"], ["Series 24 final", "Saturday 19 December 2026, BBC One — Tabby Stoecker & Mark Karmalita won; all three couples scored 118/120"], ["Finalists", "Delta & Kai · Tabby & Mark · John & Katya"]] }]
 }
 ];
 
@@ -24317,7 +24317,7 @@ function renderP620Faq(poll) {
   const F = {
     "bigg-boss-kannada-13-finale-voting-tally": ["Kannada 13 Finale Tally — FAQs",[["When is the Kannada 13 finale?","Expected Sunday 27 December 2026 as reported; Colors Kannada has not officially announced the date."],["Who is the first finalist?","Tandav Ram, who won the Ticket to Finale."],["Are these official percentages?","No. This tally is the VisitBest Open Poll — fan sentiment only."]]],
     "bigg-boss-kannada-13-winner-prediction": ["Kannada 13 Winner Prediction — FAQs",[["Who will win Kannada 13?","Not announced. Dhanush Manjunath leads the fan poll, with Asiya Firdose and finalist Tandav Ram close behind."],["How many housemates are left?","Seven, with six facing the Week 15 vote."]]],
-    "pinoy-big-brother-collab-3-5th-eviction": ["PBB 5th Eviction — FAQs",[["Who is nominated for the 5th eviction?","Not announced yet. The 4th eviction round is in progress first."],["How does official voting work?","Vote to save on the Maya app at ₱1.00 per vote, as announced on air."],["How many housemates remain?","Eighteen."]]],
+    "pinoy-big-brother-collab-3-5th-eviction": ["PBB 5th Eviction — FAQs",[["Who is nominated for the 5th eviction?","Not announced yet. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December 2026; the 5th-round nominees and date are still to be announced."],["How does official voting work?","Vote to save on the Maya app at ₱1.00 per vote, as announced on air."],["How many housemates remain?","Sixteen, after Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December 2026."]]],
     "bigg-boss-20-prize-money": ["BB20 Prize Money — FAQs",[["How much does the BB20 winner get?","Reported ₹50 lakh plus the trophy; the makers have not officially confirmed the amount."],["When is the finale?","Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan."]]],
     "bigg-boss-tamil-10-winner": ["Tamil 10 Winner — FAQs",[["Who won Bigg Boss Tamil 10?","Not announced yet. The Top 5 finalists play the finale reported for 20 December 2026."],["Who are the finalists?","Jason Kaushi, TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu."]]],
     "bigg-boss-telugu-10-winner": ["Telugu 10 Winner — FAQs",[["Who won Bigg Boss Telugu 10?","Not announced yet. The finale is on 20 December 2026."],["What is the prize?","₹40 lakh, announced by host Nagarjuna."],["Who are the finalists?","Ramakrishna Koyya, Jabardasth Naresh, Mukesh Gowda, Thrigun and Debjani Modak."]]],
@@ -24459,7 +24459,7 @@ function renderP641Sections(poll) {
     "pinoy-big-brother-collab-3-voting-tally": [["/pinoy-big-brother-zen-awards/","PBB Zen Awards","Best Housemate and Best Duo fan poll, explained honestly"]],
     "bigg-boss-20-winner": [["/bigg-boss-20-runner-up/","Bigg Boss 20 runner-up","second place, confirmed on finale night"]],
     "bigg-boss-20-finale-voting-tally": [["/bigg-boss-20-runner-up/","Bigg Boss 20 runner-up","who finishes second?"]],
-    "strictly-come-dancing-24-winner-prediction": [["/strictly-come-dancing-winners/","Strictly winners list","all 23 champions, Series 1 to 23"]],
+    "strictly-come-dancing-24-winner-prediction": [["/strictly-come-dancing-winners/","Strictly winners list","all 24 champions, Series 1 to 24"]],
   };
   if (hot[poll.slug]) return p641LinkBox(hot[poll.slug]);
   if (!P641_SLUGS.includes(poll.slug)) return "";
@@ -24505,13 +24505,13 @@ function renderP641Sections(poll) {
     + p641LinkBox([["/bigg-boss-20-winner/","Bigg Boss 20 winner","result page for finale night"],["/bigg-boss-20-finale-voting-tally/","Finale voting tally","fan vote ranking today"],["/bigg-boss-20-prize-money/","Prize money","reported ₹50 lakh explained"],["/bigg-boss-winner-list/","Hindi winners list","every past winner"]]);
   }
   if (poll.slug === "strictly-come-dancing-winners") {
-    const rows = [["23","2025","Karen Carney","Carlos Gu"],["22","2024","Chris McCausland","Dianne Buswell"],["21","2023","Ellie Leach","Vito Coppola"],["20","2022","Hamza Yassin","Jowita Przystał"],["19","2021","Rose Ayling-Ellis","Giovanni Pernice"],["18","2020","Bill Bailey","Oti Mabuse"],["17","2019","Kelvin Fletcher","Oti Mabuse"],["16","2018","Stacey Dooley","Kevin Clifton"],["15","2017","Joe McFadden","Katya Jones"],["14","2016","Ore Oduba","Joanne Clifton"],["13","2015","Jay McGuiness","Aliona Vilani"],["12","2014","Caroline Flack","Pasha Kovalev"],["11","2013","Abbey Clancy","Aljaž Škorjanec"],["10","2012","Louis Smith","Flavia Cacace"],["9","2011","Harry Judd","Aliona Vilani"],["8","2010","Kara Tointon","Artem Chigvintsev"],["7","2009","Chris Hollins","Ola Jordan"],["6","2008","Tom Chambers","Camilla Dallerup"],["5","2007","Alesha Dixon","Matthew Cutler"],["4","2006","Mark Ramprakash","Karen Hardy"],["3","2005","Darren Gough","Lilia Kopylova"],["2","2004","Jill Halfpenny","Darren Bennett"],["1","2004","Natasha Kaplinsky","Brendan Cole"]];
-    return storySection("The Full List","All 23 champions, newest first",
-      `<p>Two series aired in the first year — Series 1 in summer 2004 and Series 2 that December — which is why the count runs ahead of the calendar. The most recent champions are <strong>Karen Carney and Carlos Gu</strong>, who won Series 23 on 20 December 2025. Tonight's Series 24 winner becomes champion number 24 on this list.</p>`
+    const rows = [["24","2026","Tabby Stoecker","Mark Karmalita"],["23","2025","Karen Carney","Carlos Gu"],["22","2024","Chris McCausland","Dianne Buswell"],["21","2023","Ellie Leach","Vito Coppola"],["20","2022","Hamza Yassin","Jowita Przystał"],["19","2021","Rose Ayling-Ellis","Giovanni Pernice"],["18","2020","Bill Bailey","Oti Mabuse"],["17","2019","Kelvin Fletcher","Oti Mabuse"],["16","2018","Stacey Dooley","Kevin Clifton"],["15","2017","Joe McFadden","Katya Jones"],["14","2016","Ore Oduba","Joanne Clifton"],["13","2015","Jay McGuiness","Aliona Vilani"],["12","2014","Caroline Flack","Pasha Kovalev"],["11","2013","Abbey Clancy","Aljaž Škorjanec"],["10","2012","Louis Smith","Flavia Cacace"],["9","2011","Harry Judd","Aliona Vilani"],["8","2010","Kara Tointon","Artem Chigvintsev"],["7","2009","Chris Hollins","Ola Jordan"],["6","2008","Tom Chambers","Camilla Dallerup"],["5","2007","Alesha Dixon","Matthew Cutler"],["4","2006","Mark Ramprakash","Karen Hardy"],["3","2005","Darren Gough","Lilia Kopylova"],["2","2004","Jill Halfpenny","Darren Bennett"],["1","2004","Natasha Kaplinsky","Brendan Cole"]];
+    return storySection("The Full List","All 24 champions, newest first",
+      `<p>Two series aired in the first year — Series 1 in summer 2004 and Series 2 that December — which is why the count runs ahead of the calendar. The most recent champions are <strong>Tabby Stoecker and Mark Karmalita</strong>, who won Series 24 on 19 December 2026, succeeding Karen Carney and Carlos Gu (Series 23, 20 December 2025) as champion couple number 24 on this list.</p>`
       + p641Table(["Series","Year","Celebrity winner","Professional partner"], rows)
       + `<p>Two professionals have lifted the trophy twice in the modern era covered by our poll: <strong>Oti Mabuse</strong> with Kelvin Fletcher (2019) and Bill Bailey (2020), and <strong>Aliona Vilani</strong> with Harry Judd (2011) and Jay McGuiness (2015). Winners list checked against Radio Times and Wales Farmer full-list reporting, December 2026.</p>`)
-    + storySection("Series 24 Final","Tonight: three couples, public vote decides",
-      `<p>The Series 24 final is tonight, <strong>Saturday 19 December 2026 on BBC One</strong>. Dani Dyer and Nikita Kuzmin were eliminated in the semi-final dance-off on 13 December, and Lacey Turner and Vito Coppola withdrew through injury, leaving three finalists: <strong>Delta Goodrem and Kai Widdrington</strong>, <strong>Tabby Stoecker and Mark Karmalita</strong>, and <strong>John Nellis and Katya Jones</strong>. Each couple dances three times; the judges' scores are guidance only and the public vote alone decides the winner. No winner is claimed here before the announcement.</p>`
+    + storySection("Series 24 Final","Tabby & Mark win a tied final on the public vote",
+      `<p><strong>Tabby Stoecker and Mark Karmalita won the Series 24 final on Saturday 19 December 2026 on BBC One.</strong> All three finalist couples finished level on the judges\u2019 leaderboard with 118 out of 120 — one perfect 40 and two 39s each — and the public vote alone decided the winner. Delta Goodrem and Kai Widdrington and John Nellis and Katya Jones were the other finalists; no second or third place was announced. Dani Dyer and Nikita Kuzmin had been eliminated in the semi-final dance-off on 13 December, and Lacey Turner and Vito Coppola withdrew through injury.</p>`
       + p641Table(["Finalist couple","Semi-final","Note"],[["Delta Goodrem & Kai Widdrington","79/80","Series' first perfect 40"],["Tabby Stoecker & Mark Karmalita","74/80","Never in a dance-off"],["John Nellis & Katya Jones","72/80","Won the semi-final dance-off"]]))
     + storySection("Greatest Winners","Six champions in our Open Poll",
       p641Profiles([
@@ -24522,7 +24522,7 @@ function renderP641Sections(poll) {
         ["Caroline Flack","Series 12 winner (2014)","/assets/bb-strictly24/caroline-flack.webp",[["Partner","Pasha Kovalev"],["Year","2014"]],"The presenter who scored a perfect final and lifted the trophy in 2014."],
         ["Kelvin Fletcher","Series 17 winner (2019)","/assets/bb-strictly24/kelvin-fletcher.webp",[["Partner","Oti Mabuse"],["Year","2019"]],"The late replacement who became the series' breakout dancer and champion."]
       ]))
-    + p641LinkBox([["/strictly-come-dancing-24-winner-prediction/","Series 24 winner prediction","tonight's final, ranked"],["/dancing-with-the-stars-ireland-10-contestants/","DWTS Ireland 10 contestants","the Irish series, 3 January 2027"],["/bigg-boss-voting/","Reality voting hub","every show in one place"]]);
+    + p641LinkBox([["/strictly-come-dancing-24-winner-prediction/","Series 24 winner","Tabby & Mark win the final"],["/dancing-with-the-stars-ireland-10-contestants/","DWTS Ireland 10 contestants","the Irish series, 3 January 2027"],["/bigg-boss-voting/","Reality voting hub","every show in one place"]]);
   }
   return "";
 }
@@ -24531,7 +24531,7 @@ function renderP641Faq(poll) {
   const F = {
     "pinoy-big-brother-zen-awards": ["PBB Zen Awards — FAQs",[["Is the PBB Zen Awards official?","No. It is an independent fan poll on zenawards.com, not affiliated with Pinoy Big Brother, ABS-CBN or GMA. Official voting is only on the Maya app."],["Who is winning Best Housemate?","No winner has been announced. In the 9 December 2026 snapshot Gehlee Dangca led, with Jeo Ong close behind; the lead has changed before."],["What is Best Duo?","A fan-ship poll. JeoShea led the 9 December 2026 snapshot, ahead of JeoLee and NathLee."],["How does Zen voting work?","With tokens: one token equals one vote, with free tokens reported for login and ads and paid packs also sold. We do not promote paid tokens."],["Were there Zen Awards in past seasons?","No. The site was registered in May 2026, after Gen 11 and both Celebrity Collab editions."]]],
     "bigg-boss-20-runner-up": ["BB20 Runner-Up — FAQs",[["Who is the Bigg Boss 20 runner-up?","Not announced yet. The Top 5 finalists play the grand finale on Sunday 20 December 2026, 9 PM on JioHotstar and 10:30 PM on Colors."],["Who are the Top 5 finalists?","Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Arishfa Khan is the only female finalist."],["Who finished sixth?","Aamrapali Dubey, evicted in the finale-week mid-week eviction reported on 17 December 2026."],["What does the winner get?","A reported ₹50 lakh plus the trophy; the amount has not been officially confirmed."]]],
-    "strictly-come-dancing-winners": ["Strictly Winners — FAQs",[["Who won Strictly Come Dancing Series 23?","Karen Carney and Carlos Gu, on 20 December 2025."],["Who was the first Strictly winner?","Natasha Kaplinsky with Brendan Cole, Series 1 in 2004."],["How many Strictly winners are there?","23 champion couples, Series 1 to 23. The Series 24 winner is decided tonight, 19 December 2026."],["Who is in the Series 24 final?","Delta Goodrem and Kai Widdrington, Tabby Stoecker and Mark Karmalita, and John Nellis and Katya Jones."],["How is the winner decided?","In the final, the public vote alone decides; judges' scores are guidance only."]]],
+    "strictly-come-dancing-winners": ["Strictly Winners — FAQs",[["Who won Strictly Come Dancing Series 23?","Karen Carney and Carlos Gu, on 20 December 2025."],["Who was the first Strictly winner?","Natasha Kaplinsky with Brendan Cole, Series 1 in 2004."],["How many Strictly winners are there?","24 champion couples, Series 1 to 24. Tabby Stoecker and Mark Karmalita won Series 24 on 19 December 2026."],["Who won the Series 24 final?","Tabby Stoecker and Mark Karmalita, ahead of fellow finalists Delta Goodrem and Kai Widdrington and John Nellis and Katya Jones. All three couples scored 118 out of 120; the public vote decided."],["How is the winner decided?","In the final, the public vote alone decides; judges' scores are guidance only."]]],
   };
   const f = F[poll.slug]; if (!f) return "";
   return storySection("FAQs", f[0], f[1].map(([q,a])=>`<h3>${q}</h3><p>${a}</p>`).join(""));
