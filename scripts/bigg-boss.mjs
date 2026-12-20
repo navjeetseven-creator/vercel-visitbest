@@ -1106,33 +1106,33 @@ export const polls = [
   {
     slug: "bigg-boss-20-finale",
     factCardsTitle: "Finale — key facts",
-    factCards: [{"name": "🏁 At a glance", "rows": [["Status", "Finale week — Top 5 finalists set, Aamrapali Dubey evicted (reported 17 December)"], ["Housemates left", "5 finalists — Qazi Touqeer, ScoutOP, Gullu, Yung DSA, Arishfa Khan"], ["Finale date", "Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors"]]}],
+    factCards: [{"name": "🏁 At a glance", "rows": [["Winner", "Yung DSA — announced 20 December 2026"], ["Runner-up", "Qazi Touqeer"], ["Final order", "3rd ScoutOP · 4th Gullu · 5th Arishfa Khan · 6th Aamrapali Dubey"], ["Prize", "₹50 lakh plus the trophy"], ["Grand finale", "Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors"]]}],
     pollType: "finale",
     badge: "BIGG BOSS 20",
-    title: "Bigg Boss 20 Finale — Top 5 Finalists, Sun 20 Dec 9 PM JioHotstar / 10:30 PM Colors",
-    h1: "Bigg Boss 20 Finale — Top 5 Finalists, Date & How the Winner Is Decided",
-    heroBadge: "🏁 BIGG BOSS 20 FINALE · TOP 5 FINALISTS · SUN 20 DEC · 9 PM JIOHOTSTAR · UPDATED 18 DECEMBER 2026",
+    title: "Bigg Boss 20 Finale — Yung DSA Wins, Qazi Touqeer Runner-Up, Final Order",
+    h1: "Bigg Boss 20 Finale — Yung DSA Wins the Grand Finale",
+    heroBadge: "🏁 BIGG BOSS 20 FINALE · YUNG DSA WINS · QAZI TOUQEER RUNNER-UP · UPDATED 21 DECEMBER 2026",
     lead:
-      "Updated 18 December 2026: the Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan is the only female finalist. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth; Kanika Mann finished seventh on 12 December 2026 and Qazi Touqeer was the first confirmed finalist through the Ticket to Finale. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors, hosted by Salman Khan. This page tracks finale night: the finalists, how the winner is decided, the reported ₹50 lakh prize and the finale fan vote tally.",
+      "Updated 21 December 2026: Yung DSA won the Bigg Boss 20 grand finale on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors, hosted by Salman Khan. Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth; Aamrapali Dubey had finished sixth and Kanika Mann seventh. Yung DSA takes home ₹50 lakh plus the trophy. This page records finale night: the result, the final order and how the winner was decided.",
     leaderNote:
-      "🏁 FINALE: Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. Top 5 finalists: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan.",
+      "🏁 FINALE RESULT: Yung DSA wins Bigg Boss 20 — Qazi Touqeer runner-up, ScoutOP third, Gullu fourth, Arishfa Khan fifth.",
     coverImage: "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
-    coverAlt: "Bigg Boss 20 finale — date, finalists and how the winner is decided cover",
-    metaTitle: "Bigg Boss 20 Finale — Top 5 Finalists, 20 Dec 9 PM JioHotstar | VisitBest",
+    coverAlt: "Bigg Boss 20 finale — Yung DSA wins, final order cover",
+    metaTitle: "Bigg Boss 20 Finale — Yung DSA Wins, Final Order | VisitBest",
     metaDesc:
-      "Bigg Boss 20 finale, updated 18 December 2026: Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, Aamrapali Dubey evicted in the mid-week eviction (reported 17 December). Grand finale Sunday 20 December 2026, 9 PM on JioHotstar and 10:30 PM on Colors — how the winner is decided and the finale fan vote tally.",
-    updatedLabel: "Updated 18 December 2026 · Finale week (Week 15) · Grand finale Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors",
+      "Bigg Boss 20 finale, updated 21 December 2026: Yung DSA won the grand finale on 20 December 2026, Qazi Touqeer runner-up, ScoutOP third, Gullu fourth, Arishfa Khan fifth. Prize ₹50 lakh plus the trophy.",
+    updatedLabel: "Updated 21 December 2026 · Grand finale Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors · Yung DSA wins",
     options: [],
     voteDistribution: {},
   },
   {
     slug: "bigg-boss-voting",
     factCardsTitle: "All seasons — key facts",
-    factCards: [{"name": "📋 The hub at a glance", "rows": [["Season pages", "22 — Hindi Seasons 1–19 + OTT 1–3"], ["Winner lists", "6 — Hindi, Telugu, Marathi, Kannada, Malayalam + the BB17 vote list"], ["Ultimate fan vote leader", "Sidharth Shukla (Open Poll)"], ["Currently running", "Bigg Boss 20 — Finale Week, Top 5 finalists"]]}],
+    factCards: [{"name": "📋 The hub at a glance", "rows": [["Season pages", "23 — Hindi Seasons 1–20 + OTT 1–3"], ["Winner lists", "6 — Hindi, Telugu, Marathi, Kannada, Malayalam + the BB17 vote list"], ["Ultimate fan vote leader", "Sidharth Shukla (Open Poll)"], ["Latest result", "Bigg Boss 20 — Yung DSA won 20 December 2026, Qazi Touqeer runner-up"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-voting.jpg",
     title: "Bigg Boss Voting — All Seasons Hub, Ultimate Winner Poll & Voting Results Today",
     h1: "Bigg Boss Voting — All Seasons Voting Hub & Ultimate Winner Poll",
-    lead: "Every Bigg Boss season's voting in one place. Bigg Boss 20 is live now — its Open Polls, today's standings and week-by-week pages are all linked from this hub. For the finished seasons, official voting is closed for good, so this page carries the Bigg Boss Ultimate Vote: a fan Open Poll asking who is the greatest Bigg Boss winner of all time, with a voting page for every season on the way below. Official voting, where a season is running, is only via JioCinema / JioHotstar, as announced on air.",
+    lead: "Updated 21 December 2026: every Bigg Boss season's voting in one place. Bigg Boss 20 ended on 20 December 2026 with Yung DSA winning ahead of runner-up Qazi Touqeer — its Open Polls, standings and week-by-week pages are all linked from this hub. For the finished seasons, official voting is closed for good, so this page carries the Bigg Boss Ultimate Vote: a fan Open Poll asking who is the greatest Bigg Boss winner of all time, with a voting page for every season on the way below. Official voting, where a season is running, is only via JioCinema / JioHotstar, as announced on air.",
     heroBadge: "🗳️ BIGG BOSS VOTING · ALL SEASONS HUB · ULTIMATE VOTE OPEN POLL",
     leaderNote: "🏆 ULTIMATE VOTE: Sidharth Shukla (Season 13) leads the greatest-winner fan poll with 612 votes (19.1%), ahead of Munawar Faruqui (Season 17) on 488. This is a fan sentiment poll about PAST winners — official voting for finished seasons is closed, and no number here is an official vote. [VisitBest Open Poll votes — not official votes.]",
     pollType: "ultimate-vote",
@@ -1170,13 +1170,13 @@ export const polls = [
   {
     slug: "bigg-boss-winner-list",
     factCardsTitle: "Winner list — key facts",
-    factCards: [{"name": "📋 The list at a glance", "rows": [["Editions covered", "22 — 19 Hindi seasons + 3 OTT seasons"], ["First winner", "Rahul Roy — Season 1 (2007)"], ["Latest winner", "Gaurav Khanna — Season 19 (2025)"], ["Hosts over the years", "Arshad Warsi (S1) · Shilpa Shetty (S2) · Amitabh Bachchan (S3) · Salman Khan (S4 onwards; Sanjay Dutt co-hosted S5)"]]}, {"name": "💰 Prize money", "rows": [["Printed only where stated", "A prize figure appears on this page only where the season’s own record states one"], ["Season 19", "₹50 lakh"], ["Season 4", "₹1 crore"], ["Season 2", "₹1 crore"]]}],
+    factCards: [{"name": "📋 The list at a glance", "rows": [["Editions covered", "23 — 20 Hindi seasons + 3 OTT seasons"], ["First winner", "Rahul Roy — Season 1 (2007)"], ["Latest winner", "Yung DSA — Season 20 (2026)"], ["Hosts over the years", "Arshad Warsi (S1) · Shilpa Shetty (S2) · Amitabh Bachchan (S3) · Salman Khan (S4 onwards; Sanjay Dutt co-hosted S5)"]]}, {"name": "💰 Prize money", "rows": [["Printed only where stated", "A prize figure appears on this page only where the season’s own record states one"], ["Season 20", "₹50 lakh"], ["Season 19", "₹50 lakh"], ["Season 4", "₹1 crore"], ["Season 2", "₹1 crore"]]}],
     image: "/assets/bb-seasons/covers/bigg-boss-winner-list.jpg",
-    title: "Bigg Boss Winner List — Every Season's Winner, Hindi + OTT",
+    title: "Bigg Boss Winner List — Every Season's Winner, Yung DSA Wins Season 20, Hindi + OTT",
     h1: "Bigg Boss Winner List — Every Season's Winner (Hindi + OTT)",
-    lead: "The complete Bigg Boss winner list: every winner of every season of Bigg Boss Hindi (Seasons 1–19) and Bigg Boss OTT (Seasons 1–3) — the year, the runner-up each winner beat, the host and the channel, all in one table. At the top of the page is the fan Open Poll: who is the greatest Bigg Boss winner of all time? The winners named on this page are the official results, as declared on the show; the poll is a VisitBest Open Poll, for audience sentiment only.",
-    heroBadge: "🏆 BIGG BOSS WINNER LIST · ALL 22 SEASONS · HINDI + OTT",
-    leaderNote: "🏆 GREATEST-WINNER POLL: Sidharth Shukla (Season 13) leads the all-time fan poll as it stands, with 2084 votes (16.6%), ahead of Munawar Faruqui (Season 17) on 1617 and MC Stan (Season 16) on 1389. This Open Poll is fan sentiment about PAST winners — it is not an official ranking by the show, and no number here is an official vote. [VisitBest Open Poll votes — not official votes.]",
+    lead: "Updated 21 December 2026: the complete Bigg Boss winner list — every winner of Bigg Boss Hindi (Seasons 1–20) and Bigg Boss OTT (Seasons 1–3), newest Yung DSA, who won Season 20 on 20 December 2026 ahead of runner-up Qazi Touqeer. The year, the runner-up each winner beat, the host and the channel, all in one table. At the top is the fan Open Poll: who is the greatest Bigg Boss winner of all time? The winners named here are the official results; the poll is audience sentiment only, and its options stay as voted.",
+    heroBadge: "🏆 BIGG BOSS WINNER LIST · ALL 23 SEASONS · YUNG DSA WINS SEASON 20",
+    leaderNote: "🏆 GREATEST-WINNER POLL: Sidharth Shukla (Season 13) leads the all-time fan poll as it stands, with 2084 votes (16.6%), ahead of Munawar Faruqui (Season 17) on 1617 and MC Stan (Season 16) on 1389. This Open Poll is fan sentiment — it is not an official ranking, and no number here is an official vote. Latest official winner: Yung DSA, Season 20 (20 December 2026). [VisitBest Open Poll votes — not official votes.]",
     pollType: "ultimate-vote",
     question: "Who is the greatest Bigg Boss winner of all time?",
     textOptions: [
@@ -1231,17 +1231,17 @@ export const polls = [
     openedDate: "22 NOVEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss winner list: every winner of every season — from Rahul Roy (Season 1) to Gaurav Khanna (Season 19), plus the Bigg Boss OTT winners — with the year, the runner-up, the host and the channel for each season, and the fan Open Poll for the greatest Bigg Boss winner of all time. VisitBest Open Polls are audience sentiment only.",
+    metaDesc: "Bigg Boss winner list: every winner of every season — from Rahul Roy (Season 1) to Yung DSA (Season 20, 2026), plus the Bigg Boss OTT winners — with the year, runner-up, host and channel for each season, and the greatest-winner Open Poll. Audience sentiment only.",
   },
   {
     slug: "bigg-boss-telugu-winners-list",
     factCardsTitle: "Telugu winner list — key facts",
-    factCards: [{"name": "📋 The list at a glance", "rows": [["Editions covered", "10 — Seasons 1–9 + Non-Stop (OTT)"], ["First winner", "Siva Balaji — Season 1"], ["Latest winner", "Kalyan Padala — Season 9"], ["Biggest fan favourite", "Kaushal Manda — Season 2 winner"]]}],
+    factCards: [{"name": "📋 The list at a glance", "rows": [["Editions covered", "11 — Seasons 1–10 + Non-Stop (OTT)"], ["First winner", "Siva Balaji — Season 1"], ["Latest winner", "Mukesh Gowda — Season 10"], ["Biggest fan favourite", "Kaushal Manda — Season 2 winner"]]}],
     image: "/assets/bb-seasons/covers/bigg-boss-telugu-winners-list.jpg",
-    title: "Bigg Boss Telugu Winners List — Every Season's Winner + Non-Stop",
-    h1: "Bigg Boss Telugu Winners List — Every Season's Winner (Seasons 1–9 + Non-Stop)",
-    lead: "The complete Bigg Boss Telugu winner list: every winner of all nine Telugu seasons (2017–2025) and of Bigg Boss Non-Stop, the OTT edition — the dates, the runner-up each winner beat, the host and the prize where Wikipedia states it, all in one table. At the top of the page is the fan Open Poll: who is the greatest Bigg Boss Telugu winner of all time? The winners named on this page are the official results, as declared on the show; the poll is a VisitBest Open Poll, for audience sentiment only.",
-    heroBadge: "🏆 BIGG BOSS TELUGU WINNERS · ALL 10 EDITIONS",
+    title: "Bigg Boss Telugu Winners List — Every Season's Winner, Seasons 1–10 + Non-Stop",
+    h1: "Bigg Boss Telugu Winners List — Every Season's Winner (Seasons 1–10 + Non-Stop)",
+    lead: "Updated 21 December 2026: Mukesh Gowda is the newest name on this list, winning Bigg Boss Telugu 10 on 20 December 2026. The complete Bigg Boss Telugu winner list: every winner of all ten Telugu seasons (2017–2026) and of Bigg Boss Non-Stop, the OTT edition — the dates, the runner-up each winner beat, the host and the prize, all in one table. At the top of the page is the fan Open Poll: who is the greatest Bigg Boss Telugu winner of all time? The winners named on this page are the official results, as declared on the show; the poll is a VisitBest Open Poll, for audience sentiment only.",
+    heroBadge: "🏆 BIGG BOSS TELUGU WINNERS · ALL 11 EDITIONS · MUKESH GOWDA SEASON 10",
     leaderNote: "🏆 GREATEST-WINNER POLL: Kaushal Manda (Season 2) leads the all-time Telugu fan poll as it stands, with 1847 votes (23.4%), ahead of Rahul Sipligunj (Season 3) on 1263 and L. V. Revanth (Season 6) on 1024. This Open Poll is fan sentiment about PAST winners — it is not an official ranking by the show, and no number here is an official vote. [VisitBest Open Poll votes — not official votes.]",
     pollType: "season-revote",
     question: "Who is the greatest Bigg Boss Telugu winner of all time?",
@@ -1273,7 +1273,7 @@ export const polls = [
     openedDate: "22 NOVEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss Telugu winners list: every winner from Siva Balaji (Season 1) to Kalyan Padala (Season 9), plus Non-Stop winner Bindu Madhavi — with the dates, the runner-up, the host and the prize for each edition, and the fan Open Poll for the greatest Bigg Boss Telugu winner of all time. VisitBest Open Polls are audience sentiment only.",
+    metaDesc: "Bigg Boss Telugu winners list: every winner from Siva Balaji (Season 1) to Mukesh Gowda (Season 10, 2026), plus Non-Stop winner Bindu Madhavi — with the dates, the runner-up, the host and the prize for each edition, and the fan Open Poll for the greatest Bigg Boss Telugu winner of all time. VisitBest Open Polls are audience sentiment only.",
   },
   {
     slug: "bigg-boss-marathi-winner-list",
@@ -2540,11 +2540,11 @@ export const polls = [
 
     slug: "bigg-boss-telugu-10-finale",
     image: "/assets/bb-telugu10/cover.jpg",
-    title: "Bigg Boss Telugu 10 Grand Finale — 20 December 2026: Top 5 Finalists, How to Watch & Open Poll",
-    h1: "Bigg Boss Telugu 10 Grand Finale — Sunday 20 December 2026",
-    lead: "The Bigg Boss Telugu 10 (Dasavatharam) grand finale is reported for the weekend of 19–20 December 2026 — reports point to Sunday 20 December, though there has been no formal Star Maa announcement yet, and this page presents the date as reported and unconfirmed on that basis. Six housemates remain — Aman Masud walked out in Week 14 with the ₹10 lakh money bag — and the first finalist is already confirmed: Ramakrishna Koyya won the Ticket to Finale in Week 13, beating Shiva Kumar Marihal in the final. The winner is decided by the official public vote in finale week, and host Akkineni Nagarjuna announces the result on finale night. Megastar Chiranjeevi is reported to be the finale's chief guest — his third Bigg Boss Telugu finale if confirmed — though Star Maa has not announced it. Below: how to watch, the road to the finale, and the VisitBest Open Poll on who lifts the trophy. The poll is fan sentiment only and never the official result.",
-    heroBadge: "BIGG BOSS TELUGU 10 · 🏁 GRAND FINALE · SUNDAY 20 DECEMBER 2026 (AS REPORTED)",
-    leaderNote: "Open Poll leader right now: Mukesh Gowda — fan votes only, never the official result",
+    title: "Bigg Boss Telugu 10 Grand Finale — Mukesh Gowda Wins, Thrigun Runner-Up, Final Order & Prize",
+    h1: "Bigg Boss Telugu 10 Grand Finale — Mukesh Gowda Wins",
+    lead: "Updated 21 December 2026: Mukesh Gowda won the Bigg Boss Telugu 10 (Dasavatharam) grand finale on Sunday 20 December 2026 on Star Maa and JioHotstar, announced by host Akkineni Nagarjuna. Thrigun finished as runner-up, Ramakrishna Koyya third, Debjani Modak fourth and Jabardasth Naresh fifth. Mukesh Gowda takes home ₹40 lakh plus a car and the trophy. Below: the final order, the road to the finale, and the VisitBest Open Poll exactly as voted. The poll is fan sentiment only and never decided the official result.",
+    heroBadge: "🏆 BIGG BOSS TELUGU 10 · GRAND FINALE · MUKESH GOWDA WINS · 20 DEC 2026",
+    leaderNote: "Open Poll leader: Mukesh Gowda — fan votes only, never the official result. Official winner announced 20 December 2026: Mukesh Gowda.",
     pollType: "telugu-finale",
     question: "Who wins Bigg Boss Telugu 10?",
     textOptions: [{"id": "mukesh-gowda", "label": "Mukesh Gowda", "sub": "In the reported top two", "image": "/assets/bb-telugu10/mukesh-gowda.webp"}, {"id": "thrigun", "label": "Thrigun", "sub": "In the reported top two", "image": "/assets/bb-telugu10/thrigun.webp"}, {"id": "aman-masud", "label": "Aman Masud", "sub": "First Ticket to Finale contender", "image": "/assets/bb-telugu10/aman-masud.webp"}, {"id": "debjani-modak", "label": "Debjani Modak", "sub": "Captain — the season's last captain · Only woman left", "image": "/assets/bb-telugu10/debjani-modak.webp"}, {"id": "auto-ram-prasad", "label": "Auto Ram Prasad", "sub": "Comedian · Jabardasth", "image": "/assets/bb-telugu10/auto-ram-prasad.webp"}, {"id": "jabardasth-naresh", "label": "Jabardasth Naresh", "sub": "Comedian · Jabardasth", "image": "/assets/bb-telugu10/jabardasth-naresh.webp"}, {"id": "ramakrishna-koyya", "label": "Ramakrishna Koyya", "sub": "Ticket to Finale winner · First confirmed finalist"}],
@@ -2553,9 +2553,9 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Bigg Boss Telugu 10 grand finale: reported for Sunday 20 December 2026 (no formal Star Maa announcement yet). How to watch on Star Maa and JioHotstar, the road to the finale — Week 13's double eviction and Ramakrishna Koyya's Ticket to Finale win — and an Open Poll on the winner.",
+    metaDesc: "Bigg Boss Telugu 10 grand finale result: Mukesh Gowda won on Sunday 20 December 2026 on Star Maa and JioHotstar. Thrigun runner-up, Ramakrishna Koyya third, Debjani Modak fourth, Jabardasth Naresh fifth. Prize ₹40 lakh plus a car and the trophy.",
     factCardsTitle: "Grand finale — key facts",
-    factCards: [{"name": "🏁 Finale night at a glance", "rows": [["Date", "Sunday 20 December 2026 — as reported; no formal Star Maa announcement yet"], ["Watch on", "Star Maa · JioHotstar (24×7 live stream)"], ["Host", "Akkineni Nagarjuna"], ["Housemates left", "6"], ["First finalist", "Ramakrishna Koyya — Ticket to Finale winner"], ["Winner decided by", "The official public vote in finale week — JioHotstar app and missed call"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Telugu 10 — Dasavatharam"], ["Host", "Akkineni Nagarjuna (8th season in a row)"], ["Premiered", "6 September 2026"], ["Watch on", "Star Maa · JioHotstar (24×7 live stream)"], ["Housemates left", "6 of 23"], ["Last exit", "Double eviction — Sudheer Reddy (Day 90) & Shiva Kumar Marihal (Day 91); Aman Masud walked out in Week 14 with ₹10 lakh"]]}],
+    factCards: [{"name": "🏁 Finale result at a glance", "rows": [["Winner", "Mukesh Gowda — announced 20 December 2026"], ["Runner-up", "Thrigun"], ["Final order", "3rd Ramakrishna Koyya · 4th Debjani Modak · 5th Jabardasth Naresh"], ["Prize", "₹40 lakh plus a car and the trophy"], ["Grand finale", "Sunday 20 December 2026 — Star Maa · JioHotstar"], ["Host", "Akkineni Nagarjuna"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Bigg Boss Telugu 10 — Dasavatharam"], ["Host", "Akkineni Nagarjuna (8th season in a row)"], ["Premiered", "6 September 2026"], ["Watch on", "Star Maa · JioHotstar (24×7 live stream)"], ["Contestants", "23 — 105 days"], ["First finalist", "Ramakrishna Koyya — Ticket to Finale winner"]]}],
   },
   {
 
@@ -6204,27 +6204,27 @@ export const polls = [
   "factCardsTitle": "Finale tally — key facts",
   "factCards": [
     {
-      "name": "🏁 Finale week at a glance",
+      "name": "🏁 Finale result at a glance",
       "rows": [
         [
-          "Housemates left",
-          "5 finalists — Aamrapali Dubey evicted in the mid-week eviction (reported 17 December 2026)"
+          "Winner",
+          "Yung DSA — announced 20 December 2026"
         ],
         [
-          "First finalist",
-          "Qazi Touqeer — Ticket to Finale winner"
+          "Runner-up",
+          "Qazi Touqeer — first finalist, Ticket to Finale winner"
         ],
         [
-          "Still in",
-          "ScoutOP · Gullu · Yung DSA · Arishfa Khan (only female finalist)"
+          "Final order",
+          "3rd ScoutOP · 4th Gullu · 5th Arishfa Khan · 6th Aamrapali Dubey"
         ],
         [
-          "Finale",
+          "Grand finale",
           "Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors"
         ],
         [
-          "Mid-week eviction",
-          "Done — Aamrapali Dubey evicted, finishing sixth (reported 17 December 2026)"
+          "Prize",
+          "₹50 lakh plus the trophy"
         ],
         [
           "This tally",
@@ -6234,11 +6234,11 @@ export const polls = [
     }
   ],
   "image": "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
-  "title": "Bigg Boss 20 Finale Voting Tally Today — Top 5 Finalists, Aamrapali Evicted, Fan Vote Ranking",
-  "h1": "Bigg Boss 20 Finale Voting Tally — Top 5 Finalists: Who Is Leading the Fan Vote?",
-  "lead": "Updated 18 December 2026: the Bigg Boss 20 Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan (Arishfa Khan is the only female finalist). Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth, after Kanika Mann finished seventh on 12 December. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. Vote in the finale fan poll and follow the ranking today below — Aamrapali Dubey's poll option and votes stay on the board exactly as readers voted, marked evicted in the status text only. This tally is the VisitBest Open Poll — fan votes only, never official percentages; official voting is only through JioHotstar as announced on air.",
-  "heroBadge": "🏁 FINALE VOTING TALLY · TOP 5 FINALISTS · AAMRAPALI EVICTED · UPDATED 18 DECEMBER 2026",
-  "leaderNote": "Open Poll leader right now: Qazi Touqeer — fan votes only, never the official result",
+  "title": "Bigg Boss 20 Finale Voting Tally — Yung DSA Wins, Final Order & Fan Vote Ranking",
+  "h1": "Bigg Boss 20 Finale Voting Tally — Yung DSA Wins the Finale",
+  "lead": "Updated 21 December 2026: Yung DSA has won Bigg Boss 20 at the grand finale on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors, hosted by Salman Khan. Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth, with Aamrapali Dubey sixth. The finale Open Poll below keeps its ranking exactly as voted — Aamrapali Dubey's option and votes stay on the board. This tally is the VisitBest Open Poll — fan votes only, never official percentages.",
+  "heroBadge": "🏁 FINALE VOTING TALLY · YUNG DSA WINS · UPDATED 21 DECEMBER 2026",
+  "leaderNote": "Open Poll leader: Qazi Touqeer — fan votes only, never the official result. Official winner announced 20 December 2026: Yung DSA.",
   "pollType": "finale-tally",
   "question": "Who should win Bigg Boss 20?",
   "optionIds": [
@@ -6261,7 +6261,7 @@ export const polls = [
   "openedDate": "13 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Bigg Boss 20 finale voting tally today, updated 18 December 2026: Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Aamrapali Dubey evicted in the mid-week eviction (reported 17 December), finale Sunday 20 December, 9 PM JioHotstar / 10:30 PM Colors. Fan vote ranking and percentages. Open Poll sentiment, not official votes."
+  "metaDesc": "Bigg Boss 20 finale voting tally, updated 21 December 2026: Yung DSA won the grand finale, Qazi Touqeer runner-up, ScoutOP third, Gullu fourth, Arishfa Khan fifth — plus the fan vote ranking. Open Poll sentiment, not official votes."
 },
 {
   "slug": "bigg-boss-20-eviction-week-14",
@@ -9642,11 +9642,11 @@ export const polls = [
 {
   "slug": "bigg-boss-tamil-10-finale-voting-tally",
   "image": "/assets/bb-tamil10/cover.jpg",
-  "title": "Bigg Boss Tamil 10 Finale Voting Tally Today — Top 5 Finalists Fan Vote Ranking & Percentages | VisitBest",
-  "h1": "Bigg Boss Tamil 10 Finale Voting Tally — Ranking Today: Who Is Leading the Fan Vote?",
-  "lead": "Updated 14 December 2026: the Bigg Boss Tamil 10 Top 5 finalists are locked (reported, promo-backed) — Jason Kaushi (Ticket to Finale winner and first finalist), TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu. Muniyammal was evicted in Week 14 on Day 98 and Prithvinath walked out on Day 95 with the ₹11.5 lakh Money Box. Vote in the finale Open Poll below and follow the fan vote ranking today. The grand finale is expected around Sunday 20 December 2026 — reported, not officially confirmed. This tally is VisitBest fan sentiment, never official vote percentages.",
-  "heroBadge": "🏁 TAMIL 10 FINALE TALLY · TOP 5 · UPDATED 14 DECEMBER 2026",
-  "leaderNote": "Open Poll leader right now: TTF Vasan — fan votes only, never the official result. Finale reported around 20 December 2026.",
+  "title": "Bigg Boss Tamil 10 Finale Voting Tally — TTF Vasan Wins, Final Order & Fan Vote Ranking | VisitBest",
+  "h1": "Bigg Boss Tamil 10 Finale Voting Tally — TTF Vasan Wins the Finale",
+  "lead": "Updated 20 December 2026: TTF Vasan has won Bigg Boss Tamil 10 at the grand finale on Sunday 20 December 2026 on Star Vijay and JioHotstar. Jason Kaushi finished as runner-up, Dhanyaa Pallath third, Lakshmi Priya fourth and Vinoth Babu fifth, with the winner's prize reported at ₹50 lakh plus a car. The finale Open Poll below keeps its fan vote ranking exactly as voted — VisitBest fan sentiment, never official vote percentages.",
+  "heroBadge": "🏁 TAMIL 10 FINALE TALLY · TTF VASAN WINS · UPDATED 20 DECEMBER 2026",
+  "leaderNote": "Open Poll leader: TTF Vasan — fan votes only, never the official result. Official winner announced 20 December 2026: TTF Vasan.",
   "pollType": "tamil-weekly",
   "question": "Who should win Bigg Boss Tamil 10?",
   "textOptions": [
@@ -9694,27 +9694,27 @@ export const polls = [
   "openedDate": "14 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Bigg Boss Tamil 10 finale voting tally today, updated 14 December 2026: Top 5 finalists Jason Kaushi (first finalist), TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu — fan vote ranking and percentages, finale reported around 20 December. Open Poll sentiment, not official votes.",
+  "metaDesc": "Bigg Boss Tamil 10 finale voting tally, updated 20 December 2026: TTF Vasan won the grand finale, Jason Kaushi runner-up, Dhanyaa Pallath third, Lakshmi Priya fourth, Vinoth Babu fifth — plus the fan vote ranking. Open Poll sentiment, not official votes.",
   "factCardsTitle": "Finale tally — key facts",
   "factCards": [
     {
       "name": "🏁 Finale at a glance",
       "rows": [
         [
-          "Finalists",
-          "Top 5 — Jason Kaushi · TTF Vasan · Dhanyaa Pallath · Lakshmi Priya · Vinoth Babu"
+          "Winner",
+          "TTF Vasan — announced 20 December 2026"
         ],
         [
-          "First finalist",
-          "Jason Kaushi — Ticket to Finale winner"
+          "Runner-up",
+          "Jason Kaushi"
         ],
         [
-          "Last exits",
-          "Muniyammal evicted Day 98 · Prithvinath walked Day 95 (₹11.5 lakh Money Box)"
+          "Final order",
+          "3rd Dhanyaa Pallath · 4th Lakshmi Priya · 5th Vinoth Babu"
         ],
         [
           "Grand finale",
-          "Around Sunday 20 December 2026 — reported, not officially confirmed"
+          "Sunday 20 December 2026 — Star Vijay · JioHotstar"
         ],
         [
           "Host / watch",
@@ -9731,11 +9731,11 @@ export const polls = [
 {
   "slug": "bigg-boss-telugu-10-finale-voting-tally",
   "image": "/assets/bb-telugu10/cover.jpg",
-  "title": "Bigg Boss Telugu 10 Finale Voting Tally Today — 6 Left, Fan Vote Ranking & Percentages | VisitBest",
-  "h1": "Bigg Boss Telugu 10 Finale Voting Tally — Ranking Today: Who Is Leading the Fan Vote?",
-  "lead": "Updated 14 December 2026: six housemates remain in Bigg Boss Telugu 10 (Dasavatharam) after Aman Masud walked out in Week 14 with the ₹10 lakh money bag. Ramakrishna Koyya is the first confirmed finalist after winning the Ticket to Finale; Mukesh Gowda, Thrigun, Debjani Modak, Auto Ram Prasad and Jabardasth Naresh complete the six. Vote in the finale Open Poll below and follow the fan vote ranking today. The grand finale is reported for Sunday 20 December 2026 — no formal Star Maa announcement yet, so the date is labelled reported. This tally is VisitBest fan sentiment, never official percentages.",
-  "heroBadge": "🏁 TELUGU 10 FINALE TALLY · 6 LEFT · UPDATED 14 DECEMBER 2026",
-  "leaderNote": "Open Poll leader right now: Mukesh Gowda — fan votes only, never the official result. Finale reported 20 December 2026.",
+  "title": "Bigg Boss Telugu 10 Finale Voting Tally — Mukesh Gowda Wins, Final Order & Fan Vote Ranking | VisitBest",
+  "h1": "Bigg Boss Telugu 10 Finale Voting Tally — Mukesh Gowda Wins the Finale",
+  "lead": "Updated 21 December 2026: Mukesh Gowda has won Bigg Boss Telugu 10 (Dasavatharam) at the grand finale on Sunday 20 December 2026 on Star Maa and JioHotstar, hosted by Akkineni Nagarjuna. Thrigun finished as runner-up, Ramakrishna Koyya third, Debjani Modak fourth and Jabardasth Naresh fifth. Mukesh Gowda takes home ₹40 lakh plus a car and the trophy. The finale Open Poll below keeps its ranking exactly as voted. This tally is VisitBest fan sentiment, never official percentages.",
+  "heroBadge": "🏁 TELUGU 10 FINALE TALLY · MUKESH GOWDA WINS · UPDATED 21 DECEMBER 2026",
+  "leaderNote": "Open Poll leader: Mukesh Gowda — fan votes only, never the official result. Official winner announced 20 December 2026: Mukesh Gowda.",
   "pollType": "telugu-weekly",
   "question": "Who should win Bigg Boss Telugu 10?",
   "textOptions": [
@@ -9790,23 +9790,31 @@ export const polls = [
   "openedDate": "14 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Bigg Boss Telugu 10 finale voting tally today, updated 14 December 2026: 6 housemates left — Ramakrishna Koyya (first finalist), Mukesh Gowda, Thrigun, Debjani Modak, Auto Ram Prasad and Jabardasth Naresh. Fan vote ranking, finale reported 20 December. Open Poll sentiment, not official votes.",
+  "metaDesc": "Bigg Boss Telugu 10 finale voting tally, updated 21 December 2026: Mukesh Gowda won the grand finale, Thrigun runner-up, Ramakrishna Koyya third, Debjani Modak fourth, Jabardasth Naresh fifth — plus the fan vote ranking. Open Poll sentiment, not official votes.",
   "factCardsTitle": "Finale tally — key facts",
   "factCards": [
     {
-      "name": "🏁 Finale at a glance",
+      "name": "🏁 Finale result at a glance",
       "rows": [
         [
-          "Housemates left",
-          "6 — Aman Masud walked out Week 14 (₹10 lakh)"
+          "Winner",
+          "Mukesh Gowda — announced 20 December 2026"
         ],
         [
-          "First finalist",
-          "Ramakrishna Koyya — Ticket to Finale winner"
+          "Runner-up",
+          "Thrigun"
+        ],
+        [
+          "Final order",
+          "3rd Ramakrishna Koyya · 4th Debjani Modak · 5th Jabardasth Naresh"
+        ],
+        [
+          "Prize",
+          "₹40 lakh plus a car and the trophy"
         ],
         [
           "Grand finale",
-          "Reported Sunday 20 December 2026 — no formal Star Maa announcement yet"
+          "Sunday 20 December 2026 — Star Maa · JioHotstar"
         ],
         [
           "Host / watch",
@@ -9888,11 +9896,11 @@ export const polls = [
 {
   "slug": "bigg-boss-tamil-winner-list",
   "image": "/assets/bb-tamil10/cover.jpg",
-  "title": "Bigg Boss Tamil Winner List — All Seasons 1–9 Winners, Runners-Up & Hosts | VisitBest",
-  "h1": "Bigg Boss Tamil Winner List — Every Season's Winner (Seasons 1–9)",
-  "lead": "The complete Bigg Boss Tamil winner list: from Arav Nafeez in Season 1 (2017) to Divya Ganesh in Season 9 (2025–26), with every runner-up and host in one table. Kamal Haasan hosted the first seven seasons; Vijay Sethupathi has hosted since Season 8 and fronts the current Season 10, whose Top 5 finalists are playing for the trophy in December 2026. Vote in the Open Poll below: who is the greatest Bigg Boss Tamil winner of all time? Fan sentiment only.",
-  "heroBadge": "🏆 BIGG BOSS TAMIL WINNERS · SEASONS 1–9 · SEASON 10 FINALE WEEK",
-  "leaderNote": "Open Poll leader right now: Aari Arujunan — fan votes only. Season 10 winner to be decided in the reported 20 December 2026 finale.",
+  "title": "Bigg Boss Tamil Winner List — All Seasons 1–10 Winners, Runners-Up & Hosts | VisitBest",
+  "h1": "Bigg Boss Tamil Winner List — Every Season's Winner (Seasons 1–10)",
+  "lead": "The complete Bigg Boss Tamil winner list: from Arav Nafeez in Season 1 (2017) to TTF Vasan in Season 10 (2026), with every runner-up and host in one table. Kamal Haasan hosted the first seven seasons; Vijay Sethupathi has hosted since Season 8, including Season 10, which wildcard entrant TTF Vasan won on 20 December 2026 ahead of runner-up Jason Kaushi. Vote in the Open Poll below: who is the greatest Bigg Boss Tamil winner of all time? Fan sentiment only.",
+  "heroBadge": "🏆 BIGG BOSS TAMIL WINNERS · SEASONS 1–10 · TTF VASAN WINS SEASON 10",
+  "leaderNote": "Open Poll leader: Aari Arujunan — fan votes only. Season 10 winner announced 20 December 2026: TTF Vasan.",
   "pollType": "season-revote",
   "question": "Who is the greatest Bigg Boss Tamil winner of all time?",
   "textOptions": [
@@ -9966,7 +9974,7 @@ export const polls = [
   "openedDate": "14 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Bigg Boss Tamil winner list, Seasons 1–9: Arav Nafeez, Riythvika, Mugen Rao, Aari Arujunan, Raju Jeyamohan, Mohammed Azeem, Archana Ravichandran, Muthukumaran Jegatheesan and Divya Ganesh — runners-up, hosts and the greatest-winner Open Poll. Season 10 finale week live.",
+  "metaDesc": "Bigg Boss Tamil winner list, Seasons 1–10: Arav Nafeez, Riythvika, Mugen Rao, Aari Arujunan, Raju Jeyamohan, Mohammed Azeem, Archana Ravichandran, Muthukumaran Jegatheesan, Divya Ganesh and TTF Vasan — runners-up, hosts and the greatest-winner Open Poll.",
   "factCardsTitle": "Winners — key facts",
   "factCards": [
     {
@@ -9974,11 +9982,11 @@ export const polls = [
       "rows": [
         [
           "Seasons completed",
-          "9 — Season 10 in finale week (Dec 2026)"
+          "10 — Season 10 won by TTF Vasan (20 Dec 2026)"
         ],
         [
           "Latest winner",
-          "Divya Ganesh — Season 9"
+          "TTF Vasan — Season 10"
         ],
         [
           "Hosts",
@@ -10374,11 +10382,11 @@ export const polls = [
 {
   "slug": "bigg-boss-20-prize-money",
   "image": "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
-  "title": "Bigg Boss 20 Prize Money — Winner Gets ₹50 Lakh? Reported Amount, Trophy & Finale | VisitBest",
-  "h1": "Bigg Boss 20 Prize Money — How Much Will the Winner Get?",
-  "lead": "Updated 18 December 2026: the Bigg Boss 20 winner is reported to take home ₹50 lakh along with the season trophy. The makers and Colors TV have not officially confirmed the prize amount, so treat ₹50 lakh as the reported figure until finale night. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist — after aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. Vote in the Open Poll below for who should take the prize home. Fan sentiment only, never the official result.",
-  "heroBadge": "BIGG BOSS 20 · PRIZE MONEY ₹50 LAKH REPORTED · TOP 5 FINALISTS",
-  "leaderNote": "Open Poll leader right now: Qazi Touqeer — fan votes only, never the official result",
+  "title": "Bigg Boss 20 Prize Money — Yung DSA Wins ₹50 Lakh Plus the Trophy | VisitBest",
+  "h1": "Bigg Boss 20 Prize Money — Yung DSA Takes Home ₹50 Lakh Plus the Trophy",
+  "lead": "Updated 21 December 2026: Bigg Boss 20 winner Yung DSA takes home ₹50 lakh plus the trophy, announced by Salman Khan at the grand finale on Sunday 20 December 2026. Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth, who took home ₹10 lakh on her exit. The Open Poll below keeps its votes exactly as cast — fan sentiment only, never the official result.",
+  "heroBadge": "💰 BIGG BOSS 20 · PRIZE ₹50 LAKH PLUS TROPHY · WINNER YUNG DSA",
+  "leaderNote": "Open Poll leader: Qazi Touqeer — fan votes only, never the official result. Official winner announced 20 December 2026: Yung DSA.",
   "pollType": "finale-tally",
   "question": "Who should take home the Bigg Boss 20 prize money?",
   "textOptions": [
@@ -10431,23 +10439,23 @@ export const polls = [
   "openedDate": "16 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Bigg Boss 20 prize money: winner reported to get ₹50 lakh plus the trophy, makers have not officially confirmed, Top 5 finalists set, grand finale Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors, and an Open Poll.",
+  "metaDesc": "Bigg Boss 20 prize money: winner Yung DSA takes home ₹50 lakh plus the trophy. Qazi Touqeer runner-up, Arishfa Khan fifth with ₹10 lakh on her exit. Grand finale 20 December 2026.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
       "name": "💰 Prize at a glance",
       "rows": [
         [
-          "Reported prize",
-          "₹50 lakh + season trophy — reported, not officially confirmed"
+          "Winner's prize",
+          "₹50 lakh plus the trophy — Yung DSA"
         ],
         [
-          "Housemates left",
-          "5 finalists — Aamrapali Dubey evicted in the mid-week eviction (reported 17 December 2026)"
+          "Runner-up",
+          "Qazi Touqeer — first finalist, Ticket to Finale winner"
         ],
         [
-          "First finalist",
-          "Qazi Touqeer — Ticket to Finale winner"
+          "Fifth place",
+          "Arishfa Khan — took home ₹10 lakh on her exit"
         ],
         [
           "Finale",
@@ -10464,11 +10472,11 @@ export const polls = [
 {
   "slug": "bigg-boss-tamil-10-winner",
   "image": "/assets/bb-tamil10/cover.jpg",
-  "title": "Bigg Boss Tamil 10 Winner — Top 5 Finalists, Finale 20 Dec, Result Updates | VisitBest",
-  "h1": "Bigg Boss Tamil 10 Winner — Result on Finale Night",
-  "lead": "Updated 16 December 2026: the Bigg Boss Tamil 10 winner has not been announced yet. The Top 5 finalists are Jason Kaushi (Ticket to Finale winner and first finalist), TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu, and the grand finale is reported for Sunday 20 December 2026 from 6 PM IST on Star Vijay and JioHotstar. This page will flip to the winner, runner-up order and prize details as soon as the result is announced. Vote in the Open Poll below for your winner — fan sentiment only, never the official result.",
-  "heroBadge": "BIGG BOSS TAMIL 10 · WINNER TO BE ANNOUNCED · TOP 5 LOCKED",
-  "leaderNote": "Open Poll leader right now: TTF Vasan — fan votes only, never the official result",
+  "title": "Bigg Boss Tamil 10 Winner — TTF Vasan Wins, Jason Kaushi Runner-Up, Final Order & Prize | VisitBest",
+  "h1": "Bigg Boss Tamil 10 Winner — TTF Vasan Lifts the Trophy",
+  "lead": "Updated 20 December 2026: TTF Vasan has won Bigg Boss Tamil 10, lifting the trophy at the grand finale on Sunday 20 December 2026 on Star Vijay and JioHotstar, hosted by Vijay Sethupathi. Jason Kaushi finished as runner-up, Dhanyaa Pallath third, Lakshmi Priya fourth and Vinoth Babu fifth. Reports put the winner's prize at ₹50 lakh plus a car. TTF Vasan entered the house as a wildcard and still took the title. The Open Poll below is fan sentiment only — it never decided the official result.",
+  "heroBadge": "🏆 BIGG BOSS TAMIL 10 · WINNER TTF VASAN · JASON KAUSHI RUNNER-UP · 20 DEC 2026",
+  "leaderNote": "Open Poll leader: TTF Vasan — fan votes only, never the official result. Official winner announced 20 December 2026: TTF Vasan.",
   "pollType": "tamil-weekly",
   "question": "Who should win Bigg Boss Tamil 10?",
   "textOptions": [
@@ -10516,27 +10524,31 @@ export const polls = [
   "openedDate": "16 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Bigg Boss Tamil 10 winner: not announced yet, Top 5 finalists Jason, TTF Vasan, Dhanyaa, Lakshmi Priya and Vinoth, finale reported 20 December 2026, result updates here on finale night.",
+  "metaDesc": "Bigg Boss Tamil 10 winner: TTF Vasan won the 20 December 2026 grand finale on Star Vijay and JioHotstar. Jason Kaushi runner-up, Dhanyaa Pallath third, Lakshmi Priya fourth, Vinoth Babu fifth. Prize reported ₹50 lakh plus a car.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
-      "name": "🏆 Winner race at a glance",
+      "name": "🏆 Winner at a glance",
       "rows": [
         [
           "Winner",
-          "Not announced — finale night result"
+          "TTF Vasan — announced 20 December 2026"
         ],
         [
-          "Top 5",
-          "Jason Kaushi · TTF Vasan · Dhanyaa Pallath · Lakshmi Priya · Vinoth Babu"
+          "Runner-up",
+          "Jason Kaushi"
         ],
         [
-          "First finalist",
-          "Jason Kaushi — Ticket to Finale winner"
+          "Final order",
+          "3rd Dhanyaa Pallath · 4th Lakshmi Priya · 5th Vinoth Babu"
+        ],
+        [
+          "Prize",
+          "₹50 lakh plus a car (reported)"
         ],
         [
           "Grand finale",
-          "Reported Sunday 20 December 2026, 6 PM IST — Star Vijay · JioHotstar"
+          "Sunday 20 December 2026 — Star Vijay · JioHotstar"
         ],
         [
           "Host",
@@ -10549,11 +10561,11 @@ export const polls = [
 {
   "slug": "bigg-boss-telugu-10-winner",
   "image": "/assets/bb-telugu10/cover.jpg",
-  "title": "Bigg Boss Telugu 10 Winner — Top 5 Finalists, ₹40 Lakh Prize, Finale 20 Dec | VisitBest",
-  "h1": "Bigg Boss Telugu 10 Winner — Result on Finale Night",
-  "lead": "Updated 16 December 2026: the Bigg Boss Telugu 10 winner has not been announced yet. The Top 5 finalists are Ramakrishna Koyya (Ticket to Finale winner and first finalist), Jabardasth Naresh, Mukesh Gowda, Thrigun and Debjani Modak, and host Nagarjuna has announced the winner's prize as ₹40 lakh. The grand finale is set for Sunday 20 December 2026 on Star Maa and JioHotstar. This page will flip to the winner and runner-up order as soon as the result is announced. Vote in the Open Poll below — fan sentiment only, never the official result.",
-  "heroBadge": "BIGG BOSS TELUGU 10 · WINNER TO BE ANNOUNCED · ₹40 LAKH PRIZE",
-  "leaderNote": "Open Poll leader right now: Mukesh Gowda — fan votes only, never the official result",
+  "title": "Bigg Boss Telugu 10 Winner — Mukesh Gowda Wins, Thrigun Runner-Up, Final Order & Prize | VisitBest",
+  "h1": "Bigg Boss Telugu 10 Winner — Mukesh Gowda Lifts the Trophy",
+  "lead": "Updated 21 December 2026: Mukesh Gowda has won Bigg Boss Telugu 10 (Dasavatharam), announced by host Akkineni Nagarjuna at the grand finale on Sunday 20 December 2026 on Star Maa and JioHotstar. Thrigun finished as runner-up, Ramakrishna Koyya third, Debjani Modak fourth and Jabardasth Naresh fifth. Mukesh Gowda takes home ₹40 lakh plus a car and the trophy. The Open Poll below is fan sentiment only — it never decided the official result, and its options and votes stay exactly as voted.",
+  "heroBadge": "🏆 BIGG BOSS TELUGU 10 · WINNER MUKESH GOWDA · THRIGUN RUNNER-UP · 20 DEC 2026",
+  "leaderNote": "Open Poll leader: Mukesh Gowda — fan votes only, never the official result. Official winner announced 20 December 2026: Mukesh Gowda.",
   "pollType": "telugu-weekly",
   "question": "Who should win Bigg Boss Telugu 10?",
   "textOptions": [
@@ -10601,23 +10613,27 @@ export const polls = [
   "openedDate": "16 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Bigg Boss Telugu 10 winner: not announced yet, Top 5 finalists Ramakrishna, Naresh, Mukesh, Thrigun and Debjani, ₹40 lakh prize announced by Nagarjuna, finale 20 December 2026.",
+  "metaDesc": "Bigg Boss Telugu 10 winner: Mukesh Gowda won the grand finale on 20 December 2026 on Star Maa and JioHotstar, hosted by Nagarjuna. Thrigun runner-up, Ramakrishna Koyya third, Debjani Modak fourth, Jabardasth Naresh fifth. Prize ₹40 lakh plus a car and the trophy.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
-      "name": "🏆 Winner race at a glance",
+      "name": "🏆 Winner at a glance",
       "rows": [
         [
           "Winner",
-          "Not announced — finale night result"
+          "Mukesh Gowda — announced 20 December 2026"
         ],
         [
-          "Top 5",
-          "Ramakrishna Koyya · Jabardasth Naresh · Mukesh Gowda · Thrigun · Debjani Modak"
+          "Runner-up",
+          "Thrigun"
+        ],
+        [
+          "Final order",
+          "3rd Ramakrishna Koyya · 4th Debjani Modak · 5th Jabardasth Naresh"
         ],
         [
           "Prize",
-          "₹40 lakh — announced by host Nagarjuna"
+          "₹40 lakh plus a car and the trophy"
         ],
         [
           "Grand finale",
@@ -10634,11 +10650,11 @@ export const polls = [
 {
   "slug": "bigg-boss-20-winner",
   "image": "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
-  "title": "Bigg Boss 20 Winner — Top 5 Finalists, Finale Sun 20 Dec, Result Updates | VisitBest",
-  "h1": "Bigg Boss 20 Winner — Top 5 Finalists, Result on Finale Night",
-  "lead": "Updated 18 December 2026: the Bigg Boss 20 winner has not been announced yet. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan is the only female finalist. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors, with the winner reported to take home ₹50 lakh and the trophy. This page will flip to the winner, runner-up order and prize details as soon as Salman Khan announces the result. Vote in the Open Poll below — fan sentiment only, never the official result; Aamrapali Dubey's option and votes stay exactly as voted.",
-  "heroBadge": "BIGG BOSS 20 · WINNER TO BE ANNOUNCED · TOP 5 FINALISTS · FINALE SUN 20 DEC",
-  "leaderNote": "Open Poll leader right now: Qazi Touqeer — fan votes only, never the official result",
+  "title": "Bigg Boss 20 Winner — Yung DSA Wins, Qazi Touqeer Runner-Up, Final Order & Prize | VisitBest",
+  "h1": "Bigg Boss 20 Winner — Yung DSA Lifts the Trophy",
+  "lead": "Updated 21 December 2026: Yung DSA (Harsh Machare) has won Bigg Boss 20, announced by Salman Khan at the grand finale on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth; Aamrapali Dubey had finished sixth in the finale-week mid-week eviction. Yung DSA takes home ₹50 lakh plus the trophy, and is reportedly the youngest Bigg Boss winner. The Open Poll below is fan sentiment only — it never decided the official result, and its options and votes stay exactly as voted.",
+  "heroBadge": "🏆 BIGG BOSS 20 · WINNER YUNG DSA · QAZI TOUQEER RUNNER-UP · 20 DEC 2026",
+  "leaderNote": "Open Poll leader: Qazi Touqeer — fan votes only, never the official result. Official winner announced 20 December 2026: Yung DSA.",
   "pollType": "finale-tally",
   "question": "Who should win Bigg Boss 20?",
   "textOptions": [
@@ -10691,30 +10707,30 @@ export const polls = [
   "openedDate": "16 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Bigg Boss 20 winner: not announced yet, Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, Aamrapali Dubey evicted (reported 17 December), finale Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors, reported ₹50 lakh prize, result updates here.",
+  "metaDesc": "Bigg Boss 20 winner: Yung DSA won the grand finale on 20 December 2026, announced by Salman Khan. Qazi Touqeer runner-up, ScoutOP third, Gullu fourth, Arishfa Khan fifth. Prize ₹50 lakh plus the trophy.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
-      "name": "🏆 Winner race at a glance",
+      "name": "🏆 Winner at a glance",
       "rows": [
         [
           "Winner",
-          "Not announced — finale night result"
+          "Yung DSA (Harsh Machare) — announced 20 December 2026"
         ],
         [
-          "Housemates left",
-          "5 finalists — Qazi · Yung DSA · ScoutOP · Arishfa · Gullu (Aamrapali evicted, sixth)"
+          "Runner-up",
+          "Qazi Touqeer — first finalist, Ticket to Finale winner"
         ],
         [
-          "First finalist",
-          "Qazi Touqeer — Ticket to Finale winner"
+          "Final order",
+          "3rd ScoutOP · 4th Gullu · 5th Arishfa Khan · 6th Aamrapali Dubey"
         ],
         [
-          "Reported prize",
-          "₹50 lakh + trophy — reported, not officially confirmed"
+          "Prize",
+          "₹50 lakh plus the trophy"
         ],
         [
-          "Finale",
+          "Grand finale",
           "Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors"
         ]
       ]
@@ -11246,11 +11262,11 @@ export const polls = [
   "mediaId": 11774,
   "image": "/assets/bb20-new/covers/bigg-boss-20-runner-up.jpg",
   "discoverImage": "/assets/bb20-new/covers/bigg-boss-20-runner-up.jpg",
-  "title": "Bigg Boss 20 Runner-Up — Top 5 Finalists, Finale Sun 20 Dec, Result Updates | VisitBest",
-  "h1": "Bigg Boss 20 Runner-Up — Result on Finale Night",
-  "lead": "Updated 19 December 2026: the Bigg Boss 20 runner-up has not been announced yet. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan is the only female finalist — and the grand finale is on Sunday 20 December 2026, 9 PM on JioHotstar and 10:30 PM on Colors. This page flips to the confirmed runner-up, the full Top 5 order and the prize details as soon as Salman Khan announces the result. Vote in the Open Poll below for who you think finishes second — fan sentiment only, never the official result.",
-  "heroBadge": "BIGG BOSS 20 · RUNNER-UP TO BE ANNOUNCED · TOP 5 FINALISTS · FINALE SUN 20 DEC",
-  "leaderNote": "Open Poll leader right now: Yung DSA — fan votes only, never the official result",
+  "title": "Bigg Boss 20 Runner-Up — Qazi Touqeer Finishes Second, Yung DSA Wins | VisitBest",
+  "h1": "Bigg Boss 20 Runner-Up — Qazi Touqeer Finishes Second",
+  "lead": "Updated 21 December 2026: Qazi Touqeer is the Bigg Boss 20 runner-up. Yung DSA won the grand finale on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors — with ScoutOP third, Gullu fourth and Arishfa Khan fifth. Qazi, the Ticket to Finale winner and first confirmed finalist, was beaten only in the final two. The Open Poll below keeps its votes exactly as cast — fan sentiment only, never the official result.",
+  "heroBadge": "🥈 BIGG BOSS 20 · RUNNER-UP QAZI TOUQEER · YUNG DSA WINS · 20 DEC 2026",
+  "leaderNote": "Open Poll leader: Yung DSA — fan votes only, never the official result. Official runner-up announced 20 December 2026: Qazi Touqeer.",
   "pollType": "finale-tally",
   "question": "Who will be the Bigg Boss 20 runner-up?",
   "textOptions": [
@@ -11265,9 +11281,9 @@ export const polls = [
   "openedDate": "19 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Bigg Boss 20 runner-up: not announced yet, Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, finale Sunday 20 December 2026, result updates here on finale night.",
+  "metaDesc": "Bigg Boss 20 runner-up: Qazi Touqeer finished second at the grand finale on 20 December 2026, behind winner Yung DSA. ScoutOP third, Gullu fourth, Arishfa Khan fifth.",
   "factCardsTitle": "Key facts",
-  "factCards": [{ "name": "🥈 Runner-up race at a glance", "rows": [["Runner-up", "Not announced — finale night result"], ["Top 5", "Qazi Touqeer · ScoutOP · Gullu · Yung DSA · Arishfa Khan"], ["Sixth place", "Aamrapali Dubey — mid-week eviction, reported 17 December 2026"], ["Reported prize", "₹50 lakh + trophy for the winner — reported, not officially confirmed"], ["Finale", "Sunday 20 December 2026 — 9 PM JioHotstar, 10:30 PM Colors"]] }]
+  "factCards": [{ "name": "🥈 Runner-up at a glance", "rows": [["Runner-up", "Qazi Touqeer — announced 20 December 2026"], ["Winner", "Yung DSA (Harsh Machare)"], ["Final order", "3rd ScoutOP · 4th Gullu · 5th Arishfa Khan · 6th Aamrapali Dubey"], ["Prize", "₹50 lakh plus the trophy for the winner"], ["Grand finale", "Sunday 20 December 2026 — 9 PM JioHotstar, 10:30 PM Colors"]] }]
 },
 {
   "slug": "strictly-come-dancing-winners",
@@ -11757,6 +11773,13 @@ function renderOpenPollDisclaimer(poll) {
     return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
     <h2>Open Poll</h2>
     <p><strong>Open Poll — for audience sentiment only.</strong> This popularity poll is run by VisitBest for entertainment and discussion. <strong>Dubai Bling has no official vote</strong> and this poll does not decide anything on the show. VisitBest is not affiliated with Netflix or Dubai Bling.</p>
+  </section>`;
+  }
+  if (poll && poll.slug && (poll.slug.startsWith("bigg-boss-tamil") || poll.slug.startsWith("bigg-boss-telugu"))) {
+    const _ed = poll.slug.startsWith("bigg-boss-tamil") ? ["Tamil", "Star Vijay"] : ["Telugu", "Star Maa"];
+    return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
+    <h2>Open Poll</h2>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official Bigg Boss ${_ed[0]} voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting, where opened by the show, is only through the routes announced on ${_ed[1]} / JioHotstar during the episode.</strong> Please do not treat VisitBest poll percentages as official results. VisitBest is not affiliated with the show.</p>
   </section>`;
   }
   return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
@@ -12716,7 +12739,7 @@ function renderLeaderboard(poll) {
         <h2>${poll.textOptions ? "Open Poll – How Readers Are Voting" : "Open Poll – Audience Sentiment Standings"}</h2>
         <p>${poll.textOptions ? "How the options in the VisitBest Open Poll on this page are ranked by votes cast here." : "Ranking of housemates by votes cast in the VisitBest Open Poll on this page."} Figures are VisitBest Open Poll votes only — they are not official Bigg Boss votes and do not decide evictions.</p>
         <div class="bb-disclaimer-box" style="background:#fff8e6; border:1px solid #ffd591; padding:0.6rem 1rem; border-radius:8px; font-size:0.85rem; margin-top:0.6rem; color:#873800;">
-          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. ${poll.pollType === "pbb-collab3" ? "Official Pinoy Big Brother voting, where opened by the show, is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : poll.pollType === "bbvk5" ? "Official Big Brother VIP Kosova voting, where opened by the show, is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv — vote to save, as announced on air." : poll.pollType === "bbva6" ? "Season 6 official voting has not been announced. Recent seasons reportedly used SMS (Albania 56666, Kosovo 55099), the My Vodafone app and voto.top-channel.tv; treat those as past-season routes until Top Channel confirms Season 6 rules." : poll.pollType === "ghvip9" ? "Official Gran Hermano VIP 9 voting, where opened by the show, is only through the Mediaset Infinity app — free vote to evict, as announced on air." : poll.pollType === "bbau17" ? "Official voting ran on 10 Play (10.com.au) — vote to save during the season and vote to win in the finale — and is now closed. Network 10 published no official vote totals." : poll.pollType === "fazenda18" ? "Official final voting on the R7 site (record.r7.com/a-fazenda/a-fazenda-18/votacao) is closed — the vote to WIN ran from 15 December 2026 to the grande final on Thursday 17 December, when Serginho Hondjakoff was announced champion with 73.72% of the final vote, as announced by Record." : poll.pollType === "bbptas" ? "Official voting in Portugal is paid and run by TVI: vote to SAVE through the TVI Reality app (vote packs from €0.99) or by calling the housemate's individual 761 20 20 number (€1 + VAT per call, 18+ only), as announced on air." : poll.pollType === "ghuy1" ? "Official voting ran by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10. That vote closed with the 14 December 2026 finale." : poll.pollType === "bbmzansi7" ? "Season 7 voting has not been announced. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app, as announced by Mzansi Magic." : poll.pollType === "amidol25" ? "Official American Idol voting is only at AmericanIdol.com/vote, by text to 21523 and on the pinned @AmericanIdol social posts, under the rules ABC publishes for the season, as announced on air." : poll.pollType === "vidbir27" ? "Official voting: the 8th Vidbir 2027 finalist is chosen by an online ranking vote in the Diia app, open 17–23 December 2026 — the act with the most votes joins the final, as announced by Suspilne." : poll.pollType === "ghcl3" ? "Official Casa de Cristal voting ran in the MiCHV app and closed on 14 December 2026, when Anitta Verdugo won the first house place; 21 jugadores entered at the premiere on 15 December 2026. The main-season eviction voting method has not been announced yet." : poll.pollType === "iac26" ? "Official voting for I'm a Celebrity… Get Me Out of Here! ran in the I'm a Celebrity app and on ITVX during the series and closed with the final on 7 December 2026. ITV published no official vote totals." : poll.pollType === "voice30" ? "Official The Voice voting ran during the live shows on the NBC website and app, by texting the finalist's name to 22854 and on TikTok, under the rules NBC published for the season, as announced on air. That vote closed with the 14 December 2026 finale, which Joe Henley won." : poll.pollType === "strictly24" ? "Official Strictly Come Dancing voting is free — online at bbc.co.uk/strictly and by phone during the live shows, as announced on air. In the final, the public vote alone decides the winner." : poll.pollType === "bbauw" ? "Official Big Brother Australia voting ran on 10 Play (10.com.au) in the most recent season and is closed between seasons. Network 10 publishes no official vote totals." : poll.pollType === "bbptw" ? "Official Big Brother Portugal voting is paid and run by TVI — through the TVI Reality app and the housemates' individual 761 20 20 phone lines (€1 + VAT per call, 18+ only), as announced on air." : poll.pollType === "ghuyw" ? "Official voting ran by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10. That vote closed with the 14 December 2026 finale." : poll.pollType === "bbmzw" ? "Official Big Brother Mzansi voting ran on the Mzansi Magic website and mobile site and in the MyDStv app in Seasons 5 and 6, as announced by Mzansi Magic. Season 7 voting has not been announced." : poll.pollType === "bbbw" ? "Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo." : poll.pollType === "bbb27" ? "Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo. BBB 27 voting opens with the season in January 2027." : poll.pollType === "mrtrot4" ? "Official Trot franchise voting runs through TV Chosun's announced channels during the live finals — real-time text voting and app voting, as announced on air. TV Chosun has not yet published the Mr. Trot 4 voting rules." : poll.pollType === "dwtsi10" ? "Official Dancing with the Stars Ireland voting runs by phone, text and online during the live RTÉ One shows, as announced by RTÉ. In the final, the public vote alone decides the winner." : poll.pollType === "sa14" ? "Official Star Academy voting is only by SMS to 71500 or by calling 3480 — €0.99 plus the SMS/call price, from France métropolitaine only — as announced on TF1 during the prime." : poll.pollType === "dals16" ? "TF1 has not yet published the season 16 official voting rules; official voting will be only through the routes TF1 announces on air." : poll.pollType === "voicefr16" ? "Official The Voice France voting runs during the live shows through the channels TF1 announces on air; season 16 channels have not yet been published." : poll.pollType === "traitres7" ? "Les Traîtres has no public vote — the season is pre-recorded and eliminations are decided inside the château." : poll.pollType === "iifa27" ? "Official IIFA 2027 global fan voting is only at gv2027.iifa.com, after registration; Popular winners blend industry and public voting under IIFA official rules." : poll.pollType === "fik65" ? "The official Fest 65 result combines jury and public voting under RTSH rules; the exact split and channels are to be confirmed by RTSH." : poll.pollType === "wish12" ? "Official Wish Music Awards voting is free and daily at awards.wish1075.com, in the Wish App and by voice voting until 12 February 2027; judges 75%, Wishers 25%." : poll.pollType === "benidorm27" ? "Official Benidorm Fest voting combines jury 50%, demoscopic panel 25% and televote plus RTVE Play app 25% during the live galas. VisitBest is not affiliated with RTVE." : poll.pollType === "traitorsus5" ? "The Traitors has no public vote; murders and banishments are decided inside the castle. VisitBest is not affiliated with Peacock." : poll.pollType === "traitorsuk5" ? "The Traitors has no public vote; murders and banishments are decided at the castle. VisitBest is not affiliated with the BBC." : poll.pollType === "alliance2" ? "Alliance Season 1 had no regular audience elimination vote; Allies decided eliminations inside the headquarters. VisitBest is not affiliated with Prime Video." : poll.pollType === "widm27" ? "Wie is de Mol? has no public vote; the kandidaten's test decides eliminations and viewers play the official app pool for points. VisitBest is not affiliated with AVROTROS." : poll.pollType === "p611nba" ? "Open Poll — audience sentiment only, not official votes. VisitBest is not affiliated with the NBA. Official All-Star voting is free via the NBA App or NBA.com/Vote with an NBA ID, 15 December 2026 to 19 January 2027. Official returns, when published by the league, are shown in separate dated tables and are never blended with this poll." : poll.pollType === "p611boxoffice" ? "VisitBest Open Poll — audience sentiment only, not official votes and not a box-office result. Forecasts and advance-booking figures are trade estimates from the named sources on the dates shown; the actual winner is decided only by published collections. VisitBest is not affiliated with the studios or filmmakers named." : poll.pollType === "p611awards" ? "VisitBest is not affiliated with the Golden Globes, Dick Clark Productions, CBS or Paramount+. Award and show names are used for identification only. The Open Poll is audience sentiment only: the Golden Globes have no fan vote, and no poll on this site influences the result. Nomination and ceremony details checked 14 December 2026; broadcast partners outside the US were unannounced at that date." : poll.pollType === "p611eurovision" ? "Open Poll — audience sentiment only, not official votes. VisitBest is not affiliated with the EBU or any broadcaster. Voting explainer reflects the 2026 system; 2027 procedure to be confirmed. Facts checked 14 Dec 2026." : poll.pollType === "p611christmas" ? "Open Poll — audience sentiment only; it does not affect any official chart. No lyrics or artwork reproduced. Chart facts dated and attributed in the text, checked 14 Dec 2026." : poll.pollType === "p611missfrance" ? "Open Poll — audience sentiment only, not official votes. VisitBest is not affiliated with the Miss France Company or TF1. Scoring tables two-sourced and checked 14 Dec 2026." : poll.pollType === "p611mmff" ? "VisitBest is not affiliated with the MMDA, the Metro Manila Film Festival, or PlayTime Entertainment. The Open Poll on this page is for audience sentiment only and is not an official festival vote or result. The official PlayTime Most Anticipated Award vote is at playtime.ph/vote/mmff until 24 December 2026." : poll.pollType === "p611goldendisc" ? "VisitBest is not affiliated with the Golden Disc Awards or CHOEAEDOL. The Open Poll on this page is audience sentiment only and does not affect any award. The official popularity vote is in the CHOEAEDOL app until 23:30 KST on 3 January 2027. We do not sell votes or link vote sellers." : poll.pollType === "p611evergreen" ? "Open Poll — audience sentiment only, not official votes. VisitBest is not affiliated with the people, teams, leagues, studios or platforms named on this page. Names are used nominatively for identification. Figures are dated and sourced in the tables; follower and career totals change over time." : poll.pollType === "dubaibling4" ? "Dubai Bling has no official vote; this is a popularity poll only. VisitBest is not affiliated with Netflix." : "Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air."}
+          ℹ️ <strong>Open Poll — for audience sentiment only.</strong> This leaderboard represents open audience sentiment tracked on VisitBest. It does not decide nominations or evictions. ${poll.pollType === "pbb-collab3" ? "Official Pinoy Big Brother voting, where opened by the show, is only via the Maya app (vote to save at ₱1.00 per vote), as announced on air." : poll.pollType === "bbvk5" ? "Official Big Brother VIP Kosova voting, where opened by the show, is only by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv — vote to save, as announced on air." : poll.pollType === "bbva6" ? "Season 6 official voting has not been announced. Recent seasons reportedly used SMS (Albania 56666, Kosovo 55099), the My Vodafone app and voto.top-channel.tv; treat those as past-season routes until Top Channel confirms Season 6 rules." : poll.pollType === "ghvip9" ? "Official Gran Hermano VIP 9 voting, where opened by the show, is only through the Mediaset Infinity app — free vote to evict, as announced on air." : poll.pollType === "bbau17" ? "Official voting ran on 10 Play (10.com.au) — vote to save during the season and vote to win in the finale — and is now closed. Network 10 published no official vote totals." : poll.pollType === "fazenda18" ? "Official final voting on the R7 site (record.r7.com/a-fazenda/a-fazenda-18/votacao) is closed — the vote to WIN ran from 15 December 2026 to the grande final on Thursday 17 December, when Serginho Hondjakoff was announced champion with 73.72% of the final vote, as announced by Record." : poll.pollType === "bbptas" ? "Official voting in Portugal is paid and run by TVI: vote to SAVE through the TVI Reality app (vote packs from €0.99) or by calling the housemate's individual 761 20 20 number (€1 + VAT per call, 18+ only), as announced on air." : poll.pollType === "ghuy1" ? "Official voting ran by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10. That vote closed with the 14 December 2026 finale." : poll.pollType === "bbmzansi7" ? "Season 7 voting has not been announced. In Seasons 5 and 6, official voting ran on the Mzansi Magic website and mobile site and in the MyDStv app, as announced by Mzansi Magic." : poll.pollType === "amidol25" ? "Official American Idol voting is only at AmericanIdol.com/vote, by text to 21523 and on the pinned @AmericanIdol social posts, under the rules ABC publishes for the season, as announced on air." : poll.pollType === "vidbir27" ? "Official voting: the 8th Vidbir 2027 finalist is chosen by an online ranking vote in the Diia app, open 17–23 December 2026 — the act with the most votes joins the final, as announced by Suspilne." : poll.pollType === "ghcl3" ? "Official Casa de Cristal voting ran in the MiCHV app and closed on 14 December 2026, when Anitta Verdugo won the first house place; 21 jugadores entered at the premiere on 15 December 2026. The main-season eviction voting method has not been announced yet." : poll.pollType === "iac26" ? "Official voting for I'm a Celebrity… Get Me Out of Here! ran in the I'm a Celebrity app and on ITVX during the series and closed with the final on 7 December 2026. ITV published no official vote totals." : poll.pollType === "voice30" ? "Official The Voice voting ran during the live shows on the NBC website and app, by texting the finalist's name to 22854 and on TikTok, under the rules NBC published for the season, as announced on air. That vote closed with the 14 December 2026 finale, which Joe Henley won." : poll.pollType === "strictly24" ? "Official Strictly Come Dancing voting is free — online at bbc.co.uk/strictly and by phone during the live shows, as announced on air. In the final, the public vote alone decides the winner." : poll.pollType === "bbauw" ? "Official Big Brother Australia voting ran on 10 Play (10.com.au) in the most recent season and is closed between seasons. Network 10 publishes no official vote totals." : poll.pollType === "bbptw" ? "Official Big Brother Portugal voting is paid and run by TVI — through the TVI Reality app and the housemates' individual 761 20 20 phone lines (€1 + VAT per call, 18+ only), as announced on air." : poll.pollType === "ghuyw" ? "Official voting ran by SMS — text VOTO plus the finalist's name to 7020 ($U 20) — or in the Pago Después app ($U 15): a positive vote, 18+ only, as announced by Canal 10. That vote closed with the 14 December 2026 finale." : poll.pollType === "bbmzw" ? "Official Big Brother Mzansi voting ran on the Mzansi Magic website and mobile site and in the MyDStv app in Seasons 5 and 6, as announced by Mzansi Magic. Season 7 voting has not been announced." : poll.pollType === "bbbw" ? "Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo." : poll.pollType === "bbb27" ? "Official Big Brother Brasil voting is only on Gshow (gshow.globo.com): the free Voto da Torcida (unlimited) and the CPF single vote count 50/50, as announced by Globo. BBB 27 voting opens with the season in January 2027." : poll.pollType === "mrtrot4" ? "Official Trot franchise voting runs through TV Chosun's announced channels during the live finals — real-time text voting and app voting, as announced on air. TV Chosun has not yet published the Mr. Trot 4 voting rules." : poll.pollType === "dwtsi10" ? "Official Dancing with the Stars Ireland voting runs by phone, text and online during the live RTÉ One shows, as announced by RTÉ. In the final, the public vote alone decides the winner." : poll.pollType === "sa14" ? "Official Star Academy voting is only by SMS to 71500 or by calling 3480 — €0.99 plus the SMS/call price, from France métropolitaine only — as announced on TF1 during the prime." : poll.pollType === "dals16" ? "TF1 has not yet published the season 16 official voting rules; official voting will be only through the routes TF1 announces on air." : poll.pollType === "voicefr16" ? "Official The Voice France voting runs during the live shows through the channels TF1 announces on air; season 16 channels have not yet been published." : poll.pollType === "traitres7" ? "Les Traîtres has no public vote — the season is pre-recorded and eliminations are decided inside the château." : poll.pollType === "iifa27" ? "Official IIFA 2027 global fan voting is only at gv2027.iifa.com, after registration; Popular winners blend industry and public voting under IIFA official rules." : poll.pollType === "fik65" ? "The official Fest 65 result combines jury and public voting under RTSH rules; the exact split and channels are to be confirmed by RTSH." : poll.pollType === "wish12" ? "Official Wish Music Awards voting is free and daily at awards.wish1075.com, in the Wish App and by voice voting until 12 February 2027; judges 75%, Wishers 25%." : poll.pollType === "benidorm27" ? "Official Benidorm Fest voting combines jury 50%, demoscopic panel 25% and televote plus RTVE Play app 25% during the live galas. VisitBest is not affiliated with RTVE." : poll.pollType === "traitorsus5" ? "The Traitors has no public vote; murders and banishments are decided inside the castle. VisitBest is not affiliated with Peacock." : poll.pollType === "traitorsuk5" ? "The Traitors has no public vote; murders and banishments are decided at the castle. VisitBest is not affiliated with the BBC." : poll.pollType === "alliance2" ? "Alliance Season 1 had no regular audience elimination vote; Allies decided eliminations inside the headquarters. VisitBest is not affiliated with Prime Video." : poll.pollType === "widm27" ? "Wie is de Mol? has no public vote; the kandidaten's test decides eliminations and viewers play the official app pool for points. VisitBest is not affiliated with AVROTROS." : poll.pollType === "p611nba" ? "Open Poll — audience sentiment only, not official votes. VisitBest is not affiliated with the NBA. Official All-Star voting is free via the NBA App or NBA.com/Vote with an NBA ID, 15 December 2026 to 19 January 2027. Official returns, when published by the league, are shown in separate dated tables and are never blended with this poll." : poll.pollType === "p611boxoffice" ? "VisitBest Open Poll — audience sentiment only, not official votes and not a box-office result. Forecasts and advance-booking figures are trade estimates from the named sources on the dates shown; the actual winner is decided only by published collections. VisitBest is not affiliated with the studios or filmmakers named." : poll.pollType === "p611awards" ? "VisitBest is not affiliated with the Golden Globes, Dick Clark Productions, CBS or Paramount+. Award and show names are used for identification only. The Open Poll is audience sentiment only: the Golden Globes have no fan vote, and no poll on this site influences the result. Nomination and ceremony details checked 14 December 2026; broadcast partners outside the US were unannounced at that date." : poll.pollType === "p611eurovision" ? "Open Poll — audience sentiment only, not official votes. VisitBest is not affiliated with the EBU or any broadcaster. Voting explainer reflects the 2026 system; 2027 procedure to be confirmed. Facts checked 14 Dec 2026." : poll.pollType === "p611christmas" ? "Open Poll — audience sentiment only; it does not affect any official chart. No lyrics or artwork reproduced. Chart facts dated and attributed in the text, checked 14 Dec 2026." : poll.pollType === "p611missfrance" ? "Open Poll — audience sentiment only, not official votes. VisitBest is not affiliated with the Miss France Company or TF1. Scoring tables two-sourced and checked 14 Dec 2026." : poll.pollType === "p611mmff" ? "VisitBest is not affiliated with the MMDA, the Metro Manila Film Festival, or PlayTime Entertainment. The Open Poll on this page is for audience sentiment only and is not an official festival vote or result. The official PlayTime Most Anticipated Award vote is at playtime.ph/vote/mmff until 24 December 2026." : poll.pollType === "p611goldendisc" ? "VisitBest is not affiliated with the Golden Disc Awards or CHOEAEDOL. The Open Poll on this page is audience sentiment only and does not affect any award. The official popularity vote is in the CHOEAEDOL app until 23:30 KST on 3 January 2027. We do not sell votes or link vote sellers." : poll.pollType === "p611evergreen" ? "Open Poll — audience sentiment only, not official votes. VisitBest is not affiliated with the people, teams, leagues, studios or platforms named on this page. Names are used nominatively for identification. Figures are dated and sourced in the tables; follower and career totals change over time." : poll.pollType === "dubaibling4" ? "Dubai Bling has no official vote; this is a popularity poll only. VisitBest is not affiliated with Netflix." : poll.slug.startsWith("bigg-boss-tamil") ? "Official Bigg Boss Tamil voting, where opened by the show, is only via the routes announced on Star Vijay / JioHotstar, as announced on air." : poll.slug.startsWith("bigg-boss-telugu") ? "Official Bigg Boss Telugu voting, where opened by the show, is only via the routes announced on Star Maa / JioHotstar, as announced on air." : "Official Bigg Boss 20 voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air."}
         </div>
       </div>
     </div>
@@ -12775,12 +12798,13 @@ function renderLeaderboard(poll) {
 }
 
 // Render JioCinema Step-by-Step Voting Guide
-function renderJioCinemaGuide() {
+function renderJioCinemaGuide(poll) {
+  const _ed = poll && poll.slug && poll.slug.startsWith("bigg-boss-tamil") ? ["Bigg Boss Tamil 10", "Star Vijay"] : poll && poll.slug && poll.slug.startsWith("bigg-boss-telugu") ? ["Bigg Boss Telugu 10", "Star Maa"] : ["Bigg Boss 20", "Colors TV"];
   return `<section class="bb-guide-section">
     <div class="bb-section-head">
       <p class="eyebrow">How Official Voting Works</p>
-      <h2>How Official Voting Works for Bigg Boss 20 (JioCinema / JioHotstar)</h2>
-      <p>Official voting, where opened by the show, is only through the official platform — JioCinema / JioHotstar — as announced on Colors TV / JioHotstar during the episode. The steps below are a general guide to that official process; always follow the instructions given on air and in the app for the current week. VisitBest has no official voting numbers of its own.</p>
+      <h2>How Official Voting Works for ${_ed[0]} (${_ed[0] === "Bigg Boss 20" ? "JioCinema / JioHotstar" : "JioHotstar"})</h2>
+      <p>Official voting, where opened by the show, is only through the official platform — ${_ed[0] === "Bigg Boss 20" ? "JioCinema / JioHotstar" : "JioHotstar"} — as announced on ${_ed[1]} / JioHotstar during the episode. The steps below are a general guide to that official process; always follow the instructions given on air and in the app for the current week. VisitBest has no official voting numbers of its own.</p>
     </div>
 
     <div class="bb-steps-grid">
@@ -12791,13 +12815,13 @@ function renderJioCinemaGuide() {
       </div>
       <div class="bb-step-card">
         <div class="bb-step-num">02</div>
-        <h3>Navigate to Bigg Boss Season 20</h3>
-        <p>Search 'Bigg Boss Season 20' or click on the featured Bigg Boss banner displayed prominently on the app home screen.</p>
+        <h3>Navigate to ${_ed[0] === "Bigg Boss 20" ? "Bigg Boss Season 20" : _ed[0]}</h3>
+        <p>Search '${_ed[0] === "Bigg Boss 20" ? "Bigg Boss Season 20" : _ed[0]}' or click on the featured Bigg Boss banner displayed prominently on the app home screen.</p>
       </div>
       <div class="bb-step-card">
         <div class="bb-step-num">03</div>
         <h3>Find the Voting Section, If Voting Is Open</h3>
-        <p>If voting has been opened for that week, the app will show a voting section or banner for Bigg Boss Season 20 during the announced voting window.</p>
+        <p>If voting has been opened for that week, the app will show a voting section or banner for ${_ed[0] === "Bigg Boss 20" ? "Bigg Boss Season 20" : _ed[0]} during the announced voting window.</p>
       </div>
       <div class="bb-step-card">
         <div class="bb-step-num">04</div>
@@ -12812,10 +12836,11 @@ function renderJioCinemaGuide() {
 
 // Render Bigg Boss FAQ Section
 function renderFaqSection(poll) {
+  const _ed = poll && poll.slug && poll.slug.startsWith("bigg-boss-tamil") ? ["Bigg Boss Tamil 10", "Star Vijay"] : poll && poll.slug && poll.slug.startsWith("bigg-boss-telugu") ? ["Bigg Boss Telugu 10", "Star Maa"] : ["Bigg Boss 20", "Colors TV"];
   return `<section class="bb-faq-section">
     <div class="bb-section-head">
       <p class="eyebrow">Frequently Asked Questions</p>
-      <h2>Bigg Boss 20 Voting & Eviction FAQs</h2>
+      <h2>${_ed[0]} Voting & Eviction FAQs</h2>
     </div>
 
     <div class="bb-faq-grid">
@@ -12826,19 +12851,19 @@ function renderFaqSection(poll) {
         </div>
       </details>
       <details class="bb-faq-item">
-        <summary>How does official Bigg Boss 20 voting work, and how is it different from the VisitBest poll?</summary>
+        <summary>How does official ${_ed[0]} voting work, and how is it different from the VisitBest poll?</summary>
         <div class="bb-faq-body">
-          <p>Official voting, where opened by the show, is only through the official platform — JioCinema / JioHotstar — as announced on Colors TV / JioHotstar during the episode, under the rules and limits shown there. The VisitBest Open Poll is separate: it is an opinion poll for audience sentiment only, it is not official voting, and it does not decide nominations or evictions.</p>
+          <p>Official voting, where opened by the show, is only through the official platform — ${_ed[0] === "Bigg Boss 20" ? "JioCinema / JioHotstar" : "JioHotstar"} — as announced on ${_ed[1]} / JioHotstar during the episode, under the rules and limits shown there. The VisitBest Open Poll is separate: it is an opinion poll for audience sentiment only, it is not official voting, and it does not decide nominations or evictions.</p>
         </div>
       </details>
       <details class="bb-faq-item">
-        <summary>When does official Bigg Boss 20 voting open and close each week?</summary>
+        <summary>When does official ${_ed[0]} voting open and close each week?</summary>
         <div class="bb-faq-body">
-          <p>Official voting windows are announced by the show on Colors TV / JioHotstar during the episode for that week. Please rely only on the dates and times announced on air and in the official app for the current week — VisitBest does not publish its own official voting schedule.</p>
+          <p>Official voting windows are announced by the show on ${_ed[1]} / JioHotstar during the episode for that week. Please rely only on the dates and times announced on air and in the official app for the current week — VisitBest does not publish its own official voting schedule.</p>
         </div>
       </details>
       <details class="bb-faq-item">
-        <summary>Does VisitBest publish missed-call voting numbers for Bigg Boss 20?</summary>
+        <summary>Does VisitBest publish missed-call voting numbers for ${_ed[0]}?</summary>
         <div class="bb-faq-body">
           <p>No. VisitBest previously listed unverified missed-call numbers on this site; they have been removed because no reliable official source for them could be verified. Do not rely on missed-call numbers published by unverified sites. Official voting, where opened by the show, is only via JioCinema / JioHotstar, as announced on air.</p>
         </div>
@@ -12846,7 +12871,7 @@ function renderFaqSection(poll) {
       <details class="bb-faq-item">
         <summary>How is the weekly eviction decided in Bigg Boss Season 20?</summary>
         <div class="bb-faq-body">
-          <p>Evictions are decided by the show through its official voting process, as announced on Colors TV / JioHotstar. The VisitBest Open Poll plays no part in deciding who is eliminated.</p>
+          <p>Evictions are decided by the show through its official voting process, as announced on ${_ed[1]} / JioHotstar. The VisitBest Open Poll plays no part in deciding who is eliminated.</p>
         </div>
       </details>
     </div>
@@ -14015,7 +14040,7 @@ function renderCaptainHistorySection() {
 }
 
 function renderFinaleProfilesSection() {
-  const five = ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "gullu"];
+  const five = ["yung-dsa", "qazi-touqeer", "scout", "gullu", "arishfa-khan"];
   const chasing = ["amrapali-dubey", "kanika-mann"];
   const profiles = five
     .map((id, i) => {
@@ -14023,14 +14048,14 @@ function renderFinaleProfilesSection() {
       if (!c) return "";
       const bio = [["Known for", c.role], ["From", c.city]];
       if (c.age) bio.push(["Age", String(c.age)]);
-      bio.push(["Finale status", id === "qazi-touqeer" ? "Top 5 finalist — first finalist (Ticket to Finale)" : id === "arishfa-khan" ? "Top 5 finalist — only female finalist" : "Top 5 finalist"]);
+      bio.push(["Final position", id === "yung-dsa" ? "Winner" : id === "qazi-touqeer" ? "Runner-up — first finalist (Ticket to Finale)" : id === "scout" ? "Third place" : id === "gullu" ? "Fourth place" : "Fifth place — only female finalist"]);
       const bullets = [c.highlight, c.trend].filter(Boolean).map((b) => `<li>${b}</li>`).join("");
       return `
     <div class="bb-profile">
       <h3>${i + 1}. ${c.name}</h3>
-      <p class="bb-placing">Top 5 finalist — predicted ${i + 1} of 5</p>
+      <p class="bb-placing">Finished ${i + 1} of 5 — ${i === 0 ? "winner" : i === 1 ? "runner-up" : "finalist"}</p>
       <div class="bb-profile-cols">
-        ${renderStoryPhoto(c.image, c.name, `${c.name} — predicted Bigg Boss 20 finalist`)}
+        ${renderStoryPhoto(c.image, c.name, `${c.name} — Bigg Boss 20 finalist`)}
         <div class="bb-fact-card">
           <h3>At a glance — ${c.alias || c.name}</h3>
           ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
@@ -14056,7 +14081,7 @@ function renderFinaleProfilesSection() {
         <tbody>${chasingRows}</tbody>
       </table>
     </div>`;
-  return storySection("The Finalist Race", "The Top 5 finalists — in profile", `<p>The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist. Here they are in profile, in VisitBest's predicted finishing order. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth.</p>` + profiles + `<h3>Just evicted — sixth and seventh place</h3>` + table + `<p style="margin-top:1rem;">Aamrapali Dubey finished sixth and Kanika Mann, the season's last captain, seventh. The full case for each finalist is on <a href="/who-will-win-bigg-boss-20/">the who-will-win page</a>, and the live fan board is the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>`);
+  return storySection("The Final Order", "The Top 5 — in profile, in finishing order", `<p>Yung DSA won Bigg Boss 20 ahead of runner-up Qazi Touqeer, with ScoutOP third, Gullu fourth and Arishfa Khan fifth. Here they are in profile, in official finishing order. Aamrapali Dubey finished sixth in the finale-week mid-week eviction.</p>` + profiles + `<h3>Sixth and seventh place</h3>` + table + `<p style="margin-top:1rem;">Aamrapali Dubey finished sixth and Kanika Mann, the season's last captain, seventh. Full result on the <a href="/bigg-boss-20-winner/">winner page</a> and the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>`);
 }
 
 function renderFinaleRoadSection() {
@@ -14070,7 +14095,7 @@ function renderFinaleRoadSection() {
       <li><strong>One medical exit:</strong> Manish Goel (Week 11, severe leg injury).</li>
       <li><strong>Five weeks with no eviction at all:</strong> Weeks 1, 5, 9, 10 and 11 — this season keeps its housemates longer than most.</li>
     </ul>
-    <p>The Top 5 finalists remain — Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — and every one of them has survived at least one public vote or a no-eviction reprieve. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors.</p>`
+    <p>The Top 5 finalists — Yung DSA, Qazi Touqeer, ScoutOP, Gullu and Arishfa Khan — each survived at least one public vote or a no-eviction reprieve to reach the grand finale on Sunday 20 December 2026, where Yung DSA was announced the winner.</p>`
   );
 }
 
@@ -15106,13 +15131,13 @@ function renderTelugu10Week14Faq() {
 }
 
 const TELUGU10_FINALE_PROFILES = [
-  { name: "Mukesh Gowda", placing: "🏆 In the reported top two", status: "Still in the house — finale race", journey: "Mukesh Gowda, the Guppedantha Manasu actor, is one half of the reported headline race: the winner coverage is built around him and Thrigun, and he has led this site's Telugu Open Polls all season." },
-  { name: "Thrigun", placing: "🏆 In the reported top two", status: "Still in the house — finale race", journey: "Thrigun, the Tamil actor of Katha and PSV Garuda Vega, is the other half of the reported top two — second on this site's polls all season and Mukesh's head-to-head rival for the trophy." },
+  { name: "Mukesh Gowda", placing: "🏆 Winner — Bigg Boss Telugu 10", status: "Winner — announced 20 December 2026", journey: "Mukesh Gowda, the Guppedantha Manasu actor, led this site's Telugu Open Polls all season — and on finale night the official vote agreed: he beat Thrigun in the final two to lift the Dasavatharam trophy, taking home ₹40 lakh plus a car." },
+  { name: "Thrigun", placing: "🥈 Runner-up", status: "Runner-up — final two with Mukesh Gowda", journey: "Thrigun, the Tamil actor of Katha and PSV Garuda Vega, was second on this site's polls all season and Mukesh Gowda's head-to-head rival to the end, finishing as runner-up." },
   { name: "Aman Masud", placing: "🚪 Walked out — Week 14 (₹10 lakh money bag)", status: "Walked out in Week 14 — took the ₹10 lakh money bag", journey: "Aman Masud, the commoner who came through the Agnipariksha 2 pre-show, captained the house and was the first Ticket to Finale contender. The ticket went elsewhere — and in Week 14 the underdog story ended by his own choice: he accepted the money-bag offer and walked out with ₹10 lakh, the ₹7 lakh he had won in the Race to Finale plus ₹3 lakh to leave." },
-  { name: "Debjani Modak", placing: "👑 Captain — the season's last captain", status: "Still in the house — finale race", journey: "Debjani Modak, the Bengali actress of Rasathi and Vaanathai Pola, is the season's last captain and the only woman left in the house — she led the house through the Ticket to Finale week." },
-  { name: "Auto Ram Prasad", placing: "🟢 Still standing", status: "Still in the house — finale race", journey: "Auto Ram Prasad, the Jabardasth comedian, survived the Week 13 bottom two on Day 91 — thirteen weeks of comedy relief have carried him to the finale race." },
-  { name: "Jabardasth Naresh", placing: "🟢 Still standing", status: "Still in the house — finale race", journey: "Jabardasth Naresh played the quiet game: not nominated in Week 13, with nobody in the house organising against him — the consensus name if the favourites split the finale vote." },
-  { name: "Ramakrishna Koyya", placing: "🎟️ Ticket to Finale winner — first confirmed finalist", status: "Confirmed finalist — Ticket to Finale winner", journey: "Ramakrishna Koyya, the Day 35 Wildfire wildcard, is the season's first confirmed finalist: he won the Ticket to Finale in Week 13, beating Shiva Kumar Marihal in the final, and his finale place is already secure." },
+  { name: "Debjani Modak", placing: "4th place — the season's last captain", status: "Fourth place — only woman in the Top 5", journey: "Debjani Modak, the Bengali actress of Rasathi and Vaanathai Pola, was the season's last captain and the only woman in the Top 5 — she led the house through the Ticket to Finale week and finished fourth." },
+  { name: "Auto Ram Prasad", placing: "❌ Evicted — Week 14", status: "Evicted in Week 14 — just short of the Top 5", journey: "Auto Ram Prasad, the Jabardasth comedian, survived the Week 13 bottom two on Day 91, but his Week 14 eviction locked the Top 5 without him." },
+  { name: "Jabardasth Naresh", placing: "5th place — second finalist", status: "Fifth place", journey: "Jabardasth Naresh played the quiet game, took the second finalist spot, and finished fifth on finale night." },
+  { name: "Ramakrishna Koyya", placing: "🥉 3rd place — Ticket to Finale winner", status: "Third place — first confirmed finalist", journey: "Ramakrishna Koyya, the Day 35 Wildfire wildcard, was the season's first confirmed finalist: he won the Ticket to Finale in Week 13, beating Shiva Kumar Marihal in the final, and finished third." },
 ];
 
 function renderTelugu10FinaleProfiles(poll) {
@@ -15147,12 +15172,12 @@ function renderTelugu10FinaleProfiles(poll) {
       </div>
       <p>${p.journey}</p>
       ${img ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
-      <p class="bb-nowline"><strong>Finale night:</strong> the winner is decided by the official public vote in finale week and announced by Nagarjuna at the grand finale, reported for Sunday 20 December 2026, with Megastar Chiranjeevi reported as chief guest (not yet announced by Star Maa). This page's Open Poll is fan sentiment only.</p>
+      <p class="bb-nowline"><strong>Finale result:</strong> Mukesh Gowda won Bigg Boss Telugu 10 on Sunday 20 December 2026, announced by Nagarjuna; Thrigun finished as runner-up. This page's Open Poll is fan sentiment only and never decided the result.</p>
     </div>`;
   }).join("");
   return storySection(
-    "The Finalists' Race, Profiled",
-    "The six still standing — one already a finalist",
+    "The Finale Field, Profiled",
+    "The final order — plus the two late exits",
     blocks,
   );
 }
@@ -15161,35 +15186,35 @@ function renderTelugu10FinaleSections() {
   return (
     storySection(
       "Finale Night",
-      "Sunday 20 December 2026 — as reported",
-      `<p><strong>The grand finale of Bigg Boss Telugu 10 is reported for Sunday 20 December 2026.</strong> Two reputable outlets agree on the date; there has been no formal Star Maa announcement yet, so this page presents the date as reported rather than confirmed by the channel — if the channel announces a change, this page will carry it. The finale airs on <strong>Star Maa</strong> and streams on <strong>JioHotstar</strong>, with <strong>Akkineni Nagarjuna</strong> hosting, as he has all season.</p>
-    <p><strong>Six housemates are in the finale race</strong> — Mukesh Gowda, Thrigun, Debjani Modak, Auto Ram Prasad, Jabardasth Naresh and Ramakrishna Koyya — and one of them is already a confirmed finalist: <strong>Ramakrishna Koyya</strong>, who won the Ticket to Finale in Week 13. The remaining finale places are settled by the votes of the run-in, and the winner is the finalist with the most official public votes in finale week.</p>`
+      "Mukesh Gowda wins — Sunday 20 December 2026",
+      `<p><strong>Mukesh Gowda won the grand finale of Bigg Boss Telugu 10 (Dasavatharam) on Sunday 20 December 2026</strong> on <strong>Star Maa</strong> and <strong>JioHotstar</strong>, announced by host <strong>Akkineni Nagarjuna</strong>. He takes home <strong>₹40 lakh plus a car and the trophy</strong>.</p>
+    <p><strong>Thrigun finished as runner-up, Ramakrishna Koyya third, Debjani Modak fourth and Jabardasth Naresh fifth.</strong> Ramakrishna Koyya had been the first confirmed finalist, winning the Ticket to Finale in Week 13; the winner was decided by the official public vote in finale week.</p>`
     ) +
     storySection(
       "The Road to the Finale",
-      "From twenty-three housemates to the final six",
+      "From twenty-three housemates to one winner",
       `<p>Dasavatharam premiered on 6 September 2026 with sixteen housemates; two wildcards followed on Day 19 and five Wildfire housemates on Day 35 — twenty-three in all. The run-in has been brisk: Week 12 ended in a double elimination (Temper Vamsi on Day 83, Varshini Sounderajan on Day 84), and Week 13 — the Ticket to Finale week — closed with another: <strong>Sudheer Reddy</strong> out on Saturday 5 December 2026 (Day 90) with the fewest public votes, and <strong>Shiva Kumar Marihal</strong> on Sunday 6 December 2026 (Day 91), after the bottom two came down to Shiva and Auto Ram Prasad.</p>
-    <p>The same week settled the season's first finale place: <strong>Ramakrishna Koyya beat Shiva Kumar Marihal in the Ticket to Finale final</strong> and was congratulated by Nagarjuna — the wildcard who entered on Day 35 is the first confirmed finalist. Week 14, the semi-finale week, runs from Monday 7 December 2026 and has already cut the house once more — Aman Masud accepted the money-bag offer and walked out with ₹10 lakh; its record builds on the <a href="/bigg-boss-telugu-10-voting-week-14/"><strong>Week 14 voting page</strong></a>, and the full Week 13 record is on the <a href="/bigg-boss-telugu-10-voting-week-13/"><strong>Week 13 voting page</strong></a>.</p>`
+    <p>The same week settled the season's first finale place: <strong>Ramakrishna Koyya beat Shiva Kumar Marihal in the Ticket to Finale final</strong> and was congratulated by Nagarjuna — the wildcard who entered on Day 35 is the first confirmed finalist. Week 14, the semi-finale week, cut the house twice more — Aman Masud accepted the money-bag offer and walked out with ₹10 lakh, and Auto Ram Prasad's eviction locked the Top 5; its record builds on the <a href="/bigg-boss-telugu-10-voting-week-14/"><strong>Week 14 voting page</strong></a>, and the full Week 13 record is on the <a href="/bigg-boss-telugu-10-voting-week-13/"><strong>Week 13 voting page</strong></a>.</p>`
     ) +
     storySection(
-      "How the Winner Is Decided",
+      "How the Winner Was Decided",
       "The official vote in finale week",
-      `<p>There is no jury at the end: <strong>the winner is the finalist with the most official public votes</strong> in finale week.</p>
+      `<p>There was no jury at the end: <strong>the winner was the finalist with the most official public votes</strong> in finale week, and that was Mukesh Gowda.</p>
     <ul>
-      <li><strong>Official vote:</strong> the JioHotstar app and missed call — the season's weekly window runs from Monday 10:30 pm to Friday 11:59 pm IST, and the finale-week arrangements are announced on air.</li>
-      <li><strong>No official counts are published</strong> before the announcement — any exact vote figure circulating before finale night is a fan estimate, not a result.</li>
-      <li><strong>The VisitBest Open Poll</strong> at the top of this page is audience sentiment only. It does not count, and VisitBest is not connected to the show.</li>
+      <li><strong>Official vote:</strong> the JioHotstar app and missed call, in the windows announced on air on Star Maa and JioHotstar.</li>
+      <li><strong>No official counts were published</strong> — any exact vote figure circulating is a fan estimate, not a result.</li>
+      <li><strong>The VisitBest Open Poll</strong> at the top of this page is audience sentiment only. It did not count, and VisitBest is not connected to the show.</li>
     </ul>`
     ) +
     storySection(
       "Keep Reading",
       "More Bigg Boss Telugu 10 pages",
       `<ul>
-      <li><a href="/bigg-boss-telugu-10-voting-week-14/"><strong>Bigg Boss Telugu 10 voting (Week 14)</strong></a> — the semi-finale week: the six still standing and the live Open Poll.</li>
-      <li><a href="/bigg-boss-telugu-10-winner-prediction/"><strong>Who will win Bigg Boss Telugu 10?</strong></a> — the winner prediction over the six still standing, with its own Open Poll.</li>
-      <li><a href="/bigg-boss-telugu-10-top-5-contestants/"><strong>Bigg Boss Telugu 10 top 5 contestants</strong></a> — the strongest five on current form, compared side by side.</li>
+      <li><a href="/bigg-boss-telugu-10-winner/"><strong>Bigg Boss Telugu 10 winner</strong></a> — Mukesh Gowda lifts the trophy: final order and prize.</li>
+      <li><a href="/bigg-boss-telugu-10-finale-voting-tally/"><strong>Bigg Boss Telugu 10 finale voting tally</strong></a> — the final order and the fan vote ranking.</li>
+      <li><a href="/bigg-boss-telugu-10-voting-week-14/"><strong>Bigg Boss Telugu 10 voting (Week 14)</strong></a> — the semi-finale week record.</li>
       <li><a href="/bigg-boss-telugu-10-voting-week-13/"><strong>Bigg Boss Telugu 10 voting (Week 13)</strong></a> — the Ticket to Finale week: the nominees, the double-eviction result and the ticket win.</li>
-      <li><a href="/bigg-boss-telugu-winners-list/"><strong>Bigg Boss Telugu winners list</strong></a> — every Telugu winner, Season 1 to Season 9 plus Non-Stop.</li>
+      <li><a href="/bigg-boss-telugu-winners-list/"><strong>Bigg Boss Telugu winners list</strong></a> — every Telugu winner, Season 1 to Season 10 plus Non-Stop.</li>
       <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss editions, in one place.</li>
     </ul>`
     )
@@ -15205,9 +15230,9 @@ function renderTelugu10FinaleFaq() {
 
     <div class="bb-faq-grid">
       <details class="bb-faq-item" open>
-        <summary>When is the Bigg Boss Telugu 10 grand finale?</summary>
+        <summary>Who won the Bigg Boss Telugu 10 grand finale?</summary>
         <div class="bb-faq-body">
-          <p>The grand finale is reported for Sunday 20 December 2026. Two reputable outlets agree on the date; there has been no formal Star Maa announcement yet, so this page presents the date as reported.</p>
+          <p>Mukesh Gowda won at the grand finale on Sunday 20 December 2026 on Star Maa and JioHotstar, announced by Nagarjuna. Thrigun finished as runner-up, Ramakrishna Koyya third, Debjani Modak fourth and Jabardasth Naresh fifth.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -15217,27 +15242,27 @@ function renderTelugu10FinaleFaq() {
         </div>
       </details>
       <details class="bb-faq-item">
-        <summary>How can I watch the grand finale?</summary>
+        <summary>What prize did the winner get?</summary>
         <div class="bb-faq-body">
-          <p>On Star Maa and on the JioHotstar app, which also carries the season's 24×7 live stream. Akkineni Nagarjuna hosts the finale, as he has all season.</p>
+          <p>₹40 lakh plus a car and the trophy. The prize had started at ₹50 lakh and came down after the season's cash exits, including Aman Masud's ₹10 lakh walk-out.</p>
         </div>
       </details>
       <details class="bb-faq-item">
-        <summary>How is the winner decided?</summary>
+        <summary>How was the winner decided?</summary>
         <div class="bb-faq-body">
-          <p>By the official public vote in finale week — the finalist with the most votes wins. Official voting is through the JioHotstar app and by missed call; no official vote counts are published before the announcement on finale night.</p>
+          <p>By the official public vote in finale week — the finalist with the most votes won. Official voting was through the JioHotstar app and by missed call; no official vote counts were published.</p>
         </div>
       </details>
       <details class="bb-faq-item">
-        <summary>Who is still in the house before the finale?</summary>
+        <summary>Who were the Top 5 finalists?</summary>
         <div class="bb-faq-body">
-          <p>Six housemates: Mukesh Gowda, Thrigun, Debjani Modak, Auto Ram Prasad, Jabardasth Naresh and Ramakrishna Koyya. Week 13's double eviction sent Sudheer Reddy (Day 90) and Shiva Kumar Marihal (Day 91) home, and Aman Masud walked out in Week 14 with the ₹10 lakh money bag.</p>
+          <p>Mukesh Gowda, Thrigun, Ramakrishna Koyya, Debjani Modak and Jabardasth Naresh. Week 13's double eviction sent Sudheer Reddy (Day 90) and Shiva Kumar Marihal (Day 91) home, Aman Masud walked out in Week 14 with the ₹10 lakh money bag, and Auto Ram Prasad's Week 14 eviction locked the five.</p>
         </div>
       </details>
       <details class="bb-faq-item">
         <summary>Is the poll on this page the official vote?</summary>
         <div class="bb-faq-body">
-          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards the result and VisitBest is not connected to the show. Official voting happens only on the JioHotstar app or by missed call.</p>
+          <p>No. The VisitBest Open Poll is a fan poll for audience sentiment only — it did not count towards the result and VisitBest is not connected to the show. Official voting happened only on the JioHotstar app or by missed call, as announced on Star Maa and JioHotstar.</p>
         </div>
       </details>
     </div>
@@ -18434,14 +18459,14 @@ export function renderBiggBossTrendPage(poll) {
 }
 
 export function renderBiggBossFinalePage(poll) {
-  const finalistIds = ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "gullu"];
+  const finalistIds = ["yung-dsa", "qazi-touqeer", "scout", "gullu", "arishfa-khan"];
   const otherIds = ["amrapali-dubey", "kanika-mann"];
   const cases = {
-    "qazi-touqeer": "VisitBest's predicted winner — the season's entertainer-in-chief and the Open Poll's season leader.",
-    "yung-dsa": "The predicted runner-up — the late surge, the loyalty stands, the house's conscience.",
-    scout: "The gamer with the biggest outside army — playing every remaining week under a season-long nomination.",
-    "arishfa-khan": "The strategist — a captaincy, a stand in the season's biggest fight, and the only female finalist in the Top 5.",
-    gullu: "The reality-show form player — entertainment, physical tasks and a fanbase that has carried him into the Top 5.",
+    "yung-dsa": "Winner — the late surge became the title, with ₹50 lakh plus the trophy.",
+    "qazi-touqeer": "Runner-up — the season's entertainer-in-chief and the Open Poll's season leader, beaten in the final two.",
+    scout: "Third place — the gamer with the biggest outside army, who reached the Top 5 under a season-long nomination.",
+    gullu: "Fourth place — the reality-show form player whose fanbase carried him into the Top 5.",
+    "arishfa-khan": "Fifth place — the strategist and the only female finalist in the Top 5.",
     "amrapali-dubey": "The Bhojpuri star in the final six — a late-season surge and a loyal regional vote behind her.",
   };
   const finalistRows = finalistIds
@@ -18449,13 +18474,14 @@ export function renderBiggBossFinalePage(poll) {
       const c = contestantById.get(id);
       return `
             <tr>
-              <td data-label="Predicted Finish"><strong>#${i + 1}</strong></td>
+              <td data-label="Final Position"><strong>#${i + 1}</strong></td>
               <td data-label="Finalist"><div class="bb-table-contestant"><img class="bb-table-avatar" src="${c.image}" alt="${c.name}" loading="lazy" decoding="async"><span>${c.name}</span></div></td>
               <td data-label="The Case">${cases[id]}</td>
             </tr>`;
     })
     .join("");
   const winnerRows = [
+    ["Season 20 (2026)", "Yung DSA", "Qazi Touqeer", "20 December 2026"],
     ["Season 19 (2025)", "Gaurav Khanna", "Farrhana Bhatt", "7 December 2025"],
     ["Season 18", "Karan Veer Mehra", "Vivian Dsena", "19 January 2025"],
     ["Season 17", "Munawar Faruqui", "Abhishek Kumar", "28 January 2024"],
@@ -18474,28 +18500,28 @@ export function renderBiggBossFinalePage(poll) {
     .join("");
   const finaleFaqs = [
     {
-      q: "When is the Bigg Boss 20 finale?",
-      a: "Sunday 20 December 2026 — 9 PM on JioHotstar and 10:30 PM on Colors, hosted by Salman Khan.",
+      q: "When was the Bigg Boss 20 finale?",
+      a: "Sunday 20 December 2026 — 9 PM on JioHotstar and 10:30 PM on Colors, hosted by Salman Khan. Yung DSA won.",
     },
     {
-      q: "How is the Bigg Boss 20 winner decided?",
-      a: "By the official public vote in the finale window announced on air, on JioCinema / JioHotstar and as announced during the show. On finale night, host Salman Khan announces the winner live. VisitBest's Open Polls and predictions play no part in the official result.",
+      q: "How was the Bigg Boss 20 winner decided?",
+      a: "By the official public vote in the finale window announced on air. On finale night, host Salman Khan announced Yung DSA as the winner. VisitBest's Open Polls and predictions played no part in the official result.",
     },
     {
-      q: "How many finalists will there be?",
-      a: "Five. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan is the only female finalist. Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), finishing sixth.",
+      q: "What was the final order?",
+      a: "Yung DSA first, Qazi Touqeer second, ScoutOP third, Gullu fourth and Arishfa Khan fifth. Aamrapali Dubey finished sixth and Kanika Mann seventh.",
     },
     {
       q: "What does the winner get?",
-      a: "The trophy and the Bigg Boss 20 title. The winner's prize has not been announced for this season — the makers confirm it closer to the finale, and this page will add it when they do.",
+      a: "Yung DSA takes home ₹50 lakh plus the trophy and the Bigg Boss 20 title.",
     },
     {
-      q: "Where can I watch the finale?",
+      q: "Where was the finale shown?",
       a: "Streaming first on JioHotstar at 9 PM on Sunday 20 December 2026, then on Colors TV at 10:30 PM the same night.",
     },
     {
-      q: "Who are the favourites right now?",
-      a: "The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Qazi Touqeer leads VisitBest's prediction and fan boards, with Yung DSA his chief rival — the finalist race section above explains the order. Predictions and Open Poll sentiment are not the official result.",
+      q: "Who won Bigg Boss 20?",
+      a: "Yung DSA (Harsh Machare), announced by Salman Khan at the grand finale on 20 December 2026. Qazi Touqeer was the runner-up.",
     },
   ];
   return `
@@ -18518,39 +18544,38 @@ export function renderBiggBossFinalePage(poll) {
     ${bbCoverFigure(poll.coverImage, poll.coverAlt)}
 
     ${storySection(
-      "Finale Date",
-      "Grand finale: Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors",
-      `<p><strong>The Bigg Boss 20 grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar and 10:30 PM on Colors</strong>, hosted by Salman Khan. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, with Arishfa Khan the only female finalist.</p>
-      <p>Bigg Boss 20 premiered on 6 September 2026, so finale night closes a run of about fifteen weeks — in line with recent Hindi seasons. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth, which set the Top 5; Kanika Mann had finished seventh on 12 December.</p>
-      <p>Sources: <a href="https://www.indiatvnews.com/entertainment/tv/aamrapali-dubey-evicted-from-bigg-boss-20-salman-khan-s-show-gets-its-top-5-finalists-2026-12-17-1062171">India TV</a> · <a href="https://www.india.com/entertainment/ott/bigg-boss-20-finalists-top-5-contestants-competing-for-salman-khans-show-trophy-after-mid-week-eviction-8554430/">India.com</a> · <a href="https://www.ndtv.com/entertainment/amrapali-dubey-faces-eviction-days-before-bigg-boss-20-grand-finale-here-are-the-top-5-finalists-12481387">NDTV</a> · <a href="https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-grand-finale-finalists-when-and-where-to-watch-timings-and-prize-money/articleshow/136811335.cms">Economic Times</a>. This page flips to the winner, runner-up order and prize the moment Salman Khan announces the result.</p>`,
+      "Finale Result",
+      "Grand finale result: Yung DSA wins — Sunday 20 December 2026",
+      `<p><strong>Yung DSA won the Bigg Boss 20 grand finale on Sunday 20 December 2026 — 9 PM on JioHotstar and 10:30 PM on Colors</strong>, announced by Salman Khan. Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth.</p>
+      <p>Bigg Boss 20 premiered on 6 September 2026, so finale night closed a run of about fifteen weeks. Aamrapali Dubey had finished sixth in the finale-week mid-week eviction and Kanika Mann seventh on 12 December. Yung DSA takes home ₹50 lakh plus the trophy and is reportedly the youngest Bigg Boss winner.</p>
+      <p>Sources: <a href="https://www.indiatvnews.com/entertainment/tv/bigg-boss-20-grand-finale-live-updates-winner-qazi-touqeer-scout-op-arishfa-khan-gullu-yung-dsa-salman-khan-1062398">India TV</a> · <a href="https://news.abplive.com/entertainment/ott/yung-dsa-lifts-bigg-boss-20-trophy-beats-qazi-touqeer-1881016">ABP Live</a>.</p>`,
     )}
 
     ${storySection(
       "The Format",
-      "How the finale works",
-      `<p>The season ends with a final week. By then the house is down to a small group of finalists — between three and six housemates in the show's format — and the last evictions, often including mid-week exits inside the final week itself, settle who they are.</p>
-      <p>Through finale week, the public votes for the housemate they want to win, on JioCinema / JioHotstar in the windows announced on air. On finale night the finalists are brought down through the evening to the last two, and host Salman Khan announces the winner live, decided by that official vote.</p>
-      <p>The winner takes the trophy and the title. The prize position for this season is covered in the prize section below — nothing about it is confirmed yet.</p>`,
+      "How the finale worked",
+      `<p>Through finale week, the public voted for the housemate they wanted to win, on JioCinema / JioHotstar in the windows announced on air. On finale night the finalists were brought down through the evening to the last two — Yung DSA and Qazi Touqeer — and host Salman Khan announced Yung DSA as the winner, decided by that official vote.</p>
+      <p>The winner takes home ₹50 lakh plus the trophy and the title.</p>`,
     )}
 
     ${storySection(
-      "From Here to the Finale",
-      "The road from here — Top 5 finalists, finale on Sunday 20 December",
-      `<p>Five finalists remain: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Qazi Touqeer holds the Ticket to Finale as the first confirmed finalist; Kanika Mann was evicted on Saturday 12 December 2026 (seventh) and aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth.</p>
+      "The Road to the Finale",
+      "How the Top 5 was set",
+      `<p>The five finalists were Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Qazi Touqeer held the Ticket to Finale as the first confirmed finalist; Kanika Mann was evicted on Saturday 12 December 2026 (seventh) and Aamrapali Dubey in the finale-week mid-week eviction, finishing sixth.</p>
       <p>One road here was fixed all season: ScoutOP played every week under his Episode 68 season-long nomination, so his survival ran through the public vote every single week — and it carried him into the Top 5. Arishfa Khan is the only female finalist.</p>
       <p>Track who has already gone on the <a href="/bigg-boss-20-eviction-list/">eviction list</a>, and the week-by-week picture on the <a href="/bigg-boss-20-voting/">voting hub</a>.</p>`,
     )}
 
     <section class="bb-section leaderboard-section">
       <div class="bb-section-head">
-        <span class="bb-section-eyebrow">The Finalist Race</span>
-        <h2>The Top 5 finalists</h2>
-        <p class="bb-section-sub">The confirmed Top 5 finalists, in VisitBest's predicted finishing order. Qazi Touqeer is the first finalist (Ticket to Finale); the order is an editorial prediction, not the result.</p>
+        <span class="bb-section-eyebrow">The Final Order</span>
+        <h2>The Top 5 — final positions</h2>
+        <p class="bb-section-sub">The official finishing order announced at the grand finale on 20 December 2026.</p>
       </div>
       <div class="bb-leaderboard-wrap">
         <table class="bb-leaderboard-table">
           <thead>
-            <tr><th>Predicted Finish</th><th>Finalist</th><th>The Case</th></tr>
+            <tr><th>Final Position</th><th>Finalist</th><th>The Finale Story</th></tr>
           </thead>
           <tbody>${finalistRows}
           </tbody>
@@ -18558,14 +18583,14 @@ export function renderBiggBossFinalePage(poll) {
       </div>
       <p class="bb-small">Just evicted — Aamrapali Dubey (sixth, mid-week eviction reported 17 December 2026) and Kanika Mann (seventh, 12 December):</p>
       ${renderPortraitStrip(otherIds)}
-      <p class="bb-small">Read the full cases on <a href="/who-will-win-bigg-boss-20/">Who Will Win Bigg Boss 20</a> and <a href="/bigg-boss-20-top-5-contestants/">Bigg Boss 20 Top 5 Contestants</a>.</p>
+      <p class="bb-small">Full result on the <a href="/bigg-boss-20-winner/">Bigg Boss 20 winner page</a> and the <a href="/bigg-boss-20-finale-voting-tally/">finale voting tally</a>.</p>
     </section>
 
     <section class="bb-section leaderboard-section">
       <div class="bb-section-head">
         <span class="bb-section-eyebrow">Past Winners</span>
-        <h2>The last five champions the winner will join</h2>
-        <p class="bb-section-sub">The five most recent completed Hindi seasons of Bigg Boss, their winners and their finale dates.</p>
+        <h2>The last six champions</h2>
+        <p class="bb-section-sub">The six most recent completed Hindi seasons of Bigg Boss, their winners and their finale dates.</p>
       </div>
       <div class="bb-leaderboard-wrap">
         <table class="bb-leaderboard-table">
@@ -18576,14 +18601,13 @@ export function renderBiggBossFinalePage(poll) {
           </tbody>
         </table>
       </div>
-      <p class="bb-small">Winners, runners-up and finale dates from Wikipedia's Bigg Boss (Hindi TV series) series table, checked on 19 November 2026.</p>
+      <p class="bb-small">Season 20 result as announced at the grand finale on 20 December 2026; earlier seasons from the show's record.</p>
     </section>
 
     ${storySection(
       "The Prize",
-      "The Bigg Boss 20 prize — not announced yet",
-      `<p>The Bigg Boss 20 winner's prize has not been announced. The makers confirm the prize closer to the finale, and no figure for this season has been confirmed by reliable sources — so this page prints none, rather than repeat a guessed number.</p>
-      <p>What the winner certainly takes is the trophy and the Bigg Boss 20 title. When the prize is announced on air, it will be added here.</p>`,
+      "The Bigg Boss 20 prize — ₹50 lakh plus the trophy",
+      `<p><strong>Yung DSA takes home ₹50 lakh plus the trophy</strong> and the Bigg Boss 20 title. Arishfa Khan, who finished fifth, took home ₹10 lakh on her exit. Full breakdown on the <a href="/bigg-boss-20-prize-money/">prize money page</a>.</p>`,
     )}
 
     <section class="bb-section bb-faq-section">
@@ -18645,7 +18669,7 @@ export function renderBiggBossFinalePage(poll) {
       </div>
     </section>
 
-    <p class="bb-footer-note">VisitBest editorial page · Bigg Boss 20 airs on Colors TV and streams on JioHotstar. The finale date on this page (20 December 2026) was reported by India TV News on 29 November 2026; the channel has not announced it on air.</p>
+    <p class="bb-footer-note">VisitBest editorial page · Bigg Boss 20 aired on Colors TV and streamed on JioHotstar. Grand finale 20 December 2026 — Yung DSA won, Qazi Touqeer was runner-up.</p>
 
     ${renderDebateStrip(poll)}
 
@@ -24282,11 +24306,11 @@ function p620LinkBox(items) {
 function renderP620Sections(poll) {
   if (!poll) return "";
   const hot = {
-    "bigg-boss-20-finale-voting-tally": [["/bigg-boss-20-winner/","Bigg Boss 20 winner","result page, flips on finale night"],["/bigg-boss-20-prize-money/","Bigg Boss 20 prize money","reported ₹50 lakh, explained"]],
+    "bigg-boss-20-finale-voting-tally": [["/bigg-boss-20-winner/","Bigg Boss 20 winner","Yung DSA lifts the trophy"],["/bigg-boss-20-prize-money/","Bigg Boss 20 prize money","₹50 lakh plus the trophy"]],
     "pinoy-big-brother-collab-3-voting-tally": [["/pinoy-big-brother-collab-3-5th-eviction/","PBB Collab 3.0 5th eviction","next eviction page, ready for nominees and result"]],
     "bigg-boss-kannada-13-voting": [["/bigg-boss-kannada-13-finale-voting-tally/","Kannada 13 finale tally","fan vote ranking today"],["/bigg-boss-kannada-13-winner-prediction/","Kannada 13 winner prediction","who lifts the trophy?"]],
     "bigg-boss-tamil-10-finale-voting-tally": [["/bigg-boss-tamil-10-winner/","Bigg Boss Tamil 10 winner","result page for finale night"]],
-    "bigg-boss-telugu-10-finale-voting-tally": [["/bigg-boss-telugu-10-winner/","Bigg Boss Telugu 10 winner","result page for finale night"]],
+    "bigg-boss-telugu-10-finale-voting-tally": [["/bigg-boss-telugu-10-winner/","Bigg Boss Telugu 10 winner","Mukesh Gowda lifts the trophy"]],
   };
   if (hot[poll.slug]) return p620LinkBox(hot[poll.slug]);
   if (!P620_SLUGS.includes(poll.slug)) return "";
@@ -24300,16 +24324,16 @@ function renderP620Sections(poll) {
       + p620LinkBox([["/pinoy-big-brother-collab-3-voting-tally/","PBB voting tally","fan vote ranking today"],["/pinoy-big-brother-collab-3-4th-eviction/","4th eviction","current nominees and points"],["/pinoy-big-brother-collab-3-nominations/","Nominations","points and immunity"],["/pinoy-big-brother-collab-3-evictions/","Evictions","every exit so far"]]);
   }
   if (poll.slug === "bigg-boss-20-prize-money") {
-    return storySection("The Money","What is confirmed and what is only reported",`<p>Multiple reports put the Bigg Boss 20 winner's prize at <strong>₹50 lakh plus the trophy</strong>, but the makers have not officially announced the amount. In past Hindi seasons the headline prize has sometimes changed during the season through money tasks and finale-night offers, so the final figure is certain only when it is announced on finale night. This page will update with the confirmed amount the moment it is stated on air.</p>`+table(["Item","Detail"],[["Reported prize","₹50 lakh + trophy"],["Officially confirmed","No — makers have not announced"],["Finale","Sunday 20 December 2026 — 9 PM JioHotstar, 10:30 PM Colors"],["Still in race","Top 5: Qazi · Yung DSA · ScoutOP · Arishfa · Gullu (Aamrapali evicted, sixth)"]]))
-      + p620LinkBox([["/bigg-boss-20-winner/","Bigg Boss 20 winner","result page for finale night"],["/bigg-boss-20-finale-voting-tally/","Finale voting tally","fan vote ranking today"],["/bigg-boss-20-winner-prediction/","Winner prediction","the prediction board"]]);
+    return storySection("The Money","What the winner took home",`<p><strong>Yung DSA takes home ₹50 lakh plus the trophy</strong> as the Bigg Boss 20 winner, announced by Salman Khan at the grand finale on Sunday 20 December 2026. Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth, taking home ₹10 lakh on her exit. Sources: <a href="https://www.indiatvnews.com/entertainment/tv/bigg-boss-20-grand-finale-live-updates-winner-qazi-touqeer-scout-op-arishfa-khan-gullu-yung-dsa-salman-khan-1062398">India TV</a> · <a href="https://news.abplive.com/entertainment/ott/yung-dsa-lifts-bigg-boss-20-trophy-beats-qazi-touqeer-1881016">ABP Live</a>.</p>`+table(["Item","Detail"],[["Winner","Yung DSA (Harsh Machare)"],["Winner's prize","₹50 lakh plus the trophy"],["Runner-up","Qazi Touqeer"],["Fifth place","Arishfa Khan — ₹10 lakh on her exit"],["Grand finale","Sunday 20 December 2026 — 9 PM JioHotstar, 10:30 PM Colors"]]))
+      + p620LinkBox([["/bigg-boss-20-winner/","Bigg Boss 20 winner","Yung DSA lifts the trophy"],["/bigg-boss-20-finale-voting-tally/","Finale voting tally","final order and fan vote ranking"],["/bigg-boss-20-runner-up/","Bigg Boss 20 runner-up","Qazi Touqeer finished second"]]);
   }
   const winnerInfo = {
-    "bigg-boss-tamil-10-winner": ["Jason Kaushi reached the finale first through the Ticket to Finale, Prithvinath walked out with the ₹11.5 lakh Money Box, and Muniyammal's Day 98 eviction locked the Top 5. The prize amount has not been announced by Star Vijay in reports we could verify, so this page will add it only when stated on air.", [["/bigg-boss-tamil-10-finale-voting-tally/","Tamil finale tally","fan vote ranking"],["/bigg-boss-tamil-winner-list/","Tamil winners list","Seasons 1–9"]]],
-    "bigg-boss-telugu-10-winner": ["Ramakrishna Koyya won the Ticket to Finale, Jabardasth Naresh took the second finalist spot, Aman Masud walked out with ₹10 lakh, and Auto Ram Prasad's Week 14 exit locked the Top 5. Host Nagarjuna announced the winner's prize as ₹40 lakh, down from the season's starting ₹50 lakh after the cash exits.", [["/bigg-boss-telugu-10-finale-voting-tally/","Telugu finale tally","fan vote ranking"],["/bigg-boss-telugu-winners-list/","Telugu winners list","every past winner"]]],
-    "bigg-boss-20-winner": ["The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist. Qazi Touqeer was the first confirmed finalist (Ticket to Finale); Kanika Mann finished seventh on 12 December and Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors; the prize is reported at ₹50 lakh plus the trophy, not officially confirmed. This page flips with the confirmed result, runner-up order and prize on finale night. Sources: <a href=\"https://www.indiatvnews.com/entertainment/tv/aamrapali-dubey-evicted-from-bigg-boss-20-salman-khan-s-show-gets-its-top-5-finalists-2026-12-17-1062171\">India TV</a> · <a href=\"https://www.india.com/entertainment/ott/bigg-boss-20-finalists-top-5-contestants-competing-for-salman-khans-show-trophy-after-mid-week-eviction-8554430/\">India.com</a> · <a href=\"https://www.ndtv.com/entertainment/amrapali-dubey-faces-eviction-days-before-bigg-boss-20-grand-finale-here-are-the-top-5-finalists-12481387\">NDTV</a> · <a href=\"https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-grand-finale-finalists-when-and-where-to-watch-timings-and-prize-money/articleshow/136811335.cms\">Economic Times</a>.", [["/bigg-boss-20-finale-voting-tally/","Finale voting tally","fan vote ranking today"],["/bigg-boss-20-prize-money/","Prize money","reported ₹50 lakh explained"],["/bigg-boss-winner-list/","Hindi winners list","every past winner"]]],
+    "bigg-boss-tamil-10-winner": ["Jason Kaushi reached the finale first through the Ticket to Finale, Prithvinath walked out with the ₹11.5 lakh Money Box, and Muniyammal's Day 98 eviction locked the Top 5. On finale night Vinoth Babu left first in fifth place, Lakshmi Priya finished fourth and Dhanyaa Pallath third, before wildcard entrant TTF Vasan beat Jason Kaushi in the final two to lift the trophy, with the prize reported at ₹50 lakh plus a car. Sources: <a href=\"https://www.indiatvnews.com/entertainment/tv/bigg-boss-tamil-season-10-winner-ttf-vasan-vijay-sethupathi-2026-12-20-1062409\">India TV</a> · <a href=\"https://www.filmibeat.com/tamil/news/2026/bigg-boss-tamil-10-winner-ttf-vaasan-wins-vijay-sethupathis-bb-tamil-10-heres-what-he-earned-541859.html\">Filmibeat</a>.", [["/bigg-boss-tamil-10-finale-voting-tally/","Tamil finale tally","final order and fan vote ranking"],["/bigg-boss-tamil-winner-list/","Tamil winners list","Seasons 1–10"]]],
+    "bigg-boss-telugu-10-winner": ["Ramakrishna Koyya won the Ticket to Finale, Jabardasth Naresh took the second finalist spot, Aman Masud walked out with ₹10 lakh, and Auto Ram Prasad's Week 14 exit locked the Top 5. At the grand finale on Sunday 20 December 2026, Jabardasth Naresh finished fifth, Debjani Modak fourth and Ramakrishna Koyya third, before Nagarjuna announced Mukesh Gowda as the winner ahead of runner-up Thrigun. Mukesh Gowda takes home ₹40 lakh plus a car and the trophy — the prize had started at ₹50 lakh and came down after the season's cash exits. The Dasavatharam season premiered on 6 September 2026 with 23 contestants and ran 105 days.", [["/bigg-boss-telugu-10-finale-voting-tally/","Telugu finale tally","final order and fan vote ranking"],["/bigg-boss-telugu-winners-list/","Telugu winners list","every winner, Seasons 1–10"]]],
+    "bigg-boss-20-winner": ["Qazi Touqeer was the first confirmed finalist (Ticket to Finale); Kanika Mann finished seventh on 12 December and Aamrapali Dubey sixth in the finale-week mid-week eviction. At the grand finale on Sunday 20 December 2026, Arishfa Khan finished fifth, Gullu fourth and ScoutOP third, before Salman Khan announced Yung DSA (Harsh Machare) as the winner ahead of runner-up Qazi Touqeer. Yung DSA takes home ₹50 lakh plus the trophy and is reportedly the youngest Bigg Boss winner. Sources: <a href=\"https://www.indiatvnews.com/entertainment/tv/bigg-boss-20-grand-finale-live-updates-winner-qazi-touqeer-scout-op-arishfa-khan-gullu-yung-dsa-salman-khan-1062398\">India TV</a> · <a href=\"https://news.abplive.com/entertainment/ott/yung-dsa-lifts-bigg-boss-20-trophy-beats-qazi-touqeer-1881016\">ABP Live</a>.", [["/bigg-boss-20-finale-voting-tally/","Finale voting tally","final order and fan vote ranking"],["/bigg-boss-20-prize-money/","Prize money","₹50 lakh plus the trophy"],["/bigg-boss-winner-list/","Hindi winners list","every winner, Seasons 1–20"]]],
   };
   const w = winnerInfo[poll.slug];
-  if (w) return storySection("The Road Here","How the finale field was set",`<p>${w[0]}</p><p>No winner is claimed on this page before the announcement. The Open Poll above is fan sentiment only and does not decide the result; official voting runs only through the channels announced by the show.</p>`) + p620LinkBox(w[1]);
+  if (w) return storySection("The Road Here","How the finale field was set",`<p>${w[0]}</p><p>${(poll.slug === "bigg-boss-tamil-10-winner" || poll.slug === "bigg-boss-20-winner" || poll.slug === "bigg-boss-telugu-10-winner") ? "" : "No winner is claimed on this page before the announcement. "}The Open Poll above is fan sentiment only and does not decide the result; official voting runs only through the channels announced by the show.</p>`) + p620LinkBox(w[1]);
   return "";
 }
 function renderP620Faq(poll) {
@@ -24318,10 +24342,10 @@ function renderP620Faq(poll) {
     "bigg-boss-kannada-13-finale-voting-tally": ["Kannada 13 Finale Tally — FAQs",[["When is the Kannada 13 finale?","Expected Sunday 27 December 2026 as reported; Colors Kannada has not officially announced the date."],["Who is the first finalist?","Tandav Ram, who won the Ticket to Finale."],["Are these official percentages?","No. This tally is the VisitBest Open Poll — fan sentiment only."]]],
     "bigg-boss-kannada-13-winner-prediction": ["Kannada 13 Winner Prediction — FAQs",[["Who will win Kannada 13?","Not announced. Dhanush Manjunath leads the fan poll, with Asiya Firdose and finalist Tandav Ram close behind."],["How many housemates are left?","Seven, with six facing the Week 15 vote."]]],
     "pinoy-big-brother-collab-3-5th-eviction": ["PBB 5th Eviction — FAQs",[["Who is nominated for the 5th eviction?","Not announced yet. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December 2026; the 5th-round nominees and date are still to be announced."],["How does official voting work?","Vote to save on the Maya app at ₱1.00 per vote, as announced on air."],["How many housemates remain?","Sixteen, after Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December 2026."]]],
-    "bigg-boss-20-prize-money": ["BB20 Prize Money — FAQs",[["How much does the BB20 winner get?","Reported ₹50 lakh plus the trophy; the makers have not officially confirmed the amount."],["When is the finale?","Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan."]]],
-    "bigg-boss-tamil-10-winner": ["Tamil 10 Winner — FAQs",[["Who won Bigg Boss Tamil 10?","Not announced yet. The Top 5 finalists play the finale reported for 20 December 2026."],["Who are the finalists?","Jason Kaushi, TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu."]]],
-    "bigg-boss-telugu-10-winner": ["Telugu 10 Winner — FAQs",[["Who won Bigg Boss Telugu 10?","Not announced yet. The finale is on 20 December 2026."],["What is the prize?","₹40 lakh, announced by host Nagarjuna."],["Who are the finalists?","Ramakrishna Koyya, Jabardasth Naresh, Mukesh Gowda, Thrigun and Debjani Modak."]]],
-    "bigg-boss-20-winner": ["BB20 Winner — FAQs",[["Who won Bigg Boss 20?","Not announced yet. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, and the grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors."],["Who are the Bigg Boss 20 Top 5 finalists?","Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Arishfa Khan is the only female finalist; Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), finishing sixth."],["Who is the first finalist?","Qazi Touqeer, the Ticket to Finale winner."]]],
+    "bigg-boss-20-prize-money": ["BB20 Prize Money — FAQs",[["How much does the BB20 winner get?","Winner Yung DSA takes home ₹50 lakh plus the trophy."],["Who was the runner-up?","Qazi Touqeer finished as runner-up; ScoutOP was third, Gullu fourth and Arishfa Khan fifth, taking home ₹10 lakh on her exit."],["When was the finale?","Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors."]]],
+    "bigg-boss-tamil-10-winner": ["Tamil 10 Winner — FAQs",[["Who won Bigg Boss Tamil 10?","TTF Vasan won Bigg Boss Tamil 10 at the grand finale on 20 December 2026 on Star Vijay and JioHotstar, hosted by Vijay Sethupathi."],["Who was the runner-up?","Jason Kaushi finished as runner-up, Dhanyaa Pallath third, Lakshmi Priya fourth and Vinoth Babu fifth."],["What prize did the winner get?","Reports put the winner's prize at ₹50 lakh plus a car, along with the trophy."]]],
+    "bigg-boss-telugu-10-winner": ["Telugu 10 Winner — FAQs",[["Who won Bigg Boss Telugu 10?","Mukesh Gowda won Bigg Boss Telugu 10 (Dasavatharam) at the grand finale on Sunday 20 December 2026 on Star Maa and JioHotstar, hosted by Akkineni Nagarjuna."],["Who was the runner-up?","Thrigun finished as runner-up, Ramakrishna Koyya third, Debjani Modak fourth and Jabardasth Naresh fifth."],["What prize did the winner get?","₹40 lakh plus a car and the trophy."]]],
+    "bigg-boss-20-winner": ["BB20 Winner — FAQs",[["Who won Bigg Boss 20?","Yung DSA (Harsh Machare) won Bigg Boss 20, announced by Salman Khan at the grand finale on Sunday 20 December 2026 on JioHotstar and Colors."],["Who was the runner-up?","Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth. Aamrapali Dubey finished sixth."],["What prize did the winner get?","₹50 lakh plus the trophy."]]],
   };
   const f = F[poll.slug]; if (!f) return "";
   return storySection("FAQs", f[0], f[1].map(([q,a])=>`<h3>${q}</h3><p>${a}</p>`).join(""));
@@ -24457,8 +24481,8 @@ function renderP641Sections(poll) {
   if (!poll) return "";
   const hot = {
     "pinoy-big-brother-collab-3-voting-tally": [["/pinoy-big-brother-zen-awards/","PBB Zen Awards","Best Housemate and Best Duo fan poll, explained honestly"]],
-    "bigg-boss-20-winner": [["/bigg-boss-20-runner-up/","Bigg Boss 20 runner-up","second place, confirmed on finale night"]],
-    "bigg-boss-20-finale-voting-tally": [["/bigg-boss-20-runner-up/","Bigg Boss 20 runner-up","who finishes second?"]],
+    "bigg-boss-20-winner": [["/bigg-boss-20-runner-up/","Bigg Boss 20 runner-up","Qazi Touqeer finished second"]],
+    "bigg-boss-20-finale-voting-tally": [["/bigg-boss-20-runner-up/","Bigg Boss 20 runner-up","Qazi Touqeer finished second"]],
     "strictly-come-dancing-24-winner-prediction": [["/strictly-come-dancing-winners/","Strictly winners list","all 24 champions, Series 1 to 24"]],
   };
   if (hot[poll.slug]) return p641LinkBox(hot[poll.slug]);
@@ -24490,19 +24514,19 @@ function renderP641Sections(poll) {
     + p641LinkBox([["/pinoy-big-brother-collab-3-voting-tally/","PBB voting tally","fan vote ranking today"],["/pinoy-big-brother-collab-3/","PBB Collab 3.0 hub","the running season"],["/pinoy-big-brother-winners/","PBB winners","all 22 Big Winners"],["/pinoy-big-brother-collab-3-winner-prediction/","Winner prediction","who wins Collab 3.0?"]]);
   }
   if (poll.slug === "bigg-boss-20-runner-up") {
-    return storySection("The Race For Second","Five finalists, one trophy, one runner-up",
-      `<p>Finale night answers two questions: who wins, and who comes second. The Top 5 finalists are <strong>Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan</strong>. Qazi was the first confirmed finalist through the Ticket to Finale; Kanika Mann finished seventh on 12 December and Aamrapali Dubey was evicted in the finale-week mid-week eviction (reported 17 December 2026), finishing sixth. The grand finale is <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>, with the winner reported to take ₹50 lakh and the trophy, not officially confirmed.</p>`
-      + p641Table(["Finalist","Route to the finale","Note"],[["Qazi Touqeer","Ticket to Finale winner","First confirmed finalist"],["Yung DSA","Survived to Top 5","Week 1 captain"],["ScoutOP","Survived to Top 5","Gaming creator, Week 7 captain"],["Arishfa Khan","Survived to Top 5","Only female finalist"],["Gullu","Survived to Top 5","Roadies XX winner"]])
-      + `<p>No runner-up is claimed on this page before the announcement. The Open Poll above asks who you think finishes second; it is fan sentiment only and does not decide the result. Official voting runs only through the channels announced by the show. Sources: India TV, India.com and NDTV reporting of the Top 5, 17 December 2026.</p>`)
+    return storySection("The Race For Second","Qazi Touqeer finishes second — Yung DSA takes the trophy",
+      `<p>Finale night answered both questions: <strong>Yung DSA won Bigg Boss 20 and Qazi Touqeer finished as runner-up</strong>, announced by Salman Khan at the grand finale on <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>. ScoutOP finished third, Gullu fourth and Arishfa Khan fifth; Aamrapali Dubey had finished sixth and Kanika Mann seventh. Qazi was the first confirmed finalist through the Ticket to Finale. Sources: <a href="https://www.indiatvnews.com/entertainment/tv/bigg-boss-20-grand-finale-live-updates-winner-qazi-touqeer-scout-op-arishfa-khan-gullu-yung-dsa-salman-khan-1062398">India TV</a> · <a href="https://news.abplive.com/entertainment/ott/yung-dsa-lifts-bigg-boss-20-trophy-beats-qazi-touqeer-1881016">ABP Live</a>.</p>`
+      + p641Table(["Finalist","Final position","Note"],[["Yung DSA","Winner","Week 1 captain; ₹50 lakh plus the trophy"],["Qazi Touqeer","Runner-up","Ticket to Finale winner, first confirmed finalist"],["ScoutOP","Third place","Gaming creator, Week 7 captain"],["Gullu","Fourth place","Roadies XX winner"],["Arishfa Khan","Fifth place","Only female finalist"]])
+      + `<p>The Open Poll above asked who readers thought would finish second; it is fan sentiment only and did not decide the result. Its options and votes stay exactly as cast.</p>`)
     + storySection("The Finalists","Five profiles",
       p641Profiles([
-        ["Qazi Touqeer","First confirmed finalist","/assets/bb20/qazi-touqeer-v2.webp",[["From","Srinagar"],["Known for","Fame Gurukul winner, 2005"],["Finale route","Ticket to Finale"]],"The season's nostalgia story and its first finalist. If the fan tally is any guide, Qazi is the man to beat — which makes him the likeliest winner and, paradoxically, a runner-up pick only if the vote flips late."],
-        ["Yung DSA","Finalist","/assets/bb20/yung-dsa-v2.webp",[["From","Mumbai"],["Known for","Hip-hop artist, Week 1 captain"],["Finale route","Top 5"]],"The dark horse of finale week: second in the fan tally and the strongest youth vote in the house."],
-        ["ScoutOP","Finalist","/assets/bb20/scout-v2.webp",[["From","Mumbai"],["Known for","Esports pioneer and gaming creator"],["Finale route","Top 5"]],"Tanmay 'Scout' Singh brought one of India's biggest gaming fanbases into the house and captained in Week 7."],
-        ["Arishfa Khan","Only female finalist","/assets/bb20/arishfa-khan-v2.webp",[["From","Shahjahanpur / Mumbai"],["Known for","Actress and influencer, 29M+ followers"],["Finale route","Top 5"]],"The youngest finalist with the house's biggest digital following, fighting the 'bacchi' tag all season."],
-        ["Gullu","Finalist","/assets/bb20/gullu-v2.webp",[["From","Gurugram"],["Known for","Roadies XX winner"],["Finale route","Top 5"]],"Kushal Tanwar, reality television's form player, mixing entertainment with physical tasks to the final five."]
+        ["Qazi Touqeer","Runner-up — first confirmed finalist","/assets/bb20/qazi-touqeer-v2.webp",[["From","Srinagar"],["Known for","Fame Gurukul winner, 2005"],["Finale route","Ticket to Finale"],["Final position","Runner-up"]],"The season's nostalgia story and its first finalist. Qazi led the fan tally all finale week and reached the final two, finishing as runner-up to Yung DSA."],
+        ["Yung DSA","Winner","/assets/bb20/yung-dsa-v2.webp",[["From","Mumbai"],["Known for","Hip-hop artist, Week 1 captain"],["Finale route","Top 5"],["Final position","Winner"]],"The dark horse of finale week became the champion: Yung DSA beat Qazi Touqeer in the final two to lift the trophy and ₹50 lakh, reportedly the youngest Bigg Boss winner."],
+        ["ScoutOP","Third place","/assets/bb20/scout-v2.webp",[["From","Mumbai"],["Known for","Esports pioneer and gaming creator"],["Finale route","Top 5"],["Final position","Third"]],"Tanmay 'Scout' Singh brought one of India's biggest gaming fanbases into the house, captained in Week 7 and finished third."],
+        ["Arishfa Khan","Fifth place — only female finalist","/assets/bb20/arishfa-khan-v2.webp",[["From","Shahjahanpur / Mumbai"],["Known for","Actress and influencer, 29M+ followers"],["Finale route","Top 5"],["Final position","Fifth"]],"The only female finalist, with the house's biggest digital following, finished fifth on finale night."],
+        ["Gullu","Fourth place","/assets/bb20/gullu-v2.webp",[["From","Gurugram"],["Known for","Roadies XX winner"],["Finale route","Top 5"],["Final position","Fourth"]],"Kushal Tanwar, reality television's form player, mixed entertainment with physical tasks to a fourth-place finish."]
       ]))
-    + p641LinkBox([["/bigg-boss-20-winner/","Bigg Boss 20 winner","result page for finale night"],["/bigg-boss-20-finale-voting-tally/","Finale voting tally","fan vote ranking today"],["/bigg-boss-20-prize-money/","Prize money","reported ₹50 lakh explained"],["/bigg-boss-winner-list/","Hindi winners list","every past winner"]]);
+    + p641LinkBox([["/bigg-boss-20-winner/","Bigg Boss 20 winner","Yung DSA lifts the trophy"],["/bigg-boss-20-finale-voting-tally/","Finale voting tally","final order and fan vote ranking"],["/bigg-boss-20-prize-money/","Prize money","₹50 lakh plus the trophy"],["/bigg-boss-winner-list/","Hindi winners list","every winner, Seasons 1–20"]]);
   }
   if (poll.slug === "strictly-come-dancing-winners") {
     const rows = [["24","2026","Tabby Stoecker","Mark Karmalita"],["23","2025","Karen Carney","Carlos Gu"],["22","2024","Chris McCausland","Dianne Buswell"],["21","2023","Ellie Leach","Vito Coppola"],["20","2022","Hamza Yassin","Jowita Przystał"],["19","2021","Rose Ayling-Ellis","Giovanni Pernice"],["18","2020","Bill Bailey","Oti Mabuse"],["17","2019","Kelvin Fletcher","Oti Mabuse"],["16","2018","Stacey Dooley","Kevin Clifton"],["15","2017","Joe McFadden","Katya Jones"],["14","2016","Ore Oduba","Joanne Clifton"],["13","2015","Jay McGuiness","Aliona Vilani"],["12","2014","Caroline Flack","Pasha Kovalev"],["11","2013","Abbey Clancy","Aljaž Škorjanec"],["10","2012","Louis Smith","Flavia Cacace"],["9","2011","Harry Judd","Aliona Vilani"],["8","2010","Kara Tointon","Artem Chigvintsev"],["7","2009","Chris Hollins","Ola Jordan"],["6","2008","Tom Chambers","Camilla Dallerup"],["5","2007","Alesha Dixon","Matthew Cutler"],["4","2006","Mark Ramprakash","Karen Hardy"],["3","2005","Darren Gough","Lilia Kopylova"],["2","2004","Jill Halfpenny","Darren Bennett"],["1","2004","Natasha Kaplinsky","Brendan Cole"]];
@@ -24530,7 +24554,7 @@ function renderP641Faq(poll) {
   if (!poll || !P641_SLUGS.includes(poll.slug)) return "";
   const F = {
     "pinoy-big-brother-zen-awards": ["PBB Zen Awards — FAQs",[["Is the PBB Zen Awards official?","No. It is an independent fan poll on zenawards.com, not affiliated with Pinoy Big Brother, ABS-CBN or GMA. Official voting is only on the Maya app."],["Who is winning Best Housemate?","No winner has been announced. In the 9 December 2026 snapshot Gehlee Dangca led, with Jeo Ong close behind; the lead has changed before."],["What is Best Duo?","A fan-ship poll. JeoShea led the 9 December 2026 snapshot, ahead of JeoLee and NathLee."],["How does Zen voting work?","With tokens: one token equals one vote, with free tokens reported for login and ads and paid packs also sold. We do not promote paid tokens."],["Were there Zen Awards in past seasons?","No. The site was registered in May 2026, after Gen 11 and both Celebrity Collab editions."]]],
-    "bigg-boss-20-runner-up": ["BB20 Runner-Up — FAQs",[["Who is the Bigg Boss 20 runner-up?","Not announced yet. The Top 5 finalists play the grand finale on Sunday 20 December 2026, 9 PM on JioHotstar and 10:30 PM on Colors."],["Who are the Top 5 finalists?","Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Arishfa Khan is the only female finalist."],["Who finished sixth?","Aamrapali Dubey, evicted in the finale-week mid-week eviction reported on 17 December 2026."],["What does the winner get?","A reported ₹50 lakh plus the trophy; the amount has not been officially confirmed."]]],
+    "bigg-boss-20-runner-up": ["BB20 Runner-Up — FAQs",[["Who is the Bigg Boss 20 runner-up?","Qazi Touqeer finished as runner-up at the grand finale on Sunday 20 December 2026, behind winner Yung DSA."],["What was the final order?","Yung DSA first, Qazi Touqeer second, ScoutOP third, Gullu fourth and Arishfa Khan fifth. Aamrapali Dubey finished sixth."],["What does the winner get?","₹50 lakh plus the trophy."]]],
     "strictly-come-dancing-winners": ["Strictly Winners — FAQs",[["Who won Strictly Come Dancing Series 23?","Karen Carney and Carlos Gu, on 20 December 2025."],["Who was the first Strictly winner?","Natasha Kaplinsky with Brendan Cole, Series 1 in 2004."],["How many Strictly winners are there?","24 champion couples, Series 1 to 24. Tabby Stoecker and Mark Karmalita won Series 24 on 19 December 2026."],["Who won the Series 24 final?","Tabby Stoecker and Mark Karmalita, ahead of fellow finalists Delta Goodrem and Kai Widdrington and John Nellis and Katya Jones. All three couples scored 118 out of 120; the public vote decided."],["How is the winner decided?","In the final, the public vote alone decides; judges' scores are guidance only."]]],
   };
   const f = F[poll.slug]; if (!f) return "";
@@ -24845,8 +24869,8 @@ function renderVotingHubSections() {
       <div class="bb-steps-grid">
         <a class="bb-step-card" href="/bigg-boss-20-voting/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">S20</div>
-          <h3>Season 20 · 2026 — LIVE NOW</h3>
-          <p>The current season, hosted by Salman Khan. Finale week: the Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, and the grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors.</p>
+          <h3>Season 20 · 2026 — Yung DSA wins</h3>
+          <p>Hosted by Salman Khan. Yung DSA won the grand finale on Sunday 20 December 2026, with Qazi Touqeer runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth.</p>
           <p style="margin-top:0.5rem;"><strong>Open the Bigg Boss 20 voting hub →</strong></p>
         </a>
         ${seasonCards}
@@ -25178,7 +25202,8 @@ function renderSeasonLinksRow(cards) {
 // for any other season. Rows are newest first, Hindi then OTT.
 
 const WINNER_LIST = [
-  { season: "Season 19", years: "2025", dates: "24 August 2025 – 7 December 2025", winner: "Gaurav Khanna", image: "/assets/bb-seasons/s19-gaurav-khanna.webp", runnerUp: "Farrhana Bhatt", host: "Salman Khan", channel: "Colors TV · JioHotstar", link: "/bigg-boss-19-voting/", story: "The most recent winner — he beat Farrhana Bhatt in the finale on 7 December 2025 and took home the ₹50 lakh prize stated in the season's record, at the end of a run built on consistency rather than noise." },
+  { season: "Season 20", years: "2026", dates: "6 September 2026 – 20 December 2026", winner: "Yung DSA", image: "/assets/bb20/yung-dsa-v2.webp", runnerUp: "Qazi Touqeer", host: "Salman Khan", channel: "Colors TV · JioHotstar", link: "/bigg-boss-20-winner/", story: "The newest winner — Harsh Machare, known as Yung DSA, beat Qazi Touqeer in the final two at the grand finale on 20 December 2026 and took home ₹50 lakh plus the trophy, reportedly the youngest Bigg Boss winner. ScoutOP was third, Gullu fourth and Arishfa Khan fifth." },
+  { season: "Season 19", years: "2025", dates: "24 August 2025 – 7 December 2025", winner: "Gaurav Khanna", image: "/assets/bb-seasons/s19-gaurav-khanna.webp", runnerUp: "Farrhana Bhatt", host: "Salman Khan", channel: "Colors TV · JioHotstar", link: "/bigg-boss-19-voting/", story: "He beat Farrhana Bhatt in the finale on 7 December 2025 and took home the ₹50 lakh prize stated in the season's record, at the end of a run built on consistency rather than noise." },
   { season: "Season 18", years: "2024–25", dates: "6 October 2024 – 19 January 2025", winner: "Karan Veer Mehra", image: "/assets/bb-seasons/s18-karan-veer-mehra.webp", runnerUp: "Vivian Dsena", host: "Salman Khan", channel: "Colors TV · JioCinema", link: "/bigg-boss-18-voting/", story: "Beat Vivian Dsena on 19 January 2025 in the 'Time Ka Tandav' season — a win built on patience, in the same year he also won Khatron Ke Khiladi." },
   { season: "Season 17", years: "2023–24", dates: "15 October 2023 – 28 January 2024", winner: "Munawar Faruqui", image: "/assets/bb-seasons/s17-munawar-faruqui.webp", runnerUp: "Abhishek Kumar", host: "Salman Khan", channel: "Colors TV · JioCinema", link: "/bigg-boss-17-voting/", story: "Beat Abhishek Kumar on 28 January 2024, completing back-to-back reality-show crowns after his Lock Upp win — the stand-up comic who never raised his voice and still owned the season." },
   { season: "Season 16", years: "2022–23", dates: "1 October 2022 – 12 February 2023", winner: "MC Stan", image: "/assets/bb-seasons/s16-mc-stan.webp", runnerUp: "Shiv Thakare", host: "Salman Khan", channel: "Colors TV · Voot", link: "/bigg-boss-16-voting/", story: "Beat Shiv Thakare on 12 February 2023. The rapper won without playing the 'typical' game, and brought a whole new audience to the show with him." },
@@ -25442,15 +25467,15 @@ function renderHubSeasonProfiles(poll) {
       </ul>
     </div>`;
   }).join("");
-  return storySection("Every Season", "Every Bigg Boss season in short — the winners' wall", `<p>Twenty-two completed editions of Bigg Boss Hindi and OTT, each with its winner, the finalist they beat, and the shape of their season. Bigg Boss 20 is still being played — its winner joins this wall when the season ends.</p>` + cards);
+  return storySection("Every Season", "Every Bigg Boss season in short — the winners' wall", `<p>Twenty-three completed editions of Bigg Boss Hindi and OTT, each with its winner, the finalist they beat, and the shape of their season. The newest name is Yung DSA, who won Season 20 on 20 December 2026.</p>` + cards);
 }
 
 function renderWinnerListReadingSections(poll) {
   const S = {
     "bigg-boss-winner-list": () => storySection(
       "Reading This List",
-      "Twenty-two winners, four hosting eras",
-      `<p>This list spans the whole Hindi journey — from Rahul Roy winning the first season in 2007 to Gaurav Khanna in Season 19 (2025). The hosting chair tells the eras apart:</p>
+      "Twenty-three winners, four hosting eras",
+      `<p>This list spans the whole Hindi journey — from Rahul Roy winning the first season in 2007 to Yung DSA in Season 20 (2026). The hosting chair tells the eras apart:</p>
     <ul>
       <li><strong>Arshad Warsi</strong> hosted Season 1 (on Sony TV), <strong>Shilpa Shetty</strong> Season 2 and <strong>Amitabh Bachchan</strong> Season 3.</li>
       <li><strong>Salman Khan</strong> has hosted from Season 4 onwards — with Sanjay Dutt co-hosting Season 5 alongside him.</li>
@@ -25460,9 +25485,9 @@ function renderWinnerListReadingSections(poll) {
     ),
     "bigg-boss-telugu-winners-list": () => storySection(
       "Reading This List",
-      "Ten editions, three hosts",
-      `<p>The Telugu list runs from Siva Balaji (Season 1, 2017) to Kalyan Padala (Season 9, 2025), plus the Non-Stop OTT edition. Three hosts have fronted it: <strong>Jr NTR</strong> (Season 1), <strong>Nani</strong> (Season 2) and <strong>Nagarjuna</strong> (Season 3 onwards, and Non-Stop).</p>
-    <p>In this page's re-vote, the leader is not the newest winner but <strong>Kaushal Manda</strong> (Season 2) on 1,847 fan votes — a measure of how long a strong season stays alive in fan memory. The current season is not on this list yet: <a href="/bigg-boss-telugu-10-voting/"><strong>Bigg Boss Telugu 10</strong></a> is still being played.</p>`
+      "Eleven editions, three hosts",
+      `<p>The Telugu list runs from Siva Balaji (Season 1, 2017) to Mukesh Gowda (Season 10, 2026), plus the Non-Stop OTT edition. Three hosts have fronted it: <strong>Jr NTR</strong> (Season 1), <strong>Nani</strong> (Season 2) and <strong>Nagarjuna</strong> (Season 3 onwards, and Non-Stop).</p>
+    <p>In this page's re-vote, the leader is not the newest winner but <strong>Kaushal Manda</strong> (Season 2) on 1,847 fan votes — a measure of how long a strong season stays alive in fan memory. Mukesh Gowda is not among this page's greatest-winner poll options yet; the poll keeps its options and votes exactly as voted.</p>`
     ),
     "bigg-boss-marathi-winner-list": () => storySection(
       "Reading This List",
@@ -25498,9 +25523,9 @@ function renderWinnerListSections() {
     storySection(
       "The Full List",
       "Bigg Boss winner list — every season, every winner",
-      `<p>Twenty-two seasons of Bigg Boss — nineteen of Bigg Boss Hindi and three of Bigg Boss OTT — have produced twenty-two winners, from Rahul Roy in 2007 to Gaurav Khanna in 2025. This is the complete list: each season's winner, the runner-up they beat in the finale, the host and the channel or platform the season aired on. Every winner's name links to that season's own voting page, with its finalists, its eviction order and its fan re-vote Open Poll.</p>
+      `<p>Twenty-three seasons of Bigg Boss — twenty of Bigg Boss Hindi and three of Bigg Boss OTT — have produced twenty-three winners, from Rahul Roy in 2007 to Yung DSA in 2026. This is the complete list: each season's winner, the runner-up they beat in the finale, the host and the channel or platform the season aired on. Every winner's name links to that season's own voting page, with its finalists, its eviction order and its fan re-vote Open Poll.</p>
       ${renderWinnerListTable()}
-      <p style="margin-top:1rem;">Two things worth knowing about this list. First, Season 8 is the odd one out: its finale on 3 January 2015 crowned five Champions instead of a winner, and Gautam Gulati's win was declared at the Bigg Boss Halla Bol finale on 31 January 2015 — which is why his season's dates run to the end of January. Second, a winner's prize figure is published on this page only where the season's own record states one: ₹50 lakh for Season 19, and ₹1 crore for Seasons 4 and 2. For the other seasons, no winner's prize figure is stated in the season record, so none is printed here.</p>
+      <p style="margin-top:1rem;">Two things worth knowing about this list. First, Season 8 is the odd one out: its finale on 3 January 2015 crowned five Champions instead of a winner, and Gautam Gulati's win was declared at the Bigg Boss Halla Bol finale on 31 January 2015 — which is why his season's dates run to the end of January. Second, a winner's prize figure is published on this page only where the season's own record states one: ₹50 lakh for Seasons 20 and 19, and ₹1 crore for Seasons 4 and 2. For the other seasons, no winner's prize figure is stated in the season record, so none is printed here.</p>
       ${HUB_DISCLAIMER_BOX}`,
     ) +
     storySection(
@@ -25510,8 +25535,8 @@ function renderWinnerListSections() {
     ) +
     storySection(
       "Bigg Boss 20",
-      "Bigg Boss 20 — the next name on this list is still to be decided",
-      `<p>Bigg Boss 20 is running now — it premiered on 6 September 2026, hosted by Salman Khan on Colors TV and JioHotstar. Its winner has not been decided, and the finale date has <strong>not been officially announced yet</strong>: when the finale is played, the winner's name takes the next line of this list. Until then, follow the season as it happens on the <a href="/bigg-boss-20-voting/"><strong>Bigg Boss 20 voting hub</strong></a> — the current Open Polls, this week's standings and the week-by-week pages — and see who is fancied to join this list on the <a href="/who-will-win-bigg-boss-20/"><strong>who will win Bigg Boss 20</strong></a> page.</p>`,
+      "Bigg Boss 20 — Yung DSA is the newest name on this list",
+      `<p>Bigg Boss 20 premiered on 6 September 2026, hosted by Salman Khan on Colors TV and JioHotstar, and ended at the grand finale on Sunday 20 December 2026: <strong>Yung DSA won, Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth</strong>, with the winner taking home ₹50 lakh plus the trophy. Full result on the <a href="/bigg-boss-20-winner/"><strong>Bigg Boss 20 winner page</strong></a> and the <a href="/bigg-boss-20-finale-voting-tally/"><strong>finale voting tally</strong></a>.</p>`,
     ) +
     renderSeasonLinksRow([
       {
@@ -25546,7 +25571,7 @@ function renderWinnerListSections() {
         href: "/bigg-boss-19-voting/",
         emoji: "🏛️",
         title: "Bigg Boss 19 Voting",
-        text: "Gaurav Khanna's season — the most recent winner on this list: the official result, the finalists and the fan re-vote Open Poll.",
+        text: "Gaurav Khanna's season: the official result, the finalists and the fan re-vote Open Poll.",
         linkText: "Open the Season 19 page →",
       },
       {
@@ -25571,7 +25596,7 @@ function renderWinnerListFaq() {
       <details class="bb-faq-item" open>
         <summary>Who won the most recent Bigg Boss season?</summary>
         <div class="bb-faq-body">
-          <p>Gaurav Khanna won Bigg Boss 19, the most recent finished season — he beat Farrhana Bhatt in the finale on 7 December 2025 and took home the ₹50 lakh prize stated in the season's record. The current season, Bigg Boss 20, is still running and its winner has not been decided.</p>
+          <p>Yung DSA won Bigg Boss 20, the most recent finished season — he beat runner-up Qazi Touqeer at the grand finale on 20 December 2026 and took home ₹50 lakh plus the trophy. Before him, Gaurav Khanna won Season 19 on 7 December 2025.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -25595,7 +25620,7 @@ function renderWinnerListFaq() {
       <details class="bb-faq-item">
         <summary>How much prize money did the Bigg Boss winners get?</summary>
         <div class="bb-faq-body">
-          <p>Only where the season's own record states a winner's prize does this page publish one: ₹50 lakh for Gaurav Khanna (Season 19), and ₹1 crore each for Shweta Tiwari (Season 4) and Ashutosh Kaushik (Season 2). For the other seasons, no winner's prize figure is stated in the season record, so no figure is printed for them here.</p>
+          <p>Only where the season's own record states a winner's prize does this page publish one: ₹50 lakh for Yung DSA (Season 20) and Gaurav Khanna (Season 19), and ₹1 crore each for Shweta Tiwari (Season 4) and Ashutosh Kaushik (Season 2). For the other seasons, no winner's prize figure is stated in the season record, so no figure is printed for them here.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -25622,7 +25647,8 @@ function renderWinnerListFaq() {
 // figure because Wikipedia contradicts itself on it. Rows newest first.
 
 const TELUGU_WINNERS = [
-  { season: "Season 9", years: "2025", dates: "7 September 2025 – 21 December 2025", winner: "Kalyan Padala", image: "/assets/bb-seasons/telugu-s9-kalyan-padala.webp", runnerUp: "Thanuja Puttaswamy", host: "Nagarjuna", channel: "Star Maa · JioHotstar", story: "The newest name on this list — and a first. An Indian Army soldier who entered through the Bigg Boss Agnipariksha digital pre-show, Kalyan Padala beat Thanuja Puttaswamy on 21 December 2025 to become the first commoner ever to win the main Telugu series. The 'Ranarangam' season ran two houses — one for celebrities and one for commoners — and he took home the ₹35 lakh prize." },
+  { season: "Season 10", years: "2026", dates: "6 September 2026 – 20 December 2026", winner: "Mukesh Gowda", image: "/assets/bb-telugu10/mukesh-gowda.webp", runnerUp: "Thrigun", host: "Nagarjuna", channel: "Star Maa · JioHotstar", story: "The newest name on this list. Mukesh Gowda, the Guppedantha Manasu actor, beat Thrigun in the final two at the Dasavatharam grand finale on 20 December 2026, with Ramakrishna Koyya third, Debjani Modak fourth and Jabardasth Naresh fifth. The season ran 105 days with 23 contestants, and the winner took home ₹40 lakh plus a car and the trophy — the prize had started at ₹50 lakh and came down after the season's cash exits." },
+  { season: "Season 9", years: "2025", dates: "7 September 2025 – 21 December 2025", winner: "Kalyan Padala", image: "/assets/bb-seasons/telugu-s9-kalyan-padala.webp", runnerUp: "Thanuja Puttaswamy", host: "Nagarjuna", channel: "Star Maa · JioHotstar", story: "A first for the Telugu show. An Indian Army soldier who entered through the Bigg Boss Agnipariksha digital pre-show, Kalyan Padala beat Thanuja Puttaswamy on 21 December 2025 to become the first commoner ever to win the main Telugu series. The 'Ranarangam' season ran two houses — one for celebrities and one for commoners — and he took home the ₹35 lakh prize." },
   { season: "Season 8", years: "2024", dates: "1 September 2024 – 15 December 2024", winner: "Nikhil Maliyakkal", image: "/assets/bb-seasons/telugu-s8-nikhil-maliyakkal.webp", runnerUp: "Gautham Krishna", host: "Nagarjuna", channel: "Star Maa · Disney+ Hotstar", story: "Won the 'Limitless' season on 15 December 2024, beating wild-card entrant Gautham Krishna. Season 8 began with a zero cash prize and no captaincy or immunity — the housemates built the prize pot up through tasks until it reached ₹55 lakh, plus a car." },
   { season: "Season 7", years: "2023", dates: "3 September 2023 – 17 December 2023", winner: "Pallavi Prashanth", image: "/assets/bb-seasons/telugu-s7-pallavi-prashanth.webp", runnerUp: "Amardeep Chowdary", host: "Nagarjuna", channel: "Star Maa · Disney+ Hotstar", story: "A farmer and YouTuber who entered as a commoner, Pallavi Prashanth beat Amardeep Chowdary on 17 December 2023 to win the 'Ulta Pulta' season — a season with six finalists, one more than usual, including wild-card entrant Ambati Arjun." },
   { season: "Season 6", years: "2022", dates: "4 September 2022 – 18 December 2022", winner: "L. V. Revanth", image: "/assets/bb-seasons/telugu-s6-revanth.webp", runnerUp: "Shrihan Shaik", host: "Nagarjuna", channel: "Star Maa · Disney+ Hotstar", story: "The suitcase finale — a first for Bigg Boss. On 18 December 2022, runner-up Shrihan Shaik accepted a money suitcase raised to ₹40 lakh and walked out of the finale, leaving L. V. Revanth to be declared the winner with ₹10 lakh in cash — after which host Nagarjuna revealed that Shrihan had actually received more public votes. Still the most debated finale on this list." },
@@ -25664,17 +25690,17 @@ function renderTeluguWinnerCards() {
 function renderTeluguWinnersSections() {
   return (
     storySection(
-      "This Season",
-      "Bigg Boss Telugu 10 is running now — vote in Week 13",
-      `<p><strong>The tenth Telugu season, Dasavatharam, is on air now</strong> — hosted by Nagarjuna on Star Maa and JioHotstar. Week 13 is the Ticket to Finale week: seven housemates are nominated — Mukesh Gowda, Thrigun, Aman Masud, Auto Ram Prasad, Ramakrishna Koyya, Sudheer Reddy and Shiva Kumar Marihal — and Jabardasth Naresh and captain Debjani Modak are safe. See the full nominee list, cast your vote in the Open Poll and find the official JioHotstar and missed-call voting details on the season's Week 13 voting page.</p>
-      <p><a href="/bigg-boss-telugu-10-voting-week-13/"><strong>Open the Bigg Boss Telugu 10 Week 13 voting page →</strong></a></p>`
+      "Season 10 Result",
+      "Bigg Boss Telugu 10 — Mukesh Gowda is the newest name on this list",
+      `<p><strong>Mukesh Gowda won the tenth Telugu season, Dasavatharam</strong>, at the grand finale on Sunday 20 December 2026 on Star Maa and JioHotstar, hosted by Nagarjuna — beating runner-up Thrigun in the final two, with Ramakrishna Koyya third, Debjani Modak fourth and Jabardasth Naresh fifth. He takes home ₹40 lakh plus a car and the trophy.</p>
+      <p><a href="/bigg-boss-telugu-10-winner/"><strong>Open the Bigg Boss Telugu 10 winner page →</strong></a></p>`
     ) +
     storySection(
       "The Full List",
       "Bigg Boss Telugu winner list — every season, every winner",
-      `<p>Ten editions of Bigg Boss Telugu — nine seasons on Star Maa (2017–2025) and one OTT edition, Bigg Boss Non-Stop — have produced ten winners, from Siva Balaji in 2017 to Kalyan Padala in 2025. This is the complete list: each edition's winner, the runner-up they beat in the finale, the host and the channel or platform. Three hosts have fronted the Telugu show: Jr NTR (Season 1), Nani (Season 2) and Nagarjuna (Season 3 onwards, and Non-Stop). The TV seasons air on Star Maa and stream on Disney+ Hotstar, now JioHotstar; Non-Stop was a streaming exclusive.</p>
+      `<p>Eleven editions of Bigg Boss Telugu — ten seasons on Star Maa (2017–2026) and one OTT edition, Bigg Boss Non-Stop — have produced eleven winners, from Siva Balaji in 2017 to Mukesh Gowda in 2026. This is the complete list: each edition's winner, the runner-up they beat in the finale, the host and the channel or platform. Three hosts have fronted the Telugu show: Jr NTR (Season 1), Nani (Season 2) and Nagarjuna (Season 3 onwards, and Non-Stop). The TV seasons air on Star Maa and stream on Disney+ Hotstar, now JioHotstar; Non-Stop was a streaming exclusive.</p>
       ${renderTeluguWinnersTable()}
-      <p style="margin-top:1rem;">A note on prize money: a figure is printed on this page only where Wikipedia states one — ₹50 lakh for Seasons 1, 2 and 3; ₹25 lakh plus a bike for Season 4; ₹50 lakh plus a bike and a plot worth ₹25 lakh for Season 5; ₹55 lakh plus a car for Season 8; ₹35 lakh for Season 9; and ₹40 lakh for Non-Stop. Season 6 is the special case explained in its entry below: the winner's cash was ₹10 lakh, because the runner-up walked out of the finale with the ₹40 lakh suitcase. For Season 7, Wikipedia's own pages give two different prize figures, so no figure is printed for that season.</p>
+      <p style="margin-top:1rem;">A note on prize money: ₹40 lakh plus a car for Season 10, as announced at the finale; for the earlier seasons a figure is printed only where Wikipedia states one — ₹50 lakh for Seasons 1, 2 and 3; ₹25 lakh plus a bike for Season 4; ₹50 lakh plus a bike and a plot worth ₹25 lakh for Season 5; ₹55 lakh plus a car for Season 8; ₹35 lakh for Season 9; and ₹40 lakh for Non-Stop. Season 6 is the special case explained in its entry below: the winner's cash was ₹10 lakh, because the runner-up walked out of the finale with the ₹40 lakh suitcase. For Season 7, Wikipedia's own pages give two different prize figures, so no figure is printed for that season.</p>
       ${HUB_DISCLAIMER_BOX}`,
     ) +
     storySection(
@@ -25719,7 +25745,7 @@ function renderTeluguWinnersFaq() {
       <details class="bb-faq-item" open>
         <summary>Who won the latest Bigg Boss Telugu season?</summary>
         <div class="bb-faq-body">
-          <p>Kalyan Padala won Bigg Boss Telugu 9, beating Thanuja Puttaswamy in the finale on 21 December 2025. An Indian Army soldier who entered through the Bigg Boss Agnipariksha digital pre-show, he is the first commoner to win the main Telugu series. The prize stated for the season is ₹35 lakh.</p>
+          <p>Mukesh Gowda won Bigg Boss Telugu 10 (Dasavatharam), beating Thrigun in the final two at the grand finale on 20 December 2026 on Star Maa and JioHotstar. Ramakrishna Koyya finished third, Debjani Modak fourth and Jabardasth Naresh fifth, and the winner took home ₹40 lakh plus a car and the trophy. Before him, Kalyan Padala won Season 9 on 21 December 2025.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -25737,7 +25763,7 @@ function renderTeluguWinnersFaq() {
       <details class="bb-faq-item">
         <summary>How much prize money did the Bigg Boss Telugu winners get?</summary>
         <div class="bb-faq-body">
-          <p>It varies by season, and this page prints a figure only where Wikipedia states one: ₹50 lakh for Seasons 1, 2 and 3; ₹25 lakh plus a bike for Season 4; ₹50 lakh plus a bike and a plot worth ₹25 lakh for Season 5; ₹55 lakh plus a car for Season 8; ₹35 lakh for Season 9; and ₹40 lakh for Non-Stop. Season 6's winner took ₹10 lakh in cash after the runner-up walked out of the finale with the ₹40 lakh suitcase. For Season 7, Wikipedia's own pages give two different figures, so no figure is printed for that season.</p>
+          <p>It varies by season: ₹40 lakh plus a car for Season 10, as announced at the finale; for the earlier seasons this page prints a figure only where Wikipedia states one — ₹50 lakh for Seasons 1, 2 and 3; ₹25 lakh plus a bike for Season 4; ₹50 lakh plus a bike and a plot worth ₹25 lakh for Season 5; ₹55 lakh plus a car for Season 8; ₹35 lakh for Season 9; and ₹40 lakh for Non-Stop. Season 6's winner took ₹10 lakh in cash after the runner-up walked out of the finale with the ₹40 lakh suitcase. For Season 7, Wikipedia's own pages give two different figures, so no figure is printed for that season.</p>
         </div>
       </details>
       <details class="bb-faq-item">
@@ -27165,7 +27191,7 @@ const RICH_PROFILES_S13 = [
 ];
 
 const WINNER_REVOTE = { "Sidharth Shukla": 2084, "Munawar Faruqui": 1617, "MC Stan": 1389, "Elvish Yadav": 1146, "Gautam Gulati": 873, "Rubina Dilaik": 764, "Tejasswi Prakash": 659, "Karan Veer Mehra": 587, "Gauahar Khan": 512, "Dipika Kakar": 447, "Shilpa Shinde": 398, "Gaurav Khanna": 356, "Sana Makbul": 298, "Divya Agarwal": 263, "Prince Narula": 231, "Manveer Gurjar": 204, "Shweta Tiwari": 176, "Urvashi Dholakia": 152, "Juhi Parmar": 131, "Vindu Dara Singh": 112, "Ashutosh Kaushik": 94, "Rahul Roy": 76 };
-const WINNER_PRIZES = { "Season 19": "₹50 lakh", "Season 4": "₹1 crore", "Season 2": "₹1 crore" };
+const WINNER_PRIZES = { "Season 20": "₹50 lakh", "Season 19": "₹50 lakh", "Season 4": "₹1 crore", "Season 2": "₹1 crore" };
 const WINNER_EXTRAS = {
   "Season 10": "Finale walk-out: Manu Punjabi left the finale with ₹10 lakh rather than stay in the race to the end.",
   "Season 9": "Finale walk-out: Kishwer Merchant left the finale with ₹15 lakh.",
@@ -27205,7 +27231,7 @@ function renderWinnerProfiles() {
       <p>${r.story}</p>
       <ul>
         ${extras}
-        <li>In this page's greatest-winner re-vote, ${r.winner} holds ${fmt(votes)} fan votes — rank ${rank} of 22. Fan votes only; the trophy above is official and final.</li>
+        ${votes ? `<li>In this page's greatest-winner re-vote, ${r.winner} holds ${fmt(votes)} fan votes — rank ${rank} of ${ranks.length}. Fan votes only; the trophy above is official and final.</li>` : `<li>${r.winner} is not among this page's greatest-winner poll options, which stay exactly as voted; the trophy above is official and final.</li>`}
         <li>Full season story: <a href="${r.link}"><strong>the ${r.season} voting page</strong></a> — finalists, eviction order and that season's own re-vote.</li>
       </ul>
     </div>`;
@@ -34012,8 +34038,8 @@ const P606_UPDATES = {
      <p>Auto Ramprasad's Week 14 eviction after 98 days, following Aman Masud's ₹10 lakh walk-out, locks the five. The grand finale is on Sunday 20 December 2026 with Nagarjuna; the winner's prize is reported at ₹40 lakh, with Chiranjeevi reported as a guest. This page's poll keeps its Week 14 options and standings as voted.</p>`],
   "bigg-boss-telugu-10-top-5-contestants": ["Update · 13 December 2026", "The confirmed Top 5",
     `<p>The Top 5 is now confirmed, not predicted: <strong>Ramakrishna, Jabardasth Naresh, Thrigun, Mukesh Gowda and Debjani Modak</strong>. Auto Ramprasad was evicted in Week 14 and Aman Masud walked out earlier with ₹10 lakh. The finale is on 20 December 2026. The poll above keeps its original options and standings exactly as voted.</p>`],
-  "bigg-boss-telugu-10-finale": ["Update · 13 December 2026", "Top 5 locked for the 20 December finale",
-    `<p>Auto Ramprasad's Week 14 eviction locks the final five: Ramakrishna (first finalist), Jabardasth Naresh (second finalist), Thrigun, Mukesh Gowda and Debjani Modak. The grand finale is on Sunday 20 December 2026; the winner's prize is reported at ₹40 lakh. No winner is known or claimed here — the result belongs to finale night.</p>`],
+  "bigg-boss-telugu-10-finale": ["Update · 21 December 2026", "Mukesh Gowda wins Bigg Boss Telugu 10",
+    `<p><strong>Mukesh Gowda won the grand finale on Sunday 20 December 2026</strong> on Star Maa and JioHotstar, announced by Nagarjuna, taking home ₹40 lakh plus a car and the trophy. Thrigun finished as runner-up, Ramakrishna Koyya third, Debjani Modak fourth and Jabardasth Naresh fifth. This page's poll keeps its options and standings exactly as voted.</p>`],
   "bigg-boss-telugu-10-winner-prediction": ["Update · 13 December 2026", "Five finalists, one trophy",
     `<p>The final five are Ramakrishna, Jabardasth Naresh, Thrigun, Mukesh Gowda and Debjani Modak, after Auto Ramprasad's Week 14 eviction. Finale: 20 December 2026. This poll keeps its original options and standings untouched.</p>`],
   "bigg-boss-tamil-10-voting-week-14": ["Week 14 result · 13 December 2026", "Muniyammal out — the Top 5 is locked (reported)",
@@ -34117,26 +34143,24 @@ function renderP606Sections(poll) {
   const slug = poll.slug;
   if (slug === "bigg-boss-20-finale-voting-tally") {
     return [
-      storySection("Finale Tally · Updated 18 December 2026", "Top 5 finalists — Aamrapali Dubey evicted in the mid-week eviction",
-        `<p><strong>The Top 5 finalists are set: Qazi Touqeer</strong> (Ticket to Finale winner, first confirmed finalist), <strong>ScoutOP</strong>, <strong>Gullu (Kushal Tanwar)</strong>, <strong>Yung DSA</strong> and <strong>Arishfa Khan</strong> — the only female finalist. <strong>Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth.</strong> Kanika Mann had finished seventh at the Weekend Ka Vaar on Saturday 12 December 2026. The grand finale is on <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>. Sources: <a href="https://www.indiatvnews.com/entertainment/tv/aamrapali-dubey-evicted-from-bigg-boss-20-salman-khan-s-show-gets-its-top-5-finalists-2026-12-17-1062171">India TV</a> · <a href="https://www.india.com/entertainment/ott/bigg-boss-20-finalists-top-5-contestants-competing-for-salman-khans-show-trophy-after-mid-week-eviction-8554430/">India.com</a> · <a href="https://www.ndtv.com/entertainment/amrapali-dubey-faces-eviction-days-before-bigg-boss-20-grand-finale-here-are-the-top-5-finalists-12481387">NDTV</a> · <a href="https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-grand-finale-finalists-when-and-where-to-watch-timings-and-prize-money/articleshow/136811335.cms">Economic Times</a>.</p>
-         <p>This is the finale-week tally board: the ranking above is the VisitBest Open Poll — fan votes cast on this page, seeded from the season's running fan standings — and it updates as readers vote. It is audience sentiment only. Official voting, where the show opens it, is only through JioCinema / JioHotstar as announced on air, and no number on this page is an official vote count or an official percentage.</p>`),
-      storySection("The Top 5", "The Top 5 finalists, one by one — plus sixth place",
-        `<table class="bb-leaderboard-table"><thead><tr><th>Housemate</th><th>Status</th><th>The finale case</th></tr></thead><tbody>
-         <tr><td><strong>Qazi Touqeer</strong></td><td>First finalist — Ticket to Finale</td><td>The season's entertainer-in-chief and the Open Poll's season leader; VisitBest's predicted winner. The only housemate already guaranteed a finale-night place.</td></tr>
-         <tr><td><strong>Yung DSA</strong></td><td>Top 5 finalist</td><td>The late surge: loyalty stands, the house's conscience, and Qazi's chief rival in every VisitBest board this month.</td></tr>
-         <tr><td><strong>ScoutOP</strong></td><td>Top 5 finalist</td><td>The gamer with the biggest outside army, playing the run-in under a season-long nomination from the Episode 68 punishment — his survival runs through the public vote every week.</td></tr>
-         <tr><td><strong>Arishfa Khan</strong></td><td>Top 5 finalist — only female finalist</td><td>The strategist: a captaincy, a stand in the season's biggest fight, and a finale-night place secured.</td></tr>
-         <tr><td><strong>Gullu (Kushal Tanwar)</strong></td><td>Top 5 finalist</td><td>The reality-show form player — entertainment, physical tasks and a fanbase that has carried him into the Top 5.</td></tr>
+      storySection("Finale Tally · Updated 21 December 2026", "Yung DSA wins — the final order",
+        `<p><strong>Yung DSA (Harsh Machare) won Bigg Boss 20</strong> at the grand finale on <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>, announced by Salman Khan. <strong>Qazi Touqeer finished as runner-up, ScoutOP third, Gullu (Kushal Tanwar) fourth and Arishfa Khan fifth</strong>; Aamrapali Dubey had finished sixth in the finale-week mid-week eviction and Kanika Mann seventh. Yung DSA takes home ₹50 lakh plus the trophy and is reportedly the youngest Bigg Boss winner. Sources: <a href="https://www.indiatvnews.com/entertainment/tv/bigg-boss-20-grand-finale-live-updates-winner-qazi-touqeer-scout-op-arishfa-khan-gullu-yung-dsa-salman-khan-1062398">India TV</a> · <a href="https://news.abplive.com/entertainment/ott/yung-dsa-lifts-bigg-boss-20-trophy-beats-qazi-touqeer-1881016">ABP Live</a>.</p>
+         <p>The ranking above is the VisitBest Open Poll — fan votes cast on this page, kept exactly as voted. It is audience sentiment only and never decided the result; no number on this page is an official vote count or an official percentage.</p>`),
+      storySection("The Final Order", "The Top 5, one by one — plus sixth place",
+        `<table class="bb-table"><thead><tr><th>Housemate</th><th>Final position</th><th>The finale story</th></tr></thead><tbody>
+         <tr><td><strong>Yung DSA</strong></td><td>Winner</td><td>The late surge became the title: the house's conscience and Qazi's chief rival took the trophy and ₹50 lakh.</td></tr>
+         <tr><td><strong>Qazi Touqeer</strong></td><td>Runner-up — first finalist, Ticket to Finale</td><td>The season's entertainer-in-chief and the Open Poll leader, beaten only in the final two.</td></tr>
+         <tr><td><strong>ScoutOP</strong></td><td>Third place</td><td>The gamer with the biggest outside army, who reached the Top 5 under a season-long nomination from the Episode 68 punishment.</td></tr>
+         <tr><td><strong>Gullu (Kushal Tanwar)</strong></td><td>Fourth place</td><td>The reality-show form player — entertainment, physical tasks and a fanbase that carried him into the Top 5.</td></tr>
+         <tr><td><strong>Arishfa Khan</strong></td><td>Fifth place — only female finalist</td><td>The strategist: a captaincy, a stand in the season's biggest fight, and a Top 5 finish.</td></tr>
          <tr><td><strong>Aamrapali Dubey</strong></td><td>Evicted — mid-week eviction, sixth place</td><td>The Bhojpuri star with a loyal regional vote and a late-season surge, evicted in finale week (reported 17 December 2026). Her Open Poll option and votes above stay exactly as readers voted — only this status text has changed.</td></tr>
          </tbody></table>
          <p>Kanika Mann, the season's last captain, finished seventh. Her Week 14 exit is covered in full on the <a href="/bigg-boss-20-eviction-week-14/">Week 14 eviction result page</a>, and every exit of the season is on the <a href="/bigg-boss-20-eviction-list/">eviction list</a>.</p>`),
-      storySection("How The Finale Works", "From the Top 5 finalists to one winner",
-        `<p>The season ends with a final week, and the finalist line-up is now settled: five finalists, with Qazi Touqeer in first through the Ticket to Finale and Aamrapali Dubey's mid-week eviction closing the field. Through finale week the public votes for the housemate they want to win, in the windows announced on air on Colors and JioHotstar. On finale night the finalists are brought down through the evening to the last two, and Salman Khan announces the winner live, decided by that official vote.</p>
-         <p>The date is set: the grand finale is on <strong>Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors</strong>, with Salman Khan hosting. The mid-week eviction that set the Top 5 — Aamrapali Dubey out in sixth place — was reported on 17 December 2026. Sources: <a href="https://www.indiatvnews.com/entertainment/tv/aamrapali-dubey-evicted-from-bigg-boss-20-salman-khan-s-show-gets-its-top-5-finalists-2026-12-17-1062171">India TV</a> · <a href="https://www.india.com/entertainment/ott/bigg-boss-20-finalists-top-5-contestants-competing-for-salman-khans-show-trophy-after-mid-week-eviction-8554430/">India.com</a> · <a href="https://www.ndtv.com/entertainment/amrapali-dubey-faces-eviction-days-before-bigg-boss-20-grand-finale-here-are-the-top-5-finalists-12481387">NDTV</a> · <a href="https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-grand-finale-finalists-when-and-where-to-watch-timings-and-prize-money/articleshow/136811335.cms">Economic Times</a>.</p>
-         <p>For the full prediction with the case for each contender, read <a href="/who-will-win-bigg-boss-20/">Who Will Win Bigg Boss 20?</a>; for the date, format and past winners, the <a href="/bigg-boss-20-finale/">finale guide</a>; and for the roster with photos, the <a href="/bigg-boss-20-contestants/">contestants page</a> — the Top 5 finalists, names with photos.</p>`),
+      storySection("How The Finale Worked", "From the Top 5 finalists to one winner",
+        `<p>Through finale week the public voted for the housemate they wanted to win, in the windows announced on air on Colors and JioHotstar. On finale night, Sunday 20 December 2026, the finalists were brought down through the evening to the last two — Yung DSA and Qazi Touqeer — and Salman Khan announced Yung DSA as the winner, decided by that official vote.</p>
+         <p>Sources: <a href="https://www.indiatvnews.com/entertainment/tv/bigg-boss-20-grand-finale-live-updates-winner-qazi-touqeer-scout-op-arishfa-khan-gullu-yung-dsa-salman-khan-1062398">India TV</a> · <a href="https://news.abplive.com/entertainment/ott/yung-dsa-lifts-bigg-boss-20-trophy-beats-qazi-touqeer-1881016">ABP Live</a>. For the full result, read the <a href="/bigg-boss-20-winner/">Bigg Boss 20 winner page</a>; for the finale itself, the <a href="/bigg-boss-20-finale/">finale guide</a>; and for the roster with photos, the <a href="/bigg-boss-20-contestants/">contestants page</a>.</p>`),
       storySection("Reading This Tally", "What these percentages are — and are not",
-        `<p>Searchers arrive here looking for voting results and percentages. The honest answer: <strong>the show does not publish live official percentages</strong>, and any site presenting exact official numbers mid-week is guessing. What this page publishes is its own fan tally — real votes cast by VisitBest readers in the Open Poll above, shown as a ranking with percentages of the fan vote. It has tracked the season's sentiment well — Qazi has led the fan boards for weeks and now holds the Ticket to Finale — but sentiment is not the official count, and the official result is announced only on air.</p>
-         <p>Vote above for the housemate you want to win, then check back: the board re-bases after every confirmed eviction, and on finale night this page carries the official result as announced.</p>`),
+        `<p>Searchers arrive here looking for voting results and percentages. The honest answer: <strong>the show does not publish live official percentages</strong>, and any site presenting exact official numbers is guessing. What this page publishes is its own fan tally — real votes cast by VisitBest readers in the Open Poll above, shown as a ranking with percentages of the fan vote. Qazi Touqeer led the fan boards, but the official winner announced on air was Yung DSA — sentiment is not the official count.</p>`),
     ].join("");
   }
   if (slug === "bigg-boss-20-eviction-week-14") {
@@ -34178,12 +34202,11 @@ function renderP606Sections(poll) {
 function renderP606Faq(poll) {
   const slug = poll.slug;
   if (slug === "bigg-boss-20-finale-voting-tally") return p606Faq([
-    ["How many housemates are left in Bigg Boss 20?", "Five finalists, as of 18 December 2026: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Arishfa Khan is the only female finalist. Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), finishing sixth, after Kanika Mann finished seventh on 12 December."],
+    ["Who won Bigg Boss 20?", "Yung DSA won Bigg Boss 20 at the grand finale on Sunday 20 December 2026. Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth."],
     ["Who was evicted in the Bigg Boss 20 mid-week eviction?", "Aamrapali Dubey — evicted in finale week, reported 17 December 2026 (India TV dates the eviction to Wednesday 16 December). She finished sixth, leaving the Top 5 finalists."],
     ["Who is the first finalist of Bigg Boss 20?", "Qazi Touqeer, who won the Ticket to Finale by beating Yung DSA in the final face-off."],
-    ["When is the Bigg Boss 20 finale?", "Sunday 20 December 2026 — 9 PM on JioHotstar and 10:30 PM on Colors, hosted by Salman Khan."],
-    ["Are these the official voting percentages?", "No. The show does not publish live official percentages. This tally is the VisitBest Open Poll — fan votes on this page, audience sentiment only. Official voting is only through JioCinema / JioHotstar as announced on air."],
-    ["Who will win Bigg Boss 20?", "VisitBest's prediction is Qazi Touqeer, with Yung DSA his chief rival — a prediction, not a result. The winner is decided by the official finale-week vote."],
+    ["When was the Bigg Boss 20 finale?", "Sunday 20 December 2026 — 9 PM on JioHotstar and 10:30 PM on Colors, hosted by Salman Khan."],
+    ["Are these the official voting percentages?", "No. The show does not publish live official percentages. This tally is the VisitBest Open Poll — fan votes on this page, audience sentiment only."]
   ]);
   if (slug === "bigg-boss-20-eviction-week-14") return p606Faq([
     ["Who was evicted in Bigg Boss 20 Week 14?", "Kanika Mann, at the Weekend Ka Vaar on Saturday 12 December 2026. She finished seventh."],
@@ -35503,7 +35526,7 @@ function renderP611Sections(poll) { const d=P611_DATA[poll.slug]; return d ? d.s
 function renderP611Faq(poll) { const d=P611_DATA[poll.slug]; if(!d||!d.faq||!d.faq.length) return ""; return `<section class="bb-faq"><h2>Frequently Asked Questions</h2>${d.faq.map(([q,a])=>`<div class="bb-faq-item"><h3>${q}</h3><p>${a}</p></div>`).join("")}</section>`; }
 // ===== end Pack 611 block =====
 // ===== Pack 613 finale-week/winners block =====
-const P613_DATA = {"bigg-boss-20-voting-week-15": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Week 15 voting list today — the Top 5 finalists</h2><p><strong>The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan</strong> — Arishfa the only female finalist. Qazi was confirmed first after winning the Ticket to Finale. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth; Kanika Mann, the season's last captain, finished seventh in Semi-Finale Week (Week 14) on Saturday 12 December. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Housemate</th><th>Status in Week 15</th><th>What to watch</th></tr></thead><tbody><tr><td><strong>Qazi Touqeer</strong></td><td>First finalist (Ticket to Finale)</td><td>Nostalgia vote + Open Poll leader</td></tr><tr><td><strong>Yung DSA</strong></td><td>Top 5 finalist</td><td>Youth fanbase, strong fan-war numbers</td></tr><tr><td><strong>ScoutOP</strong></td><td>Top 5 finalist</td><td>Gaming audience conversion</td></tr><tr><td><strong>Arishfa Khan</strong></td><td>In the house</td><td>Consistent mid-table fan support</td></tr><tr><td><strong>Gullu</strong></td><td>In the house</td><td>Reality-show fanbase</td></tr><tr><td><strong>Aamrapali Dubey</strong></td><td>Evicted — mid-week eviction, sixth</td><td>Bhojpuri audience base; her poll option stays as voted</td></tr></tbody></table></div><p>The live fan ranking is the Open Poll at the top of this page and the <a href=\"/bigg-boss-20-finale-voting-tally/\">finale voting tally</a>. The day-by-day movement is tracked on the <a href=\"/bigg-boss-20-voting-trend/\">voting trend page</a>, and everything about finale night itself is on the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How Voting Works</p><h2>Official voting vs the VisitBest Open Poll</h2><p>Official Bigg Boss 20 voting happens only through the channels announced on air — the JioHotstar app and any missed-call or web route the makers announce for finale week. Official vote counts and percentages are not published live; anyone quoting exact official percentages before the result is quoting a fan estimate. The Open Poll on this page is a free VisitBest fan poll: it measures audience sentiment among VisitBest readers, it does not count towards the result, and VisitBest is not affiliated with the show.</p><ul><li><strong>Vote officially</strong> only on the routes announced in the episode.</li><li><strong>Vote in the Open Poll</strong> above to join the fan ranking — one tap, no sign-up.</li><li><strong>Check the tally daily:</strong> the <a href=\"/bigg-boss-20-finale-voting-tally/\">finale tally</a> is updated through finale week.</li></ul></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">The Road Here</p><h2>How Week 15 got its Top 5</h2><p>Eighteen housemates played this season. The last three exits set the finale field: Mahhi Vij and Uditi Singh left in Week 13's double eviction, then Kanika Mann left in Week 14. Qazi Touqeer's Ticket to Finale win — beating Yung DSA in the final face-off — made him the first confirmed finalist before Semi-Finale Week even ended. The finale-week mid-week eviction then removed Aamrapali Dubey (reported 17 December 2026), setting the Top 5 finalists. The full week-by-week record is on the <a href=\"/bigg-boss-20-eviction-list/\">eviction list</a> and the <a href=\"/bigg-boss-20-voting-week-14/\">Week 14 result page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Bigg Boss 20 finale-week pages</h2><ul><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Finale voting tally today</strong></a> — the live fan ranking and percentages.</li><li><a href=\"/bigg-boss-20-finale/\"><strong>Bigg Boss 20 finale</strong></a> — Sunday 20 December, Top 5 finalists and how the winner is decided.</li><li><a href=\"/bigg-boss-20-voting-trend/\"><strong>Voting trend today</strong></a> — how the standings have moved.</li><li><a href=\"/who-will-win-bigg-boss-20/\"><strong>Who will win Bigg Boss 20?</strong></a> — the winner prediction.</li><li><a href=\"/pinoy-big-brother-collab-3-voting-tally/\"><strong>PBB Collab 3.0 fan vote tally</strong></a> — the Philippines fan vote, updated daily.</li></ul></section>", "faq": [["Who is left in Bigg Boss 20 Week 15?", "The Top 5 finalists: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), finishing sixth; Kanika Mann finished seventh on 12 December 2026."], ["When is the Bigg Boss 20 finale?", "Sunday 20 December 2026 — 9 PM on JioHotstar and 10:30 PM on Colors."], ["Is the Week 15 poll on this page official?", "No. It is a VisitBest Open Poll for audience sentiment only. Official voting is only through the routes announced on air."], ["Who is leading the Week 15 fan vote?", "Qazi Touqeer leads the VisitBest Open Poll, ahead of Yung DSA and ScoutOP. Fan votes only — not official percentages."]]}, "bigg-boss-tamil-10-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Tamil 10 finale tally — the Top 5 ranking today</h2><p><strong>Five finalists remain:</strong> Jason Kaushi, TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu. Jason reached the finale first by winning the Ticket to Finale. In the VisitBest fan tally TTF Vasan leads, with Jason second — fan sentiment only, updated 14 December 2026.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Finalist</th><th>Route to the finale</th><th>Fan tally note</th></tr></thead><tbody><tr><td><strong>TTF Vasan</strong></td><td>Wildcard entry</td><td>Open Poll leader</td></tr><tr><td><strong>Jason Kaushi</strong></td><td>Ticket to Finale winner</td><td>First confirmed finalist</td></tr><tr><td><strong>Lakshmi Priya</strong></td><td>Survived finale-week vote</td><td>Mid-table fan support</td></tr><tr><td><strong>Dhanyaa Pallath</strong></td><td>Survived finale-week vote</td><td>Mid-table fan support</td></tr><tr><td><strong>Vinoth Babu</strong></td><td>Survived finale-week vote</td><td>Chasing the pack</td></tr></tbody></table></div><p>Week 14 detail is on the <a href=\"/bigg-boss-tamil-10-voting-week-14/\">Tamil 10 Week 14 page</a>; the winner race is analysed on the <a href=\"/bigg-boss-tamil-10-winner-prediction/\">winner prediction page</a>, and every past champion is on the new <a href=\"/bigg-boss-tamil-winner-list/\">Bigg Boss Tamil winner list</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How It Works</p><h2>Official voting vs this fan tally</h2><p>Official Bigg Boss Tamil voting runs through the routes announced on Star Vijay and JioHotstar. Official percentages are not published live, so any exact figure circulating before finale night is a fan estimate. The poll at the top of this page is a free VisitBest Open Poll measuring reader sentiment; it does not decide the winner and VisitBest is not affiliated with the show.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Tamil 10 and finale pages</h2><ul><li><a href=\"/bigg-boss-tamil-10-voting/\"><strong>Tamil 10 voting hub</strong></a></li><li><a href=\"/bigg-boss-tamil-winner-list/\"><strong>Tamil winner list (Seasons 1–9)</strong></a></li><li><a href=\"/bigg-boss-telugu-10-finale-voting-tally/\"><strong>Telugu 10 finale tally</strong></a></li><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Bigg Boss 20 finale tally</strong></a></li></ul></section>", "faq": [["Who are the Bigg Boss Tamil 10 finalists?", "Jason Kaushi (first finalist), TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu — the Top 5, reported and promo-backed as of 13–14 December 2026."], ["When is the Bigg Boss Tamil 10 finale?", "Expected around Sunday 20 December 2026. The date is reported, not officially confirmed."], ["Who leads the Tamil 10 finale fan vote?", "TTF Vasan leads the VisitBest Open Poll updated 14 December 2026. Fan sentiment only, not official votes."]]}, "bigg-boss-telugu-10-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Telugu 10 finale tally — the six ranking today</h2><p><strong>Six housemates remain:</strong> Ramakrishna Koyya (first finalist), Mukesh Gowda, Thrigun, Debjani Modak, Auto Ram Prasad and Jabardasth Naresh. Mukesh leads the VisitBest fan tally updated 14 December 2026, with Thrigun close behind — the reported top two. Fan sentiment only.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Housemate</th><th>Status</th><th>Fan tally note</th></tr></thead><tbody><tr><td><strong>Mukesh Gowda</strong></td><td>In the house</td><td>Open Poll leader</td></tr><tr><td><strong>Thrigun</strong></td><td>In the house</td><td>Close second</td></tr><tr><td><strong>Debjani Modak</strong></td><td>In the house</td><td>Only woman left</td></tr><tr><td><strong>Auto Ram Prasad</strong></td><td>In the house</td><td>Comedy vote</td></tr><tr><td><strong>Jabardasth Naresh</strong></td><td>In the house</td><td>Comedy vote</td></tr><tr><td><strong>Ramakrishna Koyya</strong></td><td>First finalist</td><td>Ticket to Finale winner</td></tr></tbody></table></div><p>Finale-night detail is on the <a href=\"/bigg-boss-telugu-10-finale/\">Telugu 10 grand finale page</a>; Week 14 is on the <a href=\"/bigg-boss-telugu-10-voting-week-14/\">Week 14 page</a> and past champions on the <a href=\"/bigg-boss-telugu-winners-list/\">Telugu winners list</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How It Works</p><h2>Official voting vs this fan tally</h2><p>The winner is decided by the official public vote in finale week through the JioHotstar app and missed-call routes announced on air. Official counts are not published live. The Open Poll above is free VisitBest fan sentiment; it does not count towards the result and VisitBest is not affiliated with the show.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Telugu 10 and finale pages</h2><ul><li><a href=\"/bigg-boss-telugu-10-finale/\"><strong>Telugu 10 grand finale</strong></a></li><li><a href=\"/bigg-boss-tamil-10-finale-voting-tally/\"><strong>Tamil 10 finale tally</strong></a></li><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Bigg Boss 20 finale tally</strong></a></li></ul></section>", "faq": [["Who is left in Bigg Boss Telugu 10?", "Six housemates: Ramakrishna Koyya (first finalist), Mukesh Gowda, Thrigun, Debjani Modak, Auto Ram Prasad and Jabardasth Naresh."], ["When is the Telugu 10 finale?", "Reported for Sunday 20 December 2026; Star Maa has not formally announced it yet."], ["Who leads the Telugu 10 fan vote?", "Mukesh Gowda leads the VisitBest Open Poll updated 14 December 2026 — fan sentiment only."]]}, "bigg-boss-bangla-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every Bigg Boss Bangla winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th><th>Host</th><th>Prize (reported)</th></tr></thead><tbody><tr><td>1</td><td>2013</td><td><strong>Aneek Dhar</strong></td><td>—</td><td>Mithun Chakraborty</td><td>₹20 lakh</td></tr><tr><td>2</td><td>2016</td><td><strong>Joyjit Banerjee</strong></td><td>Priya Paul</td><td>Jeet</td><td>₹35 lakh</td></tr><tr><td>3</td><td>2026</td><td><strong>Rajveer Dey</strong></td><td>Durnibar Saha</td><td>Sourav Ganguly</td><td>₹25 lakh + car</td></tr></tbody></table></div><p>Season 3's full result — Rajveer Dey first, Durnibar Saha second, Sourav Das third, then Tanushree Roy Das, Monami Ghosh and Srijla Guha — is on the <a href=\"/bigg-boss-bangla-3-winner/\">Bangla 3 winner page</a> and the <a href=\"/bigg-boss-bangla-3-grand-finale/\">grand finale page</a>. Rajveer entered as the season's first wildcard on Day 7, making his win a wildcard-to-winner story.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Season by Season</p><h2>The three champions</h2><p><strong>Season 1 (2013)</strong> launched the Bangla edition with Mithun Chakraborty hosting; singer Aneek Dhar took the title. <strong>Season 2 (2016)</strong>, hosted by Jeet, was won by Joyjit Banerjee ahead of Priya Paul. The show then rested for almost a decade. <strong>Season 3 (2026)</strong> returned on Star Jalsha with Sourav Ganguly hosting; wildcard Rajveer Dey beat Durnibar Saha in the final two on 6 December 2026, taking the trophy, ₹25 lakh and a car. Prize figures for Seasons 1–2 are as reported in finale coverage.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More winner lists</h2><ul><li><a href=\"/bigg-boss-tamil-winner-list/\"><strong>Tamil winner list</strong></a></li><li><a href=\"/bigg-boss-malayalam-winner-list/\"><strong>Malayalam winner list</strong></a></li><li><a href=\"/bigg-boss-winner-list/\"><strong>Hindi winner list</strong></a></li><li><a href=\"/a-fazenda-winners-list/\"><strong>A Fazenda winners list</strong></a></li></ul></section>", "faq": [["Who won Bigg Boss Bangla 3?", "Rajveer Dey won Season 3 at the grand finale on 6 December 2026, beating Durnibar Saha; Sourav Das was third."], ["Who won Bigg Boss Bangla Seasons 1 and 2?", "Aneek Dhar won Season 1 (2013) and Joyjit Banerjee won Season 2 (2016)."], ["Who hosted Bigg Boss Bangla?", "Mithun Chakraborty (Season 1), Jeet (Season 2) and Sourav Ganguly (Season 3)."]]}, "bigg-boss-tamil-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every Bigg Boss Tamil winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th><th>Host</th></tr></thead><tbody><tr><td>1</td><td>2017</td><td><strong>Arav Nafeez</strong></td><td>Snehan</td><td>Kamal Haasan</td></tr><tr><td>2</td><td>2018</td><td><strong>Riythvika</strong></td><td>Aishwarya Dutta</td><td>Kamal Haasan</td></tr><tr><td>3</td><td>2019</td><td><strong>Mugen Rao</strong></td><td>Sandy</td><td>Kamal Haasan</td></tr><tr><td>4</td><td>2020–21</td><td><strong>Aari Arujunan</strong></td><td>Balaji Murugadoss</td><td>Kamal Haasan</td></tr><tr><td>5</td><td>2021–22</td><td><strong>Raju Jeyamohan</strong></td><td>Priyanka Deshpande</td><td>Kamal Haasan</td></tr><tr><td>6</td><td>2022–23</td><td><strong>Mohammed Azeem</strong></td><td>Vikraman Radhakrishnan</td><td>Kamal Haasan</td></tr><tr><td>7</td><td>2023–24</td><td><strong>Archana Ravichandran</strong></td><td>Manichandra</td><td>Kamal Haasan</td></tr><tr><td>8</td><td>2024–25</td><td><strong>Muthukumaran Jegatheesan</strong></td><td>Soundariya Nanjundan</td><td>Vijay Sethupathi</td></tr><tr><td>9</td><td>2025–26</td><td><strong>Divya Ganesh</strong></td><td>R. Sabarinathan</td><td>Vijay Sethupathi</td></tr></tbody></table></div><p>Season 10's winner joins this list after the finale reported around 20 December 2026 — follow the <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> for the Top 5 fan ranking today.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Records</p><h2>Notes on the champions</h2><p>Archana Ravichandran (Season 7) was the franchise's first wildcard winner in Tamil. The hosting handover came in Season 8, when Vijay Sethupathi replaced Kamal Haasan and Muthukumaran Jegatheesan won his debut season. Divya Ganesh, the Season 9 winner, is the most recent champion before the current Season 10.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More winner lists</h2><ul><li><a href=\"/bigg-boss-bangla-winner-list/\"><strong>Bangla winner list</strong></a></li><li><a href=\"/bigg-boss-telugu-winners-list/\"><strong>Telugu winners list</strong></a></li><li><a href=\"/bigg-boss-malayalam-winner-list/\"><strong>Malayalam winner list</strong></a></li></ul></section>", "faq": [["Who won Bigg Boss Tamil Season 9?", "Divya Ganesh won Season 9 (2025–26), ahead of runner-up R. Sabarinathan."], ["Who hosted Bigg Boss Tamil?", "Kamal Haasan hosted Seasons 1–7; Vijay Sethupathi has hosted from Season 8."], ["Who won the first Bigg Boss Tamil?", "Arav Nafeez won Season 1 in 2017, ahead of Snehan."]]}, "a-fazenda-winners-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every A Fazenda winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th></tr></thead><tbody><tr><td>1</td><td>2009</td><td><strong>Dado Dolabella</strong></td><td>Danni Carlos</td></tr><tr><td>2</td><td>2009</td><td><strong>Karina Bacchi</strong></td><td>André Segatti</td></tr><tr><td>3</td><td>2010</td><td><strong>Daniel Bueno</strong></td><td>Sérgio Abreu</td></tr><tr><td>4</td><td>2011</td><td><strong>Joana Machado</strong></td><td>Monique Evans</td></tr><tr><td>5</td><td>2012</td><td><strong>Viviane Araújo</strong></td><td>Felipe Folgosi</td></tr><tr><td>6</td><td>2013</td><td><strong>Bárbara Evans</strong></td><td>Denise Rocha</td></tr><tr><td>7</td><td>2014</td><td><strong>DH Silveira</strong></td><td>Babi Rossi</td></tr><tr><td>8</td><td>2015</td><td><strong>Douglas Sampaio</strong></td><td>Ana Paula Minerato</td></tr><tr><td>9</td><td>2017</td><td><strong>Flávia Viana</strong></td><td>Marcos Harter</td></tr><tr><td>10</td><td>2018</td><td><strong>Rafael Ilha</strong></td><td>João Zoli</td></tr><tr><td>11</td><td>2019</td><td><strong>Lucas Viana</strong></td><td>Hariany Almeida</td></tr><tr><td>12</td><td>2020</td><td><strong>Jojo Todynho</strong></td><td>Biel</td></tr><tr><td>13</td><td>2021</td><td><strong>Rico Melquiades</strong></td><td>Bil Araújo</td></tr><tr><td>14</td><td>2022</td><td><strong>Bárbara Borges</strong></td><td>Bia Miranda</td></tr><tr><td>15</td><td>2023</td><td><strong>Jaquelline Grohalski</strong></td><td>André Gonçalves</td></tr><tr><td>16</td><td>2024</td><td><strong>Sacha Bali</strong></td><td>Sidney Sampaio</td></tr><tr><td>17</td><td>2025</td><td><strong>Dudu Camargo</strong></td><td>Duda Wendling</td></tr><tr><td>18</td><td>2026</td><td><strong>Serginho Hondjakoff</strong></td><td>Eduarda Braum</td></tr></tbody></table></div><p>Season 18 joined this table after the grande final on <strong>Thursday 17 December 2026</strong> (22:30 Brasília time, live on Record): <strong>Serginho Hondjakoff won with 73.72% of the final vote</strong>, ahead of Eduarda Braum (10.92%), Maíra Charken (7.82%) and Ariela Carasso (7.54%) — Renata Del Bianco (0.67% to stay) and Fran Almeida (10.58%) were eliminated in the semifinal on 15 December. Prizes: R$2 million and a new BYD car for the winner, R$100,000 for second, R$50,000 for third, R$25,000 for fourth. Full result on the <a href=\"/a-fazenda-18-voting-tally/\">A Fazenda 18 voting tally</a> and the <a href=\"/a-fazenda-18-winner-prediction/\">winner page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Records</p><h2>Notes on the champions</h2><p>Two seasons aired in 2009 (Dado Dolabella, then Karina Bacchi) and there was no season in 2016. Viviane Araújo's Season 5 win came with one of the biggest final vote shares in the show's history, and Jojo Todynho (Season 12) and Rico Melquiades (Season 13) turned wins into huge digital careers. Adriane Galisteu has hosted since Season 13.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More A Fazenda and winners pages</h2><ul><li><a href=\"/a-fazenda-18-voting/\"><strong>A Fazenda 18 voting</strong></a></li><li><a href=\"/big-brother-brasil-winners/\"><strong>Big Brother Brasil winners</strong></a></li><li><a href=\"/bigg-boss-bangla-winner-list/\"><strong>Bigg Boss Bangla winner list</strong></a></li></ul></section>", "faq": [["Who won A Fazenda 17?", "Dudu Camargo won Season 17 (2025), ahead of Duda Wendling."], ["Who won A Fazenda 18?", "Serginho Hondjakoff won Season 18 at the grande final on Thursday 17 December 2026, live on Record, with 73.72% of the final vote, taking R$2 million and a new BYD car. Eduarda Braum was second (10.92%), Maíra Charken third (7.82%) and Ariela Carasso fourth (7.54%); Renata Del Bianco (0.67% to stay) and Fran Almeida (10.58%) were eliminated in the 15 December semifinal."], ["Who won the first A Fazenda?", "Dado Dolabella won Season 1 in 2009, ahead of Danni Carlos."]]}, "bigg-boss-20-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Week</p><h2>BB20 voting list today — finale week pages</h2><p><strong>Finale week is live.</strong> Follow the <a href=\"/bigg-boss-20-voting-week-15/\">Week 15 voting list today</a>, the <a href=\"/bigg-boss-20-voting-trend/\">voting trend today</a> and the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a> (Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors). Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>. Finished shows: <a href=\"/bigg-boss-bangla-winner-list/\">Bangla winner list (Rajveer Dey)</a> · <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 winner Shijin</a> · <a href=\"/a-fazenda-winners-list/\">A Fazenda winners list</a> · <a href=\"/bigg-boss-tamil-winner-list/\">Tamil winner list</a>. Philippines: <a href=\"/pinoy-big-brother-collab-3-voting-tally/\">PBB Collab 3.0 fan vote ranking today</a>.</p></section>", "faq": []}, "bigg-boss-20-finale": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Week</p><h2>BB20 voting list today — finale week pages</h2><p><strong>Finale week is live.</strong> Follow the <a href=\"/bigg-boss-20-voting-week-15/\">Week 15 voting list today</a>, the <a href=\"/bigg-boss-20-voting-trend/\">voting trend today</a> and the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a> (Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors). Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>. Finished shows: <a href=\"/bigg-boss-bangla-winner-list/\">Bangla winner list (Rajveer Dey)</a> · <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 winner Shijin</a> · <a href=\"/a-fazenda-winners-list/\">A Fazenda winners list</a> · <a href=\"/bigg-boss-tamil-winner-list/\">Tamil winner list</a>. Philippines: <a href=\"/pinoy-big-brother-collab-3-voting-tally/\">PBB Collab 3.0 fan vote ranking today</a>.</p></section>", "faq": []}, "bigg-boss-20-voting-trend": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Week</p><h2>BB20 voting list today — finale week pages</h2><p><strong>Finale week is live.</strong> Follow the <a href=\"/bigg-boss-20-voting-week-15/\">Week 15 voting list today</a>, the <a href=\"/bigg-boss-20-voting-trend/\">voting trend today</a> and the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a> (Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors). Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>. Finished shows: <a href=\"/bigg-boss-bangla-winner-list/\">Bangla winner list (Rajveer Dey)</a> · <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 winner Shijin</a> · <a href=\"/a-fazenda-winners-list/\">A Fazenda winners list</a> · <a href=\"/bigg-boss-tamil-winner-list/\">Tamil winner list</a>. Philippines: <a href=\"/pinoy-big-brother-collab-3-voting-tally/\">PBB Collab 3.0 fan vote ranking today</a>.</p></section>", "faq": []}, "pinoy-big-brother-collab-3-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Fan Vote Ranking Today</p><h2>PBB Collab 3.0 fan vote ranking — updated 14 December 2026</h2><p><strong>Fan vote ranking today (14 December 2026):</strong> Daniela Stranner leads the VisitBest fan vote tally for the 4th eviction, ahead of Race Matias, Ronnie Pasamba, Primo Alterado, Bela Arcal and Lexi Gonzales — the dated ranking table is the Open Poll at the top of this page. Fan votes only, never official percentages. Also live: <a href=\"/bigg-boss-20-finale-voting-tally/\">Bigg Boss 20 finale voting tally today</a> and <a href=\"/bigg-boss-20-voting-week-15/\">BB20 Week 15 voting list</a>.</p></section>", "faq": []}, "bigg-boss-malayalam-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Season 8 Result</p><h2>Shijin wins Bigg Boss Malayalam 8 — 13 December 2026</h2><p><strong>Shijin S won Bigg Boss Malayalam 8</strong> at the grand finale on Sunday 13 December 2026, beating Mohammed Azif in the final two to become the first commoner contestant ever to win the show. Kadal Komban (Sreeraj K S) finished third, Neha Fathima fourth and Noby Binu fifth. Full result: <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 finale result page</a>. The greatest-winner Open Poll above keeps its original options as voted.</p></section>", "faq": []}};
+const P613_DATA = {"bigg-boss-20-voting-week-15": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Week 15 voting list today — the Top 5 finalists</h2><p><strong>The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan</strong> — Arishfa the only female finalist. Qazi was confirmed first after winning the Ticket to Finale. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth; Kanika Mann, the season's last captain, finished seventh in Semi-Finale Week (Week 14) on Saturday 12 December. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Housemate</th><th>Status in Week 15</th><th>What to watch</th></tr></thead><tbody><tr><td><strong>Qazi Touqeer</strong></td><td>First finalist (Ticket to Finale)</td><td>Nostalgia vote + Open Poll leader</td></tr><tr><td><strong>Yung DSA</strong></td><td>Top 5 finalist</td><td>Youth fanbase, strong fan-war numbers</td></tr><tr><td><strong>ScoutOP</strong></td><td>Top 5 finalist</td><td>Gaming audience conversion</td></tr><tr><td><strong>Arishfa Khan</strong></td><td>In the house</td><td>Consistent mid-table fan support</td></tr><tr><td><strong>Gullu</strong></td><td>In the house</td><td>Reality-show fanbase</td></tr><tr><td><strong>Aamrapali Dubey</strong></td><td>Evicted — mid-week eviction, sixth</td><td>Bhojpuri audience base; her poll option stays as voted</td></tr></tbody></table></div><p>The live fan ranking is the Open Poll at the top of this page and the <a href=\"/bigg-boss-20-finale-voting-tally/\">finale voting tally</a>. The day-by-day movement is tracked on the <a href=\"/bigg-boss-20-voting-trend/\">voting trend page</a>, and everything about finale night itself is on the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How Voting Works</p><h2>Official voting vs the VisitBest Open Poll</h2><p>Official Bigg Boss 20 voting happens only through the channels announced on air — the JioHotstar app and any missed-call or web route the makers announce for finale week. Official vote counts and percentages are not published live; anyone quoting exact official percentages before the result is quoting a fan estimate. The Open Poll on this page is a free VisitBest fan poll: it measures audience sentiment among VisitBest readers, it does not count towards the result, and VisitBest is not affiliated with the show.</p><ul><li><strong>Vote officially</strong> only on the routes announced in the episode.</li><li><strong>Vote in the Open Poll</strong> above to join the fan ranking — one tap, no sign-up.</li><li><strong>Check the tally daily:</strong> the <a href=\"/bigg-boss-20-finale-voting-tally/\">finale tally</a> is updated through finale week.</li></ul></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">The Road Here</p><h2>How Week 15 got its Top 5</h2><p>Eighteen housemates played this season. The last three exits set the finale field: Mahhi Vij and Uditi Singh left in Week 13's double eviction, then Kanika Mann left in Week 14. Qazi Touqeer's Ticket to Finale win — beating Yung DSA in the final face-off — made him the first confirmed finalist before Semi-Finale Week even ended. The finale-week mid-week eviction then removed Aamrapali Dubey (reported 17 December 2026), setting the Top 5 finalists. The full week-by-week record is on the <a href=\"/bigg-boss-20-eviction-list/\">eviction list</a> and the <a href=\"/bigg-boss-20-voting-week-14/\">Week 14 result page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Bigg Boss 20 finale-week pages</h2><ul><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Finale voting tally today</strong></a> — the live fan ranking and percentages.</li><li><a href=\"/bigg-boss-20-finale/\"><strong>Bigg Boss 20 finale</strong></a> — Sunday 20 December, Top 5 finalists and how the winner is decided.</li><li><a href=\"/bigg-boss-20-voting-trend/\"><strong>Voting trend today</strong></a> — how the standings have moved.</li><li><a href=\"/who-will-win-bigg-boss-20/\"><strong>Who will win Bigg Boss 20?</strong></a> — the winner prediction.</li><li><a href=\"/pinoy-big-brother-collab-3-voting-tally/\"><strong>PBB Collab 3.0 fan vote tally</strong></a> — the Philippines fan vote, updated daily.</li></ul></section>", "faq": [["Who is left in Bigg Boss 20 Week 15?", "The Top 5 finalists: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), finishing sixth; Kanika Mann finished seventh on 12 December 2026."], ["When is the Bigg Boss 20 finale?", "Sunday 20 December 2026 — 9 PM on JioHotstar and 10:30 PM on Colors."], ["Is the Week 15 poll on this page official?", "No. It is a VisitBest Open Poll for audience sentiment only. Official voting is only through the routes announced on air."], ["Who is leading the Week 15 fan vote?", "Qazi Touqeer leads the VisitBest Open Poll, ahead of Yung DSA and ScoutOP. Fan votes only — not official percentages."]]}, "bigg-boss-tamil-10-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Tamil 10 finale result — TTF Vasan wins</h2><p><strong>TTF Vasan won Bigg Boss Tamil 10</strong> at the grand finale on Sunday 20 December 2026 on Star Vijay and JioHotstar, hosted by Vijay Sethupathi. Jason Kaushi finished as runner-up, Dhanyaa Pallath third, Lakshmi Priya fourth and Vinoth Babu fifth. Reports put the winner's prize at ₹50 lakh plus a car. The VisitBest fan tally below keeps its ranking exactly as voted — fan sentiment only, never the official result.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Finalist</th><th>Final position</th><th>Fan tally note</th></tr></thead><tbody><tr><td><strong>TTF Vasan</strong></td><td>Winner (wildcard entry)</td><td>Open Poll leader</td></tr><tr><td><strong>Jason Kaushi</strong></td><td>Runner-up (Ticket to Finale winner)</td><td>First confirmed finalist</td></tr><tr><td><strong>Dhanyaa Pallath</strong></td><td>Third place</td><td>Mid-table fan support</td></tr><tr><td><strong>Lakshmi Priya</strong></td><td>Fourth place</td><td>Mid-table fan support</td></tr><tr><td><strong>Vinoth Babu</strong></td><td>Fifth place</td><td>Chasing the pack</td></tr></tbody></table></div><p>Week 14 detail is on the <a href=\"/bigg-boss-tamil-10-voting-week-14/\">Tamil 10 Week 14 page</a>; the winner race is analysed on the <a href=\"/bigg-boss-tamil-10-winner-prediction/\">winner prediction page</a>, and every past champion is on the new <a href=\"/bigg-boss-tamil-winner-list/\">Bigg Boss Tamil winner list</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How It Works</p><h2>Official voting vs this fan tally</h2><p>Official Bigg Boss Tamil voting runs through the routes announced on Star Vijay and JioHotstar. Official percentages were not published live, so any exact figure that circulated before finale night was a fan estimate. The poll at the top of this page is a free VisitBest Open Poll measuring reader sentiment; it does not decide the winner and VisitBest is not affiliated with the show.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Tamil 10 and finale pages</h2><ul><li><a href=\"/bigg-boss-tamil-10-voting/\"><strong>Tamil 10 voting hub</strong></a></li><li><a href=\"/bigg-boss-tamil-winner-list/\"><strong>Tamil winner list (Seasons 1–10)</strong></a></li><li><a href=\"/bigg-boss-telugu-10-finale-voting-tally/\"><strong>Telugu 10 finale tally</strong></a></li><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Bigg Boss 20 finale tally</strong></a></li></ul></section>", "faq": [["Who are the Bigg Boss Tamil 10 finalists?", "Jason Kaushi (first finalist), TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu — the Top 5, reported and promo-backed as of 13–14 December 2026."], ["When is the Bigg Boss Tamil 10 finale?", "Expected around Sunday 20 December 2026. The date is reported, not officially confirmed."], ["Who leads the Tamil 10 finale fan vote?", "TTF Vasan leads the VisitBest Open Poll updated 14 December 2026. Fan sentiment only, not official votes."]]}, "bigg-boss-telugu-10-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Telugu 10 finale tally — Mukesh Gowda wins, the final order</h2><p><strong>Mukesh Gowda won Bigg Boss Telugu 10</strong> at the grand finale on Sunday 20 December 2026 on Star Maa and JioHotstar, taking home ₹40 lakh plus a car and the trophy. Thrigun finished as runner-up, Ramakrishna Koyya third, Debjani Modak fourth and Jabardasth Naresh fifth. The fan tally below stays exactly as voted — fan sentiment only, never official percentages.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Housemate</th><th>Status</th><th>Fan tally note</th></tr></thead><tbody><tr><td><strong>Mukesh Gowda</strong></td><td>Winner</td><td>Open Poll leader — and the official winner</td></tr><tr><td><strong>Thrigun</strong></td><td>Runner-up</td><td>Close second in the fan tally</td></tr><tr><td><strong>Ramakrishna Koyya</strong></td><td>Third place</td><td>Ticket to Finale winner, first finalist</td></tr><tr><td><strong>Debjani Modak</strong></td><td>Fourth place</td><td>Only woman in the Top 5</td></tr><tr><td><strong>Jabardasth Naresh</strong></td><td>Fifth place</td><td>Second finalist</td></tr><tr><td><strong>Auto Ram Prasad</strong></td><td>Evicted — Week 14</td><td>Kept in the fan tally exactly as voted</td></tr></tbody></table></div><p>Finale-night detail is on the <a href=\"/bigg-boss-telugu-10-finale/\">Telugu 10 grand finale page</a>; Week 14 is on the <a href=\"/bigg-boss-telugu-10-voting-week-14/\">Week 14 page</a> and past champions on the <a href=\"/bigg-boss-telugu-winners-list/\">Telugu winners list</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How It Works</p><h2>Official voting vs this fan tally</h2><p>The winner was decided by the official public vote in finale week through the JioHotstar app and missed-call routes announced on air on Star Maa and JioHotstar. Official counts were not published. The Open Poll above is free VisitBest fan sentiment; it does not count towards the result and VisitBest is not affiliated with the show.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Telugu 10 and finale pages</h2><ul><li><a href=\"/bigg-boss-telugu-10-finale/\"><strong>Telugu 10 grand finale</strong></a></li><li><a href=\"/bigg-boss-tamil-10-finale-voting-tally/\"><strong>Tamil 10 finale tally</strong></a></li><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Bigg Boss 20 finale tally</strong></a></li></ul></section>", "faq": [["Who won Bigg Boss Telugu 10?", "Mukesh Gowda won at the grand finale on Sunday 20 December 2026. Thrigun finished as runner-up, Ramakrishna Koyya third, Debjani Modak fourth and Jabardasth Naresh fifth."], ["What prize did the Telugu 10 winner get?", "₹40 lakh plus a car and the trophy, announced by host Nagarjuna."], ["Who leads the Telugu 10 fan vote?", "Mukesh Gowda leads the VisitBest Open Poll exactly as voted — fan sentiment only, never the official result."]]}, "bigg-boss-bangla-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every Bigg Boss Bangla winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th><th>Host</th><th>Prize (reported)</th></tr></thead><tbody><tr><td>1</td><td>2013</td><td><strong>Aneek Dhar</strong></td><td>—</td><td>Mithun Chakraborty</td><td>₹20 lakh</td></tr><tr><td>2</td><td>2016</td><td><strong>Joyjit Banerjee</strong></td><td>Priya Paul</td><td>Jeet</td><td>₹35 lakh</td></tr><tr><td>3</td><td>2026</td><td><strong>Rajveer Dey</strong></td><td>Durnibar Saha</td><td>Sourav Ganguly</td><td>₹25 lakh + car</td></tr></tbody></table></div><p>Season 3's full result — Rajveer Dey first, Durnibar Saha second, Sourav Das third, then Tanushree Roy Das, Monami Ghosh and Srijla Guha — is on the <a href=\"/bigg-boss-bangla-3-winner/\">Bangla 3 winner page</a> and the <a href=\"/bigg-boss-bangla-3-grand-finale/\">grand finale page</a>. Rajveer entered as the season's first wildcard on Day 7, making his win a wildcard-to-winner story.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Season by Season</p><h2>The three champions</h2><p><strong>Season 1 (2013)</strong> launched the Bangla edition with Mithun Chakraborty hosting; singer Aneek Dhar took the title. <strong>Season 2 (2016)</strong>, hosted by Jeet, was won by Joyjit Banerjee ahead of Priya Paul. The show then rested for almost a decade. <strong>Season 3 (2026)</strong> returned on Star Jalsha with Sourav Ganguly hosting; wildcard Rajveer Dey beat Durnibar Saha in the final two on 6 December 2026, taking the trophy, ₹25 lakh and a car. Prize figures for Seasons 1–2 are as reported in finale coverage.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More winner lists</h2><ul><li><a href=\"/bigg-boss-tamil-winner-list/\"><strong>Tamil winner list</strong></a></li><li><a href=\"/bigg-boss-malayalam-winner-list/\"><strong>Malayalam winner list</strong></a></li><li><a href=\"/bigg-boss-winner-list/\"><strong>Hindi winner list</strong></a></li><li><a href=\"/a-fazenda-winners-list/\"><strong>A Fazenda winners list</strong></a></li></ul></section>", "faq": [["Who won Bigg Boss Bangla 3?", "Rajveer Dey won Season 3 at the grand finale on 6 December 2026, beating Durnibar Saha; Sourav Das was third."], ["Who won Bigg Boss Bangla Seasons 1 and 2?", "Aneek Dhar won Season 1 (2013) and Joyjit Banerjee won Season 2 (2016)."], ["Who hosted Bigg Boss Bangla?", "Mithun Chakraborty (Season 1), Jeet (Season 2) and Sourav Ganguly (Season 3)."]]}, "bigg-boss-tamil-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every Bigg Boss Tamil winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th><th>Host</th></tr></thead><tbody><tr><td>1</td><td>2017</td><td><strong>Arav Nafeez</strong></td><td>Snehan</td><td>Kamal Haasan</td></tr><tr><td>2</td><td>2018</td><td><strong>Riythvika</strong></td><td>Aishwarya Dutta</td><td>Kamal Haasan</td></tr><tr><td>3</td><td>2019</td><td><strong>Mugen Rao</strong></td><td>Sandy</td><td>Kamal Haasan</td></tr><tr><td>4</td><td>2020–21</td><td><strong>Aari Arujunan</strong></td><td>Balaji Murugadoss</td><td>Kamal Haasan</td></tr><tr><td>5</td><td>2021–22</td><td><strong>Raju Jeyamohan</strong></td><td>Priyanka Deshpande</td><td>Kamal Haasan</td></tr><tr><td>6</td><td>2022–23</td><td><strong>Mohammed Azeem</strong></td><td>Vikraman Radhakrishnan</td><td>Kamal Haasan</td></tr><tr><td>7</td><td>2023–24</td><td><strong>Archana Ravichandran</strong></td><td>Manichandra</td><td>Kamal Haasan</td></tr><tr><td>8</td><td>2024–25</td><td><strong>Muthukumaran Jegatheesan</strong></td><td>Soundariya Nanjundan</td><td>Vijay Sethupathi</td></tr><tr><td>9</td><td>2025–26</td><td><strong>Divya Ganesh</strong></td><td>R. Sabarinathan</td><td>Vijay Sethupathi</td></tr><tr><td>10</td><td>2026</td><td><strong>TTF Vasan</strong></td><td>Jason Kaushi</td><td>Vijay Sethupathi</td></tr></tbody></table></div><p>Season 10 ended on 20 December 2026 with wildcard entrant TTF Vasan beating Jason Kaushi in the final two; Dhanyaa Pallath was third, Lakshmi Priya fourth and Vinoth Babu fifth. Full result: <a href=\"/bigg-boss-tamil-10-winner/\">Bigg Boss Tamil 10 winner</a> and the <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Records</p><h2>Notes on the champions</h2><p>Archana Ravichandran (Season 7) was the franchise's first wildcard winner in Tamil. The hosting handover came in Season 8, when Vijay Sethupathi replaced Kamal Haasan and Muthukumaran Jegatheesan won his debut season. TTF Vasan (Season 10) joined Archana Ravichandran as a wildcard winner, taking the title on 20 December 2026 with the prize reported at ₹50 lakh plus a car.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More winner lists</h2><ul><li><a href=\"/bigg-boss-bangla-winner-list/\"><strong>Bangla winner list</strong></a></li><li><a href=\"/bigg-boss-telugu-winners-list/\"><strong>Telugu winners list</strong></a></li><li><a href=\"/bigg-boss-malayalam-winner-list/\"><strong>Malayalam winner list</strong></a></li></ul></section>", "faq": [["Who won Bigg Boss Tamil Season 9?", "Divya Ganesh won Season 9 (2025–26), ahead of runner-up R. Sabarinathan."], ["Who hosted Bigg Boss Tamil?", "Kamal Haasan hosted Seasons 1–7; Vijay Sethupathi has hosted from Season 8."], ["Who won the first Bigg Boss Tamil?", "Arav Nafeez won Season 1 in 2017, ahead of Snehan."]]}, "a-fazenda-winners-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every A Fazenda winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th></tr></thead><tbody><tr><td>1</td><td>2009</td><td><strong>Dado Dolabella</strong></td><td>Danni Carlos</td></tr><tr><td>2</td><td>2009</td><td><strong>Karina Bacchi</strong></td><td>André Segatti</td></tr><tr><td>3</td><td>2010</td><td><strong>Daniel Bueno</strong></td><td>Sérgio Abreu</td></tr><tr><td>4</td><td>2011</td><td><strong>Joana Machado</strong></td><td>Monique Evans</td></tr><tr><td>5</td><td>2012</td><td><strong>Viviane Araújo</strong></td><td>Felipe Folgosi</td></tr><tr><td>6</td><td>2013</td><td><strong>Bárbara Evans</strong></td><td>Denise Rocha</td></tr><tr><td>7</td><td>2014</td><td><strong>DH Silveira</strong></td><td>Babi Rossi</td></tr><tr><td>8</td><td>2015</td><td><strong>Douglas Sampaio</strong></td><td>Ana Paula Minerato</td></tr><tr><td>9</td><td>2017</td><td><strong>Flávia Viana</strong></td><td>Marcos Harter</td></tr><tr><td>10</td><td>2018</td><td><strong>Rafael Ilha</strong></td><td>João Zoli</td></tr><tr><td>11</td><td>2019</td><td><strong>Lucas Viana</strong></td><td>Hariany Almeida</td></tr><tr><td>12</td><td>2020</td><td><strong>Jojo Todynho</strong></td><td>Biel</td></tr><tr><td>13</td><td>2021</td><td><strong>Rico Melquiades</strong></td><td>Bil Araújo</td></tr><tr><td>14</td><td>2022</td><td><strong>Bárbara Borges</strong></td><td>Bia Miranda</td></tr><tr><td>15</td><td>2023</td><td><strong>Jaquelline Grohalski</strong></td><td>André Gonçalves</td></tr><tr><td>16</td><td>2024</td><td><strong>Sacha Bali</strong></td><td>Sidney Sampaio</td></tr><tr><td>17</td><td>2025</td><td><strong>Dudu Camargo</strong></td><td>Duda Wendling</td></tr><tr><td>18</td><td>2026</td><td><strong>Serginho Hondjakoff</strong></td><td>Eduarda Braum</td></tr></tbody></table></div><p>Season 18 joined this table after the grande final on <strong>Thursday 17 December 2026</strong> (22:30 Brasília time, live on Record): <strong>Serginho Hondjakoff won with 73.72% of the final vote</strong>, ahead of Eduarda Braum (10.92%), Maíra Charken (7.82%) and Ariela Carasso (7.54%) — Renata Del Bianco (0.67% to stay) and Fran Almeida (10.58%) were eliminated in the semifinal on 15 December. Prizes: R$2 million and a new BYD car for the winner, R$100,000 for second, R$50,000 for third, R$25,000 for fourth. Full result on the <a href=\"/a-fazenda-18-voting-tally/\">A Fazenda 18 voting tally</a> and the <a href=\"/a-fazenda-18-winner-prediction/\">winner page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Records</p><h2>Notes on the champions</h2><p>Two seasons aired in 2009 (Dado Dolabella, then Karina Bacchi) and there was no season in 2016. Viviane Araújo's Season 5 win came with one of the biggest final vote shares in the show's history, and Jojo Todynho (Season 12) and Rico Melquiades (Season 13) turned wins into huge digital careers. Adriane Galisteu has hosted since Season 13.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More A Fazenda and winners pages</h2><ul><li><a href=\"/a-fazenda-18-voting/\"><strong>A Fazenda 18 voting</strong></a></li><li><a href=\"/big-brother-brasil-winners/\"><strong>Big Brother Brasil winners</strong></a></li><li><a href=\"/bigg-boss-bangla-winner-list/\"><strong>Bigg Boss Bangla winner list</strong></a></li></ul></section>", "faq": [["Who won A Fazenda 17?", "Dudu Camargo won Season 17 (2025), ahead of Duda Wendling."], ["Who won A Fazenda 18?", "Serginho Hondjakoff won Season 18 at the grande final on Thursday 17 December 2026, live on Record, with 73.72% of the final vote, taking R$2 million and a new BYD car. Eduarda Braum was second (10.92%), Maíra Charken third (7.82%) and Ariela Carasso fourth (7.54%); Renata Del Bianco (0.67% to stay) and Fran Almeida (10.58%) were eliminated in the 15 December semifinal."], ["Who won the first A Fazenda?", "Dado Dolabella won Season 1 in 2009, ahead of Danni Carlos."]]}, "bigg-boss-20-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Result</p><h2>Yung DSA wins Bigg Boss 20 — final order</h2><p><strong>Yung DSA won Bigg Boss 20</strong> at the grand finale on Sunday 20 December 2026. Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth; Aamrapali Dubey sixth and Kanika Mann seventh. Prize: ₹50 lakh plus the trophy. Full result: <a href=\"/bigg-boss-20-winner/\">Bigg Boss 20 winner</a> · <a href=\"/bigg-boss-20-finale-voting-tally/\">finale voting tally</a> · <a href=\"/bigg-boss-20-runner-up/\">runner-up</a> · <a href=\"/bigg-boss-20-prize-money/\">prize money</a> · <a href=\"/bigg-boss-winner-list/\">Hindi winner list</a>. Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>.</p></section>", "faq": []}, "bigg-boss-20-finale": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Result</p><h2>Yung DSA wins Bigg Boss 20 — final order</h2><p><strong>Yung DSA won Bigg Boss 20</strong> at the grand finale on Sunday 20 December 2026. Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth; Aamrapali Dubey sixth and Kanika Mann seventh. Prize: ₹50 lakh plus the trophy. Full result: <a href=\"/bigg-boss-20-winner/\">Bigg Boss 20 winner</a> · <a href=\"/bigg-boss-20-finale-voting-tally/\">finale voting tally</a> · <a href=\"/bigg-boss-20-runner-up/\">runner-up</a> · <a href=\"/bigg-boss-20-prize-money/\">prize money</a> · <a href=\"/bigg-boss-winner-list/\">Hindi winner list</a>. Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>.</p></section>", "faq": []}, "bigg-boss-20-voting-trend": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Week</p><h2>BB20 voting list today — finale week pages</h2><p><strong>Finale week is live.</strong> Follow the <a href=\"/bigg-boss-20-voting-week-15/\">Week 15 voting list today</a>, the <a href=\"/bigg-boss-20-voting-trend/\">voting trend today</a> and the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a> (Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors). Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>. Finished shows: <a href=\"/bigg-boss-bangla-winner-list/\">Bangla winner list (Rajveer Dey)</a> · <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 winner Shijin</a> · <a href=\"/a-fazenda-winners-list/\">A Fazenda winners list</a> · <a href=\"/bigg-boss-tamil-winner-list/\">Tamil winner list</a>. Philippines: <a href=\"/pinoy-big-brother-collab-3-voting-tally/\">PBB Collab 3.0 fan vote ranking today</a>.</p></section>", "faq": []}, "pinoy-big-brother-collab-3-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Fan Vote Ranking Today</p><h2>PBB Collab 3.0 fan vote ranking — updated 14 December 2026</h2><p><strong>Fan vote ranking today (14 December 2026):</strong> Daniela Stranner leads the VisitBest fan vote tally for the 4th eviction, ahead of Race Matias, Ronnie Pasamba, Primo Alterado, Bela Arcal and Lexi Gonzales — the dated ranking table is the Open Poll at the top of this page. Fan votes only, never official percentages. Also live: <a href=\"/bigg-boss-20-finale-voting-tally/\">Bigg Boss 20 finale voting tally today</a> and <a href=\"/bigg-boss-20-voting-week-15/\">BB20 Week 15 voting list</a>.</p></section>", "faq": []}, "bigg-boss-malayalam-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Season 8 Result</p><h2>Shijin wins Bigg Boss Malayalam 8 — 13 December 2026</h2><p><strong>Shijin S won Bigg Boss Malayalam 8</strong> at the grand finale on Sunday 13 December 2026, beating Mohammed Azif in the final two to become the first commoner contestant ever to win the show. Kadal Komban (Sreeraj K S) finished third, Neha Fathima fourth and Noby Binu fifth. Full result: <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 finale result page</a>. The greatest-winner Open Poll above keeps its original options as voted.</p></section>", "faq": []}};
 const P613_SLUGS = ["bigg-boss-20-voting-week-15", "bigg-boss-tamil-10-finale-voting-tally", "bigg-boss-telugu-10-finale-voting-tally", "bigg-boss-bangla-winner-list", "bigg-boss-tamil-winner-list", "a-fazenda-winners-list"];
 function renderP613Sections(poll) { const d=P613_DATA[poll.slug]; return d ? d.sections : ""; }
 function renderP613Faq(poll) { const d=P613_DATA[poll.slug]; if(!d||!d.faq||!d.faq.length) return ""; return `<section class="bb-faq"><h2>Frequently Asked Questions</h2>${d.faq.map(([q,a])=>`<div class="bb-faq-item"><h3>${q}</h3><p>${a}</p></div>`).join("")}</section>`; }
@@ -35608,7 +35631,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("after-leaderboard", "Advertisement")}
 
-    ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug) || BBAU17_SLUGS.includes(poll.slug) || FAZENDA18_SLUGS.includes(poll.slug) || BBPTAS_SLUGS.includes(poll.slug) || GHUY1_SLUGS.includes(poll.slug) || BBMZANSI7_SLUGS.includes(poll.slug) || AMIDOL25_SLUGS.includes(poll.slug) || VIDBIR27_SLUGS.includes(poll.slug) || GHCL3_SLUGS.includes(poll.slug) || IAC26_SLUGS.includes(poll.slug) || VOICE30_SLUGS.includes(poll.slug) || STRICTLY24_SLUGS.includes(poll.slug) || BBAUW_SLUGS.includes(poll.slug) || BBPTW_SLUGS.includes(poll.slug) || GHUYW_SLUGS.includes(poll.slug) || BBMZW_SLUGS.includes(poll.slug) || BBBW_SLUGS.includes(poll.slug) || BBB27_SLUGS.includes(poll.slug) || MRTROT4_SLUGS.includes(poll.slug) || DWTSI10_SLUGS.includes(poll.slug) || SA14_SLUGS.includes(poll.slug) || IIFA27_SLUGS.includes(poll.slug) || P600_SLUGS.includes(poll.slug)) || (["fik65","wish12","dubaibling4","traitorsuk5","alliance2","widm27","benidorm27","traitorsus5"].includes(poll.pollType) || (poll.pollType||"").startsWith("p611")) ? "" : renderJioCinemaGuide()}
+    ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug) || BBAU17_SLUGS.includes(poll.slug) || FAZENDA18_SLUGS.includes(poll.slug) || BBPTAS_SLUGS.includes(poll.slug) || GHUY1_SLUGS.includes(poll.slug) || BBMZANSI7_SLUGS.includes(poll.slug) || AMIDOL25_SLUGS.includes(poll.slug) || VIDBIR27_SLUGS.includes(poll.slug) || GHCL3_SLUGS.includes(poll.slug) || IAC26_SLUGS.includes(poll.slug) || VOICE30_SLUGS.includes(poll.slug) || STRICTLY24_SLUGS.includes(poll.slug) || BBAUW_SLUGS.includes(poll.slug) || BBPTW_SLUGS.includes(poll.slug) || GHUYW_SLUGS.includes(poll.slug) || BBMZW_SLUGS.includes(poll.slug) || BBBW_SLUGS.includes(poll.slug) || BBB27_SLUGS.includes(poll.slug) || MRTROT4_SLUGS.includes(poll.slug) || DWTSI10_SLUGS.includes(poll.slug) || SA14_SLUGS.includes(poll.slug) || IIFA27_SLUGS.includes(poll.slug) || P600_SLUGS.includes(poll.slug)) || (["fik65","wish12","dubaibling4","traitorsuk5","alliance2","widm27","benidorm27","traitorsus5"].includes(poll.pollType) || (poll.pollType||"").startsWith("p611")) ? "" : renderJioCinemaGuide(poll)}
 
     ${renderOpenPollDisclaimer(poll)}
 
