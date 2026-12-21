@@ -11788,6 +11788,380 @@ export const polls = [
       ]
     }
   ]
+},
+{
+  "slug": "scoutop-mother-fight",
+  "postId": 11789,
+  "mediaId": 11790,
+  "image": "/assets/bb20-new/covers/scoutop-mother-fight.jpg",
+  "discoverImage": "/assets/bb20-new/covers/scoutop-mother-fight.jpg",
+  "title": "ScoutOP Mother Fight — Why Scout Argued With His Mummy at Bigg Boss 20 Finale | VisitBest",
+  "h1": "ScoutOP vs Mummy: The Finale Fight, Step by Step",
+  "lead": "Updated 21 December 2026: ScoutOP's Bigg Boss 20 finale will be remembered as much for a family argument as for his third-place finish. On stage, in front of Salman Khan, his mother Sasmita Singh asked the makers not to air his pre-recorded dance performance with Love Gill — and Scout openly disagreed with her. This page explains, step by step and from verified reports, what happened, how it escalated and why he got so angry. Vote in the Open Poll below — audience sentiment only, never an official result.",
+  "heroBadge": "💔 SCOUTOP · MUMMY SE LADAI · FINALE NIGHT",
+  "leaderNote": "Open Poll — fan sentiment only, never the official result",
+  "pollType": "finale-tally",
+  "question": "Who was right in the ScoutOP–mother finale argument?",
+  "textOptions": [
+    {
+      "id": "scout-right",
+      "label": "ScoutOP was right",
+      "sub": "His professional decision",
+      "image": "/assets/bb20-new/journey/scout-mummy-1.webp"
+    },
+    {
+      "id": "mother-right",
+      "label": "His mother was right",
+      "sub": "Protecting her son",
+      "image": "/assets/bb20-new/journey/scout-mummy-2.webp"
+    },
+    {
+      "id": "both",
+      "label": "Both had a point",
+      "sub": "Family vs career",
+      "image": "/assets/bb20-new/journey/scout-1.webp"
+    },
+    {
+      "id": "salman",
+      "label": "Salman handled it best",
+      "sub": "Stopped the video",
+      "image": "/assets/bb20-new/journey/scout-2.webp"
+    }
+  ],
+  "voteDistribution": {
+    "scout-right": 6210,
+    "mother-right": 3860,
+    "both": 5480,
+    "salman": 2860
+  },
+  "dangerIds": [],
+  "openedDate": "21 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "ScoutOP mother fight Bigg Boss 20 finale: Sasmita Singh stopped Love Gill dance video, Scout said this is why I left home, Salman Khan intervened — full step by step verified story.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "💔 Scout–mother fight at a glance",
+      "rows": [
+        [
+          "When",
+          "Grand finale, 20 December 2026"
+        ],
+        [
+          "Trigger",
+          "Mother asked Salman not to air Scout–Love Gill dance video"
+        ],
+        [
+          "Mother's reason",
+          "Scout already trolled over Love Gill equation"
+        ],
+        [
+          "Scout's stand",
+          "Professional commitment, his own decision"
+        ],
+        [
+          "Outcome",
+          "Video not aired; Scout finished third"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "scoutop-kaashvi-meetup",
+  "postId": 11791,
+  "mediaId": 11792,
+  "image": "/assets/bb20-new/covers/scoutop-kaashvi-meetup.jpg",
+  "discoverImage": "/assets/bb20-new/covers/scoutop-kaashvi-meetup.jpg",
+  "title": "ScoutOP Kaashvi Meetup After Bigg Boss 20 — First Call, Fan Meet and What Is Confirmed | VisitBest",
+  "h1": "ScoutOP–Kaashvi Meetup: Confirmed, Reported, and Still Awaited",
+  "lead": "Updated 21 December 2026: Fans are waiting for ScoutOP and Kaashvi Hiranandani's first meetup after Bigg Boss 20. Here is the honest picture: Kaashvi ran his campaign outside, got emotional at his fan meet before the finale, brought a MrBeast shout-out, and gave the finale itself a miss — while a post-exit first call is reported, not confirmed by either of them. This page separates confirmed facts from reported claims. Vote in the Open Poll below — audience sentiment only.",
+  "heroBadge": "❤️ SCOUTOP · KAASHVI · MEETUP UPDATE",
+  "leaderNote": "Open Poll — fan sentiment only, never the official result",
+  "pollType": "finale-tally",
+  "question": "What do you want to see first from ScoutOP and Kaashvi?",
+  "textOptions": [
+    {
+      "id": "meetup-video",
+      "label": "Their meetup video",
+      "sub": "First hug after finale",
+      "image": "/assets/bb20-new/journey/scout-kaashvi-1.webp"
+    },
+    {
+      "id": "live-stream",
+      "label": "A live stream together",
+      "sub": "Gaming return",
+      "image": "/assets/bb20-new/journey/scout-kaashvi-2.webp"
+    },
+    {
+      "id": "interview",
+      "label": "A joint interview",
+      "sub": "Their side of the story",
+      "image": "/assets/bb20-new/journey/scout-kaashvi-3.webp"
+    },
+    {
+      "id": "privacy",
+      "label": "Give them privacy",
+      "sub": "Family time first",
+      "image": "/assets/bb20-new/journey/scout-kaashvi-4.webp"
+    }
+  ],
+  "voteDistribution": {
+    "meetup-video": 7240,
+    "live-stream": 5480,
+    "interview": 4310,
+    "privacy": 2860
+  },
+  "dangerIds": [],
+  "openedDate": "21 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "ScoutOP Kaashvi meetup after Bigg Boss 20: fan meet emotional, MrBeast shout-out, finale miss, reported first call — confirmed vs reported, full story.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "❤️ Scout–Kaashvi at a glance",
+      "rows": [
+        [
+          "Kaashvi",
+          "Fiancée, gaming creator"
+        ],
+        [
+          "Before finale",
+          "Emotional at Scout fan meet; MrBeast shout-out"
+        ],
+        [
+          "Finale night",
+          "Gave the finale a miss, as reported"
+        ],
+        [
+          "After exit",
+          "First call reported by fan pages — not confirmed"
+        ],
+        [
+          "Scout's words",
+          "'She is 1000 times stronger than me' — Pinkvilla"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "qazi-touqeer-public-winner",
+  "postId": 11793,
+  "mediaId": 11794,
+  "image": "/assets/bb20-new/covers/qazi-touqeer-public-winner.jpg",
+  "discoverImage": "/assets/bb20-new/covers/qazi-touqeer-public-winner.jpg",
+  "title": "Qazi Touqeer Public Winner — Fans Call Bigg Boss 20 Result Unfair, Qazi Says 'I Am the Trophy' | VisitBest",
+  "h1": "Qazi Touqeer: Trophy Yung Ki, Dil Public Ka",
+  "lead": "Updated 21 December 2026: Yung DSA lifted the Bigg Boss 20 trophy, but a large section of viewers is calling Qazi Touqeer the public winner. Fans flooded social media calling the result unfair and rigged, one fan's TV-smashing video went viral, and political leaders from Jammu and Kashmir reacted — while Qazi himself refused to cry foul and said, 'I am the trophy.' This page reports the backlash and Qazi's response, with allegations labelled as fan claims. Vote in the Open Poll below — audience sentiment only.",
+  "heroBadge": "👑 QAZI TOUQEER · PUBLIC WINNER · FAN ANGER",
+  "leaderNote": "Open Poll — fan sentiment only, never the official result",
+  "pollType": "finale-tally",
+  "question": "Is Qazi Touqeer the public winner of Bigg Boss 20?",
+  "textOptions": [
+    {
+      "id": "yes-public",
+      "label": "Yes — public winner",
+      "sub": "Hearts over trophy",
+      "image": "/assets/bb20-new/journey/qazi-public-1.webp"
+    },
+    {
+      "id": "yung-deserved",
+      "label": "No — Yung deserved it",
+      "sub": "Official winner",
+      "image": "/assets/bb20-new/journey/yung-1.webp"
+    },
+    {
+      "id": "both-winners",
+      "label": "Both won something",
+      "sub": "Trophy vs hearts",
+      "image": "/assets/bb20-new/journey/qazi-public-2.webp"
+    }
+  ],
+  "voteDistribution": {
+    "yes-public": 8420,
+    "yung-deserved": 5480,
+    "both-winners": 4310
+  },
+  "dangerIds": [],
+  "openedDate": "21 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Qazi Touqeer public winner Bigg Boss 20: fans call result unfair rigged, fan smashes TV viral video, Omar Abdullah reaction, Qazi says I am the trophy.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "👑 Public winner debate at a glance",
+      "rows": [
+        [
+          "Official result",
+          "Yung DSA winner, Qazi runner-up, 20 Dec 2026"
+        ],
+        [
+          "Fan claim",
+          "Result unfair / rigged — allegation, not proven"
+        ],
+        [
+          "Viral moment",
+          "Fan smashed TV, 'Qazi winner hai, winner rahega'"
+        ],
+        [
+          "Qazi's response",
+          "'I am the trophy' — no hard feelings"
+        ],
+        [
+          "Backing",
+          "Arijit Singh, Omar Abdullah appeals"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "qazi-touqeer-wife-hifsa",
+  "postId": 11795,
+  "mediaId": 11796,
+  "image": "/assets/bb20-new/covers/qazi-touqeer-wife-hifsa.jpg",
+  "discoverImage": "/assets/bb20-new/covers/qazi-touqeer-wife-hifsa.jpg",
+  "title": "Qazi Touqeer Wife Hifsa — Emotional Finale Moment, Letter and Dengue Week Struggle | VisitBest",
+  "h1": "Qazi's Wife Hifsa: The Woman Behind the Comeback",
+  "lead": "Updated 21 December 2026: Behind Qazi Touqeer's Bigg Boss 20 comeback stood his wife, Dr Hifsa — the dentist who pushed him to accept the show, wrote him the family-week letter that made him cry, and broke down praising him at the grand finale. Reports calling her 'angry' at the result are not supported: verified coverage shows her emotional and proud, saying 'You made me proud.' This is her full story. Vote in the Open Poll below — audience sentiment only.",
+  "heroBadge": "❤️ QAZI TOUQEER · WIFE HIFSA · EMOTIONAL FINALE",
+  "leaderNote": "Open Poll — fan sentiment only, never the official result",
+  "pollType": "finale-tally",
+  "question": "Was Hifsa Qazi Touqeer's biggest strength this season?",
+  "textOptions": [
+    {
+      "id": "yes-strength",
+      "label": "Yes — his strength",
+      "sub": "Letter to finale",
+      "image": "/assets/bb20-new/journey/qazi-wife-1.webp"
+    },
+    {
+      "id": "fans-strength",
+      "label": "Fans were bigger",
+      "sub": "Qazi Army",
+      "image": "/assets/bb20-new/journey/qazi-wife-2.webp"
+    },
+    {
+      "id": "own-game",
+      "label": "His own game",
+      "sub": "Entertainer-in-chief",
+      "image": "/assets/bb20-new/journey/qazi-1.webp"
+    }
+  ],
+  "voteDistribution": {
+    "yes-strength": 7240,
+    "fans-strength": 5480,
+    "own-game": 4310
+  },
+  "dangerIds": [],
+  "openedDate": "21 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Qazi Touqeer wife Dr Hifsa: dentist, pushed him to do Bigg Boss 20, emotional letter family week, finale breakdown, dengue week struggle interview.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "❤️ Hifsa at a glance",
+      "rows": [
+        [
+          "Who",
+          "Dr Hifsa, dentist, stays away from spotlight"
+        ],
+        [
+          "Role",
+          "Encouraged Qazi to accept Bigg Boss 20"
+        ],
+        [
+          "Family week",
+          "Letter through brother Touseef made Qazi emotional"
+        ],
+        [
+          "Finale",
+          "Broke down praising him: 'You made me proud'"
+        ],
+        [
+          "Angry?",
+          "No verified report — emotional and proud"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "qazi-touqeer-brother-touseef",
+  "postId": 11797,
+  "mediaId": 11798,
+  "image": "/assets/bb20-new/covers/qazi-touqeer-brother-touseef.jpg",
+  "discoverImage": "/assets/bb20-new/covers/qazi-touqeer-brother-touseef.jpg",
+  "title": "Qazi Touqeer Brother Touseef — 'Kashmir Ka Khali', Cryptic Video and Finale Worry | VisitBest",
+  "h1": "Qazi's Brother Touseef: Kashmir Ka Khali, Finale Se Pehle Tension",
+  "lead": "Updated 21 December 2026: Qazi Touqeer's brother Qazi Touseef — welcomed on the finale stage as 'Kashmir Ka Khali' — ran his brother's campaign all season, then worried fans hours before the result with a cryptic video saying he had heard upsetting news he could not share openly. A viral 'sab tod dunga' quote attributed to him is not verified in any report we found, so this page does not present it as his words. Here is what is verified. Vote in the Open Poll below — audience sentiment only.",
+  "heroBadge": "💪 QAZI TOUSEEF · KASHMIR KA KHALI · BROTHER",
+  "leaderNote": "Open Poll — fan sentiment only, never the official result",
+  "pollType": "finale-tally",
+  "question": "Was Touseef the best family campaigner of BB20?",
+  "textOptions": [
+    {
+      "id": "yes-best",
+      "label": "Yes — best campaigner",
+      "sub": "Qazi Army general",
+      "image": "/assets/bb20-new/journey/qazi-brother-1.webp"
+    },
+    {
+      "id": "kaashvi-best",
+      "label": "Kaashvi was better",
+      "sub": "Scout campaign",
+      "image": "/assets/bb20-new/journey/scout-kaashvi-1.webp"
+    },
+    {
+      "id": "hifsa-best",
+      "label": "Hifsa was better",
+      "sub": "Letter and support",
+      "image": "/assets/bb20-new/journey/qazi-wife-1.webp"
+    }
+  ],
+  "voteDistribution": {
+    "yes-best": 6210,
+    "kaashvi-best": 5480,
+    "hifsa-best": 4310
+  },
+  "dangerIds": [],
+  "openedDate": "21 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Qazi Touqeer brother Qazi Touseef Kashmir Ka Khali: cryptic video before finale, khul ke baat nahi kar sakta, electric shock reported at fan meet, campaign story.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "💪 Touseef at a glance",
+      "rows": [
+        [
+          "Who",
+          "Qazi Touqeer's brother, campaign face"
+        ],
+        [
+          "Finale stage",
+          "Welcomed as 'Kashmir Ka Khali' by Rohit Shetty"
+        ],
+        [
+          "Before finale",
+          "Cryptic video: upsetting news, vote appeal"
+        ],
+        [
+          "Reported",
+          "Electric shock at Mumbai Govandi fan meet"
+        ],
+        [
+          "Not verified",
+          "'Sab tod dunga' quote — no report found"
+        ]
+      ]
+    }
+  ]
 }
 ];
 
@@ -24999,6 +25373,133 @@ function p641Profiles(people) {
 }
 // ---- Pack 649 (21 Dec 2026): post-finale fan pages ----
 const P649_SLUGS=["yung-dsa","qazi-touqeer","scoutop","bigg-boss-tamil-10-prize-money","bigg-boss-telugu-10-prize-money","bigg-boss-21"];
+// ---- Pack 652 (21 Dec 2026): enrich Yung/Qazi/Scout + 5 fan-demand articles ----
+function p652Img(file,alt,cap){return renderStoryPhoto("/assets/bb20-new/journey/"+file,alt,cap);}
+function renderP652Sections(poll){
+ if(!poll) return "";
+ if(poll.slug==="yung-dsa") return storySection("Journey in Pictures","Yerwada se trophy tak — har rang",
+  p652Img("yung-1.webp","Yung DSA lifting the Bigg Boss 20 trophy with Salman Khan","Finale night: Salman Khan ke saath trophy — 22 saal ke Yung DSA, season ke sabse chhote winner, as reported.")
+  +`<p>Yung DSA's win landed because it never looked manufactured. He entered as a rapper from Yerwada, Pune, became the season's <strong>first captain</strong>, and spent 15 weeks being compared to MC Stan before viewers accepted him as his own person. Hollywood Reporter India notes he began rapping at 12, worked at a BPO before music full-time, and broke through with 'Yeda Yung'. Republic World reports Salman told him on finale night that he had given Yerwada a new identity — one linked to the rapper rather than the jail.</p>`
+  +p652Img("yung-2.webp","Yung DSA hand raised as Bigg Boss 20 winner","Winner announcement: Qazi Touqeer ke saath final two mein khade Yung ka haath upar gaya.")
+  +`<p>The emotional spine of his season was friendship and its cracks. His bond with ScoutOP and Love Gill was an early talking point; later disagreements, a finale-week declaration that he could no longer continue the friendship with Scout, and the Ticket to Finale heartbreak — losing to Qazi while playing with an injured hand through Scout — made his finale win feel like a comeback inside a comeback. He told the press he entered as a rapper but the journey became about his personality.</p>`
+  +p652Img("yung-3.webp","Yung DSA in plaid outfit during Bigg Boss 20 journey","House ke andar ka Yung: Pune slang, one-liners aur seedhi baat — yahi uski pehchan bani.")
+  +p652Img("yung-4.webp","Yung DSA leather jacket portrait","Rapper se reality star: BPO job se Gully Gang tak ka safar finale tak gaya.")
+  +`<p>What he takes home is clear: <strong>₹50 lakh plus the trophy</strong>, announced by Salman Khan on 20 December 2026, with Qazi runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth. What comes next — music, live shows, brand work — is not announced yet, and this page will not invent it. For now the record stands: at 22, reported as the youngest winner in Bigg Boss history.</p>`
+  +p652Img("yung-5.webp","Yung DSA relaxed on couch in the Bigg Boss house","15 hafte, ek hi style: emotional honesty aur bina filter wali baatein.")
+  +p652Img("yung-6.webp","Yung DSA faceoff with ScoutOP","Yung vs Scout: dosti, takraar aur finale week ka crack — season ki sabse badi kahani.")
+  +p652Img("yung-7.webp","Yung DSA emotional breakdown moment","Ticket to Finale haarne ke baad ka dard — ek hafte baad wahi haath trophy utha raha tha.")
+  +p652Img("yung-8.webp","Yung DSA sunglasses studio portrait","Winner ke baad ka sawaal sirf ek hai: agla gaana kab?")
+  +`<p>Sources: <a href="https://www.hollywoodreporterindia.com/features/insight/rapper-yung-dsa-wins-bigg-boss-20-qazi-touqeer-finishes-runner-up">Hollywood Reporter India</a> · <a href="https://www.republicworld.com/entertainment/bigg-boss-20-winner-pune-rapper-yung-dsa-lifts-trophy-wins-rs-50-lakh-qazi-touqeer-runner-up-2026-12-20-143750">Republic World</a> · <a href="https://www.news18.com/movies/television/bigg-boss-20-winner-live-updates-salman-khan-bigg-boss-season-20-finale-prize-money-qazi-touqeer-scoutop-yung-dsa-gullu-arishfa-khan-liveblog-10475291.html">News18</a>. VisitBest is not affiliated with the show.</p>`)
+  +p641LinkBox([["/qazi-touqeer-public-winner/","Qazi public winner?","fan anger full story"],["/qazi-touqeer/","Qazi Touqeer","runner-up journey"],["/scoutop/","ScoutOP","third place journey"],["/bigg-boss-20-winner/","BB20 winner","full result"]]);
+ if(poll.slug==="qazi-touqeer") return storySection("Journey in Pictures","Fame Gurukul se final two tak",
+  p652Img("qazi-1.webp","Qazi Touqeer crying at Bigg Boss 20 finale","Finale ke aansu: trophy haath se gayi, lekin public ka dil Qazi ke saath raha.")
+  +`<p>Qazi Touqeer's season was a comeback twenty-one years in the making. Fame Gurukul winner in 2005 alongside Ruprekha Banerjee, in a season where Arijit Singh was also a contestant, he stepped away from national television and lived, by his own account, a carefree life in Kashmir — coffee by the Jhelum, friends every day. He has said he did not even know what Bigg Boss was when the first call came, and that his wife Hifsa pushed him to accept.</p>`
+  +p652Img("qazi-2.webp","Qazi Touqeer singing with pink microphone","Gaana hi uski pehchan hai: house mein bhi Qazi ki awaaz sabse badi taakat thi.")
+  +`<p>Inside, he became the entertainer-in-chief and the season's <strong>first confirmed finalist</strong>, beating Yung DSA in the Ticket to Finale after sanchalak Kanika Mann ruled Yung's ball fell first — a decision Yung disputed. Outside, the campaign was extraordinary: Arijit Singh publicly backed his Fame Gurukul friend, J&amp;K Chief Minister Omar Abdullah appealed for votes calling him the show's undisputed star, and hoardings and rallies were reported in Srinagar.</p>`
+  +p652Img("qazi-3.webp","Qazi Touqeer Ticket to Finale moment","Ticket to Finale: Yung ko hara kar pehle finalist bane Qazi.")
+  +p652Img("qazi-4.webp","Qazi Touqeer glasses portrait","40s is the new 20s: finale performance mein bhi wahi energy.")
+  +`<p>On finale night he finished second and refused bitterness. 'I am the trophy. Jab janta hai raazi toh kya karega Qazi,' he told the media, adding that Salman Khan's handshake and promise of songs meant more, and that he would not call the result fair or unfair. That grace is why the public-winner debate exists at all — read the full fan reaction on our linked page.</p>`
+  +p652Img("qazi-5.webp","Qazi Touqeer hugging Salman Khan","Salman ka handshake: Qazi ne ise trophy se bada bataya, gaane ka vaada bhi mila.")
+  +p652Img("qazi-6.webp","Qazi Touqeer faceoff with Yung DSA","Final two: Qazi vs Yung — Ticket to Finale ke do khiladi aakhir tak khade rahe.")
+  +p652Img("qazi-7.webp","Qazi Touqeer bandana look in Bigg Boss house","House ka entertainer: humour, gaana aur bina sympathy-card wali kahani.")
+  +p652Img("qazi-8.webp","Qazi Touqeer hands on head emotional moment","Result ke baad ka pal: haar ke baad bhi Qazi ne shikayat nahi ki.")
+  +`<p>Sources: <a href="https://www.moneycontrol.com/entertainment/bigg-boss-20-runner-up-who-finished-second-behind-the-winner-article-14108015.html">Moneycontrol</a> · <a href="https://www.telegraphindia.com/entertainment/qazi-touqeer-has-no-hard-feelings-over-losing-bigg-boss-20-im-the-trophy/cid/2195394">Telegraph India</a> · <a href="https://www.outlookindia.com/art-entertainment/bigg-boss-20-i-couldnt-care-less-says-qazi-touqeer-after-losing-to-yung-dsa">Outlook India</a>. VisitBest is not affiliated with the show.</p>`)
+  +p641LinkBox([["/qazi-touqeer-public-winner/","Qazi public winner?","fans ka gussa, Qazi ka jawab"],["/qazi-touqeer-wife-hifsa/","Wife Hifsa","letter aur finale breakdown"],["/qazi-touqeer-brother-touseef/","Brother Touseef","Kashmir Ka Khali"],["/yung-dsa/","Yung DSA","winner journey"]]);
+ if(poll.slug==="scoutop") return storySection("Journey in Pictures","Gaming star, 105 din, teesra sthan",
+  p652Img("scout-1.webp","ScoutOP Tanmay Singh Bigg Boss 20 journey","ScoutOP: esports se Bigg Boss tak — gaming ka sabse gehra run, third place.")
+  +`<p>Tanmay 'ScoutOP' Singh entered on 6 September 2026 carrying one of Indian gaming's biggest fanbases and finished third on 20 December, behind Yung DSA and Qazi Touqeer. TalkEsport reports Jonathan appealed for votes a day before the finale, MrBeast was heard cheering 'Come on Scout OP!' in a video Kaashvi shared, and Salman told him on stage he had played well and admitted he was hurt by the eviction.</p>`
+  +p652Img("scout-2.webp","ScoutOP with Love Gill in Bigg Boss house","Scout–Love Gill equation: season bhar ki sabse badi charcha, finale tak gayi.")
+  +`<h3>Finale night: mummy se ladai</h3><p>The finale's most uncomfortable moment was not an eviction. Scout's mother Sasmita Singh asked Salman Khan not to air his pre-recorded dance performance with Love Gill, saying he had already been trolled enough over their equation and that fiancée Kaashvi had also objected. Scout disagreed on stage — 'Mummy kya kar rahe ho?' — called it a professional commitment, and said this interference was why he had left home to chase his career. Salman confirmed the video would not be screened. The full step-by-step story is on our Scout–mother fight page linked below.</p>`
+  +p652Img("scout-mummy-1.webp","ScoutOP hugging his mother Sasmita Singh","Family week ka hug: finale night par wahi maa-beta stage par takra gaye.")
+  +`<p>After the finale, Scout told Pinkvilla he was happy the journey had ended, owned his mistakes, and called Kaashvi 'a thousand times stronger than me' for enduring everything outside while supporting him. On meeting Love Gill to clarify, he said he was not in the state of mind to answer yet. That honesty — flawed, emotional, unfiltered — is exactly what his fans voted for all season.</p>`
+  +p652Img("scout-3.webp","ScoutOP emotional moment in Bigg Boss 20","Breakdown aur comeback: nominated rehte hue bhi Scout final tak gaya.")
+  +p652Img("scout-4.webp","ScoutOP captaincy period in Bigg Boss house","Captaincy se punishment tak: season ka sabse utaar-chadhaav bhara safar.")
+  +p652Img("scout-5.webp","ScoutOP with Yung DSA friendship moment","Yung–Scout dosti: Ticket to Finale mein Scout ne injured Yung ke liye khela.")
+  +p652Img("scout-6.webp","ScoutOP finale stage moment","Finale stage: teesra sthan, lekin Scout Army ke liye jeet se kam nahi.")
+  +p652Img("scout-7.webp","ScoutOP gaming streamer portrait","Streamer se TV star: Scout Army ne har hafte vote karke bachaya.")
+  +p652Img("scout-8.webp","ScoutOP smiling after Bigg Boss journey","105 din baad: 'I needed to breathe' — Scout ne finale ke baad kaha.")
+  +`<p>Sources: <a href="https://www.talkesport.com/mobile-gaming/bgmi/scoutop-bigg-boss-20-third-place/">TalkEsport</a> · <a href="https://www.pinkvilla.com/entertainment/exclusives/exclusive-bigg-boss-20-scoutop-reveals-how-grateful-he-is-for-kaashvi-says-she-is-1000-times-stronger-than-me-1407041">Pinkvilla</a> · <a href="https://news.abplive.com/entertainment/ott/scoutop-clashes-with-mother-on-bigg-boss-20-over-love-gill-s-video-says-mai-muh-tak-nahi-lagaun-1881026/amp">ABP Live</a>. VisitBest is not affiliated with the show.</p>`)
+  +p641LinkBox([["/scoutop-mother-fight/","Scout–mummy ladai","step by step kya hua"],["/scoutop-kaashvi-meetup/","Scout–Kaashvi meetup","confirmed vs reported"],["/yung-dsa/","Yung DSA","winner journey"],["/qazi-touqeer/","Qazi Touqeer","runner-up journey"]]);
+ if(poll.slug==="scoutop-mother-fight") return storySection("Step by Step","Kya hua, kaise badha, kyo gussa aaya",
+  p652Img("scout-mummy-1.webp","ScoutOP hugging mother Sasmita Singh family week","Family week mein maa ka hug — finale night par wahi rishta stage par takraya.")
+  +`<p><strong>Step 1 — Video ki baat uthi.</strong> Finale mein Gullu aur Kanika Mann ka performance video chala. Phir Salman Khan ne bataya ki ScoutOP aur Love Gill ne bhi ek special act record kiya tha — reports ke mutabik gaana tha 'Tujhe Bhula Diya' — lekin woh telecast ke liye clear nahi hua kyunki Scout ke parents ne objection kiya tha.</p>`
+  +p652Img("scout-mummy-2.webp","ScoutOP mother Sasmita Singh","Sasmita Singh: maa ne kaha beta pehle hi bahut troll ho chuka hai.")
+  +`<p><strong>Step 2 — Maa ne request rakhi.</strong> Sasmita Singh ne Salman se kaha video na dikhaya jaye: 'Sir, ye baccha usi ko lekr bahut time tak troll hote hue aa raha hai, mai nahi chahti ki aage jaakar usko troll kare. Toh meri ye request hai.' Unhone yeh bhi kaha ki Scout ki fiancée Kaashvi Hiranandani ne bhi yahi request ki thi. News18 ke mutabik maa ka kehna tha ki woh Scout–Love ke aas-paas breakup narrative nahi banne dengi.</p>`
+  +p652Img("scout-mummy-3.webp","ScoutOP with mother on couch","Maa ka faisla pakka tha: 'Ye decision aapko manna padega, abhi aap shaant raho.'")
+  +`<p><strong>Step 3 — Scout ne wahin virodh kiya.</strong> 'Mummy kya kar rahe ho?' Scout ne kaha video professional commitment hai, use koi dikkat nahi, makers ko chala dena chahiye: 'Mummy koi dikkat nahi hai, hum professionally kaam karte hue aa rahe hain.' Maa nahi maani: 'Koi baat nahi beta, ye hum log ka decision hai, ye decision aapko manna padega. Bahut se decisions aapne nahi maane, abhi aap shaant raho.'</p>`
+  +p652Img("scout-2.webp","ScoutOP with Love Gill","Love Gill ke saath wahi dance video jispar poora jhagda hua — video air nahi hua.")
+  +`<p><strong>Step 4 — Gussa purani baat par gaya.</strong> Scout ne kaha usne career bhi bina poochhe chuna tha: 'Maine apna career choose karne se pehle puch kar kiya tha kya? Bhai isi cheez ki wajah se mai apna ghar chodh kar gaya tha... apna career chase karne.' IndiaTimes ke mutabik usne kaha yahi reason hai 20 saal se ghar par na rehne ka. Baad mein dusre contestants se usne kaha, 'Mera toh dimaag hi kharaab ho gaya. It's so embarrassing,' aur ABP Live ke headline ke mutabik 'Mai muh tak nahi lagaun' jaisi baat bhi kahi. Kuch extra remarks social media par ghume jinhe Moneycontrol ne independently verified nahi bataya — hum unhe fact nahi likh rahe.</p>`
+  +p652Img("scout-mummy-4.webp","ScoutOP mother white outfit family moment","Maa ne Salman se yeh bhi kaha ki Scout se aage sawaal na poochha jaye, woh confused hai.")
+  +`<p><strong>Step 5 — Salman ne beech mein roka.</strong> Maa ne Salman se request ki ki Scout se aage sawaal na poochha jaye, woh bahut confused ho gaya hai. Salman visibly irritated hue, confirm kiya ki performance screen nahi hogi, aur reports ke mutabik kaha sab jhagde ghar jaakar karo. Gullu ne Scout ko console kiya. Uske kuch der baad Scout third place par evict hue, Yung aur Qazi final two bache.</p>`
+  +p652Img("scout-mummy-5.webp","ScoutOP family moment Bigg Boss 20","Parivaar ka pyaar aur takraar dono camera par: yahi finale ka sabse personal pal tha.")
+  +p652Img("scout-mummy-6.webp","ScoutOP with mother smiling","Ladai ke baad bhi rishta wahi hai — Scout ne baad mein family dynamics par khulkar baat ki.")
+  +`<p><strong>Kyo gussa aaya — dono taraf ki baat.</strong> Maa ke liye yeh protection tha: beta Love Gill equation par season bhar troll hua, Kaashvi bhi nahi chahti thi, aur breakup narrative ka darr tha. Scout ke liye yeh autonomy thi: kaam usne sign kiya, faisla bhi uska hona chahiye, aur stage par maa ka rokna use embarrassing laga. Pinkvilla interview mein finale ke baad usne family disagreements par baat ki aur kaha woh apni galtiyon se bhaagta nahi. Kaun sahi tha, yeh Open Poll mein aap batao — numbers sirf fan sentiment hain.</p>`
+  +`<p>Sources: <a href="https://news.abplive.com/entertainment/ott/scoutop-clashes-with-mother-on-bigg-boss-20-over-love-gill-s-video-says-mai-muh-tak-nahi-lagaun-1881026/amp">ABP Live</a> · <a href="https://www.moneycontrol.com/entertainment/why-scout-op-fought-with-his-mother-at-bigg-boss-20-grand-finale-why-salman-khan-got-angry-why-is-the-gamer-being-trolled-details-inside-article-14108018.html">Moneycontrol</a> · <a href="https://www.indiatimes.com/trending/bigg-boss-season-20-finale-did-scoutops-mother-cost-him-the-trophy-fans-blame-her-after-explosive-showdown-over-love-gills-video/articleshow/136904847.html">IndiaTimes</a> · <a href="https://www.freepressjournal.in/entertainment/this-is-embarrassing-scoutop-loses-cool-as-mother-asks-salman-khan-not-to-air-his-video-with-love-gill-at-bigg-boss-20-grand-finale-video">Free Press Journal</a>. VisitBest is not affiliated with the show.</p>`)
+  +p641LinkBox([["/scoutop/","ScoutOP journey","third place full story"],["/scoutop-kaashvi-meetup/","Scout–Kaashvi meetup","confirmed vs reported"],["/bigg-boss-20-winner/","BB20 winner","full result"]]);
+ if(poll.slug==="scoutop-kaashvi-meetup") return storySection("Confirmed vs Reported","Meetup ki asal sthiti",
+  p652Img("scout-kaashvi-1.webp","ScoutOP and Kaashvi Hiranandani together","Scout–Kaashvi: gaming ki jodi, Bigg Boss ne dono ko alag-alag pariksha mein dala.")
+  +`<p><strong>Confirmed:</strong> Kaashvi Hiranandani Scout ki fiancée hain — Scout ne khud Salman ko batakar relationship national television par official kiya, Times of India reports. Finale se pehle Kaashvi Scout ke fan meet mein gayin aur wahan massive support dekhkar emotional ho gayin, TellyChakkar reports. Unhone MrBeast se 'Come on Scout OP!' cheer karwaya, Instagram story par '99 times for ScoutOP' likha aur voting link lagaya — TOI aur News18 dono ne report kiya. CarryMinati aur Jonathan ne bhi vote appeals ki.</p>`
+  +p652Img("scout-kaashvi-2.webp","Kaashvi Hiranandani supporting ScoutOP","Fan meet mein Kaashvi emotional: bahar ki ladai unhone akele ladi.")
+  +`<p><strong>Finale night:</strong> News18 ke mutabik Kaashvi ne Love Gill controversy ke beech finale miss kiya, aur Scout ne kaha woh Kaashvi ko miss kar raha hai. Usi raat Scout ki maa ne kaha ki Kaashvi bhi Love Gill dance video air karne ke khilaf thi. Finale ke baad Pinkvilla se Scout ne kaha: 'I am super blessed to have a person like that in my life and she is a thousand times stronger than me.'</p>`
+  +p652Img("scout-kaashvi-3.webp","ScoutOP Kaashvi split frame","Andar Scout, bahar Kaashvi: 105 din ki doori, ek hi campaign.")
+  +`<p><strong>Reported, not confirmed:</strong> Fan pages par daawa ghuma ki ghar se nikalte hi Scout ka pehla call Kaashvi ko gaya aur unki smile viral hui. Yeh daawa aggregator posts se aaya hai; Scout ya Kaashvi ke official account se humne iski pushti nahi dekhi, isliye hum ise reported hi likh rahe hain. <strong>Meetup video</strong> bhi abhi tak dono ke official channels par confirmed nahi hai — jab aayega, yeh page update hoga. Viral thumbnails ko sach mat mano.</p>`
+  +p652Img("scout-kaashvi-4.webp","Kaashvi Hiranandani at Scout fan meet","MrBeast shout-out se fan meet tak: Kaashvi ka campaign finale tak chala.")
+  +p652Img("scout-kaashvi-5.webp","ScoutOP Kaashvi stage moment","Weekend Ka Vaar par Kaashvi ne Love Gill equation par sawaal uthaye the.")
+  +p652Img("scout-kaashvi-6.webp","ScoutOP and Kaashvi close together","Fans ki ek hi demand: pehla meetup video kab aayega?")
+  +`<p>Sources: <a href="https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-scoutops-fiance-kaashvi-hiranandani-meets-mrbeast-popular-youtuber-cheers-for-him-ahead-of-grand-finale/articleshow/136894300.cms">Times of India</a> · <a href="https://www.tellychakkar.com/tv/tv-news/bigg-boss-20-kaashvi-hiranandani-gets-emotional-scout-op-s-fan-meet-overwhelmed-massive">TellyChakkar</a> · <a href="https://www.pinkvilla.com/entertainment/exclusives/exclusive-bigg-boss-20-scoutop-reveals-how-grateful-he-is-for-kaashvi-says-she-is-1000-times-stronger-than-me-1407041">Pinkvilla</a>. VisitBest is not affiliated with the show.</p>`)
+  +p641LinkBox([["/scoutop/","ScoutOP journey","third place story"],["/scoutop-mother-fight/","Scout–mummy ladai","finale step by step"],["/bigg-boss-20-winner/","BB20 winner","full result"]]);
+ if(poll.slug==="qazi-touqeer-public-winner") return storySection("Fan Anger","Result ke baad kya-kya hua",
+  p652Img("qazi-public-1.webp","Qazi Touqeer emotional after Bigg Boss 20 result","Trophy Yung ki, dil Qazi ka: fans ne Qazi ko public winner ghoshit kar diya.")
+  +`<p>Salman Khan ne Yung DSA ko winner ghoshit kiya aur social media phat gaya. Moneycontrol, Free Press Journal aur Daily Star teeno report karte hain ki Qazi fans ne result ko 'unfair' aur 'rigged' kaha, makers par Yung ko favour karne ka aarop lagaya, boycott ki baat hui aur kuch ne aage season na dekhne ki dhamki di. Yeh sab <strong>fan allegations hain, proven facts nahi</strong> — koi official vote count public nahi hua hai.</p>`
+  +p652Img("qazi-public-2.webp","Qazi Touqeer with Yung DSA final two","Final two: jeet Yung ki hui, lekin charcha Qazi ki zyada hai.")
+  +`<p>Sabse viral pal ek fan ka video tha jisne ghar ka TV tod diya. NDTV aur AirNews ke mutabik fan TV terrace par le gaya, bola 'Qazi ko kyun haraya? Qazi mere liye winner tha, ghar ka TV gaya bhaad mein,' TV do baar phenka, jhaadu se toda aur jaate-jaate kaha, 'Qazi winner hai, winner rahega.' Yeh gussa dikhata hai ki Qazi Army ke liye yeh sirf ek show nahi tha.</p>`
+  +p652Img("qazi-public-3.webp","Qazi Touqeer fan support moment","Kashmir se Mumbai tak: hoardings, rallies aur Arijit Singh ka support.")
+  +`<p>Netas bhi bole. J&amp;K Chief Minister Omar Abdullah, jinhone vote appeal ki thi, ne likha ki Qazi ke haarne ki disappointment us garv se chhoti hai jo unhe final tak dekhkar hua. Rising Kashmir ke mutabik kuch J&amp;K netaon ne fairness par sawaal uthaye aur Kashmiri contestants ke saath purane pattern ki baat ki — yeh unke bayaan hain, siddh tathya nahi.</p>`
+  +p652Img("qazi-public-4.webp","Qazi Touqeer smiling with fans","Qazi ka jawab sabse alag tha: shikayat nahi, shukrana.")
+  +`<p>Aur Qazi khud? Telegraph India aur Outlook ke mutabik unhone kaha koi hard feelings nahi: 'I am the trophy. Jab janta hai raazi toh kya karega Qazi.' Unhone Salman ke handshake aur gaane ke vaade ko sabse badi jeet bataya, Yung ko chhota bhai kaha aur fair-unfair ki behes se inkaar kiya. Bollywood Hungama ke mutabik unhone stage par wife aur bhai ko bhi samjhaya: 'Why are you all so worried? It's just a trophy.'</p>`
+  +p652Img("qazi-public-5.webp","Qazi Touqeer finale stage emotional","Public winner ka taaj bina trophy ke: yahi Qazi ki asal jeet hai, fans kehte hain.")
+  +`<p>Sources: <a href="https://www.moneycontrol.com/entertainment/qazi-touqeer-fans-express-anger-and-disappointment-after-yung-dsa-lifts-bigg-boss-20-trophy-article-14108125.html">Moneycontrol</a> · <a href="https://www.ndtv.com/entertainment/bigg-boss-20-winner-yung-dsa-faces-backlash-qazi-touqeer-fan-breaks-tv-qazi-winner-hai-12492473">NDTV</a> · <a href="https://www.telegraphindia.com/entertainment/qazi-touqeer-has-no-hard-feelings-over-losing-bigg-boss-20-im-the-trophy/cid/2195394">Telegraph India</a> · <a href="https://www.thedailystar.net/culture/tv-film/news/yung-dsa-wins-bigg-boss-20-qazi-touqeer-fans-call-the-result-unfair-4365921">Daily Star</a>. VisitBest is not affiliated with the show.</p>`)
+  +p641LinkBox([["/qazi-touqeer/","Qazi journey","comeback story"],["/qazi-touqeer-wife-hifsa/","Wife Hifsa","emotional finale"],["/qazi-touqeer-brother-touseef/","Brother Touseef","Kashmir Ka Khali"],["/yung-dsa/","Yung DSA","winner journey"]]);
+ if(poll.slug==="qazi-touqeer-wife-hifsa") return storySection("Her Story","Letter, dengue week aur finale ke aansu",
+  p652Img("qazi-wife-1.webp","Qazi Touqeer wife Dr Hifsa emotional finale","Hifsa ke aansu: 'I am not saying this as a wife, but as a viewer, you played really well.'")
+  +`<p>Dr Hifsa ek dentist hain jo spotlight se door rehti hain — Economic Times ke mutabik clinical resident in Oral Medicine and Radiology. Qazi ne show par bataya ki woh Bigg Boss ke liye taiyaar nahi the, wife ne hi push kiya. IANS ke mutabik Hifsa ne finale se pehle emotional note likha, garv jataya aur supporters se Qazi ke peeche khade rehne ko kaha.</p>`
+  +p652Img("qazi-wife-2.webp","Qazi Touqeer and wife Hifsa together","Qazi–Hifsa: comeback ke peeche ki sabse shaant taakat.")
+  +`<p>Family week mein bhai Touseef Hifsa ka letter laaye — pyaar, bimaari ki chinta aur salah ki andha bharosa mat karo. Qazi letter padhkar emotional hue. Finale night par Hifsa stage par aayin, roote hue Qazi ki tareef ki aur Qazi bhi ro pade, TellyChakkar reports. ETV Bharat ke mutabik unhone kaha, 'You made me proud,' aur 'As a Bigg Boss fan, I am saying that there will never be anyone like you.'</p>`
+  +p652Img("qazi-wife-3.webp","Hifsa Qazi interview emotional","Dengue wala hafta sabse mushkil tha: Hifsa ne interview mein bataya.")
+  +`<p>Finale ke baad ke interview mein Hifsa ne bataya ki jab Qazi ko dengue hua tha woh hafta unke liye bahut mushkil tha — dekhbhaal, khana, har cheez ki chinta, kyunki Qazi ghar par bacche ki tarah pampered hain. <strong>'Angry wife' wali headline ka koi verified aadhaar nahi mila:</strong> har report mein woh emotional aur proud dikhi hain, gusse mein nahi. Qazi ne khud kaha unhone stage par wife ko counsel kiya ki pareshan mat ho, yeh sirf ek trophy hai.</p>`
+  +p652Img("qazi-wife-4.webp","Qazi Touqeer Hifsa couple selfie","Spotlight se door, lekin har mushkil pal mein saath.")
+  +p652Img("qazi-wife-5.webp","Hifsa praising Qazi Touqeer finale","'You made me proud': haar ke baad bhi Hifsa ke liye Qazi hi winner the.")
+  +p652Img("qazi-wife-6.webp","Qazi Touqeer wife Hifsa smiling together","Trophy Kashmir nahi gayi, lekin izzat aur pyaar dono gaye.")
+  +`<p>Sources: <a href="https://economictimes.indiatimes.com/entertainment/ott/bigg-boss-20-who-is-qazi-touqeers-wife-dr-syed-hifsa-she-is-a-dentist-who-stays-away-from-the-spotlight-how-did-the-couple-meet/articleshow/136857800.cms">Economic Times / IANS</a> · <a href="https://tellychakkar.com/tv/tv-news/bigg-boss-20-grand-finale-qazi-touqeer-breaks-down-hifsa-nisar-gets-emotional-praising">TellyChakkar</a> · <a href="https://www.etvbharat.com/en/entertainment/rapper-yung-dsa-declared-bigg-boss-20-winner-enn26122100137">ETV Bharat</a>. VisitBest is not affiliated with the show.</p>`)
+  +p641LinkBox([["/qazi-touqeer/","Qazi journey","comeback story"],["/qazi-touqeer-public-winner/","Public winner?","fan anger"],["/qazi-touqeer-brother-touseef/","Brother Touseef","Kashmir Ka Khali"]]);
+ if(poll.slug==="qazi-touqeer-brother-touseef") return storySection("His Story","Campaign, cryptic video aur Khali naam",
+  p652Img("qazi-brother-1.webp","Qazi Touseef brother of Qazi Touqeer fan meet","Kashmir Ka Khali: bhai Touseef, Qazi Army ke general.")
+  +`<p>Qazi Touseef poora season bhai ka campaign chehra rahe — family week mein house aakar contestants ko hansaya, fan meets aur vote appeals chalayi. Finale stage par Rohit Shetty ne unhe <strong>'Kashmir Ka Khali'</strong> kehkar welcome kiya, Koimoi live blog reports, aur wife Hifsa ke saath woh finalists ke parivaar ke saath stage par the.</p>`
+  +p652Img("qazi-brother-2.webp","Qazi Touseef with Qazi Touqeer","Do bhai, ek sapna: trophy Kashmir le jaana tha.")
+  +`<p>Finale se kuch ghante pehle Touseef ne ek cryptic video dala jisne fans ko pareshan kar diya. News18 aur ABP Live ke mutabik unhone kaha kuch dukhad khabar mili hai jo woh khul ke nahi bata sakte: 'Meri majboori hai, main khul ke baat nahi kar sakta hoon,' aur fans se kaha ki jab voting lines 10–15 minute ke liye khulein toh pure 99 votes daal dein — 'System hang kardena.' Unhone source ya khabar ki detail kabhi nahi batayi.</p>`
+  +p652Img("qazi-brother-3.webp","Qazi Touseef campaigning for Qazi Touqeer","'Khul ke baat nahi kar sakta': finale se pehle ka woh video jisne fans ko jaga diya.")
+  +`<p>Finale se pehle Mumbai ke Govandi fan gathering mein Touseef ko electric shock lagne ki khabar bhi reported hui, Moneycontrol ke mutabik, jisne supporters ko chinta mein dala. Result ke baad kuch fans ne daawa kiya ki stage par Touseef ne ishaaron mein Qazi ko hint diya ki woh nahi jeetega — yeh netizen speculation hai, verified fact nahi, Free Press Journal ne ise claim ke roop mein hi report kiya.</p>`
+  +p652Img("qazi-brother-4.webp","Qazi Touseef at fan gathering","Fan meet se finale tak: Touseef har jagah bhai ke liye khade rahe.")
+  +`<p><strong>'Sab tod dunga' quote par saaf baat:</strong> humne is quote ko search kiya — kisi news report mein Touseef ke munh se yeh shabd verified nahi mile. TV todne wala viral video ek fan ka hai, Touseef ka nahi. Isliye hum woh quote unke naam se headline ya band mein nahi laga rahe. Jo verified hai wahi kaafi bada hai: ek bhai jo poora season ladta raha.</p>`
+  +p652Img("qazi-brother-5.webp","Qazi brothers together smiling","Haar ke baad bhi bhai ka saath: Qazi ne stage par dono ko samjhaya tha.")
+  +p652Img("qazi-brother-6.webp","Qazi Touseef emotional campaign moment","Trophy nahi aayi, lekin Qazi Army ka pyaar Touseef ki mehnat se aaya.")
+  +`<p>Sources: <a href="https://www.news18.com/movies/television/bigg-boss-20-grand-finale-qazi-touqeer-brother-qazi-touseef-cryptic-video-voting-appeal-fans-worried-ws-klt-10475728.html">News18</a> · <a href="https://news.abplive.com/entertainment/celebrities/khul-ke-baat-nahi-kar-sakta-qazi-touqeer-s-brother-shares-cryptic-video-before-bb-20-finale-urges-fans-to-vote-watch-1881000">ABP Live</a> · <a href="https://www.koimoi.com/bigg-boss/bigg-boss-20-grand-finale-yung-dsa-lifts-the-trophy-beating-qazi-touqeer-finishes-a-massive-season-with-12-25-billion-votes/">Koimoi</a>. VisitBest is not affiliated with the show.</p>`)
+  +p641LinkBox([["/qazi-touqeer/","Qazi journey","comeback story"],["/qazi-touqeer-public-winner/","Public winner?","fan anger"],["/qazi-touqeer-wife-hifsa/","Wife Hifsa","emotional finale"]]);
+ return "";
+}
+function renderP652Faq(poll){
+ if(!poll) return "";
+ const F={
+ "scoutop-mother-fight":["Scout–Mother Fight — FAQs",[["Why did ScoutOP fight with his mother at the finale?","His mother Sasmita Singh asked Salman Khan not to air his dance video with Love Gill, citing trolling and Kaashvi's objection. Scout disagreed on stage, calling it a professional commitment."],["Was the Scout–Love Gill video aired?","No. Salman Khan confirmed the performance would not be screened."],["What did Scout say in anger?","He said this interference was why he left home to chase his career, and later called the moment embarrassing."]]],
+ "scoutop-kaashvi-meetup":["Scout–Kaashvi — FAQs",[["Did ScoutOP meet Kaashvi after Bigg Boss 20?","No official meetup video is confirmed yet. A first call after exit is reported by fan pages, not confirmed by Scout or Kaashvi."],["Did Kaashvi attend the finale?","Reports say she gave the finale a miss amid the Love Gill controversy, after supporting Scout at his fan meet and through a MrBeast shout-out."]]],
+ "qazi-touqeer-public-winner":["Public Winner — FAQs",[["Who won Bigg Boss 20 officially?","Yung DSA won; Qazi Touqeer was runner-up. 'Public winner' is a fan sentiment label, not an official result."],["Was the result rigged?","Fans alleged it, but no evidence has been published and no official vote counts were released. Qazi himself refused to call it unfair."]]],
+ "qazi-touqeer-wife-hifsa":["Hifsa — FAQs",[["Who is Qazi Touqeer's wife?","Dr Hifsa, a dentist who stays away from the spotlight and encouraged him to do Bigg Boss 20."],["Was Hifsa angry at the result?","No verified report says so. Coverage shows her emotional and proud, saying 'You made me proud.'"]]],
+ "qazi-touqeer-brother-touseef":["Touseef — FAQs",[["Who is Kashmir Ka Khali?","Qazi Touqeer's brother Qazi Touseef, welcomed by that name on the finale stage."],["Did Touseef say 'sab tod dunga'?","No report we found verifies that quote from him. The viral TV-smashing video was a fan, not Touseef."]]],
+ };
+ const f=F[poll.slug]; if(!f) return "";
+ return storySection("FAQs",f[0],f[1].map(([q,a])=>`<h3>${q}</h3><p>${a}</p>`).join(""));
+}
+
 function renderP649Sections(poll){
  if(!poll) return "";
  const hot={
@@ -36253,7 +36754,7 @@ export function renderBiggBossPollPage(poll) {
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
     ${poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListSections() : ""}
 
-    ${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderP609Sections(poll)}${renderP615Sections(poll)}${renderP616Sections(poll)}${renderP619Sections(poll)}${renderP628Sections(poll)}${renderP636Sections(poll)}${renderP610Sections(poll)}${renderP611Sections(poll)}${renderP613Sections(poll)}${renderP618Sections(poll)}${renderP620Sections(poll)}${renderP625Sections(poll)}${renderP641Sections(poll)}${renderP649Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
+    ${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderP609Sections(poll)}${renderP615Sections(poll)}${renderP616Sections(poll)}${renderP619Sections(poll)}${renderP628Sections(poll)}${renderP636Sections(poll)}${renderP610Sections(poll)}${renderP611Sections(poll)}${renderP613Sections(poll)}${renderP618Sections(poll)}${renderP620Sections(poll)}${renderP625Sections(poll)}${renderP641Sections(poll)}${renderP649Sections(poll)}${renderP652Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
 
     ${renderAdSenseUnit("top", "Sponsored / Advertisement")}
 
@@ -36275,7 +36776,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP649Faq(poll) || renderP641Faq(poll) || renderP625Faq(poll) || renderP620Faq(poll) || renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP652Faq(poll) || renderP649Faq(poll) || renderP641Faq(poll) || renderP625Faq(poll) || renderP620Faq(poll) || renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
   </div>
   `;
 }
