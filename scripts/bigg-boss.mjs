@@ -2780,7 +2780,7 @@ export const polls = [
     image: "/assets/bb-kosova5/cover-hub.jpg",
     title: "Big Brother VIP Kosova 5 — Voting, Contestants, Evictions & Winner Prediction | VisitBest",
     h1: "Big Brother VIP Kosova 5 — Voting, Contestants, Evictions & Updates",
-    lead: "Updated 19 December 2026 (reported): Esmeralda Avdo was evicted on 14 December, and at Prime 15 on Friday 18 December the planned elimination was postponed after DJ Luckborn walked; the postponed vote's nominee list is reported, not yet confirmed by Klan Kosova. Big Brother VIP Kosova 5 is the fifth season of Kosovo's celebrity Big Brother, on Klan Kosova with hosts Alaudin Hamiti and Jonida Vokshi. The season premiered on Friday 30 October 2026 at 21:00 — the house itself opened a day earlier, on 29 October — with live Prime shows every Monday and Friday at 21:00 and the companion show Big Talk Kosova. Twenty-one housemates entered at the launch and seven more have joined since, 28 in total — the latest is Donika, who became a full housemate on Day 38 (5 December) after Fuego accepted a €5,000 cut to the grand prize, now reported at €160,000; six have been evicted and four have walked, so 18 remain. Prime 12 on Monday 7 December (Day 40) brought no eviction — Edita Abazi walked at the Prime. At Prime 13 on Friday 11 December, Sharr Braina received the fewest votes to save of the six nominees and was evicted — until Antoneta Koçi used her card, a veto power, to reverse the eviction and keep him in the house, so nobody left and 18 housemates remain. The next nominations are pending. Official voting is vote-to-save, by SMS and online at vote.klankosova.tv. This hub page links VisitBest's Kosova 5 coverage: the voting page for the Prime 13 result and how official voting works, the full contestants list, the eviction and walk record, and the winner prediction. VisitBest now publishes verified photographs of 16 of the season's housemates and both hosts across these pages — every portrait identity-checked against an independent source; housemates without a verified photo stay photo-less rather than risk a wrong face.",
+    lead: "Esmeralda Avdo was evicted at Prime 14 on Monday 14 December 2026. DJ Luckborn, who entered at Prime 13 on 11 December, walked on Friday 18 December, so the elimination planned for Prime 15 that night was postponed to the next live show; Emrush “Emra” Thaqi entered as a full housemate at Prime 15, eligible for the prize. Thirty housemates have entered in total, twelve have exited — seven evicted and five walked — and 18 remain. The nominee list for the postponed eviction is reported, not yet confirmed by Klan Kosova. There was no Prime on Saturday 19 or Sunday 20 December; the next Prime is expected on Monday 21 December at 21:00 by the Monday-and-Friday pattern, though that date is not announced. Big Brother VIP Kosova 5 is the fifth season of Kosovo's celebrity Big Brother, on Klan Kosova with hosts Alaudin Hamiti and Jonida Vokshi. The season premiered on Friday 30 October 2026 at 21:00 — the house itself opened a day earlier, on 29 October — with live Prime shows every Monday and Friday at 21:00 and the companion show Big Talk Kosova. Twenty-one housemates entered at the launch and nine more have joined since. At Prime 13 on Friday 11 December, Sharr Braina received the fewest votes to save of the six nominees and was evicted — until Antoneta Koçi used her card, a veto power, to reverse the eviction and keep him in the house. Official voting is vote-to-save, by SMS and online at vote.klankosova.tv. This hub page links VisitBest's Kosova 5 coverage: the voting page, the full contestants list, the evictions record and the winner prediction. The Open Poll below is fan sentiment only.",
     heroBadge: "BIG BROTHER VIP KOSOVA 5 · 18 HOUSEMATES REMAIN",
     leaderNote: "Open Poll leader right now: Nichi — fan votes only, never the official result",
     pollType: "bbvk5",
@@ -2791,17 +2791,17 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Kosova 5 hub: voting, contestants, evictions and winner prediction for the Klan Kosova season — 28 housemates, 18 remain — at Prime 13 Sharr Braina was evicted on the vote, then saved by Antoneta's card; primes Mondays and Fridays at 21:00.",
+    metaDesc: "Big Brother VIP Kosova 5 hub: voting, contestants, evictions and winner prediction for the Klan Kosova season — 30 housemates entered, 18 remain; Esmeralda evicted 14 December, Prime 15 elimination postponed after DJ Luckborn walked, Emra entered.",
     factCardsTitle: "Kosova 5 — key facts",
-    factCards: [{"name": "🗳️ The season right now", "rows": [["Housemates left", "18 of 28"], ["Prime 13 (11 Dec)", "Sharr Braina fewest save votes — evicted, then saved by Antoneta Koçi's card; nobody left, 18 remain"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri · Edita Abazi"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Finale", "Not announced — expected early–mid February 2027 on past seasons' length"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "Friday 30 October 2026, 21:00 (house opened 29 October)"], ["Watch on", "Klan Kosova · live feed on Artmotion, NimiTV and TVALB"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Companion show", "Big Talk Kosova"], ["Prize", "€200,000 at launch — reported down to €160,000 after in-house reductions"]]}],
+    factCards: [{"name": "🗳️ The season right now", "rows": [["Housemates left", "18 of 30"], ["Prime 14 (14 Dec)", "Esmeralda Avdo evicted"], ["Prime 15 (18 Dec)", "DJ Luckborn walked — elimination postponed; Emra entered as full housemate"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko · Esmeralda Avdo"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri · Edita Abazi · DJ Luckborn"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Finale", "Not announced — expected early–mid February 2027 on past seasons' length"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "Friday 30 October 2026, 21:00 (house opened 29 October)"], ["Watch on", "Klan Kosova · live feed on Artmotion, NimiTV and TVALB"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Companion show", "Big Talk Kosova"], ["Prize", "€200,000 at launch — reported down to €160,000 after in-house reductions"]]}],
   },
   {
     slug: "big-brother-vip-kosova-5-voting",
     image: "/assets/bb-kosova5/cover-voting.jpg",
-    title: "Big Brother VIP Kosova 5 Voting — Prime 13 Result: Sharr Evicted, Then Saved by Antoneta's Card | VisitBest",
-    h1: "Big Brother VIP Kosova 5 Voting — Prime 13 Result: Sharr Saved by Antoneta's Card",
-    lead: "Updated 19 December 2026 (reported): Esmeralda Avdo was evicted on 14 December, and at Prime 15 on Friday 18 December the planned elimination was postponed after DJ Luckborn walked; the postponed vote's nominee list is reported, not yet confirmed by Klan Kosova. Prime 12 on Monday 7 December 2026 (Day 40) brought no eviction: Edita Abazi walked at the Prime, after an emotional meeting with her son. Voting for Prime 13 closed on Friday 11 December 2026, and the night produced the season's biggest twist so far: Sharr Braina received the fewest votes to save of the six nominees and was evicted — then Antoneta Koçi used her card, a veto power, to reverse the eviction, and Sharr returned to the house the same night (Day 44). Nobody left Prime 13, so 18 housemates remain, and the next nominations are pending. Sharr had been automatically nominated after finishing last in the public vote for the week's captain between Days 33 and 36, which Vjollca Haxhiu won; Akil Varfi, Fuego (Ensar Elshani), Nichi (Bleon Krasniqi) and Shqiponja Mustafaj were automatically nominated for rule-breaking; and Anjeza Gubetini completed the six — voted on Day 5 to face every regular eviction of the season, she has now survived every public vote so far, Prime 13 included. Official voting is vote-to-save: by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) or online at vote.klankosova.tv. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
-    heroBadge: "BBVK 5 · PRIME 13 RESULT · SHARR SAVED BY ANTONETA'S CARD",
+    title: "Big Brother VIP Kosova 5 Voting — Prime 15 Elimination Postponed, Luckborn Walks | VisitBest",
+    h1: "Big Brother VIP Kosova 5 Voting — Prime 15 Elimination Postponed After Luckborn Walked",
+    lead: "Esmeralda Avdo was evicted at Prime 14 on Monday 14 December 2026. DJ Luckborn, who entered at Prime 13 on 11 December, walked on Friday 18 December, so the elimination planned for Prime 15 that night was postponed to the next live show; Emrush “Emra” Thaqi entered as a full housemate at Prime 15, eligible for the prize. Thirty housemates have entered in total, twelve have exited — seven evicted and five walked — and 18 remain. The nominee list for the postponed eviction is reported, not yet confirmed by Klan Kosova. There was no Prime on Saturday 19 or Sunday 20 December; the next Prime is expected on Monday 21 December at 21:00 by the Monday-and-Friday pattern, though that date is not announced. Prime 12 on Monday 7 December 2026 (Day 40) brought no eviction: Edita Abazi walked at the Prime. At Prime 13 on Friday 11 December, Sharr Braina received the fewest votes to save of the six nominees and was evicted — then Antoneta Koçi used her card to reverse the eviction, so nobody left. The Open Poll below still carries the Prime 13 six, unchanged; it is fan sentiment only, never the official vote.",
+    heroBadge: "BBVK 5 · PRIME 15 ELIMINATION POSTPONED · LUCKBORN WALKED · EMRA ENTERED",
     leaderNote: "Open Poll leader right now: Nichi — fan votes only, never the official result",
     pollType: "bbvk5",
     question: "Who do you want to SAVE in Big Brother VIP Kosova 5 — Prime 13, Friday 11 December?",
@@ -2811,17 +2811,17 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Kosova 5 Prime 13 result (11 December 2026): Sharr Braina received the fewest votes to save and was evicted, then Antoneta Koçi used her card to reverse the eviction — 18 housemates remain. How official SMS and online voting at vote.klankosova.tv works, and the VisitBest Open Poll.",
+    metaDesc: "Big Brother VIP Kosova 5 voting: Esmeralda Avdo evicted at Prime 14 on 14 December 2026; at Prime 15 on 18 December DJ Luckborn walked and the elimination was postponed, Emra entered — 18 remain. How official SMS and online voting at vote.klankosova.tv works.",
     factCardsTitle: "The Prime 13 result — key facts",
-    factCards: [{"name": "🗳️ The Prime 13 result at a glance", "rows": [["Prime", "Friday 11 December 2026, 21:00 on Klan Kosova (Prime 13) — voting closed"], ["Result", "Sharr Braina fewest votes to save — evicted, then saved by Antoneta Koçi's card; nobody left, 18 remain"], ["Nominees", "Akil Varfi · Anjeza Gubetini · Ensar “Fuego” Elshani · Bleon “Nichi” Krasniqi · Sharr Braina · Shqiponja Mustafaj"], ["Sharr", "Automatically nominated — fewest votes in the captain public vote (Days 33–36)"], ["Akil · Fuego · Nichi · Shqiponja", "Automatically nominated for rule-breaking"], ["Prime 12 (7 Dec)", "No eviction — Edita Abazi walked"], ["Next nominations", "Pending — not yet announced"], ["Official vote", "Vote to save — SMS or vote.klankosova.tv"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Housemates left", "18"], ["Primes", "Mondays and Fridays at 21:00"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
+    factCards: [{"name": "🗳️ The latest Primes at a glance", "rows": [["Prime", "Friday 11 December 2026, 21:00 on Klan Kosova (Prime 13) — voting closed"], ["Result", "Sharr Braina fewest votes to save — evicted, then saved by Antoneta Koçi's card; nobody left, 18 remain"], ["Nominees", "Akil Varfi · Anjeza Gubetini · Ensar “Fuego” Elshani · Bleon “Nichi” Krasniqi · Sharr Braina · Shqiponja Mustafaj"], ["Sharr", "Automatically nominated — fewest votes in the captain public vote (Days 33–36)"], ["Akil · Fuego · Nichi · Shqiponja", "Automatically nominated for rule-breaking"], ["Prime 12 (7 Dec)", "No eviction — Edita Abazi walked"], ["Prime 14 (14 Dec)", "Esmeralda Avdo evicted"], ["Prime 15 (18 Dec)", "DJ Luckborn walked; elimination postponed to next live show; Emra entered"], ["Next Prime", "Expected Mon 21 Dec 21:00 by Mon/Fri pattern — not announced"], ["Official vote", "Vote to save — SMS or vote.klankosova.tv"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Housemates left", "18"], ["Primes", "Mondays and Fridays at 21:00"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
   },
   {
     slug: "big-brother-vip-kosova-5-contestants",
     image: "/assets/bb-kosova5/cover-contestants.jpg",
-    title: "Big Brother VIP Kosova 5 Contestants — All 28 Housemates | VisitBest",
-    h1: "Big Brother VIP Kosova 5 Contestants — All 28 Housemates",
-    lead: "Twenty-eight housemates have entered the Big Brother VIP Kosova 5 house. Three — Arlinda Morina, Nichi and Antoneta Koçi — moved in a day early, on 29 October 2026 (Day 1); the rest of the 21 launch housemates followed on Day 2. Edita Abazi and Erik Birko joined on Day 16, Valdrina Haziri on Day 26 as her husband Valdet's 2-in-1 partner, and Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33. Donika — Fuego's girlfriend — became a full housemate on Day 38 (5 December), after Fuego accepted a €5,000 cut to the grand prize in the deal that kept her in the house; the prize now stands at a reported €160,000. Six housemates have been evicted and four have walked, leaving 18 still competing. The latest departure was Edita Abazi, who walked at Prime 12 on Day 40 (7 December). Prime 13 on 11 December changed nothing in the count: Sharr Braina received the fewest votes to save and was evicted, but Antoneta Koçi used her card to reverse the eviction, so he remains a housemate and 18 are still in. The full list, with ages, what each housemate is known for, entry and exit days and current status, is on this page.",
-    heroBadge: "BBVK 5 · 28 HOUSEMATES · 18 REMAIN",
+    title: "Big Brother VIP Kosova 5 Contestants — All 30 Housemates | VisitBest",
+    h1: "Big Brother VIP Kosova 5 Contestants — All 30 Housemates",
+    lead: "Thirty housemates have entered the Big Brother VIP Kosova 5 house, and 18 remain: Akil, Anjeza, Antoneta, Arlinda, Bejta, Donika, Emra, Fatlum, Fuego, Gjak, Kledja, Nichi, Nora, Sharr, Shkurta, Shqiponja, Vjollca and Zoja. Three — Arlinda Morina, Nichi and Antoneta Koçi — moved in a day early, on 29 October 2026 (Day 1); the rest of the 21 launch housemates followed on Day 2. Edita Abazi and Erik Birko joined on Day 16, Valdrina Haziri on Day 26 as her husband Valdet's 2-in-1 partner, Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33, and Donika on Day 38. DJ Luckborn entered at Prime 13 on 11 December and walked on 18 December; Emrush “Emra” Thaqi entered as a full housemate at Prime 15 on 18 December. Esmeralda Avdo was evicted at Prime 14 on 14 December. Twelve housemates have exited in total — seven evicted, five walked. The Open Poll below keeps its original options and standings.",
+    heroBadge: "BBVK 5 · 30 HOUSEMATES · 18 REMAIN",
     leaderNote: "Open Poll leader right now: Nichi — fan votes only, never the official result",
     pollType: "bbvk5",
     question: "Who is your favourite Big Brother VIP Kosova 5 housemate?",
@@ -2831,17 +2831,17 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Kosova 5 contestants: all 28 housemates listed — ages, what they are known for, entry and exit days and who is still in the house, plus the six evicted and four who walked.",
+    metaDesc: "Big Brother VIP Kosova 5 contestants: all 30 housemates listed — who is still in the house (18 remain), the seven evicted including Esmeralda Avdo, the five who walked including DJ Luckborn, and newest entrant Emra.",
     factCardsTitle: "The cast — key facts",
-    factCards: [{"name": "👥 The cast at a glance", "rows": [["Entered in total", "28 housemates"], ["Launch", "21 housemates — 3 on Day 1 (29 Oct), the rest on Day 2"], ["Late entries", "Edita Abazi & Erik Birko (Day 16) · Valdrina Haziri (Day 26) · Esmeralda Avdo, Gjergj Krasniqi & Shkurta Rrusta (Day 33) · Donika (Day 38)"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri · Edita Abazi"], ["Still in the house", "18"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"]]}],
+    factCards: [{"name": "👥 The cast at a glance", "rows": [["Entered in total", "30 housemates"], ["Launch", "21 housemates — 3 on Day 1 (29 Oct), the rest on Day 2"], ["Late entries", "Edita Abazi & Erik Birko (Day 16) · Valdrina Haziri (Day 26) · Esmeralda Avdo, Gjergj Krasniqi & Shkurta Rrusta (Day 33) · Donika (Day 38) · DJ Luckborn (Prime 13, 11 Dec) · Emra (Prime 15, 18 Dec)"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko · Esmeralda Avdo"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri · Edita Abazi · DJ Luckborn"], ["Still in the house", "18"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"]]}],
   },
   {
     slug: "big-brother-vip-kosova-5-evictions",
     image: "/assets/bb-kosova5/cover-evictions.jpg",
-    title: "Big Brother VIP Kosova 5 Evictions — Dion, Rron, Olga, Adrian, Jona & Erik | VisitBest",
+    title: "Big Brother VIP Kosova 5 Evictions — Esmeralda Out, Luckborn Walks, Prime 15 Postponed | VisitBest",
     h1: "Big Brother VIP Kosova 5 Evictions — Full Exit Record With Walks",
-    lead: "Updated 19 December 2026 (reported): Esmeralda Avdo was evicted on 14 December, and at Prime 15 on Friday 18 December the planned elimination was postponed after DJ Luckborn walked; the postponed vote's nominee list is reported, not yet confirmed by Klan Kosova. Ten housemates have left the Big Brother VIP Kosova 5 house: six evicted by the public vote and four who walked. Dion Mala was first out, on 6 November (Day 9), with the fewest save votes of nine nominees. Rron Isufi followed on 13 November (Day 16) when every housemate faced the vote, Olga Grigorieva on 16 November (Day 19) in an open televote, Adrian Kalanderi on 20 November (Day 23) and Fatjona Krasniqi on 23 November (Day 26). Erik Birko, a Day 16 entrant, was evicted on 27 November (Day 30) from six nominees. Behare Maksutaj walked on 10 November (Day 13) for a family emergency, Valdrina Haziri on 30 November (Day 33) and her husband Valdet Haziri on 3 December (Day 36) for health reasons. Edita Abazi walked at Prime 12 on 7 December (Day 40), after an emotional meeting with her son. There was no eviction at Prime 12, and Prime 13 on Friday 11 December added none either: Sharr Braina received the fewest votes to save and was evicted, but Antoneta Koçi used her card to reverse the eviction, so he remains in the house and 18 housemates are still competing. Every exit, with dates and days, is recorded on this page.",
-    heroBadge: "BBVK 5 · EVICTIONS · 6 EVICTED · 4 WALKED",
+    lead: "Esmeralda Avdo was evicted at Prime 14 on Monday 14 December 2026. DJ Luckborn, who entered at Prime 13 on 11 December, walked on Friday 18 December, so the elimination planned for Prime 15 that night was postponed to the next live show; Emrush “Emra” Thaqi entered as a full housemate at Prime 15, eligible for the prize. Thirty housemates have entered in total, twelve have exited — seven evicted and five walked — and 18 remain. The nominee list for the postponed eviction is reported, not yet confirmed by Klan Kosova. There was no Prime on Saturday 19 or Sunday 20 December; the next Prime is expected on Monday 21 December at 21:00 by the Monday-and-Friday pattern, though that date is not announced. Twelve housemates have left the Big Brother VIP Kosova 5 house: seven evicted by the public vote and five who walked. Dion Mala was first out, on 6 November (Day 9), with the fewest save votes of nine nominees; the most recent eviction was Esmeralda Avdo at Prime 14 on 14 December, and the most recent exit DJ Luckborn's walk on 18 December, which postponed the Prime 15 elimination. The Open Poll below keeps its original options and standings.",
+    heroBadge: "BBVK 5 · EVICTIONS · 7 EVICTED · 5 WALKED",
     leaderNote: "Open Poll leader right now: Erik Birko — fan votes only, never the official result",
     pollType: "bbvk5",
     question: "Which Big Brother VIP Kosova 5 exit shocked you the most?",
@@ -2851,16 +2851,16 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Kosova 5 evictions: the full record — Dion Mala (Day 9), Rron Isufi (Day 16), Olga Grigorieva (Day 19), Adrian Kalanderi (Day 23), Fatjona Krasniqi (Day 26) and Erik Birko (Day 30), plus the walks of Behare Maksutaj, Valdrina Haziri, Valdet Haziri and Edita Abazi.",
+    metaDesc: "Big Brother VIP Kosova 5 evictions: the full record — seven evicted, most recently Esmeralda Avdo at Prime 14 on 14 December 2026, and five walks, most recently DJ Luckborn on 18 December, which postponed the Prime 15 elimination. 18 housemates remain.",
     factCardsTitle: "Evictions — key facts",
-    factCards: [{"name": "🚪 Exits at a glance", "rows": [["Evicted — 6 Nov (Day 9)", "Dion Mala — fewest save votes of 9 nominees"], ["Walked — 10 Nov (Day 13)", "Behare Maksutaj — family emergency"], ["Evicted — 13 Nov (Day 16)", "Rron Isufi — all housemates faced the vote"], ["Evicted — 16 Nov (Day 19)", "Olga Grigorieva — open televote, fewest favourite votes"], ["Evicted — 20 Nov (Day 23)", "Adrian Kalanderi"], ["Evicted — 23 Nov (Day 26)", "Fatjona Krasniqi"], ["Evicted — 27 Nov (Day 30)", "Erik Birko — six nominees"], ["Walked — 30 Nov / 3 Dec", "Valdrina Haziri (Day 33) · Valdet Haziri (Day 36, health reasons)"], ["Walked — 7 Dec (Day 40)", "Edita Abazi — left at Prime 12 after meeting her son"], ["Prime 13 — 11 Dec (Day 44)", "No exit — Sharr Braina evicted on the vote, then saved by Antoneta Koçi's card"], ["Next eviction", "Next nominations pending"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Eviction nights", "Prime shows — Mondays and Fridays, 21:00"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
+    factCards: [{"name": "🚪 Exits at a glance", "rows": [["Evicted — 6 Nov (Day 9)", "Dion Mala — fewest save votes of 9 nominees"], ["Walked — 10 Nov (Day 13)", "Behare Maksutaj — family emergency"], ["Evicted — 13 Nov (Day 16)", "Rron Isufi — all housemates faced the vote"], ["Evicted — 16 Nov (Day 19)", "Olga Grigorieva — open televote, fewest favourite votes"], ["Evicted — 20 Nov (Day 23)", "Adrian Kalanderi"], ["Evicted — 23 Nov (Day 26)", "Fatjona Krasniqi"], ["Evicted — 27 Nov (Day 30)", "Erik Birko — six nominees"], ["Walked — 30 Nov / 3 Dec", "Valdrina Haziri (Day 33) · Valdet Haziri (Day 36, health reasons)"], ["Walked — 7 Dec (Day 40)", "Edita Abazi — left at Prime 12 after meeting her son"], ["Prime 13 — 11 Dec (Day 44)", "No exit — Sharr Braina evicted on the vote, then saved by Antoneta Koçi's card"], ["Evicted — 14 Dec (Prime 14)", "Esmeralda Avdo"], ["Walked — 18 Dec (Prime 15)", "DJ Luckborn — elimination postponed; Emra entered"], ["Next eviction", "Postponed Prime 15 elimination — next live show, expected Mon 21 Dec (not announced)"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Eviction nights", "Prime shows — Mondays and Fridays, 21:00"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
   },
   {
     slug: "big-brother-vip-kosova-5-winner-prediction",
     image: "/assets/bb-kosova5/cover-prediction.jpg",
     title: "Big Brother VIP Kosova 5 Winner Prediction — Top 5 Contenders | VisitBest",
     h1: "Big Brother VIP Kosova 5 Winner Prediction — The Top 5 Contenders",
-    lead: "No finale date has been announced for Big Brother VIP Kosova 5 — past seasons ran 99 to 106 days, which points to early–mid February 2027 — so any winner prediction has to be built on published evidence, not noise. The hardest evidence available is the show's own Viewers' Favourite votes recorded in the nominations table: Bleon “Nichi” Krasniqi is the only housemate named Viewers' Favourite twice (Day 12 and Day 19). Arlinda Morina was Viewers' Favourite on Day 26 and then won a solo public vote on whether she could stay. Vjollca Haxhiu won the most recent public vote, the captain vote between Days 33 and 36. Anjeza Gubetini was voted to face every regular eviction and has survived every one so far. VisitBest's Top 5 on that evidence: Nichi, Arlinda Morina, Vjollca Haxhiu, Anjeza Gubetini and Akil Varfi. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
+    lead: "No finale date has been announced for Big Brother VIP Kosova 5 — past seasons ran 99 to 106 days, which points to early–mid February 2027 — so any winner prediction has to be built on published evidence, not noise. Eighteen housemates remain from 30 entrants: Esmeralda Avdo was evicted at Prime 14 on 14 December 2026, DJ Luckborn walked on 18 December and the Prime 15 elimination was postponed, and Emrush “Emra” Thaqi entered as a full housemate eligible for the prize. The hardest evidence available is the show's own Viewers' Favourite votes: Bleon “Nichi” Krasniqi is the only housemate named Viewers' Favourite twice (Day 12 and Day 19), Arlinda Morina was Viewers' Favourite on Day 26 and then won a solo public vote on whether she could stay, and Vjollca Haxhiu won the captain vote between Days 33 and 36. The Open Poll below keeps its original options and standings.",
     heroBadge: "BBVK 5 · WINNER PREDICTION · TOP 5",
     leaderNote: "Open Poll leader right now: Nichi — fan votes only, never the official result",
     pollType: "bbvk5",
@@ -2878,11 +2878,11 @@ export const polls = [
   {
     slug: "big-brother-vip-albania-6",
     image: "/assets/bb-albania6/cover-hub.jpg",
-    title: "Big Brother VIP Albania 6 — Premiere 20 December 2026, Host, Format & Countdown | VisitBest",
-    h1: "Big Brother VIP Albania 6 — Premieres Sunday 20 December 2026",
-    lead: "Big Brother VIP Albania 6 is the sixth season of Albania's celebrity Big Brother, on Top Channel. Top Channel's official promo, reported on 4 December 2026, sets the premiere for Sunday 20 December 2026 — a one-off Sunday launch that also marks Top Channel's 25th anniversary — with Ledion Liço back as host, appearing in the promo itself. After premiere night the live Prime shows return to their usual Tuesday and Saturday slots, the prize is €100,000, and the house is carried live around the clock on DigitAlb's two dedicated channels, Big Brother VIP 1 and Big Brother VIP 2. The housemates have NOT been announced: as of 11 December 2026 Top Channel has published no cast list, no commentators and no rule changes, and VisitBest prints no rumoured names. This hub page collects everything that is confirmed, explains the format, and links the contestants page — which becomes the full cast table on premiere night — and the all-time winners page. VisitBest publishes no photos for this pre-launch coverage — the cast is unannounced, so there are no verified portraits to publish — and these pages are text-only rather than risk a wrong face.",
-    heroBadge: "BIG BROTHER VIP ALBANIA 6 · PRE-LAUNCH · PREMIERE 20 DEC 2026",
-    leaderNote: "Open Poll leader right now: Season 2 — Luiz Ejlli's season — fan votes only, never the official result",
+    title: "Big Brother VIP Albania 6 — 15 Housemates Entered, Premiere Cast & Updates | VisitBest",
+    h1: "Big Brother VIP Albania 6 — 15 Housemates Entered on Premiere Night",
+    lead: "Big Brother VIP Albania 6 premiered on Sunday 20 December 2026 at 21:00 on Top Channel, hosted by Ledion Liço, with Arbër Hajdari and Monika Kryemadhi in the opinionists' seats — and 15 housemates entered on premiere night: Albano Bogdo, Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero. Comedian Albano Bogdo entered first and rapper Fero was the last entrant of the night; later entrants in the coming weeks are still possible, as past seasons added housemates as they ran. A premiere-night twist put a rabbit in a box in Anastasia's gift: Renée Refo found it and, Top Channel's official video reports, was declared the first leader of the house — what that leadership carries has not been stated. There was no nomination or eviction on night one. Regular live shows run on Tuesdays and Saturdays, and the Fan Club returns next Sunday at 12:45 with Rozana Radi and Olti Curri. Top Channel has not announced the Season 6 voting method or prize amount, so past-season SMS and app routes on this page are labelled as past-season only. Former housemates who appeared on opening night — including Luiz Ejlli, Olta Gixhari and Egla Ceno — were guests, not contestants, and the names in pre-premiere leaked lists did not enter. The Open Poll below still asks about past seasons; its options and standings are unchanged.",
+    heroBadge: "BIG BROTHER VIP ALBANIA 6 · PREMIERED 20 DEC 2026 · 15 ENTERED",
+    leaderNote: "Open Poll leader right now: Season 2 — Luiz Ejlli's season — fan votes only, never the official result. This poll still asks about past seasons; its options are unchanged after the premiere.",
     pollType: "bbva6",
     question: "Which past Big Brother VIP Albania season was the best so far?",
     textOptions: [{"id": "season-2-luiz-ejlli", "label": "Season 2 (2022–23)", "sub": "Winner Luiz Ejlli · 134 days · 37 housemates"}, {"id": "season-5-selin-bollati", "label": "Season 5 (2025–26)", "sub": "Winner Selin Bollati · 120 days · 39 housemates"}, {"id": "season-4-gjesti-kelmendi", "label": "Season 4 (2024–25)", "sub": "Winner Besart “Gjesti” Kelmendi · 120 days · 38 housemates"}, {"id": "season-1-ilir-shaqiri", "label": "Season 1 (2021–22)", "sub": "Winner Ilir Shaqiri · 137 days · 30 housemates"}, {"id": "season-3-egla-ceno", "label": "Season 3 (2024)", "sub": "Winner Egla Ceno · 134 days · 36 housemates"}],
@@ -2891,18 +2891,18 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Albania 6 pre-launch hub: the confirmed premiere — Sunday 20 December 2026 on Top Channel, host Ledion Liço, Tuesday and Saturday Primes, DigitAlb live channels — the format explained, the Albanian glossary, and the countdown to launch night.",
+    metaDesc: "Big Brother VIP Albania 6 premiered Sunday 20 December 2026 on Top Channel: all 15 premiere-night housemates, host Ledion Liço, opinionists Arbër Hajdari and Monika Kryemadhi, Tuesday and Saturday live shows, and what is still unannounced — voting method and prize.",
     factCardsTitle: "Albania 6 — key facts",
-    factCards: [{"name": "📺 Confirmed for Season 6", "rows": [["Premiere", "Sunday 20 December 2026 — Top Channel (official promo)"], ["Host", "Ledion Liço — appears in the official promo"], ["Prime nights", "Premiere on Sunday, then Tuesdays and Saturdays"], ["Prize", "€100,000 in every past season — Season 6 prize not yet stated"], ["Live channels", "Big Brother VIP 1 and Big Brother VIP 2 on DigitAlb"], ["Special date", "The premiere also marks Top Channel's 25th anniversary"], ["Cast", "NOT announced — no housemate list published as of 9 December 2026"]]}, {"name": "🏆 The franchise so far", "rows": [["Seasons completed", "5 — from October 2021 to April 2026"], ["Winners", "Ilir Shaqiri · Luiz Ejlli · Egla Ceno · Besart “Gjesti” Kelmendi · Selin Bollati"], ["Hosts so far", "Arbana Osmani (Seasons 1–2) · Ledion Liço (Seasons 3–5)"], ["Season length", "120–137 days"], ["Housemates per season", "30–39"]]}],
+    factCards: [{"name": "📺 Confirmed for Season 6", "rows": [["Premiere", "Sunday 20 December 2026, 21:00 — Top Channel"], ["Host", "Ledion Liço — appears in the official promo"], ["Live shows", "Tuesdays and Saturdays after the Sunday premiere"], ["Prize", "Not announced for Season 6 (€100,000 in every past season)"], ["Live channels", "Big Brother VIP 1 and Big Brother VIP 2 on DigitAlb"], ["Special date", "The premiere also marks Top Channel's 25th anniversary"], ["Cast", "15 entered on premiere night, 20 Dec 2026 — Albano Bogdo first, Fero last; later entrants possible"], ["Opinionists", "Arbër Hajdari + Monika Kryemadhi"], ["Fan Club", "Sundays 12:45 from next Sunday — Rozana Radi + Olti Curri"]]}, {"name": "🏆 The franchise so far", "rows": [["Seasons completed", "5 — from October 2021 to April 2026"], ["Winners", "Ilir Shaqiri · Luiz Ejlli · Egla Ceno · Besart “Gjesti” Kelmendi · Selin Bollati"], ["Hosts so far", "Arbana Osmani (Seasons 1–2) · Ledion Liço (Seasons 3–5)"], ["Season length", "120–137 days"], ["Housemates per season", "30–39"]]}],
   },
   {
     slug: "big-brother-vip-albania-6-contestants",
     image: "/assets/bb-albania6/cover-contestants.jpg",
-    title: "Big Brother VIP Albania 6 Contestants — Cast Not Announced Yet | VisitBest",
-    h1: "Big Brother VIP Albania 6 Contestants — Cast To Be Announced",
-    lead: "There is no Big Brother VIP Albania 6 cast list yet — and any site printing one before premiere night is guessing. As of 9 December 2026, Top Channel has NOT announced the housemates for Season 6: the official promo of 4 December 2026 confirmed the premiere date (Sunday 20 December 2026) and host Ledion Liço, and nothing else — no cast, no commentators, no rule changes. VisitBest prints no rumoured names on this page, not even as “reported” names, because none of them is confirmed. The cast is traditionally revealed live on premiere night, as the housemates enter the house one by one — so this page becomes the full contestants table, with every housemate's name and details, on the night of 20 December 2026. Until then, this page explains how and when the cast will be revealed, and what a VIP cast usually looks like: the five completed seasons fielded between 30 and 39 housemates each.",
-    heroBadge: "BBVA 6 · CAST TBA · REVEALED 20 DEC 2026",
-    leaderNote: "Open Poll leader right now: Luiz Ejlli — fan votes only, never the official result",
+    title: "Big Brother VIP Albania 6 Contestants — All 15 Premiere-Night Housemates | VisitBest",
+    h1: "Big Brother VIP Albania 6 Contestants — The 15 Who Entered on Premiere Night",
+    lead: "Fifteen housemates entered Big Brother VIP Albania 6 on premiere night, Sunday 20 December 2026, live on Top Channel with host Ledion Liço: Albano Bogdo, Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero. Albano Bogdo entered first, Fero was the last entrant of the night, and reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi, so this page lists those three without claiming an order. Three housemates are published by first or stage name only — Anastasia, Samo and Fabio — because no surname has been published for them. Renée Refo found the rabbit hidden in Anastasia's gift box and was declared the first leader of the house, Top Channel's official video reports; no nomination or eviction took place on night one. Former housemates at the premiere were guests only, and the pre-premiere leaked names did not enter. Later entrants are still possible. The Open Poll below still asks about past winners; its options and standings are unchanged.",
+    heroBadge: "BBVA 6 · 15 HOUSEMATES ENTERED · PREMIERE 20 DEC 2026",
+    leaderNote: "Open Poll leader right now: Luiz Ejlli — fan votes only, never the official result. This poll still asks about past winners; its options are unchanged after the premiere.",
     pollType: "bbva6",
     question: "Which past winner would you want back in the Big Brother VIP Albania house?",
     textOptions: [{"id": "luiz-ejlli", "label": "Luiz Ejlli", "sub": "Winner, Season 2 (2022–23)", "image": "/assets/bb-albania6/luiz-ejlli.webp"}, {"id": "gjesti-kelmendi", "label": "Besart “Gjesti” Kelmendi", "sub": "Winner, Season 4 (2024–25)", "image": "/assets/bb-albania6/gjesti-kelmendi.webp"}, {"id": "ilir-shaqiri", "label": "Ilir Shaqiri", "sub": "Winner, Season 1 (2021–22)", "image": "/assets/bb-albania6/ilir-shaqiri.webp"}, {"id": "selin-bollati", "label": "Selin Bollati", "sub": "Winner, Season 5 (2025–26)", "image": "/assets/bb-albania6/selin-bollati.webp"}, {"id": "egla-ceno", "label": "Egla Ceno", "sub": "Winner, Season 3 (2024)", "image": "/assets/bb-albania6/egla-ceno.webp" }],
@@ -2911,9 +2911,9 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Albania 6 contestants: the cast has NOT been announced by Top Channel as of 9 December 2026 — no rumoured names, only what is confirmed. The housemates are revealed on premiere night, Sunday 20 December 2026, and this page becomes the full cast table that night.",
+    metaDesc: "Big Brother VIP Albania 6 contestants: all 15 housemates who entered on premiere night, 20 December 2026 — Albano Bogdo first, Fero last — with what each is known for, the rabbit-in-a-box twist and first leader Renée Refo.",
     factCardsTitle: "The cast — key facts",
-    factCards: [{"name": "👥 Cast status — 9 December 2026", "rows": [["Housemates announced", "None — Top Channel has published no cast list"], ["Cast reveal", "Premiere night — Sunday 20 December 2026, live on Top Channel"], ["Host", "Ledion Liço (confirmed in the official promo)"], ["Commentators / opinionists", "Monika Kryemadhi confirmed (her own statement on Top Channel); Arbër Hajdari reported, not confirmed"], ["This page on 20 Dec", "Becomes the full contestants table on premiere night"]]}, {"name": "📺 What past casts looked like", "rows": [["Season 1 (2021–22)", "30 housemates"], ["Season 2 (2022–23)", "37 housemates"], ["Season 3 (2024)", "36 housemates"], ["Season 4 (2024–25)", "38 housemates"], ["Season 5 (2025–26)", "39 housemates"], ["Cast mix", "Celebrities — singers, actors, presenters and other public figures"]]}],
+    factCards: [{"name": "👥 The cast — premiere night, 20 December 2026", "rows": [["Entered premiere night", "15 housemates — Albano Bogdo first, Fero last for the night"], ["Premiere", "Sunday 20 December 2026, 21:00 — Top Channel"], ["Host", "Ledion Liço"], ["Opinionists", "Arbër Hajdari + Monika Kryemadhi — both took their seats on premiere night"], ["First leader", "Renée Refo — found the rabbit in Anastasia's gift box (Top Channel official video; effect not stated)"]]}, {"name": "📺 What past casts looked like", "rows": [["Season 1 (2021–22)", "30 housemates"], ["Season 2 (2022–23)", "37 housemates"], ["Season 3 (2024)", "36 housemates"], ["Season 4 (2024–25)", "38 housemates"], ["Season 5 (2025–26)", "39 housemates"], ["Cast mix", "Celebrities — singers, actors, presenters and other public figures"]]}],
   },
   {
     slug: "big-brother-vip-albania-winners",
@@ -2931,9 +2931,9 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Albania winners: the full S1–S5 table — Ilir Shaqiri, Luiz Ejlli, Egla Ceno, Besart “Gjesti” Kelmendi and Selin Bollati — with dates, days, housemates, runners-up, the €100,000 prize and hosts, plus the Season 6 row (starts 20 December 2026).",
+    metaDesc: "Big Brother VIP Albania winners: the full S1–S5 table — Ilir Shaqiri, Luiz Ejlli, Egla Ceno, Besart “Gjesti” Kelmendi and Selin Bollati — with dates, days, housemates, runners-up, the €100,000 prize and hosts, plus Season 6, which premiered on 20 December 2026 with 15 housemates.",
     factCardsTitle: "Winners — key facts",
-    factCards: [{"name": "🏆 The five winners", "rows": [["Season 1 (2021–22)", "Ilir Shaqiri — runner-up Donald Veshaj"], ["Season 2 (2022–23)", "Luiz Ejlli — runner-up Krist Aliaj Dragot"], ["Season 3 (2024)", "Egla Ceno — runner-up Julian Deda"], ["Season 4 (2024–25)", "Besart “Gjesti” Kelmendi — runner-up Rozana Radi"], ["Season 5 (2025–26)", "Selin Bollati — runner-up Miri Shahini"], ["Season 6", "Starts 20 December 2026 — winner to be decided"]]}, {"name": "📺 The record at a glance", "rows": [["Prize — every season", "€100,000"], ["Longest seasons", "Season 1 — 137 days; Seasons 2 and 3 — 134 days"], ["Biggest cast", "Season 5 — 39 housemates"], ["Hosts", "Arbana Osmani (S1–S2) · Ledion Liço (S3–S5, and S6)"], ["Network", "Top Channel · live on DigitAlb"]]}],
+    factCards: [{"name": "🏆 The five winners", "rows": [["Season 1 (2021–22)", "Ilir Shaqiri — runner-up Donald Veshaj"], ["Season 2 (2022–23)", "Luiz Ejlli — runner-up Krist Aliaj Dragot"], ["Season 3 (2024)", "Egla Ceno — runner-up Julian Deda"], ["Season 4 (2024–25)", "Besart “Gjesti” Kelmendi — runner-up Rozana Radi"], ["Season 5 (2025–26)", "Selin Bollati — runner-up Miri Shahini"], ["Season 6", "Premiered 20 December 2026 — 15 housemates entered; winner to be decided"]]}, {"name": "📺 The record at a glance", "rows": [["Prize — every season", "€100,000"], ["Longest seasons", "Season 1 — 137 days; Seasons 2 and 3 — 134 days"], ["Biggest cast", "Season 5 — 39 housemates"], ["Hosts", "Arbana Osmani (S1–S2) · Ledion Liço (S3–S5, and S6)"], ["Network", "Top Channel · live on DigitAlb"]]}],
   },
   {
     slug: "gran-hermano-vip-9",
@@ -4369,11 +4369,11 @@ export const polls = [
 {
   "slug": "big-brother-vip-albania-6-voting",
   "image": "/assets/bb-albania6/cover-voting.jpg",
-  "title": "Big Brother VIP Albania 6 Voting — Votimi & Televotimi Guide | VisitBest",
-  "h1": "Big Brother VIP Albania 6 Voting (Votimi): Televotimi Guide, Open Poll & How to Vote",
-  "lead": "Big Brother VIP Albania 6 premieres on Sunday 20 December 2026 on Top Channel, with Tuesday and Saturday Prime shows. The Season 6 cast (banorët) had not been officially announced when this page was checked on 12 December, so there is no live official televote to join yet. Vote in the Open Poll below for the past winner with the strongest public support, then use the votimi guide to see how Albanian televotimi has worked, where the diaspora watches, and exactly what still needs Top Channel confirmation for Season 6.",
-  "heroBadge": "VOTIMI · TELEVOTIMI · PREMIERE 20 DECEMBER 2026",
-  "leaderNote": "Luiz Ejlli leads this pre-season Open Poll. It measures VisitBest audience sentiment only and is not the official Big Brother VIP Albania televote.",
+  "title": "Big Brother VIP Albania 6 Voting — Votimi: Season 6 Method Not Announced Yet | VisitBest",
+  "h1": "Big Brother VIP Albania 6 Voting (Votimi) — 15 Housemates In, Official Method Awaited",
+  "lead": "Big Brother VIP Albania 6 premiered on Sunday 20 December 2026 on Top Channel and 15 housemates entered, but Top Channel has not announced the Season 6 voting method — no SMS number, app or voting site for this season has been published, and there was no nomination or eviction on premiere night. Do not send votes to past-season numbers: SMS 56666 and 55099, the My Vodafone app and voto.top-channel.tv are past-season routes, labelled as such below, until Top Channel confirms Season 6 rules. The first nominations and eviction date have not been announced either; the next live show falls on Tuesday 22 December by the Tuesday-and-Saturday schedule, but an eviction that night is unconfirmed. The Open Poll below still asks about past winners; its options and standings are unchanged.",
+  "heroBadge": "VOTIMI · 15 HOUSEMATES IN · SEASON 6 VOTING METHOD NOT ANNOUNCED",
+  "leaderNote": "Luiz Ejlli leads this Open Poll, which still asks about past winners. It measures VisitBest audience sentiment only and is not the official Big Brother VIP Albania televote.",
   "pollType": "bbva6",
   "question": "Which past Big Brother VIP Albania winner had the strongest public support?",
   "textOptions": [
@@ -4419,7 +4419,7 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Big Brother VIP Albania 6 votimi guide: televotimi explained, Open Poll standings, past-season voting routes, diaspora viewing and what is confirmed before the 20 December premiere.",
+  "metaDesc": "Big Brother VIP Albania 6 votimi guide after the 20 December 2026 premiere: 15 housemates in, Season 6 voting method not announced, past-season SMS/app routes labelled, first nomination date awaited, plus the Open Poll.",
   "factCardsTitle": "Big Brother VIP Albania 6 Voting (Votimi) — At a Glance",
   "factCards": [
     {
@@ -4427,7 +4427,7 @@ export const polls = [
       "rows": [
         [
           "Premiere",
-          "Sun 20 Dec 2026 — Top Channel; Prime shows then run on Tuesdays and Saturdays"
+          "Sun 20 Dec 2026, 21:00 — Top Channel; 15 housemates entered; live shows Tue + Sat"
         ],
         [
           "Host",
@@ -4439,12 +4439,12 @@ export const polls = [
       "name": "Status check",
       "rows": [
         [
-          "Cast status",
-          "Not announced — No official Season 6 banorët list had been published at the 12 Dec check"
+          "Cast",
+          "15 entered on premiere night — Albano Bogdo first, Fero last"
         ],
         [
           "Official vote",
-          "Not open yet — No Season 6 televotimi is live before the cast and first nomination"
+          "Season 6 method not announced — no SMS/app/site published; past-season routes only below"
         ]
       ]
     },
@@ -4466,11 +4466,11 @@ export const polls = [
 {
   "slug": "big-brother-vip-albania-6-winner-prediction",
   "image": "/assets/bb-albania6/cover-winner-prediction.jpg",
-  "title": "Big Brother VIP Albania 6 Winner Prediction — Kush Fiton? | VisitBest",
-  "h1": "Big Brother VIP Albania 6 Winner Prediction: Kush Fiton? Open Poll & Early Favourites",
-  "lead": "Kush fiton — who wins Big Brother VIP Albania 6? Nobody can honestly name a Season 6 favourite until Top Channel reveals the banorët, and this page does not invent a cast. Instead, the Open Poll asks which past winner would win again if they returned, while the prediction guide below uses five seasons of evidence — winner profiles, fan armies, diaspora support and Prime-night survival — to show what usually decides the Albanian final.",
-  "heroBadge": "KUSH FITON? · WINNER PREDICTION · CAST TBA",
-  "leaderNote": "Gjesti Kelmendi narrowly leads Luiz Ejlli in this pre-season prediction poll. It is audience sentiment only, not an official result or a confirmed Season 6 cast list.",
+  "title": "Big Brother VIP Albania 6 Winner Prediction — Kush Fiton? The 15 Housemates | VisitBest",
+  "h1": "Big Brother VIP Albania 6 Winner Prediction: Kush Fiton? — 15 Housemates In",
+  "lead": "Kush fiton — who wins Big Brother VIP Albania 6? The race is real now: 15 housemates entered on premiere night, Sunday 20 December 2026 — Albano Bogdo, Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero — with Renée Refo declared first leader after finding the rabbit in Anastasia's gift box, Top Channel's official video reports. No nomination or eviction has taken place yet, the Season 6 prize and voting method are unannounced, and later entrants are still possible, so this page weighs the premiere-night field against five seasons of evidence — winner profiles, fan armies, diaspora support and Prime-night survival. The Open Poll below still asks which past winner would win again; its options and standings are unchanged and will be rebuilt around the Season 6 housemates only on the owner's order.",
+  "heroBadge": "KUSH FITON? · WINNER PREDICTION · 15 HOUSEMATES IN",
+  "leaderNote": "Gjesti Kelmendi narrowly leads Luiz Ejlli in this Open Poll, which still asks about past winners. It is audience sentiment only, not an official result.",
   "pollType": "bbva6",
   "question": "If a past winner returned for Season 6, who would win again?",
   "textOptions": [
@@ -4516,7 +4516,7 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Kush fiton Big Brother VIP Albania 6? Winner prediction Open Poll, past winners, voting-army evidence and what to watch when the Season 6 cast is revealed.",
+  "metaDesc": "Kush fiton Big Brother VIP Albania 6? Winner prediction after the 20 December 2026 premiere: the 15 housemates, first leader Renée Refo, past winners and the fan-army evidence that usually decides the Albanian final.",
   "factCardsTitle": "Big Brother VIP Albania 6 Winner Prediction — At a Glance",
   "factCards": [
     {
@@ -4524,7 +4524,7 @@ export const polls = [
       "rows": [
         [
           "Premiere",
-          "Sun 20 Dec 2026 — Winner prediction becomes cast-based only after the official reveal"
+          "Sun 20 Dec 2026 — 15 housemates entered; Renée Refo first leader (reported)"
         ],
         [
           "Past winners",
@@ -4540,8 +4540,8 @@ export const polls = [
           "Tue + Sat — Nominations and evictions are decided around the Prime shows"
         ],
         [
-          "Cast status",
-          "Not announced — No invented housemates are listed on this page"
+          "Cast",
+          "15 premiere-night housemates; later entrants possible"
         ]
       ]
     },
@@ -4554,7 +4554,7 @@ export const polls = [
         ],
         [
           "Update point",
-          "Cast reveal — Prediction options will be rebuilt around the real Season 6 banorët"
+          "First nominations — date not announced; next live show Tue 22 Dec by schedule"
         ]
       ]
     }
@@ -4563,11 +4563,11 @@ export const polls = [
 {
   "slug": "big-brother-vip-albania-6-evictions",
   "image": "/assets/bb-albania6/cover-evictions.jpg",
-  "title": "Big Brother VIP Albania 6 Evictions — Kush Del? Nominim Guide | VisitBest",
-  "h1": "Big Brother VIP Albania 6 Evictions (Kush Del?): Nominim, Open Poll & Elimination Guide",
-  "lead": "Kush del — who leaves Big Brother VIP Albania 6 first? The honest answer on 12 December is that nobody knows: the Season 6 cast has not been announced and no nominim has taken place. This page tracks the eviction system from the 20 December premiere, explains how nominations and Prime-night eliminations have worked in recent Albanian seasons, and uses a pre-season Open Poll to ask which past winner would survive a first nomination.",
-  "heroBadge": "KUSH DEL? · NOMINIM · EVICTIONS FROM 20 DECEMBER",
-  "leaderNote": "Luiz Ejlli leads the survival poll before Season 6 begins. It is VisitBest audience sentiment only and does not predict an official eviction.",
+  "title": "Big Brother VIP Albania 6 Evictions — Kush Del? No Eviction Yet, 15 In | VisitBest",
+  "h1": "Big Brother VIP Albania 6 Evictions (Kush Del?) — 15 In, First Nominim Awaited",
+  "lead": "Kush del — who leaves Big Brother VIP Albania 6 first? Fifteen housemates entered on premiere night, Sunday 20 December 2026, and nobody has left: there was no nomination or eviction on night one, and the first nominations and eviction date have not been announced. The next live show falls on Tuesday 22 December by the Tuesday-and-Saturday schedule, but whether an eviction happens that night is unconfirmed. Renée Refo was declared first leader of the house after finding the rabbit in Anastasia's gift box, Top Channel's official video reports — what that leadership carries, including any effect on nominations, has not been stated. This page tracks every confirmed departure from the first nominim, and explains how nominations and Prime-night eliminations have worked in recent Albanian seasons. The Open Poll below still asks about past winners; its options and standings are unchanged.",
+  "heroBadge": "KUSH DEL? · NOMINIM · 15 IN · NO EVICTION YET",
+  "leaderNote": "Luiz Ejlli leads the survival poll, which still asks about past winners. It is VisitBest audience sentiment only and does not predict an official eviction.",
   "pollType": "bbva6",
   "question": "Which past winner would survive a first Big Brother VIP Albania nomination?",
   "textOptions": [
@@ -4613,7 +4613,7 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Kush del from Big Brother VIP Albania 6? Evictions and nominim guide, Prime-night schedule, past-season pattern and the live elimination table from 20 December.",
+  "metaDesc": "Kush del from Big Brother VIP Albania 6? Evictions and nominim guide after the 20 December 2026 premiere: 15 housemates in, no eviction yet, first nomination date awaited, and the live elimination table.",
   "factCardsTitle": "Big Brother VIP Albania 6 Evictions (Kush Del?) — At a Glance",
   "factCards": [
     {
@@ -4621,7 +4621,7 @@ export const polls = [
       "rows": [
         [
           "Premiere",
-          "Sun 20 Dec 2026 — First evictions can only follow the first official nominim"
+          "Sun 20 Dec 2026 — 15 entered; no nomination or eviction on night one"
         ],
         [
           "Prime nights",
@@ -4633,8 +4633,8 @@ export const polls = [
       "name": "Status check",
       "rows": [
         [
-          "Cast status",
-          "Not announced — No Season 6 eviction table can be filled before the reveal"
+          "Cast",
+          "15 premiere-night housemates; nobody has left"
         ],
         [
           "Nominim",
@@ -4647,7 +4647,7 @@ export const polls = [
       "rows": [
         [
           "Live table",
-          "From premiere — Each confirmed departure will be added with date and Prime number"
+          "Each confirmed departure will be added with date and Prime number"
         ],
         [
           "Official vote",
@@ -5723,8 +5723,8 @@ export const polls = [
   "image": "/assets/bb-kosova5/cover-voting.jpg",
   "title": "Big Brother VIP Kosova 5 Voting Tally — Klasifikimi Sot, Ranking Today | VisitBest",
   "h1": "Big Brother VIP Kosova 5 Voting Tally — Klasifikimi i Votimit Sot",
-  "lead": "The live tally board for Big Brother VIP Kosova 5: the Prime 13 six ranked by save votes in the VisitBest Open Poll, Nichi leading and Sharr Braina last — exactly how the official vote fell before Antoneta's card reversed his eviction. 18 housemates remain; next nominations pending. Klan Kosova publishes no live percentages.",
-  "heroBadge": "BBVK 5 · KLASIFIKIMI · PRIME 13 TALLY",
+  "lead": "The tally board for Big Brother VIP Kosova 5 still ranks the Prime 13 six by save votes in the VisitBest Open Poll, Nichi leading and Sharr Braina last — exactly how the official vote fell before Antoneta's card reversed his eviction. Since then Esmeralda Avdo was evicted at Prime 14 on 14 December 2026, DJ Luckborn walked on 18 December and the Prime 15 elimination was postponed, and Emra entered; 18 housemates remain. The poll's options and standings are unchanged. Klan Kosova publishes no live percentages.",
+  "heroBadge": "BBVK 5 · KLASIFIKIMI · PRIME 13 TALLY · PRIME 15 POSTPONED",
   "leaderNote": "Nichi leads the tally — fan votes only, never the official Klan Kosova result. Sharr was last here and last in the official vote, then saved by Antoneta's card.",
   "pollType": "bbvk5",
   "question": "Who leads the save tally in Big Brother VIP Kosova 5 today?",
@@ -5780,7 +5780,7 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Big Brother VIP Kosova 5 voting tally and klasifikimi today: Nichi leads the Prime 13 six ahead of Shqiponja and Anjeza, Sharr last before Antoneta's card saved him, in the VisitBest Open Poll.",
+  "metaDesc": "Big Brother VIP Kosova 5 voting tally and klasifikimi: Nichi leads the Prime 13 six ahead of Shqiponja and Anjeza, Sharr last before Antoneta's card saved him — unchanged after Esmeralda's eviction and the postponed Prime 15 elimination.",
   "factCardsTitle": "📊 The Tally at a Glance",
   "factCards": [
     {
@@ -6009,100 +6009,100 @@ export const polls = [
 {
     slug: "festivali-i-kenges-65",
     image: "/assets/bb-fik65/cover-hub.jpg",
-    title: "Festivali i Këngës 65 — Night 1 Finalists, Këngët, Finalja 20 Dhjetor & Votimi | VisitBest",
-    h1: "Festivali i Këngës 65 — Night 1 Done: 8 Finalists Through, Finalja 20 Dhjetor",
-    lead: "Festivali i Këngës 65 — Fest 65 — runs from Thursday 17 to Sunday 20 December 2026 at the Palace of Congresses (Pallati i Kongreseve) in Tirana, and on Sunday night Albania will know who represents it at Eurovision 2027 in Burgas, Bulgaria. Semi-final 1 was held on Thursday 17 December: 14 songs performed and the jury chose 8 finalists for the Grand Final — Algert Sala (“Ika”), Ana Bushgjokaj (“Zani i jetës”), Ardit Çuni (“Çike”), Auron Deva & DJ Sardi (“Bashkë”), Chip Deva (“Merre me mend”), Michela Paluca (“Kjo isha unë”), Orgesa Zaimi (“Hile”) and Xhon Jesku (“Grua”). Semi-final 2 on Friday 18 December chose the other 8 finalists — Kejsi Tola, Arsi Bako, Vanesa Sono, Djemtë e Detit, Eldis Arrnjeti, Gigliola Haveriku, Herva Novaku and Ardita Meni & Josif Gjipali — so 16 acts contest the Grand Final; Saturday 19 December is Nostalgia Night, honouring past winners, authors and poets; and the Grand Final starts at 21:00 CET on Sunday 20 December, decided by jury plus televote. Andri Xhahu, Eva Murati and Besard Jacaj host all four nights, Alfred Kaçinari and Shpëtim Saraçi are the artistic directors, and the RTSH symphony orchestra plays live. This hub carries the whole festival: every këngë and artist, how the votimi works, and who is favourite to be the fituesi.",
-    heroBadge: "FEST 65 · NIGHT 1: 8 FINALISTS THROUGH · FINALJA E DIEL 20 DHJETOR 21:00 · RTSH",
-    leaderNote: "Kejsi Tola leads this Open Poll — the name-recognition favourite and Albania’s Eurovision 2009 singer — and sings in Semi-final 2 on Friday 18 December. Auron Deva & DJ Sardi, Orgesa Zaimi, Ardit Çuni and Algert Sala are already through to the Grand Final from Night 1. Fan votes only; the official result combines jury and public voting.",
+    title: "Festivali i Këngës 65 — Auron Deva & DJ Sardi Win with “Bashkë”, 107 Points | VisitBest",
+    h1: "Festivali i Këngës 65 — Auron Deva & DJ Sardi Win, Albania to Eurovision 2027",
+    lead: "Auron Deva & DJ Sardi won Festivali i Këngës 65 with “Bashkë” on Sunday 20 December 2026 at Pallati i Kongreseve in Tirana, scoring 107 points — 51 from the jury and 56 from the televote, topping both halves of a 60% jury / 40% public vote. Ardit Çuni finished second with “Çike” on 86 points and Kejsi Tola third with “Ndizen yjet” on 82. The winners represent Albania at Eurovision 2027 in Burgas, in a semi-final on 11 or 13 May 2027. Fest 65 ran from Thursday 17 to Sunday 20 December 2026 at the Palace of Congresses (Pallati i Kongreseve) in Tirana: two semi-finals chose 16 finalists, Saturday 19 December was Nostalgia Night, and the Grand Final decided Albania's Eurovision 2027 entrant. Andri Xhahu, Eva Murati and Besard Jacaj hosted all four nights, Alfred Kaçinari and Shpëtim Saraçi were the artistic directors, and the RTSH symphony orchestra played live. This hub carries the whole festival: the full final table, every këngë and artist, and how the votimi decided it.",
+    heroBadge: "FEST 65 · FITUESI: AURON DEVA & DJ SARDI · “BASHKË” · 107 POINTS",
+    leaderNote: "Kejsi Tola still leads this Open Poll as voted — she finished third in the official final on 82 points, behind winners Auron Deva & DJ Sardi (107) and Ardit Çuni (86). The poll keeps its original options and standings. Fan votes only; the official result was 60% jury, 40% public.",
     pollType: "fik65",
-    question: "Kush fiton Fest 65 — who should win Festivali i Këngës 65?",
+    question: "Kush fiton Fest 65 — who was your favourite Festivali i Këngës 65 act?",
     textOptions: [
-      { id: "kejsi-tola", label: "Kejsi Tola", sub: "“Ndizen yjet” · won FiK 47, sang for Albania at Eurovision 2009", image: "/assets/bb-fik65/kejsi-tola.webp" },
-      { id: "auron-deva-dj-sardi", label: "Auron Deva & DJ Sardi", sub: "“Bashkë” · fan-jury favourite, lyrics by Anxhela Peristeri", image: "/assets/bb-fik65/auron-deva-dj-sardi.webp" },
-      { id: "djemte-e-detit", label: "Djemtë e Detit", sub: "“Udhë e pafund” · veteran rock band, FiK 63 finalists", image: "/assets/bb-fik65/djemte-e-detit.webp" },
-      { id: "orgesa-zaimi", label: "Orgesa Zaimi", sub: "“Hile” · co-written by Ronela Hajati, Eurovision 2022", image: "/assets/bb-fik65/orgesa-zaimi.webp" },
-      { id: "ardit-cuni", label: "Ardit Çuni", sub: "“Çike” · 7th at FiK 63 with “Amanë”", image: "/assets/bb-fik65/ardit-cuni.webp" },
-      { id: "arsi-bako", label: "Arsi Bako", sub: "“Kurajo” · direct place as Festivali i Pranverës winner", image: "/assets/bb-fik65/arsi-bako.webp" },
-      { id: "martina-serreqi", label: "Martina Serreqi", sub: "“Flasin” · returns after FiK 63, lyrics by Algert Sala", image: "/assets/bb-fik65/martina-serreqi.webp" },
-      { id: "algert-sala", label: "Algert Sala", sub: "“Ika” · 11th at FiK 63, also wrote Martina Serreqi lyrics", image: "/assets/bb-fik65/algert-sala.webp" }
+      { id: "kejsi-tola", label: "Kejsi Tola", sub: "3rd in the final · won FiK 47, sang for Albania at Eurovision 2009 · “Ndizen yjet”, 82 points", image: "/assets/bb-fik65/kejsi-tola.webp" },
+      { id: "auron-deva-dj-sardi", label: "Auron Deva & DJ Sardi", sub: "Winner · “Bashkë” · 107 points (51 jury + 56 televote)", image: "/assets/bb-fik65/auron-deva-dj-sardi.webp" },
+      { id: "djemte-e-detit", label: "Djemtë e Detit", sub: "5th in the final · “Udhë e pafund” · 37 points", image: "/assets/bb-fik65/djemte-e-detit.webp" },
+      { id: "orgesa-zaimi", label: "Orgesa Zaimi", sub: "8th in the final · “Hile” · 26 points", image: "/assets/bb-fik65/orgesa-zaimi.webp" },
+      { id: "ardit-cuni", label: "Ardit Çuni", sub: "2nd in the final · “Çike” · 86 points", image: "/assets/bb-fik65/ardit-cuni.webp" },
+      { id: "arsi-bako", label: "Arsi Bako", sub: "11th in the final · “Kurajo” · 16 points", image: "/assets/bb-fik65/arsi-bako.webp" },
+      { id: "martina-serreqi", label: "Martina Serreqi", sub: "Did not reach the Grand Final · “Flasin”", image: "/assets/bb-fik65/martina-serreqi.webp" },
+      { id: "algert-sala", label: "Algert Sala", sub: "7th in the final · “Ika” · 27 points", image: "/assets/bb-fik65/algert-sala.webp" }
     ],
     voteDistribution: { "kejsi-tola": 9240, "auron-deva-dj-sardi": 8610, "djemte-e-detit": 6980, "orgesa-zaimi": 6540, "ardit-cuni": 6120, "arsi-bako": 5870, "martina-serreqi": 5230, "algert-sala": 4760 },
     dangerIds: [],
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Festivali i Këngës 65 hub: Night 1 jury chose 8 finalists — Algert Sala, Ana Bushgjokaj, Ardit Çuni, Auron Deva & DJ Sardi, Chip Deva, Michela Paluca, Orgesa Zaimi, Xhon Jesku. 16 finalists confirmed after Semi-final 2 on 18 December, Nostalgia Night 19 December, Grand Final 20 December 2026 in Tirana for Eurovision 2027.",
+    metaDesc: "Festivali i Këngës 65 result: Auron Deva & DJ Sardi won with “Bashkë” on 107 points (51 jury + 56 televote) in the Grand Final on 20 December 2026 in Tirana — Ardit Çuni second on 86, Kejsi Tola third on 82 — and represent Albania at Eurovision 2027 in Burgas.",
     factCardsTitle: "Fest 65 — At a Glance",
     factCards: [
-      { name: "The festival", rows: [["Semi-final 1", "Thursday 17 December 2026 — 14 songs; jury chose 8 finalists"], ["Semi-final 2", "Friday 18 December 2026 — remaining 14 songs"], ["Nostalgia Night", "Saturday 19 December 2026 — past winners, authors and poets honoured"], ["Grand Final", "Sunday 20 December 2026, 21:00 CET — winner to Eurovision 2027, Burgas"]] },
+      { name: "The festival", rows: [["Semi-final 1", "Thursday 17 December 2026 — 14 songs; jury chose 8 finalists"], ["Semi-final 2", "Friday 18 December 2026 — remaining 14 songs"], ["Nostalgia Night", "Saturday 19 December 2026 — past winners, authors and poets honoured"], ["Grand Final", "Sunday 20 December 2026 — Auron Deva & DJ Sardi won with “Bashkë”, 107 points; to Eurovision 2027, Burgas"]] },
       { name: "The team", rows: [["Hosts", "Andri Xhahu, Eva Murati and Besard Jacaj — all four nights"], ["Artistic directors", "Alfred Kaçinari & Shpëtim Saraçi"], ["Venue / broadcaster", "Palace of Congresses, Tirana · RTSH, live orchestra"], ["Songs", "28 entries, all in Albanian, unpublished, maximum 4 minutes"]] },
-      { name: "The vote", rows: [["Winner chosen by", "Jury + public voting combined — exact split to be confirmed by RTSH"], ["Night 1 result", "Jury chose 8 finalists on 17 December; Semi-final 2 on 18 December"], ["New rule", "AI-created songs banned — entries must be original works"]] }
+      { name: "The vote", rows: [["Winner chosen by", "60% jury + 40% public — Auron Deva & DJ Sardi topped both (51 + 56 = 107)"], ["Result", "1 Auron Deva & DJ Sardi 107 · 2 Ardit Çuni 86 · 3 Kejsi Tola 82"], ["New rule", "AI-created songs banned — entries must be original works"]] }
     ]
   },
 {
     slug: "festivali-i-kenges-65-voting",
     image: "/assets/bb-fik65/cover-voting.jpg",
-    title: "Festivali i Këngës 65 Votimi — How to Vote, Jury & Televote Split | VisitBest",
-    h1: "Votimi Fest 65 — How the Jury and Public Vote Decide the Fituesi",
-    lead: "How do you vote in Festivali i Këngës 65? Updated 18 December 2026: Semi-final 1 was decided by the jury on Thursday 17 December, when 14 songs performed at the Palace of Congresses in Tirana and 8 finalists were chosen for the Grand Final on Sunday 20 December. For the final, RTSH has confirmed that the winner will be chosen by a combination of jury and public voting (jury plus televote) — the exact split and channels are as announced by RTSH. That matters, because the last two editions changed the rules twice: FiK 63 introduced diaspora voting with a 50/50 jury-public split, and FiK 64 planned a worldwide app vote, then withheld it on day one and decided the final by jury plus SMS from Albania and Kosovo. Semi-final 2, with the remaining 14 songs, is on Friday 18 December. This page separates what is confirmed for Fest 65, what happened in 2024 and 2025, and exactly what to watch for — with our free Open Poll of the eight leading contenders on top, open from anywhere in the world.",
-    heroBadge: "VOTIMI · NIGHT 1 JURY: 8 FINALISTS THROUGH · JURIA + TELEVOTIMI · FINALJA 20 DHJETOR 21:00",
-    leaderNote: "Kejsi Tola leads this Open Poll of the leading contenders — fan votes only, free and worldwide; she qualified from Semi-final 2 on 18 December. Auron Deva & DJ Sardi, Orgesa Zaimi, Ardit Çuni and Algert Sala are through to the Grand Final from Night 1. The official Fest 65 final combines jury and public voting.",
+    title: "Festivali i Këngës 65 Votimi — Result: 60% Jury, 40% Public, “Bashkë” Tops Both | VisitBest",
+    h1: "Votimi Fest 65 — The Result: “Bashkë” Topped Jury and Televote",
+    lead: "The Festivali i Këngës 65 vote is decided: Auron Deva & DJ Sardi won Festivali i Këngës 65 with “Bashkë” on Sunday 20 December 2026 at Pallati i Kongreseve in Tirana, scoring 107 points — 51 from the jury and 56 from the televote, topping both halves of a 60% jury / 40% public vote. Ardit Çuni finished second with “Çike” on 86 points and Kejsi Tola third with “Ndizen yjet” on 82. The winners represent Albania at Eurovision 2027 in Burgas, in a semi-final on 11 or 13 May 2027. This votimi guide explains how the 60/40 jury-public split produced that result, how FiK 63 and FiK 64 voting worked before it, and keeps the free Open Poll — whose options and standings are unchanged — clearly separate from the official vote.",
+    heroBadge: "VOTIMI · RESULT: AURON DEVA & DJ SARDI 107 · 51 JURY + 56 TELEVOTE",
+    leaderNote: "Kejsi Tola still leads this Open Poll as voted — the official final put her third on 82 points, behind Auron Deva & DJ Sardi (107) and Ardit Çuni (86). The poll keeps its original options and standings. Fan votes only, free and worldwide.",
     pollType: "fik65",
-    question: "Votimi — which Fest 65 song gets your vote?",
+    question: "Votimi — which Fest 65 song was your favourite?",
     textOptions: [
-      { id: "kejsi-tola", label: "Kejsi Tola", sub: "“Ndizen yjet” (The stars light up) · Night 2 opener", image: "/assets/bb-fik65/kejsi-tola.webp" },
-      { id: "auron-deva-dj-sardi", label: "Auron Deva & DJ Sardi", sub: "“Bashkë” (Together) · Night 1, fan-jury favourite", image: "/assets/bb-fik65/auron-deva-dj-sardi.webp" },
-      { id: "orgesa-zaimi", label: "Orgesa Zaimi", sub: "“Hile” (Trick) · Night 1, most press attention", image: "/assets/bb-fik65/orgesa-zaimi.webp" },
-      { id: "djemte-e-detit", label: "Djemtë e Detit", sub: "“Udhë e pafund” (Endless journey) · Night 2 rock veterans", image: "/assets/bb-fik65/djemte-e-detit.webp" },
-      { id: "ardit-cuni", label: "Ardit Çuni", sub: "“Çike” (Girl) · Night 1, FiK 63 finalist", image: "/assets/bb-fik65/ardit-cuni.webp" },
-      { id: "arsi-bako", label: "Arsi Bako", sub: "“Kurajo” (Courage) · Night 2, spring-festival winner", image: "/assets/bb-fik65/arsi-bako.webp" },
-      { id: "martina-serreqi", label: "Martina Serreqi", sub: "“Flasin” (They talk) · Night 2", image: "/assets/bb-fik65/martina-serreqi.webp" },
-      { id: "algert-sala", label: "Algert Sala", sub: "“Ika” (I left) · Night 1 returnee", image: "/assets/bb-fik65/algert-sala.webp" }
+      { id: "kejsi-tola", label: "Kejsi Tola", sub: "3rd in the final · Night 2 opener · “Ndizen yjet”, 82 points", image: "/assets/bb-fik65/kejsi-tola.webp" },
+      { id: "auron-deva-dj-sardi", label: "Auron Deva & DJ Sardi", sub: "Winner · “Bashkë” · 107 points (51 jury + 56 televote)", image: "/assets/bb-fik65/auron-deva-dj-sardi.webp" },
+      { id: "orgesa-zaimi", label: "Orgesa Zaimi", sub: "8th in the final · “Hile” · 26 points", image: "/assets/bb-fik65/orgesa-zaimi.webp" },
+      { id: "djemte-e-detit", label: "Djemtë e Detit", sub: "5th in the final · “Udhë e pafund” · 37 points", image: "/assets/bb-fik65/djemte-e-detit.webp" },
+      { id: "ardit-cuni", label: "Ardit Çuni", sub: "2nd in the final · “Çike” · 86 points", image: "/assets/bb-fik65/ardit-cuni.webp" },
+      { id: "arsi-bako", label: "Arsi Bako", sub: "11th in the final · “Kurajo” · 16 points", image: "/assets/bb-fik65/arsi-bako.webp" },
+      { id: "martina-serreqi", label: "Martina Serreqi", sub: "Did not reach the Grand Final · “Flasin”", image: "/assets/bb-fik65/martina-serreqi.webp" },
+      { id: "algert-sala", label: "Algert Sala", sub: "7th in the final · “Ika” · 27 points", image: "/assets/bb-fik65/algert-sala.webp" }
     ],
     voteDistribution: { "kejsi-tola": 8870, "auron-deva-dj-sardi": 8340, "orgesa-zaimi": 6710, "djemte-e-detit": 6490, "ardit-cuni": 5980, "arsi-bako": 5640, "martina-serreqi": 5120, "algert-sala": 4610 },
     dangerIds: [],
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Festivali i Këngës 65 votimi guide, updated 18 December 2026: Night 1 jury chose 8 finalists; Grand Final on 20 December decided by jury plus televote — plus how FiK 63 and FiK 64 voting worked and the free Open Poll.",
+    metaDesc: "Festivali i Këngës 65 votimi result: the Grand Final on 20 December 2026 was decided 60% jury, 40% public — Auron Deva & DJ Sardi topped both with 51 jury and 56 televote points for 107, ahead of Ardit Çuni (86) and Kejsi Tola (82).",
     factCardsTitle: "The Fest 65 Vote — At a Glance",
     factCards: [
-      { name: "Confirmed for Fest 65", rows: [["Winner chosen by", "Jury + public voting combined"], ["Exact split", "Not yet published by RTSH (12 December check)"], ["Channels", "SMS / app / online — not yet announced"], ["Who can vote", "Albania-only vs diaspora — not yet announced"]] },
+      { name: "The Fest 65 result", rows: [["Winner chosen by", "60% jury + 40% public"], ["Exact split", "60% jury / 40% public — winners topped both halves (51 jury + 56 televote)"], ["Result", "Auron Deva & DJ Sardi 107 · Ardit Çuni 86 · Kejsi Tola 82"], ["Grand Final", "Sunday 20 December 2026, Pallati i Kongreseve, Tirana"]] },
       { name: "How it worked before", rows: [["FiK 63 (2024)", "50% jury + 50% public; diaspora voting introduced"], ["FiK 64 (2025) planned", "50% jury / 25% regional televote / 25% worldwide app vote"], ["FiK 64 actual final", "50% seven-member jury + 50% SMS vote from Albania and Kosovo"], ["FiK 64 qualifiers", "Jury-only, including 5 newcomer places"]] },
-      { name: "Festival week", rows: [["Semi-finals", "Night 1 done 17 December (8 jury finalists); Night 2 on 18 December, remaining 14 songs"], ["Grand Final", "Sunday 20 December 2026, 21:00 CET, RTSH"], ["Prize", "Represent Albania at Eurovision 2027 in Burgas, Bulgaria"]] }
+      { name: "Festival week", rows: [["Semi-finals", "Night 1 done 17 December (8 jury finalists); Night 2 on 18 December, remaining 14 songs"], ["Grand Final", "Sunday 20 December 2026, RTSH — Auron Deva & DJ Sardi won"], ["Prize", "Auron Deva & DJ Sardi represent Albania at Eurovision 2027 in Burgas (semi 11 or 13 May)"]] }
     ]
   },
 {
     slug: "festivali-i-kenges-65-winner-prediction",
     image: "/assets/bb-fik65/cover-winner-prediction.jpg",
-    title: "Festivali i Këngës 65 Fituesi — Kush Fiton? Favourites & Prediction | VisitBest",
-    h1: "Kush Fiton Fest 65? — Favourites, Fan Juries and the Winner Prediction",
-    lead: "Kush fiton — who wins Festivali i Këngës 65? Updated 18 December 2026: Semi-final 1 is done. On Thursday 17 December the jury chose 8 finalists from the first 14 songs — Algert Sala (“Ika”), Ana Bushgjokaj (“Zani i jetës”), Ardit Çuni (“Çike”), Auron Deva & DJ Sardi (“Bashkë”), Chip Deva (“Merre me mend”), Michela Paluca (“Kjo isha unë”), Orgesa Zaimi (“Hile”) and Xhon Jesku (“Grua”) — so Auron Deva & DJ Sardi, Orgesa Zaimi, Ardit Çuni and Algert Sala are already in the Grand Final on Sunday 20 December. Kejsi Tola, who won this festival in 2008 and sang Carry Me in Your Dreams at Eurovision 2009, qualified from Semi-final 2 on Friday 18 December, alongside Arsi Bako, Vanesa Sono, Djemtë e Detit, Eldis Arrnjeti, Gigliola Haveriku, Herva Novaku and Ardita Meni & Josif Gjipali — 16 finalists in all. The Grand Final is decided by jury plus televote, and the winner represents Albania at Eurovision 2027. This page weighs the evidence honestly, with our seeded Open Poll on top — options and standings unchanged.",
-    heroBadge: "KUSH FITON? · NIGHT 1 DONE: AURON DEVA & DJ SARDI THROUGH · KEJSI TOLA SINGS NIGHT 2 · FINALJA 20 DHJETOR",
-    leaderNote: "Kejsi Tola leads this winner-prediction Open Poll, as she leads the early prediction market — fan votes only. She sings in Semi-final 2 on 18 December; Auron Deva & DJ Sardi, Orgesa Zaimi, Ardit Çuni and Algert Sala are already through to the Grand Final from Night 1.",
+    title: "Festivali i Këngës 65 Fituesi — Auron Deva & DJ Sardi Win, Prediction Revisited | VisitBest",
+    h1: "Kush Fiton Fest 65? — Auron Deva & DJ Sardi, and How the Prediction Landed",
+    lead: "Kush fiton — who won Festivali i Këngës 65? Auron Deva & DJ Sardi won Festivali i Këngës 65 with “Bashkë” on Sunday 20 December 2026 at Pallati i Kongreseve in Tirana, scoring 107 points — 51 from the jury and 56 from the televote, topping both halves of a 60% jury / 40% public vote. Ardit Çuni finished second with “Çike” on 86 points and Kejsi Tola third with “Ndizen yjet” on 82. The winners represent Albania at Eurovision 2027 in Burgas, in a semi-final on 11 or 13 May 2027. The pre-final favourite Kejsi Tola finished third and the fan-jury favourites won, so this page revisits the prediction evidence — market, fan juries and press attention — against the result. The Open Poll keeps its original options and standings; only its question now asks who deserved to win.",
+    heroBadge: "KUSH FITON? · FITUESI: AURON DEVA & DJ SARDI · “BASHKË” · 107 POINTS",
+    leaderNote: "Kejsi Tola still leads this Open Poll as voted — the favourite finished third in the official final on 82 points, while fan-jury favourites Auron Deva & DJ Sardi won on 107. The poll keeps its original options and standings. Fan votes only.",
     pollType: "fik65",
-    question: "Kush fiton — who will win Festivali i Këngës 65?",
+    question: "Kush fiton — who deserved to win Festivali i Këngës 65?",
     textOptions: [
-      { id: "kejsi-tola", label: "Kejsi Tola", sub: "“Ndizen yjet” · prediction-market leader, Eurovision 2009 singer", image: "/assets/bb-fik65/kejsi-tola.webp" },
-      { id: "auron-deva-dj-sardi", label: "Auron Deva & DJ Sardi", sub: "“Bashkë” · three fan-jury 12s, Peristeri lyrics", image: "/assets/bb-fik65/auron-deva-dj-sardi.webp" },
-      { id: "djemte-e-detit", label: "Djemtë e Detit", sub: "“Udhë e pafund” · rock veterans, jury-friendly live band", image: "/assets/bb-fik65/djemte-e-detit.webp" },
-      { id: "orgesa-zaimi", label: "Orgesa Zaimi", sub: "“Hile” · Ronela Hajati co-write, press favourite", image: "/assets/bb-fik65/orgesa-zaimi.webp" },
-      { id: "ardit-cuni", label: "Ardit Çuni", sub: "“Çike” · proven FiK finalist, 7th in 2024", image: "/assets/bb-fik65/ardit-cuni.webp" },
-      { id: "arsi-bako", label: "Arsi Bako", sub: "“Kurajo” · won the revived spring festival for his place", image: "/assets/bb-fik65/arsi-bako.webp" },
-      { id: "martina-serreqi", label: "Martina Serreqi", sub: "“Flasin” · fan-jury top-10 regular", image: "/assets/bb-fik65/martina-serreqi.webp" },
-      { id: "algert-sala", label: "Algert Sala", sub: "“Ika” · songwriter-artist, FiK 63 finalist", image: "/assets/bb-fik65/algert-sala.webp" }
+      { id: "kejsi-tola", label: "Kejsi Tola", sub: "3rd in the final · prediction-market leader, Eurovision 2009 singer · “Ndizen yjet”, 82 points", image: "/assets/bb-fik65/kejsi-tola.webp" },
+      { id: "auron-deva-dj-sardi", label: "Auron Deva & DJ Sardi", sub: "Winner · “Bashkë” · 107 points (51 jury + 56 televote)", image: "/assets/bb-fik65/auron-deva-dj-sardi.webp" },
+      { id: "djemte-e-detit", label: "Djemtë e Detit", sub: "5th in the final · “Udhë e pafund” · 37 points", image: "/assets/bb-fik65/djemte-e-detit.webp" },
+      { id: "orgesa-zaimi", label: "Orgesa Zaimi", sub: "8th in the final · “Hile” · 26 points", image: "/assets/bb-fik65/orgesa-zaimi.webp" },
+      { id: "ardit-cuni", label: "Ardit Çuni", sub: "2nd in the final · “Çike” · 86 points", image: "/assets/bb-fik65/ardit-cuni.webp" },
+      { id: "arsi-bako", label: "Arsi Bako", sub: "11th in the final · “Kurajo” · 16 points", image: "/assets/bb-fik65/arsi-bako.webp" },
+      { id: "martina-serreqi", label: "Martina Serreqi", sub: "Did not reach the Grand Final · “Flasin”", image: "/assets/bb-fik65/martina-serreqi.webp" },
+      { id: "algert-sala", label: "Algert Sala", sub: "7th in the final · “Ika” · 27 points", image: "/assets/bb-fik65/algert-sala.webp" }
     ],
     voteDistribution: { "kejsi-tola": 9610, "auron-deva-dj-sardi": 8920, "djemte-e-detit": 7210, "orgesa-zaimi": 6890, "ardit-cuni": 6340, "arsi-bako": 6010, "martina-serreqi": 5480, "algert-sala": 4990 },
     dangerIds: [],
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Festivali i Këngës 65 winner prediction, updated 18 December 2026: Night 1 jury put Auron Deva & DJ Sardi, Orgesa Zaimi, Ardit Çuni and Algert Sala into the Grand Final; Kejsi Tola qualified from Semi-final 2 on 18 December — kush fiton on 20 December 2026?",
+    metaDesc: "Festivali i Këngës 65 winner: Auron Deva & DJ Sardi won with “Bashkë” on 107 points on 20 December 2026, ahead of Ardit Çuni (86) and pre-final favourite Kejsi Tola (82) — the prediction evidence revisited.",
     factCardsTitle: "The Fituesi Race — At a Glance",
     factCards: [
-      { name: "The evidence so far", rows: [["Prediction market", "Kejsi Tola ~23%, Djemtë e Detit ~9%, Auron Deva & DJ Sardi ~7% (thin market, 12 Dec)"], ["Fan juries", "Auron Deva & DJ Sardi and Kejsi Tola collect the most 12s"], ["Press attention", "Kejsi Tola, Orgesa Zaimi, Ardit Çuni, Djemtë e Detit"], ["Night 1", "8 finalists through on 17 December; Kejsi Tola sings Night 2, 18 December"]] },
+      { name: "The evidence, revisited", rows: [["Prediction market", "Kejsi Tola ~23%, Djemtë e Detit ~9%, Auron Deva & DJ Sardi ~7% (thin market, 12 Dec)"], ["Fan juries", "Auron Deva & DJ Sardi and Kejsi Tola collect the most 12s"], ["Press attention", "Kejsi Tola, Orgesa Zaimi, Ardit Çuni, Djemtë e Detit"], ["Result", "Auron Deva & DJ Sardi won on 107; favourite Kejsi Tola third on 82"]] },
       { name: "Recent winners", rows: [["FiK 64 (2025)", "Alis — “Nân”, won jury and public vote; 13th at Eurovision 2026"], ["FiK 63 (2024)", "Shkodra Elektronike — “Zjerm”; 8th at Eurovision 2025, 218 points"], ["Albania's best", "Rona Nishliu, 5th in 2012 with “Suus”"]] },
-      { name: "The decider", rows: [["Grand Final", "Sunday 20 December 2026, 21:00 CET"], ["Vote", "Jury + public combined; exact split to be confirmed"], ["Prize", "Albania's Eurovision 2027 ticket to Burgas, Bulgaria"]] }
+      { name: "The decider", rows: [["Grand Final", "Sunday 20 December 2026 — Auron Deva & DJ Sardi, “Bashkë”, 107 points"], ["Vote", "60% jury + 40% public; winners topped both halves"], ["Prize", "Albania's Eurovision 2027 ticket to Burgas — Auron Deva & DJ Sardi (semi 11 or 13 May)"]] }
     ]
   },
 {
@@ -11565,7 +11565,7 @@ function renderOpenPollDisclaimer(poll) {
   if (poll && poll.pollType === "bbva6") {
     return `<section class="bb-open-disclaimer" role="note" aria-label="Open Poll disclaimer">
     <h2>Open Poll</h2>
-    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Official voting, where opened by the show, is only through the show's own televote — by SMS (Albania 56666, Kosovo 55099), the My Vodafone app and online at voto.top-channel.tv, as announced on Top Channel during the episode.</strong> Please do not treat VisitBest poll percentages as official results.</p>
+    <p><strong>Open Poll — for audience sentiment only.</strong> This poll is run by VisitBest for entertainment and discussion. It is NOT official voting, it does not decide nominations or evictions, and its results are not official vote counts. <strong>Season 6 official voting has not been announced. Recent seasons reportedly used SMS (Albania 56666, Kosovo 55099), the My Vodafone app and voto.top-channel.tv; treat those as past-season routes until Top Channel confirms Season 6 rules.</strong> Please do not treat VisitBest poll percentages as official results.</p>
   </section>`;
   }
   if (poll && poll.pollType === "ghvip9") {
@@ -19677,7 +19677,6 @@ const BBVK5_PROFILES = [
   { name: "Akil Varfi", photo: "/assets/bb-kosova5/akil-varfi.webp", age: 28, known: "Actor & comedian", entered: "Day 2", exited: "—", status: "In the house — survived the Prime 13 vote", note: "Actor and comedian from Shkodër. Akil is one of the season's great survivors: he faced the public vote in Week 1, again on Day 23 and again on Day 26, and was saved every time. House captain Bejta also used an extra nomination on him in Week 4 — he survived that vote too. Akil was one of four housemates automatically nominated for rule-breaking in the Prime 13 round — and survived it, his fourth public vote." },
   { name: "Anjeza Gubetini", photo: "/assets/bb-kosova5/anjeza-gubetini.webp", age: 22, known: "Television presenter", entered: "Day 2", exited: "—", status: "In the house — survived the Prime 13 vote", note: "Television presenter carrying the season's hardest twist: on Day 5 the public voted for her to face every regular eviction. She has survived every vote so far — Week 1, Day 23, Day 26, Day 30 and the six-nominee Prime 13 vote on 11 December." },
   { name: "Daors Bejta", age: 30, known: "Singer", entered: "Day 2", exited: "—", status: "In the house", note: "Singer known in the house simply as Bejta. He won a task in Week 4 to become House Captain and was given the right to nominate an extra housemate — he chose Akil. Bejta survived the Day 26 public vote and remains in the house." },
-  { name: "Esmeralda Avdo", age: 33, known: "Reality TV star", entered: "Day 33", exited: "—", status: "In the house", note: "Reality TV star who entered on 30 November (Day 33) in the season's latest entry wave, alongside Gjergj Krasniqi and Shkurta Rrusta. Esmeralda has not yet faced a public vote." },
   { name: "Fatlum Dreshaj", age: 26, known: "Professional boxer", entered: "Day 2", exited: "—", status: "In the house", note: "Professional boxer. Fatlum was voted the viewers' least favourite on Day 12, which automatically nominated him — yet he is still in the house, having survived the public votes of Day 23 and Day 30 as well." },
   { name: "Ensar “Fuego” Elshani", photo: "/assets/bb-kosova5/fuego-elshani.webp", age: 26, known: "Rapper", entered: "Day 2", exited: "—", status: "In the house — survived the Prime 13 vote", note: "Rapper known as Fuego. In the season's prize storyline, Fuego agreed to a €5,000 cut to the grand prize in the deal that brought Donika into the house as its newest arrival, according to a production poster reported on 5 December — the prize now stands at a reported €160,000. Fuego was automatically nominated for rule-breaking in the Prime 13 round and survived the vote." },
   { name: "Donika", age: null, known: "Model", entered: "Day 38", exited: "—", status: "In the house", note: "Model who became the season's newest housemate on Day 38 (5 December 2026), entering under the prize deal in which Fuego agreed to a €5,000 cut to the grand prize — first reported by Gazeta Papirus from a production poster, and since recorded in the season's housemate table. Donika has not yet faced a public vote." },
@@ -19689,6 +19688,7 @@ const BBVK5_PROFILES = [
   { name: "Shqiponja Mustafaj", photo: "/assets/bb-kosova5/shqiponja-mustafaj.webp", age: 26, known: "Social media personality", entered: "Day 2", exited: "—", status: "In the house — survived the Prime 13 vote", note: "Social media personality from Drenas. Shqiponja was automatically nominated by Big Brother as a punishment for language towards Anjeza Gubetini that Big Brother called unacceptable at Prime 10; she said the term was a mistake and the two later talked it through. She survived the Day 30 public vote, was automatically nominated for rule-breaking in the Prime 13 round, and survived that vote." },
   { name: "Vjollca Haxhiu", photo: "/assets/bb-kosova5/vjollca-haxhiu.webp", age: 52, known: "Singer", entered: "Day 2", exited: "—", status: "In the house", note: "Singer and the house's most senior housemate at 52. Vjollca won the public vote for the week's captain between Days 33 and 36 with the most votes, and the nominations table records her as the latest Viewers' Favourite. She survived the Day 26 public vote." },
   { name: "Zoja Nushi", photo: "/assets/bb-kosova5/zoja-nushi.webp", age: null, known: "Journalist & social media personality", entered: "Day 2", exited: "—", status: "In the house", note: "Journalist and social media personality. Zoja faced the season's first public vote in Week 1 and the Day 30 vote, and survived both." },
+  { name: "Emrush “Emra” Thaqi", age: null, known: "Full housemate — entered at Prime 15", entered: "Prime 15 (18 December 2026)", exited: "—", status: "In the house — eligible for the prize", note: "Emrush “Emra” Thaqi entered as a full housemate at Prime 15 on Friday 18 December 2026, the night DJ Luckborn walked and the planned elimination was postponed. He is eligible for the prize." },
 ];
 
 const BBVK5_EXITED = [
@@ -19701,6 +19701,8 @@ const BBVK5_EXITED = [
   { name: "Erik Birko", age: 33, known: "Personal trainer", entered: "Day 16", exited: "Day 30", status: "Evicted — 27 November 2026", note: "Personal trainer and nutritionist who entered on Day 16 and lasted two weeks. Erik was voted the viewers' least favourite on Day 26, which automatically nominated him, and he was evicted on 27 November (Day 30) from a six-nominee vote." },
   { name: "Valdrina Haziri", age: 29, known: "Social media personality", entered: "Day 26", exited: "Day 33", status: "Walked — 30 November 2026", note: "Valdet Haziri's wife, who entered on Day 26 (23 November) and played with him as a 2-in-1 housemate — their nominations counted as one. Valdrina walked on 30 November (Day 33)." },
   { name: "Valdet Haziri", age: 29, known: "Social media personality", entered: "Day 2", exited: "Day 36", status: "Walked — 3 December 2026", note: "Social media personality who played as a 2-in-1 housemate with his wife Valdrina from Day 26. Valdet survived the eviction votes of Days 23 and 26 and a captain week, then walked on 3 December (Day 36) for health reasons, as confirmed by the production." },
+  { name: "Esmeralda Avdo", age: 33, known: "Reality TV star", entered: "Day 33", exited: "Prime 14 (14 December 2026)", status: "Evicted — 14 December 2026", note: "Reality TV star who entered on 30 November (Day 33) alongside Gjergj Krasniqi and Shkurta Rrusta. Esmeralda was evicted at Prime 14 on Monday 14 December 2026; Gjak was the viewers' favourite/captain that round and Donika, second-least, was automatically nominated." },
+  { name: "DJ Luckborn", age: null, known: "DJ — entered at Prime 13", entered: "Prime 13 (11 December 2026)", exited: "Prime 15 (18 December 2026)", status: "Walked — 18 December 2026", note: "DJ Luckborn entered at Prime 13 on Friday 11 December 2026 and walked a week later, on Friday 18 December; anxiety was reported as the reason. His walk postponed the elimination planned for Prime 15 to the next live show." },
   { name: "Edita Abazi", age: 37, known: "Make-up artist", entered: "Day 16", exited: "Day 40", status: "Walked — 7 December 2026", note: "Make-up artist who entered on Day 16 with Erik Birko; as the newest housemates the pair were immune in their first round. Edita faced her first public vote on Day 30 and survived it. At Prime 12 on Day 40 (7 December), after an emotional meeting with her son, she chose to leave the house with him." },
 ];
 
@@ -19745,10 +19747,10 @@ function renderBbvk5ProfileBlocks(poll, people, runIn) {
 function renderBbvk5HubSections() {
   return (
     storySection(
-      "The Season So Far — 12 December 2026",
-      "Eighteen remain — Sharr evicted at Prime 13, then saved by Antoneta's card",
+      "The Season So Far — 21 December 2026",
+      "Eighteen remain — Esmeralda evicted, Luckborn walked, Prime 15 postponed",
       `<p><strong>Big Brother VIP Kosova 5 is the Kosovar celebrity edition at full stretch.</strong> The season premiered on Klan Kosova on Friday 30 October 2026 — the house opened a day early, on 29 October, when Arlinda Morina, Nichi and Antoneta Koçi moved in — and live Primes run every Monday and Friday at 21:00, with Rudina Dembacaj and Resul Sinani as the studio opinionists and Big Talk Kosova as the companion show. The 24/7 house feed runs on Artmotion, with NimiTV serving Europe and TVALB North America.</p>
-    <p><strong>Where the season stands:</strong> 28 housemates have entered in total — 21 at the launch, then Edita Abazi and Erik Birko on Day 16, Valdrina Haziri on Day 26 as her husband Valdet's 2-in-1 partner, and Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33. Six have been evicted — Dion Mala, Rron Isufi, Olga Grigorieva, Adrian Kalanderi, Fatjona Krasniqi and Erik Birko — and four have walked: Behare Maksutaj, Valdrina Haziri, Valdet Haziri and Edita Abazi, who left at Prime 12 on Day 40 (7 December) after an emotional meeting with her son. Eighteen remain. Prime 12 brought no eviction, and neither, in the end, did Prime 13 on Friday 11 December: of the six nominees — Akil Varfi, Anjeza Gubetini, Fuego, Nichi, Sharr Braina and Shqiponja Mustafaj — Sharr received the fewest votes to save and was evicted, but Antoneta Koçi used her card, a veto power, to reverse the eviction and keep him in the house. Voting for Prime 13 is closed; the next nominations are pending.</p>
+    <p><strong>Where the season stands:</strong> 30 housemates have entered in total — 21 at the launch, then Edita Abazi and Erik Birko on Day 16, Valdrina Haziri on Day 26 as her husband Valdet's 2-in-1 partner, Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33, Donika on Day 38, DJ Luckborn at Prime 13 on 11 December and Emrush “Emra” Thaqi at Prime 15 on 18 December. Seven have been evicted — Dion Mala, Rron Isufi, Olga Grigorieva, Adrian Kalanderi, Fatjona Krasniqi, Erik Birko and Esmeralda Avdo (Prime 14, 14 December) — and five have walked: Behare Maksutaj, Valdrina Haziri, Valdet Haziri, Edita Abazi and DJ Luckborn, whose walk on 18 December postponed the Prime 15 elimination to the next live show. Eighteen remain. Prime 12 brought no eviction, and neither, in the end, did Prime 13 on Friday 11 December: of the six nominees — Akil Varfi, Anjeza Gubetini, Fuego, Nichi, Sharr Braina and Shqiponja Mustafaj — Sharr received the fewest votes to save and was evicted, but Antoneta Koçi used her card, a veto power, to reverse the eviction and keep him in the house. Voting for Prime 13 is closed; the next nominations are pending.</p>
     <p><strong>The money:</strong> the grand prize started at €200,000 and, as in Season 4, it shrinks when the house takes penalties and deals — it was reported at €175,000 on 21 November and at €160,000 on 5 December. <strong>The finale date has not been announced:</strong> past seasons ran 99 to 106 days, which points to early–mid February 2027. Any site printing an exact finale date is guessing.</p>`
     ) +
     storySection(
@@ -19757,20 +19759,20 @@ function renderBbvk5HubSections() {
       `<div class="bb-steps-grid">
         <a class="bb-step-card" href="/big-brother-vip-kosova-5-voting/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">🗳️</div>
-          <h3>Voting — The Prime 13 Result</h3>
-          <p>Sharr was evicted on the vote, then saved by Antoneta's card: the full result, why each nominee was up, and how the official vote-to-save works.</p>
+          <h3>Voting — Prime 15 Postponed</h3>
+          <p>Esmeralda evicted at Prime 14; Luckborn walked and the Prime 15 elimination was postponed — plus how the official vote-to-save works.</p>
           <p style="margin-top:0.5rem;"><strong>Open the voting page →</strong></p>
         </a>
         <a class="bb-step-card" href="/big-brother-vip-kosova-5-contestants/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">👥</div>
-          <h3>Contestants — All 28 Housemates</h3>
+          <h3>Contestants — All 30 Housemates</h3>
           <p>The full cast list: ages, what each housemate is known for, entry and exit days, and who is still in the house.</p>
           <p style="margin-top:0.5rem;"><strong>Open the contestants page →</strong></p>
         </a>
         <a class="bb-step-card" href="/big-brother-vip-kosova-5-evictions/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">🚪</div>
           <h3>Evictions — The Full Record</h3>
-          <p>Every exit with dates and days: the six evictions from Dion to Erik, and the four walks — Behare, Valdrina, Valdet and Edita.</p>
+          <p>Every exit with dates and days: seven evictions from Dion to Esmeralda, and five walks — Behare, Valdrina, Valdet, Edita and Luckborn.</p>
           <p style="margin-top:0.5rem;"><strong>Open the evictions page →</strong></p>
         </a>
         <a class="bb-step-card" href="/big-brother-vip-kosova-5-winner-prediction/" style="display:block;text-decoration:none;color:inherit;">
@@ -19806,19 +19808,20 @@ function renderBbvk5HubSections() {
     ) +
     storySection(
       "Season in Numbers",
-      "Day 44 of a season built to run past Day 100",
-      `<p><strong>The shape of the season:</strong> the latest show (Friday 11 December 2026) was <strong>Prime 13</strong> — the official channel billed the 4 December show as Prime 11 — and it fell on <strong>Day 44</strong> of a season whose past editions ran 99 to 106 days, so well over half the season still lies ahead on the usual pattern. The house has taken in <strong>28 housemates</strong> across five entry moments (the Day 1 early trio, the Day 2 launch, Day 16, Day 26, Day 33 and Day 38), and has lost ten: <strong>six evictions and four walks</strong>. <strong>Eighteen housemates remain.</strong></p>
+      "Past Day 50 of a season built to run past Day 100",
+      `<p><strong>The shape of the season:</strong> the latest shows were <strong>Prime 14</strong> (Monday 14 December 2026, Esmeralda Avdo evicted) and <strong>Prime 15</strong> (Friday 18 December, DJ Luckborn walked, elimination postponed, Emra entered) of a season whose past editions ran 99 to 106 days, so well over half the season still lies ahead on the usual pattern. The house has taken in <strong>30 housemates</strong> across its entry moments (the Day 1 early trio, the Day 2 launch, Day 16, Day 26, Day 33, Day 38, Prime 13 and Prime 15), and has lost twelve: <strong>seven evictions and five walks</strong>. <strong>Eighteen housemates remain.</strong></p>
     <p><strong>The people:</strong> the cast spans 32 years of ages — Vjollca Haxhiu is the oldest housemate at 52, Rron Isufi was the youngest at 20 — and the average age across the 25 housemates whose ages are published is 29.5. The studio team is hosts Alaudin Hamiti and Jonida Vokshi with opinionists Rudina Dembacaj and Resul Sinani, new in those chairs this season, and the companion show Big Talk Kosova. Beyond Kosovo, the season is carried for the diaspora on NimiTV in Europe and TVALB in North America, with the 24/7 feed on Artmotion.</p>`
     ) +
     storySection(
       "Week by Week",
-      "The story of the season so far, in six chapters",
+      "The story of the season so far, in seven chapters",
       `<p><strong>Week 1 (Days 1–9):</strong> three housemates — Arlinda, Nichi and Antoneta — entered a day before the premiere, a first in the show's history, and the launch cast reached 21. The Day 1 trio chose Anjeza, Dion and Zoja to face every regular eviction; on Day 5 the public picked Anjeza for that role. The first favourite vote named Nichi the favourite and Fatlum the least favourite, and on Day 9 <strong>Dion Mala</strong> became the first evictee.</p>
     <p><strong>Week 2 (Days 10–16):</strong> Behare Maksutaj walked on Day 13 for a family emergency, the planned eviction was cancelled, and on Day 16 every housemate faced the vote — <strong>Rron Isufi</strong> went home. Edita Abazi and Erik Birko entered the same day.</p>
     <p><strong>Week 3 (Days 17–23):</strong> an open favourite televote on Day 19 made Nichi the favourite for a second time and sent <strong>Olga Grigorieva</strong> home with the fewest votes; Valdet, second from bottom, was auto-nominated. On Day 23, <strong>Adrian Kalanderi</strong> was evicted from a six-nominee vote in which Akil was saved first and Valdet last.</p>
     <p><strong>Week 4 (Days 24–30):</strong> six housemates were auto-nominated for rule-breaking; <strong>Fatjona Krasniqi</strong> was evicted on Day 26, the day Valdrina Haziri entered as her husband Valdet's 2-in-1 partner and Arlinda was voted the public's favourite while Erik was voted the least favourite. On Day 30 <strong>Erik Birko</strong> was evicted, and Arlinda survived a solo stay-or-go vote.</p>
     <p><strong>Week 5 (Days 31–36):</strong> Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta entered on 30 November (Day 33); Valdrina walked the same day. The public's captain vote made Vjollca Haxhiu captain and Sharr Braina its lowest scorer — an automatic nomination. Valdet walked on Day 36 for health reasons, ending the 2-in-1 experiment.</p>
-    <p><strong>Week 6 (Days 37–44):</strong> Donika entered on Day 38 under the prize deal in Fuego's storyline. At Prime 12 on Day 40 there was no eviction: Edita Abazi walked after an emotional meeting with her son, choosing to leave with him. Prime 13 on Day 44 (11 December) then delivered the season's biggest twist: Sharr Braina, the captain vote's lowest scorer, received the fewest votes to save of the six nominees and was evicted — until Antoneta Koçi played her card, a veto power, reversing the eviction and returning him to the house the same night. Nobody left, and 18 housemates remain.</p>`
+    <p><strong>Week 6 (Days 37–44):</strong> Donika entered on Day 38 under the prize deal in Fuego's storyline. At Prime 12 on Day 40 there was no eviction: Edita Abazi walked after an emotional meeting with her son, choosing to leave with him. Prime 13 on Day 44 (11 December) then delivered the season's biggest twist: Sharr Braina, the captain vote's lowest scorer, received the fewest votes to save of the six nominees and was evicted — until Antoneta Koçi played her card, a veto power, reversing the eviction and returning him to the house the same night. Nobody left, and 18 housemates remained.</p>
+    <p><strong>Week 7 (Primes 14–15):</strong> DJ Luckborn had entered at Prime 13 on 11 December. At <strong>Prime 14 on Monday 14 December</strong>, <strong>Esmeralda Avdo</strong> was evicted; Gjak was the viewers' favourite/captain and Donika, second-least, was automatically nominated. At <strong>Prime 15 on Friday 18 December</strong>, Luckborn walked — anxiety was reported as the reason — so the planned elimination was postponed to the next live show, and <strong>Emrush “Emra” Thaqi</strong> entered as a full housemate eligible for the prize. The nominee list for the postponed eviction is reported, not yet confirmed. There was no Prime on Saturday 19 or Sunday 20 December; the next is expected on Monday 21 December at 21:00 by the Monday-and-Friday pattern, not announced. Eighteen housemates remain.</p>`
     ) +
     storySection(
       "The Prize",
@@ -19854,8 +19857,8 @@ function renderBbvk5VotingSections() {
   return (
     storySection(
       "Quick Answer",
-      "The Prime 13 result — Sharr evicted on the vote, saved by Antoneta's card",
-      `<p><strong>Prime 13 result — Friday 11 December 2026 (Day 44): Sharr Braina received the fewest votes to save of the six nominees and was evicted, but Antoneta Koçi used her card — a veto power — to reverse the eviction, and Sharr returned to the house the same night. Nobody left Prime 13: 18 housemates remain, voting is closed, and the next nominations are pending.</strong> Prime 12 (Monday 7 December, Day 40) had likewise brought no eviction: Edita Abazi walked at that Prime.</p>
+      "Prime 15 postponed — Luckborn walked; Esmeralda evicted at Prime 14",
+      `<p><strong>Latest: Esmeralda Avdo was evicted at Prime 14 on Monday 14 December 2026. At Prime 15 on Friday 18 December, DJ Luckborn — who had entered at Prime 13 on 11 December — walked, so the planned elimination was postponed to the next live show, and Emrush “Emra” Thaqi entered as a full housemate eligible for the prize. Eighteen housemates remain.</strong> The nominee list for the postponed eviction (reported as Anjeza, Donika, Kledja, Nora, Sharr and Shkurta) is reported, not yet confirmed by Klan Kosova. Before that, Prime 13 on 11 December saw Sharr Braina evicted on the vote, then saved by Antoneta Koçi's card, and Prime 12 on 7 December brought no eviction: Edita Abazi walked. The Open Poll below still carries the Prime 13 six, unchanged.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -19876,7 +19879,7 @@ function renderBbvk5VotingSections() {
     storySection(
       "How Official Voting Works",
       "Vote to save — by SMS and at vote.klankosova.tv",
-      `<p>The Open Poll on this page is a VisitBest fan poll — it shows audience sentiment only and does not count. <strong>Official voting for Big Brother VIP Kosova 5 is a vote to SAVE. Voting for Prime 13 is now closed; this is how it worked, and how the next vote will work:</strong></p>
+      `<p>The Open Poll on this page is a VisitBest fan poll — it shows audience sentiment only and does not count. <strong>Official voting for Big Brother VIP Kosova 5 is a vote to SAVE. This is how it works:</strong></p>
     <ul>
       <li><strong>By SMS:</strong> send the name of the housemate you want to SAVE to the number for your country — Kosovo <strong>55556</strong>, Albania <strong>55557</strong>, North Macedonia <strong>141547</strong>, Switzerland <strong>9292</strong>, Germany <strong>44144</strong>.</li>
       <li><strong>Online:</strong> vote on the official voting site, <strong>vote.klankosova.tv</strong>.</li>
@@ -19888,12 +19891,12 @@ function renderBbvk5VotingSections() {
       "The Story of This Round",
       "A punishment, a captain vote and the season's standing twist",
       `<p>This round was shaped by three separate mechanisms rather than a normal nomination ceremony. The <strong>captain vote</strong> ran between Days 33 and 36: the public chose Vjollca Haxhiu as captain with the most votes — and the twist at the bottom of that vote sent Sharr Braina, its lowest scorer, straight into the eviction vote. <strong>Rule-breaking</strong> then put four more names up automatically: Akil Varfi, Fuego, Nichi and Shqiponja Mustafaj. And <strong>Anjeza</strong> is here because she is always here: picked on Day 5 to face every regular eviction, she has turned survival into a habit, coming through the votes of Week 1, Day 23, Day 26 and Day 30. The round opened at Prime 12 with a walk instead of an eviction — Edita Abazi left after meeting her son — and closed at Prime 13 with a reversal: the public voted Sharr Braina out, and Antoneta Koçi's card put him straight back in.</p>
-    <p>There has still been <strong>no completed eviction in December</strong> — the last was Erik Birko's on 27 November. Prime 12 on 7 December brought a walk instead (Edita Abazi), and Prime 13 on 11 December brought an eviction that did not stand: Sharr Braina, fewest votes to save, was saved by Antoneta's card. The full record is on the <a href="/big-brother-vip-kosova-5-evictions/"><strong>Kosova 5 evictions page</strong></a>. The next nominations are pending; this page is updated after every Prime.</p>`
+    <p>December has now produced a completed eviction: after Prime 12 on 7 December brought a walk (Edita Abazi) and Prime 13 on 11 December an eviction that did not stand (Sharr Braina, saved by Antoneta's card), <strong>Esmeralda Avdo was evicted at Prime 14 on 14 December</strong>. Prime 15 on 18 December then brought DJ Luckborn's walk, a postponed elimination and Emra's entry. The full record is on the <a href="/big-brother-vip-kosova-5-evictions/"><strong>Kosova 5 evictions page</strong></a>. The postponed Prime 15 elimination is expected at the next live show — Monday 21 December by the Monday-and-Friday pattern, not announced; this page is updated after every Prime.</p>`
     ) +
     storySection(
       "Nomination History",
       "Every round so far — who faced the vote, and who went home",
-      `<p>The Prime 13 six were the season's eighth eviction vote — and, like the Day 40 round before it, it ended with nobody leaving, this time because Antoneta's card reversed Sharr's eviction. The full record below is the season's nominations table as published: note how rarely a normal nomination ceremony decided anything — a cancellation, an open favourite televote, two rule-breaking mass nominations and two automatic nominations have shaped the season as much as ordinary nominations have.</p>
+      `<p>The Prime 13 six were the season's eighth eviction vote and ended with nobody leaving, because Antoneta's card reversed Sharr's eviction; Prime 14 then evicted Esmeralda Avdo, and the Prime 15 elimination was postponed after DJ Luckborn walked. The full record below is the season's nominations table as published: note how rarely a normal nomination ceremony decided anything — a cancellation, an open favourite televote, two rule-breaking mass nominations and two automatic nominations have shaped the season as much as ordinary nominations have.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -19908,7 +19911,9 @@ function renderBbvk5VotingSections() {
           <tr><td><strong>Round 5 — Day 26 (23 Nov)</strong></td><td>Akil, Anjeza, Bejta, Jona, Valdet, Vjollca (all auto-nominated for rule-breaking)</td><td><strong>Fatjona Krasniqi evicted</strong>; Arlinda favourite, Erik least favourite</td></tr>
           <tr><td><strong>Round 6 — Day 30 (27 Nov)</strong></td><td>Anjeza, Edita, Erik, Fatlum, Shqiponja, Zoja</td><td><strong>Erik Birko evicted</strong>; Arlinda then won a solo stay-or-go vote</td></tr>
           <tr><td><strong>Round 7 — Day 40 (7 Dec)</strong></td><td>Anjeza, Sharr, Shqiponja</td><td><strong>No eviction</strong> — Edita Abazi walked at Prime 12</td></tr>
-          <tr><td><strong>Round 8 — Day 44 (11 Dec)</strong></td><td>Akil, Anjeza, Fuego, Nichi, Sharr, Shqiponja</td><td><strong>Sharr Braina fewest votes to save — evicted, then saved by Antoneta's card</strong>; nobody left</td></tr>
+          <tr><td><strong>Round 8 — Day 44 (11 Dec)</strong></td><td>Akil, Anjeza, Fuego, Nichi, Sharr, Shqiponja</td><td><strong>Sharr Braina fewest votes to save — evicted, then saved by Antoneta's card</strong>; nobody left. DJ Luckborn entered</td></tr>
+          <tr><td><strong>Prime 14 — 14 Dec</strong></td><td>—</td><td><strong>Esmeralda Avdo evicted</strong>; Gjak viewers' favourite/captain, Donika second-least auto-nominated</td></tr>
+          <tr><td><strong>Prime 15 — 18 Dec</strong></td><td>Reported, unconfirmed</td><td><strong>Elimination postponed</strong> — DJ Luckborn walked; Emra entered as full housemate</td></tr>
         </tbody>
       </table>
     </div>`
@@ -19936,7 +19941,7 @@ function renderBbvk5VotingSections() {
       "Keep Reading",
       "More Kosova 5 on VisitBest",
       `<ul>
-      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 28 housemates, with entry days, exit days and status.</li>
+      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 30 housemates, with entry days, exit days and status.</li>
       <li><a href="/big-brother-vip-kosova-5-evictions/"><strong>BBVK 5 evictions</strong></a> — every eviction and walk, with dates and days.</li>
       <li><a href="/big-brother-vip-kosova-5-winner-prediction/"><strong>BBVK 5 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
@@ -19961,8 +19966,8 @@ function renderBbvk5ContestantsSections() {
   return (
     storySection(
       "Quick Answer",
-      "All 28 housemates — the full Kosova 5 cast list",
-      `<p><strong>Twenty-eight housemates have entered Big Brother VIP Kosova 5.</strong> Eighteen are still in the house; the ten who have left are listed at the bottom with their exit days. Ages and entry/exit days are as published in the season's housemate table.</p>
+      "All 30 housemates — the full Kosova 5 cast list",
+      `<p><strong>Thirty housemates have entered Big Brother VIP Kosova 5.</strong> Eighteen are still in the house; the twelve who have left are listed with their exit days. Ages and entry/exit days are as published in the season's housemate table.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -19979,12 +19984,12 @@ ${rows}
       "An early opening, a launch of 21, and three entry waves",
       `<p><strong>Day 1 (29 October 2026)</strong> brought the season's first twist: three housemates — Arlinda Morina, Nichi and Antoneta Koçi — entered the house a day before the premiere. The remaining launch housemates followed on <strong>Day 2 (30 October)</strong>, taking the starting cast to 21 for the first Prime.</p>
     <p><strong>Day 16 (13 November)</strong> added make-up artist Edita Abazi and personal trainer Erik Birko, who were immune in their first round as the newest housemates. <strong>Day 26 (23 November)</strong> added Valdrina Haziri — not as a solo player but as her husband Valdet's <strong>2-in-1 partner</strong>: the pair played as one housemate and their nominations counted as one. <strong>Day 33 (30 November)</strong> added three more: Esmeralda Avdo, Gjergj “Gjak” Krasniqi and Shkurta Rrusta. <strong>Day 38 (5 December)</strong> then added the season's newest housemate, Donika, a model who entered under the prize deal described in Fuego's profile below.</p>
-    <p><strong>The count:</strong> 21 at launch + 2 + 1 + 3 + 1 = 28 housemates in total. Ten have left — six evicted, four walked — and 18 remain. One wrinkle for the record books: the season's infobox still carries an early count of 23 housemates, from before the Day 33 entries; the housemate table itself lists all 28, and that is the list on this page.</p>`
+    <p><strong>The count:</strong> 21 at launch + 2 + 1 + 3 + 1 + 1 + 1 = 30 housemates in total — Donika on Day 38, DJ Luckborn at Prime 13 on 11 December and Emra at Prime 15 on 18 December completed the entries. Twelve have left — seven evicted, five walked — and 18 remain.</p>`
     ) +
     storySection(
       "The Cast in Numbers",
-      "28 housemates: four singers, three personal trainers, two rappers — and one 2-in-1 couple",
-      `<p><strong>By trade:</strong> the house leans musical — singers Daors Bejta, Nora Tushi, Sharr Braina and Vjollca Haxhiu, plus rappers Nichi and Fuego — with three personal trainers (Rron Isufi, Adrian Kalanderi, Erik Birko) and a professional boxer, Fatlum Dreshaj, at the other end of the spectrum. <strong>By entry:</strong> 21 launched the season, and seven arrived later — the latest, Donika on Day 38, is the season's sixth separate entry moment. <strong>By age:</strong> 25 of the 28 ages are published; the average is 29.5, the oldest housemate is Vjollca Haxhiu (52) and the youngest was Rron Isufi (20).</p>
+      "30 housemates: four singers, three personal trainers, two rappers — and one 2-in-1 couple",
+      `<p><strong>By trade:</strong> the house leans musical — singers Daors Bejta, Nora Tushi, Sharr Braina and Vjollca Haxhiu, plus rappers Nichi and Fuego — with three personal trainers (Rron Isufi, Adrian Kalanderi, Erik Birko) and a professional boxer, Fatlum Dreshaj, at the other end of the spectrum. <strong>By entry:</strong> 21 launched the season, and nine arrived later — the latest, Emra at Prime 15 on 18 December. <strong>By age:</strong> 25 of the 28 ages are published; the average is 29.5, the oldest housemate is Vjollca Haxhiu (52) and the youngest was Rron Isufi (20).</p>
     <p><strong>Cast notes from the season's coverage (TVALB):</strong> Kledja Muçaj is a stylist working in Milan; Nora Tushi was born in Munich; Gjergj “Gjak” Krasniqi is from Prizren and lives in California; and Shkurta Rrusta is the sister of former housemates Aurora and Suanita. Esmeralda Avdo came to the house known from the dating show Për'puthen, which Antoneta Koçi also appeared on before her earlier Big Brother run in Albania.</p>`
     ) +
     storySection(
@@ -20018,7 +20023,7 @@ ${rows}
       "Keep Reading",
       "More Kosova 5 on VisitBest",
       `<ul>
-      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — the Prime 13 result and the vote-to-save guide by SMS and online.</li>
+      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — the Prime 15 postponement and the vote-to-save guide by SMS and online.</li>
       <li><a href="/big-brother-vip-kosova-5-evictions/"><strong>BBVK 5 evictions</strong></a> — every eviction and walk, with dates and days.</li>
       <li><a href="/big-brother-vip-kosova-5-winner-prediction/"><strong>BBVK 5 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
@@ -20031,7 +20036,7 @@ function renderBbvk5ContestantsProfiles(poll) {
   return storySection(
     "The Housemates, Profiled",
     "The eighteen still in the Kosova 5 house",
-    renderBbvk5ProfileBlocks(poll, BBVK5_PROFILES, "eighteen housemates remain — Prime 13 on 11 December evicted Sharr Braina on the vote, but Antoneta Koçi's card reversed it, so nobody left — and the finale is expected in early–mid February 2027. This page's Open Poll is fan sentiment only; official voting is by SMS and at vote.klankosova.tv."),
+    renderBbvk5ProfileBlocks(poll, BBVK5_PROFILES, "eighteen housemates remain of 30 entrants — Esmeralda Avdo was evicted at Prime 14 on 14 December, DJ Luckborn walked at Prime 15 on 18 December and the elimination was postponed, and Emra entered — and the finale is expected in early–mid February 2027. This page's Open Poll is fan sentiment only; official voting is by SMS and at vote.klankosova.tv."),
   );
 }
 
@@ -20039,8 +20044,8 @@ function renderBbvk5EvictionsSections() {
   return (
     storySection(
       "Quick Answer",
-      "The exit record so far — six evicted, four walked, Prime 13 eviction reversed",
-      `<p><strong>Ten housemates have left Kosova 5: six evicted by the public vote and four who walked.</strong> Dion Mala was first out on 6 November (Day 9); the most recent eviction was Erik Birko on 27 November (Day 30), and the most recent exit was Edita Abazi's walk at Prime 12 on 7 December (Day 40). There was no eviction at Prime 12 — and at <strong>Prime 13 on Friday 11 December 2026</strong> the eviction did not stand: Sharr Braina received the fewest votes to save of the six nominees (Akil Varfi, Anjeza Gubetini, Fuego, Nichi, Sharr and Shqiponja Mustafaj) and was evicted, but Antoneta Koçi used her card to reverse the eviction, so nobody left and 18 housemates remain.</p>
+      "The exit record so far — seven evicted, five walked, Prime 15 postponed",
+      `<p><strong>Twelve housemates have left Kosova 5: seven evicted by the public vote and five who walked.</strong> Dion Mala was first out on 6 November (Day 9); the most recent eviction was Esmeralda Avdo at Prime 14 on 14 December, and the most recent exit was DJ Luckborn's walk at Prime 15 on 18 December, which postponed that night's elimination. There was no eviction at Prime 12 — and at <strong>Prime 13 on Friday 11 December 2026</strong> the eviction did not stand: Sharr Braina received the fewest votes to save of the six nominees (Akil Varfi, Anjeza Gubetini, Fuego, Nichi, Sharr and Shqiponja Mustafaj) and was evicted, but Antoneta Koçi used her card to reverse the eviction, so nobody left and 18 housemates remain.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -20057,6 +20062,9 @@ function renderBbvk5EvictionsSections() {
           <tr><td><strong>30 November 2026</strong></td><td>Day 33</td><td><strong>Valdrina Haziri</strong></td><td>Walked — the 2-in-1 partner of Valdet</td></tr>
           <tr><td><strong>3 December 2026</strong></td><td>Day 36</td><td><strong>Valdet Haziri</strong></td><td>Walked — health reasons, confirmed by the production</td></tr>
           <tr><td><strong>7 December 2026</strong></td><td>Day 40</td><td><strong>Edita Abazi</strong></td><td>Walked — left at Prime 12 after an emotional meeting with her son</td></tr>
+          <tr><td><strong>11 December 2026</strong></td><td>Prime 13</td><td><strong>Sharr Braina</strong></td><td>Evicted on the vote, then saved by Antoneta Koçi's card — nobody left; DJ Luckborn entered</td></tr>
+          <tr><td><strong>14 December 2026</strong></td><td>Prime 14</td><td><strong>Esmeralda Avdo</strong></td><td>Evicted</td></tr>
+          <tr><td><strong>18 December 2026</strong></td><td>Prime 15</td><td><strong>DJ Luckborn</strong></td><td>Walked — elimination postponed; Emra entered as full housemate</td></tr>
           <tr><td><strong>11 December 2026</strong></td><td>Day 44</td><td><strong>Sharr Braina</strong></td><td>Evicted on the vote (fewest save votes) — then saved by Antoneta Koçi's card; remains in the house</td></tr>
         </tbody>
       </table>
@@ -20087,7 +20095,7 @@ function renderBbvk5EvictionsSections() {
       "Eviction 6 — Friday 27 November 2026 (Day 30), and the December Walks",
       "Erik Birko out; Valdrina and Valdet walk",
       `<p>On <strong>Day 30 (27 November)</strong>, six nominees faced the vote — Anjeza, Edita, Erik, Fatlum, Shqiponja and Zoja — and <strong>Erik Birko</strong>, the Day 16 entrant who had been automatically nominated as the least favourite, was evicted. Arlinda then faced a solo public vote on whether she could stay, and the public voted for her to remain.</p>
-    <p>Walks, not evictions, have followed since: <strong>Valdrina Haziri</strong> left on Day 33 (30 November), <strong>Valdet Haziri</strong> followed on Day 36 (3 December) for health reasons, as the production confirmed — ending the season's 2-in-1 experiment — and <strong>Edita Abazi</strong> walked at Prime 12 on Day 40 (7 December), after an emotional meeting with her son, choosing to leave with him. Prime 12 brought no eviction, and Prime 13 on 11 December brought one that was reversed on the night — Sharr Braina out on the vote, back in on Antoneta's card. This page is updated after every Prime; the next nominations are pending.</p>`
+    <p>Walks followed: <strong>Valdrina Haziri</strong> left on Day 33 (30 November), <strong>Valdet Haziri</strong> followed on Day 36 (3 December) for health reasons, as the production confirmed — ending the season's 2-in-1 experiment — and <strong>Edita Abazi</strong> walked at Prime 12 on Day 40 (7 December), after an emotional meeting with her son, choosing to leave with him. Prime 12 brought no eviction, and Prime 13 on 11 December brought one that was reversed on the night — Sharr Braina out on the vote, back in on Antoneta's card. This page is updated after every Prime; the next nominations are pending.</p>`
     ) +
     storySection(
       "Nomination History — The Complete Table",
@@ -20107,7 +20115,9 @@ function renderBbvk5EvictionsSections() {
           <tr><td><strong>Round 5 — Day 26 (23 Nov)</strong></td><td>Akil, Anjeza, Bejta, Jona, Valdet, Vjollca (all auto-nominated for rule-breaking)</td><td><strong>Fatjona Krasniqi evicted</strong>; Arlinda favourite, Erik least favourite</td></tr>
           <tr><td><strong>Round 6 — Day 30 (27 Nov)</strong></td><td>Anjeza, Edita, Erik, Fatlum, Shqiponja, Zoja</td><td><strong>Erik Birko evicted</strong>; Arlinda then won a solo stay-or-go vote</td></tr>
           <tr><td><strong>Round 7 — Day 40 (7 Dec)</strong></td><td>Anjeza, Sharr, Shqiponja</td><td><strong>No eviction</strong> — Edita Abazi walked at Prime 12</td></tr>
-          <tr><td><strong>Round 8 — Day 44 (11 Dec)</strong></td><td>Akil, Anjeza, Fuego, Nichi, Sharr, Shqiponja</td><td><strong>Sharr Braina fewest votes to save — evicted, then saved by Antoneta's card</strong>; nobody left</td></tr>
+          <tr><td><strong>Round 8 — Day 44 (11 Dec)</strong></td><td>Akil, Anjeza, Fuego, Nichi, Sharr, Shqiponja</td><td><strong>Sharr Braina fewest votes to save — evicted, then saved by Antoneta's card</strong>; nobody left. DJ Luckborn entered</td></tr>
+          <tr><td><strong>Prime 14 — 14 Dec</strong></td><td>—</td><td><strong>Esmeralda Avdo evicted</strong>; Gjak viewers' favourite/captain, Donika second-least auto-nominated</td></tr>
+          <tr><td><strong>Prime 15 — 18 Dec</strong></td><td>Reported, unconfirmed</td><td><strong>Elimination postponed</strong> — DJ Luckborn walked; Emra entered as full housemate</td></tr>
         </tbody>
       </table>
     </div>`
@@ -20120,7 +20130,7 @@ function renderBbvk5EvictionsSections() {
       <li><strong>Longest run before eviction:</strong> Fatjona Krasniqi — in the house from Day 2 to Day 26 (25 days), ahead of Erik Birko's 15 days as a late entrant (Day 16 to Day 30).</li>
       <li><strong>The cancelled eviction:</strong> the season's only one — Behare's walk on Day 13 voided the Day 16 vote and triggered the all-housemate reset that evicted Rron.</li>
       <li><strong>The couple's exit:</strong> Valdrina (Day 33) and Valdet (Day 36) walked three days apart — the 2-in-1 housemate is the only entry in the show's history to leave entirely by walking.</li>
-      <li><strong>December so far:</strong> no completed evictions — Valdet walked (Day 36), Donika entered (Day 38), Edita walked at Prime 12 (Day 40), and at Prime 13 (Day 44) Sharr was evicted on the vote then saved by Antoneta's card.</li>
+      <li><strong>December so far:</strong> Valdet walked (Day 36), Donika entered (Day 38), Edita walked at Prime 12 (Day 40), Sharr was evicted then saved at Prime 13 (11 December) as Luckborn entered, Esmeralda was evicted at Prime 14 (14 December), and Luckborn walked at Prime 15 (18 December), postponing the elimination as Emra entered.</li>
       <li><strong>The reversed eviction:</strong> Prime 13 is the season's first eviction overturned by a housemate's power — Antoneta's card returned Sharr to the house the same night he was voted out.</li>
     </ul>`
     ) +
@@ -20128,8 +20138,8 @@ function renderBbvk5EvictionsSections() {
       "Keep Reading",
       "More Kosova 5 on VisitBest",
       `<ul>
-      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — the Prime 13 result and the vote-to-save guide.</li>
-      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 28 housemates, with entry days, exit days and status.</li>
+      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — the Prime 15 postponement and the vote-to-save guide.</li>
+      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 30 housemates, with entry days, exit days and status.</li>
       <li><a href="/big-brother-vip-kosova-5-winner-prediction/"><strong>BBVK 5 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
     </ul>`
@@ -20139,17 +20149,17 @@ function renderBbvk5EvictionsSections() {
 
 function renderBbvk5EvictionsProfiles(poll) {
   const people = BBVK5_EXITED.filter((p) => ["Erik Birko", "Fatjona “Jona” Krasniqi", "Adrian Kalanderi", "Olga “Olechka” Grigorieva", "Rron Isufi", "Dion Mala"].includes(p.name));
-  const walked = BBVK5_EXITED.filter((p) => ["Behare Maksutaj", "Valdrina Haziri", "Valdet Haziri", "Edita Abazi"].includes(p.name));
+  const walked = BBVK5_EXITED.filter((p) => ["Behare Maksutaj", "Valdrina Haziri", "Valdet Haziri", "Edita Abazi", "DJ Luckborn"].includes(p.name));
   return (
     storySection(
       "The Evicted, Profiled",
-      "The six housemates evicted by the public vote",
-      renderBbvk5ProfileBlocks(poll, people, "six housemates have been evicted and four have walked; eighteen remain after Prime 13 on 11 December, where Sharr Braina's eviction was reversed by Antoneta's card. This page's Open Poll is fan sentiment only."),
+      "Six of the seven housemates evicted by the public vote",
+      renderBbvk5ProfileBlocks(poll, people, "seven housemates have been evicted — most recently Esmeralda Avdo at Prime 14 on 14 December — and five have walked; eighteen remain of 30 entrants. This page's Open Poll is fan sentiment only."),
     ) +
     storySection(
       "The Walks, Profiled",
-      "The four housemates who left by their own decision",
-      renderBbvk5ProfileBlocks(poll, walked, "the four walks ended four very different journeys — a family emergency, a mother's return to her daughters, a health departure, and Edita's decision to leave with her son after their Prime 12 meeting. This page's Open Poll is fan sentiment only."),
+      "The five housemates who left by their own decision",
+      renderBbvk5ProfileBlocks(poll, walked, "the five walks ended five very different journeys — a family emergency, a mother's return to her daughters, a health departure, Edita's decision to leave with her son, and DJ Luckborn's Prime 15 walk, which postponed the elimination. This page's Open Poll is fan sentiment only."),
     )
   );
 }
@@ -20180,15 +20190,15 @@ function renderBbvk5PredictionSections() {
       "The favourite votes point one way — twice",
       `<p>Three public favourite votes have been published this season, and <strong>Nichi</strong> won two of them — Day 12 and Day 19, a week apart, against the whole house. No other housemate has topped a published public vote more than once. In a vote-to-save format, a housemate the public repeatedly names as its favourite is the closest thing to a proven winner profile the season has produced.</p>
     <p><strong>Arlinda Morina</strong> owns the third favourite win (Day 26) and then passed the season's most brutal test: a solo vote on whether she alone could stay in the house, which the public answered with a vote to keep her. A Day 1 entrant with a favourite win and a solo survival is a strong second. <strong>Vjollca Haxhiu</strong> holds the most recent evidence — the most votes in the Days 33–36 captain vote — and momentum matters in a long season. <strong>Anjeza Gubetini's</strong> case is survival itself: chosen to face every regular eviction, she has beaten the vote four times; at Prime 13 on 11 December she survived again — five public votes beaten — and her claim strengthens accordingly. <strong>Akil Varfi</strong> completes the five with three survivals of his own — the house keeps putting him up, and the public keeps keeping him.</p>
-    <p><strong>Who is not here, and why:</strong> Fatlum Dreshaj survived a least-favourite tag, which shows resilience, but a published least-favourite result is evidence against, not for. Sharr Braina's latest published results are also leasts — fewest votes in the captain vote, then fewest votes to save at Prime 13, where only Antoneta's card kept him in the house. Esmeralda and Shkurta, the other Day 33 entrants, have no published public vote behind them yet — Gjak now has one: he faced a solo stay-or-go vote and the public voted for him to stay.</p>`
+    <p><strong>Who is not here, and why:</strong> Fatlum Dreshaj survived a least-favourite tag, which shows resilience, but a published least-favourite result is evidence against, not for. Sharr Braina's latest published results are also leasts — fewest votes in the captain vote, then fewest votes to save at Prime 13, where only Antoneta's card kept him in the house. Shkurta, a Day 33 entrant, has no published public vote behind her yet; Esmeralda Avdo, who entered with her, was evicted at Prime 14 on 14 December — Gjak now has one: he faced a solo stay-or-go vote and the public voted for him to stay.</p>`
     ) +
     storySection(
       "What Would Change This Ranking",
-      "The Prime 13 result is the latest hard evidence",
+      "Primes 13–15 are the latest hard evidence",
       `<ul>
-      <li><strong>The Prime 13 result (11 December):</strong> Anjeza survived her fifth public vote, hardening her Top 5 place; Sharr's first save-vote reading confirmed the captain vote was no blip — fewest votes to save, evicted, and kept in only by Antoneta's card. Nobody left, so the field is unchanged at 18.</li>
+      <li><strong>Primes 13–15 (11–18 December):</strong> Anjeza survived her fifth public vote at Prime 13, hardening her Top 5 place; Sharr was kept in only by Antoneta's card. Esmeralda Avdo was then evicted at Prime 14 on 14 December, DJ Luckborn walked at Prime 15 on 18 December with the elimination postponed, and Emra entered — the field stands at 18 of 30 entrants.</li>
       <li><strong>The next Viewers' Favourite vote:</strong> a second win for Arlinda or Vjollca would close the gap on Nichi; a first win for anyone else rewrites this list.</li>
-      <li><strong>A first public vote for the late entrants:</strong> Edita survived hers on Day 30, before walking on Day 40; Gjak has since passed a solo stay-or-go vote; Esmeralda and Shkurta are still untested, and one big score changes everything.</li>
+      <li><strong>A first public vote for the late entrants:</strong> Edita survived hers on Day 30, before walking on Day 40; Gjak has since passed a solo stay-or-go vote and was viewers' favourite/captain at Prime 14; Shkurta and newest entrant Emra are still untested, and one big score changes everything.</li>
       <li><strong>The endgame:</strong> the finale date has not been announced (past seasons ran 99–106 days, pointing to early–mid February 2027), and the prize — €200,000 at launch — is reported down to €160,000 after in-house reductions. How the final vote is structured shapes who can win.</li>
     </ul>
     <p>This page is re-ranked after every published public vote. The Open Poll above is VisitBest's own fan poll — audience sentiment only; it does not decide the winner and is never presented as the show's result.</p>`
@@ -20221,9 +20231,9 @@ function renderBbvk5PredictionSections() {
       "Keep Reading",
       "More Kosova 5 on VisitBest",
       `<ul>
-      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — the Prime 13 result and the vote-to-save guide.</li>
+      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — the Prime 15 postponement and the vote-to-save guide.</li>
       <li><a href="/big-brother-vip-kosova-5-evictions/"><strong>BBVK 5 evictions</strong></a> — every eviction and walk, with dates and days.</li>
-      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 28 housemates, with entry days, exit days and status.</li>
+      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 30 housemates, with entry days, exit days and status.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
     </ul>`
     )
@@ -20259,7 +20269,7 @@ function bbvk5FaqShell(title, items) {
 function renderBbvk5HubFaq() {
   return bbvk5FaqShell("Big Brother VIP Kosova 5 FAQs", [
     ["What is Big Brother VIP Kosova 5?", "It is the fifth season of Big Brother VIP Kosova, the Kosovar celebrity edition of Big Brother, on Klan Kosova. It premiered on Friday 30 October 2026 at 21:00 — the house opened a day earlier, on 29 October — and is hosted by Alaudin Hamiti and Jonida Vokshi, with Big Talk Kosova as the companion show."],
-    ["How many housemates are left in BBVK 5?", "Eighteen of the 28 who entered — Prime 13 on 11 December evicted Sharr Braina on the vote, but Antoneta Koçi's card reversed it, so nobody left. Six have been evicted — Dion Mala, Rron Isufi, Olga Grigorieva, Adrian Kalanderi, Fatjona Krasniqi and Erik Birko — and four have walked: Behare Maksutaj, Valdrina Haziri, Valdet Haziri and Edita Abazi."],
+    ["How many housemates are left in BBVK 5?", "Eighteen of the 30 who entered. Seven have been evicted — Dion Mala, Rron Isufi, Olga Grigorieva, Adrian Kalanderi, Fatjona Krasniqi, Erik Birko and Esmeralda Avdo (Prime 14, 14 December) — and five have walked: Behare Maksutaj, Valdrina Haziri, Valdet Haziri, Edita Abazi and DJ Luckborn (Prime 15, 18 December, postponing that night's elimination). Emra entered at Prime 15."],
     ["When are the BBVK 5 Prime shows?", "Live Primes air on Mondays and Fridays at 21:00 on Klan Kosova. The 24/7 house feed runs on Artmotion, with NimiTV in Europe and TVALB in North America."],
     ["How does official voting work in BBVK 5?", "It is a vote to save: by SMS — Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144 — or online at vote.klankosova.tv. The nominee with the fewest save votes is evicted at the Prime."],
     ["When is the BBVK 5 finale, and what is the prize?", "The finale date has not been announced; past seasons ran 99 to 106 days, which points to early–mid February 2027. The prize started at €200,000 and is reported at €160,000 after in-house reductions during the season."],
@@ -20270,7 +20280,7 @@ function renderBbvk5HubFaq() {
 
 function renderBbvk5VotingFaq() {
   return bbvk5FaqShell("BBVK 5 Voting FAQs", [
-    ["Who was evicted at Prime 13 in BBVK 5?", "Nobody, in the end. Sharr Braina received the fewest votes to save of the six nominees at Prime 13 on Friday 11 December 2026 and was evicted — but Antoneta Koçi used her card, a veto power, to reverse the eviction, and Sharr returned to the house the same night. Eighteen housemates remain and the next nominations are pending."],
+    ["Who was evicted at Prime 13 in BBVK 5?", "Nobody, in the end. Sharr Braina received the fewest votes to save of the six nominees at Prime 13 on Friday 11 December 2026 and was evicted — but Antoneta Koçi used her card, a veto power, to reverse the eviction, and Sharr returned to the house the same night. Eighteen housemates remain; Esmeralda Avdo was then evicted at Prime 14 on 14 December, and the Prime 15 elimination on 18 December was postponed after DJ Luckborn walked."],
     ["What happened at Prime 12 on 7 December?", "There was no eviction. Edita Abazi walked at the Prime, after an emotional meeting with her son, and chose to leave with him. Prime 13 on 11 December then produced an eviction that was reversed by Antoneta's card."],
     ["How do I vote in Big Brother VIP Kosova 5?", "Vote to save your housemate: by SMS, send their name to 55556 (Kosovo), 55557 (Albania), 141547 (North Macedonia), 9292 (Switzerland) or 44144 (Germany); or vote online at vote.klankosova.tv. The nominee with the fewest save votes is evicted."],
     ["Why was Shqiponja Mustafaj automatically nominated?", "As a punishment. Big Brother told her by notice that language she used towards Anjeza Gubetini during an argument at Prime 10 was unacceptable, and nominated her automatically. She said the term was a mistake, and the two later talked it through."],
@@ -20281,11 +20291,11 @@ function renderBbvk5VotingFaq() {
 
 function renderBbvk5ContestantsFaq() {
   return bbvk5FaqShell("BBVK 5 Contestants FAQs", [
-    ["How many housemates joined Big Brother VIP Kosova 5?", "Twenty-eight in total: 21 at the launch (three on Day 1, 29 October 2026, the rest on Day 2), then Edita Abazi and Erik Birko on Day 16, Valdrina Haziri on Day 26, Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33, and Donika on Day 38."],
-    ["Who has left BBVK 5?", "Ten housemates — Prime 13 on 11 December added none, as Antoneta's card reversed Sharr Braina's eviction: evicted — Dion Mala (Day 9), Rron Isufi (Day 16), Olga Grigorieva (Day 19), Adrian Kalanderi (Day 23), Fatjona Krasniqi (Day 26) and Erik Birko (Day 30); walked — Behare Maksutaj (Day 13), Valdrina Haziri (Day 33), Valdet Haziri (Day 36) and Edita Abazi (Day 40). Eighteen remain."],
+    ["How many housemates joined Big Brother VIP Kosova 5?", "Thirty in total: 21 at the launch (three on Day 1, 29 October 2026, the rest on Day 2), then Edita Abazi and Erik Birko on Day 16, Valdrina Haziri on Day 26, Esmeralda Avdo, Gjergj Krasniqi and Shkurta Rrusta on Day 33, Donika on Day 38, DJ Luckborn at Prime 13 on 11 December and Emra at Prime 15 on 18 December."],
+    ["Who has left BBVK 5?", "Twelve housemates: evicted — Dion Mala (Day 9), Rron Isufi (Day 16), Olga Grigorieva (Day 19), Adrian Kalanderi (Day 23), Fatjona Krasniqi (Day 26), Erik Birko (Day 30) and Esmeralda Avdo (Prime 14, 14 December); walked — Behare Maksutaj (Day 13), Valdrina Haziri (Day 33), Valdet Haziri (Day 36), Edita Abazi (Day 40) and DJ Luckborn (Prime 15, 18 December). Eighteen remain."],
     ["What was the 2-in-1 housemate?", "From Day 26, Valdet Haziri's wife Valdrina entered and the couple played as one housemate, “Valdet & Valdrina” — their nominations counted as one. Valdrina walked on Day 33 and Valdet on Day 36."],
     ["Who hosts Big Brother VIP Kosova 5?", "Alaudin Hamiti and Jonida Vokshi, who returned as co-host at the premiere after earlier saying she would not take part this season. Rudina Dembacaj and Resul Sinani are the studio opinionists."],
-    ["Why does the season infobox say 23 housemates?", "That count dates from earlier in the season, before the Day 33 entries. The season's own housemate table lists 28 names — 21 launch housemates plus seven later entries — and this page follows the table."],
+    ["Who are the newest housemates?", "DJ Luckborn entered at Prime 13 on 11 December 2026 and walked at Prime 15 on 18 December; Emrush “Emra” Thaqi entered as a full housemate, eligible for the prize, at Prime 15."],
     ["Why are there no photos on this page?", "VisitBest now publishes verified photographs of 16 of this season's housemates on these pages — each one identity-checked side by side against an independent source before use. Housemates for whom no verified portrait could be confirmed — among them Erik Birko, Edita Abazi, Valdet Haziri and Valdrina Haziri — stay photo-less, with a note on their profile, rather than risk a wrong face."],
     ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is by SMS and at vote.klankosova.tv."],
   ]);
@@ -20295,8 +20305,8 @@ function renderBbvk5EvictionsFaq() {
   return bbvk5FaqShell("BBVK 5 Evictions FAQs", [
     ["Who was evicted first from BBVK 5?", "Dion Mala, on Friday 6 November 2026 (Day 9), with the fewest votes to save of the nine nominees in the season's first public vote."],
     ["Why was the Day 16 eviction different?", "Behare Maksutaj walked on Day 13 for a family emergency, so Big Brother cancelled the planned eviction and instead put every housemate to the public vote on Day 16 (13 November). Rron Isufi received the fewest save votes and was evicted."],
-    ["Who has walked from BBVK 5?", "Four housemates: Behare Maksutaj (Day 13, family emergency), Valdrina Haziri (Day 33), Valdet Haziri (Day 36, health reasons, confirmed by the production) and Edita Abazi (Day 40 — she left at Prime 12 after an emotional meeting with her son)."],
-    ["Has anyone been evicted in December 2026?", "No completed eviction. The last was Erik Birko on 27 November (Day 30). Prime 12 on 7 December brought no eviction — Edita Abazi walked instead — and at Prime 13 on 11 December Sharr Braina was evicted on the vote but saved by Antoneta Koçi's card, so he remains in the house."],
+    ["Who has walked from BBVK 5?", "Five housemates: Behare Maksutaj (Day 13, family emergency), Valdrina Haziri (Day 33), Valdet Haziri (Day 36, health reasons, confirmed by the production), Edita Abazi (Day 40 — she left at Prime 12 after an emotional meeting with her son) and DJ Luckborn (Prime 15, 18 December — anxiety reported), whose walk postponed that night's elimination."],
+    ["Has anyone been evicted in December 2026?", "Yes — Esmeralda Avdo, at Prime 14 on Monday 14 December. Prime 12 on 7 December brought no eviction (Edita Abazi walked), Prime 13 on 11 December evicted Sharr Braina on the vote before Antoneta Koçi's card saved him, and Prime 15 on 18 December postponed its elimination after DJ Luckborn walked."],
     ["How are BBVK 5 evictions decided?", "By a public vote to save, cast by SMS and at vote.klankosova.tv. The nominee with the fewest save votes leaves at the Prime — though some rounds this season were decided by favourite votes or special mechanisms, as the record on this page shows."],
     ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is by SMS and at vote.klankosova.tv."],
   ]);
@@ -20307,7 +20317,7 @@ function renderBbvk5PredictionFaq() {
     ["Who is predicted to win Big Brother VIP Kosova 5?", "On the evidence of the show's published Viewers' Favourite votes, Bleon “Nichi” Krasniqi leads VisitBest's Top 5 — he is the only housemate named Viewers' Favourite twice (Day 12 and Day 19) — ahead of Arlinda Morina, Vjollca Haxhiu, Anjeza Gubetini and Akil Varfi."],
     ["What is the prediction based on?", "The Viewers' Favourite and Least Favourite results recorded in the season's nominations table, and each housemate's survival record against the public vote. Unofficial fan polls are not used, because they can be flooded and do not decide anything."],
     ["When is the BBVK 5 finale and what is the prize?", "The finale date has not been announced; past seasons ran 99 to 106 days, pointing to early–mid February 2027. The prize started at €200,000 and is reported at €160,000 after in-house reductions."],
-    ["Could a late entrant still win?", "Yes — the Day 16 and Day 33 entrants have barely faced the public. The prediction is re-ranked after every published public vote; Prime 13 on 11 December 2026 changed no places, since Antoneta's card reversed the eviction and nobody left."],
+    ["Could a late entrant still win?", "Yes — late entrants have barely faced the public, and Emra, who entered at Prime 15 on 18 December 2026, is a full housemate eligible for the prize. The prediction is re-ranked after every published public vote."],
     ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. The winner (fituesi) is decided by the official public vote at the finalja."],
   ]);
 }
@@ -20347,38 +20357,75 @@ function renderBbva6WinnerProfileBlocks(poll) {
         ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
       </div>
       <p>${w.note}</p>
-      <p class="bb-nowline"><strong>The run-in:</strong> Season 6 starts on Sunday 20 December 2026 — a new name joins this list in spring 2027. This page's Open Poll is fan sentiment only and never changes the official record above.</p>
+      <p class="bb-nowline"><strong>The run-in:</strong> Season 6 premiered on Sunday 20 December 2026 with 15 housemates — a new name joins this list in spring 2027. This page's Open Poll is fan sentiment only and never changes the official record above.</p>
     </div>`;
   }).join("");
+}
+
+
+const BBVA6_CAST = [
+  { name: "Albano Bogdo", photo: "/assets/bb-albania6/albano-bogdo.webp", known: "Comedian", entered: "Premiere night — 1st entrant", status: "In the house", note: "One of Albania's best-known comedians, Albano Bogdo was the first official housemate of Season 6, opening the premiere-night entries on Top Channel." },
+  { name: "Renée Refo", photo: "/assets/bb-albania6/renee-refo.webp", known: "Second entrant; first leader (reported)", entered: "Premiere night — 2nd entrant", status: "In the house — first leader, Top Channel official video reports", note: "Renée Refo (also spelled Rene Refo or Reffo in coverage) entered second. She opened Anastasia's gift in the bedroom, found the rabbit hidden in the box, and was declared the first leader of the house, Top Channel's official video reports. What that leadership carries — including any effect on nominations — has not been stated, so VisitBest does not claim she is immune." },
+  { name: "Anastasia", photo: null, known: "26, former miss, mother of four", entered: "Premiere night — 3rd entrant", status: "In the house", note: "Anastasia, 26, a former miss and mother of four children, entered third; no surname has been published for her. She was given a rabbit in a box as a gift twist: had the other housemates not spotted it, she would have become the first leader — instead Renée Refo found it." },
+  { name: "Kejsi Borri", photo: "/assets/bb-albania6/kejsi-borri.webp", known: "Mateo Borri's sister, now a contestant", entered: "Premiere night — 4th entrant", status: "In the house", note: "Kejsi Borri entered fourth, returning to the Big Brother house this time as a contestant in her own right — she is the sister of Mateo Borri." },
+  { name: "Xhevahir Zeneli", photo: "/assets/bb-albania6/xhevahir-zeneli.webp", known: "Actor, 65", entered: "Premiere night — 5th entrant", status: "In the house", note: "Xhevahir Zeneli, 65, an icon of Albanian cinematography, entered fifth — the veteran actor of the premiere-night line-up." },
+  { name: "Blerta Çelaj", photo: null, known: "Sixth entrant", entered: "Premiere night — 6th entrant", status: "In the house", note: "Blerta Çelaj was the sixth housemate to enter on premiere night." },
+  { name: "Klodian Çela", photo: null, known: "Returning housemate — back after 16 years", entered: "Premiere night — 7th entrant", status: "In the house", note: "Klodian Çela (also spelled Klodijan) entered seventh, returning to Big Brother 16 years after his first time in the house." },
+  { name: "Samo", photo: null, known: "Singer, 30 — born in Germany, raised in Kosovo, lives in Switzerland", entered: "Premiere night — 8th entrant", status: "In the house", note: "Samo, 30, a singer born in Germany, raised in Kosovo and living in Switzerland, entered eighth; no surname has been published for him. He is a former Përputhen participant." },
+  { name: "Françeska Rustem", photo: "/assets/bb-albania6/franceska-rustem.webp", known: "Presenter — left Procesi Sportiv to enter", entered: "Premiere night — 9th entrant", status: "In the house", note: "Françeska Rustem entered ninth, leaving her presenting role on Procesi Sportiv to join the house. Selin Bollati replaces her on Procesi Sportiv — Selin is not a housemate this season." },
+  { name: "Diana Proko", photo: "/assets/bb-albania6/diana-proko.webp", known: "Actress — back in Albania after 27 years", entered: "Premiere night — 10th entrant", status: "In the house", note: "Actress Diana Proko entered tenth, returning to Albania after 27 years away to join the house." },
+  { name: "Eixhi Qose", photo: "/assets/bb-albania6/eixhi-qose.webp", known: "Singer — ex-The Voice Kids Albania", entered: "Premiere night — 11th entrant", status: "In the house", note: "Singer Eixhi Qose, who first sang on The Voice Kids Albania, entered eleventh." },
+  { name: "Dylan Reka", photo: "/assets/bb-albania6/dylan-reka.webp", known: "Singer", entered: "Premiere night", status: "In the house", note: "Singer Dylan Reka entered on premiere night. Reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi, so VisitBest lists the three without claiming an order." },
+  { name: "Fabio", photo: null, known: "Father of two", entered: "Premiere night", status: "In the house", note: "Fabio, a father of two, entered on premiere night; no surname has been published for him. Reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi, so VisitBest lists the three without claiming an order." },
+  { name: "Arsidi Moriqi", photo: null, known: "Lawyer / jurist", entered: "Premiere night", status: "In the house", note: "Arsidi Moriqi, a lawyer, entered on premiere night. Reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi, so VisitBest lists the three without claiming an order." },
+  { name: "Fero", photo: "/assets/bb-albania6/fero.webp", known: "Rapper — real name Feronit Shabani", entered: "Premiere night — last entrant of the night", status: "In the house", note: "Rapper Fero, real name Feronit Shabani, was the last housemate to enter on premiere night — the fifteenth of the night. Later entrants in the coming weeks are still possible." },
+];
+
+function renderBbva6CastBlocks() {
+  return BBVA6_CAST.map((p, i) => `
+    <div class="bb-profile">
+      <h3>${i + 1}. ${p.name}</h3>
+      <p class="bb-placing">${p.known}</p>
+      <div class="bb-profile-cols">
+        ${p.photo ? renderStoryPhoto(p.photo, p.name, `${p.name} — Big Brother VIP Albania 6 housemate`) : ""}
+        <div class="bb-fact-card">
+          <h3>At a glance — ${p.name}</h3>
+          ${[["Known for", p.known], ["Entered", p.entered], ["Status", p.status]].map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
+        </div>
+      </div>
+      <p>${p.note}</p>
+      ${p.photo ? "" : `<ul><li>No verified photo of ${p.name} is published on VisitBest — we never substitute another person's picture.</li></ul>`}
+    </div>`).join("");
 }
 
 function renderBbva6HubSections() {
   return (
     storySection(
-      "What Is Confirmed",
-      "The official facts — and only the official facts",
-      `<p><strong>Big Brother VIP Albania 6 premieres on Sunday 20 December 2026 on Top Channel.</strong> The date comes from Top Channel's own promotional video, reported on 4 December 2026: host <strong>Ledion Liço</strong> appears at the centre of the promo, confirming he leads the sixth season — his fourth in a row. The premiere is a one-off Sunday launch: 20 December is also <strong>Top Channel's 25th anniversary</strong>, and after opening night the live Prime shows return to the traditional schedule of <strong>Tuesdays and Saturdays</strong>, as in every season since Season 2. The winner's prize has been <strong>€100,000 in every season so far</strong> — Top Channel has not yet stated the Season 6 prize — and the house runs live around the clock on DigitAlb's two pay-per-view channels, <strong>Big Brother VIP 1</strong> and <strong>Big Brother VIP 2</strong>.</p>
-    <p><strong>What has NOT been announced:</strong> Top Channel has published no housemate list and no rule changes for Season 6, and the promo does not name them either. One studio name IS confirmed: <strong>Monika Kryemadhi</strong> — an opinionist in Season 5 — said on Top Channel's own Shqipëria Live that she had been called to sign her Season 6 contract, confirming her return. Her Season 5 partner <strong>Arbër Hajdari</strong> is <strong>reported, not confirmed</strong>: coverage of the same programme left his return open, and Top Channel has not announced it. Every cast name circulating before premiere night is speculation; VisitBest prints none of them. From today, 12 December 2026, the countdown stands at <strong>8 days to premiere night</strong>.</p>`
+      "Premiere Night",
+      "15 housemates entered — Albano Bogdo first, Fero last",
+      `<p><strong>Big Brother VIP Albania 6 premiered on Sunday 20 December 2026 at 21:00 on Top Channel</strong>, hosted by <strong>Ledion Liço</strong>, with <strong>Arbër Hajdari</strong> and <strong>Monika Kryemadhi</strong> taking the opinionists' seats. <strong>Fifteen housemates entered on premiere night</strong>: Albano Bogdo, Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko and Eixhi Qose in that order, then Dylan Reka, Fabio and Arsidi Moriqi — reports differ on those three's exact order — and finally rapper <strong>Fero</strong>, the last entrant of the night. No source states a season total, and past seasons added housemates as they ran, so later entrants are still possible. The full cast, with what each housemate is known for, is on the <a href="/big-brother-vip-albania-6-contestants/"><strong>contestants page</strong></a>.</p>
+    <p><strong>The night-one twist:</strong> Anastasia was given a rabbit in a box; had the other housemates not spotted it, she would have become the first leader. <strong>Renée Refo</strong> opened the gift, found the rabbit, and was declared the <strong>first leader of the house</strong>, Top Channel's official video reports. What that leadership carries has not been stated. There was <strong>no nomination and no eviction</strong> on premiere night.</p>
+    <p><strong>Guests, not cast:</strong> former housemates including Luiz Ejlli, Olta Gixhari, Egla Ceno, Rozana Radi, Kiara Tito, Bardhi and Sara, Fifi, Mateo, Brikena, Heidi Baci, Egli Tako, Efi Dhedhes and Meriton Mjekiqi appeared on opening night as guests only. Selin Bollati is not a housemate either — she replaces Françeska Rustem on Procesi Sportiv. And the names in pre-premiere leaked lists — among them Eugent Bushpepa, Kastro Zizo, Mira Konçi and Bujar Asqeriu — did not enter; VisitBest never published them as cast.</p>`
     ) +
     storySection(
       "The Season 6 Team",
-      "The host, the confirmed opinionist and the house",
-      `<p>Season 6 is <strong>Ledion Liço's</strong> fourth straight season in the host's chair — he took over from Arbana Osmani at Season 3 and fronts Top Channel's official promo for the new season.</p>
+      "The host, the opinionists and the schedule",
+      `<p>Season 6 is <strong>Ledion Liço's</strong> fourth straight season in the host's chair — he took over from Arbana Osmani at Season 3. The opinionists are <strong>Arbër Hajdari</strong> and <strong>Monika Kryemadhi</strong>, who took their seats on premiere night.</p>
     ${renderStoryPhoto("/assets/bb-albania6/ledion-lico.webp", "Ledion Liço, host of Big Brother VIP Albania 6", "Ledion Liço — host of Big Brother VIP Albania since Season 3.")}
-    <p><strong>The opinionists:</strong> Monika Kryemadhi, one of the two studio opinionists in Season 5, is confirmed for Season 6 — she said on Top Channel's own Shqipëria Live that she had been called to sign her contract. Her Season 5 partner Arbër Hajdari is reported to be returning, but Top Channel has not confirmed him, and VisitBest carries his seat as unconfirmed until it does.</p>
-    <p><strong>The house</strong> stands at Studio Nova in Mëzez, Kashar, on the edge of Tirana — Top Channel's big studio complex, home of the VIP seasons. The house is carried live around the clock on DigitAlb's Big Brother VIP 1 and Big Brother VIP 2 channels, and the Prime shows also stream on Top Channel's official YouTube channel.</p>`
+    <p><strong>The schedule:</strong> after the one-off Sunday premiere — which also marked Top Channel's 25th anniversary — regular live shows run on <strong>Tuesdays and Saturdays</strong>. The <strong>Fan Club</strong> returns next Sunday at <strong>12:45</strong>, hosted by <strong>Rozana Radi</strong> and <strong>Olti Curri</strong>. The house is carried live around the clock on DigitAlb's two dedicated channels, <strong>Big Brother VIP 1</strong> and <strong>Big Brother VIP 2</strong>.</p>
+    <p><strong>Still unannounced:</strong> the Season 6 prize amount (every past season carried €100,000), the voting method, and the date of the first nominations and eviction. The next live show falls on Tuesday 22 December by the schedule, but an eviction that night is unconfirmed.</p>`
     ) +
     storySection(
       "How Official Voting Works",
-      "The televote — SMS, the My Vodafone app and voto.top-channel.tv",
-      `<p>Big Brother VIP Albania is decided by the public televote. The established official method, as used across recent seasons, is:</p>
+      "Season 6 method not announced — past-season routes labelled",
+      `<p><strong>Top Channel has not announced how Season 6 voting works.</strong> No SMS number, app or voting site for this season has been published, and there has been no nomination to vote on yet. The routes below are how recent seasons reportedly worked — <strong>past-season only</strong>, until Top Channel confirms Season 6 rules:</p>
     <ul>
-      <li><strong>By SMS from Albania:</strong> recent-season reporting lists <strong>56666</strong>; Season 6 tariff not announced.</li>
-      <li><strong>By SMS from Kosovo:</strong> recent-season reporting lists <strong>55099</strong>; Season 6 tariff not announced.</li>
+      <li><strong>By SMS from Albania (past seasons):</strong> 56666.</li>
+      <li><strong>By SMS from Kosovo (past seasons):</strong> 55099.</li>
       <li><strong>In the My Vodafone app</strong> (Vodafone Albania) — there is no separate Big Brother VIP voting app.</li>
-      <li><strong>Online:</strong> at <strong>voto.top-channel.tv</strong>, Top Channel's official voting portal.</li>
+      <li><strong>Online (past seasons):</strong> voto.top-channel.tv, Top Channel's official voting portal.</li>
     </ul>
-    <p>Older diaspora SMS numbers could not be independently verified from reputable primary sources, so VisitBest does not print them. <strong>Top Channel has not yet announced the Season 6 voting details</strong>: the lines above are the recent seasons' method, and this section will be updated the moment the Season 6 televote is published. The Open Poll on this page is a separate VisitBest fan poll and never counts towards the show's results.</p>`
+    <p>Do not send votes to those numbers for Season 6 until the show confirms them. The Open Poll on this page is a separate VisitBest fan poll and never counts towards the show's results.</p>`
     ) +
     storySection(
       "Albania 6 on VisitBest",
@@ -20386,8 +20433,8 @@ function renderBbva6HubSections() {
       `<div class="bb-steps-grid">
         <a class="bb-step-card" href="/big-brother-vip-albania-6-contestants/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">👥</div>
-          <h3>Contestants — Cast TBA</h3>
-          <p>The cast has not been announced. How and when the housemates are revealed, what a VIP cast usually looks like — and, from premiere night, the full cast table.</p>
+          <h3>Contestants — The 15 Housemates</h3>
+          <p>Every premiere-night housemate, in entry order, with what each is known for — Albano Bogdo first, Fero last.</p>
           <p style="margin-top:0.5rem;"><strong>Open the contestants page →</strong></p>
         </a>
         <a class="bb-step-card" href="/big-brother-vip-albania-winners/" style="display:block;text-decoration:none;color:inherit;">
@@ -20399,7 +20446,7 @@ function renderBbva6HubSections() {
         <a class="bb-step-card" href="/big-brother-vip-kosova-5/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">BBVK</div>
           <h3>Big Brother VIP Kosova 5</h3>
-          <p>The Albanian-language season already running in Kosovo: 18 housemates remain — at Prime 13 on 11 December 2026 Sharr Braina was evicted on the vote, then saved by Antoneta's card.</p>
+          <p>The Albanian-language season already running in Kosovo: 30 housemates have entered, 18 remain, and the Prime 15 elimination was postponed after DJ Luckborn walked.</p>
           <p style="margin-top:0.5rem;"><strong>Open the Kosova 5 hub →</strong></p>
         </a>
       </div>`
@@ -20410,9 +20457,9 @@ function renderBbva6HubSections() {
       `<p>Big Brother VIP Albania puts a house of Albanian celebrities — the <em>banorë</em> — under 24-hour camera surveillance, cut off from the outside world, for a season that has lasted between 120 and 137 days. The game runs on a weekly rhythm:</p>
     <ul>
       <li><strong>Nominations (nominimet):</strong> at least once a week the housemates secretly nominate two housemates they want to face the public vote; the housemates with the most nominations go up for eviction.</li>
-      <li><strong>The public televote:</strong> viewers decide by televote who leaves at the Prime; some rounds use save/favourite framing, and favourite votes can carry immunity. Exact Season 6 question wording is still to be announced.</li>
-      <li><strong>Twists:</strong> the format carries the Pandora's Box twist (<em>Kutia e Pandorës</em>) — a housemate who opens the box unleashes good and bad consequences on the whole house — and other twist devices; a Power of Veto is reported in reference summaries but is not confirmed for Season 6.</li>
-      <li><strong>The final week:</strong> nominations stop deciding. In the final week the viewers vote for which of the remaining housemates should win the €100,000 prize and be crowned the winner (fituesi).</li>
+      <li><strong>The public televote:</strong> viewers decide by televote who leaves at the Prime; some rounds use save/favourite framing, and favourite votes can carry immunity. Exact Season 6 wording is still to be announced.</li>
+      <li><strong>Twists:</strong> the format carries the Pandora's Box twist (<em>Kutia e Pandorës</em>) — a housemate who opens the box unleashes good and bad consequences on the whole house — and other twist devices.</li>
+      <li><strong>The final week:</strong> nominations stop deciding. In the final week the viewers vote for which of the remaining housemates should win the prize and be crowned the winner (fituesi).</li>
     </ul>
     <p>Housemates may walk voluntarily at any time, and a replacement usually enters in their place. The Open Poll on this page is a VisitBest fan poll — audience sentiment only, and it does not count towards any result on the show.</p>`
     ) +
@@ -20425,7 +20472,7 @@ function renderBbva6HubSections() {
       <li><strong>Eliminimi</strong> — the elimination: the eviction itself, announced at a Prime.</li>
       <li><strong>Prime</strong> — the live studio show on Top Channel, where nominations, twists and evictions happen — Tuesdays and Saturdays this season, after the Sunday premiere.</li>
       <li><strong>Finalja</strong> — the final: finale night, when the last housemates face the viewers' winner vote.</li>
-      <li><strong>Fituesi</strong> — the winner (fituesja for a female winner), who takes the €100,000 prize.</li>
+      <li><strong>Fituesi</strong> — the winner (fituesja for a female winner).</li>
       <li><strong>Kutia e Pandorës</strong> — Pandora's Box: the twist that tempts one housemate to open a box whose consequences, good and bad, fall on the whole house.</li>
     </ul>`
     ) +
@@ -20433,9 +20480,9 @@ function renderBbva6HubSections() {
       "Keep Reading",
       "More Big Brother on VisitBest",
       `<ul>
-      <li><a href="/big-brother-vip-albania-6-contestants/"><strong>BBVA 6 contestants</strong></a> — the cast status, the premiere-night reveal, and the full table from 20 December.</li>
+      <li><a href="/big-brother-vip-albania-6-contestants/"><strong>BBVA 6 contestants</strong></a> — all 15 premiere-night housemates, in entry order.</li>
       <li><a href="/big-brother-vip-albania-winners/"><strong>BBVA winners</strong></a> — all five past winners, runners-up, prizes and hosts.</li>
-      <li><a href="/big-brother-vip-kosova-5/"><strong>Big Brother VIP Kosova 5</strong></a> — the Kosova season hub: the Prime 13 result, all 28 contestants and the winner prediction.</li>
+      <li><a href="/big-brother-vip-kosova-5/"><strong>Big Brother VIP Kosova 5</strong></a> — the Kosova season hub: 30 entered, 18 remain, Prime 15 elimination postponed.</li>
       <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss and Big Brother editions, in one place.</li>
     </ul>`
     )
@@ -20446,20 +20493,19 @@ function renderBbva6ContestantsSections() {
   return (
     storySection(
       "Quick Answer",
-      "No cast list exists yet — and that is the confirmed position",
-      `<p><strong>Top Channel has NOT announced the Big Brother VIP Albania 6 housemates.</strong> As of today, 9 December 2026, there is no official cast list to publish: the broadcaster's 4 December promo confirmed the premiere date and the host, and explicitly left the cast, the commentators and any rule changes unannounced. This page therefore carries no names — not confirmed ones, because there are none, and not rumoured ones either, because VisitBest does not publish speculation as a cast list. The housemates will be revealed live on <strong>premiere night, Sunday 20 December 2026</strong>, and this page becomes the full contestants table that night.</p>`
+      "15 housemates entered on premiere night — here they are",
+      `<p><strong>Fifteen housemates entered Big Brother VIP Albania 6 on Sunday 20 December 2026</strong>, live on Top Channel with host Ledion Liço and opinionists Arbër Hajdari and Monika Kryemadhi. Comedian <strong>Albano Bogdo</strong> entered first and rapper <strong>Fero</strong> was the last entrant of the night. Reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi, so they are listed below without an order claim. Three housemates — Anastasia, Samo and Fabio — are published by first or stage name only, because no surname has been published for them. Later entrants are still possible: past seasons fielded 30–39 housemates in total, adding names as they ran.</p>
+    <p><strong>Night one:</strong> Anastasia's gift hid a rabbit in a box; Renée Refo found it and was declared the first leader of the house, Top Channel's official video reports — what that leadership carries has not been stated. No nomination or eviction took place. Former housemates at the premiere were guests only, Selin Bollati replaces Françeska Rustem on Procesi Sportiv rather than entering the house, and the pre-premiere leaked names did not enter.</p>`
     ) +
     storySection(
-      "How and When the Cast Is Revealed",
-      "Premiere night, Sunday 20 December 2026 — live, one by one",
-      `<p>Big Brother VIP Albania traditionally keeps its cast secret until launch night: the housemates are introduced one by one during the live premiere on Top Channel, entering the house in front of the studio audience, and only then is the full line-up known. Season 6 follows the same pattern — the promo names nobody, and the production has published no list in advance. The premiere is a special Sunday edition for <strong>Top Channel's 25th anniversary</strong>; from the following week the Primes settle into their usual Tuesday and Saturday slots, hosted by <strong>Ledion Liço</strong>.</p>
-    <p><strong>What about the opinionists?</strong> One of the two studio seats is confirmed: <strong>Monika Kryemadhi</strong> said on Top Channel's Shqipëria Live that she had been called to sign her Season 6 contract. Her Season 5 partner Arbër Hajdari is <strong>reported, not confirmed</strong> — and this page will carry the full pairing only when Top Channel confirms it.</p>
-    <p><strong>What happens on this page:</strong> on premiere night, VisitBest replaces this holding page with the full contestants table — every housemate, with the details published by the production — and opens the season's contestant coverage from there. Until 20 December, anything presented elsewhere as the “confirmed cast” should be read as rumour.</p>`
+      "The 15 Housemates",
+      "Every premiere-night entrant, profiled",
+      renderBbva6CastBlocks()
     ) +
     storySection(
-      "What a VIP Cast Usually Looks Like",
-      "Thirty to thirty-nine celebrities, drawn from Albanian public life",
-      `<p>The VIP format casts well-known Albanians — singers, actors, television presenters and other public figures — who live together under cameras for around four months. The five completed seasons show how big the cast runs:</p>
+      "What Past Casts Looked Like",
+      "Thirty to thirty-nine celebrities across five seasons",
+      `<p>The VIP format casts well-known Albanians — singers, actors, television presenters and other public figures — who live together under cameras for around four months. The five completed seasons show how big the cast runs, and why 15 premiere-night entrants is a starting line-up, not a final total:</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -20471,19 +20517,19 @@ function renderBbva6ContestantsSections() {
           <tr><td><strong>Season 3 (2024)</strong></td><td>36</td><td><strong>Egla Ceno</strong></td></tr>
           <tr><td><strong>Season 4 (2024–25)</strong></td><td>38</td><td><strong>Besart “Gjesti” Kelmendi</strong></td></tr>
           <tr><td><strong>Season 5 (2025–26)</strong></td><td>39</td><td><strong>Selin Bollati</strong></td></tr>
-          <tr><td><strong>Season 6 (2026–27)</strong></td><td>To be announced</td><td><strong>Starts 20 December 2026</strong></td></tr>
+          <tr><td><strong>Season 6 (2026–27)</strong></td><td>15 entered on premiere night</td><td><strong>Premiered 20 December 2026</strong></td></tr>
         </tbody>
       </table>
     </div>
-    <p>Casts are not all launch-night entries: past seasons added housemates as the season ran, and replacements entered when someone walked. Season 6's final count will only be known once the season is under way. The full winners' record is on the <a href="/big-brother-vip-albania-winners/"><strong>Albania winners page</strong></a>.</p>`
+    <p>The full winners' record is on the <a href="/big-brother-vip-albania-winners/"><strong>Albania winners page</strong></a>.</p>`
     ) +
     storySection(
       "Keep Reading",
       "More Albania 6 on VisitBest",
       `<ul>
-      <li><a href="/big-brother-vip-albania-6/"><strong>BBVA 6 hub</strong></a> — everything confirmed about the new season, the format and the glossary.</li>
+      <li><a href="/big-brother-vip-albania-6/"><strong>BBVA 6 hub</strong></a> — premiere night, the team, the schedule and the glossary.</li>
       <li><a href="/big-brother-vip-albania-winners/"><strong>BBVA winners</strong></a> — all five past winners, runners-up, prizes and hosts.</li>
-      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — the running Kosova season's full cast of 28, for comparison.</li>
+      <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — the running Kosova season's full cast of 30, for comparison.</li>
       <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss and Big Brother editions.</li>
     </ul>`
     )
@@ -20498,7 +20544,7 @@ function renderBbva6WinnersSections() {
     storySection(
       "Quick Answer",
       "The full winners table — every VIP season, S1 to S5",
-      `<p><strong>Five seasons, five winners, one prize: €100,000 every time.</strong> The complete record is below; Season 6, which starts on Sunday 20 December 2026, is listed at the bottom with its winner still to be decided.</p>
+      `<p><strong>Five seasons, five winners, one prize: €100,000 every time.</strong> The complete record is below; Season 6, which premiered on Sunday 20 December 2026 with 15 housemates, is listed at the bottom with its winner still to be decided.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -20506,11 +20552,11 @@ function renderBbva6WinnersSections() {
         </thead>
         <tbody>
 ${rows}
-          <tr><td><strong>Season 6</strong></td><td>Starts 20 December 2026</td><td>—</td><td>To be announced</td><td><strong>To be decided</strong></td><td>—</td><td>Not yet stated</td><td>Ledion Liço</td></tr>
+          <tr><td><strong>Season 6</strong></td><td>Premiered 20 December 2026</td><td>—</td><td>15 entered on premiere night</td><td><strong>To be decided</strong></td><td>—</td><td>Not yet stated</td><td>Ledion Liço</td></tr>
         </tbody>
       </table>
     </div>
-    <p>Two hosting eras divide the table: <strong>Arbana Osmani</strong> presented Seasons 1 and 2, and <strong>Ledion Liço</strong> has presented every season since — Seasons 3, 4 and 5, and Season 6 from 20 December 2026. Season lengths have settled at 120 days for the last two seasons, after 137 days for the first and 134 for the second and third.</p>`
+    <p>Two hosting eras divide the table: <strong>Arbana Osmani</strong> presented Seasons 1 and 2, and <strong>Ledion Liço</strong> has presented every season since — Seasons 3, 4 and 5, and Season 6, which premiered on 20 December 2026. Season lengths have settled at 120 days for the last two seasons, after 137 days for the first and 134 for the second and third.</p>`
     ) +
     storySection(
       "Before the VIP Era",
@@ -20534,7 +20580,7 @@ ${rows}
       "More Albania 6 on VisitBest",
       `<ul>
       <li><a href="/big-brother-vip-albania-6/"><strong>BBVA 6 hub</strong></a> — everything confirmed about the new season, the format and the glossary.</li>
-      <li><a href="/big-brother-vip-albania-6-contestants/"><strong>BBVA 6 contestants</strong></a> — cast TBA: the reveal explained, and the full table from premiere night.</li>
+      <li><a href="/big-brother-vip-albania-6-contestants/"><strong>BBVA 6 contestants</strong></a> — all 15 premiere-night housemates, in entry order.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>Big Brother VIP Kosova 5</strong></a> — the Kosova season hub, with its own eviction record and winner prediction.</li>
       <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss and Big Brother editions.</li>
     </ul>`
@@ -20569,35 +20615,35 @@ function bbva6FaqShell(title, items) {
 
 function renderBbva6HubFaq() {
   return bbva6FaqShell("Big Brother VIP Albania 6 FAQs", [
-    ["When does Big Brother VIP Albania 6 start?", "On Sunday 20 December 2026, on Top Channel. The date was set by Top Channel's official promo, reported on 4 December 2026, and the premiere doubles as part of the channel's 25th anniversary. After the Sunday launch, the live Primes run on Tuesdays and Saturdays."],
-    ["Who hosts Big Brother VIP Albania 6?", "Ledion Liço — he appears in Top Channel's official promo for the season, and Season 6 is his fourth in a row after Seasons 3, 4 and 5. Arbana Osmani hosted Seasons 1 and 2."],
-    ["Who is in the Big Brother VIP Albania 6 cast?", "Nobody has been announced. As of 8 December 2026 Top Channel has published no housemate list, and the cast is revealed live on premiere night, 20 December 2026. VisitBest prints no rumoured names."],
-    ["What is the Big Brother VIP Albania 6 prize?", "Not yet stated by Top Channel for Season 6. Every VIP season so far has carried €100,000, so that is the expected figure — but it is an expectation, not an announcement. In past seasons the announced prize could be subject to deductions for rule breaks inside the house; no Season 6 deduction rules have been announced."],
-    ["Where can I watch Big Brother VIP Albania 6 live?", "The Primes air on Top Channel, and the house is carried live around the clock on DigitAlb's two dedicated channels, Big Brother VIP 1 and Big Brother VIP 2."],
-    ["Who are the Season 6 opinionists?", "One seat is confirmed: Monika Kryemadhi — an opinionist in Season 5 — said on Top Channel's Shqipëria Live (27 November 2026) that she had been called to sign her Season 6 contract. Her Season 5 partner Arbër Hajdari is reported as returning, but Top Channel has not confirmed him, and VisitBest labels his seat unconfirmed until it does."],
-    ["Are there photos on this page?", "Yes — verified portraits of host Ledion Liço and of past winners Ilir Shaqiri, Luiz Ejlli, Besart “Gjesti” Kelmendi and Selin Bollati, each checked against an independent reference before publishing. Egla Ceno's portrait is held for now: the only photograph available could not be verified clearly, and VisitBest never publishes a photo it cannot verify. Season 6 cast photos follow the premiere-night reveal, once verified."],
-    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting happens on the show's own televote: in recent seasons that meant SMS 56666 from Albania and 55099 from Kosovo, the My Vodafone app, and online at voto.top-channel.tv. Top Channel has not yet announced the Season 6 voting details."],
+    ["When did Big Brother VIP Albania 6 start?", "On Sunday 20 December 2026 at 21:00, on Top Channel. Fifteen housemates entered on premiere night. After the Sunday launch, regular live shows run on Tuesdays and Saturdays, and the Fan Club returns next Sunday at 12:45 with Rozana Radi and Olti Curri."],
+    ["Who hosts Big Brother VIP Albania 6?", "Ledion Liço — Season 6 is his fourth in a row after Seasons 3, 4 and 5. Arbana Osmani hosted Seasons 1 and 2. The opinionists are Arbër Hajdari and Monika Kryemadhi."],
+    ["Who is in the Big Brother VIP Albania 6 cast?", "Fifteen housemates entered on premiere night: Albano Bogdo (first), Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero (last for the night). Later entrants are still possible."],
+    ["Who is the first leader of the house?", "Renée Refo found the rabbit hidden in Anastasia's gift box and was declared the first leader of the house, Top Channel's official video reports. What that leadership carries has not been stated."],
+    ["What is the Big Brother VIP Albania 6 prize?", "Not announced for Season 6. Every VIP season so far has carried €100,000, but Top Channel has not stated this season's figure."],
+    ["Where can I watch Big Brother VIP Albania 6 live?", "The live shows air on Top Channel on Tuesdays and Saturdays, and the house is carried live around the clock on DigitAlb's two dedicated channels, Big Brother VIP 1 and Big Brother VIP 2."],
+    ["Were the leaked pre-premiere names in the cast?", "No. The names in pre-premiere leaked lists did not enter on premiere night, and former housemates who appeared at the premiere were guests only. Selin Bollati is not a housemate — she replaces Françeska Rustem on Procesi Sportiv."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. It still asks about past seasons, with its options unchanged. Season 6 official voting has not been announced; past-season routes were SMS 56666 from Albania and 55099 from Kosovo, the My Vodafone app, and voto.top-channel.tv."],
   ]);
 }
 
 function renderBbva6ContestantsFaq() {
   return bbva6FaqShell("BBVA 6 Contestants FAQs", [
-    ["Has the Big Brother VIP Albania 6 cast been announced?", "No. As of 8 December 2026, Top Channel has NOT announced the housemates for Season 6. The 4 December 2026 promo confirmed the premiere date and host Ledion Liço only — no cast and no rule changes. One studio name is confirmed separately: opinionist Monika Kryemadhi, by her own statement on Top Channel."],
-    ["When will the BBVA 6 housemates be revealed?", "On premiere night — Sunday 20 December 2026 — live on Top Channel, as the housemates enter the house one by one. This page becomes the full contestants table that night."],
-    ["Why does this page carry no rumoured names?", "Because none of them is confirmed. Names circulating in reports and on social media are speculation until Top Channel or the person concerned confirms them, and VisitBest does not publish speculation as a cast list — not even labelled as reported names."],
-    ["How many housemates will Season 6 have?", "Not announced. The five completed VIP seasons fielded 30, 37, 36, 38 and 39 housemates, with later entries and replacements added as seasons ran — so a cast in the thirties is the pattern, but the Season 6 number is only known once the season is under way."],
-    ["What kind of cast does Big Brother VIP Albania have?", "Celebrities — well-known Albanian singers, actors, television presenters and other public figures — who live together under 24-hour cameras for around four months, facing weekly nominations and the public televote."],
-    ["Are there photos on this page?", "Yes — verified portraits of four of the five past winners profiled on this page (Ilir Shaqiri, Luiz Ejlli, Besart “Gjesti” Kelmendi and Selin Bollati), each checked against an independent reference. Egla Ceno's portrait is held until a clearly verifiable photograph is available. There are no Season 6 cast photos yet because the cast itself is unannounced; cast portraits will be added after the premiere-night reveal, once verified."],
-    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Its question looks back at the five past winners, because Season 6 has no cast to vote on yet."],
+    ["Who entered Big Brother VIP Albania 6 on premiere night?", "Fifteen housemates: Albano Bogdo (first), Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero (last for the night). Reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi."],
+    ["Why do Anastasia, Samo and Fabio have no surname here?", "Because no surname has been published for them in premiere coverage. VisitBest publishes them by the first or stage name the show uses, rather than guessing."],
+    ["Who is the first leader, and was anyone evicted on night one?", "Renée Refo found the rabbit in Anastasia's gift box and was declared first leader, Top Channel's official video reports; the effect has not been stated. There was no nomination or eviction on premiere night."],
+    ["Will more housemates enter Season 6?", "Possibly. Past seasons fielded 30–39 housemates in total, adding late entries and replacements as they ran, so 15 premiere-night entrants is a starting line-up rather than a confirmed final total."],
+    ["Are Luiz Ejlli or Selin Bollati in the house?", "No. Former housemates at the premiere, including Luiz Ejlli, were guests only. Selin Bollati replaces Françeska Rustem on Procesi Sportiv — she is not a housemate this season."],
+    ["Are there photos on this page?", "Yes — identity-verified portraits of the premiere-night housemates where a verified photograph could be found, each checked against a labelled reference before publishing. A housemate without a verified photo stays photo-less rather than carrying a wrong face."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. It still asks about past winners, with its options unchanged."],
   ]);
 }
 
 function renderBbva6WinnersFaq() {
   return bbva6FaqShell("Big Brother VIP Albania Winners FAQs", [
     ["Who won each season of Big Brother VIP Albania?", "Season 1: Ilir Shaqiri (runner-up Donald Veshaj). Season 2: Luiz Ejlli (runner-up Krist Aliaj Dragot). Season 3: Egla Ceno (runner-up Julian Deda). Season 4: Besart “Gjesti” Kelmendi (runner-up Rozana Radi). Season 5: Selin Bollati (runner-up Miri Shahini). Every winner took the €100,000 prize."],
-    ["Who hosted Big Brother VIP Albania?", "Arbana Osmani hosted Seasons 1 and 2. Ledion Liço took over from Season 3 and has hosted Seasons 3, 4 and 5 — and hosts Season 6 from 20 December 2026."],
+    ["Who hosted Big Brother VIP Albania?", "Arbana Osmani hosted Seasons 1 and 2. Ledion Liço took over from Season 3 and has hosted Seasons 3, 4 and 5 — and hosts Season 6, which premiered on 20 December 2026."],
     ["What was the longest Big Brother VIP Albania season?", "Season 1 — 137 days, from 5 October 2021 to 18 February 2022, with 30 housemates. Seasons 2 and 3 ran 134 days; Seasons 4 and 5 ran 120 days, and Season 5 fielded the biggest cast, 39 housemates."],
-    ["When does Season 6 start, and when will its winner be known?", "Season 6 premieres on Sunday 20 December 2026 on Top Channel. On past seasons' lengths (120–137 days), its winner would be decided in spring 2027 — the Season 6 row in the table on this page is marked “winner to be decided” until then."],
+    ["When did Season 6 start, and when will its winner be known?", "Season 6 premiered on Sunday 20 December 2026 on Top Channel, with 15 housemates entering on premiere night. On past seasons' lengths (120–137 days), its winner would be decided in spring 2027 — the Season 6 row in the table on this page is marked “winner to be decided” until then."],
     ["Who won the original Big Brother Albania?", "The original civilian version ran nine seasons from 2008 to 2017. Its last season, a couples edition in 2017, was won by the couple Danjel Dedndreaj and Fotini Derxho."],
     ["Are there photos on this page?", "Yes — verified portraits of Ilir Shaqiri, Luiz Ejlli, Besart “Gjesti” Kelmendi and Selin Bollati, each checked against an independent reference before publishing. Egla Ceno's portrait is held until a clearly verifiable photograph is available — VisitBest never publishes a photo it cannot verify."],
     ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result, does not change the official record in the table, and VisitBest is not connected to the show."],
@@ -32665,11 +32711,11 @@ function p593Faq(title, items) {
 }
 function p593AlbaniaCards(current) {
   const all = [
-    ["🏠", "Albania 6 Hub", "Premiere, host, opinionists, house and the confirmed Season 6 facts.", "/big-brother-vip-albania-6/", "Open the hub"],
+    ["🏠", "Albania 6 Hub", "Premiere night, the 15 housemates, host, opinionists and Season 6 facts.", "/big-brother-vip-albania-6/", "Open the hub"],
     ["🗳️", "Votimi — Voting", "Televotimi explained honestly: what is confirmed, what is past-season practice and what Top Channel must still announce.", "/big-brother-vip-albania-6-voting/", "Open voting"],
-    ["👥", "Banorët — Contestants", "Cast status and the premiere-night reveal; no rumoured names published as fact.", "/big-brother-vip-albania-6-contestants/", "Open contestants"],
-    ["🚪", "Kush Del? — Evictions", "Nominim, Prime-night eliminations and the live eviction table from 20 December.", "/big-brother-vip-albania-6-evictions/", "Open evictions"],
-    ["🏆", "Kush Fiton? — Prediction", "Winner prediction built on five seasons of evidence until the real cast is revealed.", "/big-brother-vip-albania-6-winner-prediction/", "Open prediction"],
+    ["👥", "Banorët — Contestants", "All 15 premiere-night housemates — Albano Bogdo first, Fero last.", "/big-brother-vip-albania-6-contestants/", "Open contestants"],
+    ["🚪", "Kush Del? — Evictions", "Nominim, Prime-night eliminations and the live eviction table — no eviction yet.", "/big-brother-vip-albania-6-evictions/", "Open evictions"],
+    ["🏆", "Kush Fiton? — Prediction", "Winner prediction for the 15 premiere-night housemates, on five seasons of evidence.", "/big-brother-vip-albania-6-winner-prediction/", "Open prediction"],
     ["⭐", "Past Winners", "Ilir, Luiz, Egla, Gjesti and Selin — dates, runners-up, prizes and hosts.", "/big-brother-vip-albania-winners/", "Open winners"]
   ];
   return p593Cards(all.filter((c) => c[3] !== current));
@@ -33022,16 +33068,16 @@ function renderP600Faq(poll) {
 
 function renderP593AlbaniaVotingSections(poll) {
   return (
-    storySection("Quick Answer — Votimi", "Can you vote in Big Brother VIP Albania 6 today?", `<p><strong>Not in the official televote — yet.</strong> Season 6 premieres on <strong>Sunday 20 December 2026</strong> on Top Channel, and at the 12 December check the cast (<em>banorët</em>) had still not been officially announced. With no housemates and no first <em>nominim</em> (nomination), there is nothing official to vote on. The Open Poll at the top of this page is VisitBest audience sentiment only. This guide separates three things readers often blur together: what Top Channel has confirmed for Season 6, how <em>televotimi</em> worked in recent seasons, and what must still be announced before anyone should send an SMS or open a voting page.</p>
-    ${p593Table(["Question", "Answer at 12 Dec 2026", "Status"], [
-      ["<strong>When does Season 6 start?</strong>", "Sunday 20 December 2026, Top Channel; Prime shows then run Tuesdays and Saturdays", "<strong>Confirmed</strong>"],
-      ["<strong>Who hosts?</strong>", "Ledion Liço, for a fourth straight season", "<strong>Confirmed</strong>"],
-      ["<strong>Who are the banorët?</strong>", "No official cast list published", "<strong>Not announced</strong>"],
-      ["<strong>Is official voting open?</strong>", "No Season 6 televote is live before premiere and first nomination", "<strong>Not open</strong>"],
+    storySection("Quick Answer — Votimi", "Can you vote in Big Brother VIP Albania 6 today?", `<p><strong>Not in the official televote — yet.</strong> Season 6 premiered on <strong>Sunday 20 December 2026 at 21:00</strong> on Top Channel and <strong>15 housemates entered</strong>, but Top Channel has <strong>not announced the Season 6 voting method</strong>: no SMS number, app or voting site for this season has been published, and there was no nomination or eviction on premiere night. The Open Poll at the top of this page is VisitBest audience sentiment only, and it still asks about past winners. This guide separates what is confirmed, how <em>televotimi</em> worked in recent seasons, and what must still be announced before anyone should send an SMS or open a voting page.</p>
+    ${p593Table(["Question", "Answer at 21 Dec 2026", "Status"], [
+      ["<strong>When did Season 6 start?</strong>", "Sunday 20 December 2026, 21:00, Top Channel; live shows then run Tuesdays and Saturdays", "<strong>Premiered</strong>"],
+      ["<strong>Who hosts?</strong>", "Ledion Liço, with opinionists Arbër Hajdari and Monika Kryemadhi", "<strong>Confirmed</strong>"],
+      ["<strong>Who are the banorët?</strong>", "15 entered on premiere night — Albano Bogdo first, Fero last; later entrants possible", "<strong>Entered</strong>"],
+      ["<strong>Is official voting open?</strong>", "No Season 6 voting method announced; no nomination yet", "<strong>Not announced</strong>"],
       ["<strong>Season 6 voting channels/cost?</strong>", "No Top Channel announcement found", "<strong>To be announced</strong>"],
       ["<strong>Prize?</strong>", "€100,000 in Seasons 1–5; Season 6 figure not stated", "<strong>Past-season fact</strong>"]
     ])}`) +
-    storySection("Televotimi Explained", "How Albanian televotimi has worked — labelled as past-season practice", `<p>Recent-season reporting describes four familiar routes: <strong>SMS from Albania to 56666</strong>, <strong>SMS from Kosovo to 55099</strong>, voting inside the <strong>My Vodafone app</strong>, and online at <strong>voto.top-channel.tv</strong>. Treat that list as the recent pattern, not a Season 6 promise: no official Top Channel voting announcement for Season 6 was found by 12 December, and VisitBest could not independently verify Season 5 tariffs or older diaspora SMS numbers from reputable primary sources. That is why this page does not print a price per vote or a list of foreign shortcodes. When Top Channel publishes the Season 6 televotimi rules — channels, cost, limits, territory and the exact question wording — this section will be rebuilt around them.</p>
+    storySection("Televotimi Explained", "How Albanian televotimi has worked — labelled as past-season practice", `<p>Recent-season reporting describes four familiar routes: <strong>SMS from Albania to 56666</strong>, <strong>SMS from Kosovo to 55099</strong>, voting inside the <strong>My Vodafone app</strong>, and online at <strong>voto.top-channel.tv</strong>. Treat that list as the recent pattern, not a Season 6 promise: no official Top Channel voting announcement for Season 6 has been published, so do not send votes to those numbers for this season until the show confirms them. When Top Channel publishes the Season 6 televotimi rules — channels, cost, limits, territory and the exact question wording — this section will be rebuilt around them.</p>
     <ul>
       <li><strong>Votimi</strong> means voting; <strong>televotimi</strong> is the public televote.</li>
       <li><strong>Nominim / nominimet</strong> means nomination(s); an <em>i nominuar</em> housemate faces the public vote.</li>
@@ -33041,11 +33087,11 @@ function renderP593AlbaniaVotingSections(poll) {
     </ul>
     <p>The save-versus-evict wording matters. Albanian seasons have mixed favourite/save rounds with nomination televotes, so a blanket claim that every weekly vote is simply “most eviction votes leaves” is too crude. The safe summary is: housemates nominate, the public televote decides who leaves, some rounds ask viewers to save a favourite, and the final week asks who should win. Exact Season 6 wording is still to be announced.</p>`) +
     storySection("Diaspora Viewing", "Albania, Kosovo and the diaspora — why the country graph looks the way it does", `<p>Big Brother VIP Albania is not only an Albania story. Casts draw performers from Albania and Kosovo, DigitAlb sells the 24/7 house channels beyond the home market, and Albanian-speaking audiences are large in Germany, Italy, Greece, Switzerland and the United States. Official-count-based estimates put Albanian/Kosovo citizens in Germany at about 455,000, Albanian citizens in Italy at about 415,000, Albanian citizens in Greece at about 375,000, Albanian main-language speakers in Switzerland at about 303,000 and people reporting Albanian ancestry in the United States at about 229,000. Definitions differ, so those figures should not be added into one neat total — but they explain why Prime-night conversation travels so far.</p>
-    <p>The country graph on this page is a labelled representation of the VisitBest Open Poll audience, not official televote geography. It puts Albania first, Kosovo second, then the large diaspora communities in Germany, Italy and Switzerland, with Greece, North Macedonia, the United States and the United Kingdom behind them. Official voting eligibility for Season 6 — especially whether online voting works from abroad — remains unconfirmed until Top Channel publishes the rules.</p>`) +
-    storySection("Season 6 Team", "Ledion Liço, Monika Kryemadhi and the Arbër Hajdari question", `<p><strong>Ledion Liço</strong> hosts for a fourth straight season. <strong>Monika Kryemadhi</strong> is confirmed to return as an opinionist: she said on Top Channel's <em>Shqipëria Live</em> that production had called her to sign the Season 6 contract. Her Season 5 partner <strong>Arbër Hajdari</strong> is reported to return, and later coverage has spoken as if the pairing continues, but Top Channel had not officially confirmed him at the 12 December check. VisitBest therefore labels Arbër <strong>reported, not confirmed</strong>.</p>
+    <p>The country graph on this page is a labelled representation of the VisitBest Open Poll audience, not official televote geography. Official voting eligibility for Season 6 — especially whether online voting works from abroad — remains unconfirmed until Top Channel publishes the rules.</p>`) +
+    storySection("Season 6 Team", "Ledion Liço, Arbër Hajdari and Monika Kryemadhi", `<p><strong>Ledion Liço</strong> hosts for a fourth straight season, and the opinionists <strong>Arbër Hajdari</strong> and <strong>Monika Kryemadhi</strong> took their seats on premiere night, Sunday 20 December 2026. The <strong>Fan Club</strong> returns next Sunday at 12:45 with Rozana Radi and Olti Curri, and regular live shows run on Tuesdays and Saturdays.</p>
     ${renderStoryPhoto("/assets/bb-albania6/ledion-lico.webp", "Ledion Liço, host of Big Brother VIP Albania 6", "Ledion Liço — host of Big Brother VIP Albania since Season 3.")}
-    <p>The premiere date is also a broadcaster anniversary: 20 December 2026 marks <strong>Top Channel's 25th anniversary</strong>. Producer Sara Hoxha has teased a redressed house with a geometric staircase, pink and turquoise-green walls and LED lighting. Two 24/7 live channels on DigitAlb are confirmed for the season; Tring test channels have also been reported, with pricing still to be treated as reported rather than official.</p>`) +
-    storySection("Past Winners as Voting Evidence", "Five champions, five different routes to the public vote", `<p>The pre-season poll uses the five past winners because they are the only honest options before the cast reveal. Their seasons also show the range of Albanian voting stories: Ilir Shaqiri won the closest recorded final, Luiz Ejlli became a cultural phenomenon and married Kiara Tito on finale night, Egla Ceno won Ledion Liço's first season, Gjesti crossed over from Kosova and won, and Selin Bollati won the largest cast yet.</p>
+    <p>The premiere also marked <strong>Top Channel's 25th anniversary</strong>. Two 24/7 live channels on DigitAlb carry the house around the clock.</p>`) +
+    storySection("Past Winners as Voting Evidence", "Five champions, five different routes to the public vote", `<p>The Open Poll on this page still uses the five past winners as its options, unchanged after the premiere. Their seasons also show the range of Albanian voting stories: Ilir Shaqiri won the closest recorded final, Luiz Ejlli became a cultural phenomenon and married Kiara Tito on finale night, Egla Ceno won Ledion Liço's first season, Gjesti crossed over from Kosova and won, and Selin Bollati won the largest cast yet.</p>
     ${renderBbva6WinnerProfileBlocks(poll)}`) +
     storySection("Albania 6 on VisitBest", "The complete Season 6 set", p593AlbaniaCards("/big-brother-vip-albania-6-voting/"))
   );
@@ -33053,31 +33099,31 @@ function renderP593AlbaniaVotingSections(poll) {
 
 function renderP593AlbaniaPredictionSections(poll) {
   return (
-    storySection("Quick Answer — Kush Fiton?", "Who wins Big Brother VIP Albania 6?", `<p><strong>Nobody can honestly say yet.</strong> <em>Kush fiton?</em> — who wins? — becomes a real prediction question only when Top Channel reveals the <em>banorët</em> on premiere night, Sunday 20 December 2026. Until then, this page does two useful things: it asks readers which past winner would win again if they returned, and it lays out the evidence from five seasons that usually separates a finalist from the <em>fituesi</em> (winner).</p>
+    storySection("Quick Answer — Kush Fiton?", "Who wins Big Brother VIP Albania 6?", `<p><em>Kush fiton?</em> — who wins? — is a real race now: <strong>15 housemates entered on premiere night, Sunday 20 December 2026</strong> — Albano Bogdo, Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero. Renée Refo was declared first leader after finding the rabbit in Anastasia's gift box, Top Channel's official video reports. No nomination or eviction has taken place, the prize and voting method are unannounced, and later entrants are still possible — so any prediction today is a premiere-night reading, not a verdict. The Open Poll above still asks which past winner would win again; its options and standings are unchanged.</p>
     ${p593Table(["Season", "Winner", "Runner-up", "Days", "Housemates", "Prediction lesson"], [
       ["<strong>Season 1</strong>", "<strong>Ilir Shaqiri</strong>", "Donald Veshaj", "137", "30", "A long season rewards stamina; Ilir won 35%–30% in the closest final"],
       ["<strong>Season 2</strong>", "<strong>Luiz Ejlli</strong>", "Krist Aliaj Dragot", "134", "37", "A phenomenon can swallow the season — story plus fan army"],
       ["<strong>Season 3</strong>", "<strong>Egla Ceno</strong>", "Julian Deda", "134", "36", "Authority and screen presence can beat louder housemates"],
       ["<strong>Season 4</strong>", "<strong>Gjesti Kelmendi</strong>", "Rozana Radi", "120", "38", "Cross-border support matters; Gjesti arrived from Kosova and won"],
       ["<strong>Season 5</strong>", "<strong>Selin Bollati</strong>", "Miri Shahini", "120", "39", "The biggest cast still produced a clear public choice"],
-      ["<strong>Season 6</strong>", "<strong>To be decided</strong>", "—", "TBA", "TBA", "Cast reveal on 20 December starts the real race"]
+      ["<strong>Season 6</strong>", "<strong>To be decided</strong>", "—", "Under way", "15 entered premiere night", "Premiere 20 December 2026; first nominations awaited"]
     ])}`) +
     storySection("What Usually Wins in Albania", "Fan armies, story, survival and Prime-night control", `<ul>
       <li><strong>An organised fan base.</strong> Close televotes are decided by supporters who vote every round, not by casual approval. Albania, Kosovo and diaspora networks all count when eligibility allows.</li>
-      <li><strong>A story the audience can retell.</strong> Luiz's romance and wedding, Gjesti's cross-over arrival and Liema-style redemption arcs in other editions show how narrative turns viewers into voters.</li>
+      <li><strong>A story the audience can retell.</strong> Luiz's romance and wedding and Gjesti's cross-over arrival show how narrative turns viewers into voters.</li>
       <li><strong>Surviving twists without becoming the villain.</strong> Pandora's Box (<em>Kutia e Pandorës</em>), black envelopes (<em>zarfi i zi</em>), saving chains and favourite immunity can rescue or sink a favourite in one Prime.</li>
-      <li><strong>Prime-night composure.</strong> Tuesday and Saturday live shows are where opinionists, host questions and eviction results reframe the week. Housemates who explain themselves clearly gain votes; those who argue with the format lose them.</li>
+      <li><strong>Prime-night composure.</strong> Tuesday and Saturday live shows are where opinionists Arbër Hajdari and Monika Kryemadhi, host questions and eviction results reframe the week.</li>
       <li><strong>Not peaking too early.</strong> Seasons run 120–137 days. Early favourites must survive months of nominations, late entries and changing alliances.</li>
     </ul>
-    <p>That is also why rumoured cast lists are useless for prediction. Names circulating before premiere night are unconfirmed, and VisitBest does not build a prediction poll around people who may never enter. The moment the real cast walks in, this page's options, profiles and evidence table will be rebuilt around them.</p>`) +
-    storySection("The Returning-Champion Poll", "What the pre-season standings can — and cannot — tell us", `<p>Gjesti and Luiz lead the returning-champion poll because they represent the two strongest modern voting stories: Gjesti's cross-border Kosova-to-Albania run and Luiz's Season 2 phenomenon. Selin benefits from recency as the Season 5 winner. Ilir's support is older but durable, while Egla Ceno is photo-less on VisitBest because no identity-verified portrait has passed our check — a photo decision, not a judgement on her win.</p>
+    <p>Premiere night already handed out the first storyline: Anastasia's rabbit-in-a-box and Renée Refo's first leadership. Whether that head start helps or paints a target is the first thing to watch — along with whether a singer with an existing fan army, such as Fero, Dylan Reka, Samo or Eixhi Qose, converts reach into votes once the Season 6 voting method is announced.</p>`) +
+    storySection("The Returning-Champion Poll", "What the standings can — and cannot — tell us", `<p>Gjesti and Luiz lead the returning-champion poll because they represent the two strongest modern voting stories: Gjesti's cross-border Kosova-to-Albania run and Luiz's Season 2 phenomenon. Selin benefits from recency as the Season 5 winner. The poll's options and standings are unchanged after the premiere and measure fan sentiment only.</p>
     ${renderBbva6WinnerProfileBlocks(poll)}`) +
-    storySection("Season 6 Watchlist", "What to look for on premiere night", `<ul>
-      <li><strong>Who enters with an existing fan army?</strong> Singers and social-media figures start with reach; actors and presenters may start with trust.</li>
+    storySection("Season 6 Watchlist", "What to look for in the first weeks", `<ul>
+      <li><strong>Who entered with an existing fan army?</strong> Singers start with reach; actors and presenters may start with trust.</li>
       <li><strong>Who represents Kosovo and the diaspora?</strong> Cross-border identity has already produced a winner.</li>
-      <li><strong>Who gets the first storyline?</strong> Premiere-night editing, first tasks and first nominations often create the first favourite.</li>
-      <li><strong>What twists are announced?</strong> No Season 6 twist had been confirmed by 12 December; promo language alone is not a rulebook.</li>
-      <li><strong>Is the prize still €100,000?</strong> It was in Seasons 1–5, but Season 6's figure had not been stated.</li>
+      <li><strong>What does first leadership carry?</strong> Renée Refo's rabbit twist made her first leader, reported; any nomination effect is unstated.</li>
+      <li><strong>When are the first nominations?</strong> Not announced; the next live show is Tuesday 22 December by schedule.</li>
+      <li><strong>Is the prize still €100,000?</strong> It was in Seasons 1–5, but Season 6's figure has not been stated.</li>
     </ul>`) +
     storySection("Albania 6 on VisitBest", "The complete Season 6 set", p593AlbaniaCards("/big-brother-vip-albania-6-winner-prediction/"))
   );
@@ -33085,12 +33131,12 @@ function renderP593AlbaniaPredictionSections(poll) {
 
 function renderP593AlbaniaEvictionsSections(poll) {
   return (
-    storySection("Quick Answer — Kush Del?", "Who leaves Big Brother VIP Albania 6 first?", `<p><strong>Nobody knows — and anyone naming a first evictee before the cast reveal is guessing.</strong> <em>Kush del?</em> means “who leaves?” The Season 6 <em>banorët</em> had not been announced at the 12 December check, no <em>nominim</em> has happened, and the first eviction can only follow the first nomination and public televote after the Sunday 20 December premiere. This page is the live eviction record from that point, plus the honest guide to how eliminations work.</p>
+    storySection("Quick Answer — Kush Del?", "Who leaves Big Brother VIP Albania 6 first?", `<p><strong>Nobody has left yet.</strong> <em>Kush del?</em> means “who leaves?” Fifteen housemates entered on premiere night, Sunday 20 December 2026, with no nomination or eviction on night one, and the first nominations and eviction date have not been announced. The next live show falls on Tuesday 22 December by the Tuesday-and-Saturday schedule, but an eviction that night is unconfirmed. Renée Refo was declared first leader after finding the rabbit in Anastasia's gift box, Top Channel's official video reports — what that carries for nominations has not been stated. This page is the live eviction record from the first <em>nominim</em>.</p>
     ${p593Table(["Stage", "What happens", "Season 6 status"], [
-      ["<strong>Premiere</strong>", "Banorët enter live on Top Channel", "<strong>Sun 20 Dec 2026 — confirmed</strong>"],
-      ["<strong>Nominim</strong>", "Housemates secretly nominate; most-nominated face the public", "<strong>Pattern confirmed; dates TBA</strong>"],
-      ["<strong>Televotimi</strong>", "Public vote decides who leaves; some rounds use save/favourite framing", "<strong>Season 6 rules TBA</strong>"],
-      ["<strong>Prime elimination</strong>", "Result announced on a Tuesday or Saturday Prime", "<strong>Schedule confirmed</strong>"],
+      ["<strong>Premiere</strong>", "15 banorë entered live on Top Channel", "<strong>Sun 20 Dec 2026 — done</strong>"],
+      ["<strong>Nominim</strong>", "Housemates secretly nominate; most-nominated face the public", "<strong>Date not announced</strong>"],
+      ["<strong>Televotimi</strong>", "Public vote decides who leaves; some rounds use save/favourite framing", "<strong>Season 6 method not announced</strong>"],
+      ["<strong>Prime elimination</strong>", "Result announced on a Tuesday or Saturday live show", "<strong>Schedule confirmed; first date awaited</strong>"],
       ["<strong>Finale</strong>", "Vote-to-win among finalists", "<strong>Date TBA</strong>"]
     ])}`) +
     storySection("How Nominim Works", "Nominations, twists and the public decision", `<p>The established pattern is secret nominations at least once a week: each housemate names two people, and the most-nominated face the public vote. Discussing nominations is punishable, weekly tasks wager the shopping budget, and voluntary walks are usually followed by replacements. In practice, Albanian seasons are heavily twist-driven. Automatic nominations, Pandora's Box, saving chains, favourite immunity and head-to-head televotes have all changed who was actually at risk.</p>
@@ -33101,13 +33147,13 @@ function renderP593AlbaniaEvictionsSections(poll) {
       <li><strong>Zarfi i zi (black envelope):</strong> a punishment device; in Season 5 a televote was cancelled after disobedience.</li>
       <li><strong>I preferuari i publikut:</strong> viewers' favourite rounds have granted immunity and save powers.</li>
     </ul>
-    <p>None of those twists is confirmed for Season 6. They are past-season tools the production may reuse, adapt or drop. VisitBest will label each Season 6 twist only when it is announced or seen on air.</p>`) +
-    storySection("Live Eviction Table", "The Season 6 elimination record starts here", `<p>Every confirmed departure will be added below with the Prime date, nomination context and any official vote detail Top Channel publishes. Until premiere night, the table honestly contains one row: the season has not started.</p>
+    <p>Season 6's first twist is already on the record: Anastasia's rabbit in a box, found by Renée Refo, who was declared first leader, reported. The other twists above are past-season tools the production may reuse, adapt or drop; VisitBest labels each Season 6 twist only when it is announced or seen on air.</p>`) +
+    storySection("Live Eviction Table", "The Season 6 elimination record starts here", `<p>Every confirmed departure will be added below with the Prime date, nomination context and any official vote detail Top Channel publishes. So far the table has one row: premiere night, nobody out.</p>
     ${p593Table(["Prime / date", "Banor", "How they left", "Official detail"], [
-      ["<strong>20 Dec 2026</strong>", "<strong>Cast enters</strong>", "Premiere night", "No eviction can be recorded before the first nominim"]
+      ["<strong>20 Dec 2026</strong>", "<strong>15 housemates entered</strong>", "Premiere night — no eviction", "Renée Refo declared first leader (reported); first nominim awaited"]
     ])}
-    <p>Past seasons lasted 120–137 days with 30–39 housemates, so the eviction table will grow far beyond launch-night entries. Late entries, returns and double evictions are part of the Albanian pattern; each will be recorded as it happens, not back-filled from rumour.</p>`) +
-    storySection("Survival Evidence", "Which past winner would survive a first nomination?", `<p>The survival poll is a pre-season game with a serious point: first nominations punish housemates who are loud without allies, famous without warmth, or strategic before trust exists. Past winners survived because each built a public story quickly enough that a nomination became a rallying moment rather than an exit.</p>
+    <p>Past seasons lasted 120–137 days with 30–39 housemates, so the eviction table will grow far beyond the premiere-night line-up. Late entries, returns and double evictions are part of the Albanian pattern; each will be recorded as it happens, not back-filled from rumour.</p>`) +
+    storySection("Survival Evidence", "Which past winner would survive a first nomination?", `<p>The survival poll still asks about past winners, unchanged after the premiere, and it carries a serious point: first nominations punish housemates who are loud without allies, famous without warmth, or strategic before trust exists. Past winners survived because each built a public story quickly enough that a nomination became a rallying moment rather than an exit.</p>
     ${renderBbva6WinnerProfileBlocks(poll)}`) +
     storySection("Albania 6 on VisitBest", "The complete Season 6 set", p593AlbaniaCards("/big-brother-vip-albania-6-evictions/"))
   );
@@ -33313,7 +33359,7 @@ function renderP593ChilePredictionSections(poll) {
 
 function renderP593ExistingUpdates(poll) {
   if (poll.slug === "big-brother-vip-albania-6" || poll.slug === "big-brother-vip-albania-6-contestants" || poll.slug === "big-brother-vip-albania-winners") {
-    return storySection("12 December Update", "Eight days to premiere — cast still unannounced, set now complete", `<p><strong>Checked 12 December 2026:</strong> Big Brother VIP Albania 6 premieres in <strong>eight days</strong>, on Sunday 20 December. Ledion Liço hosts, Monika Kryemadhi is confirmed as an opinionist, Arbër Hajdari is reported but not officially confirmed, and Top Channel has still published no cast list. Season 6 prize and televotimi rules also remain unannounced; €100,000 and the SMS/app/web routes are past-season facts, not Season 6 promises.</p>${p593AlbaniaCards("/" + poll.slug + "/")}`);
+    return storySection("21 December Update", "Premiere night done — 15 housemates in, Renée Refo first leader (reported)", `<p><strong>Updated 21 December 2026:</strong> Big Brother VIP Albania 6 premiered on Sunday 20 December at 21:00 on Top Channel and <strong>15 housemates entered</strong> — Albano Bogdo first, Fero last for the night. Ledion Liço hosts, with Arbër Hajdari and Monika Kryemadhi as opinionists; live shows run Tuesdays and Saturdays. Renée Refo was declared first leader after finding the rabbit in Anastasia's gift box, Top Channel's official video reports. Season 6 prize and voting method remain unannounced; €100,000 and the SMS/app/web routes are past-season facts, not Season 6 promises.</p>${p593AlbaniaCards("/" + poll.slug + "/")}`);
   }
   if (poll.slug === "big-brother-mzansi-7" || poll.slug === "big-brother-mzansi-winners") {
     return storySection("12 December Update", "Premiere date still unannounced — 17 January is unconfirmed", `<p><strong>Checked 12 December 2026:</strong> Big Brother Mzansi 7 is confirmed for Mzansi Magic (DStv 161), auditions opened on 20 October for South African citizens aged 21+, and applications are reported to close on 1 January 2027. Premiere date, host, prize, cast and voting rules have not been announced. A 17 January 2027 launch date is <strong>unconfirmed</strong>; recent January launches make it plausible, not official. The Bazozwa reunion special arrives first, on 13 December, with a Liema Pantsi bonus special reported for late January.</p>${p593MzansiCards("/" + poll.slug + "/")}`);
@@ -33358,14 +33404,32 @@ function p599DubaiCards(current) {
 
 function renderP599FikHubSections(poll) {
   return (
-    storySection("Quick Answer", "When is Festivali i Këngës 65 and who is competing?", `<p><strong>Festivali i Këngës 65 runs 17–20 December 2026 at the Palace of Congresses in Tirana.</strong> Semi-final 1 was Thursday 17 December — the jury chose 8 finalists: Algert Sala, Ana Bushgjokaj, Ardit Çuni, Auron Deva &amp; DJ Sardi, Chip Deva, Michela Paluca, Orgesa Zaimi and Xhon Jesku — semi-final 2 is Friday 18 December with the remaining 14 songs, Saturday 19 December is Nostalgia Night, and the Grand Final starts at <strong>21:00 CET on Sunday 20 December</strong> on RTSH. Twenty-eight songs compete, all sung in Albanian, and the winner — the <em>fituesi</em> — represents Albania at <strong>Eurovision 2027 in Burgas, Bulgaria</strong>. Andri Xhahu, Eva Murati and Besard Jacaj host; Alfred Kaçinari and Shpëtim Saraçi are artistic directors.</p>
-    ${p593Table(["Night", "Date", "What happens"], [
-      ["<strong>Semi-final 1</strong>", "Thu 17 December 2026", "First 14 songs performed live with the RTSH orchestra"],
-      ["<strong>Semi-final 2</strong>", "Fri 18 December 2026", "Second 14 songs performed live"],
+    storySection("The Result", "Auron Deva & DJ Sardi win Fest 65 with “Bashkë” — 107 points", `<p><strong>Auron Deva & DJ Sardi won Festivali i Këngës 65 with “Bashkë” on Sunday 20 December 2026 at Pallati i Kongreseve in Tirana, scoring 107 points — 51 from the jury and 56 from the televote, topping both halves of a 60% jury / 40% public vote. Ardit Çuni finished second with “Çike” on 86 points and Kejsi Tola third with “Ndizen yjet” on 82. The winners represent Albania at Eurovision 2027 in Burgas, in a semi-final on 11 or 13 May 2027.</strong> Sixteen acts contested the Grand Final after the two semi-finals and Nostalgia Night; the full final table is below. The Open Poll on this page keeps its original options, order and standings — only its question now asks about your favourite, because the official result is decided.</p>
+    ${p593Table(["Place", "Artist", "Kënga (song)", "Points"], [
+      ["1", "<strong>Auron Deva & DJ Sardi</strong>", "Bashkë", "107 (51 jury + 56 televote)"],
+      ["2", "<strong>Ardit Çuni</strong>", "Çike", "86"],
+      ["3", "<strong>Kejsi Tola</strong>", "Ndizen yjet", "82"],
+      ["4", "<strong>Josif Gjipali & Ardita Meni</strong>", "", "38"],
+      ["5", "<strong>Djemtë e Detit</strong>", "Udhë e pafund", "37"],
+      ["6", "<strong>Xhon Jesku</strong>", "Grua", "35"],
+      ["7", "<strong>Algert Sala</strong>", "Ika", "27"],
+      ["8", "<strong>Orgesa Zaimi</strong>", "Hile", "26"],
+      ["9", "<strong>Ana Bushgjokaj</strong>", "Zani i jetës", "18"],
+      ["10", "<strong>Michela Paluca</strong>", "Kjo isha unë", "16"],
+      ["11", "<strong>Arsi Bako</strong>", "Kurajo", "16"],
+      ["12", "<strong>Vanesa Sono</strong>", "Besa", "12"],
+      ["13", "<strong>Chip Deva</strong>", "Merre me mend", "12"],
+      ["14", "<strong>Gigliola Haveriku</strong>", "", "5"],
+      ["15", "<strong>Eldis Arrnjeti</strong>", "Atje", "4"],
+      ["16", "<strong>Herva Novaku</strong>", "", "4 — Impact Award"]
+    ])}`) +
+    storySection("Quick Answer", "Fest 65 in brief — four nights, 28 songs, one winner", `<p><strong>Festivali i Këngës 65 ran 17–20 December 2026 at the Palace of Congresses in Tirana, and Auron Deva &amp; DJ Sardi won it with “Bashkë” on 107 points.</strong> Semi-final 1 on Thursday 17 December and Semi-final 2 on Friday 18 December chose 16 finalists; Saturday 19 December was Nostalgia Night; and the Grand Final on Sunday 20 December, decided 60% by jury and 40% by public vote, sent “Bashkë” to Eurovision 2027 in Burgas. The night-by-night record follows below.</p>
+    ${p593Table(["Night", "Date", "What happened"], [
+      ["<strong>Semi-final 1</strong>", "Thu 17 December 2026", "First 14 songs; jury chose 8 finalists"],
+      ["<strong>Semi-final 2</strong>", "Fri 18 December 2026", "Second 14 songs; jury chose 8 more finalists"],
       ["<strong>Nostalgia Night</strong>", "Sat 19 December 2026", "Non-competitive: past winners, authors and poets honoured"],
-      ["<strong>Grand Final</strong>", "Sun 20 December 2026, 21:00 CET", "Finalists perform; jury + public vote choose the fituesi"]
-    ])}
-    <p>One change defines this edition before a note is sung: RTSH released only <strong>shortened snippets</strong> of the songs on YouTube on 2 December. In previous years the full songs were public for weeks; this year the first complete performances happen live on stage — Semi-final 1 on 17 December put 8 jury finalists into the Grand Final — which makes the semi-finals genuine premieres and the prediction race unusually open.</p>`) +
+      ["<strong>Grand Final</strong>", "Sun 20 December 2026, 21:00 CET", "16 finalists; Auron Deva & DJ Sardi won with “Bashkë”, 107 points"]
+    ])}`) +
     storySection("Këngët — Night 1", "Semi-final 1, Thursday 17 December: 8 finalists through", `<p>The running order was drawn by the artists themselves and published on 7 December. Night 1 carried two of the most talked-about entries: Orgesa Zaimi's <em>Hile</em>, co-written by Eurovision 2022 singer Ronela Hajati, and Auron Deva &amp; DJ Sardi's <em>Bashkë</em>, with lyrics by Anxhela Peristeri, who sang <em>Karma</em> for Albania at Eurovision 2021. Ardit Çuni returns after finishing seventh at FiK 63.</p>
     ${p593Table(["#", "Artist", "Kënga (song)", "Songwriter(s)"], [
       ["1", "<strong>Adhurim Demiri</strong>", "M'fal atdheu jem (Forgive me, my homeland)", "Adhurim Demiri, David Boseta, Renis Gjoka"],
@@ -33407,7 +33471,7 @@ function renderP599FikHubSections(poll) {
     <p>Two rules frame the edition. Songs must be in Albanian, previously unpublished and no longer than four minutes — the standing rules. And new for Fest 65, RTSH banned <strong>AI-created songs</strong>: entries must be original works by their authors. Host Besard Jacaj publicly praised the decision. How RTSH verifies it has not been published.</p>`) +
     storySection("History", "65 editions: from Vaçe Zela to Shkodra Elektronike", `<p>Festivali i Këngës was first held on <strong>21 December 1962</strong> at the High Institute of Arts in Tirana and won by <strong>Vaçe Zela</strong>, who went on to win it a record 11 times. Born in the mould of Sanremo, it survived the communist era as state-approved light music and became Albania's Eurovision selection when the country debuted in 2004 with Anjeza Shahini.</p>
     <p>Albania has appeared at Eurovision 22 times and reached 13 finals. The peaks: <strong>Rona Nishliu fifth in 2012</strong> with <em>Suus</em>, still the country's best result; Anjeza Shahini seventh on debut in 2004; and <strong>Shkodra Elektronike eighth in 2025</strong> with <em>Zjerm</em> — 218 points, Albania's highest score ever, built on 173 televote points. Last December, <strong>Alis</strong> won FiK 64 with <em>Nân</em>, topping both jury and public vote, and finished 13th at Eurovision 2026 in Vienna.</p>
-    <p>That recent run — a televote magnet in 2025, a jury-and-public winner in 2026 — is the standard the Fest 65 field is measured against. Whoever wins on 20 December becomes Albania's 23rd Eurovision entrant, in Burgas in May 2027.</p>`) +
+    <p>That recent run — a televote magnet in 2025, a jury-and-public winner in 2026 — is the standard the Fest 65 field is measured against. Auron Deva & DJ Sardi, who won on 20 December, become Albania's 23rd Eurovision entrant, in Burgas in May 2027.</p>`) +
     storySection("How to Watch", "RTSH, the diaspora and the December double-header", `<p>All four nights air on <strong>RTSH</strong> from the Palace of Congresses, with the Grand Final at 21:00 CET on Sunday 20 December — 20:00 in London, 15:00 in New York. Albanian audiences abroad are huge: official-count-based estimates put Albanian and Kosovo citizens in Germany at about 455,000, Albanian citizens in Italy at about 415,000 and in Greece at about 375,000, with large communities in Switzerland and the United States. Whether the diaspora can also <em>vote</em> is the open question on our <a href="/festivali-i-kenges-65-voting/">votimi page</a>.</p>
     <p>Fest 65 also lands in the middle of Albania's biggest television week of the year: the Grand Final on Sunday 20 December shares its date with the <a href="/big-brother-vip-albania-6/">Big Brother VIP Albania 6 premiere</a> on Top Channel. Two national institutions, one Sunday night — expect the whole country's feeds to split between Pallati i Kongreseve and the Big Brother house.</p>`) +
     storySection("Fest 65 on VisitBest", "The complete Fest 65 set", p599FikCards("/festivali-i-kenges-65/"))
@@ -33416,16 +33480,33 @@ function renderP599FikHubSections(poll) {
 
 function renderP599FikVotingSections(poll) {
   return (
-    storySection("Quick Answer — Votimi", "Can you vote in Festivali i Këngës 65?", `<p><strong>Yes — the public votes — but RTSH has not yet published how.</strong> As of the 12 December check, the confirmed position is one sentence: the winner will be chosen by a <strong>combination of jury and public voting</strong>. The exact split, the voting channels (SMS, app or online), the cost, and whether Albanians abroad can vote have <strong>not been announced</strong>. Eurovision media covering the running-order reveal on 7 December all noted the same gap: RTSH had not stated the exact format.</p>
-    ${p593Table(["Question", "Answer at 12 Dec 2026", "Status"], [
-      ["<strong>Who decides the winner?</strong>", "Jury + public voting combined", "<strong>Confirmed</strong>"],
-      ["<strong>Exact split (50/50?)</strong>", "Not published — do not assume FiK 64's split", "<strong>To be announced</strong>"],
-      ["<strong>SMS number / app / online?</strong>", "No channel announced yet", "<strong>To be announced</strong>"],
-      ["<strong>Can the diaspora vote?</strong>", "Unknown — FiK 63 allowed it, FiK 64 restricted it", "<strong>To be announced</strong>"],
-      ["<strong>How many reach the final?</strong>", "Qualifier count not published", "<strong>To be announced</strong>"],
-      ["<strong>When is the final?</strong>", "Sunday 20 December 2026, 21:00 CET, RTSH", "<strong>Confirmed</strong>"]
-    ])}
-    <p>This page will be rebuilt around the official rules the moment RTSH publishes them during festival week. Until then, beware any site printing an SMS number or a voting split for Fest 65 — it is copying last year.</p>`) +
+    storySection("The Result", "Auron Deva & DJ Sardi win Fest 65 with “Bashkë” — 107 points", `<p><strong>Auron Deva & DJ Sardi won Festivali i Këngës 65 with “Bashkë” on Sunday 20 December 2026 at Pallati i Kongreseve in Tirana, scoring 107 points — 51 from the jury and 56 from the televote, topping both halves of a 60% jury / 40% public vote. Ardit Çuni finished second with “Çike” on 86 points and Kejsi Tola third with “Ndizen yjet” on 82. The winners represent Albania at Eurovision 2027 in Burgas, in a semi-final on 11 or 13 May 2027.</strong> Sixteen acts contested the Grand Final after the two semi-finals and Nostalgia Night; the full final table is below. The Open Poll on this page keeps its original options, order and standings — only its question now asks about your favourite, because the official result is decided.</p>
+    ${p593Table(["Place", "Artist", "Kënga (song)", "Points"], [
+      ["1", "<strong>Auron Deva & DJ Sardi</strong>", "Bashkë", "107 (51 jury + 56 televote)"],
+      ["2", "<strong>Ardit Çuni</strong>", "Çike", "86"],
+      ["3", "<strong>Kejsi Tola</strong>", "Ndizen yjet", "82"],
+      ["4", "<strong>Josif Gjipali & Ardita Meni</strong>", "", "38"],
+      ["5", "<strong>Djemtë e Detit</strong>", "Udhë e pafund", "37"],
+      ["6", "<strong>Xhon Jesku</strong>", "Grua", "35"],
+      ["7", "<strong>Algert Sala</strong>", "Ika", "27"],
+      ["8", "<strong>Orgesa Zaimi</strong>", "Hile", "26"],
+      ["9", "<strong>Ana Bushgjokaj</strong>", "Zani i jetës", "18"],
+      ["10", "<strong>Michela Paluca</strong>", "Kjo isha unë", "16"],
+      ["11", "<strong>Arsi Bako</strong>", "Kurajo", "16"],
+      ["12", "<strong>Vanesa Sono</strong>", "Besa", "12"],
+      ["13", "<strong>Chip Deva</strong>", "Merre me mend", "12"],
+      ["14", "<strong>Gigliola Haveriku</strong>", "", "5"],
+      ["15", "<strong>Eldis Arrnjeti</strong>", "Atje", "4"],
+      ["16", "<strong>Herva Novaku</strong>", "", "4 — Impact Award"]
+    ])}`) +
+    storySection("Quick Answer — Votimi", "How was Festivali i Këngës 65 decided?", `<p><strong>By 60% jury and 40% public voting — and the winners topped both halves.</strong> In the Grand Final on Sunday 20 December 2026, Auron Deva &amp; DJ Sardi scored <strong>51 jury points and 56 televote points, 107 in total</strong>, ahead of Ardit Çuni on 86 and Kejsi Tola on 82. The Open Poll at the top of this page is VisitBest audience sentiment only, with its options and standings unchanged. Below: how the split compares with FiK 63 and FiK 64, and why the diaspora question mattered.</p>
+    ${p593Table(["Question", "Answer after the final", "Status"], [
+      ["<strong>Who decided the winner?</strong>", "Jury + public voting, 60/40", "<strong>Decided</strong>"],
+      ["<strong>Winner</strong>", "Auron Deva & DJ Sardi — “Bashkë”, 107 points (51 jury + 56 televote)", "<strong>Fituesi</strong>"],
+      ["<strong>Runner-up / third</strong>", "Ardit Çuni 86 · Kejsi Tola 82", "<strong>Final</strong>"],
+      ["<strong>When was the final?</strong>", "Sunday 20 December 2026, Pallati i Kongreseve, Tirana, RTSH", "<strong>Done</strong>"],
+      ["<strong>Prize</strong>", "Albania at Eurovision 2027 in Burgas, semi-final 11 or 13 May", "<strong>Confirmed</strong>"]
+    ])}`) +
     storySection("Why the Rules Keep Changing", "FiK 63 opened the vote to the diaspora; FiK 64 pulled it back", `<p>To understand what RTSH might announce, look at the last two Decembers. <strong>FiK 63 in 2024</strong> was the revolution: the winner was decided <strong>50% jury, 50% public</strong>, and <strong>diaspora voting was introduced</strong> for the first time. Shkodra Elektronike won with 143 points — 78 from the jury, 65 from the public — and went on to Albania's best Eurovision score ever.</p>
     <p><strong>FiK 64 in 2025</strong> planned to go further: 50% jury, 25% televote across Albania, Kosovo, Montenegro and North Macedonia, and 25% worldwide online voting through a new festival app. Then, on day one, the worldwide online vote was <strong>withheld 'to guarantee transparency'</strong>. The final was decided by a seven-member jury and an SMS public vote open to <strong>Albania and Kosovo</strong> — 50/50 — and Alis won both halves. Semi-final qualification that year was jury-only, including five reserved newcomer places, with 23 songs in the final.</p>
     <p>So Fest 65 sits between two philosophies: the open, diaspora-inclusive vote of 2024 and the controlled, transparency-first vote of 2025. Which one RTSH chooses — and whether the app returns — is the biggest unknown of the week, because it changes who can win: a diaspora vote rewards acts with big followings in Germany, Italy and Switzerland; a jury-heavy split rewards live vocal craft with the orchestra.</p>`) +
@@ -33449,22 +33530,41 @@ function renderP599FikVotingSections(poll) {
     storySection("Voting Words in Albanian Media", "How RTSH will announce the result", `<p>When the final comes, Albanian coverage will use a fixed vocabulary. <em>Pikët</em> are points; <em>juria</em> gives its points first in most recent formats, building the board before the public vote lands. <em>Televotimi</em> results follow, and the combined total names the <em>fituesi</em>. Headlines will read <em>kush fiton</em> before the show and <em>fituesi i Festivalit</em> after it, with <em>përfaqësuesi i Shqipërisë në Eurovizion</em> — Albania's Eurovision representative — as the official title the winner carries to Burgas.</p>
     <p>For diaspora readers following in Albanian media from Germany, Italy or Switzerland, the key phrases to watch on 17 December are the qualifier announcements after each semi-final and any RTSH statement containing <em>votimi online</em> or <em>diaspora</em> — the signal that voting from abroad is open. This page updates the moment those words appear in an official announcement.</p>`) +
     storySection("Watching From Abroad", "How the diaspora follows Fest 65", `<p>RTSH streams its channels for Albanians abroad, and Eurovision fan media covers every semi-final live, so the diaspora in Germany, Italy, Greece and Switzerland will watch the same performances as Tirana — the open question is only whether their votes count this year. In 2024 they did, through online voting. In 2025 they did not. <strong>Night 1 was decided by the jury on 17 December</strong>; this page updates the moment Grand Final voting channels are confirmed, in Albanian and English.</p>`) +
-    storySection("Stay Updated", "Bookmark this page", `<p>Bookmark this page for the semi-final nights — voting channels, qualifier lists and the final split land here first, in Albanian and English, as RTSH confirms them.</p>`) +
+    storySection("Stay Updated", "Bookmark this page", `<p>The final split was 60% jury, 40% public, and “Bashkë” topped both. Bookmark this page for Albania\u2019s road to Eurovision 2027 in Burgas.</p>`) +
     storySection("Fest 65 on VisitBest", "The complete Fest 65 set", p599FikCards("/festivali-i-kenges-65-voting/"))
   );
 }
 
 function renderP599FikPredictionSections(poll) {
   return (
-    storySection("Quick Answer — Kush Fiton?", "Who is favourite to win Festivali i Këngës 65?", `<p><strong>Kejsi Tola is the early favourite; Auron Deva &amp; DJ Sardi are the fan-jury favourite.</strong> Tola leads the only prediction market on the festival and carries the biggest name in the field — a former FiK winner and Eurovision singer. Auron Deva &amp; DJ Sardi keep collecting 12 points from fan juries for <em>Bashkë</em>. Night 1 has now tested that judgement live: on 17 December the jury put Auron Deva &amp; DJ Sardi, Orgesa Zaimi, Ardit Çuni and Algert Sala into the Grand Final, and Kejsi Tola qualified from Semi-final 2 on 18 December.</p>
-    ${p593Table(["Act", "Kënga", "The case"], [
-      ["<strong>Kejsi Tola</strong>", "Ndizen yjet", "Won FiK 47; Eurovision 2009; prediction-market leader"],
-      ["<strong>Auron Deva & DJ Sardi</strong>", "Bashkë", "Most fan-jury 12s; lyrics by Anxhela Peristeri"],
-      ["<strong>Djemtë e Detit</strong>", "Udhë e pafund", "Rock veterans; live orchestra suits a real band"],
-      ["<strong>Orgesa Zaimi</strong>", "Hile", "Ronela Hajati co-write; heavy press attention"],
-      ["<strong>Ardit Çuni</strong>", "Çike", "7th at FiK 63; proven finalist"],
-      ["<strong>Arsi Bako</strong>", "Kurajo", "Earned his place by winning the spring festival"]
-    ])}</p>`) +
+    storySection("The Result", "Auron Deva & DJ Sardi win Fest 65 with “Bashkë” — 107 points", `<p><strong>Auron Deva & DJ Sardi won Festivali i Këngës 65 with “Bashkë” on Sunday 20 December 2026 at Pallati i Kongreseve in Tirana, scoring 107 points — 51 from the jury and 56 from the televote, topping both halves of a 60% jury / 40% public vote. Ardit Çuni finished second with “Çike” on 86 points and Kejsi Tola third with “Ndizen yjet” on 82. The winners represent Albania at Eurovision 2027 in Burgas, in a semi-final on 11 or 13 May 2027.</strong> Sixteen acts contested the Grand Final after the two semi-finals and Nostalgia Night; the full final table is below. The Open Poll on this page keeps its original options, order and standings — only its question now asks about your favourite, because the official result is decided.</p>
+    ${p593Table(["Place", "Artist", "Kënga (song)", "Points"], [
+      ["1", "<strong>Auron Deva & DJ Sardi</strong>", "Bashkë", "107 (51 jury + 56 televote)"],
+      ["2", "<strong>Ardit Çuni</strong>", "Çike", "86"],
+      ["3", "<strong>Kejsi Tola</strong>", "Ndizen yjet", "82"],
+      ["4", "<strong>Josif Gjipali & Ardita Meni</strong>", "", "38"],
+      ["5", "<strong>Djemtë e Detit</strong>", "Udhë e pafund", "37"],
+      ["6", "<strong>Xhon Jesku</strong>", "Grua", "35"],
+      ["7", "<strong>Algert Sala</strong>", "Ika", "27"],
+      ["8", "<strong>Orgesa Zaimi</strong>", "Hile", "26"],
+      ["9", "<strong>Ana Bushgjokaj</strong>", "Zani i jetës", "18"],
+      ["10", "<strong>Michela Paluca</strong>", "Kjo isha unë", "16"],
+      ["11", "<strong>Arsi Bako</strong>", "Kurajo", "16"],
+      ["12", "<strong>Vanesa Sono</strong>", "Besa", "12"],
+      ["13", "<strong>Chip Deva</strong>", "Merre me mend", "12"],
+      ["14", "<strong>Gigliola Haveriku</strong>", "", "5"],
+      ["15", "<strong>Eldis Arrnjeti</strong>", "Atje", "4"],
+      ["16", "<strong>Herva Novaku</strong>", "", "4 — Impact Award"]
+    ])}`) +
+    storySection("Quick Answer — Kush Fiton?", "Who was favourite — and who actually won?", `<p><strong>The fan-jury favourites won; the market favourite finished third.</strong> Auron Deva &amp; DJ Sardi took Fest 65 with “Bashkë” on <strong>107 points</strong>, topping both jury (51) and televote (56). Ardit Çuni was second on 86 and pre-final favourite Kejsi Tola third on 82. The pre-final evidence table below is kept as the record of how the race looked — and why it landed the way it did.</p>
+    ${p593Table(["Act", "Kënga", "The pre-final case", "Final place"], [
+      ["<strong>Kejsi Tola</strong>", "Ndizen yjet", "Won FiK 47; Eurovision 2009; prediction-market leader", "<strong>3rd — 82</strong>"],
+      ["<strong>Auron Deva & DJ Sardi</strong>", "Bashkë", "Most fan-jury 12s; lyrics by Anxhela Peristeri", "<strong>Winner — 107</strong>"],
+      ["<strong>Djemtë e Detit</strong>", "Udhë e pafund", "Rock veterans; live orchestra suits a real band", "<strong>5th — 37</strong>"],
+      ["<strong>Orgesa Zaimi</strong>", "Hile", "Ronela Hajati co-write; heavy press attention", "<strong>8th — 26</strong>"],
+      ["<strong>Ardit Çuni</strong>", "Çike", "7th at FiK 63; proven finalist", "<strong>2nd — 86</strong>"],
+      ["<strong>Arsi Bako</strong>", "Kurajo", "Earned his place by winning the spring festival", "<strong>11th — 16</strong>"]
+    ])}`) +
     storySection("The Prediction Market", "Thin money, clear leader — read it as buzz, not odds", `<p>One prediction market exists for Fest 65, opened on 18 November. By 12 December only about <strong>$6,000 had been traded</strong> across its outcomes — very illiquid, and it still lists Khuba, who withdrew in November. Treat it as a buzz meter, not betting odds. On that meter: <strong>Kejsi Tola about 23%</strong>, Djemtë e Detit about 9%, Auron Deva &amp; DJ Sardi about 7%, then Ardit Çuni, Arsi Bako and Orgesa Zaimi around 6% each.</p>
     <p>The shape is still informative. In a 28-song field, one act holding nearly a quarter of a market built on snippets and name recognition tells you where the casual audience starts. What it cannot price is the live performance — and FiK history is full of snippet favourites who died on stage and outsiders, like Shkodra Elektronike in 2024, who became phenomena in the hall.</p>`) +
     storySection("The Fan Juries", "Auron Deva & DJ Sardi collect the 12s", `<p>The @eurovisionshqiptar '12 Points Poll' ran ten fan juries through 6–9 December, posting jury by jury. Two acts recur at the top: <strong>Auron Deva &amp; DJ Sardi</strong>, who took 12 points from juries 1, 5 and 7, and <strong>Kejsi Tola</strong>, who took 12s from juries 2, 6 and 9 with 10s elsewhere. Michela Paluca grabbed a 12 from jury 8, and Leandra Godaj, Martina Serreqi, Orgesa Zaimi and Djemtë e Detit appear regularly in fan top 10s.</p>
@@ -33477,14 +33577,14 @@ function renderP599FikPredictionSections(poll) {
     storySection("Eurovision Stakes", "What the winner walks into in Burgas", `<p>The fituesi does not just win a trophy in Tirana — they become Albania's 23rd Eurovision entrant, in <strong>Burgas, Bulgaria, in May 2027</strong>, with semi-finals on 11 and 13 May and the final on 15 May. Albania's recent record gives the winner a real platform: 13 finals from 22 appearances, a fifth place in 2012, eighth in 2025 and 13th in 2026.</p>
     <p>Recent winners also show the two viable Eurovision routes. <em>Zjerm</em> proved an Albanian-language folk-electronic song can become a European televote phenomenon without translation. <em>Nân</em> proved a classic ballad, sung flawlessly, still finals comfortably. Fest 65's field contains both archetypes — Djemtë e Detit's rock, the opera pairing of Josif Gjipali and Ardita Meni, Kejsi Tola's pop comeback — and the jury will be thinking about Burgas while it scores.</p>
     <p>One more December wrinkle: songs must stay in Albanian at Festivali i Këngës, but Eurovision revamps often follow. Whatever wins on 20 December will likely be re-produced for May — another reason the live vocal, not the snippet, is what to judge this week.</p>`) +
-    storySection("Our Prediction", "The VisitBest call before the semi-finals", `<p>Our call, five days out and snippet-only: <strong>Kejsi Tola starts as favourite, Auron Deva &amp; DJ Sardi are the live danger</strong>. Tola has the name, the Eurovision pedigree and a songwriting team built for radio; if the diaspora votes, her structural advantage grows. Auron Deva &amp; DJ Sardi have the fan-jury momentum and Anxhela Peristeri's lyric pen; if the jury rewards contemporary production, they are positioned.</p>
+    storySection("Our Prediction", "The VisitBest call before the semi-finals — revisited", `<p>Our call, five days out and snippet-only: <strong>Kejsi Tola starts as favourite, Auron Deva &amp; DJ Sardi are the live danger</strong>. Tola has the name, the Eurovision pedigree and a songwriting team built for radio; if the diaspora votes, her structural advantage grows. Auron Deva &amp; DJ Sardi have the fan-jury momentum and Anxhela Peristeri's lyric pen; if the jury rewards contemporary production, they are positioned.</p>
     <p>The spoiler tier is Djemtë e Detit — a real band with an orchestra is a jury argument no pop act can copy — and Orgesa Zaimi, whose Ronela Hajati co-write gives her the season's most Eurovision-literate team. And keep one eye on the newcomers: Leandra Godaj and Michela Paluca already have fan-jury 12s, and FiK crowns a surprise often enough that writing off the new half of the field would be foolish.</p>
     <p>We will update this prediction after each semi-final, when full performances replace snippets. Until then, the Open Poll above is the honest scoreboard of fan sentiment — cast yours.</p>`) +
     storySection("Semi-Final Watch List", "What to score on 17 and 18 December", `<p>Score four things in each semi-final. <strong>Live vocal</strong> — the orchestra exposes weak singers instantly, and juries remember. <strong>Staging memory</strong> — one visual idea the audience can describe afterwards. <strong>Crowd reaction</strong> in the Palace of Congresses, the closest proxy for the public vote. <strong>Snippet-to-stage lift</strong> — the songs that grow live are the ones still standing on Sunday.</p>
     <p>Night 1 carried Auron Deva &amp; DJ Sardi, Orgesa Zaimi, Ardit Çuni and Algert Sala — all four are through to the Grand Final; Night 2 carries Kejsi Tola, Djemtë e Detit and Arsi Bako. If both nights produce a clear jury favourite, the final becomes a two-horse race. If neither does, the public vote decides — and the diaspora question becomes the whole festival.</p>`) +
     storySection("What Would Change Our Mind", "Three signals that flip the prediction", `<p><strong>Signal one:</strong> RTSH announces diaspora online voting — Kejsi Tola's advantage grows, and any act with a Kosovo or diaspora story rises. <strong>Signal two:</strong> a jury-heavy split or Albania/Kosovo-only SMS — the live vocal and orchestra arrangement decide, favouring Djemtë e Detit and the balladeers. <strong>Signal three:</strong> a semi-final standing ovation for a newcomer — Leandra Godaj and Michela Paluca already hold fan-jury 12s, and Festivali i Këngës has crowned surprises before.</p>
     <p>Until one of those signals lands, the ranking above stands: Tola favourite, Auron Deva &amp; DJ Sardi the danger, and the semi-finals as the real test. <em>Kush fiton?</em> — who wins — gets answered on 20 December, and this page updates through the final.</p>`) +
-    storySection("Stay Updated", "Bookmark this page", `<p>Prediction updated after each semi-final. <em>Kush fiton Fest 65?</em> Cast your Open Poll vote above and check back on 20 December for the result.</p>`) +
+    storySection("Stay Updated", "Bookmark this page", `<p>The result is in: Auron Deva &amp; DJ Sardi represent Albania at Eurovision 2027 in Burgas. Cast your Open Poll vote above for who deserved to win.</p>`) +
     storySection("Fest 65 on VisitBest", "The complete Fest 65 set", p599FikCards("/festivali-i-kenges-65-winner-prediction/"))
   );
 }
@@ -33653,27 +33753,27 @@ function renderP599Faq(poll) {
   switch (poll.slug) {
     case "festivali-i-kenges-65":
       return p593Faq("Festivali i Këngës 65 — FAQs", [
-        ["When is Festivali i Këngës 65?", "17–20 December 2026 at the Palace of Congresses, Tirana: semi-finals 17 and 18 December, Nostalgia Night 19 December, Grand Final Sunday 20 December at 21:00 CET on RTSH."],
+        ["When was Festivali i Këngës 65?", "17–20 December 2026 at the Palace of Congresses, Tirana: semi-finals 17 and 18 December, Nostalgia Night 19 December, Grand Final Sunday 20 December on RTSH."],
         ["How many songs compete?", "28 songs, all in Albanian, previously unpublished and no longer than four minutes — 14 in each semi-final."],
         ["Who hosts Fest 65?", "Andri Xhahu, Eva Murati and Besard Jacaj host all four nights; Alfred Kaçinari and Shpëtim Saraçi are artistic directors."],
-        ["Who is favourite to win?", "Kejsi Tola leads early prediction markets and sings in Semi-final 2 on 18 December; Auron Deva & DJ Sardi lead fan juries and are through to the Grand Final from Night 1 (17 December)."],
-        ["What does the winner get?", "The fituesi represents Albania at Eurovision 2027 in Burgas, Bulgaria, in May 2027."],
+        ["Who won Fest 65?", "Auron Deva & DJ Sardi with “Bashkë”, on 107 points (51 jury + 56 televote) — ahead of Ardit Çuni (86) and Kejsi Tola (82). They represent Albania at Eurovision 2027 in Burgas."],
+        ["What does the winner get?", "Auron Deva & DJ Sardi represent Albania at Eurovision 2027 in Burgas, Bulgaria — semi-final on 11 or 13 May 2027."],
         ["Is this poll official?", "No — it is a free Open Poll for audience sentiment only. The official result combines jury and public voting under RTSH rules."]
       ]);
     case "festivali-i-kenges-65-voting":
       return p593Faq("Fest 65 Votimi — FAQs", [
-        ["How do I vote in Festivali i Këngës 65?", "RTSH has confirmed jury plus public voting but has not yet published the channels — SMS, app or online — as of 12 December 2026. This page updates when rules are announced."],
-        ["What is the jury/televote split?", "Not yet published. FiK 63 was 50/50; FiK 64's final was 50% jury and 50% SMS vote from Albania and Kosovo. Do not assume either for Fest 65."],
+        ["How was Festivali i Këngës 65 decided?", "By 60% jury and 40% public voting in the Grand Final on 20 December 2026. Auron Deva & DJ Sardi topped both halves — 51 jury points and 56 televote points, 107 in total."],
+        ["What was the jury/televote split?", "60% jury, 40% public. FiK 63 was 50/50 and FiK 64's final was 50% jury and 50% SMS vote from Albania and Kosovo — Fest 65 weighted the jury more heavily."],
         ["Can the diaspora vote?", "Unknown for Fest 65. FiK 63 introduced diaspora voting; FiK 64 withheld its worldwide app vote. RTSH has not announced Fest 65 eligibility."],
-        ["When is the final?", "Sunday 20 December 2026 at 21:00 CET on RTSH, from the Palace of Congresses in Tirana."],
+        ["When was the final?", "Sunday 20 December 2026 on RTSH, from the Palace of Congresses in Tirana. Auron Deva & DJ Sardi won with “Bashkë”."],
         ["Is the Open Poll the official vote?", "No — the Open Poll is free audience sentiment only and does not decide the winner."]
       ]);
     case "festivali-i-kenges-65-winner-prediction":
       return p593Faq("Kush Fiton Fest 65? — FAQs", [
-        ["Who will win Festivali i Këngës 65?", "Kejsi Tola is the early favourite on name recognition and prediction markets and sings in Semi-final 2 on 18 December; Auron Deva & DJ Sardi lead fan juries and qualified for the Grand Final from Night 1 on 17 December."],
+        ["Who won Festivali i Këngës 65?", "Auron Deva & DJ Sardi with “Bashkë” on 107 points. Pre-final favourite Kejsi Tola finished third on 82, behind Ardit Çuni on 86."],
         ["Has Kejsi Tola won before?", "Yes — she won Festivali i Këngës 47 in 2008 and represented Albania at Eurovision 2009 with Carry Me in Your Dreams, finishing 17th."],
         ["Who won the last two editions?", "Alis won FiK 64 with Nân (13th at Eurovision 2026); Shkodra Elektronike won FiK 63 with Zjerm (8th at Eurovision 2025)."],
-        ["When is the winner announced?", "In the Grand Final on Sunday 20 December 2026, from 21:00 CET on RTSH."],
+        ["When was the winner announced?", "In the Grand Final on Sunday 20 December 2026 on RTSH."],
         ["Is this prediction poll official?", "No — free Open Poll for audience sentiment only; jury and public voting decide the real fituesi."]
       ]);
     case "wish-music-awards-12":
@@ -33726,25 +33826,25 @@ function renderP593Faq(poll) {
     case "big-brother-vip-albania-6-voting":
       return p593Faq("Big Brother VIP Albania 6 Votimi — FAQs", [
         ["How do I vote in Big Brother VIP Albania 6 (votimi)?", "Official Season 6 voting is not open yet and Top Channel has not announced the televotimi rules. Recent seasons reportedly used SMS Albania 56666, SMS Kosovo 55099, the My Vodafone app and voto.top-channel.tv, but those are past-season routes until Top Channel confirms Season 6 channels, cost and geography."],
-        ["When does Big Brother VIP Albania 6 start?", "Sunday 20 December 2026 on Top Channel. After the one-off Sunday premiere, Prime shows run on Tuesdays and Saturdays. No official premiere start time had been published at the 12 December check."],
-        ["Who are the Season 6 banorët?", "Not announced. Top Channel had published no official cast list by 12 December 2026, so VisitBest lists no rumoured names as contestants."],
+        ["When did Big Brother VIP Albania 6 start?", "Sunday 20 December 2026 at 21:00 on Top Channel; 15 housemates entered. After the one-off Sunday premiere, live shows run on Tuesdays and Saturdays."],
+        ["Who are the Season 6 banorët?", "Fifteen entered on premiere night: Albano Bogdo (first), Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero (last for the night). Later entrants are still possible."],
         ["Is the VisitBest Open Poll the official televote?", "No. It is audience sentiment only and does not decide nominations, evictions or the winner. Only Top Channel's own televotimi counts."],
         ["Can the diaspora vote?", "Unconfirmed for Season 6. DigitAlb viewing reaches diaspora audiences, but official voting eligibility and online geography must come from Top Channel's Season 6 announcement."]
       ]);
     case "big-brother-vip-albania-6-winner-prediction":
       return p593Faq("Kush Fiton? Big Brother VIP Albania 6 — FAQs", [
-        ["Kush fiton Big Brother VIP Albania 6 — who will win?", "Nobody can honestly say before the cast reveal on 20 December 2026. This page's poll asks which past winner would win again; the real prediction starts when the banorët enter."],
+        ["Kush fiton Big Brother VIP Albania 6 — who will win?", "The race started on 20 December 2026 with 15 housemates in and Renée Refo declared first leader, reported. No nomination has taken place yet, so any prediction today is a premiere-night reading. This page's poll still asks which past winner would win again, unchanged."],
         ["Who won Big Brother VIP Albania before?", "Ilir Shaqiri (Season 1), Luiz Ejlli (Season 2), Egla Ceno (Season 3), Gjesti Kelmendi (Season 4) and Selin Bollati (Season 5)."],
         ["What is the Season 6 prize?", "Not stated yet. The prize was €100,000 in each of Seasons 1–5."],
-        ["Who hosts Season 6?", "Ledion Liço, for a fourth straight season. Monika Kryemadhi is confirmed as an opinionist; Arbër Hajdari is reported, not officially confirmed."],
-        ["When will prediction options change?", "On premiere night, once Top Channel reveals the real cast. Rumoured names are not used as prediction options."]
+        ["Who hosts Season 6?", "Ledion Liço, for a fourth straight season, with opinionists Arbër Hajdari and Monika Kryemadhi."],
+        ["When will prediction options change?", "The poll still carries its past-winner options and standings, unchanged after the premiere; they are rebuilt only on the owner's order."]
       ]);
     case "big-brother-vip-albania-6-evictions":
       return p593Faq("Kush Del? Big Brother VIP Albania 6 Evictions — FAQs", [
-        ["Kush del first from Big Brother VIP Albania 6?", "Unknown. The cast has not been announced and no nominim has happened. The first eviction follows the first nomination and televote after the 20 December premiere."],
+        ["Kush del first from Big Brother VIP Albania 6?", "Nobody has left yet. Fifteen housemates entered on 20 December 2026 with no nomination or eviction on night one, and the first nominim date has not been announced."],
         ["What does nominim mean?", "Nominim is nomination. Housemates secretly nominate, the most-nominated face the public televote, and the result is announced at a Prime."],
-        ["When are evictions announced?", "Prime shows run Tuesdays and Saturdays after the Sunday 20 December premiere. Exact eviction dates depend on the season's nomination cycle and twists."],
-        ["Are twists confirmed for Season 6?", "No specific Season 6 twist had been confirmed by 12 December. Pandora's Box, round-trip tickets, saving chains and black envelopes are past-season tools."],
+        ["When are evictions announced?", "Live shows run Tuesdays and Saturdays after the Sunday 20 December premiere; the next is Tuesday 22 December by schedule, but an eviction that night is unconfirmed."],
+        ["Are twists confirmed for Season 6?", "The premiere-night rabbit-in-a-box twist made Renée Refo first leader, Top Channel's official video reports, with its effect unstated. Pandora's Box, round-trip tickets, saving chains and black envelopes are past-season tools."],
         ["Does this Open Poll decide who leaves?", "No. It is VisitBest audience sentiment only. Only Top Channel's official televotimi decides an eviction."]
       ]);
     case "big-brother-mzansi-7-voting":
@@ -33889,23 +33989,25 @@ function renderP602Sections(poll) {
   );
   if (poll.slug === "big-brother-vip-kosova-5-voting-tally") return (
     storySection("Klasifikimi Sot", "Big Brother VIP Kosova 5 voting tally: the ranking today",
-      `<p>This is the live tally board for <strong>Big Brother VIP Kosova 5</strong>: the six Prime 13 nominees ranked the way fans voted to <em>save</em> them in the VisitBest Open Poll — the <em>votimi</em> ranking Kosovo and the diaspora search for after every Prime. The official vote is vote-to-save by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv, and Klan Kosova publishes no live percentages — so this board is honestly labelled: the VisitBest Open Poll tally, seeded in proportion to our <a href="/big-brother-vip-kosova-5-voting/">Kosova 5 voting poll</a>, never the official count. Last updated Saturday, 12 December 2026, the day after Prime 13 produced the season's biggest twist.</p>
-      <p><strong>Nichi leads the tally</strong>, as he has led every VisitBest board this season — Viewers' Favourite twice and the winner-prediction leader. Shqiponja Mustafaj is second, Anjeza Gubetini third: the housemate voted on day 5 to face every regular eviction of the season, who has now survived them all. Akil Varfi and Fuego follow, and at the bottom sits the story of the week: <strong>Sharr Braina</strong>, last on this board, received the fewest official save votes at Prime 13 on Friday, 11 December and was evicted — until Antoneta Koçi used her card, a veto power, to reverse the eviction and bring him back the same night. Nobody left Prime 13, 18 housemates remain, and the next nominations are pending. When a tally board's last place matches the official result, it earns its keep; this one did.</p>`) +
+      `<p>This is the live tally board for <strong>Big Brother VIP Kosova 5</strong>: the six Prime 13 nominees ranked the way fans voted to <em>save</em> them in the VisitBest Open Poll — the <em>votimi</em> ranking Kosovo and the diaspora search for after every Prime. The official vote is vote-to-save by SMS (Kosovo 55556, Albania 55557, North Macedonia 141547, Switzerland 9292, Germany 44144) and online at vote.klankosova.tv, and Klan Kosova publishes no live percentages — so this board is honestly labelled: the VisitBest Open Poll tally, seeded in proportion to our <a href="/big-brother-vip-kosova-5-voting/">Kosova 5 voting poll</a>, never the official count. Last updated Monday, 21 December 2026 — the board still ranks the Prime 13 six, unchanged, after Esmeralda's Prime 14 eviction and the postponed Prime 15 elimination.</p>
+      <p><strong>Nichi leads the tally</strong>, as he has led every VisitBest board this season — Viewers' Favourite twice and the winner-prediction leader. Shqiponja Mustafaj is second, Anjeza Gubetini third: the housemate voted on day 5 to face every regular eviction of the season, who has now survived them all. Akil Varfi and Fuego follow, and at the bottom sits the story of the week: <strong>Sharr Braina</strong>, last on this board, received the fewest official save votes at Prime 13 on Friday, 11 December and was evicted — until Antoneta Koçi used her card, a veto power, to reverse the eviction and bring him back the same night. Nobody left Prime 13; Esmeralda Avdo was evicted at Prime 14, the Prime 15 elimination was postponed after DJ Luckborn walked, Emra entered, 18 housemates remain, and the next nominations are pending. When a tally board's last place matches the official result, it earns its keep; this one did.</p>`) +
     storySection("Si të Votoni", "How the official vote works",
       `<p>Official voting is <strong>vote-to-save</strong>: text your housemate's name or code to <strong>55556 in Kosovo, 55557 in Albania, 141547 in North Macedonia, 9292 in Switzerland or 44144 in Germany</strong>, or vote online at <strong>vote.klankosova.tv</strong>. The diaspora numbers exist because the audience does: Kosovo's emigrant communities in Germany, Switzerland, Italy and Scandinavia watch the Primes on Mondays and Fridays at 21:00 on Klan Kosova and vote in force — the country graph under this tally shows where the VisitBest audience for this show is based, and it is the most diaspora-heavy board we publish. The prize, €200,000 at launch, is reported down to €160,000 after in-house reductions, including the €5,000 Fuego accepted so Donika could become a full housemate on 5 December.</p>
       <p>Prime 13's six nominees arrived by three different roads, which is why the tally spread was so wide. Sharr was automatically nominated after finishing last in the public vote for the week's captain, which Vjollca Haxhiu won. Akil, Fuego, Nichi and Shqiponja were automatically nominated for rule-breaking. And Anjeza completed the six by the day-5 rule that puts her up every week. A board that mixes punishment nominations with popularity is never a clean popularity ranking — the top of it (Nichi, Shqiponja) is genuine fan strength, while the bottom was a captain-vote loser the house then chose to protect with a veto card.</p>`) +
     storySection("Sezoni Deri Tani", "The season so far, and what happens next",
-      `<p>Big Brother VIP Kosova 5 premiered on Friday, 30 October 2026 with Alaudin Hamiti and Jonida Vokshi hosting; 28 housemates have entered in total, six have been evicted (Dion Mala, Rron Isufi, Olga Grigorieva, Adrian Kalanderi, Fatjona Krasniqi, Erik Birko) and four have walked (Behare Maksutaj, Valdrina Haziri, Valdet Haziri and Edita Abazi, who left at Prime 12 on 7 December), leaving 18. The finale has not been announced and is expected in early to mid-February 2027 on past seasons' length. The next nominations are pending after Prime 13's reversed eviction — this tally re-bases to the new nominees as soon as Klan Kosova names them, and the <a href="/big-brother-vip-kosova-5-voting/">voting page</a> carries the full Prime 13 result.</p>
+      `<p>Big Brother VIP Kosova 5 premiered on Friday, 30 October 2026 with Alaudin Hamiti and Jonida Vokshi hosting; 30 housemates have entered in total, seven have been evicted (Dion Mala, Rron Isufi, Olga Grigorieva, Adrian Kalanderi, Fatjona Krasniqi, Erik Birko and Esmeralda Avdo at Prime 14 on 14 December) and five have walked (Behare Maksutaj, Valdrina Haziri, Valdet Haziri, Edita Abazi and DJ Luckborn, whose Prime 15 walk on 18 December postponed that night's elimination as Emra entered), leaving 18. The finale has not been announced and is expected in early to mid-February 2027 on past seasons' length. The postponed Prime 15 elimination is expected at the next live show — this tally re-bases to the new nominees as soon as Klan Kosova names them, and the <a href="/big-brother-vip-kosova-5-voting/">voting page</a> carries the full Prime 13 result.</p>
       <p>Follow the full set: the <a href="/big-brother-vip-kosova-5/">Kosova 5 hub</a>, <a href="/big-brother-vip-kosova-5-contestants/">contestants</a>, <a href="/big-brother-vip-kosova-5-evictions/">evictions</a> and the <a href="/big-brother-vip-kosova-5-winner-prediction/">winner prediction</a>, where Nichi's lead is the season's through-line.</p>`) +
     storySection("Historiku i Sezonit", "Evictions, walks and twists so far",
       `<div class="table-scroll"><table class="bb-leaderboard-table"><thead><tr><th>Event</th><th>Detail</th></tr></thead><tbody>
       <tr><td><strong>Premiere</strong></td><td>Friday 30 October 2026, Klan Kosova — house opened 29 October</td></tr>
-      <tr><td><strong>Evicted (6)</strong></td><td>Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko</td></tr>
-      <tr><td><strong>Walked (4)</strong></td><td>Behare Maksutaj · Valdrina Haziri · Valdet Haziri · Edita Abazi (Prime 12, 7 Dec)</td></tr>
+      <tr><td><strong>Evicted (7)</strong></td><td>Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko · Esmeralda Avdo (Prime 14, 14 Dec)</td></tr>
+      <tr><td><strong>Walked (5)</strong></td><td>Behare Maksutaj · Valdrina Haziri · Valdet Haziri · Edita Abazi (Prime 12, 7 Dec) · DJ Luckborn (Prime 15, 18 Dec)</td></tr>
       <tr><td><strong>Day 38</strong></td><td>Donika becomes full housemate; Fuego accepts €5,000 prize cut</td></tr>
-      <tr><td><strong>Prime 13, 11 Dec</strong></td><td>Sharr fewest save votes, evicted, saved by Antoneta's card — 18 remain</td></tr>
+      <tr><td><strong>Prime 13, 11 Dec</strong></td><td>Sharr fewest save votes, evicted, saved by Antoneta's card; Luckborn entered</td></tr>
+      <tr><td><strong>Prime 14, 14 Dec</strong></td><td>Esmeralda Avdo evicted</td></tr>
+      <tr><td><strong>Prime 15, 18 Dec</strong></td><td>Luckborn walked — elimination postponed; Emra entered — 18 remain</td></tr>
       </tbody></table></div>
-      <p>Twenty-eight housemates entered, eighteen remain, and the season has already spent its biggest twist. What the table cannot show is the voting geography: SMS lines in five countries and an online vote mean the diaspora in Germany and Switzerland can outvote the home audience on a close night, which is why the country graph under this tally is worth checking after every Prime. The finale is unannounced, expected early to mid-February 2027; between now and then, the board above — re-based to each new set of nominees — is the fastest honest read on who Kosovo and its diaspora actually want to keep.</p>`) +
+      <p>Thirty housemates entered, eighteen remain, and the season has already spent its biggest twist. What the table cannot show is the voting geography: SMS lines in five countries and an online vote mean the diaspora in Germany and Switzerland can outvote the home audience on a close night, which is why the country graph under this tally is worth checking after every Prime. The finale is unannounced, expected early to mid-February 2027; between now and then, the board above — re-based to each new set of nominees — is the fastest honest read on who Kosovo and its diaspora actually want to keep.</p>`) +
     storySection("Si ta Lexoni Klasifikimin", "How to read this tally — and the week ahead",
       `<p>Prime 13 gave this board its first real-world test, and it passed: the Open Poll's last place, Sharr Braina, was the official vote's last place too. That will not always happen — a free worldwide poll and a paid SMS vote across five countries are different electorates — but it shows the shape of the season's fanbase honestly. Nichi's lead is structural: Viewers' Favourite twice, winner-prediction leader, and top of every VisitBest board since launch. Shqiponja's second place is the quiet story, built without a single headline twist. Anjeza's third place, achieved while facing every eviction by rule, may be the most impressive number on the board: no housemate in the season has survived more public votes. Akil and Fuego sit in the punished middle — automatically nominated for rule-breaking, saved comfortably, neither loved nor hunted. And Sharr now plays with a veto card spent on him, which changes his game completely: the house has publicly chosen to keep its least popular nominee, and every housemate knows it.</p>
       <p>The week ahead starts with pending nominations, and that delay is itself information: after a reversed eviction, production usually lets the house breathe before the next Prime reshuffles the board. When the new nominees are named, this tally re-bases to them and the diaspora vote — Kosovo, Albania, North Macedonia, Switzerland and Germany by SMS, plus vote.klankosova.tv online — does the rest. Watch two things: whether Antoneta's card makes Sharr untouchable or a target, and whether Anjeza's every-week survival streak finally meets a nominee the public loves more. Për lexuesit shqip: ky klasifikim është sondazhi i hapur i VisitBest, jo votimi zyrtar i Klan Kosova.</p>`) +
@@ -33981,7 +34083,7 @@ function renderP602Faq(poll) {
       ["Kush kryeson votimin e Big Brother VIP Kosova 5?", "Nichi leads the VisitBest Open Poll tally of the Prime 13 six, ahead of Shqiponja and Anjeza. Sharr Braina was last on this board and received the fewest official save votes at Prime 13 — then Antoneta Koçi's card reversed his eviction."],
       ["Is this the official Klan Kosova vote?", "No. The official vote-to-save is by SMS (55556 Kosovo, 55557 Albania, 141547 North Macedonia, 9292 Switzerland, 44144 Germany) and at vote.klankosova.tv. This tally is fan sentiment only."],
       ["What happened at Prime 13?", "On Friday 11 December 2026, Sharr Braina got the fewest save votes and was evicted, then Antoneta Koçi used her veto card to save him. Nobody left; 18 housemates remain."],
-      ["How many housemates remain?", "18 of 28. Six have been evicted and four have walked; the next nominations are pending."],
+      ["How many housemates remain?", "18 of 30. Seven have been evicted (most recently Esmeralda Avdo, Prime 14) and five have walked (most recently DJ Luckborn, Prime 15, postponing that elimination); Emra entered at Prime 15."],
       ["When are the Primes?", "Mondays and Fridays at 21:00 on Klan Kosova, hosted by Alaudin Hamiti and Jonida Vokshi."],
       ["What is the prize?", "€200,000 at launch, reported down to €160,000 after in-house reductions."],
     ]],
