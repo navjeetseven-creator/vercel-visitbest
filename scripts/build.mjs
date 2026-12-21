@@ -1,4 +1,5 @@
 import fs from "node:fs/promises";
+import { readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { pages as allCalculatorPages, renderCalculatorBody, renderAgeCalculatorBody, renderCgpaCalculatorBody, renderGeneralAgeCalculatorBody, renderUpscAgeCalculatorBody, renderIbpsAgeCalculatorBody, renderRrbAgeCalculatorBody, renderEmiCalculatorBody, renderSipCalculatorBody, renderBmiCalculatorBody, renderPctCalculatorBody, renderGstCalculatorBody, renderPpfCalculatorBody, renderFdCalculatorBody, renderTaxCalculatorBody, renderRdCalculatorBody, renderHlCalculatorBody, renderGrCalculatorBody, renderHraCalculatorBody, renderCiCalculatorBody, renderEpfCalculatorBody, renderNpsCalculatorBody, renderSsyCalculatorBody, renderNscCalculatorBody, renderScssCalculatorBody, renderMisCalculatorBody, renderKvpCalculatorBody, renderPlCalculatorBody, renderTdCalculatorBody, renderClCalculatorBody, renderApyCalculatorBody, renderSwpCalculatorBody, renderWmCalculatorBody, renderMsCalculatorBody, renderLbCalculatorBody, renderEpCalculatorBody, renderRtCalculatorBody, renderSuCalculatorBody, renderHleCalculatorBody, renderLsCalculatorBody, renderElCalculatorBody, renderBlCalculatorBody, renderGlCalculatorBody, renderCcCalculatorBody, renderSalCalculatorBody, renderSiCalculatorBody, renderCagrCalculatorBody, renderBmrCalculatorBody, renderBodyfatCalculatorBody, renderXirrCalculatorBody, renderTdsCalculatorBody, renderRentVsBuyCalculatorBody, renderPregnancyDueDateCalculatorBody, renderOvulationCalculatorBody, renderDiscountCalculatorBody, renderDateCalculatorBody, renderInflationCalculatorBody, renderStampDutyCalculatorBody, renderCapitalGainsTaxCalculatorBody, renderFuelCostCalculatorBody, renderShareAverageCalculatorBody, renderAdvanceTaxCalculatorBody, renderBrokerageCalculatorBody, renderLeaveEncashmentCalculatorBody, renderRooftopSolarCalculatorBody, renderHomeLoanPrepaymentCalculatorBody, renderDaCalculatorBody, renderChildEducationCalculatorBody, renderSleepCalculatorBody, renderHomeLoanTaxBenefitCalculatorBody, renderGoldPriceCalculatorBody, renderAttendanceCalculatorBody, renderEmergencyFundCalculatorBody, renderSilverPriceCalculatorBody, renderAcTonnageCalculatorBody, renderHouseConstructionCostCalculatorBody, renderElectricityBillCalculatorBody, renderPaintCalculatorBody, renderTermInsuranceCalculatorBody, renderHealthInsurancePremiumCalculatorBody, renderTilesCalculatorBody, renderCarInsurancePremiumCalculatorBody, renderTwoWheelerInsurancePremiumCalculatorBody, renderPeriodCalculatorBody, renderConcreteCalculatorBody, renderProteinCalculatorBody, renderBrickCalculatorBody, renderSteelWeightCalculatorBody, renderCementCalculatorBody, renderWaterTankCalculatorBody, renderStaircaseCalculatorBody, renderFalseCeilingCalculatorBody, renderModularKitchenCalculatorBody, renderInteriorDesignCalculatorBody, renderWallpaperCalculatorBody, renderCreditCardPayoffCalculatorBody, renderMileageCalculatorBody, renderEvPetrolCalculatorBody, renderHlbtCalculatorBody, renderRentReceiptGeneratorBody, renderInvbCalculatorBody, renderCpc7CalculatorBody, renderCpc8CalculatorBody, renderPleCalculatorBody, renderBleCalculatorBody, renderSandCalculatorBody, renderPlasterCalculatorBody, renderRoadTaxCalculatorBody, renderPlywoodCalculatorBody, renderPackersMoversCostCalculatorBody, renderWaterIntakeCalculatorBody, calculatorSchema, css as calculatorCss, client as calculatorClient, ageClient, cgpaClient, generalAgeClient, upscClient, ibpsClient, rrbClient, emiClient, sipClient, bmiClient, pctClient, gstClient, ppfClient, fdClient, taxClient, rdClient, hlClient, grClient, hraClient, ciClient, epfClient, npsClient, ssyClient, nscClient, scssClient, misClient, kvpClient, plClient, tdClient, clClient, apyClient, swpClient, wmClient, msClient, lbClient, epClient, rtClient, suClient, hleClient, lsClient, elClient, blClient, glClient, ccClient, salClient, siClient, cagrClient, bmrClient, bodyfatClient, xirrClient, tdsClient, rbClient, pddClient, ovlClient, dscClient, dateClient, inflClient, stampClient, cgtClient, fuelClient, shareClient, atClient, brClient, leClient, soClient, hpClient, daClient, ceClient, slClient, hltbClient, gpcClient, attClient, efcClient, spcClient, atcClient, hccClient, ebcClient, paintClient, termClient, healthClient, tilesClient, carInsClient, twinClient, periodClient, concreteClient, proteinClient, brickClient, steelClient, cementClient, waterTankClient, staircaseClient, falseCeilingClient, modularKitchenClient, interiorDesignClient, wallpaperClient, creditCardPayoffClient, mileageClient, evPetrolClient, hlbtClient, rentReceiptClient, invbClient, cpc7Client, cpc8Client, pleClient, bleClient, sandClient, plasterClient, roadtaxClient, plywoodClient, packersClient, waterIntakeClient } from "./calculators.mjs";
@@ -574,13 +575,48 @@ function renderFooter() {
   </div><div class="container footer-bottom"><span>© 2026 Visit-Best. All rights reserved.</span><span>Independent editorial guides &amp; fan opinions. Not affiliated with any broadcaster, production house, streaming platform or voting service. All show names and images belong to their respective owners.</span></div></footer><button class="back-top" type="button" data-back-top aria-label="Back to top">↑</button>`;
 }
 
+// Pack 651 (21 Dec 2026): true og:image dims/type from the file header so
+// X/Facebook link cards render large without guessing 1200x675.
+const ogImageMetaCache = new Map();
+function ogImageMeta(src) {
+  if (ogImageMetaCache.has(src)) return ogImageMetaCache.get(src);
+  const ext = (src.split("?")[0].match(/\.(jpe?g|png|webp|gif)$/i) || [])[1]?.toLowerCase();
+  const type = ext === "jpg" || ext === "jpeg" ? "image/jpeg" : ext ? `image/${ext}` : null;
+  let dims = null;
+  try {
+    const buf = readFileSync(path.join(publicDir, src.replace(/^\//, "")));
+    if (buf.length > 24 && buf.toString("ascii", 1, 4) === "PNG") dims = [buf.readUInt32BE(16), buf.readUInt32BE(20)];
+    else if (buf.length > 10 && buf.toString("ascii", 0, 3) === "GIF") dims = [buf.readUInt16LE(6), buf.readUInt16LE(8)];
+    else if (buf.length > 30 && buf.toString("ascii", 0, 4) === "RIFF" && buf.toString("ascii", 8, 12) === "WEBP") {
+      const fmt = buf.toString("ascii", 12, 16);
+      if (fmt === "VP8X") dims = [1 + buf.readUIntLE(24, 3), 1 + buf.readUIntLE(27, 3)];
+      else if (fmt === "VP8L") { const b = buf.readUInt32LE(21); dims = [1 + (b & 0x3fff), 1 + ((b >> 14) & 0x3fff)]; }
+      else if (fmt === "VP8 ") dims = [buf.readUInt16LE(26) & 0x3fff, buf.readUInt16LE(28) & 0x3fff];
+    } else if (buf.length > 4 && buf[0] === 0xff && buf[1] === 0xd8) {
+      let i = 2;
+      while (i + 9 < buf.length) {
+        if (buf[i] !== 0xff) { i++; continue; }
+        const marker = buf[i + 1];
+        if (marker >= 0xc0 && marker <= 0xcf && marker !== 0xc4 && marker !== 0xc8 && marker !== 0xcc) { dims = [buf.readUInt16BE(i + 7), buf.readUInt16BE(i + 5)]; break; }
+        i += 2 + buf.readUInt16BE(i + 2);
+      }
+    }
+  } catch { /* file may land after module refs (cover upload) */ }
+  if (!dims && /(cover-discover\.jpg|\/covers\/)/.test(src)) dims = [1200, 675];
+  const meta = { type, dims };
+  ogImageMetaCache.set(src, meta);
+  return meta;
+}
+
 function renderPage({ title, description, canonical = "/", body, currentPath = "", schema = null, image = null }) {
   const canonicalUrl = new URL(routePath(canonical), origin).href;
   const schemaTag = schema ? `<script type="application/ld+json">${jsonLd(schema)}</script>` : "";
   const pageImageSrc = image ? (typeof image === "string" ? image : image.src) : null;
   const pageImageAlt = image && typeof image === "object" && image.alt ? image.alt : title;
-  const ogDims = pageImageSrc && pageImageSrc.endsWith("/cover-discover.jpg") ? `<meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">` : "";
-  const ogImageTags = pageImageSrc ? `<meta property="og:image" content="${new URL(pageImageSrc, origin).href}">${ogDims}<meta property="og:image:alt" content="${escapeHtml(pageImageAlt)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${new URL(pageImageSrc, origin).href}">` : `<meta name="twitter:card" content="summary">`;
+  const ogMeta = pageImageSrc ? ogImageMeta(pageImageSrc) : null;
+  const ogDims = ogMeta?.dims ? `<meta property="og:image:width" content="${ogMeta.dims[0]}"><meta property="og:image:height" content="${ogMeta.dims[1]}">` : "";
+  const ogType = ogMeta?.type ? `<meta property="og:image:type" content="${ogMeta.type}">` : "";
+  const ogImageTags = pageImageSrc ? `<meta property="og:image" content="${new URL(pageImageSrc, origin).href}">${ogDims}${ogType}<meta property="og:image:alt" content="${escapeHtml(pageImageAlt)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${escapeHtml(title)}"><meta name="twitter:description" content="${escapeHtml(truncate(description, 160))}"><meta name="twitter:image" content="${new URL(pageImageSrc, origin).href}">` : `<meta name="twitter:card" content="summary"><meta name="twitter:title" content="${escapeHtml(title)}"><meta name="twitter:description" content="${escapeHtml(truncate(description, 160))}">`;
   const googleTag = `<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-SZXR1R5PP7"></script><script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-SZXR1R5PP7');</script>`;
 
   // Pack 605 (13 Dec 2026): manual bottom anchor REMOVED (Auto anchor back ON
@@ -590,7 +626,7 @@ function renderPage({ title, description, canonical = "/", body, currentPath = "
   // 12 Dec). Lazy loader kept for below-fold in-content units.
   const adLazy = `<script>(function(){var push=function(el){if(el.dataset.vbPushed)return;el.dataset.vbPushed="1";(window.adsbygoogle=window.adsbygoogle||[]).push({});};var lazy=document.querySelectorAll("ins.adsbygoogle[data-vb-lazy]");if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){push(e.target);io.unobserve(e.target);}});},{rootMargin:"600px 0px"});lazy.forEach(function(el){io.observe(el);});}else{lazy.forEach(push);}})();</script>`;
   const adsenseTag = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6008816938247526" crossorigin="anonymous"></script>`;
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:site_name" content="VisitBest"><meta property="og:url" content="${canonicalUrl}"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="stylesheet" href="/site.css">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${body}</main>${renderFooter()}${adLazy}<script src="/site.js" defer></script></body></html>`;
