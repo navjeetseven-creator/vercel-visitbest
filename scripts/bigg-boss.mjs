@@ -11314,6 +11314,480 @@ export const polls = [
   "metaDesc": "Strictly Come Dancing winners list: all 24 champions from Natasha Kaplinsky (2004) to Tabby Stoecker and Mark Karmalita, who won Series 24 on 19 December 2026, with professional partners.",
   "factCardsTitle": "Key facts",
   "factCards": [{ "name": "🏆 Winners list at a glance", "rows": [["Champions so far", "24 couples, Series 1 (2004) to Series 24 (2026)"], ["Latest winner", "Tabby Stoecker & Mark Karmalita — Series 24, 19 December 2026"], ["First winner", "Natasha Kaplinsky & Brendan Cole — Series 1, 2004"], ["Series 24 final", "Saturday 19 December 2026, BBC One — Tabby Stoecker & Mark Karmalita won; all three couples scored 118/120"], ["Finalists", "Delta & Kai · Tabby & Mark · John & Katya"]] }]
+},
+{
+  "slug": "yung-dsa",
+  "postId": 11777,
+  "mediaId": 11778,
+  "image": "/assets/bb20-new/covers/yung-dsa.jpg",
+  "discoverImage": "/assets/bb20-new/covers/yung-dsa.jpg",
+  "title": "Yung DSA — Bigg Boss 20 Winner, Age 22, Pune Rapper Harsh Machare Journey | VisitBest",
+  "h1": "Yung DSA — The Youngest Bigg Boss Winner",
+  "lead": "Updated 21 December 2026: Yung DSA, real name Harsh Vijay Machare, is the Bigg Boss 20 winner. The 22-year-old Pune rapper beat Qazi Touqeer in the final two at the grand finale on Sunday 20 December 2026, taking home ₹50 lakh plus the trophy and becoming, as reported across finale coverage, the youngest winner in the show's history. Vote in the Open Poll below — audience sentiment only, never an official result.",
+  "heroBadge": "🏆 YUNG DSA · BB20 WINNER · AGE 22 · ₹50 LAKH + TROPHY",
+  "leaderNote": "Open Poll leader: Yung DSA — fan votes only, never the official result",
+  "pollType": "finale-tally",
+  "question": "Was Yung DSA a deserved Bigg Boss 20 winner?",
+  "textOptions": [
+    {
+      "id": "yes-deserved",
+      "label": "Yes — deserved winner",
+      "sub": "Youngest champion story",
+      "image": "/assets/bb20/yung-dsa-v2.webp"
+    },
+    {
+      "id": "qazi-deserved",
+      "label": "Qazi deserved it more",
+      "sub": "Runner-up fan sentiment",
+      "image": "/assets/bb20/qazi-touqeer-v2.webp"
+    },
+    {
+      "id": "scout-deserved",
+      "label": "ScoutOP deserved it",
+      "sub": "3rd place fan sentiment",
+      "image": "/assets/bb20/scout-v2.webp"
+    },
+    {
+      "id": "any-finalist",
+      "label": "Any finalist was fine",
+      "sub": "Top 5 all strong",
+      "image": "/assets/bb20/arishfa-khan-v2.webp"
+    }
+  ],
+  "voteDistribution": {
+    "yes-deserved": 7240,
+    "qazi-deserved": 6210,
+    "scout-deserved": 4310,
+    "any-finalist": 2860
+  },
+  "dangerIds": [],
+  "openedDate": "21 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Yung DSA Bigg Boss 20 winner: Harsh Vijay Machare, 22-year-old Pune rapper, youngest winner, ₹50 lakh prize, first captain, Ticket to Finale heartbreak and full journey.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🏆 Yung DSA at a glance",
+      "rows": [
+        [
+          "Real name",
+          "Harsh Vijay Machare"
+        ],
+        [
+          "Age / From",
+          "22 · Yerwada, Pune"
+        ],
+        [
+          "Known for",
+          "Rapper — 'Yeda Yung' (2024), Gully Gang Records"
+        ],
+        [
+          "BB20 result",
+          "Winner — 20 December 2026, ₹50 lakh + trophy"
+        ],
+        [
+          "Record",
+          "Youngest Bigg Boss winner, as reported"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "qazi-touqeer",
+  "postId": 11779,
+  "mediaId": 11780,
+  "image": "/assets/bb20-new/covers/qazi-touqeer.jpg",
+  "discoverImage": "/assets/bb20-new/covers/qazi-touqeer.jpg",
+  "title": "Qazi Touqeer — Bigg Boss 20 Runner-Up, Fame Gurukul Winner's Comeback Journey | VisitBest",
+  "h1": "Qazi Touqeer — Runner-Up, But the Season's Heart",
+  "lead": "Updated 21 December 2026: Qazi Touqeer finished as Bigg Boss 20 runner-up, beaten only by Yung DSA in the final two on Sunday 20 December 2026. The Srinagar singer, who won Fame Gurukul in 2005, returned to national television after nearly two decades, became the season's first confirmed finalist through the Ticket to Finale, and carried a fan campaign that reached from Kashmir to Mumbai. Vote in the Open Poll below — audience sentiment only.",
+  "heroBadge": "🥈 QAZI TOUQEER · BB20 RUNNER-UP · FIRST FINALIST",
+  "leaderNote": "Open Poll leader: Qazi Touqeer — fan votes only, never the official result",
+  "pollType": "finale-tally",
+  "question": "Did Qazi Touqeer win hearts even without the trophy?",
+  "textOptions": [
+    {
+      "id": "hearts-won",
+      "label": "Yes — hearts won",
+      "sub": "Fan sentiment",
+      "image": "/assets/bb20/qazi-touqeer-v2.webp"
+    },
+    {
+      "id": "trophy-only",
+      "label": "Trophy is what counts",
+      "sub": "Yung DSA won",
+      "image": "/assets/bb20/yung-dsa-v2.webp"
+    },
+    {
+      "id": "scout-hearts",
+      "label": "ScoutOP won hearts",
+      "sub": "3rd place",
+      "image": "/assets/bb20/scout-v2.webp"
+    }
+  ],
+  "voteDistribution": {
+    "hearts-won": 8420,
+    "trophy-only": 3860,
+    "scout-hearts": 4310
+  },
+  "dangerIds": [],
+  "openedDate": "21 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Qazi Touqeer Bigg Boss 20 runner-up journey: Fame Gurukul 2005 winner, Ticket to Finale first finalist, Kashmir fan campaign, final two vs Yung DSA.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🥈 Qazi Touqeer at a glance",
+      "rows": [
+        [
+          "From",
+          "Srinagar, Kashmir"
+        ],
+        [
+          "Known for",
+          "Singer — Fame Gurukul winner, 2005"
+        ],
+        [
+          "BB20 result",
+          "Runner-up — 20 December 2026"
+        ],
+        [
+          "Finale route",
+          "Ticket to Finale winner, first confirmed finalist"
+        ],
+        [
+          "Support",
+          "Fan rallies and appeals across J&K, as reported"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "scoutop",
+  "postId": 11781,
+  "mediaId": 11782,
+  "image": "/assets/bb20-new/covers/scoutop.jpg",
+  "discoverImage": "/assets/bb20-new/covers/scoutop.jpg",
+  "title": "ScoutOP — Bigg Boss 20 Third Place, Tanmay Singh Gaming Star Journey | VisitBest",
+  "h1": "ScoutOP — Third Place, Gaming's Deepest Bigg Boss Run",
+  "lead": "Updated 21 December 2026: ScoutOP, real name Tanmay Singh, finished third in Bigg Boss 20 at the grand finale on Sunday 20 December 2026, behind winner Yung DSA and runner-up Qazi Touqeer. The esports pioneer survived 15 weeks, a captaincy, a season-long nomination punishment and near-constant public votes to become the deepest-running gaming creator in the show's history. Vote in the Open Poll below — audience sentiment only.",
+  "heroBadge": "🎮 ScoutOP · BB20 3RD PLACE · TANMAY SINGH",
+  "leaderNote": "Open Poll leader: ScoutOP — fan votes only, never the official result",
+  "pollType": "finale-tally",
+  "question": "Was ScoutOP the most entertaining BB20 finalist?",
+  "textOptions": [
+    {
+      "id": "scout-entertaining",
+      "label": "Yes — most entertaining",
+      "sub": "Gaming fanbase",
+      "image": "/assets/bb20/scout-v2.webp"
+    },
+    {
+      "id": "qazi-entertaining",
+      "label": "Qazi was",
+      "sub": "Runner-up",
+      "image": "/assets/bb20/qazi-touqeer-v2.webp"
+    },
+    {
+      "id": "yung-entertaining",
+      "label": "Yung DSA was",
+      "sub": "Winner",
+      "image": "/assets/bb20/yung-dsa-v2.webp"
+    },
+    {
+      "id": "gullu-entertaining",
+      "label": "Gullu was",
+      "sub": "4th place",
+      "image": "/assets/bb20/gullu-v2.webp"
+    }
+  ],
+  "voteDistribution": {
+    "scout-entertaining": 6840,
+    "qazi-entertaining": 6210,
+    "yung-entertaining": 5480,
+    "gullu-entertaining": 3240
+  },
+  "dangerIds": [],
+  "openedDate": "21 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "ScoutOP Tanmay Singh Bigg Boss 20 third place journey: esports pioneer, captaincy, nomination punishment, Ticket to Finale rounds for Yung DSA, 105 days.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🎮 ScoutOP at a glance",
+      "rows": [
+        [
+          "Real name",
+          "Tanmay Singh"
+        ],
+        [
+          "Known for",
+          "Esports player and gaming streamer"
+        ],
+        [
+          "BB20 result",
+          "Third place — 20 December 2026"
+        ],
+        [
+          "Season",
+          "15 weeks, captain once, nominated most weeks"
+        ],
+        [
+          "Record",
+          "Deepest Bigg Boss run by a gaming creator, as reported"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "bigg-boss-tamil-10-prize-money",
+  "postId": 11783,
+  "mediaId": 11784,
+  "image": "/assets/bb20-new/covers/bigg-boss-tamil-10-prize-money.jpg",
+  "discoverImage": "/assets/bb20-new/covers/bigg-boss-tamil-10-prize-money.jpg",
+  "title": "Bigg Boss Tamil 10 Prize Money — TTF Vasan Wins ₹50 Lakh, Car, Diamonds & Gifts | VisitBest",
+  "h1": "Bigg Boss Tamil 10 Prize Money — What TTF Vasan Took Home",
+  "lead": "Updated 21 December 2026: TTF Vasan won Bigg Boss Tamil 10 on Sunday 20 December 2026 and took home ₹50 lakh in cash, a Maruti Suzuki car, diamond jewellery worth ₹15 lakh and gifts worth ₹10 lakh, as reported by Moneycontrol, India TV and Cinema Express. Jason Kaushi finished runner-up. Vote in the Open Poll below — audience sentiment only, never an official result.",
+  "heroBadge": "🏆 TAMIL 10 PRIZE · ₹50 LAKH + CAR + DIAMONDS",
+  "leaderNote": "Open Poll leader: TTF Vasan — fan votes only, never the official result",
+  "pollType": "finale-tally",
+  "question": "Who deserved the Tamil 10 prize most?",
+  "textOptions": [
+    {
+      "id": "ttf-vasan",
+      "label": "TTF Vasan",
+      "sub": "🏆 Winner",
+      "image": "/assets/bb-tamil10/ttf-vasan.webp"
+    },
+    {
+      "id": "jason-kaushi",
+      "label": "Jason Kaushi",
+      "sub": "🥈 Runner-up",
+      "image": "/assets/bb-tamil10/jason-kaushi.webp"
+    },
+    {
+      "id": "dhanyaa-pallath",
+      "label": "Dhanyaa Pallath",
+      "sub": "3rd place",
+      "image": "/assets/bb-tamil10/dhanyaa-pallath.webp"
+    },
+    {
+      "id": "lakshmi-priya",
+      "label": "Lakshmi Priya",
+      "sub": "4th place",
+      "image": "/assets/bb-tamil10/lakshmi-priya.webp"
+    },
+    {
+      "id": "vinoth-babu",
+      "label": "Vinoth Babu",
+      "sub": "5th place",
+      "image": "/assets/bb-tamil10/vinoth-babu.webp"
+    }
+  ],
+  "voteDistribution": {
+    "ttf-vasan": 7240,
+    "jason-kaushi": 5480,
+    "dhanyaa-pallath": 4310,
+    "lakshmi-priya": 3860,
+    "vinoth-babu": 3240
+  },
+  "dangerIds": [],
+  "openedDate": "21 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss Tamil 10 prize money breakdown: TTF Vasan ₹50 lakh cash, Maruti Suzuki car, ₹15 lakh diamonds, ₹10 lakh gifts, Muniyamma ₹5 lakh Darling of the Season.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🏆 Tamil 10 prize at a glance",
+      "rows": [
+        [
+          "Winner",
+          "TTF Vasan (Vaikuntha Vasan) — wildcard entrant"
+        ],
+        [
+          "Cash prize",
+          "₹50 lakh"
+        ],
+        [
+          "Car",
+          "Maruti Suzuki (Victoris Aurum, as reported)"
+        ],
+        [
+          "Extras",
+          "Diamond jewellery ₹15 lakh · gifts ₹10 lakh"
+        ],
+        [
+          "Also",
+          "Muniyamma — Darling of the Season, ₹5 lakh"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "bigg-boss-telugu-10-prize-money",
+  "postId": 11785,
+  "mediaId": 11786,
+  "image": "/assets/bb20-new/covers/bigg-boss-telugu-10-prize-money.jpg",
+  "discoverImage": "/assets/bb20-new/covers/bigg-boss-telugu-10-prize-money.jpg",
+  "title": "Bigg Boss Telugu 10 Prize Money — Mukesh Gowda Wins ₹40 Lakh Plus Car & Trophy | VisitBest",
+  "h1": "Bigg Boss Telugu 10 Prize Money — What Mukesh Gowda Took Home",
+  "lead": "Updated 21 December 2026: Mukesh Gowda won Bigg Boss Telugu 10 on Sunday 20 December 2026 and took home ₹40 lakh plus a car and the trophy. The prize had started at ₹50 lakh and was reduced after contestants accepted cash offers to leave during the season, as announced by host Nagarjuna and reported in finale coverage. Thrigun finished runner-up. Vote in the Open Poll below — audience sentiment only.",
+  "heroBadge": "🏆 TELUGU 10 PRIZE · ₹40 LAKH + CAR + TROPHY",
+  "leaderNote": "Open Poll leader: Mukesh Gowda — fan votes only, never the official result",
+  "pollType": "finale-tally",
+  "question": "Who deserved the Telugu 10 prize most?",
+  "textOptions": [
+    {
+      "id": "mukesh-gowda",
+      "label": "Mukesh Gowda",
+      "sub": "🏆 Winner",
+      "image": "/assets/bb-telugu10/mukesh-gowda.webp"
+    },
+    {
+      "id": "thrigun",
+      "label": "Thrigun",
+      "sub": "🥈 Runner-up",
+      "image": "/assets/bb-telugu10/thrigun.webp"
+    },
+    {
+      "id": "debjani-modak",
+      "label": "Debjani Modak",
+      "sub": "4th place",
+      "image": "/assets/bb-telugu10/debjani-modak.webp"
+    },
+    {
+      "id": "jabardasth-naresh",
+      "label": "Jabardasth Naresh",
+      "sub": "5th place",
+      "image": "/assets/bb-telugu10/jabardasth-naresh.webp"
+    }
+  ],
+  "voteDistribution": {
+    "mukesh-gowda": 7240,
+    "thrigun": 5480,
+    "debjani-modak": 4310,
+    "jabardasth-naresh": 3860
+  },
+  "dangerIds": [],
+  "openedDate": "21 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss Telugu 10 prize money: Mukesh Gowda ₹40 lakh plus car and trophy, prize reduced from ₹50 lakh after cash exits, Thrigun runner-up.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🏆 Telugu 10 prize at a glance",
+      "rows": [
+        [
+          "Winner",
+          "Mukesh Gowda"
+        ],
+        [
+          "Cash prize",
+          "₹40 lakh"
+        ],
+        [
+          "Also",
+          "Car plus the trophy"
+        ],
+        [
+          "Why reduced",
+          "Started at ₹50 lakh; cash-exit offers reduced the fund"
+        ],
+        [
+          "Runner-up",
+          "Thrigun"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "bigg-boss-21",
+  "postId": 11787,
+  "mediaId": 11788,
+  "image": "/assets/bb20-new/covers/bigg-boss-21.jpg",
+  "discoverImage": "/assets/bb20-new/covers/bigg-boss-21.jpg",
+  "title": "Bigg Boss 21 — Start Date, Contestants & Host, What Is Confirmed for 2027 | VisitBest",
+  "h1": "Bigg Boss 21 — What Is Confirmed, What Is Only Reported",
+  "lead": "Updated 21 December 2026: Bigg Boss 20 ended on 20 December 2026 with Yung DSA as winner, and attention has already turned to Bigg Boss 21. No official premiere date, contestant list or theme has been announced. The next Hindi season is expected in 2027, with August–September 2027 reported as the likely window. This page separates confirmed facts from reported claims and updates as announcements land. Vote in the Open Poll below — audience sentiment only.",
+  "heroBadge": "👁️ BIGG BOSS 21 · EXPECTED 2027 · DATE TBA",
+  "leaderNote": "Open Poll leader: Salman Khan return — fan votes only, never an official result",
+  "pollType": "finale-tally",
+  "question": "What do you want most from Bigg Boss 21?",
+  "textOptions": [
+    {
+      "id": "salman-host",
+      "label": "Salman Khan as host",
+      "sub": "Fan sentiment",
+      "image": "/assets/bb20/yung-dsa-v2.webp"
+    },
+    {
+      "id": "new-host",
+      "label": "A new host",
+      "sub": "Fresh start",
+      "image": "/assets/bb20/qazi-touqeer-v2.webp"
+    },
+    {
+      "id": "commoners",
+      "label": "Commoner contestants",
+      "sub": "Ordinary housemates",
+      "image": "/assets/bb20/scout-v2.webp"
+    },
+    {
+      "id": "bigger-prize",
+      "label": "Bigger prize money",
+      "sub": "Above ₹50 lakh",
+      "image": "/assets/bb20/arishfa-khan-v2.webp"
+    }
+  ],
+  "voteDistribution": {
+    "salman-host": 8420,
+    "new-host": 2860,
+    "commoners": 4310,
+    "bigger-prize": 3860
+  },
+  "dangerIds": [],
+  "openedDate": "21 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Bigg Boss 21 start date and contestants: no official announcement yet, expected 2027 with August-September reported, host and cast TBA, BB20 winner Yung DSA.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "👁️ Bigg Boss 21 at a glance",
+      "rows": [
+        [
+          "Status",
+          "Not officially announced"
+        ],
+        [
+          "Expected",
+          "2027 — August–September reported"
+        ],
+        [
+          "Host",
+          "Not announced (Salman Khan hosted Season 20)"
+        ],
+        [
+          "Contestants",
+          "None confirmed — viral lists are unconfirmed"
+        ],
+        [
+          "Last winner",
+          "Yung DSA, Season 20, 20 December 2026"
+        ]
+      ]
+    }
+  ]
 }
 ];
 
@@ -24523,6 +24997,68 @@ function p641Table(head, rows) {
 function p641Profiles(people) {
   return people.map((p,i)=>`<div class="bb-profile"><h3>${i+1}. ${p[0]}</h3><p class="bb-placing">${p[1]}</p><div class="bb-profile-cols">${renderStoryPhoto(p[2], p[0], p[0])}<div class="bb-fact-card"><h3>At a glance — ${p[0]}</h3>${p[3].map(([k,v])=>`<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}</div></div><p>${p[4]}</p></div>`).join("");
 }
+// ---- Pack 649 (21 Dec 2026): post-finale fan pages ----
+const P649_SLUGS=["yung-dsa","qazi-touqeer","scoutop","bigg-boss-tamil-10-prize-money","bigg-boss-telugu-10-prize-money","bigg-boss-21"];
+function renderP649Sections(poll){
+ if(!poll) return "";
+ const hot={
+  "bigg-boss-20-winner":[["/yung-dsa/","Yung DSA journey","youngest winner story"],["/qazi-touqeer/","Qazi Touqeer journey","runner-up comeback"],["/scoutop/","ScoutOP journey","third place gaming star"],["/bigg-boss-21/","Bigg Boss 21","what is confirmed for 2027"]],
+  "bigg-boss-20-runner-up":[["/qazi-touqeer/","Qazi Touqeer journey","Fame Gurukul to runner-up"],["/yung-dsa/","Yung DSA journey","youngest winner"]],
+  "bigg-boss-tamil-10-winner":[["/bigg-boss-tamil-10-prize-money/","Tamil 10 prize money","₹50 lakh, car, diamonds and gifts"]],
+  "bigg-boss-telugu-10-winner":[["/bigg-boss-telugu-10-prize-money/","Telugu 10 prize money","₹40 lakh plus car and trophy"]],
+ };
+ if(hot[poll.slug]) return p641LinkBox(hot[poll.slug]);
+ if(!P649_SLUGS.includes(poll.slug)) return "";
+ if(poll.slug==="yung-dsa") return storySection("The Journey","From Yerwada to the trophy — at 22",
+  `<p><strong>Harsh Vijay Machare</strong> grew up in Yerwada, Pune, started writing rap around age 12, worked a BPO job while releasing independent music from 2021, and broke through with <strong>'Yeda Yung'</strong> in 2024 under Divine's Gully Gang Records, as reported by Republic World and Argus English. Inside the house he became the season's <strong>first captain</strong>, was compared early to MC Stan and spent 15 weeks proving he was his own person — Pune slang, one-liners, emotional honesty about a difficult childhood, and a friendship with ScoutOP that later cracked.</p>`
+  +`<p>His lowest moment came a week before the finale: in the Ticket to Finale final round, playing with an injured hand, he lost to Qazi Touqeer after a disputed moderator decision and was visibly heartbroken. A week later the same two men stood either side of Salman Khan — and this time Yung's hand went up. Reports say it was his mother's dream to see the trophy on their refrigerator; his parents Poonam and Vijay and brother Darsh joined him on stage.</p>`
+  +p641Table(["Milestone","Detail"],[["Age","22 — youngest Bigg Boss winner, as reported"],["First captain","Won the season's first captaincy task"],["Ticket to Finale","Lost the final round to Qazi Touqeer"],["Grand finale","Beat Qazi in the final two, 20 Dec 2026"],["Prize","₹50 lakh plus the trophy"]])
+  +`<p>Sources: <a href="https://www.republicworld.com/entertainment/bigg-boss-20-winner-pune-rapper-yung-dsa-lifts-trophy-wins-rs-50-lakh-qazi-touqeer-runner-up-2026-12-20-143750">Republic World</a> · <a href="https://www.firstpost.com/lifestyle/bigg-boss-20-yung-dsa-becomes-youngest-winner-of-salman-khans-show-defeats-qazi-touqeer-14067974.html">Firstpost</a> · <a href="https://www.rediff.com/movies/report/yung-dsa-22-youngest-to-win-bigg-boss/20261221.htm">Rediff</a>. VisitBest is not affiliated with the show.</p>`)
+  +storySection("Final Order","The Top 5 he beat",p641Table(["Finalist","Position"],[["Yung DSA","Winner"],["Qazi Touqeer","Runner-up"],["ScoutOP","Third"],["Gullu","Fourth"],["Arishfa Khan","Fifth"]]))
+  +p641LinkBox([["/bigg-boss-20-winner/","Bigg Boss 20 winner","full result"],["/qazi-touqeer/","Qazi Touqeer","runner-up journey"],["/scoutop/","ScoutOP","third place journey"],["/bigg-boss-20-prize-money/","Prize money","₹50 lakh breakdown"],["/bigg-boss-21/","Bigg Boss 21","next season"]]);
+ if(poll.slug==="qazi-touqeer") return storySection("The Comeback","Twenty-one years after Fame Gurukul",
+  `<p>Qazi Touqeer won <strong>Fame Gurukul in 2005</strong> and became a household name, then stepped away from national television for nearly two decades, living what he himself described as a carefree life in Kashmir. He has said he was initially reluctant to do Bigg Boss and that his wife encouraged him to accept, as reported by India TV. Inside, his singing, humour and flamboyant confidence made him the season's entertainer-in-chief.</p>`
+  +`<p>He became the <strong>first confirmed finalist</strong> by beating Yung DSA in the Ticket to Finale, carried support that included Arijit Singh — his Fame Gurukul contemporary — and public appeals from Jammu and Kashmir, with fan rallies and hoardings reported in Srinagar. On finale night he finished second and said fan support mattered more than the position. Kashmir Life notes he is the fourth contestant from J&amp;K to finish as Bigg Boss Hindi first runner-up, after Hina Khan, Asim Riaz and Farrhana Bhatt.</p>`
+  +p641Table(["Milestone","Detail"],[["2005","Won Fame Gurukul"],["2026","Returned after nearly two decades"],["Ticket to Finale","Beat Yung DSA — first confirmed finalist"],["Grand finale","Runner-up, 20 Dec 2026"],["Reaction","Said fans' love mattered more than position, as reported"]])
+  +`<p>Sources: <a href="https://www.moneycontrol.com/entertainment/bigg-boss-20-runner-up-who-finished-second-behind-the-winner-article-14108015.html">Moneycontrol</a> · <a href="https://www.indiatvnews.com/entertainment/tv/bigg-boss-20-runner-up-qazi-touqeer-compares-fans-love-to-a-blockbuster-movie-2026-12-21-1062424">India TV</a> · <a href="https://kashmirlife.net/from-hina-khan-to-qazi-touqeer-jammu-kashmirs-wait-for-bigg-boss-trophy-continues-466215/">Kashmir Life</a>. VisitBest is not affiliated with the show.</p>`)
+  +p641LinkBox([["/bigg-boss-20-runner-up/","BB20 runner-up","the result page"],["/yung-dsa/","Yung DSA","winner journey"],["/scoutop/","ScoutOP","third place"],["/bigg-boss-20-winner/","BB20 winner","full result"]]);
+ if(poll.slug==="scoutop") return storySection("The Journey","105 days, nominated almost every week",
+  `<p>Tanmay 'ScoutOP' Singh entered on 6 September 2026 as, as reported, the first major Indian esports personality on Bigg Boss — a PUBG Mobile pro turned one of India's biggest gaming streamers, retired from BGMI esports in September 2025. He formed an early alliance with Yung DSA and Love Gill, became <strong>captain in October</strong>, then saw the season turn: after he pushed Yung DSA during a November captaincy task, he was reportedly <strong>nominated for the rest of the season</strong> and banned from captaincy.</p>`
+  +`<p>He survived every public vote from Week 10 onwards. In the Ticket to Finale rounds he even played for the injured Yung DSA and won rounds on his behalf — before their friendship broke in finale week. On 20 December he finished third, ahead of Gullu and Arishfa Khan, with no official vote counts released. Gaming creators including Jonathan publicly appealed for votes for him in finale week, as reported by TalkEsport.</p>`
+  +p641Table(["Milestone","Detail"],[["Entry","6 September 2026 — first esports star on the show, as reported"],["Captain","Once, from mid-October"],["Punishment","Nominated for the rest of the season after the push incident, as reported"],["Ticket to Finale","Played and won rounds for injured Yung DSA"],["Result","Third place, 20 Dec 2026 — 105 days"]])
+  +`<p>Sources: <a href="https://www.timesnownews.com/entertainment-news/tv/bigg-boss-20-grand-finale-scoutop-finishes-at-third-position-article-156704008">Times Now</a> · <a href="https://www.talkesport.com/mobile-gaming/bgmi/scoutop-bigg-boss-20-third-place/">TalkEsport</a>. VisitBest is not affiliated with the show.</p>`)
+  +p641LinkBox([["/yung-dsa/","Yung DSA","winner journey"],["/qazi-touqeer/","Qazi Touqeer","runner-up journey"],["/bigg-boss-20-winner/","BB20 winner","full result"],["/bigg-boss-20-top-5-contestants/","Top 5 contestants","finalists"]]);
+ if(poll.slug==="bigg-boss-tamil-10-prize-money") return storySection("Breakdown","Cash, car, diamonds and gifts",
+  `<p>Wildcard entrant <strong>TTF Vasan</strong> (Vaikuntha Vasan), who entered on Day 28, beat Jason Kaushi in the final two on 20 December 2026. Finale coverage puts his total package at <strong>₹50 lakh cash, a Maruti Suzuki car, diamond jewellery worth ₹15 lakh and gifts worth ₹10 lakh</strong> — Moneycontrol, India TV and Cinema Express agree on the cash, car and jewellery; Cinema Express names the car as a Maruti Suzuki Victoris Aurum and the gift sponsor as Darling Electronics.</p>`
+  +p641Table(["Item","Detail"],[["Cash","₹50 lakh"],["Car","Maruti Suzuki (Victoris Aurum, as reported)"],["Jewellery","Diamond set worth ₹15 lakh"],["Gifts","Worth ₹10 lakh, as reported"],["Muniyamma","Darling of the Season — ₹5 lakh"],["Prithvi","Left earlier taking ₹11.5 lakh in the money task"]])
+  +`<p>Sources: <a href="https://www.moneycontrol.com/entertainment/bigg-boss-tamil-10-winner-ttf-vasan-lifts-trophy-takes-home-rs-50-lakh-and-a-car-jason-kaushi-becomes-first-runner-up-article-14108000.html/amp">Moneycontrol</a> · <a href="https://www.cinemaexpress.com/tamil/news/2026/Dec/21/ttf-vasan-wins-bigg-boss-tamil-10-all-you-need-to-know-about-winner-and-prize-money">Cinema Express</a> · <a href="https://www.indiatvnews.com/entertainment/tv/bigg-boss-tamil-season-10-winner-ttf-vasan-vijay-sethupathi-2026-12-20-1062409">India TV</a>. VisitBest is not affiliated with the show.</p>`)
+  +p641LinkBox([["/bigg-boss-tamil-10-winner/","Tamil 10 winner","TTF Vasan result"],["/bigg-boss-tamil-winner-list/","Tamil winner list","Seasons 1–10"],["/bigg-boss-telugu-10-prize-money/","Telugu 10 prize money","₹40 lakh plus car"]]);
+ if(poll.slug==="bigg-boss-telugu-10-prize-money") return storySection("Breakdown","Why ₹40 lakh, not ₹50 lakh",
+  `<p><strong>Mukesh Gowda</strong> beat Thrigun in the final two on 20 December 2026 to win Bigg Boss Telugu 10, taking <strong>₹40 lakh plus a car and the trophy</strong>. The season's prize fund had started at ₹50 lakh; host Nagarjuna announced the reduced ₹40 lakh figure after contestants accepted cash offers to leave during the season — News18 reported the reduction ahead of the finale, and finale coverage confirmed the ₹40 lakh package.</p>`
+  +p641Table(["Item","Detail"],[["Cash","₹40 lakh"],["Also","Car plus the trophy"],["Original fund","₹50 lakh, reduced after cash exits"],["Runner-up","Thrigun"],["Final order","Ramakrishna 3rd · Debjani 4th · Naresh 5th"]])
+  +`<p>Sources: <a href="https://www.news18.com/movies/television/bigg-boss-makes-history-salman-khan-nagarjuna-vijay-sethupathi-to-crown-their-winners-on-the-same-day-10475167.html">News18</a> · <a href="https://www.advtoday.in/bigg-boss-2026-winners-vs-fan-polls/">AdvToday combined prize report</a>. VisitBest is not affiliated with the show.</p>`)
+  +p641LinkBox([["/bigg-boss-telugu-10-winner/","Telugu 10 winner","Mukesh Gowda result"],["/bigg-boss-telugu-winners-list/","Telugu winners list","all seasons"],["/bigg-boss-tamil-10-prize-money/","Tamil 10 prize money","₹50 lakh plus car"]]);
+ if(poll.slug==="bigg-boss-21") return storySection("Confirmed vs Reported","Do not believe viral contestant lists yet",
+  `<p>As of 21 December 2026 there is <strong>no official announcement</strong> of Bigg Boss 21's premiere date, host, theme or contestants. What exists: Season 20 ended on 20 December 2026; finale-week coverage says the next season will come in <strong>2027</strong>; and an August–September 2027 window is reported as the usual slot, matching Season 20's 6 September 2026 premiere. Viral posters naming contestants or a new host are unconfirmed fan graphics.</p>`
+  +p641Table(["Question","Status"],[["Start date","Not announced — 2027 expected, Aug–Sep reported"],["Host","Not announced"],["Contestants","None confirmed"],["Channel / platform","Not announced (Season 20: Colors + JioHotstar)"],["Prize","Not announced (Season 20: ₹50 lakh)"]])
+  +`<p>Also reported for 2027: Banijay Asia has confirmed plans to launch <strong>Bigg Boss Punjabi and Bigg Boss Bhojpuri</strong> editions, per The Indian Express interview with Deepak Dhar. This page updates the moment Colors or Banijay Asia announce Season 21 officially. VisitBest is not affiliated with the show.</p>`)
+  +p641LinkBox([["/bigg-boss-20-winner/","BB20 winner","Yung DSA result"],["/bigg-boss-winner-list/","Hindi winner list","Seasons 1–20"],["/bigg-boss-punjabi/","Bigg Boss Punjabi","2027 edition"],["/yung-dsa/","Yung DSA","winner journey"]]);
+ return "";
+}
+function renderP649Faq(poll){
+ if(!poll||!P649_SLUGS.includes(poll.slug)) return "";
+ const F={
+ "yung-dsa":["Yung DSA — FAQs",[["Who is Yung DSA?","Harsh Vijay Machare, a 22-year-old rapper from Yerwada, Pune, and the Bigg Boss 20 winner."],["How old is Yung DSA?","22 — reported as the youngest winner in Bigg Boss history."],["What did Yung DSA win?","₹50 lakh plus the trophy, on 20 December 2026."]]],
+ "qazi-touqeer":["Qazi Touqeer — FAQs",[["Who is Qazi Touqeer?","Srinagar singer who won Fame Gurukul in 2005 and finished as Bigg Boss 20 runner-up in 2026."],["Did Qazi Touqeer win Bigg Boss 20?","No. Yung DSA won; Qazi finished second after reaching the final two."]]],
+ "scoutop":["ScoutOP — FAQs",[["Who is ScoutOP?","Tanmay Singh, Indian esports player and gaming streamer."],["What place did ScoutOP finish in Bigg Boss 20?","Third place, at the grand finale on 20 December 2026."]]],
+ "bigg-boss-tamil-10-prize-money":["Tamil 10 Prize — FAQs",[["What was the Bigg Boss Tamil 10 prize money?","₹50 lakh cash plus a Maruti Suzuki car, diamond jewellery worth ₹15 lakh and gifts worth ₹10 lakh, as reported."],["Who won it?","TTF Vasan, beating Jason Kaushi on 20 December 2026."]]],
+ "bigg-boss-telugu-10-prize-money":["Telugu 10 Prize — FAQs",[["What was the Bigg Boss Telugu 10 prize money?","₹40 lakh plus a car and the trophy, reduced from ₹50 lakh after cash exits."],["Who won it?","Mukesh Gowda, beating Thrigun on 20 December 2026."]]],
+ "bigg-boss-21":["Bigg Boss 21 — FAQs",[["When does Bigg Boss 21 start?","Not officially announced. It is expected in 2027, with August–September reported."],["Who are the Bigg Boss 21 contestants?","None are confirmed. Viral lists are unconfirmed."]]],
+ };
+ const f=F[poll.slug]; if(!f) return "";
+ return storySection("FAQs",f[0],f[1].map(([q,a])=>`<h3>${q}</h3><p>${a}</p>`).join(""));
+}
+
 function renderP641Sections(poll) {
   if (!poll) return "";
   const hot = {
@@ -35717,7 +36253,7 @@ export function renderBiggBossPollPage(poll) {
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
     ${poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListSections() : ""}
 
-    ${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderP609Sections(poll)}${renderP615Sections(poll)}${renderP616Sections(poll)}${renderP619Sections(poll)}${renderP628Sections(poll)}${renderP636Sections(poll)}${renderP610Sections(poll)}${renderP611Sections(poll)}${renderP613Sections(poll)}${renderP618Sections(poll)}${renderP620Sections(poll)}${renderP625Sections(poll)}${renderP641Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
+    ${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderP609Sections(poll)}${renderP615Sections(poll)}${renderP616Sections(poll)}${renderP619Sections(poll)}${renderP628Sections(poll)}${renderP636Sections(poll)}${renderP610Sections(poll)}${renderP611Sections(poll)}${renderP613Sections(poll)}${renderP618Sections(poll)}${renderP620Sections(poll)}${renderP625Sections(poll)}${renderP641Sections(poll)}${renderP649Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
 
     ${renderAdSenseUnit("top", "Sponsored / Advertisement")}
 
@@ -35739,7 +36275,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP641Faq(poll) || renderP625Faq(poll) || renderP620Faq(poll) || renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP649Faq(poll) || renderP641Faq(poll) || renderP625Faq(poll) || renderP620Faq(poll) || renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
   </div>
   `;
 }
