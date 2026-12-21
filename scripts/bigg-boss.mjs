@@ -6240,14 +6240,14 @@ export const polls = [
   "heroBadge": "🏁 FINALE VOTING TALLY · YUNG DSA WINS · UPDATED 21 DECEMBER 2026",
   "leaderNote": "Open Poll leader: Qazi Touqeer — fan votes only, never the official result. Official winner announced 20 December 2026: Yung DSA.",
   "pollType": "finale-tally",
-  "question": "Who should win Bigg Boss 20?",
-  "optionIds": [
-    "qazi-touqeer",
-    "yung-dsa",
-    "scout",
-    "arishfa-khan",
-    "gullu",
-    "amrapali-dubey"
+  "question": "Who was your favourite Bigg Boss 20 finalist?",
+  "textOptions": [
+    { "id": "qazi-touqeer", "label": "Qazi Touqeer", "sub": "🥈 Runner-up", "image": "/assets/bb20/qazi-touqeer-v2.webp" },
+    { "id": "yung-dsa", "label": "Yung DSA", "sub": "🏆 Winner · ₹50 lakh + trophy", "image": "/assets/bb20/yung-dsa-v2.webp" },
+    { "id": "scout", "label": "Tanmay 'Scout' Singh", "sub": "3rd place", "image": "/assets/bb20/scout-v2.webp" },
+    { "id": "arishfa-khan", "label": "Arishfa Khan", "sub": "5th place · ₹10 lakh on exit", "image": "/assets/bb20/arishfa-khan-v2.webp" },
+    { "id": "gullu", "label": "Gullu (Kushal Tanwar)", "sub": "4th place", "image": "/assets/bb20/gullu-v2.webp" },
+    { "id": "amrapali-dubey", "label": "Aamrapali Dubey", "sub": "6th place · Evicted in finale week", "image": "/assets/bb20/amrapali-dubey-v2.webp" }
   ],
   "voteDistribution": {
     "qazi-touqeer": 8420,
@@ -9648,36 +9648,36 @@ export const polls = [
   "heroBadge": "🏁 TAMIL 10 FINALE TALLY · TTF VASAN WINS · UPDATED 20 DECEMBER 2026",
   "leaderNote": "Open Poll leader: TTF Vasan — fan votes only, never the official result. Official winner announced 20 December 2026: TTF Vasan.",
   "pollType": "tamil-weekly",
-  "question": "Who should win Bigg Boss Tamil 10?",
+  "question": "Who was your favourite Bigg Boss Tamil 10 finalist?",
   "textOptions": [
     {
       "id": "ttf-vasan",
       "label": "TTF Vasan",
-      "sub": "Wildcard entry · Reported survey frontrunner",
+      "sub": "🏆 Winner · Reported survey frontrunner",
       "image": "/assets/bb-tamil10/ttf-vasan.webp"
     },
     {
       "id": "jason-kaushi",
       "label": "Jason Kaushi",
-      "sub": "Ticket to Finale winner · First finalist",
+      "sub": "🥈 Runner-up · Ticket to Finale winner",
       "image": "/assets/bb-tamil10/jason-kaushi.webp"
     },
     {
       "id": "lakshmi-priya",
       "label": "Lakshmi Priya",
-      "sub": "Finalist",
+      "sub": "4th place",
       "image": "/assets/bb-tamil10/lakshmi-priya.webp"
     },
     {
       "id": "dhanyaa-pallath",
       "label": "Dhanyaa Pallath",
-      "sub": "Finalist",
+      "sub": "3rd place",
       "image": "/assets/bb-tamil10/dhanyaa-pallath.webp"
     },
     {
       "id": "vinoth-babu",
       "label": "Vinoth Babu",
-      "sub": "Finalist",
+      "sub": "5th place",
       "image": "/assets/bb-tamil10/vinoth-babu.webp"
     }
   ],
@@ -9737,42 +9737,42 @@ export const polls = [
   "heroBadge": "🏁 TELUGU 10 FINALE TALLY · MUKESH GOWDA WINS · UPDATED 21 DECEMBER 2026",
   "leaderNote": "Open Poll leader: Mukesh Gowda — fan votes only, never the official result. Official winner announced 20 December 2026: Mukesh Gowda.",
   "pollType": "telugu-weekly",
-  "question": "Who should win Bigg Boss Telugu 10?",
+  "question": "Who was your favourite Bigg Boss Telugu 10 finalist?",
   "textOptions": [
     {
       "id": "mukesh-gowda",
       "label": "Mukesh Gowda",
-      "sub": "In the reported top two",
+      "sub": "🏆 Winner",
       "image": "/assets/bb-telugu10/mukesh-gowda.webp"
     },
     {
       "id": "thrigun",
       "label": "Thrigun",
-      "sub": "In the reported top two",
+      "sub": "🥈 Runner-up",
       "image": "/assets/bb-telugu10/thrigun.webp"
     },
     {
       "id": "debjani-modak",
       "label": "Debjani Modak",
-      "sub": "Only woman left in the house",
+      "sub": "4th place · Only woman in Top 5",
       "image": "/assets/bb-telugu10/debjani-modak.webp"
     },
     {
       "id": "auto-ram-prasad",
       "label": "Auto Ram Prasad",
-      "sub": "Comedian · Jabardasth",
+      "sub": "Evicted in Week 14",
       "image": "/assets/bb-telugu10/auto-ram-prasad.webp"
     },
     {
       "id": "jabardasth-naresh",
       "label": "Jabardasth Naresh",
-      "sub": "Comedian · Jabardasth",
+      "sub": "5th place",
       "image": "/assets/bb-telugu10/jabardasth-naresh.webp"
     },
     {
       "id": "ramakrishna-koyya",
       "label": "Ramakrishna Koyya",
-      "sub": "Ticket to Finale winner · First finalist",
+      "sub": "3rd place · Ticket to Finale winner",
       "image": "/assets/bb-telugu10/cover.jpg"
     }
   ],
@@ -10388,42 +10388,42 @@ export const polls = [
   "heroBadge": "💰 BIGG BOSS 20 · PRIZE ₹50 LAKH PLUS TROPHY · WINNER YUNG DSA",
   "leaderNote": "Open Poll leader: Qazi Touqeer — fan votes only, never the official result. Official winner announced 20 December 2026: Yung DSA.",
   "pollType": "finale-tally",
-  "question": "Who should take home the Bigg Boss 20 prize money?",
+  "question": "Who deserved the Bigg Boss 20 prize money most?",
   "textOptions": [
     {
       "id": "qazi-touqeer",
       "label": "Qazi Touqeer",
-      "sub": "First confirmed finalist",
+      "sub": "🥈 Runner-up",
       "image": "/assets/bb20/qazi-touqeer-v2.webp"
     },
     {
       "id": "yung-dsa",
       "label": "Yung DSA",
-      "sub": "Still in the house",
+      "sub": "🏆 Winner · ₹50 lakh + trophy",
       "image": "/assets/bb20/yung-dsa-v2.webp"
     },
     {
       "id": "scout",
       "label": "ScoutOP",
-      "sub": "Still in the house",
+      "sub": "3rd place",
       "image": "/assets/bb20/scout-v2.webp"
     },
     {
       "id": "arishfa-khan",
       "label": "Arishfa Khan",
-      "sub": "Still in the house",
+      "sub": "5th place · ₹10 lakh on exit",
       "image": "/assets/bb20/arishfa-khan-v2.webp"
     },
     {
       "id": "gullu",
       "label": "Gullu",
-      "sub": "Still in the house",
+      "sub": "4th place",
       "image": "/assets/bb20/gullu-v2.webp"
     },
     {
       "id": "amrapali-dubey",
       "label": "Aamrapali Dubey",
-      "sub": "Still in the house",
+      "sub": "6th place · Evicted in finale week",
       "image": "/assets/bb20/amrapali-dubey-v2.webp"
     }
   ],
@@ -10478,36 +10478,36 @@ export const polls = [
   "heroBadge": "🏆 BIGG BOSS TAMIL 10 · WINNER TTF VASAN · JASON KAUSHI RUNNER-UP · 20 DEC 2026",
   "leaderNote": "Open Poll leader: TTF Vasan — fan votes only, never the official result. Official winner announced 20 December 2026: TTF Vasan.",
   "pollType": "tamil-weekly",
-  "question": "Who should win Bigg Boss Tamil 10?",
+  "question": "Who was your favourite Bigg Boss Tamil 10 finalist?",
   "textOptions": [
     {
       "id": "ttf-vasan",
       "label": "TTF Vasan",
-      "sub": "Finalist",
+      "sub": "🏆 Winner",
       "image": "/assets/bb-tamil10/ttf-vasan.webp"
     },
     {
       "id": "jason-kaushi",
       "label": "Jason Kaushi",
-      "sub": "Ticket to Finale winner · First finalist",
+      "sub": "🥈 Runner-up · Ticket to Finale winner",
       "image": "/assets/bb-tamil10/jason-kaushi.webp"
     },
     {
       "id": "lakshmi-priya",
       "label": "Lakshmi Priya",
-      "sub": "Finalist",
+      "sub": "4th place",
       "image": "/assets/bb-tamil10/lakshmi-priya.webp"
     },
     {
       "id": "dhanyaa-pallath",
       "label": "Dhanyaa Pallath",
-      "sub": "Finalist",
+      "sub": "3rd place",
       "image": "/assets/bb-tamil10/dhanyaa-pallath.webp"
     },
     {
       "id": "vinoth-babu",
       "label": "Vinoth Babu",
-      "sub": "Finalist",
+      "sub": "5th place",
       "image": "/assets/bb-tamil10/vinoth-babu.webp"
     }
   ],
@@ -10567,36 +10567,36 @@ export const polls = [
   "heroBadge": "🏆 BIGG BOSS TELUGU 10 · WINNER MUKESH GOWDA · THRIGUN RUNNER-UP · 20 DEC 2026",
   "leaderNote": "Open Poll leader: Mukesh Gowda — fan votes only, never the official result. Official winner announced 20 December 2026: Mukesh Gowda.",
   "pollType": "telugu-weekly",
-  "question": "Who should win Bigg Boss Telugu 10?",
+  "question": "Who was your favourite Bigg Boss Telugu 10 finalist?",
   "textOptions": [
     {
       "id": "mukesh-gowda",
       "label": "Mukesh Gowda",
-      "sub": "Finalist",
+      "sub": "🏆 Winner",
       "image": "/assets/bb-telugu10/mukesh-gowda.webp"
     },
     {
       "id": "thrigun",
       "label": "Thrigun",
-      "sub": "Finalist",
+      "sub": "🥈 Runner-up",
       "image": "/assets/bb-telugu10/thrigun.webp"
     },
     {
       "id": "debjani-modak",
       "label": "Debjani Modak",
-      "sub": "Finalist · Only woman in Top 5",
+      "sub": "4th place · Only woman in Top 5",
       "image": "/assets/bb-telugu10/debjani-modak.webp"
     },
     {
       "id": "jabardasth-naresh",
       "label": "Jabardasth Naresh",
-      "sub": "Second finalist",
+      "sub": "5th place",
       "image": "/assets/bb-telugu10/jabardasth-naresh.webp"
     },
     {
       "id": "ramakrishna-koyya",
       "label": "Ramakrishna Koyya",
-      "sub": "Ticket to Finale winner · First finalist",
+      "sub": "3rd place · Ticket to Finale winner",
       "image": "/assets/bb-telugu10/cover.jpg"
     }
   ],
@@ -10656,42 +10656,42 @@ export const polls = [
   "heroBadge": "🏆 BIGG BOSS 20 · WINNER YUNG DSA · QAZI TOUQEER RUNNER-UP · 20 DEC 2026",
   "leaderNote": "Open Poll leader: Qazi Touqeer — fan votes only, never the official result. Official winner announced 20 December 2026: Yung DSA.",
   "pollType": "finale-tally",
-  "question": "Who should win Bigg Boss 20?",
+  "question": "Who was your favourite Bigg Boss 20 finalist?",
   "textOptions": [
     {
       "id": "qazi-touqeer",
       "label": "Qazi Touqeer",
-      "sub": "First confirmed finalist",
+      "sub": "🥈 Runner-up",
       "image": "/assets/bb20/qazi-touqeer-v2.webp"
     },
     {
       "id": "yung-dsa",
       "label": "Yung DSA",
-      "sub": "Still in the house",
+      "sub": "🏆 Winner · ₹50 lakh + trophy",
       "image": "/assets/bb20/yung-dsa-v2.webp"
     },
     {
       "id": "scout",
       "label": "ScoutOP",
-      "sub": "Still in the house",
+      "sub": "3rd place",
       "image": "/assets/bb20/scout-v2.webp"
     },
     {
       "id": "arishfa-khan",
       "label": "Arishfa Khan",
-      "sub": "Still in the house",
+      "sub": "5th place · ₹10 lakh on exit",
       "image": "/assets/bb20/arishfa-khan-v2.webp"
     },
     {
       "id": "gullu",
       "label": "Gullu",
-      "sub": "Still in the house",
+      "sub": "4th place",
       "image": "/assets/bb20/gullu-v2.webp"
     },
     {
       "id": "amrapali-dubey",
       "label": "Aamrapali Dubey",
-      "sub": "Still in the house",
+      "sub": "6th place · Evicted in finale week",
       "image": "/assets/bb20/amrapali-dubey-v2.webp"
     }
   ],
@@ -11268,13 +11268,13 @@ export const polls = [
   "heroBadge": "🥈 BIGG BOSS 20 · RUNNER-UP QAZI TOUQEER · YUNG DSA WINS · 20 DEC 2026",
   "leaderNote": "Open Poll leader: Yung DSA — fan votes only, never the official result. Official runner-up announced 20 December 2026: Qazi Touqeer.",
   "pollType": "finale-tally",
-  "question": "Who will be the Bigg Boss 20 runner-up?",
+  "question": "Who deserved to be the Bigg Boss 20 runner-up?",
   "textOptions": [
-    { "id": "yung-dsa", "label": "Yung DSA", "sub": "Finalist", "image": "/assets/bb20/yung-dsa-v2.webp" },
-    { "id": "qazi-touqeer", "label": "Qazi Touqeer", "sub": "First confirmed finalist", "image": "/assets/bb20/qazi-touqeer-v2.webp" },
-    { "id": "scout", "label": "ScoutOP", "sub": "Finalist", "image": "/assets/bb20/scout-v2.webp" },
-    { "id": "arishfa-khan", "label": "Arishfa Khan", "sub": "Only female finalist", "image": "/assets/bb20/arishfa-khan-v2.webp" },
-    { "id": "gullu", "label": "Gullu", "sub": "Finalist", "image": "/assets/bb20/gullu-v2.webp" }
+    { "id": "yung-dsa", "label": "Yung DSA", "sub": "🏆 Winner", "image": "/assets/bb20/yung-dsa-v2.webp" },
+    { "id": "qazi-touqeer", "label": "Qazi Touqeer", "sub": "🥈 Runner-up · First confirmed finalist", "image": "/assets/bb20/qazi-touqeer-v2.webp" },
+    { "id": "scout", "label": "ScoutOP", "sub": "3rd place", "image": "/assets/bb20/scout-v2.webp" },
+    { "id": "arishfa-khan", "label": "Arishfa Khan", "sub": "5th place · Only female finalist", "image": "/assets/bb20/arishfa-khan-v2.webp" },
+    { "id": "gullu", "label": "Gullu", "sub": "4th place", "image": "/assets/bb20/gullu-v2.webp" }
   ],
   "voteDistribution": { "yung-dsa": 6840, "qazi-touqeer": 6210, "scout": 5480, "arishfa-khan": 4310, "gullu": 3860 },
   "dangerIds": [],
@@ -12050,10 +12050,10 @@ function navSlugFamily(slug) {
 const NAV_RELATED = ["bigg-boss-20-voting", "pinoy-big-brother-collab-3-voting-tally", "star-academy-14", "iifa-2027", "gran-hermano-vip-9", "big-brother-vip-albania-6", "big-brother-vip-kosova-5"];
 function renderPollPills(currentSlug) {
   const links = [
-    ["bigg-boss-20-voting", "🔥 Grand Voting Poll (Qazi #1)"],
+    ["bigg-boss-20-voting", "🔥 Grand Voting Poll (Yung DSA Winner)"],
     ["bigg-boss-20-guide", "📖 Season Guide"],
     ["bigg-boss-20-where-to-watch", "📺 Where to Watch"],
-    ["bigg-boss-20-winner-prediction", "🏆 Winner Trophy (Qazi #1)"],
+    ["bigg-boss-20-winner-prediction", "🏆 Winner Trophy (Yung DSA)"],
     ["bigg-boss-20-best-contestant", "⭐ Best Player (Scout #1)"],
     ["bigg-boss-20-joker-of-the-house", "🤡 Joker of House (Aman #1)"],
     ["bigg-boss-20-who-is-boss", "👑 Real Boss (Mary Kom #1)"],
@@ -31911,7 +31911,7 @@ function buildDebate(poll) {
   const names = stats.list.map((o) => o.name);
   if (DEBATE_MARQUEE[slug]) return debateFromMarquee(slug, DEBATE_MARQUEE[slug], names.slice(0, 3));
   // Season re-vote pages: official order lives in textOptions.
-  if (poll.textOptions && poll.textOptions.length >= 2) {
+  if (poll.textOptions && poll.textOptions.length >= 2 && slug !== "bigg-boss-20-finale-voting-tally") {
     const ordered = poll.textOptions.map((o) => o.label);
     const seasonLabel = (poll.textOptions[0].sub || "").split("·")[1]
       ? (poll.textOptions[0].sub || "").split("·")[1].trim().replace(/^Bigg Boss/i, "Bigg Boss")
