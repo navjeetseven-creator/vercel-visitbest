@@ -2604,7 +2604,7 @@ export const polls = [
     image: "/assets/bb-pbb-collab3/cover-hub.jpg",
     title: "Pinoy Big Brother Collab 3.0 — Voting, Contestants, Evictions & Winner Prediction | VisitBest",
     h1: "Pinoy Big Brother: Collab 3.0 — Voting, Contestants, Evictions & Updates",
-    lead: "Pinoy Big Brother: Collab 3.0 is the twelfth season of Pinoy Big Brother — and the first to merge celebrity and civilian housemates in one competition, split into two network teams: Kapuso (GMA) and Kapamilya (ABS-CBN). The season premiered on 24 October 2026 on GMA Network, in collaboration with ABS-CBN Studios, from the new Bahay ni Kuya at the ELJ Communications Center in Quezon City. Twenty-four housemates entered; eighteen remain after the third eviction on Saturday 12 December 2026 (Day 50), when Raheel Bhyria (Kapuso, 27.38% of the vote to save) and Shea Valerio (Kapamilya, 24.57%) were evicted. Mikee Quintos, Bela Arcal, Race Matias and Lorelaine Sañosa survived the vote. The next nominations follow on Sunday 13 December 2026. Official voting is vote-to-save, only through the Maya app. This hub page links VisitBest's Collab 3.0 coverage: the 3rd-eviction result page, the voting page, the voting tally board, the nominations record, the full contestants list, the eviction record with every official percentage, and the winner prediction. VisitBest now publishes verified portraits of 18 of the 24 housemates across these pages; the six housemates without a verified portrait stay photo-less rather than risk a wrong face.",
+    lead: "Pinoy Big Brother: Collab 3.0 is the twelfth season of Pinoy Big Brother — and the first to merge celebrity and civilian housemates in one competition, split into two network teams: Kapuso (GMA) and Kapamilya (ABS-CBN). The season premiered on 24 October 2026 on GMA Network, in collaboration with ABS-CBN Studios, from the new Bahay ni Kuya at the ELJ Communications Center in Quezon City. Updated 22 December 2026: Daniela Stranner (19.12% to save) and Ronnie Pasamba (6.6%) were evicted at the 4th eviction on Saturday 19 December 2026. On Sunday 20 December (Day 58) two new housemates entered — Ahtisa Manalo (Kapuso, Quezon) and Andre Flores (Kapamilya, Cebu) — taking the house back to 18 housemates from 26 entered, with 8 evicted. No eviction will happen over the holidays, and the finale (Big Night) date and Big Winner prize have not been announced yet. Official voting is vote-to-save, only through the Maya app. This hub page links VisitBest's Collab 3.0 coverage: the 3rd-eviction result page, the voting page, the voting tally board, the nominations record, the full contestants list, the eviction record with every official percentage, and the winner prediction. VisitBest publishes verified portraits of 20 of the 26 housemates across these pages, including new entrants Ahtisa Manalo and Andre Flores; housemates without a verified portrait stay photo-less rather than risk a wrong face.",
     heroBadge: "PINOY BIG BROTHER · COLLAB 3.0 · 18 HOUSEMATES REMAIN",
     leaderNote: "Open Poll leader right now: Team Kapamilya — fan votes only, never the official result",
     pollType: "pbb-collab3",
@@ -2615,17 +2615,17 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Pinoy Big Brother Collab 3.0 hub: voting, contestants, evictions and winner prediction for the GMA x ABS-CBN season — 24 housemates, Kapuso vs Kapamilya, vote-to-save on the Maya app, Raheel Bhyria and Shea Valerio evicted on 12 December 2026, 18 housemates remain.",
+    metaDesc: "Pinoy Big Brother Collab 3.0 hub updated 22 December 2026: Daniela Stranner and Ronnie Pasamba evicted 19 December, Ahtisa Manalo and Andre Flores entered 20 December, 18 housemates remain, finale date TBA — voting, contestants, evictions and winner prediction.",
     factCardsTitle: "Collab 3.0 — key facts",
-    factCards: [{"name": "🗳️ The season right now", "rows": [["Housemates left", "18 of 24"], ["3rd eviction result (12 Dec, Day 50)", "Raheel Bhyria (Kapuso, 27.38%) · Shea Valerio (Kapamilya, 24.57%) evicted"], ["Survived the 3rd eviction", "Mikee Quintos · Bela Arcal · Race Matias · Lorelaine Sañosa"], ["Next nominations", "Sunday 13 December 2026"], ["Official vote", "Vote to save, Maya app only"], ["Season length / finale", "Not announced"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"], ["House", "New Bahay ni Kuya, ELJ Communications Center, Quezon City"], ["Format", "Merged collab — celebrities and regulars together, Kapuso vs Kapamilya teams"]]}],
+    factCards: [{"name": "🗳️ The season right now", "rows": [["Housemates left", "18 of 26 entered"], ["4th eviction result (19 Dec, Day 57)", "Daniela Stranner (Kapamilya, 19.12%) · Ronnie Pasamba (Kapuso, 6.6%) evicted"], ["New housemates (20 Dec, Day 58)", "Ahtisa Manalo (Kapuso) · Andre Flores (Kapamilya)"], ["Next eviction", "None over the holidays — 5th eviction not announced"], ["Official vote", "Vote to save, Maya app only"], ["Finale (Big Night) / prize", "Not announced yet"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"], ["House", "New Bahay ni Kuya, ELJ Communications Center, Quezon City"], ["Format", "Merged collab — celebrities and regulars together, Kapuso vs Kapamilya teams"]]}],
   },
   {
     slug: "pinoy-big-brother-collab-3-voting",
     image: "/assets/bb-pbb-collab3/cover-voting.jpg",
-    title: "PBB Collab 3.0 Fan Vote — Vote to Save Daniela, Race, Primo, Ronnie, Lexi or Bela | VisitBest",
-    h1: "PBB Collab 3.0 Fan Vote — 4th Eviction: Vote to Save Your Favourite",
-    lead: "Updated 13 December 2026: the 4th nominations are announced. Daniela Stranner (18 points), Race Matias (5) and Primo Alterado (automatically nominated) are up for Kapamilya; Ronnie Pasamba (13), Lexi Gonzales (5) and Bela Arcal (4) are up for Kapuso. Gehlee Dangca and Lans Nagal are safe with Ligtask immunity. The official vote to save runs on Maya as announced on air; the fan vote below is the VisitBest Open Poll — audience sentiment only, never the official result. It follows the 3rd eviction on 12 December, when Raheel Bhyria and Shea Valerio were evicted and eighteen housemates remained.",
-    heroBadge: "PBB COLLAB 3.0 · FAN VOTE · 4TH NOMINATIONS 13 DEC 2026",
+    title: "PBB Collab 3.0 Fan Vote — 4th Eviction Result, Daniela & Ronnie Out, Ahtisa & Andre In | VisitBest",
+    h1: "PBB Collab 3.0 Fan Vote — 4th Eviction Result & Latest Update",
+    lead: "Updated 22 December 2026: Daniela Stranner (19.12% to save) and Ronnie Pasamba (6.6%) were evicted at the 4th eviction on Saturday 19 December 2026. On Sunday 20 December (Day 58) two new housemates entered — Ahtisa Manalo (Kapuso, Quezon) and Andre Flores (Kapamilya, Cebu) — taking the house back to 18 housemates from 26 entered, with 8 evicted. No eviction will happen over the holidays, and the finale (Big Night) date and Big Winner prize have not been announced yet. The official vote to save runs on Maya as announced on air when nominations are open; the fan vote below is the VisitBest Open Poll — audience sentiment only, never the official result, and its options stay unchanged until the next nominees are announced.",
+    heroBadge: "PBB COLLAB 3.0 · FAN VOTE · UPDATED 22 DEC 2026 · 18 REMAIN",
     leaderNote: "Open Poll leader right now: Daniela Stranner \u2014 fan votes only, never the official result. Raheel Bhyria and Shea Valerio were evicted on 12 December and have been removed from this poll.",
     pollType: "pbb-collab3",
     question: "Who should be saved in the 4th eviction of PBB Collab 3.0?",
@@ -2635,17 +2635,17 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 Fan Vote, updated 13 December 2026: vote to save Daniela Stranner, Race Matias, Primo Alterado, Ronnie Pasamba, Lexi Gonzales or Bela Arcal in the 4th eviction — nomination points, Ligtask immunity, how the official Maya vote to save works, and the VisitBest Open Poll ranking.",
-    factCardsTitle: "3rd eviction result — key facts",
-    factCards: [{"name": "🗳️ The 3rd eviction at a glance", "rows": [["Nomination night", "Sunday 6 December 2026 (Day 44), live"], ["Kapamilya nominees", "Lorelaine Sañosa (9 pts) · Race Matias (9) · Shea Valerio (6)"], ["Kapuso nominees", "Mikee Quintos (17 pts) · Bela Arcal (3) · Raheel Bhyria (3)"], ["Immune (Ligtask winners)", "Daniela Stranner · Lans Nagal · Nathan Garcia · Ronnie Pasamba"], ["Eviction night", "Saturday 12 December 2026 (Day 50) — Raheel Bhyria (Kapuso, 27.38%) and Shea Valerio (Kapamilya, 24.57%) evicted"], ["Survived", "Mikee Quintos · Bela Arcal · Race Matias · Lorelaine Sañosa"], ["Next nominations", "Sunday 13 December 2026"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Housemates left", "18"], ["Official vote", "Vote to save — Maya app only, ₱1.00 per vote"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"]]}],
+    metaDesc: "PBB Collab 3.0 fan vote updated 22 December 2026: Daniela Stranner and Ronnie Pasamba evicted 19 December, Ahtisa Manalo and Andre Flores entered 20 December, 18 remain — how the official Maya vote to save works and the VisitBest Open Poll.",
+    factCardsTitle: "Latest — key facts",
+    factCards: [{"name": "🗳️ The 3rd eviction at a glance", "rows": [["Nomination night", "Sunday 6 December 2026 (Day 44), live"], ["Kapamilya nominees", "Lorelaine Sañosa (9 pts) · Race Matias (9) · Shea Valerio (6)"], ["Kapuso nominees", "Mikee Quintos (17 pts) · Bela Arcal (3) · Raheel Bhyria (3)"], ["Immune (Ligtask winners)", "Daniela Stranner · Lans Nagal · Nathan Garcia · Ronnie Pasamba"], ["Eviction night", "Saturday 12 December 2026 (Day 50) — Raheel Bhyria (Kapuso, 27.38%) and Shea Valerio (Kapamilya, 24.57%) evicted"], ["Survived", "Mikee Quintos · Bela Arcal · Race Matias · Lorelaine Sañosa"], ["Next nominations", "Sunday 13 December 2026"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Housemates left", "18 of 26 entered"], ["Official vote", "Vote to save — Maya app only, ₱1.00 per vote"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"]]}],
   },
   {
     slug: "pinoy-big-brother-collab-3-contestants",
     image: "/assets/bb-pbb-collab3/cover-contestants.jpg",
-    title: "PBB Collab 3.0 Contestants — All 24 Housemates, Kapuso vs Kapamilya | VisitBest",
-    h1: "Pinoy Big Brother Collab 3.0 Contestants — All 24 Housemates",
-    lead: "Twenty-four housemates entered Bahay ni Kuya for Pinoy Big Brother: Collab 3.0 — twelve for Team Kapuso (GMA) and twelve for Team Kapamilya (ABS-CBN), twelve celebrities and twelve regulars competing together as individuals for the first time in the Collab format. Sixteen entered on Day 1 (24 October 2026), four more on Day 23 (15 November) and five on Day 30 (22 November); Robbie Jaworski was also in the house until Day 29, but as a non-competing houseguest, not a 25th housemate. Six housemates have been evicted — Calix Esguerra and Ethan Benares on 14 November, Cianne Dominguez and Nicole Fortuna on 21 November, and Raheel Bhyria and Shea Valerio on 12 December — and eighteen remain. The full list, with ages, hometowns, entry days and current status, is on this page.",
-    heroBadge: "PBB COLLAB 3.0 · 24 HOUSEMATES · 18 REMAIN",
+    title: "PBB Collab 3.0 Contestants — All 26 Housemates, Ahtisa & Andre Enter, 18 Remain | VisitBest",
+    h1: "Pinoy Big Brother Collab 3.0 Contestants — All 26 Housemates, 18 Remain",
+    lead: "Twenty-six housemates have entered Bahay ni Kuya for Pinoy Big Brother: Collab 3.0 — thirteen for Team Kapuso (GMA) and thirteen for Team Kapamilya (ABS-CBN), celebrities and regulars competing together as individuals. Updated 22 December 2026: Daniela Stranner (19.12% to save) and Ronnie Pasamba (6.6%) were evicted at the 4th eviction on Saturday 19 December 2026. On Sunday 20 December (Day 58) two new housemates entered — Ahtisa Manalo (Kapuso, Quezon) and Andre Flores (Kapamilya, Cebu) — taking the house back to 18 housemates from 26 entered, with 8 evicted. No eviction will happen over the holidays, and the finale (Big Night) date and Big Winner prize have not been announced yet. The full list, with ages, hometowns, entry days and current status, is on this page.",
+    heroBadge: "PBB COLLAB 3.0 · 26 HOUSEMATES · 18 REMAIN",
     leaderNote: "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
     pollType: "pbb-collab3",
     question: "Who is your favourite PBB Collab 3.0 housemate?",
@@ -2655,17 +2655,17 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 contestants: all 24 housemates listed — Kapuso vs Kapamilya, celebrities and regulars, ages, hometowns, entry days and who is still in Bahay ni Kuya, plus the six evicted housemates.",
+    metaDesc: "PBB Collab 3.0 contestants updated 22 December 2026: all 26 housemates listed including Ahtisa Manalo and Andre Flores (entered 20 December), 18 remain, 8 evicted — ages, hometowns, entry days and status.",
     factCardsTitle: "The cast — key facts",
-    factCards: [{"name": "👥 The cast at a glance", "rows": [["Entered", "24 housemates — 12 Kapuso, 12 Kapamilya"], ["Mix", "12 celebrities · 12 regulars, competing as individuals"], ["Entry waves", "16 on Day 1 (24 Oct) · 4 on Day 23 (15 Nov) · 5 on Day 30 (22 Nov)"], ["Houseguest", "Robbie Jaworski — non-competing, Days 1–29"], ["Evicted so far", "Calix Esguerra · Ethan Benares · Cianne Dominguez · Nicole Fortuna · Raheel Bhyria · Shea Valerio"], ["Still in the house", "18"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"], ["House", "New Bahay ni Kuya, ELJ Communications Center, Quezon City"], ["Official vote", "Vote to save — Maya app only"]]}],
+    factCards: [{"name": "👥 The cast at a glance", "rows": [["Entered", "26 housemates — 13 Kapuso, 13 Kapamilya"], ["Mix", "Celebrities · regulars, competing as individuals"], ["Entry waves", "Day 1 (24 Oct) · Day 23 (15 Nov) · Day 30 (22 Nov) · Day 58 (20 Dec: Ahtisa Manalo, Andre Flores)"], ["Houseguest", "Robbie Jaworski — non-competing, Days 1–29"], ["Evicted so far (8)", "Calix Esguerra · Ethan Benares · Cianne Dominguez · Nicole Fortuna · Raheel Bhyria · Shea Valerio · Daniela Stranner · Ronnie Pasamba"], ["Still in the house", "18"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"], ["House", "New Bahay ni Kuya, ELJ Communications Center, Quezon City"], ["Official vote", "Vote to save — Maya app only"]]}],
   },
   {
     slug: "pinoy-big-brother-collab-3-evictions",
     image: "/assets/bb-pbb-collab3/cover-evictions.jpg",
-    title: "PBB Collab 3.0 Evictions — 3rd Eviction Result: Raheel & Shea Out, 4th Nominees Named | VisitBest",
-    h1: "PBB Collab 3.0 Evictions — Every Result, and the 4th Eviction Nominees",
-    lead: "Updated 13 December 2026: at the 3rd eviction on Saturday 12 December, Raheel Bhyria (27.38% of the vote to save) and Shea Valerio (24.57%) were evicted, leaving eighteen housemates. The 4th nominations followed on Sunday 13 December: Daniela Stranner, Race Matias and Primo Alterado for Kapamilya, and Ronnie Pasamba, Lexi Gonzales and Bela Arcal for Kapuso now face the next eviction. This page carries every eviction result so far with its vote percentages — Calix, Ethan, Cianne and Nicole before them — and tracks the 4th eviction as it approaches.",
-    heroBadge: "PBB COLLAB 3.0 · EVICTIONS · 6 HOUSEMATES OUT",
+    title: "PBB Collab 3.0 Evictions — 4th Eviction Result: Daniela & Ronnie Out, 18 Remain | VisitBest",
+    h1: "PBB Collab 3.0 Evictions — Every Result So Far",
+    lead: "Updated 22 December 2026: Daniela Stranner (19.12% to save) and Ronnie Pasamba (6.6%) were evicted at the 4th eviction on Saturday 19 December 2026. On Sunday 20 December (Day 58) two new housemates entered — Ahtisa Manalo (Kapuso, Quezon) and Andre Flores (Kapamilya, Cebu) — taking the house back to 18 housemates from 26 entered, with 8 evicted. No eviction will happen over the holidays, and the finale (Big Night) date and Big Winner prize have not been announced yet. This page carries every eviction result so far with its vote percentages, from Calix and Ethan in November to Daniela and Ronnie on 19 December.",
+    heroBadge: "PBB COLLAB 3.0 · EVICTIONS · 8 HOUSEMATES OUT · 18 REMAIN",
     leaderNote: "Open Poll leader right now: Cianne Dominguez — fan votes only, never the official result",
     pollType: "pbb-collab3",
     question: "Which PBB Collab 3.0 eviction shocked you the most?",
@@ -2675,7 +2675,7 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 evictions updated 13 December 2026: 3rd eviction result — Raheel Bhyria (27.38%) and Shea Valerio (24.57%) out; 4th nominees Daniela, Race, Primo, Ronnie, Lexi and Bela named — every result with vote percentages.",
+    metaDesc: "PBB Collab 3.0 evictions updated 22 December 2026: 4th eviction — Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) out on 19 December; Ahtisa Manalo and Andre Flores entered 20 December; every result with percentages.",
     factCardsTitle: "Evictions — key facts",
     factCards: [{"name": "🚪 Evictions at a glance", "rows": [["Eviction 1 — 14 Nov (Day 22)", "Calix Esguerra (Kapamilya, 1.6%) · Ethan Benares (Kapuso, 28.7%)"], ["Eviction 2 — 21 Nov (Day 29)", "Cianne Dominguez (Kapamilya, 3.98%) · Nicole Fortuna (Kapuso, 23.92%)"], ["Eviction 3 — 12 Dec (Day 50)", "Raheel Bhyria (Kapuso, 27.38%) · Shea Valerio (Kapamilya, 24.57%)"], ["Next nominations", "Sunday 13 December 2026"], ["Rule", "One Kapuso and one Kapamilya housemate leave in every eviction round"], ["Housemates left", "18"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Eviction nights", "Saturdays, live"], ["Official vote", "Vote to save — Maya app only"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"]]}],
   },
@@ -2684,8 +2684,8 @@ export const polls = [
     image: "/assets/bb-pbb-collab3/cover-prediction.jpg",
     title: "PBB Collab 3.0 Winner Prediction — Top 5 Big Winner Contenders | VisitBest",
     h1: "Pinoy Big Brother Collab 3.0 Winner Prediction — The Top 5 Contenders",
-    lead: "No finale date — and no Big Winner prize — has been announced for Pinoy Big Brother: Collab 3.0 yet, so any winner prediction this early has to be built on evidence, not noise. The hardest evidence available is the show's own official vote-to-save tallies from the eviction nights: Nathan Garcia is the only housemate to top his side's public vote twice (54.6% on 14 November and 54.93% on 21 November), with Primo Alterado second both times (43.8% and 41.08%). On the Kapuso side the vote is split — Mikee Quintos topped the first tally (40.7%) and survived the third eviction on 12 December, while Raheel Bhyria, who topped the second Kapuso tally (39.65%), was evicted that night with 27.38%. VisitBest's original Top 5 on that evidence was Nathan Garcia, Primo Alterado, Mikee Quintos, Raheel Bhyria and Winwyn Marquez; after 12 December, four of the five remain in the house and Raheel is out. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
-    heroBadge: "PBB COLLAB 3.0 · WINNER PREDICTION · TOP 5 — RAHEEL OUT 12 DEC",
+    lead: "No finale date — and no Big Winner prize — has been announced for Pinoy Big Brother: Collab 3.0 yet, so any winner prediction this early has to be built on evidence, not noise. The hardest evidence available is the show's own official vote-to-save tallies from the eviction nights: Nathan Garcia is the only housemate to top his side's public vote twice (54.6% on 14 November and 54.93% on 21 November), with Primo Alterado second both times (43.8% and 41.08%). On the Kapuso side the vote is split — Mikee Quintos topped the first tally (40.7%) and survived the third eviction on 12 December, while Raheel Bhyria, who topped the second Kapuso tally (39.65%), was evicted that night with 27.38%. VisitBest's original Top 5 on that evidence was Nathan Garcia, Primo Alterado, Mikee Quintos, Raheel Bhyria and Winwyn Marquez; after 12 December, four of the five remained and Raheel was out. Updated 22 December 2026: Daniela Stranner and Ronnie Pasamba were evicted on 19 December and Ahtisa Manalo and Andre Flores entered on 20 December — 18 housemates remain and the finale date is still TBA, so late entrants Ahtisa and Andre join the watchlist below the proven vote-pullers. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
+    heroBadge: "PBB COLLAB 3.0 · WINNER PREDICTION · UPDATED 22 DEC 2026",
     leaderNote: "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
     pollType: "pbb-collab3",
     question: "Who will win Pinoy Big Brother: Collab 3.0?",
@@ -2703,8 +2703,8 @@ export const polls = [
     slug: "pinoy-big-brother-collab-3-voting-tally",
     image: "/assets/bb-pbb-collab3/cover-tally.jpg",
     title: "PBB Collab 3.0 4th Eviction Result — Daniela Stranner & Ronnie Pasamba Evicted (19 Dec) | VisitBest",
-    h1: "PBB Collab 3.0 4th Eviction Result — Daniela & Ronnie Evicted, 16 Housemates Remain",
-    lead: "Updated Sunday 20 December 2026: Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction night on Saturday 19 December 2026. Daniela received 19.12% of the Kapamilya vote to save and Ronnie 6.6% of the Kapuso vote — the lowest in each group. Bela Arcal (73.81%) and Lexi Gonzales (19.59%) were saved for Kapuso; Primo Alterado (41.23%) and Race Matias (39.66%) were saved for Kapamilya. Sixteen housemates remain. A 5th eviction date had not been announced as of this update. The fan vote tally board below is the VisitBest Open Poll ranking exactly as readers voted — fan sentiment only, never the official Maya result — and its options stay unchanged until the next round is announced.",
+    h1: "PBB Collab 3.0 4th Eviction Result — Daniela & Ronnie Evicted",
+    lead: "Updated Sunday 20 December 2026: Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction night on Saturday 19 December 2026. Daniela received 19.12% of the Kapamilya vote to save and Ronnie 6.6% of the Kapuso vote — the lowest in each group. Bela Arcal (73.81%) and Lexi Gonzales (19.59%) were saved for Kapuso; Primo Alterado (41.23%) and Race Matias (39.66%) were saved for Kapamilya. Sixteen housemates remained that night; on 20 December Ahtisa Manalo and Andre Flores entered, taking the house back to 18. No eviction will happen over the holidays and a 5th eviction date has not been announced. The fan vote tally board below is the VisitBest Open Poll ranking exactly as readers voted — fan sentiment only, never the official Maya result — and its options stay unchanged until the next round is announced.",
     heroBadge: "PBB COLLAB 3.0 · 4TH EVICTION RESULT · DANIELA & RONNIE EVICTED 19 DEC 2026",
     leaderNote: "Result: Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) were evicted on 19 December — the Open Poll board below stays exactly as readers voted, fan sentiment only, never the official result.",
     pollType: "pbb-collab3",
@@ -2715,7 +2715,7 @@ export const polls = [
     openedDate: "9 DECEMBER 2026",
     buttonLabel: "Vote to Save",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 4th eviction result, updated 20 December 2026: Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) evicted on 19 December — full vote-to-save percentages, Kapuso vs Kapamilya, 16 housemates remain, plus the VisitBest Open Poll fan tally.",
+    metaDesc: "PBB Collab 3.0 4th eviction result, updated 20 December 2026: Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) evicted on 19 December — full vote-to-save percentages, Kapuso vs Kapamilya, 18 housemates remain after Ahtisa and Andre entered on 20 December, plus the VisitBest Open Poll fan tally.",
     factCardsTitle: "📊 The Result Board at a Glance",
     factCards: [
       { name: "The Result — 12 December 2026", rows: [["Evicted (Kapuso)", "Raheel Bhyria — 27.38% of the vote to save"], ["Evicted (Kapamilya)", "Shea Valerio — 24.57% of the vote to save"], ["Survived", "Mikee Quintos · Bela Arcal · Race Matias · Lorelaine Sañosa"], ["Housemates left", "18 of 24"], ["Last updated", "Saturday, 12 December 2026"], ["Next nominations", "Sunday, 13 December 2026"]] },
@@ -2727,8 +2727,8 @@ export const polls = [
     image: "/assets/bb-pbb-collab3/cover-nominations.jpg",
     title: "PBB Collab 3.0 4th Nominations — Daniela 18 Points, Ronnie 13, Primo Auto-Nominated | VisitBest",
     h1: "PBB Collab 3.0 Nominations — 4th Round: Daniela, Race, Primo, Ronnie, Lexi & Bela",
-    lead: "The 4th nominations of Pinoy Big Brother: Celebrity Collab Edition 3.0 were announced on Sunday 13 December 2026. Daniela Stranner topped the points with 18 for Kapamilya, ahead of Race Matias (5), with Primo Alterado automatically nominated after twice discussing nominations. For Kapuso, Ronnie Pasamba led with 13 points, ahead of Lexi Gonzales (5) and Bela Arcal (4). Gehlee Dangca — who broke a 5–5 tie involving Race Matias and Lorelaine Sañosa — and Lans Nagal hold Ligtask immunity. The six nominees now face the 4th eviction vote to save. Below: the full 4th-round table, how the points built up, and every nomination round so far, including the 3rd round that sent Raheel Bhyria and Shea Valerio home on 12 December.",
-    heroBadge: "PBB COLLAB 3.0 · 4TH NOMINATIONS · UPDATED 13 DEC 2026",
+    lead: "The 4th nominations of Pinoy Big Brother: Celebrity Collab Edition 3.0 were announced on Sunday 13 December 2026. Daniela Stranner topped the points with 18 for Kapamilya, ahead of Race Matias (5), with Primo Alterado automatically nominated after twice discussing nominations. For Kapuso, Ronnie Pasamba led with 13 points, ahead of Lexi Gonzales (5) and Bela Arcal (4). Gehlee Dangca — who broke a 5–5 tie involving Race Matias and Lorelaine Sañosa — and Lans Nagal hold Ligtask immunity. The six nominees faced the 4th eviction vote to save on 19 December, when Daniela Stranner and Ronnie Pasamba were evicted; Ahtisa Manalo and Andre Flores entered on 20 December and 18 housemates remain, with the 5th nominations not yet announced. Below: the full 4th-round table, how the points built up, and every nomination round so far, including the 3rd round that sent Raheel Bhyria and Shea Valerio home on 12 December.",
+    heroBadge: "PBB COLLAB 3.0 · NOMINATIONS · UPDATED 22 DEC 2026",
     leaderNote: "Open Poll leader right now: Lexi Gonzales \u2014 fan votes only, never the official result. This poll now covers the 4th nominations; Raheel Bhyria and Shea Valerio were evicted on 12 December.",
     pollType: "pbb-collab3",
     question: "Who least deserved to be nominated in the 4th round of PBB Collab 3.0?",
@@ -2750,7 +2750,7 @@ export const polls = [
     image: "/assets/bb-pbb-collab3/cover-evictions.jpg",
     title: "PBB Collab 3.0 3rd Eviction — Raheel Bhyria & Shea Valerio Evicted, Result & Vote Percentages | VisitBest",
     h1: "Pinoy Big Brother Collab 3.0 3rd Eviction — Raheel Bhyria and Shea Valerio Evicted",
-    lead: "Raheel Bhyria and Shea Valerio are out of Pinoy Big Brother: Collab 3.0. At the 3rd eviction on Saturday 12 December 2026 (Day 50) — the season's third double eviction — Raheel (Kapuso) received 27.38% of the vote to save and Shea (Kapamilya) 24.57%, the lowest shares on their sides, and both left Bahay ni Kuya. Mikee Quintos and Bela Arcal survived on the Kapuso side; Race Matias and Lorelaine Sañosa survived on the Kapamilya side. The house drops from 20 housemates to 18, and the next nominations follow on Sunday 13 December 2026. This page carries the full result, the nomination points behind it, what the blind tally did and did not tell us, and what happens next. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
+    lead: "Raheel Bhyria and Shea Valerio are out of Pinoy Big Brother: Collab 3.0. At the 3rd eviction on Saturday 12 December 2026 (Day 50) — the season's third double eviction — Raheel (Kapuso) received 27.38% of the vote to save and Shea (Kapamilya) 24.57%, the lowest shares on their sides, and both left Bahay ni Kuya. Mikee Quintos and Bela Arcal survived on the Kapuso side; Race Matias and Lorelaine Sañosa survived on the Kapamilya side. The house dropped from 20 housemates to 18 that night. Since then, Daniela Stranner and Ronnie Pasamba were evicted on 19 December and Ahtisa Manalo and Andre Flores entered on 20 December, so 18 housemates remain as of 22 December 2026. This page carries the full result, the nomination points behind it, what the blind tally did and did not tell us, and what happens next. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
     heroBadge: "PBB COLLAB 3.0 · 3RD EVICTION RESULT · 18 REMAIN",
     leaderNote: "Open Poll leader right now: Raheel Bhyria — fan votes only, never the official result",
     pollType: "pbb-collab3",
@@ -6332,7 +6332,7 @@ export const polls = [
   "image": "/assets/bb-pbb-collab3/cover-nominations.jpg",
   "title": "PBB Collab 3.0 4th Eviction Result — Daniela & Ronnie Evicted, Vote Percentages | VisitBest",
   "h1": "PBB Collab 3.0 4th Eviction Result — Daniela Stranner & Ronnie Pasamba Evicted",
-  "lead": "Updated Sunday 20 December 2026: Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction night on Saturday 19 December 2026 (6:15 PM PHT). Official vote to save — Kapamilya: Primo Alterado 41.23%, Race Matias 39.66%, Daniela Stranner 19.12% (evicted). Kapuso: Bela Arcal 73.81%, Lexi Gonzales 19.59%, Ronnie Pasamba 6.6% (evicted). Daniela had led the nomination points with 18 and Ronnie with 13; Primo was automatically nominated after twice discussing nominations, and Gehlee Dangca and Lans Nagal held Ligtask immunity. Sixteen housemates remain, and a 5th eviction date had not been announced as of this update. The fan vote below is the VisitBest Open Poll exactly as readers voted — audience sentiment only, never the official Maya result.",
+  "lead": "Updated 22 December 2026: Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction night on Saturday 19 December 2026 (6:15 PM PHT). Official vote to save — Kapamilya: Primo Alterado 41.23%, Race Matias 39.66%, Daniela Stranner 19.12% (evicted). Kapuso: Bela Arcal 73.81%, Lexi Gonzales 19.59%, Ronnie Pasamba 6.6% (evicted). Daniela had led the nomination points with 18 and Ronnie with 13; Primo was automatically nominated after twice discussing nominations, and Gehlee Dangca and Lans Nagal held Ligtask immunity. Sixteen housemates remained that night; Ahtisa Manalo and Andre Flores entered on 20 December, so 18 housemates remain, with no eviction over the holidays and the 5th eviction date not yet announced. The fan vote below is the VisitBest Open Poll exactly as readers voted — audience sentiment only, never the official Maya result.",
   "heroBadge": "PBB COLLAB 3.0 · 4TH EVICTION RESULT · 19 DEC 2026",
   "leaderNote": "Open Poll leader right now: Daniela Stranner — fan votes only, never the official result",
   "pollType": "pbb-collab3",
@@ -6388,7 +6388,7 @@ export const polls = [
   "openedDate": "13 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "PBB Collab 3.0 4th eviction result, updated 20 December 2026: Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) evicted on 19 December — Bela 73.81%, Primo 41.23%, Race 39.66%, Lexi 19.59% saved, 16 housemates remain.",
+  "metaDesc": "PBB Collab 3.0 4th eviction result, updated 20 December 2026: Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) evicted on 19 December — Bela 73.81%, Primo 41.23%, Race 39.66%, Lexi 19.59% saved; Ahtisa Manalo and Andre Flores entered 20 December, 18 remain.",
   "factCardsTitle": "4th eviction — key facts",
   "factCards": [
     {
@@ -10289,7 +10289,7 @@ export const polls = [
   "image": "/assets/bb-pbb-collab3/cover-nominations.jpg",
   "title": "PBB Collab 3.0 5th Eviction — Nominees, Vote to Save & Result Updates | VisitBest",
   "h1": "PBB Collab 3.0 5th Eviction — What We Know So Far",
-  "lead": "Updated Sunday 20 December 2026: the 5th eviction of Pinoy Big Brother Collab 3.0 has not been announced yet. At the 4th eviction on Saturday 19 December, Daniela Stranner (19.12% to save) and Ronnie Pasamba (6.6%) were evicted, leaving sixteen housemates in the house. This page is ready for the 5th eviction: nominees, points, date and the result will be added here as soon as they are announced. Until then, vote in the Open Poll below for who you most want saved — fan sentiment only, not the official Maya vote, and its options stay unchanged until the next nominees are named.",
+  "lead": "Updated 22 December 2026: the 5th eviction of Pinoy Big Brother Collab 3.0 has not been announced yet, and no eviction will happen over the holidays. At the 4th eviction on Saturday 19 December, Daniela Stranner (19.12% to save) and Ronnie Pasamba (6.6%) were evicted; on Sunday 20 December Ahtisa Manalo and Andre Flores entered as new housemates, so eighteen housemates are in the house. This page is ready for the 5th eviction: nominees, points, date and the result will be added here as soon as they are announced. Until then, vote in the Open Poll below for who you most want saved — fan sentiment only, not the official Maya vote, and its options stay unchanged until the next nominees are named.",
   "heroBadge": "PBB COLLAB 3.0 · 5TH EVICTION · NOMINEES TO BE ANNOUNCED",
   "leaderNote": "Open Poll leader right now: Daniela Stranner — fan votes only, never the official result",
   "pollType": "pbb-collab3",
@@ -10345,7 +10345,7 @@ export const polls = [
   "openedDate": "16 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "PBB Collab 3.0 5th eviction: nominees and date not yet announced, 16 housemates remain after Daniela and Ronnie were evicted on 19 December 2026, vote-to-save on Maya, and a VisitBest Open Poll.",
+  "metaDesc": "PBB Collab 3.0 5th eviction updated 22 December 2026: nominees and date not yet announced, no holiday eviction, 18 housemates remain after Ahtisa Manalo and Andre Flores entered on 20 December.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
@@ -11061,7 +11061,7 @@ export const polls = [
   "image": "/assets/bb-pbb-collab3/cover-hub.jpg",
   "title": "Pinoy Big Brother Winners — All 22 Big Winners, Every Season | VisitBest",
   "h1": "Pinoy Big Brother Winners — All 22 Big Winners",
-  "lead": "Updated 16 December 2026: Pinoy Big Brother has crowned 22 Big Winners since 2005, with three seasons crowning two winners each. The most recent are Caprice Cayetano and Lella Ford, who won Celebrity Collab Edition 2.0 on 28 February 2026 — Caprice for the Kapuso side with 61.78% of the vote, Lella for Kapamilya with 53.63%. Before them came Brent Manalo and Mika Salamanca (Collab, 2025), Fyang Smith (Gen 11, 2024) and a line of champions back to Nene Tamayo, the very first Big Winner in 2005. Collab 3.0 is running now and will add the next name or names to this list. Vote in the Open Poll below — fan sentiment only, never an official result.",
+  "lead": "Updated 22 December 2026: Pinoy Big Brother has crowned 22 Big Winners since 2005, with three seasons crowning two winners each. The most recent are Caprice Cayetano and Lella Ford, who won Celebrity Collab Edition 2.0 on 28 February 2026 — Caprice for the Kapuso side with 61.78% of the vote, Lella for Kapamilya with 53.63%. Before them came Brent Manalo and Mika Salamanca (Collab, 2025), Fyang Smith (Gen 11, 2024) and a line of champions back to Nene Tamayo, the very first Big Winner in 2005. Collab 3.0 is running now — 18 housemates remain after Daniela Stranner and Ronnie Pasamba were evicted on 19 December and Ahtisa Manalo and Andre Flores entered on 20 December, with the Big Night finale date still TBA — and will add the next name or names to this list. Vote in the Open Poll below — fan sentiment only, never an official result.",
   "heroBadge": "PINOY BIG BROTHER WINNERS · 22 BIG WINNERS · 2005–2026",
   "leaderNote": "Open Poll leader right now: Kim Chiu — fan votes only, never an official result",
   "pollType": "pbb-winners",
@@ -11232,7 +11232,7 @@ export const polls = [
   "discoverImage": "/assets/bb-pbb-collab3/cover-zen-awards.jpg",
   "title": "PBB Zen Awards — Best Housemate & Best Duo Fan Poll, Collab 3.0 Standings | VisitBest",
   "h1": "PBB Zen Awards — Best Housemate and Best Duo Fan Poll",
-  "lead": "Updated 19 December 2026: the PBB Zen Awards polls are an unofficial fan vote, not an official Pinoy Big Brother award. The Zen Awards website (zenawards.com, registered in May 2026) runs two Collab 3.0 polls — Best Housemate and Best Duo — and in the 9 December 2026 snapshot Gehlee Dangca led Best Housemate with the Jeo Ong race close behind, while JeoShea led Best Duo. No winner has been announced and no closing date has been published. Official PBB voting is only on the Maya app, vote to save at ₱1.00 per vote. Vote in our free Open Poll below — audience sentiment only, never an official result.",
+  "lead": "Updated 22 December 2026: Daniela Stranner and Ronnie Pasamba were evicted on 19 December and Ahtisa Manalo and Andre Flores entered on 20 December (18 remain, finale TBA) — the Zen snapshot below is still the dated 9 December one, with no newer standings published. The PBB Zen Awards polls are an unofficial fan vote, not an official Pinoy Big Brother award. The Zen Awards website (zenawards.com, registered in May 2026) runs two Collab 3.0 polls — Best Housemate and Best Duo — and in the 9 December 2026 snapshot Gehlee Dangca led Best Housemate with the Jeo Ong race close behind, while JeoShea led Best Duo. No winner has been announced and no closing date has been published. Official PBB voting is only on the Maya app, vote to save at ₱1.00 per vote. Vote in our free Open Poll below — audience sentiment only, never an official result.",
   "heroBadge": "PBB COLLAB 3.0 · ZEN AWARDS FAN POLL · UNOFFICIAL · NO WINNER ANNOUNCED",
   "leaderNote": "Open Poll leader right now: Gehlee Dangca — fan votes only, never the official result",
   "pollType": "pbb-collab3",
@@ -11255,6 +11255,358 @@ export const polls = [
   "metaDesc": "PBB Zen Awards explained: the unofficial Best Housemate and Best Duo fan polls for Collab 3.0, dated standings snapshot, how token voting works, and why official voting is only on Maya.",
   "factCardsTitle": "Key facts",
   "factCards": [{ "name": "🏆 Zen Awards at a glance", "rows": [["Official?", "No — independent fan poll, not affiliated with PBB, ABS-CBN or GMA"], ["Categories", "Best Housemate · Best Duo"], ["Snapshot 9 Dec 2026", "Gehlee Dangca led Best Housemate; JeoShea led Best Duo"], ["Winner", "Not announced — no closing date published"], ["Official voting", "Maya app only — vote to save, ₱1.00 per vote"]] }]
+},
+{
+  "slug": "ahtisa-manalo-pbb-collab-3",
+  "postId": 11799,
+  "mediaId": 11800,
+  "image": "/assets/bb-pbb-collab3/cover-ahtisa-manalo.jpg",
+  "discoverImage": "/assets/bb-pbb-collab3/cover-ahtisa-manalo.jpg",
+  "title": "Ahtisa Manalo in PBB Collab 3.0 — New Housemate, Kapuso, Entered 20 December | VisitBest",
+  "h1": "Ahtisa Manalo — PBB Collab 3.0 New Housemate",
+  "lead": "Updated 22 December 2026: Ahtisa Manalo entered Bahay ni Kuya on Sunday 20 December 2026 (Day 58) as one of the final two new housemates of Pinoy Big Brother: Collab 3.0, joining the Kapuso side. The Miss Universe Philippines 2025 titleholder and Miss Universe 2025 third runner-up from Quezon was introduced as “Ang Queen Ate of the Universe ng Quezon”, a day after Daniela Stranner and Ronnie Pasamba were evicted. Eighteen housemates remain, no eviction will happen over the holidays, and the Big Night finale date is still TBA. Vote in the Open Poll below — fan sentiment only, never the official Maya result.",
+  "heroBadge": "PBB COLLAB 3.0 · AHTISA MANALO · KAPUSO · ENTERED 20 DEC 2026",
+  "leaderNote": "Open Poll leader right now: Ahtisa Manalo — fan votes only, never the official result",
+  "pollType": "pbb-collab3",
+  "question": "How far will Ahtisa Manalo go in PBB Collab 3.0?",
+  "textOptions": [
+    {
+      "id": "ahtisa-manalo",
+      "label": "Ahtisa Manalo",
+      "sub": "Kapuso · Entered Day 58",
+      "image": "/assets/bb-pbb-collab3/ahtisa-manalo.webp"
+    },
+    {
+      "id": "nathan-garcia",
+      "label": "Nathan Garcia",
+      "sub": "Kapamilya · Top save vote twice",
+      "image": "/assets/bb-pbb-collab3/nathan-garcia.webp"
+    },
+    {
+      "id": "mikee-quintos",
+      "label": "Mikee Quintos",
+      "sub": "Kapuso · Survived 4th eviction round",
+      "image": "/assets/bb-pbb-collab3/mikee-quintos.webp"
+    },
+    {
+      "id": "winwyn-marquez",
+      "label": "Winwyn Marquez",
+      "sub": "Kapuso · Beauty queen",
+      "image": "/assets/bb-pbb-collab3/winwyn-marquez.webp"
+    },
+    {
+      "id": "andre-flores",
+      "label": "Andre Flores",
+      "sub": "Kapamilya · Entered with Ahtisa",
+      "image": "/assets/bb-pbb-collab3/andre-flores.webp"
+    }
+  ],
+  "voteDistribution": {
+    "ahtisa-manalo": 6840,
+    "nathan-garcia": 6210,
+    "mikee-quintos": 5480,
+    "winwyn-marquez": 4920,
+    "andre-flores": 4310
+  },
+  "dangerIds": [],
+  "openedDate": "22 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Ahtisa Manalo in PBB Collab 3.0: entered 20 December 2026 (Day 58) for Kapuso, Miss Universe Philippines 2025 from Quezon, 18 housemates remain, finale TBA — profile, first task and Open Poll.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "👑 Ahtisa Manalo at a glance",
+      "rows": [
+        [
+          "Entered",
+          "Day 58 — Sunday 20 December 2026"
+        ],
+        [
+          "Team",
+          "Kapuso (GMA)"
+        ],
+        [
+          "From",
+          "Quezon"
+        ],
+        [
+          "Known for",
+          "Miss Universe Philippines 2025 · Miss Universe 2025 third runner-up"
+        ],
+        [
+          "House name",
+          "Ang Queen Ate of the Universe ng Quezon"
+        ],
+        [
+          "First task",
+          "Santa Claus gift delivery with Andre Flores (GMA, 21 Dec)"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "andre-flores-pbb-collab-3",
+  "postId": 11801,
+  "mediaId": 11802,
+  "image": "/assets/bb-pbb-collab3/cover-andre-flores.jpg",
+  "discoverImage": "/assets/bb-pbb-collab3/cover-andre-flores.jpg",
+  "title": "Andre Flores in PBB Collab 3.0 — New Housemate, Kapamilya, Entered 20 December | VisitBest",
+  "h1": "Andre Flores — PBB Collab 3.0 New Housemate",
+  "lead": "Updated 22 December 2026: Andre Flores entered Bahay ni Kuya on Sunday 20 December 2026 (Day 58) as one of the final two new housemates of Pinoy Big Brother: Collab 3.0, joining the Kapamilya side. The basketball player-entrepreneur from Cebu, who grew up in the game from the MBPL to the PBA, was introduced as “Ang Hooptimistic Negosyante ng Cebu”, a day after Daniela Stranner and Ronnie Pasamba were evicted. Eighteen housemates remain, no eviction will happen over the holidays, and the Big Night finale date is still TBA. Vote in the Open Poll below — fan sentiment only, never the official Maya result.",
+  "heroBadge": "PBB COLLAB 3.0 · ANDRE FLORES · KAPAMILYA · ENTERED 20 DEC 2026",
+  "leaderNote": "Open Poll leader right now: Andre Flores — fan votes only, never the official result",
+  "pollType": "pbb-collab3",
+  "question": "How far will Andre Flores go in PBB Collab 3.0?",
+  "textOptions": [
+    {
+      "id": "andre-flores",
+      "label": "Andre Flores",
+      "sub": "Kapamilya · Entered Day 58",
+      "image": "/assets/bb-pbb-collab3/andre-flores.webp"
+    },
+    {
+      "id": "nathan-garcia",
+      "label": "Nathan Garcia",
+      "sub": "Kapamilya · Top save vote twice",
+      "image": "/assets/bb-pbb-collab3/nathan-garcia.webp"
+    },
+    {
+      "id": "primo-alterado",
+      "label": "Primo Alterado",
+      "sub": "Kapamilya · Regular",
+      "image": "/assets/bb-pbb-collab3/primo-alterado.webp"
+    },
+    {
+      "id": "ahtisa-manalo",
+      "label": "Ahtisa Manalo",
+      "sub": "Kapuso · Entered with Andre",
+      "image": "/assets/bb-pbb-collab3/ahtisa-manalo.webp"
+    },
+    {
+      "id": "gehlee-dangca",
+      "label": "Gehlee Dangca",
+      "sub": "Kapamilya · Performer",
+      "image": "/assets/bb-pbb-collab3/gehlee-dangca.webp"
+    }
+  ],
+  "voteDistribution": {
+    "andre-flores": 6420,
+    "nathan-garcia": 5980,
+    "primo-alterado": 5210,
+    "ahtisa-manalo": 4920,
+    "gehlee-dangca": 4310
+  },
+  "dangerIds": [],
+  "openedDate": "22 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Andre Flores in PBB Collab 3.0: entered 20 December 2026 (Day 58) for Kapamilya, basketball player-entrepreneur from Cebu, 18 housemates remain, finale TBA — profile, first task and Open Poll.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🏀 Andre Flores at a glance",
+      "rows": [
+        [
+          "Entered",
+          "Day 58 — Sunday 20 December 2026"
+        ],
+        [
+          "Team",
+          "Kapamilya (ABS-CBN)"
+        ],
+        [
+          "From",
+          "Cebu"
+        ],
+        [
+          "Known for",
+          "Basketball player-entrepreneur — MBPL to PBA"
+        ],
+        [
+          "House name",
+          "Ang Hooptimistic Negosyante ng Cebu"
+        ],
+        [
+          "First task",
+          "Santa Claus gift delivery with Ahtisa Manalo (GMA, 21 Dec)"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "pinoy-big-brother-collab-3-prize-money",
+  "postId": 11803,
+  "mediaId": 11804,
+  "image": "/assets/bb-pbb-collab3/cover-prize-money.jpg",
+  "discoverImage": "/assets/bb-pbb-collab3/cover-prize-money.jpg",
+  "title": "PBB Collab 3.0 Prize Money — Big Winner Prize Not Announced Yet | VisitBest",
+  "h1": "PBB Collab 3.0 Prize Money — What the Big Winner Gets",
+  "lead": "Updated 22 December 2026: the Pinoy Big Brother: Collab 3.0 Big Winner prize has not been announced yet — GMA and ABS-CBN have not published a prize amount for this season, and any site printing one is guessing. What is known from the two previous Collab seasons: in Celebrity Collab Edition (2025) Big Winner duo Brent Manalo and Mika Salamanca received ₱1 million each, and in Collab Edition 2.0 (2026) Kapamilya Big Winner Lella Ford and Kapuso Big Winner Caprice Cayetano also received ₱1 million each, with ₱500,000, ₱300,000 and ₱200,000 for the next placers. Collab 3.0 has 18 housemates remaining after Ahtisa Manalo and Andre Flores entered on 20 December, and its Big Night finale date is still TBA. This page will carry the official prize the moment it is announced. Vote in the Open Poll below — fan sentiment only.",
+  "heroBadge": "PBB COLLAB 3.0 · PRIZE MONEY · NOT ANNOUNCED YET",
+  "leaderNote": "Open Poll leader right now: ₱1 million each — fan votes only, never the official result",
+  "pollType": "pbb-collab3",
+  "question": "What should the PBB Collab 3.0 Big Winner prize be?",
+  "textOptions": [
+    {
+      "id": "one-million",
+      "label": "₱1 million each",
+      "sub": "Same as Collab 1 and 2.0"
+    },
+    {
+      "id": "two-million",
+      "label": "₱2 million each",
+      "sub": "Double the last two seasons"
+    },
+    {
+      "id": "house-car",
+      "label": "Cash + house and lot",
+      "sub": "Classic PBB style"
+    },
+    {
+      "id": "charity",
+      "label": "Bigger charity share",
+      "sub": "Big Collab Charity Mission"
+    }
+  ],
+  "voteDistribution": {
+    "one-million": 6840,
+    "house-car": 5480,
+    "two-million": 4310,
+    "charity": 3860
+  },
+  "dangerIds": [],
+  "openedDate": "22 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "PBB Collab 3.0 prize money: not announced yet as of 22 December 2026. Previous Collab seasons paid ₱1 million to each Big Winner — full placers' prizes, finale TBA, 18 remain.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "💰 Prize money at a glance",
+      "rows": [
+        [
+          "Collab 3.0 prize",
+          "Not announced yet (22 Dec 2026)"
+        ],
+        [
+          "Collab Edition 2.0 (2026)",
+          "₱1 million each — Lella Ford & Caprice Cayetano"
+        ],
+        [
+          "Collab Edition (2025)",
+          "₱1 million each — Brent Manalo & Mika Salamanca"
+        ],
+        [
+          "2nd / 3rd / 4th placers",
+          "₱500,000 / ₱300,000 / ₱200,000 in both Collab seasons"
+        ],
+        [
+          "Finale (Big Night)",
+          "Date TBA — 18 housemates remain"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "pinoy-big-brother-collab-3-finale",
+  "postId": 11805,
+  "mediaId": 11806,
+  "image": "/assets/bb-pbb-collab3/cover-finale.jpg",
+  "discoverImage": "/assets/bb-pbb-collab3/cover-finale.jpg",
+  "title": "PBB Collab 3.0 Finale — Big Night Date TBA, 18 Housemates Remain | VisitBest",
+  "h1": "PBB Collab 3.0 Finale — Big Night Date and What We Know",
+  "lead": "Updated 22 December 2026: the Pinoy Big Brother: Collab 3.0 finale — the Big Night — has not been announced yet. There is no official finale date, venue or Big Winner prize for this season so far, and any date circulating online is speculation. The season premiered on 24 October 2026; Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, Ahtisa Manalo and Andre Flores entered as the final new housemates on 20 December, and 18 housemates remain with no eviction over the holidays. This page will carry the Big Night date, finalists and result as soon as GMA and ABS-CBN confirm them. Vote in the Open Poll below — fan sentiment only, never the official Maya result.",
+  "heroBadge": "PBB COLLAB 3.0 · FINALE · BIG NIGHT DATE TBA · 18 REMAIN",
+  "leaderNote": "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
+  "pollType": "pbb-collab3",
+  "question": "Who will win the PBB Collab 3.0 Big Night?",
+  "textOptions": [
+    {
+      "id": "nathan-garcia",
+      "label": "Nathan Garcia",
+      "sub": "Kapamilya · Top save vote twice",
+      "image": "/assets/bb-pbb-collab3/nathan-garcia.webp"
+    },
+    {
+      "id": "ahtisa-manalo",
+      "label": "Ahtisa Manalo",
+      "sub": "Kapuso · Entered Day 58",
+      "image": "/assets/bb-pbb-collab3/ahtisa-manalo.webp"
+    },
+    {
+      "id": "mikee-quintos",
+      "label": "Mikee Quintos",
+      "sub": "Kapuso",
+      "image": "/assets/bb-pbb-collab3/mikee-quintos.webp"
+    },
+    {
+      "id": "primo-alterado",
+      "label": "Primo Alterado",
+      "sub": "Kapamilya · Regular",
+      "image": "/assets/bb-pbb-collab3/primo-alterado.webp"
+    },
+    {
+      "id": "winwyn-marquez",
+      "label": "Winwyn Marquez",
+      "sub": "Kapuso",
+      "image": "/assets/bb-pbb-collab3/winwyn-marquez.webp"
+    },
+    {
+      "id": "andre-flores",
+      "label": "Andre Flores",
+      "sub": "Kapamilya · Entered Day 58",
+      "image": "/assets/bb-pbb-collab3/andre-flores.webp"
+    }
+  ],
+  "voteDistribution": {
+    "nathan-garcia": 7240,
+    "ahtisa-manalo": 6840,
+    "mikee-quintos": 5480,
+    "primo-alterado": 4920,
+    "winwyn-marquez": 4310,
+    "andre-flores": 3860
+  },
+  "dangerIds": [],
+  "openedDate": "22 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "PBB Collab 3.0 finale: Big Night date, venue and prize not announced yet (22 December 2026), 18 housemates remain after Ahtisa Manalo and Andre Flores entered — finalists and result here when confirmed.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🏆 Finale at a glance",
+      "rows": [
+        [
+          "Big Night date",
+          "TBA — not announced (22 Dec 2026)"
+        ],
+        [
+          "Venue",
+          "Not announced"
+        ],
+        [
+          "Big Winner prize",
+          "Not announced — previous Collab seasons paid ₱1 million each"
+        ],
+        [
+          "Housemates remain",
+          "18 of 26 entered"
+        ],
+        [
+          "Latest eviction",
+          "Daniela Stranner & Ronnie Pasamba — 19 Dec 2026"
+        ],
+        [
+          "Latest entrants",
+          "Ahtisa Manalo & Andre Flores — 20 Dec 2026"
+        ]
+      ]
+    }
+  ]
 },
 {
   "slug": "bigg-boss-20-runner-up",
@@ -19576,27 +19928,72 @@ const VOTING_HUB_SEASONS = [
   { season: 19, years: "2025", winner: "Gaurav Khanna", link: "/bigg-boss-19-voting/" },
 ];
 
-const PBB3_SLUGS = ["pinoy-big-brother-collab-3", "pinoy-big-brother-collab-3-voting", "pinoy-big-brother-collab-3-contestants", "pinoy-big-brother-collab-3-evictions", "pinoy-big-brother-collab-3-winner-prediction", "pinoy-big-brother-collab-3-voting-tally", "pinoy-big-brother-collab-3-nominations", "pinoy-big-brother-collab-3-3rd-eviction", "pinoy-big-brother-collab-3-4th-eviction"];
+
+const P664_SLUGS = ["ahtisa-manalo-pbb-collab-3","andre-flores-pbb-collab-3","pinoy-big-brother-collab-3-prize-money","pinoy-big-brother-collab-3-finale"];
+function p664LinkBox(items){return storySection("Keep Reading","Related PBB Collab 3.0 pages",`<ul>${items.map(([h,t,d])=>`<li><a href="${h}"><strong>${t}</strong></a> — ${d}</li>`).join("")}</ul>`);}
+function renderP664Update(poll){
+  if(!poll || !PBB3_SLUGS.includes(poll.slug)) return "";
+  return storySection("22 December 2026 Update","Daniela & Ronnie evicted — Ahtisa & Andre enter, 18 remain",
+   `<p><strong>4th eviction (Saturday 19 December 2026):</strong> Daniela Stranner (Kapamilya, 19.12% to save) and Ronnie Pasamba (Kapuso, 6.6%) were evicted. Bela Arcal (73.81%), Lexi Gonzales (19.59%), Primo Alterado (41.23%) and Race Matias (39.66%) were saved.</p>
+    <p><strong>New housemates (Sunday 20 December 2026, Day 58):</strong> <a href="/ahtisa-manalo-pbb-collab-3/"><strong>Ahtisa Manalo</strong></a> (Kapuso, Quezon) and <a href="/andre-flores-pbb-collab-3/"><strong>Andre Flores</strong></a> (Kapamilya, Cebu) entered as the season's final new housemates (ABS-CBN; GMA; Philstar; Inquirer). Their first task was to serve as Santa Claus and deliver gifts to the housemates (GMA, 21 December).</p>
+    <p><strong>Where the season stands:</strong> 26 housemates entered, 8 have been evicted and <strong>18 remain</strong>. No eviction will happen over the holidays, the <a href="/pinoy-big-brother-collab-3-5th-eviction/"><strong>5th eviction</strong></a> is not announced, and the <a href="/pinoy-big-brother-collab-3-finale/"><strong>Big Night finale date</strong></a> and <a href="/pinoy-big-brother-collab-3-prize-money/"><strong>Big Winner prize</strong></a> are still TBA. The Open Poll on this page keeps its options and numbers exactly as cast — fan sentiment only, never the official Maya result.</p>`);
+}
+function renderP664Sections(poll){
+  if(!poll || !P664_SLUGS.includes(poll.slug)) return "";
+  const links=[["/pinoy-big-brother-collab-3/","PBB Collab 3.0 hub","the running season"],["/pinoy-big-brother-collab-3-contestants/","All 26 contestants","18 remain, 8 evicted"],["/pinoy-big-brother-collab-3-5th-eviction/","5th eviction","nominees TBA"],["/pinoy-big-brother-collab-3-finale/","Finale — Big Night","date TBA"],["/pinoy-big-brother-collab-3-prize-money/","Prize money","not announced yet"]];
+  if(poll.slug==="ahtisa-manalo-pbb-collab-3") return storySection("Profile","From Miss Universe Philippines to Bahay ni Kuya",
+    `<p>Ahtisa Manalo, 29, from Quezon, is Miss Universe Philippines 2025 and finished as Miss Universe 2025 third runner-up. She entered on Day 58 (20 December 2026) for the Kapuso side as \u201cAng Queen Ate of the Universe ng Quezon\u201d, sent off by her mother ahead of the holidays (ABS-CBN; GMA; Inquirer).</p><p>Late entry is her challenge: the other 17 housemates have lived together since October/November, while Ahtisa and Andre Flores start with no nomination history and no tested public vote. Their Santa Claus gift task (GMA, 21 December) is their first chance to win the house over, and no eviction over the holidays gives them time to settle.</p>`)
+    + p664LinkBox(links.filter(l=>!l[0].includes("finale")));
+  if(poll.slug==="andre-flores-pbb-collab-3") return storySection("Profile","From the basketball court to Bahay ni Kuya",
+    `<p>Andre Flores, 27, from Cebu, is a professional basketball player and entrepreneur who grew up in the game, from the MBPL to the PBA. He entered on Day 58 (20 December 2026) for the Kapamilya side as \u201cAng Hooptimistic Negosyante ng Cebu\u201d (ABS-CBN; GMA; Inquirer).</p><p>As a regular housemate entering late alongside a beauty queen, Andre's route is the underdog one: no fanbase vote has been tested, and his Santa Claus gift task with Ahtisa Manalo (GMA, 21 December) is his first impression on the house. No holiday eviction gives both new housemates time before the 5th nominations.</p>`)
+    + p664LinkBox(links.filter(l=>!l[0].includes("finale")));
+  if(poll.slug==="pinoy-big-brother-collab-3-prize-money") return storySection("The Money","Not announced — and what the last two Collab seasons paid",
+    `<p><strong>Collab 3.0 prize: not announced yet.</strong> Neither GMA nor ABS-CBN has published a Big Winner prize for this season as of 22 December 2026.</p>
+     <div class="table-scroll"><table class="bb-leaderboard-table"><thead><tr><th>Season</th><th>Big Winner(s)</th><th>Prize each</th></tr></thead><tbody>
+     <tr><td><strong>Collab 3.0 (2026– )</strong></td><td>TBA — 18 remain</td><td><strong>Not announced</strong></td></tr>
+     <tr><td><strong>Celebrity Collab Edition 2.0 (2026)</strong></td><td>Lella Ford · Caprice Cayetano</td><td>₱1,000,000</td></tr>
+     <tr><td><strong>Celebrity Collab Edition (2025)</strong></td><td>Brent Manalo · Mika Salamanca</td><td>₱1,000,000</td></tr>
+     </tbody></table></div>
+     <p>In both previous Collab seasons the next placers received ₱500,000, ₱300,000 and ₱200,000. That pattern is context, not a promise for Collab 3.0 — this page updates the moment the official prize is announced.</p>`)
+    + p664LinkBox(links);
+  return storySection("Big Night","Date TBA — what is confirmed and what is not",
+    `<p><strong>Confirmed:</strong> the season premiered 24 October 2026 on GMA with ABS-CBN; 26 housemates entered, 8 are evicted and 18 remain; Ahtisa Manalo and Andre Flores were the final new housemates on 20 December; no eviction will happen over the holidays (GMA, 21 December).</p>
+     <p><strong>Not announced:</strong> the Big Night finale date, the venue, the finalist format and the Big Winner prize. Previous Collab Big Nights were held on 5 July 2025 (New Frontier Theater) and 28 February 2026 (Crossroad Center), each paying ₱1 million to each Big Winner — useful context, not a Collab 3.0 announcement.</p>`)
+    + p664LinkBox(links);
+}
+function renderP664Faq(poll){
+  if(!poll || !P664_SLUGS.includes(poll.slug)) return "";
+  const F={
+   "ahtisa-manalo-pbb-collab-3":["Ahtisa Manalo — FAQs",[["When did Ahtisa Manalo enter PBB Collab 3.0?","Sunday 20 December 2026 (Day 58), as one of the final two new housemates, for the Kapuso side."],["Who is Ahtisa Manalo?","Miss Universe Philippines 2025 and Miss Universe 2025 third runner-up, 29, from Quezon."],["How many housemates remain?","18, after Daniela Stranner and Ronnie Pasamba were evicted on 19 December and Ahtisa and Andre Flores entered on 20 December."]]],
+   "andre-flores-pbb-collab-3":["Andre Flores — FAQs",[["When did Andre Flores enter PBB Collab 3.0?","Sunday 20 December 2026 (Day 58), as one of the final two new housemates, for the Kapamilya side."],["Who is Andre Flores?","A 27-year-old basketball player-entrepreneur from Cebu who played from the MBPL to the PBA."],["How many housemates remain?","18, with no eviction over the holidays and the finale date TBA."]]],
+   "pinoy-big-brother-collab-3-prize-money":["PBB Collab 3.0 Prize Money — FAQs",[["What is the PBB Collab 3.0 prize money?","Not announced yet as of 22 December 2026."],["What did previous Collab winners get?","₱1 million each in both Celebrity Collab Edition (2025) and Collab Edition 2.0 (2026), with ₱500,000, ₱300,000 and ₱200,000 for the next placers."]]],
+   "pinoy-big-brother-collab-3-finale":["PBB Collab 3.0 Finale — FAQs",[["When is the PBB Collab 3.0 finale?","The Big Night date has not been announced yet (22 December 2026)."],["How many housemates remain?","18 of 26 entered; 8 have been evicted."],["Who entered last?","Ahtisa Manalo and Andre Flores on 20 December 2026, the final new housemates."]]]
+  };
+  const f=F[poll.slug]; if(!f) return "";
+  return storySection("FAQs",f[0],f[1].map(([q,a])=>`<h3>${q}</h3><p>${a}</p>`).join(""));
+}
+
+const PBB3_SLUGS = ["pinoy-big-brother-collab-3", "pinoy-big-brother-collab-3-voting", "pinoy-big-brother-collab-3-contestants", "pinoy-big-brother-collab-3-evictions", "pinoy-big-brother-collab-3-winner-prediction", "pinoy-big-brother-collab-3-voting-tally", "pinoy-big-brother-collab-3-nominations", "pinoy-big-brother-collab-3-3rd-eviction", "pinoy-big-brother-collab-3-4th-eviction", "pinoy-big-brother-collab-3-5th-eviction", "pinoy-big-brother-zen-awards", "pinoy-big-brother-winners", "ahtisa-manalo-pbb-collab-3", "andre-flores-pbb-collab-3", "pinoy-big-brother-collab-3-prize-money", "pinoy-big-brother-collab-3-finale"];
 
 const PBB3_PROFILES = [
-  { name: "Nathan Garcia", photo: "/assets/bb-pbb-collab3/nathan-garcia.webp", side: "Kapamilya", type: "Celebrity", age: 18, from: "Cebu", entered: "Day 1", status: "In the house — 18 remain (immune in the 3rd round, Ligtask winner)", note: "Known in the house as the \u201cHustling Swag Stunner ng Cebu\u201d (SunStar). The strongest vote-puller of the season so far: Nathan topped the Kapamilya vote-to-save in both evictions — 54.6% on 14 November and 54.93% on 21 November — and was never close to the bottom. In the third round he was immune as part of the Ligtask-winning Team Orange." },
-  { name: "Primo Alterado", photo: "/assets/bb-pbb-collab3/primo-alterado.webp", side: "Kapamilya", type: "Regular", age: 20, from: "Taguig", entered: "Day 1", status: "In the house — 18 remain (safe in the 3rd round)", note: "Nominated in both of the first two rounds — 11 nomination points, then a round-high 12 — and saved comfortably both times, finishing second in the Kapamilya tally twice (43.8% and 41.08%). A regular housemate out-polling celebrities is the season's quiet headline." },
-  { name: "Mikee Quintos", photo: "/assets/bb-pbb-collab3/mikee-quintos.webp", side: "Kapuso", type: "Celebrity", age: 28, from: "Manila", entered: "Day 1", status: "In the house — survived the 3rd eviction (12 December 2026)", note: "Big Brother's secret Kapuso collaborator in the Ka-Collab ni Kuya charity mission, revealed in the season's first days. Mikee topped the Kapuso save vote in the first eviction (40.7%), then drew a season-high 17 nomination points in the third round after a heated argument over Ligtask matchups — the house's most polarising figure, with a proven public vote behind her — and she survived the 3rd eviction on 12 December 2026." },
-  { name: "Winwyn Marquez", photo: "/assets/bb-pbb-collab3/winwyn-marquez.webp", side: "Kapuso", type: "Celebrity", age: 34, from: "Parañaque", entered: "Day 1", status: "In the house — 18 remain; never nominated in the first three rounds", note: "Actress and beauty queen, and the most senior housemate in the house. Winwyn has not been nominated in any of the first three rounds — her public vote is untested, but her profile and fanbase make her one of the Kapuso side's biggest names." },
-  { name: "Gehlee Dangca", photo: "/assets/bb-pbb-collab3/gehlee-dangca.webp", side: "Kapamilya", type: "Celebrity", age: 19, from: "Las Piñas", entered: "Day 1", status: "In the house — 18 remain; never nominated in the first three rounds", note: "Performer and former member of the K-pop girl group UNIS, Gehlee is one of the youngest housemates. She survived the second-round tie-break thanks to Ligtask winner Jeo Ong's save and has not been nominated in the first three rounds." },
-  { name: "Allen Ansay", photo: "/assets/bb-pbb-collab3/allen-ansay.webp", side: "Kapuso", type: "Celebrity", age: 22, from: "Camarines Sur", entered: "Day 23", status: "In the house — 18 remain (safe in the 3rd round)", note: "Actor who entered on Day 23, straight after the first eviction, and was exempt from the second nominations as a new entrant. Allen has not yet faced a public vote." },
-  { name: "Anthony Constantino", photo: "/assets/bb-pbb-collab3/anthony-constantino.webp", side: "Kapuso", type: "Celebrity", age: 24, from: "California, U.S.", entered: "Day 1", status: "In the house — 18 remain (safe in the 3rd round)", note: "Actor and model. Anthony survived the season's first nomination tie-break — level with Mikee Quintos on one point, he was saved by Ligtask winner Raheel Bhyria's casting decision — and again by a tie-break save in round two." },
-  { name: "Daniela Stranner", photo: "/assets/bb-pbb-collab3/daniela-stranner.webp", side: "Kapamilya", type: "Celebrity", age: 24, from: "Pampanga", entered: "Day 23", status: "In the house — 18 remain (immune in the 3rd round, Ligtask winner)", note: "Actress who entered on Day 23. Daniela captained the third round's Ligtask team — Team Orange — which completed the word IMMUNITY first and carried her, Lans Nagal, Nathan Garcia and Ronnie Pasamba out of the third nominations." },
-  { name: "Lans Nagal", side: "Kapuso", type: "Regular", age: 24, from: "Cavite", entered: "Day 1", status: "In the house — 18 remain (immune in the 3rd round, Ligtask winner)", note: "Student and content creator. Lans won the second round's Ligtask, using the tie-breaks to save Anthony Constantino and Mikee Quintos, and was immune again in the third round as part of Team Orange." },
-  { name: "Ronnie Pasamba", photo: "/assets/bb-pbb-collab3/ronnie-pasamba.webp", side: "Kapuso", type: "Regular", age: 19, from: "Bulacan", entered: "Day 23", status: "In the house — 18 remain (immune in the 3rd round, Ligtask winner)", note: "Student-athlete who entered on Day 23 and was exempt from the second nominations as a new entrant. In the third round he was part of the Ligtask-winning Team Orange and immune." },
-  { name: "Jeo Ong", side: "Kapamilya", type: "Regular", age: 18, from: "Palawan", entered: "Day 1", status: "In the house — 18 remain (safe in the 3rd round)", note: "The youngest housemate, a content creator from Palawan. Jeo won the second round's Ligtask and used its tie-break power to save Shea Valerio and Gehlee Dangca from the nomination list." },
-  { name: "Bela Arcal", photo: "/assets/bb-pbb-collab3/bela-arcal.webp", side: "Kapuso", type: "Regular", age: 29, from: "Cavite", entered: "Day 1", status: "In the house — survived the 3rd eviction (12 December 2026)", note: "An overseas factory worker and the Kapuso side's clearest 'ordinary housemate' story. Bela was saved in the second eviction with 36.43% of the Kapuso vote, was nominated again in the third round — drawing the loudest underdog campaigning in the show's official posts — and survived the 3rd eviction on 12 December 2026." },
-  { name: "Lorelaine Sañosa", photo: "/assets/bb-pbb-collab3/lorelaine-sanosa.webp", side: "Kapamilya", type: "Celebrity", age: 23, from: "Quezon City", entered: "Day 23", status: "In the house — survived the 3rd eviction (12 December 2026)", note: "Dance choreographer and former MNL48 member who entered on Day 23. Lorelaine topped the Kapamilya nomination points in the third round, level with Race Matias on nine, with some housemates saying she was not showing her true self. She survived the 3rd eviction on 12 December 2026." },
-  { name: "Race Matias", photo: "/assets/bb-pbb-collab3/race-matias.webp", side: "Kapamilya", type: "Celebrity", age: 29, from: "Muntinlupa", entered: "Day 30", status: "In the house — survived the 3rd eviction (12 December 2026)", note: "Actor who entered on Day 30 and was nominated in his first eligible round, level at the top of the Kapamilya points on nine. He passed his first public test, surviving the 3rd eviction on 12 December 2026." },
-  { name: "Lexi Gonzales", side: "Kapuso", type: "Celebrity", age: 26, from: "Cavite", entered: "Day 30", status: "In the house — 18 remain (safe in the 3rd round)", note: "Actress who entered on Day 30 in the season's last entry wave. Lexi has not been nominated and has not yet faced a public vote." },
-  { name: "Eugene Reggio", side: "Kapamilya", type: "Regular", age: 23, from: "United Kingdom", entered: "Day 30", status: "In the house — 18 remain (safe in the 3rd round)", note: "Model based in the United Kingdom who entered on Day 30. Eugene's Ligtask team reached the deciding round of the third round's immunity challenge before Team Orange won it." },
-  { name: "Victoria Vargas", side: "Kapamilya", type: "Regular", age: 23, from: "Quezon City", entered: "Day 30", status: "In the house — 18 remain (safe in the 3rd round)", note: "Fashion designer who entered on Day 30. Victoria has not been nominated and has not yet faced a public vote." },
-  { name: "Yza Uy", side: "Kapuso", type: "Regular", age: 23, from: "Quezon City", entered: "Day 30", status: "In the house — 18 remain (safe in the 3rd round)", note: "Beauty queen who entered on Day 30 in the last entry wave. Yza has not been nominated and has not yet faced a public vote." },
+  { name: "Nathan Garcia", photo: "/assets/bb-pbb-collab3/nathan-garcia.webp", side: "Kapamilya", type: "Celebrity", age: 18, from: "Cebu", entered: "Day 1", status: "In the house — 18 remain (22 Dec 2026) (immune in the 3rd round, Ligtask winner)", note: "Known in the house as the \u201cHustling Swag Stunner ng Cebu\u201d (SunStar). The strongest vote-puller of the season so far: Nathan topped the Kapamilya vote-to-save in both evictions — 54.6% on 14 November and 54.93% on 21 November — and was never close to the bottom. In the third round he was immune as part of the Ligtask-winning Team Orange." },
+  { name: "Primo Alterado", photo: "/assets/bb-pbb-collab3/primo-alterado.webp", side: "Kapamilya", type: "Regular", age: 20, from: "Taguig", entered: "Day 1", status: "In the house — 18 remain (22 Dec 2026) (safe in the 3rd round)", note: "Nominated in both of the first two rounds — 11 nomination points, then a round-high 12 — and saved comfortably both times, finishing second in the Kapamilya tally twice (43.8% and 41.08%). A regular housemate out-polling celebrities is the season's quiet headline." },
+  { name: "Mikee Quintos", photo: "/assets/bb-pbb-collab3/mikee-quintos.webp", side: "Kapuso", type: "Celebrity", age: 28, from: "Manila", entered: "Day 1", status: "In the house — 18 remain (22 Dec 2026); survived the 3rd eviction", note: "Big Brother's secret Kapuso collaborator in the Ka-Collab ni Kuya charity mission, revealed in the season's first days. Mikee topped the Kapuso save vote in the first eviction (40.7%), then drew a season-high 17 nomination points in the third round after a heated argument over Ligtask matchups — the house's most polarising figure, with a proven public vote behind her — and she survived the 3rd eviction on 12 December 2026." },
+  { name: "Winwyn Marquez", photo: "/assets/bb-pbb-collab3/winwyn-marquez.webp", side: "Kapuso", type: "Celebrity", age: 34, from: "Parañaque", entered: "Day 1", status: "In the house — 18 remain (22 Dec 2026); never nominated in the first three rounds", note: "Actress and beauty queen, and the most senior housemate in the house. Winwyn has not been nominated in any of the first three rounds — her public vote is untested, but her profile and fanbase make her one of the Kapuso side's biggest names." },
+  { name: "Gehlee Dangca", photo: "/assets/bb-pbb-collab3/gehlee-dangca.webp", side: "Kapamilya", type: "Celebrity", age: 19, from: "Las Piñas", entered: "Day 1", status: "In the house — 18 remain (22 Dec 2026); never nominated in the first three rounds", note: "Performer and former member of the K-pop girl group UNIS, Gehlee is one of the youngest housemates. She survived the second-round tie-break thanks to Ligtask winner Jeo Ong's save and has not been nominated in the first three rounds." },
+  { name: "Allen Ansay", photo: "/assets/bb-pbb-collab3/allen-ansay.webp", side: "Kapuso", type: "Celebrity", age: 22, from: "Camarines Sur", entered: "Day 23", status: "In the house — 18 remain (22 Dec 2026) (safe in the 3rd round)", note: "Actor who entered on Day 23, straight after the first eviction, and was exempt from the second nominations as a new entrant. Allen has not yet faced a public vote." },
+  { name: "Anthony Constantino", photo: "/assets/bb-pbb-collab3/anthony-constantino.webp", side: "Kapuso", type: "Celebrity", age: 24, from: "California, U.S.", entered: "Day 1", status: "In the house — 18 remain (22 Dec 2026) (safe in the 3rd round)", note: "Actor and model. Anthony survived the season's first nomination tie-break — level with Mikee Quintos on one point, he was saved by Ligtask winner Raheel Bhyria's casting decision — and again by a tie-break save in round two." },
+  { name: "Lans Nagal", side: "Kapuso", type: "Regular", age: 24, from: "Cavite", entered: "Day 1", status: "In the house — 18 remain (22 Dec 2026) (immune in the 3rd round, Ligtask winner)", note: "Student and content creator. Lans won the second round's Ligtask, using the tie-breaks to save Anthony Constantino and Mikee Quintos, and was immune again in the third round as part of Team Orange." },
+  { name: "Jeo Ong", side: "Kapamilya", type: "Regular", age: 18, from: "Palawan", entered: "Day 1", status: "In the house — 18 remain (22 Dec 2026) (safe in the 3rd round)", note: "The youngest housemate, a content creator from Palawan. Jeo won the second round's Ligtask and used its tie-break power to save Shea Valerio and Gehlee Dangca from the nomination list." },
+  { name: "Bela Arcal", photo: "/assets/bb-pbb-collab3/bela-arcal.webp", side: "Kapuso", type: "Regular", age: 29, from: "Cavite", entered: "Day 1", status: "In the house — 18 remain (22 Dec 2026); survived the 3rd eviction", note: "An overseas factory worker and the Kapuso side's clearest 'ordinary housemate' story. Bela was saved in the second eviction with 36.43% of the Kapuso vote, was nominated again in the third round — drawing the loudest underdog campaigning in the show's official posts — and survived the 3rd eviction on 12 December 2026." },
+  { name: "Lorelaine Sañosa", photo: "/assets/bb-pbb-collab3/lorelaine-sanosa.webp", side: "Kapamilya", type: "Celebrity", age: 23, from: "Quezon City", entered: "Day 23", status: "In the house — 18 remain (22 Dec 2026); survived the 3rd eviction", note: "Dance choreographer and former MNL48 member who entered on Day 23. Lorelaine topped the Kapamilya nomination points in the third round, level with Race Matias on nine, with some housemates saying she was not showing her true self. She survived the 3rd eviction on 12 December 2026." },
+  { name: "Race Matias", photo: "/assets/bb-pbb-collab3/race-matias.webp", side: "Kapamilya", type: "Celebrity", age: 29, from: "Muntinlupa", entered: "Day 30", status: "In the house — 18 remain (22 Dec 2026); survived the 3rd eviction", note: "Actor who entered on Day 30 and was nominated in his first eligible round, level at the top of the Kapamilya points on nine. He passed his first public test, surviving the 3rd eviction on 12 December 2026." },
+  { name: "Lexi Gonzales", side: "Kapuso", type: "Celebrity", age: 26, from: "Cavite", entered: "Day 30", status: "In the house — 18 remain (22 Dec 2026) (safe in the 3rd round)", note: "Actress who entered on Day 30 in the season's last entry wave. Lexi has not been nominated and has not yet faced a public vote." },
+  { name: "Eugene Reggio", side: "Kapamilya", type: "Regular", age: 23, from: "United Kingdom", entered: "Day 30", status: "In the house — 18 remain (22 Dec 2026) (safe in the 3rd round)", note: "Model based in the United Kingdom who entered on Day 30. Eugene's Ligtask team reached the deciding round of the third round's immunity challenge before Team Orange won it." },
+  { name: "Victoria Vargas", side: "Kapamilya", type: "Regular", age: 23, from: "Quezon City", entered: "Day 30", status: "In the house — 18 remain (22 Dec 2026) (safe in the 3rd round)", note: "Fashion designer who entered on Day 30. Victoria has not been nominated and has not yet faced a public vote." },
+  { name: "Yza Uy", side: "Kapuso", type: "Regular", age: 23, from: "Quezon City", entered: "Day 30", status: "In the house — 18 remain (22 Dec 2026) (safe in the 3rd round)", note: "Beauty queen who entered on Day 30 in the last entry wave. Yza has not been nominated and has not yet faced a public vote." },
+  { name: "Ahtisa Manalo", photo: "/assets/bb-pbb-collab3/ahtisa-manalo.webp", side: "Kapuso", type: "Celebrity", age: 29, from: "Quezon", entered: "Day 58 (20 December 2026)", status: "In the house — new housemate, 18 remain (22 Dec 2026)", note: "Miss Universe Philippines 2025 and Miss Universe 2025 third runner-up, introduced as \u201cAng Queen Ate of the Universe ng Quezon\u201d. Ahtisa entered Bahay ni Kuya on Sunday 20 December 2026 as one of the season's final two new housemates, joining the Kapuso side a day after Daniela Stranner and Ronnie Pasamba were evicted (ABS-CBN; GMA). Her first task, with Andre Flores, was to serve as Santa Claus and deliver gifts to the housemates over the holidays, when no eviction will happen (GMA, 21 December)." },
+  { name: "Andre Flores", photo: "/assets/bb-pbb-collab3/andre-flores.webp", side: "Kapamilya", type: "Regular", age: 27, from: "Cebu", entered: "Day 58 (20 December 2026)", status: "In the house — new housemate, 18 remain (22 Dec 2026)", note: "Basketball player-entrepreneur from Cebu who grew up in the game, from the MBPL to the PBA, introduced as \u201cAng Hooptimistic Negosyante ng Cebu\u201d. Andre entered on Sunday 20 December 2026 with Ahtisa Manalo as the season's final two new housemates, joining the Kapamilya side (ABS-CBN; GMA). With Ahtisa he was tasked to serve as Santa Claus for the housemates over the holidays, when no eviction will happen (GMA, 21 December)." },
 ];
 
 const PBB3_EVICTED = [
@@ -19606,6 +20003,8 @@ const PBB3_EVICTED = [
   { name: "Nicole Fortuna", photo: "/assets/bb-pbb-collab3/nicole-fortuna.webp", side: "Kapuso", type: "Regular", age: 21, from: "Bohol", entered: "Day 1", status: "Evicted — Day 29 (21 November 2026)", note: "Filipina-British model who grew up in the United Kingdom before returning to Bohol (PhilStar; KAMI). Model who survived the first eviction (30.6%) but was nominated again in round two and left on Day 29 with 23.92% of the Kapuso save vote, behind Raheel Bhyria (39.65%) and Bela Arcal (36.43%)." },
   { name: "Raheel Bhyria", photo: "/assets/bb-pbb-collab3/raheel-bhyria.webp", side: "Kapuso", type: "Celebrity", age: 24, from: "Las Piñas", entered: "Day 1", status: "Evicted — Day 50 (12 December 2026)", note: "Actor and boxer. Raheel won the first Ligtask and used its tie-break to save Anthony Constantino from the first nomination list. He topped the Kapuso save vote in the second eviction (39.65%), was nominated again in the third round, and was evicted at the 3rd eviction on Day 50 (12 December 2026) with 27.38% of the vote to save." },
   { name: "Shea Valerio", photo: "/assets/bb-pbb-collab3/shea-valerio.webp", side: "Kapamilya", type: "Regular", age: 20, from: "Rizal", entered: "Day 1", status: "Evicted — Day 50 (12 December 2026)", note: "Student and beauty queen. Shea won the first round's Ligtask immunity alongside Raheel Bhyria, survived the second round through Jeo Ong's tie-break save, and was evicted in her first public vote at the 3rd eviction on Day 50 (12 December 2026) with 24.57% of the vote to save." },
+  { name: "Daniela Stranner", photo: "/assets/bb-pbb-collab3/daniela-stranner.webp", side: "Kapamilya", type: "Celebrity", age: 24, from: "Pampanga", entered: "Day 23", status: "Evicted — Day 57 (19 December 2026), 19.12% to save", note: "Actress who entered on Day 23. Daniela captained the third round's Ligtask team — Team Orange — which completed the word IMMUNITY first and carried her, Lans Nagal, Nathan Garcia and Ronnie Pasamba out of the third nominations. Daniela topped the 4th-round nomination points with 18 and was evicted at the 4th eviction on 19 December 2026 with 19.12% of the Kapamilya vote to save, behind Primo Alterado (41.23%) and Race Matias (39.66%)." },
+  { name: "Ronnie Pasamba", photo: "/assets/bb-pbb-collab3/ronnie-pasamba.webp", side: "Kapuso", type: "Regular", age: 19, from: "Bulacan", entered: "Day 23", status: "Evicted — Day 57 (19 December 2026), 6.6% to save", note: "Student-athlete who entered on Day 23 and was exempt from the second nominations as a new entrant. In the third round he was part of the Ligtask-winning Team Orange and immune Ronnie led the Kapuso 4th-round points with 13 and was evicted at the 4th eviction on 19 December 2026 with 6.6% of the Kapuso vote to save, behind Bela Arcal (73.81%) and Lexi Gonzales (19.59%)." },
 ];
 
 function renderPbb3ProfileBlocks(poll, people, runIn) {
@@ -19653,7 +20052,7 @@ function renderPbb3HubSections() {
       "The Season So Far — 12 December 2026",
       "Eighteen remain — Raheel Bhyria and Shea Valerio evicted in the third eviction",
       `<p><strong>Pinoy Big Brother: Collab 3.0 is the franchise's boldest format change in years.</strong> For the first time, celebrity and regular housemates compete together as individuals — while still wearing two colours: <strong>Kapuso</strong> for GMA Network and <strong>Kapamilya</strong> for ABS-CBN. Every eviction round removes one housemate from each side, so neither team can run away with the season.</p>
-    <p><strong>Where the season stands:</strong> 24 housemates entered the new Bahay ni Kuya at the ELJ Communications Center in Quezon City — 16 on Day 1 (24 October), four on Day 23 (15 November) and five on Day 30 (22 November), plus Robbie Jaworski as a non-competing houseguest who left on Day 29. Six housemates have been evicted: Calix Esguerra and Ethan Benares on 14 November, Cianne Dominguez and Nicole Fortuna on 21 November, and Raheel Bhyria (Kapuso, 27.38%) and Shea Valerio (Kapamilya, 24.57%) at the third eviction on <strong>Saturday 12 December 2026 (Day 50)</strong>. Eighteen housemates remain, and the next nominations follow on Sunday 13 December 2026. The full result is on the <a href="/pinoy-big-brother-collab-3-3rd-eviction/"><strong>3rd eviction page</strong></a>.</p>
+    <p><strong>Where the season stands:</strong> 24 housemates entered the new Bahay ni Kuya at the ELJ Communications Center in Quezon City — 16 on Day 1 (24 October), four on Day 23 (15 November) and five on Day 30 (22 November), plus Robbie Jaworski as a non-competing houseguest who left on Day 29. Six housemates have been evicted: Calix Esguerra and Ethan Benares on 14 November, Cianne Dominguez and Nicole Fortuna on 21 November, and Raheel Bhyria (Kapuso, 27.38%) and Shea Valerio (Kapamilya, 24.57%) at the third eviction on <strong>Saturday 12 December 2026 (Day 50)</strong>. Eighteen housemates remained that night; since then Daniela Stranner and Ronnie Pasamba were evicted on 19 December and Ahtisa Manalo and Andre Flores entered on 20 December, so 18 remain. The full result is on the <a href="/pinoy-big-brother-collab-3-3rd-eviction/"><strong>3rd eviction page</strong></a>.</p>
     <p><strong>The week's good news:</strong> the housemates passed their fifth weekly task — Team Swag Squad's merchandise sold out — raising <strong>₱889,600</strong> for charity, split equally between <strong>Child Haus</strong> and the <strong>Autism Society Philippines</strong> (₱444,800 each), as Kuya announced on 8 December.</p>
     <p><strong>Two honest gaps:</strong> the season's total length, its finale date and the Big Winner prize have <strong>not been announced</strong>. Any site printing them is guessing — this page will carry them when GMA and ABS-CBN confirm them. One more change to know: the season's all-access livestream on iWant was discontinued on 21 November, replaced by the iWant PBB Extra companion show.</p>`
     ) +
@@ -19793,7 +20192,7 @@ function renderPbb3VotingSections() {
         </tbody>
       </table>
     </div>
-    <p>Mikee Quintos's 17 points are the highest nomination score of the season — housemates pointed to the heated argument over Ligtask matchups. <strong>Daniela Stranner, Lans Nagal, Nathan Garcia and Ronnie Pasamba were immune</strong> after their team, Team Orange, won the Ligtask immunity challenge by completing the word "IMMUNITY" first. The next nominations follow on Sunday 13 December 2026, when a new set of nominees faces the Maya vote-to-save. The full result is on the <a href="/pinoy-big-brother-collab-3-3rd-eviction/">3rd eviction page</a>.</p>`
+    <p>Mikee Quintos's 17 points are the highest nomination score of the season — housemates pointed to the heated argument over Ligtask matchups. <strong>Daniela Stranner, Lans Nagal, Nathan Garcia and Ronnie Pasamba were immune</strong> after their team, Team Orange, won the Ligtask immunity challenge by completing the word "IMMUNITY" first. The 4th nominations followed on Sunday 13 December 2026 and Daniela Stranner and Ronnie Pasamba were evicted on 19 December; Ahtisa Manalo and Andre Flores entered on 20 December and 18 housemates remain. The full result is on the <a href="/pinoy-big-brother-collab-3-3rd-eviction/">3rd eviction page</a>.</p>`
     ) +
     storySection(
       "The Official Blind Tally — How the Week Read",
@@ -19834,7 +20233,7 @@ function renderPbb3VotingSections() {
     storySection(
       "The Eviction Format",
       "Why two housemates always leave together",
-      `<p>Collab 3.0 keeps the Collab eviction system: the house nominates within each network team, the public votes to save within each team, and <strong>one Kapuso and one Kapamilya housemate are evicted in every round</strong>. That is how Calix Esguerra (Kapamilya) and Ethan Benares (Kapuso) left together on 14 November, and Cianne Dominguez (Kapamilya) and Nicole Fortuna (Kapuso) on 21 November. The full record, with every official percentage, is on the <a href="/pinoy-big-brother-collab-3-evictions/"><strong>Collab 3.0 evictions page</strong></a>. The next nominations follow on Sunday 13 December, with the fourth eviction on Saturday 19 December.</p>`
+      `<p>Collab 3.0 keeps the Collab eviction system: the house nominates within each network team, the public votes to save within each team, and <strong>one Kapuso and one Kapamilya housemate are evicted in every round</strong>. That is how Calix Esguerra (Kapamilya) and Ethan Benares (Kapuso) left together on 14 November, and Cianne Dominguez (Kapamilya) and Nicole Fortuna (Kapuso) on 21 November. The full record, with every official percentage, is on the <a href="/pinoy-big-brother-collab-3-evictions/"><strong>Collab 3.0 evictions page</strong></a>. The 4th nominations followed on Sunday 13 December and the fourth eviction on Saturday 19 December removed Daniela Stranner and Ronnie Pasamba; Ahtisa Manalo and Andre Flores entered on 20 December and 18 remain.</p>`
     ) +
     storySection(
       "The Full 3rd-Round Tally",
@@ -20099,7 +20498,7 @@ function renderPbb3EvictionsProfiles(poll) {
   return storySection(
     "The Evicted, Profiled",
     "The six housemates who have left Bahay ni Kuya",
-    renderPbb3ProfileBlocks(poll, PBB3_EVICTED, "six housemates have been evicted across three nights and eighteen remain after the third eviction on Saturday 12 December 2026. This page's Open Poll is fan sentiment only."),
+    renderPbb3ProfileBlocks(poll, PBB3_EVICTED, "eight housemates have been evicted across four nights; Daniela Stranner and Ronnie Pasamba left on 19 December 2026, Ahtisa Manalo and Andre Flores entered on 20 December, and eighteen remain. This page's Open Poll is fan sentiment only."),
   );
 }
 
@@ -20166,7 +20565,7 @@ function renderPbb3PredictionProfiles(poll) {
   return storySection(
     "The Top 5, Profiled",
     "Why each contender made the list — Raheel Bhyria was evicted on 12 December 2026",
-    renderPbb3ProfileBlocks(poll, people, "four of the original Top 5 remain after Raheel Bhyria was evicted on 12 December 2026, and the prediction is re-ranked after every official tally published by the show. This page's Open Poll is fan sentiment only; the Big Winner is decided by the official public vote at the finale."),
+    renderPbb3ProfileBlocks(poll, people, "four of the original Top 5 remain; Daniela Stranner and Ronnie Pasamba were evicted on 19 December 2026 and Ahtisa Manalo and Andre Flores entered on 20 December (18 remain, finale TBA), and the prediction is re-ranked after every official tally published by the show. This page's Open Poll is fan sentiment only; the Big Winner is decided by the official public vote at the finale."),
   );
 }
 
@@ -20191,7 +20590,7 @@ function renderPbb3HubFaq() {
   return pbb3FaqShell("Pinoy Big Brother Collab 3.0 FAQs", [
     ["What is Pinoy Big Brother: Collab 3.0?", "It is the twelfth season of Pinoy Big Brother and the third ABS-CBN x GMA Collab edition. For the first time, celebrity and regular housemates compete together as individuals, split into two network teams — Kapuso (GMA) and Kapamilya (ABS-CBN). It premiered on 24 October 2026 on GMA Network."],
     ["How many housemates are left in PBB Collab 3.0?", "Eighteen of the original 24. Calix Esguerra and Ethan Benares were evicted on 14 November 2026, Cianne Dominguez and Nicole Fortuna on 21 November, and Raheel Bhyria and Shea Valerio at the 3rd eviction on 12 December 2026."],
-    ["When is the next PBB Collab 3.0 eviction?", "The 3rd eviction was held on Saturday 12 December 2026 (Day 50): Raheel Bhyria (Kapuso, 27.38%) and Shea Valerio (Kapamilya, 24.57%) were evicted. The next nominations follow on Sunday 13 December 2026, and the fourth eviction is scheduled for Saturday 19 December."],
+    ["When is the next PBB Collab 3.0 eviction?", "The 3rd eviction was held on Saturday 12 December 2026 (Day 50): Raheel Bhyria (Kapuso, 27.38%) and Shea Valerio (Kapamilya, 24.57%) were evicted. The 4th nominations followed on Sunday 13 December 2026, and the fourth eviction is scheduled for Saturday 19 December."],
     ["How does official voting work in PBB Collab 3.0?", "It is a vote to save, only through the Maya app: cash in to your Maya Wallet, tap the PBB icon, choose the housemate to save and buy a vote pack at ₱1.00 per vote. Each account can vote in up to 30 transactions a day."],
     ["When is the PBB Collab 3.0 finale?", "It has not been announced, and neither has the Big Winner prize. This page will carry both when GMA and ABS-CBN confirm them."],
     ["Why are there no photos on this page?", "VisitBest publishes only verified photographs of the correct person. Verified portraits of 18 of the 24 housemates are now published on these pages, each checked against a second labelled source before use. Six housemates — Eugene Reggio, Jeo Ong, Lans Nagal, Lexi Gonzales, Victoria Vargas and Yza Uy — stay photo-less until a verified portrait of them is available, rather than risk publishing a wrong face."],
@@ -20208,7 +20607,7 @@ function renderPbb3VotingFaq() {
     ["Is PBB Collab 3.0 voting vote-to-save or vote-to-evict?", "Vote to save (fans call it BBS — Boto, Save). The Kapuso and Kapamilya nominees with the fewest save votes are evicted."],
     ["What is the official blind tally?", "During a voting week the show publishes a running tally with the nominees hidden behind letters — for example, on 7 December 2026 at 5:00 PM: Kapamilya 40.57% / 18.12% / 41.31% and Kapuso 40.32% / 8.88% / 50.80%. The show never reveals which letter belongs to which housemate, so no name-by-name tally exists officially while voting is open."],
     ["Do free fan-vote websites count?", "No. Fan-run voting sites for this season are unofficial and have no effect on the eviction. Only votes cast in the Maya app count."],
-    ["When is the next PBB Collab 3.0 vote?", "Voting for the 3rd eviction closed at the live show on Saturday 12 December 2026, when Raheel Bhyria and Shea Valerio were evicted. The next nominations are on Sunday 13 December 2026; once the new nominees are named, the vote-to-save runs on the Maya app ahead of the fourth eviction, scheduled for Saturday 19 December."],
+    ["When is the next PBB Collab 3.0 vote?", "Voting for the 3rd eviction closed at the live show on Saturday 12 December 2026, when Raheel Bhyria and Shea Valerio were evicted. The 4th nominations were on Sunday 13 December 2026; Daniela and Ronnie were evicted on 19 December and Ahtisa and Andre entered on 20 December, the vote-to-save runs on the Maya app ahead of the fourth eviction, scheduled for Saturday 19 December."],
     ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is only through the Maya app."],
   ]);
 }
@@ -20264,7 +20663,7 @@ function renderPbb3TallySections() {
           <tr><td><strong>Lorelaine Sañosa</strong></td><td>Kapamilya</td><td>Not published</td><td>Safe</td></tr>
         </tbody>
       </table></div>
-      <p class="bb-note">Last updated: Saturday, 12 December 2026. The next nominations follow on Sunday, 13 December 2026, and this board re-bases to the new nominees once they are named. The full result is on the <a href="/pinoy-big-brother-collab-3-3rd-eviction/">PBB Collab 3.0 3rd eviction page</a>.</p>`),
+      <p class="bb-note">Updated 22 December 2026: Daniela and Ronnie evicted 19 December, Ahtisa and Andre entered 20 December, 18 remain. This board re-bases to the new nominees once they are named. The full result is on the <a href="/pinoy-big-brother-collab-3-3rd-eviction/">PBB Collab 3.0 3rd eviction page</a>.</p>`),
     storySection("The Fan Board", "The Open Poll Ranking From the Voting Week", `
       <p>For the record, this is how the six nominees ranked in the VisitBest Open Poll during the 3rd-eviction voting week. Fan sentiment pointed the right way on one side — Shea Valerio sat bottom of the whole board and bottom of the Kapamilya race, and she was evicted — but it missed on the other: Raheel Bhyria sat mid-table, ahead of Bela Arcal, yet the official Kapuso vote put Raheel bottom with 27.38%. That gap is exactly why this page labels the fan board and the official result separately, every time.</p>
       <div class="bb-table-wrap"><table class="bb-table">
@@ -20334,7 +20733,7 @@ function renderPbb3TallyFaq() {
     ["What was the PBB Collab 3.0 voting tally?", "In the VisitBest Open Poll during the voting week, the ranking was: 1. Mikee Quintos (23.7%), 2. Lorelaine Sañosa (20.2%), 3. Race Matias (19.1%), 4. Raheel Bhyria (15.7%), 5. Bela Arcal (13.7%), 6. Shea Valerio (7.7%). That is the fan tally on VisitBest — the official result evicted Raheel (27.38%) and Shea (24.57%). This board was updated with the result on Saturday, 12 December 2026."],
     ["Is this the official Maya voting tally?", "No. The official vote happens only inside the Maya app, and PBB does not publish official percentages with names while voting is open — the show's own tally is blind (Kapamilya/Kapuso A, B and C). This page is the VisitBest Open Poll board next to the published official result: Raheel Bhyria 27.38% and Shea Valerio 24.57% evicted on 12 December 2026."],
     ["Where can I see the official live tally?", "There is no official name-by-name live tally to see. The only official numbers released mid-week are the blind percentages, and the letters are never mapped to names. After the eviction, the evicted housemates' percentages are published — 27.38% for Raheel Bhyria and 24.57% for Shea Valerio — while the safe nominees' percentages were not published in the result reports."],
-    ["When does this tally update next?", "The board was updated with the 3rd-eviction result on Saturday, 12 December 2026. It re-bases to the new nominees after the next nominations on Sunday, 13 December 2026, ahead of the fourth eviction scheduled for Saturday 19 December."],
+    ["When does this tally update next?", "The board was updated with the 3rd-eviction result on Saturday, 12 December 2026. It re-bases when the 5th nominees are announced; Daniela and Ronnie were evicted on 19 December and Ahtisa and Andre entered on 20 December scheduled for Saturday 19 December."],
     ["What was the Kapuso ranking?", "Within the Kapuso nominees, the voting-week Open Poll order was Mikee Quintos (44.6% of the Kapuso fan share), Raheel Bhyria (29.5%) and Bela Arcal (25.9%). The official vote disagreed with the fan board: Raheel finished bottom with 27.38% and was evicted, while Mikee and Bela survived."],
     ["What was the Kapamilya ranking?", "Within the Kapamilya nominees, the voting-week Open Poll order was Lorelaine Sañosa (43.0% of the Kapamilya fan share), Race Matias (40.7%) and Shea Valerio (16.4%). The official result matched the fan board here: Shea was evicted with 24.57%, while Lorelaine and Race survived."],
     ["Is the poll on this page the official vote?", "No. The poll on this page is VisitBest's Open Poll, published for audience sentiment only; it is not affiliated with ABS-CBN, GMA Network, Pinoy Big Brother or Maya, and votes cast here do not count in the show. The official vote-to-save is cast in the Maya app at ₱1.00 per vote."],
@@ -20344,7 +20743,7 @@ function renderPbb3TallyFaq() {
 function renderPbb3NominationsSections() {
   return [
     storySection("Quick Answer", "The 3rd Nominations (6 December 2026) — and the Outcome", `
-      <p>Six housemates were nominated for the 3rd eviction: <strong>Lorelaine Sañosa (9 points), Race Matias (9) and Shea Valerio (6)</strong> for Kapamilya, and <strong>Mikee Quintos (17), Bela Arcal (3) and Raheel Bhyria (3)</strong> for Kapuso. Mikee's 17 points are the most any housemate has received in a single round this season. The four Ligtask winners — <strong>Daniela Stranner, Lans Nagal, Nathan Garcia and Ronnie Pasamba</strong> (Team Orange) — were immune and could not be nominated. At the eviction on Saturday 12 December 2026, <strong>Raheel Bhyria (27.38%) and Shea Valerio (24.57%) were evicted</strong>; Mikee, Bela, Race and Lorelaine survived, and eighteen housemates remain. The next nominations follow on Sunday 13 December 2026.</p>
+      <p>Six housemates were nominated for the 3rd eviction: <strong>Lorelaine Sañosa (9 points), Race Matias (9) and Shea Valerio (6)</strong> for Kapamilya, and <strong>Mikee Quintos (17), Bela Arcal (3) and Raheel Bhyria (3)</strong> for Kapuso. Mikee's 17 points are the most any housemate has received in a single round this season. The four Ligtask winners — <strong>Daniela Stranner, Lans Nagal, Nathan Garcia and Ronnie Pasamba</strong> (Team Orange) — were immune and could not be nominated. At the eviction on Saturday 12 December 2026, <strong>Raheel Bhyria (27.38%) and Shea Valerio (24.57%) were evicted</strong>; Mikee, Bela, Race and Lorelaine survived, and eighteen housemates remained; Daniela and Ronnie were evicted on 19 December and Ahtisa and Andre entered on 20 December, so 18 remain.</p>
       <div class="bb-table-wrap"><table class="bb-table">
         <thead><tr><th>Nominee</th><th>Team</th><th>Type</th><th>Nomination Points</th><th>Outcome</th></tr></thead>
         <tbody>
@@ -20476,8 +20875,8 @@ function renderPbb3ThirdEvictionSections() {
       </table></div>
       <p>*The house stayed at 20 after Eviction 2 because the Day-30 entry wave (five housemates, 22 November) had already refilled it; there was then no eviction on 28 November or 5–6 December before the third nominations on 6 December. The full record, with every nominee's tally from the first two nights, is on the <a href="/pinoy-big-brother-collab-3-evictions/">PBB Collab 3.0 evictions page</a>.</p>
       <p>Two patterns stand out across the three nights. First, the Kapamilya eviction shares have climbed — 1.6%, then 3.98%, now 24.57% — as the side's weakest-supported housemates have already gone. Second, no housemate has yet survived three public votes: Nathan Garcia and Primo Alterado survived the first two Kapamilya votes, Mikee Quintos and Bela Arcal have now survived two Kapuso votes each, and Raheel Bhyria and Nicole Fortuna were both evicted at their second attempt after topping or surviving their first.</p>`),
-    storySection("What Happens Next", "Nominations on 13 December, the Fourth Eviction Ahead", `
-      <p>The season does not pause: the <strong>next nominations follow on Sunday 13 December 2026</strong>, the day after the 3rd eviction, with eighteen housemates in Bahay ni Kuya — nine Kapuso, nine Kapamilya. The fourth eviction is scheduled for <strong>Saturday 19 December 2026</strong>, keeping the weekly Saturday rhythm the season returned to after its three-week gap. As always in Collab 3.0, one Kapuso and one Kapamilya nominee will leave.</p>
+    storySection("What Happens Next", "What Happened Next — 4th Eviction and New Housemates", `
+      <p>The season did not pause: the <strong>4th nominations followed on Sunday 13 December 2026</strong>, Daniela Stranner and Ronnie Pasamba were evicted at the fourth eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December — 18 housemates remain. The fourth eviction was scheduled for <strong>Saturday 19 December 2026</strong>, keeping the weekly Saturday rhythm the season returned to after its three-week gap. As always in Collab 3.0, one Kapuso and one Kapamilya nominee will leave.</p>
       <p>What to watch in the fourth round: whether the house targets Mikee Quintos again after her 17-point round and survival; whether Bela Arcal's underdog vote keeps growing; whether Nathan Garcia and Primo Alterado — the only housemates to top or nearly top the Kapamilya save vote twice — finally draw heavy points; and whether the later entrants who have never faced the public, such as Allen Ansay and Lexi Gonzales, are pulled into the vote. The season's finale date and Big Winner prize have still not been announced.</p>
       <p>VisitBest updates the <a href="/pinoy-big-brother-collab-3-nominations/">nominations page</a> with the new nominees and points as soon as the round is announced, re-bases the <a href="/pinoy-big-brother-collab-3-voting-tally/">voting tally board</a> to the new race, and publishes the next eviction result page in this series after the fourth eviction.</p>`),
     storySection("Keep Reading", "More PBB Collab 3.0 on VisitBest", `
@@ -20498,7 +20897,7 @@ function renderPbb3ThirdEvictionProfiles(poll) {
   return storySection(
     "The Six Nominees, Profiled",
     "Two evicted on Day 50, four survived — eighteen housemates remain",
-    renderPbb3ProfileBlocks(poll, people, "the third eviction was held on Saturday 12 December 2026 — Raheel Bhyria (27.38%) and Shea Valerio (24.57%) were evicted, and the next nominations follow on Sunday 13 December. This page's Open Poll is fan sentiment only."),
+    renderPbb3ProfileBlocks(poll, people, "the third eviction was held on Saturday 12 December 2026 — Raheel Bhyria (27.38%) and Shea Valerio (24.57%) were evicted, and Daniela and Ronnie were later evicted on 19 December, with Ahtisa and Andre entering on 20 December (18 remain). This page's Open Poll is fan sentiment only."),
   );
 }
 
@@ -20510,7 +20909,7 @@ function renderPbb3ThirdEvictionFaq() {
     ["Who nominated Raheel Bhyria and Shea Valerio?", "The show announces each housemate's nomination points total and the reasons given on air, but it does not publish a ballot-by-ballot record of who gave points to whom. Raheel received 3 points from his Kapuso teammates and Shea 6 from her Kapamilya teammates at the nominations on Sunday 6 December 2026."],
     ["Why were two housemates evicted?", "The Collab format evicts one housemate from each network team in every round: housemates nominate within their own team, the public votes to save within each team on the Maya app, and the lowest-supported Kapuso and Kapamilya nominees both leave. All three evictions this season have been double evictions."],
     ["How many housemates are left in PBB Collab 3.0?", "Eighteen of the original 24. Six have been evicted: Calix Esguerra and Ethan Benares (14 November), Cianne Dominguez and Nicole Fortuna (21 November), and Raheel Bhyria and Shea Valerio (12 December 2026)."],
-    ["When are the next nominations and eviction?", "The next nominations follow on Sunday 13 December 2026, the day after the 3rd eviction. The fourth eviction is scheduled for Saturday 19 December 2026. The season's finale date has not been announced."],
+    ["When are the next nominations and eviction?", "The 4th nominations were on Sunday 13 December 2026 and Daniela Stranner and Ronnie Pasamba were evicted on Saturday 19 December. Ahtisa Manalo and Andre Flores entered on 20 December, 18 housemates remain, and the finale date has not been announced."],
     ["Sino ang na-evict sa 3rd eviction ng PBB Collab 3.0?", "Sina Raheel Bhyria (Kapuso, 27.38% ng vote to save) at Shea Valerio (Kapamilya, 24.57%) ang na-evict noong Sabado, 12 Disyembre 2026 (Day 50). Ligtas sina Mikee Quintos, Bela Arcal, Race Matias at Lorelaine Sañosa, at labing-walo na lang ang natitira sa Bahay ni Kuya."],
     ["Is the poll on this page the official vote?", "No. The poll on this page is VisitBest's Open Poll, published for audience sentiment only; it is not affiliated with ABS-CBN, GMA Network, Pinoy Big Brother or Maya, and votes cast here do not count in the show. The official vote-to-save is cast in the Maya app at ₱1.00 per vote."],
   ]);
@@ -36740,7 +37139,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsProfiles(poll) : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallySections() : ""}${poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsSections() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionSections() : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubSections() : ""}${poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsSections() : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsSections() : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionSections() : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionProfiles(poll) : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerSections() : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerProfiles(poll) : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingSections() : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingProfiles(poll) : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionSections() : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubSections() : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionSections() : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionProfiles(poll) : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionSections() : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionProfiles(poll) : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Sections() : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Profiles(poll) : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Sections() : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Profiles(poll) : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingSections() : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingProfiles(poll) : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsSections() : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubSections() : ""}${poll.slug === "gran-hermano-chile-3" ? renderGhcl3Profiles(poll) : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Sections() : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Profiles(poll) : ""}${poll.slug === "im-a-celebrity-26-winner" ? renderIac26Sections() : ""}${poll.slug === "im-a-celebrity-26-winner" ? renderIac26Profiles(poll) : ""}${poll.slug === "the-voice-30-winner" ? renderVoice30Sections() : ""}${poll.slug === "the-voice-30-winner" ? renderVoice30Profiles(poll) : ""}${poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Sections() : ""}${poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Profiles(poll) : ""}${poll.slug === "big-brother-australia-winners" ? renderBbauwSections() : ""}${poll.slug === "big-brother-australia-winners" ? renderBbauwProfiles(poll) : ""}${poll.slug === "big-brother-portugal-winners" ? renderBbptwSections() : ""}${poll.slug === "big-brother-portugal-winners" ? renderBbptwProfiles(poll) : ""}${poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywSections() : ""}${poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywProfiles(poll) : ""}${poll.slug === "big-brother-mzansi-winners" ? renderBbmzwSections() : ""}${poll.slug === "big-brother-mzansi-winners" ? renderBbmzwProfiles(poll) : ""}${poll.slug === "big-brother-brasil-winners" ? renderBbbwSections() : ""}${poll.slug === "big-brother-brasil-winners" ? renderBbbwProfiles(poll) : ""}${poll.slug === "big-brother-brasil-27" ? renderBbb27Sections() : ""}${poll.slug === "big-brother-brasil-27" ? renderBbb27Profiles(poll) : ""}${poll.slug === "vidbir-2027" ? renderVidbir27HubSections() : ""}${poll.slug === "vidbir-2027" ? renderVidbir27HubProfiles(poll) : ""}${poll.slug === "mr-trot-4" ? renderMrtrot4Sections() : ""}${poll.slug === "mr-trot-4" ? renderMrtrot4Profiles(poll) : ""}${poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Sections() : ""}${poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Profiles(poll) : ""}${poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsSections() : ""}${poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10CastProfiles(poll) : ""}${poll.slug === "star-academy-14" ? renderSa14HubSections() : ""}${poll.slug === "star-academy-14" ? renderSa14HubProfiles(poll) : ""}${poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantSections() : ""}${poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantProfiles(poll) : ""}${poll.slug === "star-academy-14-voting" ? renderSa14VotingSections() : ""}${poll.slug === "star-academy-14-voting" ? renderSa14VotingProfiles(poll) : ""}${poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsSections() : ""}${poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsProfiles(poll) : ""}${poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsSections() : ""}${poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsProfiles(poll) : ""}${poll.slug === "iifa-2027" ? renderIifa27HubSections() : ""}${poll.slug === "iifa-2027" ? renderIifa27HubProfiles(poll) : ""}${poll.slug === "iifa-2027-voting" ? renderIifa27VotingSections() : ""}${poll.slug === "iifa-2027-voting" ? renderIifa27VotingProfiles(poll) : ""}${poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionSections() : ""}${poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionProfiles(poll) : ""}${poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesSections() : ""}${poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesProfiles(poll) : ""}${renderP600Sections(poll)}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsProfiles(poll) : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallySections() : ""}${poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsSections() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionSections() : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubSections() : ""}${poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsSections() : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsSections() : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionSections() : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionProfiles(poll) : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerSections() : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerProfiles(poll) : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingSections() : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingProfiles(poll) : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionSections() : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubSections() : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionSections() : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionProfiles(poll) : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionSections() : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionProfiles(poll) : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Sections() : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Profiles(poll) : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Sections() : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Profiles(poll) : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingSections() : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingProfiles(poll) : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsSections() : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubSections() : ""}${poll.slug === "gran-hermano-chile-3" ? renderGhcl3Profiles(poll) : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Sections() : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Profiles(poll) : ""}${poll.slug === "im-a-celebrity-26-winner" ? renderIac26Sections() : ""}${poll.slug === "im-a-celebrity-26-winner" ? renderIac26Profiles(poll) : ""}${poll.slug === "the-voice-30-winner" ? renderVoice30Sections() : ""}${poll.slug === "the-voice-30-winner" ? renderVoice30Profiles(poll) : ""}${poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Sections() : ""}${poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Profiles(poll) : ""}${poll.slug === "big-brother-australia-winners" ? renderBbauwSections() : ""}${poll.slug === "big-brother-australia-winners" ? renderBbauwProfiles(poll) : ""}${poll.slug === "big-brother-portugal-winners" ? renderBbptwSections() : ""}${poll.slug === "big-brother-portugal-winners" ? renderBbptwProfiles(poll) : ""}${poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywSections() : ""}${poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywProfiles(poll) : ""}${poll.slug === "big-brother-mzansi-winners" ? renderBbmzwSections() : ""}${poll.slug === "big-brother-mzansi-winners" ? renderBbmzwProfiles(poll) : ""}${poll.slug === "big-brother-brasil-winners" ? renderBbbwSections() : ""}${poll.slug === "big-brother-brasil-winners" ? renderBbbwProfiles(poll) : ""}${poll.slug === "big-brother-brasil-27" ? renderBbb27Sections() : ""}${poll.slug === "big-brother-brasil-27" ? renderBbb27Profiles(poll) : ""}${poll.slug === "vidbir-2027" ? renderVidbir27HubSections() : ""}${poll.slug === "vidbir-2027" ? renderVidbir27HubProfiles(poll) : ""}${poll.slug === "mr-trot-4" ? renderMrtrot4Sections() : ""}${poll.slug === "mr-trot-4" ? renderMrtrot4Profiles(poll) : ""}${poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Sections() : ""}${poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Profiles(poll) : ""}${poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsSections() : ""}${poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10CastProfiles(poll) : ""}${poll.slug === "star-academy-14" ? renderSa14HubSections() : ""}${poll.slug === "star-academy-14" ? renderSa14HubProfiles(poll) : ""}${poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantSections() : ""}${poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantProfiles(poll) : ""}${poll.slug === "star-academy-14-voting" ? renderSa14VotingSections() : ""}${poll.slug === "star-academy-14-voting" ? renderSa14VotingProfiles(poll) : ""}${poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsSections() : ""}${poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsProfiles(poll) : ""}${poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsSections() : ""}${poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsProfiles(poll) : ""}${poll.slug === "iifa-2027" ? renderIifa27HubSections() : ""}${poll.slug === "iifa-2027" ? renderIifa27HubProfiles(poll) : ""}${poll.slug === "iifa-2027-voting" ? renderIifa27VotingSections() : ""}${poll.slug === "iifa-2027-voting" ? renderIifa27VotingProfiles(poll) : ""}${poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionSections() : ""}${poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionProfiles(poll) : ""}${poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesSections() : ""}${poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesProfiles(poll) : ""}${renderP664Update(poll)}${renderP664Sections(poll)}${renderP600Sections(poll)}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -36768,7 +37167,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP652Faq(poll) || renderP649Faq(poll) || renderP641Faq(poll) || renderP625Faq(poll) || renderP620Faq(poll) || renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP664Faq(poll) || renderP652Faq(poll) || renderP649Faq(poll) || renderP641Faq(poll) || renderP625Faq(poll) || renderP620Faq(poll) || renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
   </div>
   `;
 }
