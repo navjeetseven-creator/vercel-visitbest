@@ -1262,6 +1262,63 @@ function enhanceDirectoryPage(html, slug) {
   return VB670_STYLE + out;
 }
 
+// Pack 675 (22 Dec 2026): 20 old articles rewritten in posts.json.
+// Posts render through localizeHtml, which strips <script>/<style>, so the
+// seeded Open Poll in post content is a plain astro-poll list; this enhancer
+// (build-side, script survives) turns it into tally cards with the listing's
+// real image or a name-band tile, then enhanceDirectoryPage adds the
+// full-width quick-answer table + name-band CSS (VB670_STYLE).
+const PACK675_SLUGS = new Set([
+  "epc-companies-in-chennai", "it-staffing-companies-in-usa", "90s-actresses",
+  "best-construction-companies-in-gurgaon", "pharmaceutical-companies-at-bangalore",
+  "best-ac-brands-in-india", "best-watch-brands-in-india", "best-shirt-brands-in-india",
+  "cattle-breeds", "black-sand-beaches", "best-pets-to-keep-at-home",
+  "canine-species", "cat-breeds", "biggest-libraries-in-the-world",
+  "best-moisturizers-for-dry-skin-in-india", "epc-companies-in-india",
+  "best-hair-straighteners-in-india", "top-electrical-companies-in-india",
+  "highest-tax-paying-companies-in-india", "best-tiles-brands-in-india",
+]);
+function pack675Enhance(html, slug) {
+  if (!PACK675_SLUGS.has(slug)) return html;
+  const decode = (t) => String(t || "")
+    .replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"')
+    .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+  const esc = (t) => decode(t).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+  // Listing short name -> its real image (first h2 section match wins).
+  const imgByName = new Map();
+  for (const m of html.matchAll(/<h2>(?:\d+\.\s*)?([^<]+)<\/h2>([\s\S]*?)(?=<h2>|$)/g)) {
+    const full = decode(m[1].trim());
+    const short = full.replace(/\([^)]*\)/g, "").split(" — ")[0].split(" / ")[0].trim();
+    const img = m[2].slice(0, 2500).match(/<img[^>]+src="([^"]+)"[^>]*alt="([^"]*)"/);
+    if (img && !imgByName.has(short)) imgByName.set(short, { src: img[1], alt: decode(img[2]) });
+  }
+  let out = html.replace(/<ul class="astro-poll">([\s\S]*?)<\/ul>/, (whole, items) => {
+    const opts = [...items.matchAll(/<li><button type="button" data-vote="([^"]+)">[^<]*<\/button> <span data-count="[^"]+">([\d,]+)<\/span><\/li>/g)]
+      .map((m) => ({ name: decode(m[1]), count: Number(m[2].replace(/,/g, "")) }));
+    if (!opts.length) return whole;
+    const total = opts.reduce((a, o) => a + o.count, 0);
+    const cards = opts.map((o) => {
+      const pct = total ? (o.count / total) * 100 : 0;
+      const initials = o.name.replace(/[^A-Za-z ]/g, " ").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase() || "VB";
+      const pic = imgByName.get(o.name);
+      const media = pic
+        ? `<img class="vb-poll-img" src="${pic.src}" alt="${esc(pic.alt || o.name)}" loading="lazy" decoding="async">`
+        : `<span class="vb-poll-nameband" aria-hidden="true"><strong>${initials}</strong><small>${esc(o.name.split(",")[0])}</small></span>`;
+      return `<div class="vb-poll-card" data-poll-card="${esc(o.name)}">${media}<div class="vb-poll-main"><div class="vb-poll-row"><strong>${esc(o.name)}</strong><span class="vb-poll-pct" data-poll-pct>${pct.toFixed(1)}%</span></div><div class="vb-poll-bar"><span data-poll-bar style="width:${pct.toFixed(1)}%"></span></div><div class="vb-poll-row vb-poll-sub"><span><span data-count="${esc(o.name)}">${o.count.toLocaleString("en-IN")}</span> votes</span><button type="button" class="vb-poll-vote" data-vote="${esc(o.name)}">Vote</button></div></div></div>`;
+    }).join("");
+    const script = `<script>(function(){var k="vb-poll-${slug}";var root=document.currentScript.previousElementSibling;function render(){var cards=[].slice.call(root.querySelectorAll("[data-poll-card]"));var total=cards.reduce(function(a,c){return a+parseInt(c.querySelector("[data-count]").textContent.replace(/,/g,""),10)},0);cards.forEach(function(c){var n=parseInt(c.querySelector("[data-count]").textContent.replace(/,/g,""),10);var pct=total?n/total*100:0;c.querySelector("[data-poll-pct]").textContent=pct.toFixed(1)+"%";c.querySelector("[data-poll-bar]").style.width=pct.toFixed(1)+"%";});}function apply(v){if(!v)return;var c=root.querySelector('[data-poll-card="'+v+'"]');if(!c)return;var s=c.querySelector("[data-count]");s.textContent=(parseInt(s.textContent.replace(/,/g,""),10)+1).toLocaleString("en-IN");c.classList.add("vb-voted");root.querySelectorAll("[data-vote]").forEach(function(b){b.disabled=true;if(b.dataset.vote===v)b.textContent="Voted ✓";});render();}apply(localStorage.getItem(k));root.querySelectorAll("[data-vote]").forEach(function(b){b.onclick=function(){if(localStorage.getItem(k))return;localStorage.setItem(k,b.dataset.vote);apply(b.dataset.vote);};});})();</script>`;
+    return `<div class="vb-poll">${cards}</div>${script}`;
+  });
+  // localizeHtml wraps tables in .table-scroll; unwrap the quick-answer one
+  // so enhanceDirectoryPage can give it the full-width vb-quick-table layout.
+  out = out.replace(/(<h2>Quick answer<\/h2>)<div class="table-scroll">(<table>[\s\S]*?<\/table>)<\/div>/, "$1$2");
+  out = enhanceDirectoryPage(out, slug);
+  // Directory CSS keeps the 4th column nowrap (phone); these tables' 4th
+  // column is text, so allow wrapping. Phone cells keep .vb-phone-line.
+  out += `<style>.vb-quick-table td:nth-child(4){white-space:normal}</style>`;
+  return out;
+}
+
 // Pack 629 (17 Dec 2026): astrologer + guest-post pages in site search (both indexes).
 // Pack 667 (22 Dec 2026): bus hub + all 191 routes and PBB pages were missing
 // from the embedded /search/ index (search-index.json had PBB via bbPolls but
@@ -1507,7 +1564,7 @@ await writeRoute("/", renderHome());
 for (const item of posts) {
   const title = decodeEntities(item.title?.rendered);
   const category = taxonomyLabel(item)[0] || "Guide";
-  await writeRoute(urlFor(item.slug), renderArticle({ slug: item.slug, title, summary: item.excerpt?.rendered || item.content?.rendered, html: localizeHtml(item.content?.rendered || ""), datePublished: item.date, dateModified: item.modified, category, image: itemImage(item) }));
+  await writeRoute(urlFor(item.slug), renderArticle({ slug: item.slug, title, summary: item.excerpt?.rendered || item.content?.rendered, html: pack675Enhance(localizeHtml(item.content?.rendered || ""), item.slug), datePublished: item.date, dateModified: item.modified, category, image: itemImage(item) }));
 }
 
 for (const page of pages) {
