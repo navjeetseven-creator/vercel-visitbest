@@ -64,8 +64,10 @@
     const params = new URLSearchParams(window.location.search);
     const renderResults = function (value) {
       const term = value.trim().toLowerCase();
+      const tokens = term.split(/\s+/).filter(Boolean);
       const matches = term ? index.filter(function (item) {
-        return [item.title, item.summary, item.category].join(' ').toLowerCase().includes(term);
+        const haystack = [item.title, item.summary, item.category, item.href].join(' ').toLowerCase();
+        return haystack.includes(term) || tokens.every(function (token) { return haystack.includes(token); });
       }).slice(0, 80) : index.slice(0, 12);
       if (count) count.textContent = term ? (matches.length + ' result' + (matches.length === 1 ? '' : 's')) : 'Showing the latest 12 guides';
       if (!results) return;
