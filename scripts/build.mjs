@@ -959,7 +959,7 @@ function renderHome() {
 // email_click har jagah (live par Cloudflare cf_email protection
 // mailto ko rewrite karta hai, isliye audit me mailto 0 dikha).
 // Saath me multi-number tel:/wa.me concatenation bug fix (pehla number).
-const VB670_STYLE = `<style>.article-layout:has(.vb-quick-wrap){grid-template-columns:minmax(0,1fr)}.article-layout:has(.vb-quick-wrap) .toc-card{display:none}.vb-poll{display:grid;gap:.7rem;margin:1rem 0}.vb-poll-card{display:flex;gap:.9rem;align-items:center;background:#fffdf7;border:1px solid #e8ddc8;border-radius:14px;padding:.8rem 1rem;box-shadow:0 1px 4px rgba(36,51,79,.06)}.vb-poll .vb-poll-img{flex:0 0 88px;width:88px;height:88px;max-width:88px;max-height:88px;object-fit:contain;background:#fff8f1;border:1px solid #e8ddc8;border-radius:14px;margin:0;padding:4px;box-sizing:border-box}.vb-poll-nameband{flex:0 0 88px;width:88px;height:88px;border-radius:14px;background:linear-gradient(135deg,#24334f,#7b2d8b);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;text-align:center;padding:.4rem;box-sizing:border-box}.vb-poll-nameband strong{font-size:1.35rem;line-height:1}.vb-poll-nameband small{font-size:.58rem;line-height:1.15;opacity:.92;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.vb-poll-main{flex:1;min-width:0}.vb-poll-row{display:flex;justify-content:space-between;gap:1rem;align-items:center}.vb-poll-pct{font-weight:800;color:#24334f}.vb-poll-bar{height:10px;background:#f0e8d8;border-radius:99px;overflow:hidden;margin:.45rem 0}.vb-poll-bar span{display:block;height:100%;background:linear-gradient(90deg,#d9a441,#24334f);border-radius:99px;transition:width .4s}.vb-poll-sub{font-size:.88rem;color:#5b6472}.vb-poll-vote{border:0;border-radius:99px;background:#24334f;color:#fff;font-weight:700;padding:.45rem 1.1rem;cursor:pointer}.vb-poll-vote[disabled]{background:#b9c0cc;cursor:default}.vb-poll-card.vb-voted{outline:2px solid #d9a441}.vb-nameband-tile{min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;background:linear-gradient(135deg,#24334f,#7b2d8b);color:#fff;border-radius:12px;padding:24px 16px;text-align:center;box-sizing:border-box}.vb-nameband-tile strong{font-size:2.2rem;line-height:1;letter-spacing:.04em}.vb-nameband-tile span{font-size:1.15rem;font-weight:700;line-height:1.3}.vb-quick-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.25rem 0;border:1px solid #d9dee4;border-radius:14px;background:#fff;box-shadow:0 6px 24px rgba(36,51,79,.07);width:100%}.prose table.vb-quick-table{width:100%;min-width:880px;table-layout:fixed;border-collapse:separate;border-spacing:0;margin:0;font-size:.95rem;line-height:1.45}.vb-quick-table thead th{background:#24334f;color:#fff;text-align:left;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;padding:.85rem .9rem;border:0}.vb-quick-table th,.vb-quick-table td{padding:.8rem .9rem;vertical-align:top;overflow-wrap:break-word;word-break:normal;border-bottom:1px solid #e8eaed}.vb-quick-table tbody tr:nth-child(even)>td{background:#f7f9fc}.vb-quick-table tbody tr:hover>td{background:#fdf6ec}.vb-quick-table tbody tr:last-child>td{border-bottom:0}.vb-quick-table td:first-child{font-weight:800;color:#24334f;text-align:center}.vb-quick-table td:nth-child(2) strong{color:#17253e}.vb-quick-table td:nth-child(4){white-space:nowrap;font-weight:600;color:#17253e}.vb-quick-table .vb-phone-line{white-space:nowrap;display:block}@media(max-width:640px){.vb-poll .vb-poll-img,.vb-poll-nameband{flex-basis:64px;width:64px;height:64px;max-width:64px;max-height:64px}.vb-poll-nameband strong{font-size:1rem}.prose table.vb-quick-table{min-width:820px}}</style>`;
+const VB670_STYLE = `<style>.article-layout:has(.vb-quick-wrap){grid-template-columns:minmax(0,1fr)}.article-layout:has(.vb-quick-wrap) .toc-card{display:none}.vb-poll{display:grid;gap:.7rem;margin:1rem 0}.vb-poll-card{display:flex;gap:.9rem;align-items:center;background:#fffdf7;border:1px solid #e8ddc8;border-radius:14px;padding:.8rem 1rem;box-shadow:0 1px 4px rgba(36,51,79,.06)}.vb-poll .vb-poll-img{flex:0 0 88px;width:88px;height:88px;max-width:88px;max-height:88px;object-fit:contain;background:#fff8f1;border:1px solid #e8ddc8;border-radius:14px;margin:0;padding:4px;box-sizing:border-box}.vb-poll-nameband{flex:0 0 88px;width:88px;height:88px;border-radius:14px;background:linear-gradient(135deg,#24334f,#7b2d8b);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;text-align:center;padding:.4rem;box-sizing:border-box}.vb-poll-nameband strong{font-size:1.35rem;line-height:1}.vb-poll-nameband small{font-size:.58rem;line-height:1.15;opacity:.92;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.vb-poll-main{flex:1;min-width:0}.vb-poll-row{display:flex;justify-content:space-between;gap:1rem;align-items:center}.vb-poll-pct{font-weight:800;color:#24334f}.vb-poll-bar{height:10px;background:#f0e8d8;border-radius:99px;overflow:hidden;margin:.45rem 0}.vb-poll-bar span{display:block;height:100%;background:linear-gradient(90deg,#d9a441,#24334f);border-radius:99px;transition:width .4s}.vb-poll-sub{font-size:.88rem;color:#5b6472}.vb-poll-vote{border:0;border-radius:99px;background:#24334f;color:#fff;font-weight:700;padding:.45rem 1.1rem;cursor:pointer}.vb-poll-vote[disabled]{background:#b9c0cc;cursor:default}.vb-poll-card.vb-voted{outline:2px solid #d9a441}.vb-nameband-tile{min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;background:linear-gradient(135deg,#24334f,#7b2d8b);color:#fff;border-radius:12px;padding:24px 16px;text-align:center;box-sizing:border-box}.vb-nameband-tile strong{font-size:2.2rem;line-height:1;letter-spacing:.04em}.vb-nameband-tile span{font-size:1.15rem;font-weight:700;line-height:1.3}.vb-quick-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.25rem 0;border:1px solid #d9dee4;border-radius:14px;background:#fff;box-shadow:0 6px 24px rgba(36,51,79,.07);width:100%}.prose table.vb-quick-table{width:100%;min-width:880px;table-layout:fixed;border-collapse:separate;border-spacing:0;margin:0;font-size:.95rem;line-height:1.45}.vb-quick-table thead th{background:#24334f;color:#fff;text-align:left;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;padding:.85rem .9rem;border:0}.vb-quick-table th,.vb-quick-table td{padding:.8rem .9rem;vertical-align:top;overflow-wrap:break-word;word-break:normal;border-bottom:1px solid #e8eaed}.vb-quick-table tbody tr:nth-child(even)>td{background:#f7f9fc}.vb-quick-table tbody tr:hover>td{background:#fdf6ec}.vb-quick-table tbody tr:last-child>td{border-bottom:0}.vb-quick-table td:first-child{font-weight:800;color:#24334f;text-align:center}.vb-quick-table td:nth-child(2) strong{color:#17253e}.vb-quick-table td:nth-child(4){white-space:nowrap;font-weight:600;color:#17253e}.vb-quick-table .vb-phone-line{white-space:nowrap;display:block}.vb-quick-table th{white-space:nowrap}.vb-quick-table td:nth-child(2){overflow-wrap:break-word;word-break:normal;hyphens:auto}.prose table.vb-quick-table.vb-cols-6{min-width:1100px}.vb-quick-table.vb-cols-6 td:nth-child(4){white-space:normal;font-weight:400}.vb-quick-table.vb-cols-6 td:nth-child(5){white-space:nowrap;font-weight:600;color:#17253e}.vb-quick-table.vb-cols-6 td:nth-child(6){white-space:nowrap}.vb-quick-table.vb-cols-6 td:nth-child(6) a{white-space:nowrap;font-weight:700}.vb-quick-table .vb-phone-line{white-space:nowrap}@media(max-width:640px){.vb-poll .vb-poll-img,.vb-poll-nameband{flex-basis:64px;width:64px;height:64px;max-width:64px;max-height:64px}.vb-poll-nameband strong{font-size:1rem}.prose table.vb-quick-table{min-width:820px}.prose table.vb-quick-table.vb-cols-6{min-width:1020px}}</style>`;
 
 const VB670_HUB = `<section class='content-section'><h2>Best Digital Marketing &amp; IT Companies</h2>
 <p>VisitBest ka digital marketing aur IT companies hub — ek hi jagah se aap India ki SEO companies, digital marketing agencies aur industry-wise app development companies ki badi detailed lists tak pahunch sakte hain. Is hub ke neeche <strong>10 category articles</strong> hain jinme kul <strong>272 genuine listings</strong> hain, aur har listing ke saath jahan publicly available tha wahan direct phone, email, WhatsApp aur website diya gaya hai, taaki aap bina kisi middleman ke company se seedha baat kar sakein.</p>
@@ -1130,6 +1130,22 @@ function pack670Pre(html, slug) {
     const initials = clean.replace(/[^A-Za-z ]/g, " ").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase() || "VB";
     return `<div class="vb-nameband-tile" role="img" aria-label="${name}"><strong>${initials}</strong><span>${name}</span></div>`;
   });
+  // Pack 673 (22 Dec 2026): owner — kisi bhi company ke logos nahi.
+  // Upar wala rule sirf ek wrapper style pakadta tha; PG Mohali ke 20
+  // logo-*.webp alt "photo" ke saath bach gaye the. Ab koi bhi img jiska
+  // src /logo- ho ya alt "logo" par khatm ho, name-band tile banega —
+  // real photo ya name-band hi rahega, logo kabhi render nahi hoga.
+  out = out.replace(/<img src='([^']*\/logo-[^']*)' alt='([^']*)'[^>]*>/g, (whole, src, alt) => {
+    const name = alt.replace(/\s+(logo|photo)$/i, "");
+    const clean = name.replace(/&amp;/g, "&");
+    const initials = clean.replace(/[^A-Za-z ]/g, " ").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase() || "VB";
+    return `<div class="vb-nameband-tile" role="img" aria-label="${name}"><strong>${initials}</strong><span>${name}</span></div>`;
+  });
+  out = out.replace(/<img src='[^']+' alt='([^']*?) logo'[^>]*>/g, (whole, name) => {
+    const clean = name.replace(/&amp;/g, "&");
+    const initials = clean.replace(/[^A-Za-z ]/g, " ").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase() || "VB";
+    return `<div class="vb-nameband-tile" role="img" aria-label="${name}"><strong>${initials}</strong><span>${name}</span></div>`;
+  });
   // Duplicate name-band divs (IVF cards me do baar same naam band tha).
   out = out.replace(/(<div style='(?:background:#1a1a2e;color:#fff;|padding:36px)[^>]*>([^<]+)<\/div>)<div style='padding:36px[^>]*>\2<\/div>/g, "$1");
   // (1) Listing section bina blockquote -> pehle highlight se Khaas baat.
@@ -1214,12 +1230,26 @@ function enhanceDirectoryPage(html, slug) {
     return `${style}<div class="vb-poll">${cards}</div>${script}`;
   });
   // Quick-answer table: full-width wrap + colgroup spread + phone alag line
+  // Pack 673 (22 Dec 2026): colgroup pehle 5 column hard-coded tha, digital
+  // tables 6 column (# Company Best for HQ Phone Website) hain isliye
+  // Website column ko fixed layout me ~0 width milti thi aur akshar
+  // vertical squeeze ho rahe the (owner screenshot). Ab headers gin kar
+  // dynamic colgroup: 6-col digital ko Website 16% + Phone 19% nowrap,
+  // Company 22% wrap; 5-col directory pehle jaisa; hub category table
+  // alag widths. Phone column bhi header se pehchano (digital me 5th).
   out = out.replace(/(<h2[^>]*>Quick answer[\s\S]*?<\/h2>)\s*<table>([\s\S]*?)<\/table>/, (whole, head, inner) => {
+    const headers = [...inner.matchAll(/<th[^>]*>([^<]*)<\/th>/g)].map((m) => m[1].trim().toLowerCase());
+    const phoneIdx = headers.findIndex((h) => h.includes("phone"));
+    const widths = headers.length >= 6 ? [5, 22, 24, 14, 19, 16]
+      : headers.some((h) => h.includes("category")) ? [5, 30, 35, 12, 18]
+      : headers.length === 5 ? [5, 26, 27, 22, 20]
+      : headers.map(() => Math.floor(100 / Math.max(headers.length, 1)));
+    const colgroup = `<colgroup>${widths.map((w) => `<col style="width:${w}%">`).join("")}</colgroup>`;
     // Pack 670: phone column ke har number ko alag nowrap line par rakho.
     const body = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (rowWhole, rowInner) => {
       const cells = rowInner.split(/(?=<td>)/);
-      if (cells.length < 4) return rowWhole;
-      cells[3] = cells[3].replace(/<td>([\s\S]*?)<\/td>/, (cWhole, cell) => {
+      if (phoneIdx < 0 || cells.length <= phoneIdx) return rowWhole;
+      cells[phoneIdx] = cells[phoneIdx].replace(/<td>([\s\S]*?)<\/td>/, (cWhole, cell) => {
         if (!/[0-9]{5}/.test(cell) || cell.includes("<a ")) return cWhole;
         const parts = cell.split(/\s*[,/;]\s*(?=\+?[0-9])/).map((x) => x.trim()).filter(Boolean);
         if (parts.length < 2) return cWhole;
@@ -1227,7 +1257,7 @@ function enhanceDirectoryPage(html, slug) {
       });
       return `<tr>${cells.join("")}</tr>`;
     });
-    return `${head}<div class="vb-quick-wrap"><table class="vb-quick-table"><colgroup><col style="width:5%"><col style="width:24%"><col style="width:27%"><col style="width:22%"><col style="width:22%"></colgroup>${body}</table></div>`;
+    return `${head}<div class="vb-quick-wrap"><table class="vb-quick-table vb-cols-${headers.length}">${colgroup}${body}</table></div>`;
   });
   return VB670_STYLE + out;
 }
