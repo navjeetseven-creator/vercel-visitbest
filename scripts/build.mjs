@@ -610,10 +610,13 @@ function ogImageMeta(src) {
   return meta;
 }
 
-function renderPage({ title, description, canonical = "/", body, currentPath = "", schema = null, image = null }) {
+function renderPage({ title, description, canonical = "/", body, currentPath = "", schema = null, image = null, ogImage = null }) {
   const canonicalUrl = new URL(routePath(canonical), origin).href;
   const schemaTag = schema ? `<script type="application/ld+json">${jsonLd(schema)}</script>` : "";
-  const pageImageSrc = image ? (typeof image === "string" ? image : image.src) : null;
+  // Pack 659 (22 Dec 2026): X link card webp og:image nahi banata, JPG wala
+  // card turant aata hai. og/twitter ke liye alag JPG (ogImage), body figure
+  // webp hi rehta hai. Naye pages: cover ka JPG version ogImage me do.
+  const pageImageSrc = ogImage || (image ? (typeof image === "string" ? image : image.src) : null);
   const pageImageAlt = image && typeof image === "object" && image.alt ? image.alt : title;
   const ogMeta = pageImageSrc ? ogImageMeta(pageImageSrc) : null;
   const ogDims = ogMeta?.dims ? `<meta property="og:image:width" content="${ogMeta.dims[0]}"><meta property="og:image:height" content="${ogMeta.dims[1]}">` : "";
@@ -679,7 +682,7 @@ function renderAdBanner(slot = "in_content") {
   </div>`;
 }
 
-function renderArticle({ slug, title, summary, html, datePublished, dateModified, category, image, canonical = urlFor(slug), type = "article" }) {
+function renderArticle({ slug, title, summary, html, datePublished, dateModified, category, image, ogImage = null, canonical = urlFor(slug), type = "article" }) {
   const prepared = addHeadingIds(html);
   const description = truncate(summary || prepared.html);
   const titleText = decodeEntities(title);
@@ -690,7 +693,7 @@ function renderArticle({ slug, title, summary, html, datePublished, dateModified
   const figure = figureImage && figureImage.src ? `<figure class="article-figure"><img src="${figureImage.src}" alt="${escapeHtml(figureImage.alt || titleText)}" loading="eager" decoding="async">${figureImage.credit ? `<figcaption>${escapeHtml(figureImage.credit)}${figureImage.sourcePage ? ` · <a href="${figureImage.sourcePage}" rel="nofollow noopener" target="_blank">Image source</a>` : ""}</figcaption>` : ""}</figure>` : "";
   const related = renderRelated(relatedEntries(slug, category));
   const body = `${breadcrumbs([{ href: categoryHref, label: category || "Guide" }, { label: titleText }])}<div class="article-layout"><article class="article-card"><p class="eyebrow">VisitBest guide</p><h1 class="article-title">${escapeHtml(titleText)}</h1><p class="article-dek">${escapeHtml(description)}</p>${meta}${renderMobileToc(prepared.headings)}${figure}${renderAdBanner("intro")}<div class="prose">${prepared.html}</div>${renderAdBanner("outro")}${renderAuthor()}${related}</article>${renderToc(prepared.headings)}</div>`;
-  return renderPage({ title: titleText, description, canonical, currentPath: canonical, body, schema: articleSchema, image });
+  return renderPage({ title: titleText, description, canonical, currentPath: canonical, body, schema: articleSchema, image, ogImage });
 }
 
 function renderLegacyHtml(entry) {
@@ -1188,8 +1191,8 @@ for (const entry of legacyPages) {
   await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: renderLegacyHtml(entry), datePublished: buildDate, dateModified: buildDate, category: entry.category === "Site" ? null : entry.category, image: editorialImage(entry.imageCluster, entry.slug), type: entry.type === "policy" ? "page" : "article" }));
 }
 
-for (const entry of directory655Pages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceAstrologerPoll(entry.html, entry.slug), datePublished: "2026-12-21", dateModified: "2026-12-21", category: null, image: { src: `/assets/directory657/cover-${entry.slug}-657.webp`, alt: entry.title }, type: "page" })); }
-for (const entry of directory654Pages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceAstrologerPoll(entry.html, entry.slug), datePublished: "2026-12-21", dateModified: "2026-12-21", category: null, image: { src: `/assets/directory656/cover-${entry.slug}-656.webp`, alt: entry.title }, type: "page" })); }
+for (const entry of directory655Pages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceAstrologerPoll(entry.html, entry.slug), datePublished: "2026-12-21", dateModified: "2026-12-21", category: null, image: { src: `/assets/directory657/cover-${entry.slug}-657.webp`, alt: entry.title }, ogImage: `/assets/directory659/cover-${entry.slug}-659.jpg`, type: "page" })); }
+for (const entry of directory654Pages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceAstrologerPoll(entry.html, entry.slug), datePublished: "2026-12-21", dateModified: "2026-12-21", category: null, image: { src: `/assets/directory656/cover-${entry.slug}-656.webp`, alt: entry.title }, ogImage: `/assets/directory659/cover-${entry.slug}-659.jpg`, type: "page" })); }
 for (const entry of astrologerPages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceAstrologerPoll(enhanceAstrologerArticle(entry), entry.slug), datePublished: "2026-12-16", dateModified: "2026-12-17", category: null, image: { src: `/assets/astrologers/cover-${entry.slug}-v2.webp`, alt: entry.title }, type: "page" })); }
 for (const entry of guestPages) {
   await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: entry.html, datePublished: "2026-12-16", dateModified: "2026-12-17", category: null, image: null, type: "page" }));
