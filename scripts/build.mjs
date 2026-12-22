@@ -817,6 +817,8 @@ function businessFacts(item) {
   return facts;
 }
 
+// Pack 642: structured directory fields; render only present, never invent.
+function directoryContact(item){const d=item?.directory||{};const clean=v=>typeof v==="string"&&v.trim()?v.trim():null;return{website:clean(d.website),phone:clean(d.phone),email:clean(d.email),address:clean(d.address),logo:clean(d.logo)};}
 function renderBusinessDetail(item) {
   const categoryTermsForItem = taxonomyTerms(item, "business_category");
   const locationTermsForItem = taxonomyTerms(item, "business_location");
@@ -831,6 +833,8 @@ function renderBusinessDetail(item) {
   const stateTerm = cityTerm?.parent ? businessLocationById.get(String(cityTerm.parent)) : null;
   const stateName = stateTerm && stateTerm.name !== city ? stateTerm.name : "";
   const facts = businessFacts(item);
+  const contact = directoryContact(item);
+  if (contact.address && !facts.address) facts.address = contact.address;
 
   // Defensive cleanup of any residual stored-data artifact fragments.
   const aboutHtml = localizeHtml(item.content?.rendered || `<p>${escapeHtml(truncate(item.excerpt?.rendered || "Business directory profile.", 800))}</p>`)
@@ -864,7 +868,9 @@ function renderBusinessDetail(item) {
     ["Google Maps feedback", facts.rating],
     ["Listed focus", facts.descriptor],
   ].filter(([, value]) => value);
-  if (factRows.length) sections.push(`<h2>Key facts</h2><div class="table-scroll"><table class="comparison-table facts-table"><tbody>${factRows.map(([label, value]) => `<tr><th scope="row">${escapeHtml(label)}</th><td>${escapeHtml(value)}</td></tr>`).join("")}</tbody></table></div>`);
+  const contactRows=[contact.website?["Website",`<a href="${escapeHtml(contact.website)}" rel="nofollow noopener" target="_blank">${escapeHtml(contact.website.replace(/^https?:\/\//,""))}</a>`]:null,contact.phone?["Phone",`<a href="tel:${escapeHtml(contact.phone.replace(/[^+0-9]/g,""))}">${escapeHtml(contact.phone)}</a>`]:null,contact.email?["Email",`<a href="mailto:${escapeHtml(contact.email)}">${escapeHtml(contact.email)}</a>`]:null].filter(Boolean);
+  const allFactRows=[...factRows.map(([label,value])=>[label,escapeHtml(value)]),...contactRows];
+  if (allFactRows.length) sections.push(`<h2>Key facts</h2><div class="table-scroll"><table class="comparison-table facts-table"><tbody>${allFactRows.map(([label, value]) => `<tr><th scope="row">${escapeHtml(label)}</th><td>${value}</td></tr>`).join("")}</tbody></table></div>`);
 
   if (city && categoryTerm) {
     const contextBits = [];
@@ -900,10 +906,11 @@ function renderBusinessDetail(item) {
     ["Workforce", facts.workforce ? `${facts.workforce} employees (public estimate)` : null],
     ["Maps feedback", facts.rating],
   ].filter(([, value]) => value);
-  const sidebar = `<aside class="toc-card business-facts"><h2>Key facts</h2><dl class="fact-list">${sidebarRows.map(([label, value]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd></div>`).join("")}</dl><h2>On this page</h2><nav aria-label="Table of contents">${prepared.headings.map((heading) => `<a href="#${heading.id}" data-level="${heading.level}">${escapeHtml(heading.text)}</a>`).join("")}</nav></aside>`;
+  const contactSidebar=(contact.website||contact.phone||contact.email)?`<h2>Contact</h2><dl class="fact-list">${contact.website?`<div><dt>Website</dt><dd><a href="${escapeHtml(contact.website)}" rel="nofollow noopener" target="_blank">${escapeHtml(contact.website.replace(/^https?:\/\//,""))}</a></dd></div>`:""}${contact.phone?`<div><dt>Phone</dt><dd><a href="tel:${escapeHtml(contact.phone.replace(/[^+0-9]/g,""))}">${escapeHtml(contact.phone)}</a></dd></div>`:""}${contact.email?`<div><dt>Email</dt><dd><a href="mailto:${escapeHtml(contact.email)}">${escapeHtml(contact.email)}</a></dd></div>`:""}</dl>`:"";
+  const sidebar = `<aside class="toc-card business-facts"><h2>Key facts</h2><dl class="fact-list">${sidebarRows.map(([label, value]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd></div>`).join("")}</dl>${contactSidebar}<h2>On this page</h2><nav aria-label="Table of contents">${prepared.headings.map((heading) => `<a href="#${heading.id}" data-level="${heading.level}">${escapeHtml(heading.text)}</a>`).join("")}</nav></aside>`;
 
   const body = `${breadcrumbs([{ href: "/business/", label: "Business directory" }, { label: title }])}<div class="article-layout"><article class="article-card"><p class="eyebrow">Business directory profile</p><h1 class="article-title">${escapeHtml(title)}</h1><p class="article-dek">${escapeHtml(description)}</p><div class="article-meta"><span>${categoryTermsForItem.map((term) => `<a class="pill" href="/business-category/${term.slug}/">${escapeHtml(term.name)}</a>`).join(" ")}</span><span>${locationTermsForItem.map((term) => `<a href="/business-location/${term.slug}/">${escapeHtml(term.name)}</a>`).join(", ")}</span><span>Updated <strong>${escapeHtml(humanDate(item.modified || item.date))}</strong></span></div>${renderMobileToc(prepared.headings)}<div class="prose">${prepared.html}</div><div class="source-note">Directory information is compiled from public sources and should be verified with the organisation before a commercial decision.</div>${renderAuthor()}${renderAdBanner("outro")}${related}</article>${sidebar}</div>`;
-  return renderPage({ title, description, canonical: urlFor(item.slug, "/business"), currentPath: urlFor(item.slug, "/business"), body, schema: { "@context": "https://schema.org", "@type": "ProfilePage", name: title, description, url: new URL(urlFor(item.slug, "/business"), origin).href } });
+  return renderPage({ title, description, canonical: urlFor(item.slug, "/business"), currentPath: urlFor(item.slug, "/business"), body, schema: { "@context": "https://schema.org", "@type": "ProfilePage", name: title, description, url: new URL(urlFor(item.slug, "/business"), origin).href, mainEntity: { "@type": "Organization", name: title, ...(contact.website?{url:contact.website,sameAs:[contact.website]}:{}), ...(contact.phone?{telephone:contact.phone}:{}), ...(contact.email?{email:contact.email}:{}), ...(contact.address?{address:contact.address}:{}) } } });
 }
 
 function renderHome() {
