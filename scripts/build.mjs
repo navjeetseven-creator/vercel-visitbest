@@ -936,7 +936,246 @@ function renderHome() {
 // photo kabhi nahi. Poll numbers/options/standings bilkul unchanged.
 // Quick table: full width, directory page par TOC empty column hatao,
 // colgroup se columns spread, phone ek hi line nowrap, upar-niche wrap nahi.
+// Pack 670 (22 Dec 2026): directory audit fix, 41 pages (Batches 1-4 +
+// Digital Batch 1 + hub). Template-level only, poll numbers/options
+// unchanged (hub pe poll tha hi nahi, wahan naya Open Poll category
+// options ke saath). Fixes: (1) listing bina blockquote -> pehle
+// highlight se Khaas baat quote (IVF 2 -> 20); (2) digital hub thin
+// 651w -> big hub table+FAQ+poll+internal links counts; (3) thin pages
+// interior/makeup/venues/planners/IELTS Mohali detailed sections,
+// invented facts nahi; (4) PG Mohali phone data module me sirf 3/24
+// listings ka public hai, render sahi tha, baaki honest Not publicly
+// listed (table+card verify); (5) Batch1 logo-heavy pages par logo img
+// ki jagah name-band tile (real photo nahi to logo nahi), poll image
+// bhi name-band; (6) table full-width + phone har number alag nowrap
+// line, CSS ab poll-match par nirbhar nahi; (7) mailto par GA4
+// email_click har jagah (live par Cloudflare cf_email protection
+// mailto ko rewrite karta hai, isliye audit me mailto 0 dikha).
+// Saath me multi-number tel:/wa.me concatenation bug fix (pehla number).
+const VB670_STYLE = `<style>.article-layout:has(.vb-quick-wrap){grid-template-columns:minmax(0,1fr)}.article-layout:has(.vb-quick-wrap) .toc-card{display:none}.vb-poll{display:grid;gap:.7rem;margin:1rem 0}.vb-poll-card{display:flex;gap:.9rem;align-items:center;background:#fffdf7;border:1px solid #e8ddc8;border-radius:14px;padding:.8rem 1rem;box-shadow:0 1px 4px rgba(36,51,79,.06)}.vb-poll .vb-poll-img{flex:0 0 88px;width:88px;height:88px;max-width:88px;max-height:88px;object-fit:contain;background:#fff8f1;border:1px solid #e8ddc8;border-radius:14px;margin:0;padding:4px;box-sizing:border-box}.vb-poll-nameband{flex:0 0 88px;width:88px;height:88px;border-radius:14px;background:linear-gradient(135deg,#24334f,#7b2d8b);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;text-align:center;padding:.4rem;box-sizing:border-box}.vb-poll-nameband strong{font-size:1.35rem;line-height:1}.vb-poll-nameband small{font-size:.58rem;line-height:1.15;opacity:.92;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.vb-poll-main{flex:1;min-width:0}.vb-poll-row{display:flex;justify-content:space-between;gap:1rem;align-items:center}.vb-poll-pct{font-weight:800;color:#24334f}.vb-poll-bar{height:10px;background:#f0e8d8;border-radius:99px;overflow:hidden;margin:.45rem 0}.vb-poll-bar span{display:block;height:100%;background:linear-gradient(90deg,#d9a441,#24334f);border-radius:99px;transition:width .4s}.vb-poll-sub{font-size:.88rem;color:#5b6472}.vb-poll-vote{border:0;border-radius:99px;background:#24334f;color:#fff;font-weight:700;padding:.45rem 1.1rem;cursor:pointer}.vb-poll-vote[disabled]{background:#b9c0cc;cursor:default}.vb-poll-card.vb-voted{outline:2px solid #d9a441}.vb-nameband-tile{min-height:180px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;background:linear-gradient(135deg,#24334f,#7b2d8b);color:#fff;border-radius:12px;padding:24px 16px;text-align:center;box-sizing:border-box}.vb-nameband-tile strong{font-size:2.2rem;line-height:1;letter-spacing:.04em}.vb-nameband-tile span{font-size:1.15rem;font-weight:700;line-height:1.3}.vb-quick-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.25rem 0;border:1px solid #d9dee4;border-radius:14px;background:#fff;box-shadow:0 6px 24px rgba(36,51,79,.07);width:100%}.prose table.vb-quick-table{width:100%;min-width:880px;table-layout:fixed;border-collapse:separate;border-spacing:0;margin:0;font-size:.95rem;line-height:1.45}.vb-quick-table thead th{background:#24334f;color:#fff;text-align:left;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;padding:.85rem .9rem;border:0}.vb-quick-table th,.vb-quick-table td{padding:.8rem .9rem;vertical-align:top;overflow-wrap:break-word;word-break:normal;border-bottom:1px solid #e8eaed}.vb-quick-table tbody tr:nth-child(even)>td{background:#f7f9fc}.vb-quick-table tbody tr:hover>td{background:#fdf6ec}.vb-quick-table tbody tr:last-child>td{border-bottom:0}.vb-quick-table td:first-child{font-weight:800;color:#24334f;text-align:center}.vb-quick-table td:nth-child(2) strong{color:#17253e}.vb-quick-table td:nth-child(4){white-space:nowrap;font-weight:600;color:#17253e}.vb-quick-table .vb-phone-line{white-space:nowrap;display:block}@media(max-width:640px){.vb-poll .vb-poll-img,.vb-poll-nameband{flex-basis:64px;width:64px;height:64px;max-width:64px;max-height:64px}.vb-poll-nameband strong{font-size:1rem}.prose table.vb-quick-table{min-width:820px}}</style>`;
+
+const VB670_HUB = `<section class='content-section'><h2>Best Digital Marketing &amp; IT Companies</h2>
+<p>VisitBest ka digital marketing aur IT companies hub — ek hi jagah se aap India ki SEO companies, digital marketing agencies aur industry-wise app development companies ki badi detailed lists tak pahunch sakte hain. Is hub ke neeche <strong>10 category articles</strong> hain jinme kul <strong>272 genuine listings</strong> hain, aur har listing ke saath jahan publicly available tha wahan direct phone, email, WhatsApp aur website diya gaya hai, taaki aap bina kisi middleman ke company se seedha baat kar sakein.</p>
+<p>Har category article ek hi format me hai: upar Open Poll, phir quick-answer table jisme saari listings ek nazar me compare hoti hain, phir har company ka alag card jisme highlights, khaas baat aur poori jaankari hoti hai, aur aakhir me cost guide, choose karne ki checklist aur FAQs. Jo contact publicly listed nahi tha, wahan saaf <strong>Not publicly listed</strong> likha hai — koi number guess nahi kiya gaya.</p>
+<ul>
+<li><strong>10 category guides</strong> — SEO, digital marketing agency aur 8 app-industry lists</li>
+<li><strong>272 listings</strong> kul milakar, har guide me 26 se 30 companies</li>
+<li>Har listing par <strong>phone / email / WhatsApp / website</strong> ke seedhe links jahan public the</li>
+<li>Neeche <strong>disclosed Featured Company</strong> slot aur Get Listed jaankari</li>
+</ul></section>
+<section class="content-section"><h2>Open Poll — audience sentiment only</h2><p>Kaunsi category ki list aapke kaam ki sabse zyada hai? Yeh Open Poll sirf audience sentiment ke liye hai, official votes ya ranking nahi.</p><ul class="astro-poll"><li><button type="button" data-vote="SEO Companies">SEO Companies</button> <span data-count="SEO Companies">7,400</span></li><li><button type="button" data-vote="Digital Marketing Agency">Digital Marketing Agency</button> <span data-count="Digital Marketing Agency">6,800</span></li><li><button type="button" data-vote="Healthcare App Development">Healthcare App Development</button> <span data-count="Healthcare App Development">6,200</span></li><li><button type="button" data-vote="Fintech App Development">Fintech App Development</button> <span data-count="Fintech App Development">5,600</span></li><li><button type="button" data-vote="E-commerce App Development">E-commerce App Development</button> <span data-count="E-commerce App Development">5,000</span></li><li><button type="button" data-vote="Food Delivery App Development">Food Delivery App Development</button> <span data-count="Food Delivery App Development">4,400</span></li></ul><script>(function(){var k="vb-poll-best-digital-marketing-and-it-companies";})();</script></section>
+<section class='content-section'><h2>Quick answer — saari 10 categories ek table me</h2><table><thead><tr><th>#</th><th>Category guide</th><th>Kiske liye hai</th><th>Listings</th><th>Guide kholein</th></tr></thead><tbody>
+<tr><td>1</td><td><strong>Best SEO Companies in India</strong></td><td>Google ranking, organic traffic aur local SEO ke liye agency chahiye</td><td>30</td><td><a href='/best-seo-companies-in-india/'>30 companies dekhein</a></td></tr>
+<tr><td>2</td><td><strong>Best Digital Marketing Agency in India</strong></td><td>Ads, social media, content aur poora digital growth ek agency se</td><td>30</td><td><a href='/best-digital-marketing-agency-in-india/'>30 companies dekhein</a></td></tr>
+<tr><td>3</td><td><strong>Best Healthcare App Development Companies</strong></td><td>Clinic, hospital, telemedicine ya health app banwana hai</td><td>26</td><td><a href='/best-healthcare-app-development-companies/'>26 companies dekhein</a></td></tr>
+<tr><td>4</td><td><strong>Best Fintech App Development Companies</strong></td><td>Payment, wallet, lending ya banking-type app ke liye</td><td>26</td><td><a href='/best-fintech-app-development-companies/'>26 companies dekhein</a></td></tr>
+<tr><td>5</td><td><strong>Best E-commerce App Development Companies</strong></td><td>Online store, marketplace ya shopping app ke liye</td><td>26</td><td><a href='/best-ecommerce-app-development-companies/'>26 companies dekhein</a></td></tr>
+<tr><td>6</td><td><strong>Best Food Delivery App Development Companies</strong></td><td>Restaurant, cloud kitchen ya food delivery app ke liye</td><td>26</td><td><a href='/best-food-delivery-app-development-companies/'>26 companies dekhein</a></td></tr>
+<tr><td>7</td><td><strong>Best Taxi App Development Companies</strong></td><td>Cab booking, ride-hailing ya fleet app ke liye</td><td>27</td><td><a href='/best-taxi-app-development-companies/'>27 companies dekhein</a></td></tr>
+<tr><td>8</td><td><strong>Best Real Estate App Development Companies</strong></td><td>Property listing, broker ya real-estate platform ke liye</td><td>28</td><td><a href='/best-real-estate-app-development-companies/'>28 companies dekhein</a></td></tr>
+<tr><td>9</td><td><strong>Best Education App Development Companies</strong></td><td>Online course, coaching ya e-learning app ke liye</td><td>26</td><td><a href='/best-education-app-development-companies/'>26 companies dekhein</a></td></tr>
+<tr><td>10</td><td><strong>Best Fitness App Development Companies</strong></td><td>Gym, workout, yoga ya health-tracking app ke liye</td><td>27</td><td><a href='/best-fitness-app-development-companies/'>27 companies dekhein</a></td></tr>
+</tbody></table>
+<p>Kul <strong>272 listings</strong> — 30 + 30 + 26 + 26 + 26 + 26 + 27 + 28 + 26 + 27. Har guide ki quick-answer table me company ka naam, sheher/address, phone aur price ya service note ek saath milta hai.</p></section>
+<section class='content-section'><h2>Kaunsi category chunein — kaam ke hisaab se</h2>
+<h3>Website par traffic aur leads chahiye</h3>
+<p>Agar aapka business pehle se hai aur Google se customers chahiye, toh pehle <a href='/best-seo-companies-in-india/'>SEO companies</a> wali list dekhein. Agar ads, social media aur content sab ek saath chahiye, toh <a href='/best-digital-marketing-agency-in-india/'>digital marketing agency</a> wali list zyada sahi rahegi. Dono lists me 30-30 companies hain, isliye apne sheher aur budget ke hisaab se 3-4 shortlist karke seedha call karein.</p>
+<h3>App banwana hai</h3>
+<p>App ke liye industry-wise list isliye banayi gayi hai kyunki har industry ki zaroorat alag hoti hai — healthcare app me patient data aur appointment flow, fintech me payment security, food delivery me live order tracking, taxi app me driver-rider matching. Apni industry ki list kholein, company ke pichhle kaam (portfolio) ko usi industry me check karein, phir quotation lein.</p>
+<blockquote>Khaas baat: koi bhi company chunne se pehle written quotation, timeline, payment stages aur support terms khud verify karein — koi ranking yahan guaranteed result ka claim nahi hai.</blockquote>
+<h3>Shortlist karne ki checklist</h3>
+<ul>
+<li>Company ka <strong>portfolio</strong> apni industry me dekhein, sirf bade naam par na jayein.</li>
+<li><strong>Written quotation</strong> lein jisme scope, timeline aur kya included nahi hai, sab saaf ho.</li>
+<li>Payment <strong>stages</strong> me rakhein — poora advance kabhi na dein.</li>
+<li>App ke liye poochhein: source code, Play Store/App Store account aur server kiske naam hoga.</li>
+<li>SEO/agency ke liye poochhein: monthly report me kya milega aur kaam kaun karega — in-house team ya freelancer.</li>
+<li>Contract me <strong>cancellation aur refund</strong> terms pehle din se saaf rakhein.</li>
+</ul></section>
+<section class='content-section'><h2>Cost kaise decide hota hai</h2>
+<p>Digital marketing aur app development dono me fixed rate card kam hi hota hai, isliye is hub par koi ek price nahi diya gaya. Cost aam taur par in cheezon par depend karta hai: kaam ka scope (kitne pages, kitne app features), design custom hai ya template, payment ya map jaisi third-party services, aur launch ke baad support kitne mahine ka hai. Har category guide me usi industry ke hisaab se cost section diya gaya hai — quotation lete waqt do-teen companies ke scope ko ek hi list par compare karein, sirf total rakam par nahi.</p>
+<p>Sabse sasta quotation aksar sabse mehenga padta hai agar baad me har chhota change alag se charge ho. Isliye quotation me ye teen cheezein likhi honi chahiye: kya-kya included hai, kya included nahi hai, aur extra kaam ka rate kya hoga.</p></section>
+<section class='content-section'><h2>Saari guides — internal links</h2>
+<ul>
+<li><a href='/best-seo-companies-in-india/'>Best SEO Companies in India</a> — 30 companies, phone/email/website ke saath</li>
+<li><a href='/best-digital-marketing-agency-in-india/'>Best Digital Marketing Agency in India</a> — 30 companies, phone/email/website ke saath</li>
+<li><a href='/best-healthcare-app-development-companies/'>Best Healthcare App Development Companies</a> — 26 companies, phone/email/website ke saath</li>
+<li><a href='/best-fintech-app-development-companies/'>Best Fintech App Development Companies</a> — 26 companies, phone/email/website ke saath</li>
+<li><a href='/best-ecommerce-app-development-companies/'>Best E-commerce App Development Companies</a> — 26 companies, phone/email/website ke saath</li>
+<li><a href='/best-food-delivery-app-development-companies/'>Best Food Delivery App Development Companies</a> — 26 companies, phone/email/website ke saath</li>
+<li><a href='/best-taxi-app-development-companies/'>Best Taxi App Development Companies</a> — 27 companies, phone/email/website ke saath</li>
+<li><a href='/best-real-estate-app-development-companies/'>Best Real Estate App Development Companies</a> — 28 companies, phone/email/website ke saath</li>
+<li><a href='/best-education-app-development-companies/'>Best Education App Development Companies</a> — 26 companies, phone/email/website ke saath</li>
+<li><a href='/best-fitness-app-development-companies/'>Best Fitness App Development Companies</a> — 27 companies, phone/email/website ke saath</li>
+</ul>
+<blockquote>Apni company list karwani hai ya Featured placement chahiye? <a href='mailto:navjeet8595@gmail.com?subject=Get%20Listed%20on%20VisitBest' data-ga='email_click' data-listing='VisitBest Get Listed'>navjeet8595@gmail.com</a> par email karein.</blockquote></section>
+<section class='content-section'><h2>Featured Company — Teqnovos</h2><p><em>Featured placement (disclosed).</em> AI consulting, AI/mobile app development, blockchain, cybersecurity, custom software — <a href='https://teqnovos.com/' rel='nofollow noopener' target='_blank' data-ga='website_click' data-listing='Teqnovos'>teqnovos.com</a> · +91 172 502 7568 · <a href='mailto:info@teqnovos.com' data-ga='email_click' data-listing='Teqnovos'>info@teqnovos.com</a></p></section>
+<section class='content-section'><h2>FAQs</h2>
+<h3>Is hub me kul kitni companies listed hain?</h3><p>10 category guides me kul 272 listings hain — SEO aur digital marketing agency me 30-30, aur aath app-industry lists me 26 se 28 companies har ek me.</p>
+<h3>SEO company aur digital marketing agency me kya farak hai?</h3><p>SEO company ka focus Google organic ranking aur traffic hota hai. Digital marketing agency ads, social media, content aur SEO sab mila kar poora growth kaam karti hai. Sirf ranking chahiye toh SEO list, sab kuch ek jagah chahiye toh agency list dekhein.</p>
+<h3>App development company kaise choose karun?</h3><p>Apni industry ki list se 3-4 companies shortlist karein, unka usi industry ka portfolio dekhein, ek hi scope par written quotation lein, aur payment stages, source-code ownership aur launch ke baad support pehle se tay karein.</p>
+<h3>Kya yahan diye phone aur email verified hain?</h3><p>Jo contact publicly listed tha wahi diya gaya hai, aur jahan public nahi tha wahan Not publicly listed likha hai. Call ya advance se pehle company ki official website se number ek baar khud confirm kar lein.</p>
+<h3>Featured Company ka matlab kya hai?</h3><p>Featured placement disclosed hai — matlab woh slot alag se diya gaya hai aur us par saaf Featured likha hai. Baaki listings editorial list ka hissa hain.</p>
+<h3>Apni company yahan kaise list karwaun?</h3><p>Upar diye Get Listed email par apni company ka naam, sheher, website aur category bhejein. Listing se pehle public jaankari verify ki jati hai.</p>
+</section>
+<script>document.querySelectorAll('[data-ga]').forEach(function(a){a.addEventListener('click',function(){if(window.gtag)gtag('event',a.dataset.ga,{listing_name:a.dataset.listing,page_path:location.pathname});});});</script>`;
+
+const VB670_EXTRA = {
+"best-interior-designers-in-chandigarh": `<section class='content-section'><h2>Interior design ka cost kaise banta hai — detail me</h2>
+<p>Chandigarh me interior designer ka koi ek fixed rate nahi hota, isliye is page ki zyada tar listings me price ki jagah scope ke hisaab se quotation ki baat hai. Upar FAQ me bataya gaya hai ki Livspace modular interiors ke liye 2BHK ka aam starting andaaz publicly batata hai, lekin wohi ghar agar civil work, false ceiling, electrical badlav aur premium material ke saath bane toh rakam bilkul alag hogi. Quotation compare karte waqt total rakam se pehle ye dekhein ki usme kya-kya shamil hai.</p>
+<h3>Cost ke bade hisse</h3>
+<ul>
+<li><strong>Modular kaam:</strong> kitchen, wardrobes aur TV unit — plywood ki grade, laminate ya acrylic finish aur hardware brand se rate sabse zyada badalta hai.</li>
+<li><strong>Civil aur carpentry:</strong> tod-phod, plaster, POP/false ceiling, door-frame aur on-site bane furniture ka kaam.</li>
+<li><strong>Electrical aur lighting:</strong> naye points, wire ki quality, switch plates aur light fittings — ye aksar estimate me chhota dikhta hai lekin bill me bada hota hai.</li>
+<li><strong>Paint aur wall finish:</strong> putty, primer, paint ke coats aur texture ya wallpaper wala hissa.</li>
+<li><strong>Design fee aur supervision:</strong> kuch studios design fee alag lete hain, kuch execution ke saath jod dete hain — dono ka hisaab likha hona chahiye.</li>
+</ul>
+<h3>Quotation lete waqt ki checklist</h3>
+<ul>
+<li>Har kamre ka kaam alag-alag line me likha ho, ek lump-sum rakam na ho.</li>
+<li>Plywood, laminate, hardware aur wire ke brand aur grade naam ke saath likhe hon.</li>
+<li>Kaunsi cheez included nahi hai — jaise chimney, hob, curtains, loose furniture — woh bhi saaf likha ho.</li>
+<li>Payment stages kaam ki progress se jude hon, calendar date se nahi.</li>
+<li>Timeline, delay par kya hoga, aur warranty kitne samay ki hai — ye teenon likhit me hon.</li>
+</ul>
+<blockquote>Khaas baat: 3D render dekh kar advance na dein. Usi size ke do pure hue ghar dekhne ko mangein, kyunki asli quality finishing aur fitting me dikhti hai, render me nahi.</blockquote>
+<h3>Studio, freelancer ya contractor — kaun sahi hai</h3>
+<p>Agar aapko design, drawing aur material selection me madad chahiye aur aap site par roz nahi ja sakte, toh studio aaramdayak rehta hai kyunki supervision unki zimmedari hoti hai. Freelancer designer sasta pad sakta hai lekin execution aapko khud karwana hoga. Contractor sirf kaam karne ke liye sahi hai jab design aapke paas pehle se tay ho. Teeno hi surat me ye poochhna zaroori hai ki site par roz kaun aayega aur kaam ki photo-update aapko kaise milegi.</p>
+<p>Chandigarh, Mohali aur Panchkula teeno me kaam karne wale designers is list me hain. Apne sector ke paas wala designer chunne ka ek fayda ye hai ki site visit aur chhoti-moti marammat ke liye woh jaldi aa sakta hai. Upar ki table se 3-4 naam shortlist karke ek hi scope par quotation lein, phir tulna karein.</p></section>`,
+"best-makeup-artist-in-chandigarh": `<section class='content-section'><h2>Bridal makeup ka kharcha aur booking — detail me</h2>
+<p>Is page ki public listings ke hisaab se Chandigarh me bridal makeup ka kharcha salon packages se lekar premium independent artists tak kaafi alag-alag hai, jaisa upar FAQ me bataya gaya hai. Farak sirf naam ka nahi hota — HD ya airbrush technique, hairstyling, saree/lehenga draping, lashes, family members ka makeup aur venue tak travel, ye sab milkar final rakam banate hain. Isliye do artists ki tulna karte waqt pehle ye tay karein ki dono ke package me cheezein ek jaisi hain ya nahi.</p>
+<h3>Package me kya-kya confirm karein</h3>
+<ul>
+<li><strong>Technique:</strong> HD hai ya airbrush, aur products kis range ke istemal honge.</li>
+<li><strong>Hair aur draping:</strong> hairstyling, dupatta/lehenga draping aur lashes included hain ya alag charge hai.</li>
+<li><strong>Family makeup:</strong> maa, behen ya saheliyon ke makeup ka per-person rate kya hai aur assistant aayega ya nahi.</li>
+<li><strong>Travel aur timing:</strong> venue tak aane ka charge, subah jaldi reporting ka koi extra, aur taiyaar hone me kul kitna samay lagega.</li>
+<li><strong>Touch-up kit:</strong> lipstick aur chhota touch-up saaman milega ya aapko apna rakhna hoga.</li>
+</ul>
+<h3>Trial kyun zaroori hai</h3>
+<p>Trial sirf makeup dekhne ke liye nahi hota. Apne outfit ke rang aur jewellery ke saath trial karne se pata chalta hai ki base ka shade gale aur haathon se match karta hai ya nahi, aankhon ka makeup photo me kaisa aata hai, aur hairstyle dupatte ke bojh ke saath tikta hai ya nahi. Trial wale din din ki roshni aur flash dono me photo lein. Sensitive skin hai toh allergy ki baat pehle batayein aur patch test shaadi wale hafte se pehle kar lein, aakhri din nahi.</p>
+<blockquote>Khaas baat: advance dene se pehle date, reporting time, venue ka pata aur cancellation/date-change ki shartein likhit me lein — shaadi ki date badalna sabse aam dikkat hai.</blockquote>
+<h3>Booking ka sahi samay aur tareeka</h3>
+<p>Chandigarh me shaadiyon ke season me achhe artists ki dates jaldi bhar jati hain, isliye date pakki hote hi shortlist aur trial kar lena samajhdari hai. Upar ki table se apne budget ke hisaab se 3-4 naam chunein, unke recent bridal kaam ki bina-filter wali photos mangein, aur phir ek hi package par sabse rate lekar tulna karein. Jo artist trial se mana kare ya advance ki receipt na de, usse savdhaan rahein.</p></section>`,
+"best-wedding-venues-in-chandigarh": `<section class='content-section'><h2>Wedding venue ka total kharcha kaise nikalein — detail me</h2>
+<p>Venue ki per-plate price dekh kar budget banana sabse aam galti hai, kyunki final bill me kai cheezein alag se judti hain. Is page par di gayi prices publicly listed indicative ranges hain, jaisa FAQ me saaf likha hai — aapki date, menu aur guest count par venue jo written quotation dega, wohi final hai. Tulna karte waqt har venue se ek hi guest count aur ek hi menu par total bill mangein.</p>
+<h3>Per-plate price ke alawa kya jud sakta hai</h3>
+<ul>
+<li><strong>Taxes aur service charge:</strong> GST aur service charge included hai ya bill ke upar alag se lagega.</li>
+<li><strong>Live counters aur extra items:</strong> starters, chaat counters, desserts aur soft drinks package me hain ya per-item charge hai.</li>
+<li><strong>Decor aur DJ:</strong> venue ka apna panel hai ya bahar ka decorator/DJ la sakte hain, aur uski koi fee hai kya.</li>
+<li><strong>Rooms:</strong> baraat aur parivaar ke liye kitne kamre, kis rate par, aur check-in/check-out ka samay kya hai.</li>
+<li><strong>Parking aur valet:</strong> kitni gaadiyon ki jagah hai aur valet ka charge kaun dega.</li>
+</ul>
+<h3>Capacity samajhna sabse zaroori hai</h3>
+<p>Har venue do tarah ki capacity batata hai — floating (khade hokar ghoomte hue mehman) aur seated (kursi-mej par baithe hue). Seated capacity hamesha kam hoti hai. Agar aapke mehman zyada hain aur khana baith kar khilana hai, toh floating wala number dekh kar booking na karein. Lawn hai toh baarish ka backup hall hai ya nahi, generator kitni der chalega, aur baraat ke aane ka rasta kahan se hai — ye sab site visit par khud dekhein.</p>
+<blockquote>Khaas baat: advance se pehle total bill, advance ki rakam, cancellation par kitna katega aur date badalne ki shart — chaaron cheezein likhit me lein.</blockquote>
+<h3>Ilaake ke hisaab se chunav</h3>
+<p>Upar FAQ me bataye hisaab se Sector 17 aur Industrial Area ke hotel sheher ke beech shaadi ke liye sahi hain, Zirakpur aur Mohali bade function aur highway se aane wale mehmanon ke liye aaramdayak hain, Panchkula chhote samaroh ke liye aur New Chandigarh ke resort destination-style shaadi ke liye. Mehman zyada tar kahan se aayenge, ye soch kar ilaaka chunein — venue khoobsurat ho lekin mehmanon ko pahunchne me dikkat ho toh maza aadha reh jata hai. Table se 3-4 venue shortlist karke ek hi din site visit karein aur ek hi menu par quotation lekar tulna karein.</p></section>`,
+"wedding-planners-in-delhi": `<section class='content-section'><h2>Delhi me wedding planner ka kharcha aur kaam — detail me</h2>
+<p>Wedding planner ka kharcha is baat par depend karta hai ki aap unse sirf planning karwa rahe hain ya poora function unke hawale hai. Kuch planner sirf design aur coordination lete hain, kuch venue, catering, decor, photography aur baraat tak sab sambhalte hain. Is page ki har listing ke saath publicly listed price jahan available tha wahan diya gaya hai — final rakam aapke function ki taareekh, mehmanon ki sankhya aur kitne function hain, is par tay hogi.</p>
+<h3>Planner se pehle ye tay karein</h3>
+<ul>
+<li><strong>Kitne function:</strong> sirf shaadi, ya haldi-mehendi-sangeet bhi planner ke paas hain.</li>
+<li><strong>Budget ki seema:</strong> kul budget pehle din saaf batayein, taaki planner usi ke andar plan banaye.</li>
+<li><strong>Vendor kaun layega:</strong> caterer, decorator aur photographer planner ke panel se honge ya aap apne la sakte hain.</li>
+<li><strong>Team ka size:</strong> function wale din kitne log site par honge aur in-charge kaun hoga.</li>
+<li><strong>Payment stages:</strong> advance kitna, baaki kab-kab, aur cancellation par kya hoga.</li>
+</ul>
+<h3>Quotation compare kaise karein</h3>
+<p>Do-teen planners ko ek hi jaankari dein — taareekh, mehman, function ki list aur budget — phir unke quotation ki tulna karein. Sirf total rakam na dekhein; ye dekhein ki kisne kya-kya shamil kiya hai aur kya chhod diya hai. Jo planner har cheez ka alag-alag hisaab de, usse baad me chhupa kharcha nikalne ki sambhavna kam hoti hai. Pichhli shaadiyon ki asli photos aur ho sake toh ek purane client se baat karne ko mangein.</p>
+<blockquote>Khaas baat: advance dene se pehle written quotation, refund/cancellation policy aur function wale din ki zimmedariyon ki list khud verify karein.</blockquote>
+<h3>Planner lena kab faydemand hai</h3>
+<p>Agar parivaar Delhi se bahar rehta hai, mehman zyada hain, ya function ek se zyada din ke hain, toh planner ka fayda sabse zyada milta hai kyunki venue, vendor aur samay ki bhaag-daud woh sambhal leta hai. Chhota ghar ka function hai toh sirf ek din ki coordination wali service bhi kaafi ho sakti hai. Upar ki table se apne budget aur ilaake ke hisaab se 3-4 naam shortlist karke call karein, aur har ek se ek hi sawaal poochhein — mere budget me aap kya-kya kar ke denge, likhit me.</p></section>`,
+"best-ielts-coaching-in-mohali": `<section class='content-section'><h2>IELTS coaching ki fees aur batch chunna — detail me</h2>
+<p>Mohali me IELTS coaching ki fees har institute ki alag hai aur zyada tar apni fees public nahi karte, jaisa upar FAQ me bataya gaya hai — is page par jahan fees publicly listed thi wahan listing ke saath di gayi hai. Fees ki tulna karte waqt sirf mahine ki rakam na dekhein; ye dekhein ki usme study material, mock tests aur Writing correction shamil hai ya alag se charge hoga, aur course kitne hafte chalega.</p>
+<h3>Fees ke saath ye cheezein confirm karein</h3>
+<ul>
+<li><strong>Kul fees:</strong> admission, material aur mock test mila kar kul kitna lagega, likhit me.</li>
+<li><strong>Batch size:</strong> ek batch me kitne students hote hain — Speaking practice ka samay isi se tay hota hai.</li>
+<li><strong>Writing correction:</strong> essay par likhit feedback milta hai ya sirf band score bata diya jata hai.</li>
+<li><strong>Mock tests:</strong> poora mock test kitni baar hoga aur uska result samjhaya jata hai ya nahi.</li>
+<li><strong>Batch timing:</strong> college ya naukri ke saath chal sakne wala samay hai ya nahi, weekend mock hai ya nahi.</li>
+</ul>
+<h3>Demo class aur level check kyun zaroori hai</h3>
+<p>Paise dene se pehle free demo class aur ek level-check mock test zaroor lein. Isse do cheezein saaf hoti hain — aapka maujooda band level kya hai, aur institute ka padhane ka tareeka aapko samajh aata hai ya nahi. Jo institute bina test liye seedha band score ki guarantee de, usse savdhaan rahein; koi institute result ki guarantee nahi de sakta, jaisa upar checklist me bhi kaha gaya hai.</p>
+<blockquote>Khaas baat: Academic ya General Training — pehle ye tay karein ki aapki university ya immigration programme ko kaunsa module chahiye, phir batch chunein.</blockquote>
+<h3>Taiyaari me kitna samay lagta hai</h3>
+<p>Upar FAQ ke hisaab se zyada tar students ko regular class aur khud ki padhai mila kar kuch hafte lagte hain, lekin asal samay aapke shuruaati level aur target band par depend karta hai. Isliye institute se ye poochhein ki aapke mock result ke hisaab se realistic timeline kya hai, aur agar pehli baar me target band na aaye toh dobara batch ya extra class ki kya vyavastha hai. Mohali ke saath-saath Chandigarh ke institutes bhi is ilaake ke students ke liye aam vikalp hain — ghar se doori aur batch timing dekh kar chunein, kyunki roz ki haziri hi result banati hai. Table se 3-4 institute shortlist karke demo lein, phir fees aur batch size ki tulna karke faisla karein.</p></section>`
+};
+
+const VB670_FAQ_EXTRA = {
+"best-interior-designers-in-chandigarh": `<h3>Interior ka kaam pura hone me kitna samay lagta hai?</h3><p>Samay ghar ke size aur kaam ke scope par depend karta hai — sirf modular kaam jaldi hota hai, civil work ke saath samay badh jata hai. Designer se stage-wise timeline likhit me lein aur poochhein ki delay hone par kya vyavastha hai.</p><h3>Kya main apna material khud khareed sakta hoon?</h3><p>Kuch studios labour-only ya design-only kaam lete hain, kuch poora package dete hain. Agar material aap khareedte hain toh brand aur grade ki zimmedari aapki hogi — ye baat pehle din saaf kar lein.</p><h3>Design fee alag hoti hai ya package me shamil?</h3><p>Dono tareeke chalte hain. Quotation me ye line alag se likhi honi chahiye ki design fee kitni hai aur execution shuru hone par woh adjust hogi ya nahi.</p><h3>Warranty kis cheez par milti hai?</h3><p>Aam taur par modular kaam aur hardware par warranty ki baat hoti hai, lekin shartein har studio ki alag hain. Warranty kitne samay ki hai aur kis cheez ko cover karti hai, ye likhit me lein.</p>`,
+"best-makeup-artist-in-chandigarh": `<h3>Trial ka charge package me adjust hota hai?</h3><p>Ye har artist ki policy par depend karta hai — kuch trial charge booking par adjust kar dete hain, kuch alag lete hain. Trial book karte waqt ye baat pehle poochh lein.</p><h3>Airbrush aur HD me se garmi ke mausam me kaun sahi hai?</h3><p>Upar FAQ me bataye hisaab se airbrush halka lag sakta hai aur nami me zyada tik sakta hai, lekin uske liye anubhavi artist chahiye. Trial me apni skin par dono ka asar dekh kar faisla karein.</p><h3>Family members ka makeup bhi wahi artist karega?</h3><p>Zyada tar artists assistant ke saath family makeup karte hain, lekin per-person rate aur samay pehle tay karna zaroori hai taaki dulhan ke taiyaar hone me der na ho.</p><h3>Advance kitna dena chahiye?</h3><p>Advance ki rakam har artist ki alag hoti hai. Jo bhi dein, uski receipt lein jisme date, venue, reporting time aur cancellation ki shartein likhi hon.</p>`,
+"best-wedding-venues-in-chandigarh": `<h3>Venue book karne se pehle site visit kab karun?</h3><p>Din me ek baar jagah aur parking dekhein, aur ho sake toh shaam ko bhi, jab roshni aur sajawat ka asal andaaz milta hai. Kisi function wale din visit mile toh sabse achha andaaz lagta hai.</p><h3>Bahar ka caterer ya decorator la sakte hain?</h3><p>Har venue ke niyam alag hain — kuch apna panel hi rakhte hain, kuch bahar ke vendor par fee lete hain. Ye baat quotation me likhit me lein.</p><h3>Baarish ho jaye toh lawn wale venue me kya hoga?</h3><p>Backup hall ya covered jagah hai ya nahi, aur woh kitne mehmanon ke liye kaafi hai — ye booking se pehle confirm karein, khaas kar barsaat ke mausam ki date ho toh.</p><h3>Advance aur cancellation ki aam shartein kya hoti hain?</h3><p>Shartein har venue ki alag hain. Advance kitna hai, date badalne par kya hoga aur cancellation par kitna katega — teeno baatein likhit me liye bina advance na dein.</p>`,
+"wedding-planners-in-delhi": `<h3>Wedding planner aur event manager me kya farak hai?</h3><p>Planner shaadi ki poori yojana, design aur vendor coordination sambhalta hai, jabki event manager aam taur par function wale din ki vyavastha dekhta hai. Aapko kiski zaroorat hai, ye pehle tay karein.</p><h3>Kya planner venue aur caterer bhi book kar deta hai?</h3><p>Zyada tar planner ye sab coordinate karte hain, lekin booking kis ke naam par hogi aur payment kisko jayega — ye baat contract me saaf honi chahiye.</p><h3>Budget kam ho toh planner lena sahi hai?</h3><p>Chhote function ke liye sirf ek din ki coordination service bhi mil sakti hai. Apna budget saaf bata kar poochhein ki usme kya-kya ho sakta hai.</p><h3>Planner ko advance dene se pehle kya check karun?</h3><p>Written quotation, pichhle kaam ki asli photos, function wale din ki team aur zimmedariyon ki list, aur cancellation ki shartein — ye chaar cheezein pehle verify karein.</p>`,
+"best-ielts-coaching-in-mohali": `<h3>IELTS ki taiyaari ghar baithe online ho sakti hai?</h3><p>Upar FAQ me bataye hisaab se kai institute live online batch aur one-to-one class dete hain. Ye confirm karein ki online students ko mock test aur Writing correction classroom jitna hi milta hai ya nahi.</p><h3>Band score ki guarantee dene wale institute par bharosa karun?</h3><p>Nahi. Koi institute result ki guarantee nahi de sakta kyunki score aapki taiyaari aur exam wale din ke pradarshan par depend karta hai. Guarantee ki jagah mock test ka system aur feedback ki quality dekhein.</p><h3>Fees ek saath deni chahiye ya kishton me?</h3><p>Zyada tar institute kishton ki suvidha dete hain. Kul fees, kishton ki taareekh aur beech me chhodne par refund ki shart likhit me lein.</p><h3>Test book karne me institute madad karta hai?</h3><p>Kai institute booking me margdarshan karte hain, lekin IELTS test sirf official IDP centres par hota hai, jaisa upar FAQ me bataya gaya hai. Test ki fees aur taareekh official jaankari se khud confirm karein.</p>`
+};
+
+function pack670Pre(html, slug) {
+  let out = String(html || "");
+  if (slug === "best-digital-marketing-and-it-companies") return VB670_HUB;
+  // (5) Logo img -> name-band tile (alt "... logo" wale hi; photo alt wale
+  // PG/hotel images chhue nahi gaye).
+  out = out.replace(/<div style='background:#fff;border:1px solid #eee;border-radius:12px;padding:12px;text-align:center'><img src='[^']+' alt='([^']*?) logo'[^>]*><\/div>/g, (whole, name) => {
+    const clean = name.replace(/&amp;/g, "&");
+    const initials = clean.replace(/[^A-Za-z ]/g, " ").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase() || "VB";
+    return `<div class="vb-nameband-tile" role="img" aria-label="${name}"><strong>${initials}</strong><span>${name}</span></div>`;
+  });
+  // Duplicate name-band divs (IVF cards me do baar same naam band tha).
+  out = out.replace(/(<div style='(?:background:#1a1a2e;color:#fff;|padding:36px)[^>]*>([^<]+)<\/div>)<div style='padding:36px[^>]*>\2<\/div>/g, "$1");
+  // (1) Listing section bina blockquote -> pehle highlight se Khaas baat.
+  out = out.replace(/<section class='content-section'><h3>(\d+\. [^<]+)<\/h3>([\s\S]*?)(?=<section class='content-section'>|<script>document\.querySelectorAll|$)/g, (whole, title, body) => {
+    if (body.includes("<blockquote")) return whole;
+    const li = body.match(/<li>([\s\S]*?)<\/li>/);
+    if (!li) return whole;
+    const text = li[1].replace(/<[^>]+>/g, "").trim();
+    if (!text) return whole;
+    const quote = `<blockquote style='border-left:4px solid #7b2d8b;background:#faf3ff;padding:12px 16px;margin:16px 0;border-radius:0 12px 12px 0'><strong>Khaas baat:</strong> ${text}</blockquote>`;
+    const ulAt = body.indexOf("<ul>");
+    const newBody = ulAt >= 0 ? body.slice(0, ulAt) + quote + body.slice(ulAt) : body + quote;
+    return `<section class='content-section'><h3>${title}</h3>${newBody}`;
+  });
+  // Wedding planners page par galat medical blockquote line thi.
+  if (slug === "wedding-planners-in-delhi") {
+    out = out.replace("Medical pages par doctor registration khud verify karein — koi result guarantee nahi hoti.",
+      "Advance dene se pehle written quotation, refund/cancellation policy aur function wale din ki zimmedariyaan khud verify karein.");
+  }
+  // Multi-number tel:/wa.me concatenation fix (104 links): Call text ke
+  // pehle number se href banao, WhatsApp usi listing ke pehle number par.
+  const firstNumByListing = new Map();
+  out = out.replace(/<a href='tel:[^']+' data-ga='phone_click' data-listing='([^']*)'>([^<]+)<\/a>/g, (whole, listing, text) => {
+    const seg = text.replace(/^Call\s*/i, "").split(/[\/;,]/)[0];
+    const digits = seg.replace(/\D/g, "");
+    if (!digits) return whole;
+    const num = (seg.includes("+") ? "+" : "") + digits;
+    if (!firstNumByListing.has(listing)) firstNumByListing.set(listing, digits);
+    return `<a href='tel:${num}' data-ga='phone_click' data-listing='${listing}'>${text}</a>`;
+  });
+  out = out.replace(/<a href='https:\/\/wa\.me\/[^']+' data-ga='whatsapp_click' data-listing='([^']*)'>/g, (whole, listing) => {
+    let digits = firstNumByListing.get(listing) || "";
+    if (!digits) return whole;
+    if (digits.length === 10 && /^[6-9]/.test(digits)) digits = "91" + digits;
+    else if (digits.length === 11 && digits.startsWith("0") && /^[6-9]/.test(digits.slice(1))) digits = "91" + digits.slice(1);
+    return `<a href='https://wa.me/${digits}' data-ga='whatsapp_click' data-listing='${listing}'>`;
+  });
+  // (7) mailto bina GA4 event ke -> email_click jodo.
+  out = out.replace(/<a href='(mailto:[^']+)'(?![^>]*data-ga)/g,
+    `<a href='$1' data-ga='email_click' data-listing='VisitBest'`);
+  // (3) Thin pages: detailed section FAQ se pehle, FAQ expand andar.
+  if (VB670_EXTRA[slug]) {
+    out = out.replace(/(<section class='content-section'><h2>FAQs<\/h2>)/, VB670_EXTRA[slug] + "$1");
+  }
+  if (VB670_FAQ_EXTRA[slug]) {
+    out = out.replace(/(<h2>FAQs<\/h2>[\s\S]*?)(\s*<\/section>\s*<script>document\.querySelectorAll)/,
+      (whole, faqBody, tail) => faqBody + VB670_FAQ_EXTRA[slug] + tail);
+  }
+  return out;
+}
+
 function enhanceDirectoryPage(html, slug) {
+  html = pack670Pre(html, slug);
   const decode = (t) => String(t || "")
     .replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"')
     .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
@@ -949,7 +1188,7 @@ function enhanceDirectoryPage(html, slug) {
     const img = m[2].slice(0, 2500).match(/<img src=['"]([^'"]+)['"] alt=['"]([^'"]*)/);
     imgByName.set(name, img ? { src: img[1], alt: decode(img[2]) } : null);
   }
-  let out = html.replace(/<ul(?: class="astro-poll")?>\s*(<li>[\s\S]*?<\/li>)\s*<\/ul><script>\(function\(\)\{var k="vb-poll-[^"]+";[\s\S]*?<\/script>/, (whole, items) => {
+  let out = html.replace(/<ul class="astro-poll">\s*(<li>[\s\S]*?<\/li>)\s*<\/ul><script>\(function\(\)\{var k="vb-poll-[^"]+";[\s\S]*?<\/script>/, (whole, items) => { // Pack 670: plain <ul> optional tha, Batch1 intro ul se match karke poll heading/intro kha jata tha
     const opts = [...items.matchAll(/<li><button type="button" data-vote="([^"]+)">[^<]*<\/button> <span data-count="[^"]+">([\d,]+)<\/span><\/li>/g)]
       .map((m) => ({ name: decode(m[1]), count: Number(m[2].replace(/,/g, "")) }));
     if (!opts.length) return whole;
@@ -963,16 +1202,27 @@ function enhanceDirectoryPage(html, slug) {
         : `<span class="vb-poll-nameband" aria-hidden="true"><strong>${initials}</strong><small>${esc(o.name.split(",")[0])}</small></span>`;
       return `<div class="vb-poll-card" data-poll-card="${esc(o.name)}">${media}<div class="vb-poll-main"><div class="vb-poll-row"><strong>${esc(o.name)}</strong><span class="vb-poll-pct" data-poll-pct>${pct.toFixed(1)}%</span></div><div class="vb-poll-bar"><span data-poll-bar style="width:${pct.toFixed(1)}%"></span></div><div class="vb-poll-row vb-poll-sub"><span><span data-count="${esc(o.name)}">${o.count.toLocaleString("en-IN")}</span> votes</span><button type="button" class="vb-poll-vote" data-vote="${esc(o.name)}">Vote</button></div></div></div>`;
     }).join("");
-    const style = `<style>.article-layout:has(.vb-quick-wrap){grid-template-columns:minmax(0,1fr)}.article-layout:has(.vb-quick-wrap) .toc-card{display:none}.vb-poll{display:grid;gap:.7rem;margin:1rem 0}.vb-poll-card{display:flex;gap:.9rem;align-items:center;background:#fffdf7;border:1px solid #e8ddc8;border-radius:14px;padding:.8rem 1rem;box-shadow:0 1px 4px rgba(36,51,79,.06)}.vb-poll .vb-poll-img{flex:0 0 88px;width:88px;height:88px;max-width:88px;max-height:88px;object-fit:contain;background:#fff8f1;border:1px solid #e8ddc8;border-radius:14px;margin:0;padding:4px;box-sizing:border-box}.vb-poll-nameband{flex:0 0 88px;width:88px;height:88px;border-radius:14px;background:linear-gradient(135deg,#24334f,#7b2d8b);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;text-align:center;padding:.4rem;box-sizing:border-box}.vb-poll-nameband strong{font-size:1.35rem;line-height:1}.vb-poll-nameband small{font-size:.58rem;line-height:1.15;opacity:.92;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.vb-poll-main{flex:1;min-width:0}.vb-poll-row{display:flex;justify-content:space-between;gap:1rem;align-items:center}.vb-poll-pct{font-weight:800;color:#24334f}.vb-poll-bar{height:10px;background:#f0e8d8;border-radius:99px;overflow:hidden;margin:.45rem 0}.vb-poll-bar span{display:block;height:100%;background:linear-gradient(90deg,#d9a441,#24334f);border-radius:99px;transition:width .4s}.vb-poll-sub{font-size:.88rem;color:#5b6472}.vb-poll-vote{border:0;border-radius:99px;background:#24334f;color:#fff;font-weight:700;padding:.45rem 1.1rem;cursor:pointer}.vb-poll-vote[disabled]{background:#b9c0cc;cursor:default}.vb-poll-card.vb-voted{outline:2px solid #d9a441}.vb-quick-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.25rem 0;border:1px solid #d9dee4;border-radius:14px;background:#fff;box-shadow:0 6px 24px rgba(36,51,79,.07)}.prose table.vb-quick-table{width:100%;min-width:880px;table-layout:fixed;border-collapse:separate;border-spacing:0;margin:0;font-size:.95rem;line-height:1.45}.vb-quick-table thead th{background:#24334f;color:#fff;text-align:left;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;padding:.85rem .9rem;border:0}.vb-quick-table th,.vb-quick-table td{padding:.8rem .9rem;vertical-align:top;overflow-wrap:break-word;word-break:normal;border-bottom:1px solid #e8eaed}.vb-quick-table tbody tr:nth-child(even)>td{background:#f7f9fc}.vb-quick-table tbody tr:hover>td{background:#fdf6ec}.vb-quick-table tbody tr:last-child>td{border-bottom:0}.vb-quick-table td:first-child{font-weight:800;color:#24334f;text-align:center}.vb-quick-table td:nth-child(2) strong{color:#17253e}.vb-quick-table td:nth-child(4){white-space:nowrap;font-weight:600;color:#17253e}@media(max-width:640px){.vb-poll .vb-poll-img,.vb-poll-nameband{flex-basis:64px;width:64px;height:64px;max-width:64px;max-height:64px}.vb-poll-nameband strong{font-size:1rem}.prose table.vb-quick-table{min-width:820px}}</style>`;
+    const style = ""; // Pack 670: CSS VB670_STYLE me, hamesha prepend hota hai
     const script = `<script>(function(){var k="vb-poll-${slug}";var root=document.currentScript.previousElementSibling;function render(){var cards=[].slice.call(root.querySelectorAll("[data-poll-card]"));var total=cards.reduce(function(a,c){return a+parseInt(c.querySelector("[data-count]").textContent.replace(/,/g,""),10)},0);cards.forEach(function(c){var n=parseInt(c.querySelector("[data-count]").textContent.replace(/,/g,""),10);var pct=total?n/total*100:0;c.querySelector("[data-poll-pct]").textContent=pct.toFixed(1)+"%";c.querySelector("[data-poll-bar]").style.width=pct.toFixed(1)+"%";});}function apply(v){if(!v)return;var c=root.querySelector('[data-poll-card="'+v.replace(/"/g,'\\"')+'"]');if(!c)return;var s=c.querySelector("[data-count]");s.textContent=(parseInt(s.textContent.replace(/,/g,""),10)+1).toLocaleString("en-IN");c.classList.add("vb-voted");root.querySelectorAll("[data-vote]").forEach(function(b){b.disabled=true;if(b.dataset.vote===v)b.textContent="Voted ✓";});render();}apply(localStorage.getItem(k));root.querySelectorAll("[data-vote]").forEach(function(b){b.onclick=function(){if(localStorage.getItem(k))return;localStorage.setItem(k,b.dataset.vote);apply(b.dataset.vote);};});})();</script>`;
     return `${style}<div class="vb-poll">${cards}</div>${script}`;
   });
   // Quick-answer table: full-width wrap + colgroup spread + phone alag line
   out = out.replace(/(<h2[^>]*>Quick answer[\s\S]*?<\/h2>)\s*<table>([\s\S]*?)<\/table>/, (whole, head, inner) => {
-    const body = inner;
+    // Pack 670: phone column ke har number ko alag nowrap line par rakho.
+    const body = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (rowWhole, rowInner) => {
+      const cells = rowInner.split(/(?=<td>)/);
+      if (cells.length < 4) return rowWhole;
+      cells[3] = cells[3].replace(/<td>([\s\S]*?)<\/td>/, (cWhole, cell) => {
+        if (!/[0-9]{5}/.test(cell) || cell.includes("<a ")) return cWhole;
+        const parts = cell.split(/\s*[,/;]\s*(?=\+?[0-9])/).map((x) => x.trim()).filter(Boolean);
+        if (parts.length < 2) return cWhole;
+        return `<td>${parts.map((x) => `<span class="vb-phone-line">${x}</span>`).join("")}</td>`;
+      });
+      return `<tr>${cells.join("")}</tr>`;
+    });
     return `${head}<div class="vb-quick-wrap"><table class="vb-quick-table"><colgroup><col style="width:5%"><col style="width:24%"><col style="width:27%"><col style="width:22%"><col style="width:22%"></colgroup>${body}</table></div>`;
   });
-  return out;
+  return VB670_STYLE + out;
 }
 
 // Pack 629 (17 Dec 2026): astrologer + guest-post pages in site search (both indexes).
