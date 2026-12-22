@@ -291,11 +291,11 @@ for (const p of contentPackManifest.pages || []) {
   addRoute(p.path, { title: p.title, type: p.kind, dateModified: "2026-10-01" });
 }
 
-for (let page = 1; page <= 72; page += 1) addRoute(page === 1 ? "/business/" : `/business/page/${page}/`, { title: `Business directory page ${page}`, type: "archive" });
+for (let page = 1; page <= 72; page += 1) addRoute(page === 1 ? "/business/" : `/business/page/${page}/`, { title: `Business directory page ${page}`, type: "archive", ...(page > 1 ? { alias: true } : {}) }); // Pack 676: pagination sitemap me nahi
 for (const item of categories) {
   const matching = posts.filter((post) => post.categories?.includes(item.id)).length + legacyPages.filter((post) => post.category?.toLowerCase() === item.name.toLowerCase()).length;
   const pagesNeeded = Math.max(1, Math.ceil(matching / 12));
-  for (let page = 2; page <= pagesNeeded; page += 1) addRoute(`/category/${item.slug}/page/${page}/`, { title: `${item.name} page ${page}`, type: "archive" });
+  for (let page = 2; page <= pagesNeeded; page += 1) addRoute(`/category/${item.slug}/page/${page}/`, { title: `${item.name} page ${page}`, type: "archive", alias: true }); // Pack 676
 }
 
 const landingCsv = await fs.readFile(path.join(sourceDir, "landing-pages.csv"), "utf8").catch(() => "");
@@ -612,9 +612,9 @@ function ogImageMeta(src) {
   return meta;
 }
 
-function renderPage({ title, description, canonical = "/", body, currentPath = "", schema = null, image = null, ogImage = null }) {
+function renderPage({ title, description, canonical = "/", body, currentPath = "", schema = null, image = null, ogImage = null, robots = "index,follow,max-image-preview:large" }) {
   const canonicalUrl = new URL(routePath(canonical), origin).href;
-  const schemaTag = schema ? `<script type="application/ld+json">${jsonLd(schema)}</script>` : "";
+  const schemaTag = schema ? (Array.isArray(schema) ? schema : [schema]).map((entry) => `<script type="application/ld+json">${jsonLd(entry)}</script>`).join("") : "";
   // Pack 659 (22 Dec 2026): X link card webp og:image nahi banata, JPG wala
   // card turant aata hai. og/twitter ke liye alag JPG (ogImage), body figure
   // webp hi rehta hai. Naye pages: cover ka JPG version ogImage me do.
@@ -633,7 +633,7 @@ function renderPage({ title, description, canonical = "/", body, currentPath = "
   // 12 Dec). Lazy loader kept for below-fold in-content units.
   const adLazy = `<script>(function(){var push=function(el){if(el.dataset.vbPushed)return;el.dataset.vbPushed="1";(window.adsbygoogle=window.adsbygoogle||[]).push({});};var lazy=document.querySelectorAll("ins.adsbygoogle[data-vb-lazy]");if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){push(e.target);io.unobserve(e.target);}});},{rootMargin:"600px 0px"});lazy.forEach(function(el){io.observe(el);});}else{lazy.forEach(push);}})();</script>`;
   const adsenseTag = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6008816938247526" crossorigin="anonymous"></script>`;
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:site_name" content="VisitBest"><meta property="og:url" content="${canonicalUrl}"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="${escapeHtml(robots)}"><meta property="og:type" content="website"><meta property="og:site_name" content="VisitBest"><meta property="og:url" content="${canonicalUrl}"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="stylesheet" href="/site.css">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${body}</main>${renderFooter()}${adLazy}<script src="/site.js" defer></script></body></html>`;
@@ -739,7 +739,14 @@ function archiveCardFromLegacy(item) {
   return { href: urlFor(item.slug), title: item.title, summary: item.summary, date: buildDate, image: editorialImage(item.imageCluster, item.slug), category: item.category };
 }
 
-function renderArchive({ title, description, cards, currentPath, page = 1, totalPages = 1, basePath = "" }) {
+// Pack 676 (22 Dec 2026): GSC crawled/discovered-not-indexed fix.
+// Archive pages (business-category/location, category, tag, pagination)
+// pehle sirf 1-line description + card dump the — Google ke liye thin/
+// duplicate. Ab: unique intro content, FAQ, related internal links,
+// CollectionPage+ItemList+Breadcrumb(+FAQ) schema, page>1 aur empty
+// archive noindex,follow (crawl budget profiles/guides par jaye),
+// title/description har pagination page par alag.
+function renderArchive({ title, description, cards, currentPath, page = 1, totalPages = 1, basePath = "", introHtml = "", faq = [], relatedLinks = [], robots = null, totalCount = null }) {
   const pageHref = (number) => number === 1 ? routePath(basePath) : routePath(`${basePath}/page/${number}`);
   const windowNumbers = [...new Set([1, totalPages, ...Array.from({ length: 9 }, (_, i) => page - 4 + i)].filter((n) => n >= 1 && n <= totalPages))].sort((a, b) => a - b);
   const windowLinks = windowNumbers.map((number, index) => {
@@ -750,8 +757,22 @@ function renderArchive({ title, description, cards, currentPath, page = 1, total
   const prevLink = page > 1 ? `<a href="${pageHref(page - 1)}" rel="prev">← Prev</a>` : "";
   const nextLink = page < totalPages ? `<a href="${pageHref(page + 1)}" rel="next">Next →</a>` : "";
   const pagination = totalPages > 1 ? `<nav class="pagination" aria-label="Archive pages">${prevLink}${windowLinks}${nextLink}</nav>` : "";
-  const body = `<div class="container">${breadcrumbs([{ label: title }])}<section class="page-intro"><p class="eyebrow">VisitBest archive</p><h1>${escapeHtml(title)}</h1><p>${escapeHtml(description)}</p></section><section class="section"><div class="archive-toolbar"><span>${cards.length} guide${cards.length === 1 ? "" : "s"} on this page</span>${currentPath === "/business/" || currentPath.startsWith("/business/page/") ? `<form><input data-directory-filter type="search" placeholder="Filter this page" aria-label="Filter this page"><span data-directory-count>${cards.length} shown</span></form>` : ""}</div><div class="card-grid">${cards.length ? cards.map((card) => renderCard({ ...card, ...(currentPath.startsWith("/business") ? { href: card.href, category: card.category || "Business" } : {}) })).join("") : `<div class="takeaway"><h2>No guides here yet</h2><p>Browse the latest guides or use site search to find a related topic.</p><a class="button button-primary" href="/search/">Search VisitBest</a></div>`}</div>${pagination}</section></div>`;
-  return renderPage({ title, description, canonical: currentPath, currentPath, body, schema: { "@context": "https://schema.org", "@type": "CollectionPage", name: title, description, url: new URL(routePath(currentPath), origin).href } });
+  const pageTitle = page > 1 ? `${title} — Page ${page} | VisitBest` : `${title} | VisitBest`;
+  const pageDescription = page > 1 ? `${description} Page ${page} of ${totalPages}.` : description;
+  const effectiveRobots = robots || (page > 1 || !cards.length ? "noindex,follow" : "index,follow,max-image-preview:large");
+  const shownTotal = totalCount ?? cards.length;
+  const intro = introHtml && page === 1 ? `<section class="section prose archive-intro">${introHtml}</section>` : "";
+  const related = relatedLinks.length && page === 1 ? `<section class="section"><h2>Explore related pages</h2><p>${relatedLinks.map((link) => `<a class="pill" href="${escapeHtml(link.href)}">${escapeHtml(link.label)}</a>`).join(" ")}</p></section>` : "";
+  const faqHtml = faq.length && page === 1 ? `<section class="section"><h2>Frequently asked questions</h2><div class="faq">${faq.map(([question, answer]) => `<details><summary>${escapeHtml(question)}</summary><p>${escapeHtml(answer)}</p></details>`).join("")}</div></section>` : "";
+  const body = `<div class="container">${breadcrumbs([{ label: title }])}<section class="page-intro"><p class="eyebrow">VisitBest archive</p><h1>${escapeHtml(title)}${page > 1 ? ` — Page ${page}` : ""}</h1><p>${escapeHtml(pageDescription)}</p></section>${intro}<section class="section"><div class="archive-toolbar"><span>${cards.length} guide${cards.length === 1 ? "" : "s"} on this page${shownTotal > cards.length ? ` · ${shownTotal} in total` : ""}</span>${currentPath === "/business/" || currentPath.startsWith("/business/page/") ? `<form><input data-directory-filter type="search" placeholder="Filter this page" aria-label="Filter this page"><span data-directory-count>${cards.length} shown</span></form>` : ""}</div><div class="card-grid">${cards.length ? cards.map((card) => renderCard({ ...card, ...(currentPath.startsWith("/business") ? { href: card.href, category: card.category || "Business" } : {}) })).join("") : `<div class="takeaway"><h2>No guides here yet</h2><p>Browse the latest guides or use site search to find a related topic.</p><a class="button button-primary" href="/search/">Search VisitBest</a> <a class="button button-quiet" href="/business/">Business directory</a></div>`}</div>${pagination}</section>${related}${faqHtml}</div>`;
+  const canonicalUrl = new URL(routePath(currentPath), origin).href;
+  const schema = [
+    { "@context": "https://schema.org", "@type": "CollectionPage", name: pageTitle, description: pageDescription, url: canonicalUrl },
+    ...(cards.length ? [{ "@context": "https://schema.org", "@type": "ItemList", name: title, numberOfItems: shownTotal, itemListElement: cards.slice(0, 30).map((card, index) => ({ "@type": "ListItem", position: (page - 1) * Math.max(cards.length, 1) + index + 1, name: card.title, url: new URL(routePath(card.href), origin).href })) }] : []),
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${origin}/` }, { "@type": "ListItem", position: 2, name: title, item: canonicalUrl }] },
+    ...(faq.length && page === 1 ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) }] : []),
+  ];
+  return renderPage({ title: pageTitle, description: pageDescription, canonical: currentPath, currentPath, body, schema, robots: effectiveRobots });
 }
 
 function businessCard(item) {
@@ -819,13 +840,73 @@ function businessFacts(item) {
 
 // Pack 642: structured directory fields; render only present, never invent.
 function directoryContact(item){const d=item?.directory||{};const clean=v=>typeof v==="string"&&v.trim()?v.trim():null;return{website:clean(d.website),phone:clean(d.phone),email:clean(d.email),address:clean(d.address),logo:clean(d.logo)};}
+
+// Pack 676: archive intro/FAQ generators. Har number/naam members data se
+// aata hai — invent kuch nahi; jo field public nahi, waisa hi likha hai.
+function topTermLinks(members, type, prefix, limit = 10) {
+  const counts = new Map();
+  for (const member of members) for (const term of taxonomyTerms(member, type)) {
+    const entry = counts.get(term.slug) || { label: term.name, href: `${prefix}${term.slug}/`, count: 0 };
+    entry.count += 1; counts.set(term.slug, entry);
+  }
+  return [...counts.values()].sort((a, b) => b.count - a.count || a.label.localeCompare(b.label)).slice(0, limit);
+}
+function businessArchiveContent(kind, term, members) {
+  const isCategory = kind === "category";
+  const otherType = isCategory ? "business_location" : "business_category";
+  const otherPrefix = isCategory ? "/business-location/" : "/business-category/";
+  const otherLabel = isCategory ? "locations" : "categories";
+  const topOther = topTermLinks(members, otherType, otherPrefix, 10);
+  const withWebsite = members.filter((m) => directoryContact(m).website).length;
+  const withPhone = members.filter((m) => directoryContact(m).phone).length;
+  const withEmail = members.filter((m) => directoryContact(m).email).length;
+  const withAddress = members.filter((m) => directoryContact(m).address).length;
+  const samples = members.slice(0, 6).map((m) => `<a href="${urlFor(m.slug, "/business")}">${escapeHtml(decodeEntities(m.title?.rendered).replace(/\.+$/, ""))}</a>`);
+  const introHtml = `<h2>${escapeHtml(term.name)} ${isCategory ? "businesses" : "business directory"} on VisitBest</h2>`
+    + `<p>VisitBest lists <strong>${members.length} ${escapeHtml(term.name)} profile${members.length === 1 ? "" : "s"}</strong> in its business directory${topOther.length ? `, spread across ${topOther.length >= 10 ? "10 or more" : topOther.length} ${otherLabel} — the largest groups are ${topOther.slice(0, 4).map((t) => `<a href="${t.href}">${escapeHtml(t.label)}</a> (${t.count})`).join(", ")}` : ""}. Each profile below opens a full page with the company's category${isCategory ? ", city" : ""}, listed address, services and focus areas, and public contact details where the business publishes them, so you can compare options before you call, email or visit.</p>`
+    + (samples.length ? `<p>Profiles in this ${isCategory ? "category" : "location"} include ${samples.join(", ")}. Open any profile to see its complete details — about the business, services and products, contact and address information, frequently asked questions, and links to related ${isCategory ? "businesses in the same category and city" : "businesses in the same city and category"}.</p>` : "")
+    + `<h2>How to compare ${escapeHtml(term.name)} profiles</h2><p>Start with fit, not just proximity: check the services and focus areas stated on each profile, then the listed address and city, and only then the contact route. Of the ${members.length} profiles here, ${withWebsite} publish a website, ${withPhone} a phone number, ${withEmail} an email address and ${withAddress} a full street address on their public listing; where a field is missing the profile says so plainly instead of guessing. Directory information is compiled from public sources and can change when a business moves, rebrands or updates its services, so verify the current address, phone number and offering with the organisation directly before a commercial decision, a payment or a visit.</p>`
+    + (topOther.length ? `<p>Browse by ${otherLabel}: ${topOther.map((t) => `<a href="${t.href}">${escapeHtml(t.label)}</a> (${t.count})`).join(" · ")}. You can also return to the full <a href="/business/">VisitBest business directory</a> to explore every category and city.</p>` : `<p>Return to the full <a href="/business/">VisitBest business directory</a> to explore every category and city.</p>`);
+  const faq = [
+    [`How many ${term.name} profiles does VisitBest list?`, `VisitBest currently lists ${members.length} ${term.name} profile${members.length === 1 ? "" : "s"}${topOther.length ? `, with the largest groups in ${topOther.slice(0, 3).map((t) => `${t.label} (${t.count})`).join(", ")}` : ""}. Each card above opens the full profile.`],
+    [`What information does each ${term.name} profile contain?`, `Every profile has an about section, services and focus areas, products and offerings where publicly stated, a key-facts table, contact and address details where published, frequently asked questions, and internal links to related businesses in the same ${isCategory ? "category and city" : "city and category"}.`],
+    [`How do I contact a ${isCategory ? term.name + " business" : "business in " + term.name}?`, `${withPhone} of the ${members.length} profiles here publish a phone number, ${withEmail} an email address and ${withWebsite} a website. Open the profile and use the contact section; if no direct contact is publicly listed, the profile states that clearly.`],
+    ["Is this a ranking of the best businesses?", "No. This is a directory listing compiled from public sources, not a ranking, certification or endorsement. Compare services, address and contact details on each profile and verify them with the organisation before deciding."],
+  ];
+  return { introHtml, faq, relatedLinks: [...topOther.map(({ label, href }) => ({ label, href })), { label: "Business directory", href: "/business/" }] };
+}
+function businessDirectoryContent() {
+  const topCategories = topTermLinks(business, "business_category", "/business-category/", 10);
+  const topLocations = topTermLinks(business, "business_location", "/business-location/", 10);
+  const introHtml = `<h2>About the VisitBest business directory</h2><p>The VisitBest business directory lists <strong>${business.length} company profiles</strong> across ${businessCategories.length} categories and ${businessLocations.length} locations. Every profile is a full page — about the business, its services and focus areas, products and offerings where publicly stated, a key-facts table, contact and address details, frequently asked questions, and links to related businesses in the same category and city — so you can research a company properly before you call, email or visit.</p>`
+    + `<p>The largest categories are ${topCategories.slice(0, 4).map((t) => `<a href="${t.href}">${escapeHtml(t.label)}</a> (${t.count})`).join(", ")}, and the largest locations are ${topLocations.slice(0, 4).map((t) => `<a href="${t.href}">${escapeHtml(t.label)}</a> (${t.count})`).join(", ")}. Browse by category or city from those pages, or page through the complete list below. Directory information is compiled from public sources; verify current address, services and contact details with the organisation directly before a commercial decision.</p>`;
+  const faq = [
+    ["How many businesses are listed on VisitBest?", `The directory currently lists ${business.length} business profiles across ${businessCategories.length} categories and ${businessLocations.length} locations.`],
+    ["What does each business profile contain?", "About the business, services and focus areas, products and offerings where publicly stated, key facts, contact and address details where published, frequently asked questions, and related businesses in the same category and city."],
+    ["How do I find a business in my city?", `Open a location page such as ${topLocations.slice(0, 3).map((t) => t.label).join(", ")}, or use site search with the company name or city.`],
+    ["Is the directory a ranking?", "No. It is a public-source directory listing, not a ranking or endorsement. Verify details with the organisation before deciding."],
+  ];
+  return { introHtml, faq, relatedLinks: [...topCategories.slice(0, 5), ...topLocations.slice(0, 5)].map(({ label, href }) => ({ label, href })) };
+}
+function guideArchiveContent(kind, name, cards) {
+  const samples = cards.slice(0, 6).map((card) => `<a href="${escapeHtml(card.href)}">${escapeHtml(card.title)}</a>`);
+  const introHtml = cards.length
+    ? `<h2>${escapeHtml(name)} guides on VisitBest</h2><p>This ${kind} collects <strong>${cards.length} VisitBest guide${cards.length === 1 ? "" : "s"}</strong> on ${escapeHtml(name.toLowerCase())} — rankings, comparisons, explainers and practical how-to pages researched and edited by the VisitBest Editorial Team. ${samples.length ? `Start with ${samples.join(", ")}, or browse the full list below.` : ""}</p><p>Each guide is written to answer the questions readers actually ask: what the options are, how they compare, what they cost where prices are public, and what to verify before deciding. Time-sensitive details are updated when reliable information changes, and claims that need verification are flagged in the guide itself. If you cannot find the exact topic here, use <a href="/search/">site search</a> or explore the <a href="/business/">business directory</a> for company profiles.</p>`
+    : `<h2>${escapeHtml(name)} on VisitBest</h2><p>There are no published VisitBest guides under ${escapeHtml(name)} yet. This page is kept so older links still land somewhere useful instead of a dead end. Use <a href="/search/">site search</a> to find a related guide, or browse the <a href="/business/">business directory</a> for company profiles by category and city.</p>`;
+  const faq = cards.length ? [
+    [`How many ${name} guides does VisitBest publish?`, `This ${kind} currently lists ${cards.length} guide${cards.length === 1 ? "" : "s"} on ${name}. New and updated guides appear here as they are published.`],
+    [`Who writes the ${name} guides?`, "Guides are researched from public sources and edited by the VisitBest Editorial Team for clarity, with time-sensitive details updated when reliable information changes."],
+    ["How do I find a specific topic?", "Use site search with the topic name, or open the closest guide above and follow its internal links to related pages."],
+  ] : [];
+  return { introHtml, faq, relatedLinks: [{ label: "Search VisitBest", href: "/search/" }, { label: "Business directory", href: "/business/" }] };
+}
 function renderBusinessDetail(item) {
   const categoryTermsForItem = taxonomyTerms(item, "business_category");
   const locationTermsForItem = taxonomyTerms(item, "business_location");
   const categoriesForItem = categoryTermsForItem.map((term) => term.name);
   const locationsForItem = locationTermsForItem.map((term) => term.name);
-  const title = decodeEntities(item.title?.rendered);
-  const description = truncate(item.excerpt?.rendered || item.content?.rendered, 156);
+  const title = decodeEntities(item.title?.rendered).replace(/\.+$/, "");
+  const excerptDescription = truncate(item.excerpt?.rendered || item.content?.rendered, 156);
   const category = categoriesForItem[0] || "Business";
   const categoryTerm = categoryTermsForItem[0] || null;
   const city = locationsForItem[0] || "";
@@ -835,6 +916,10 @@ function renderBusinessDetail(item) {
   const facts = businessFacts(item);
   const contact = directoryContact(item);
   if (contact.address && !facts.address) facts.address = contact.address;
+  // Pack 676: unique title/meta har profile ke liye (pehle sirf naam +
+  // generic excerpt tha — duplicate jaisa lagta tha search me).
+  const titleTag = `${title} — ${category}${city ? ` in ${city}` : ""}: Address, Contact & Services | VisitBest`;
+  const description = truncate(`${title} is a ${category}${city ? ` in ${city}${stateName ? `, ${stateName}` : ""}` : ""}.${facts.descriptor ? ` Focus: ${facts.descriptor}.` : ""}${facts.address ? ` Address: ${facts.address}.` : ""}${contact.phone ? ` Phone: ${contact.phone}.` : ""} Services, products, contact details and FAQs on VisitBest.`, 156) || excerptDescription;
 
   // Defensive cleanup of any residual stored-data artifact fragments.
   const aboutHtml = localizeHtml(item.content?.rendered || `<p>${escapeHtml(truncate(item.excerpt?.rendered || "Business directory profile.", 800))}</p>`)
@@ -846,16 +931,24 @@ function renderBusinessDetail(item) {
   const peersSameBoth = sameCategory.filter((entry) => cityTerm && (entry.business_location || []).includes(cityTerm.id));
 
   const sections = [];
-  sections.push(`<h2>About ${escapeHtml(title)}</h2>${aboutHtml}`);
+  const contactSummary = [contact.website ? "a website" : null, contact.phone ? "a phone number" : null, contact.email ? "an email address" : null].filter(Boolean);
+  const aboutLead = `<p><strong>${escapeHtml(title)}</strong> is listed in the VisitBest business directory under ${escapeHtml(category)}${city ? ` in ${escapeHtml(city)}${stateName ? `, ${escapeHtml(stateName)}` : ""}` : ""}.${facts.descriptor ? ` Its published profile emphasises ${escapeHtml(facts.descriptor)}.` : ""}${facts.address ? ` The listed address is ${escapeHtml(facts.address)}.` : ` A full street address is not publicly listed for this profile.`}${contactSummary.length ? ` Public contact routes on this page include ${contactSummary.join(", ")}.` : ` No direct phone, email or website is publicly listed for this profile.`} This page brings together everything publicly known about the business — about, services, products and offerings, key facts, contact and address details, and answers to common questions — with links to related ${escapeHtml(category)} profiles${city ? ` in ${escapeHtml(city)}` : ""} for comparison.</p>`;
+  sections.push(`<h2>About ${escapeHtml(title)}</h2>${aboutLead}${aboutHtml}`);
   sections.push(renderAdBanner("intro"));
 
-  if (facts.descriptor || facts.workstreams.length) {
-    const lead = [`${escapeHtml(title)} is listed under ${escapeHtml(category)}${city ? ` in ${escapeHtml(city)}` : ""}.`];
+  {
+    const lead = [`${escapeHtml(title)} is listed under ${escapeHtml(category)}${city ? ` in ${escapeHtml(city)}${stateName ? `, ${escapeHtml(stateName)}` : ""}` : ""}.`];
     if (facts.descriptor) lead.push(`Its published profile states a focus on ${escapeHtml(facts.descriptor)}.`);
     if (facts.ownership) lead.push(`Ownership is described as ${escapeHtml(facts.ownership)}.`);
-    const bullets = facts.workstreams.length ? `<ul>${facts.workstreams.map((entry) => `<li>${escapeHtml(entry.charAt(0).toUpperCase() + entry.slice(1))}</li>`).join("")}</ul>` : "";
-    const jobs = facts.jobs ? `<p>Job profiles commonly associated with this listing include ${escapeHtml(facts.jobs)}.</p>` : "";
-    sections.push(`<h2>Services and focus</h2><p>${lead.join(" ")}</p>${bullets}${jobs}`);
+    if (facts.workforce) lead.push(`Public workforce listings estimate its team in the ${escapeHtml(facts.workforce)} range.`);
+    const bullets = facts.workstreams.length ? `<p>Service areas named in its public profile include:</p><ul>${facts.workstreams.map((entry) => `<li>${escapeHtml(entry.charAt(0).toUpperCase() + entry.slice(1))}</li>`).join("")}</ul>` : `<p>The public profile does not break its services into a detailed list. As a ${escapeHtml(category)}${city ? ` in ${escapeHtml(city)}` : ""}, the exact services, capacity and terms should be confirmed with the business directly${contact.website ? ` through its website` : contact.phone ? ` on its listed phone number` : ""} before you commit to an order, a contract or a visit.</p>`;
+    const jobs = facts.jobs ? `<p>Job profiles commonly associated with this listing include ${escapeHtml(facts.jobs)} — a useful signal of the functions the business staffs in-house.</p>` : "";
+    sections.push(`<h2>Services and focus</h2><p>${lead.join(" ")}</p>${bullets}${jobs}<p>When comparing ${escapeHtml(title)} with other ${escapeHtml(category)} options${city ? ` in ${escapeHtml(city)}` : ""}, check which services are handled in-house, what minimum order or engagement terms apply, how quality and compliance are documented, and how quickly the team responds to enquiries. The related-business links at the end of this page open comparable profiles with the same detail.</p>`);
+  }
+
+  {
+    const offerings = facts.workstreams.length ? `<ul>${facts.workstreams.map((entry) => `<li><strong>${escapeHtml(entry.charAt(0).toUpperCase() + entry.slice(1))}</strong> — named in the public profile of ${escapeHtml(title)}.</li>`).join("")}</ul>` : "";
+    sections.push(`<h2>Products and offerings</h2>${facts.descriptor ? `<p>${escapeHtml(title)}'s published descriptors emphasise ${escapeHtml(facts.descriptor)}, which is the clearest public signal of what it sells or delivers as a ${escapeHtml(category)}${city ? ` in ${escapeHtml(city)}` : ""}.</p>` : `<p>${escapeHtml(title)} is listed as ${escapeHtml(category)}${city ? ` in ${escapeHtml(city)}` : ""}; its public profile does not publish a product-by-product catalogue.</p>`}${offerings}<p>Product names, specifications, pack sizes, pricing and availability change frequently and are not republished here unless the business states them publicly. For a current catalogue or quotation, contact ${escapeHtml(title)}${contact.website ? ` via its official website` : contact.email ? ` by email` : contact.phone ? ` by phone` : ` through the channels listed in the contact section below`} and ask for the latest product list, minimum order quantities, delivery or service coverage${city ? ` in and around ${escapeHtml(city)}` : ""}, payment terms and after-sales support. If you are comparing suppliers, request the same specification from each shortlisted business so the quotes are genuinely comparable.</p>`);
   }
 
   const factRows = [
@@ -867,6 +960,9 @@ function renderBusinessDetail(item) {
     ["Workforce (public estimate)", facts.workforce ? `${facts.workforce} employees` : null],
     ["Google Maps feedback", facts.rating],
     ["Listed focus", facts.descriptor],
+    ["All categories", categoriesForItem.join(", ")],
+    ["All locations", locationsForItem.join(", ")],
+    ["Profile last updated", humanDate(item.modified || item.date)],
   ].filter(([, value]) => value);
   const contactRows=[contact.website?["Website",`<a href="${escapeHtml(contact.website)}" rel="nofollow noopener" target="_blank">${escapeHtml(contact.website.replace(/^https?:\/\//,""))}</a>`]:null,contact.phone?["Phone",`<a href="tel:${escapeHtml(contact.phone.replace(/[^+0-9]/g,""))}">${escapeHtml(contact.phone)}</a>`]:null,contact.email?["Email",`<a href="mailto:${escapeHtml(contact.email)}">${escapeHtml(contact.email)}</a>`]:null].filter(Boolean);
   const allFactRows=[...factRows.map(([label,value])=>[label,escapeHtml(value)]),...contactRows];
@@ -885,11 +981,40 @@ function renderBusinessDetail(item) {
     sections.push(`<h2>${escapeHtml(category)} in ${escapeHtml(city)}</h2>${contextBits.join("")}`);
   }
 
+  {
+    const contactTableRows = [
+      ["Business name", escapeHtml(title)],
+      ["Category", categoryTerm ? `<a href="/business-category/${categoryTerm.slug}/">${escapeHtml(category)}</a>` : escapeHtml(category)],
+      ["City / location", cityTerm ? `<a href="/business-location/${cityTerm.slug}/">${escapeHtml([city, stateName].filter(Boolean).join(", "))}</a>` : escapeHtml([city, stateName].filter(Boolean).join(", ") || "Not publicly listed")],
+      ["Listed address", facts.address ? escapeHtml(facts.address) : "Not publicly listed"],
+      ["Website", contact.website ? `<a href="${escapeHtml(contact.website)}" rel="nofollow noopener" target="_blank" data-ga="website_click" data-listing="${escapeHtml(title)}">${escapeHtml(contact.website.replace(/^https?:\/\//, ""))}</a>` : "Not publicly listed"],
+      ["Phone", contact.phone ? `<a href="tel:${escapeHtml(contact.phone.replace(/[^+0-9]/g, ""))}" data-ga="phone_click" data-listing="${escapeHtml(title)}">${escapeHtml(contact.phone)}</a>` : "Not publicly listed"],
+      ["Email", contact.email ? `<a href="mailto:${escapeHtml(contact.email)}" data-ga="email_click" data-listing="${escapeHtml(title)}">${escapeHtml(contact.email)}</a>` : "Not publicly listed"],
+    ];
+    sections.push(`<h2>Contact and address</h2><p>Use the details below to reach ${escapeHtml(title)}${city ? ` in ${escapeHtml(city)}` : ""}. Fields marked “Not publicly listed” are not published on the business's public profile — VisitBest does not guess contact details.${facts.address ? ` The listed address is ${escapeHtml(facts.address)}${city && !facts.address.includes(city) ? `, ${escapeHtml(city)}${stateName ? `, ${escapeHtml(stateName)}` : ""}` : ""}.` : ""}</p><div class="table-scroll"><table class="comparison-table facts-table"><tbody>${contactTableRows.map(([label, value]) => `<tr><th scope="row">${escapeHtml(label)}</th><td>${value}</td></tr>`).join("")}</tbody></table></div>`);
+  }
+
+  sections.push(`<h2>Before you contact ${escapeHtml(title)}</h2><ul><li>Confirm the current address${facts.address ? ` (${escapeHtml(facts.address)})` : ""} and opening or response hours directly with the business.</li><li>Ask for the current ${facts.workstreams.length ? `service and product list covering ${escapeHtml(facts.workstreams.slice(0, 3).join(", "))}` : `services and products offered as a ${escapeHtml(category)}`}, with pricing, minimum terms and timelines in writing.</li><li>Verify any licence, registration or certification that applies to ${escapeHtml(category)} work${city ? ` in ${escapeHtml(city)}${stateName ? `, ${escapeHtml(stateName)}` : ""}` : ""} before paying an advance.</li><li>Compare at least two or three related profiles linked below on services, location and responsiveness — not price alone.</li></ul><p>Directory information is compiled from public sources and should be verified with the organisation before a commercial decision.</p>`);
+
+  {
+    const exploreLinks = [
+      categoryTerm ? [`More ${category}`, `/business-category/${categoryTerm.slug}/`] : null,
+      cityTerm ? [`Businesses in ${city}`, `/business-location/${cityTerm.slug}/`] : null,
+      ["Full business directory", "/business/"],
+      ["Search VisitBest", "/search/"],
+    ].filter(Boolean);
+    const peerList = (entries, heading) => entries.length ? `<h3>${escapeHtml(heading)}</h3><ul>${entries.slice(0, 8).map((entry) => `<li><a href="${urlFor(entry.slug, "/business")}">${escapeHtml(decodeEntities(entry.title?.rendered).replace(/\.+$/, ""))}</a></li>`).join("")}</ul>` : "";
+    sections.push(`<h2>Explore related businesses</h2><p>${exploreLinks.map(([label, href]) => `<a class="pill" href="${href}">${escapeHtml(label)}</a>`).join(" ")}</p>${peerList(peersSameBoth, `${category} in ${city}`)}${peerList(sameCategory.filter((entry) => !peersSameBoth.includes(entry)), `More ${category}`)}${peerList(sameCity.filter((entry) => !sameCategory.includes(entry)), `More businesses in ${city}`)}`);
+  }
+
   const faqs = [];
-  faqs.push([`Where is ${title} located?`, facts.address ? `Its listed address is ${facts.address}${facts.address.includes(city) || (stateName && facts.address.includes(stateName)) ? "" : `, ${city}${stateName ? `, ${stateName}` : ""}`}.` : `${title} is listed in ${city}${stateName ? `, ${stateName}` : ""}. Its public directory profile does not include a full street address.`]);
-  if (facts.descriptor || facts.workstreams.length) faqs.push([`What does ${title} do?`, `${title} is listed as ${category} in ${city}.${facts.descriptor ? ` Its published descriptors emphasise ${facts.descriptor}.` : ""}${facts.workstreams.length ? ` Its service profile typically covers ${facts.workstreams.slice(0, 4).join(", ")}.` : ""}`]);
-  if (facts.workforce) faqs.push([`How large is ${title}?`, `Public workforce listings estimate ${title}'s workforce in the ${facts.workforce} range.${facts.ownership ? ` Ownership is described as ${facts.ownership}.` : ""}`]);
-  faqs.push(["How can I verify this listing?", "Directory information is compiled from public sources. Verify the current address, services, and contact details with the organisation directly before a commercial decision."]);
+  faqs.push([`Where is ${title} located?`, facts.address ? `Its listed address is ${facts.address}${city && !facts.address.includes(city) ? `, ${city}${stateName ? `, ${stateName}` : ""}` : ""}.` : `${title} is listed in ${city || "India"}${stateName ? `, ${stateName}` : ""}. Its public directory profile does not include a full street address.`]);
+  faqs.push([`What does ${title} do?`, `${title} is listed as ${category}${city ? ` in ${city}` : ""}.${facts.descriptor ? ` Its published descriptors emphasise ${facts.descriptor}.` : ""}${facts.workstreams.length ? ` Its service profile typically covers ${facts.workstreams.slice(0, 4).join(", ")}.` : " Its public profile does not publish a detailed service list, so confirm current services with the business directly."}`]);
+  faqs.push([`What products or offerings does ${title} provide?`, facts.workstreams.length ? `Its public profile names ${facts.workstreams.join(", ")}. For a current catalogue, pricing and availability, contact the business${contact.website ? " via its official website" : contact.email ? " by email" : contact.phone ? " by phone" : " through the contact section on this page"}.` : `A product-by-product catalogue is not publicly listed for ${title}. Ask the business for its latest product list, minimum order terms and coverage${city ? ` in and around ${city}` : ""}.`]);
+  faqs.push([`How can I contact ${title}?`, contactSummary.length ? `Public contact routes listed on this page include ${contactSummary.join(", ")} — see the Contact and address section above for the exact details.` : `No direct phone, email or website is publicly listed for ${title}. Use the related ${category} profiles${city ? ` in ${city}` : ""} linked on this page to compare alternatives with published contact details.`]);
+  if (facts.workforce || facts.ownership) faqs.push([`How large is ${title}?`, `${facts.workforce ? `Public workforce listings estimate ${title}'s workforce in the ${facts.workforce} range. ` : ""}${facts.ownership ? `Ownership is described as ${facts.ownership}.` : ""}`.trim()]);
+  if (city && categoryTerm) faqs.push([`What other ${category} options are listed${city ? ` in ${city}` : ""}?`, `VisitBest lists ${sameCategory.length + 1} ${category} profiles in total${city ? `, including ${peersSameBoth.length + 1} in ${city}` : ""}. The Explore related businesses section on this page links comparable profiles for side-by-side comparison.`]);
+  faqs.push(["How can I verify this listing?", "Directory information is compiled from public sources. Verify the current address, services, products, pricing and contact details with the organisation directly before a commercial decision or payment."]);
   sections.push(`<h2>Frequently asked questions</h2><div class="faq">${faqs.map(([question, answer]) => `<details><summary>${escapeHtml(question)}</summary><p>${escapeHtml(answer)}</p></details>`).join("")}</div>`);
 
   const prepared = addHeadingIds(sections.join(""));
@@ -909,8 +1034,14 @@ function renderBusinessDetail(item) {
   const contactSidebar=(contact.website||contact.phone||contact.email)?`<h2>Contact</h2><dl class="fact-list">${contact.website?`<div><dt>Website</dt><dd><a href="${escapeHtml(contact.website)}" rel="nofollow noopener" target="_blank">${escapeHtml(contact.website.replace(/^https?:\/\//,""))}</a></dd></div>`:""}${contact.phone?`<div><dt>Phone</dt><dd><a href="tel:${escapeHtml(contact.phone.replace(/[^+0-9]/g,""))}">${escapeHtml(contact.phone)}</a></dd></div>`:""}${contact.email?`<div><dt>Email</dt><dd><a href="mailto:${escapeHtml(contact.email)}">${escapeHtml(contact.email)}</a></dd></div>`:""}</dl>`:"";
   const sidebar = `<aside class="toc-card business-facts"><h2>Key facts</h2><dl class="fact-list">${sidebarRows.map(([label, value]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd></div>`).join("")}</dl>${contactSidebar}<h2>On this page</h2><nav aria-label="Table of contents">${prepared.headings.map((heading) => `<a href="#${heading.id}" data-level="${heading.level}">${escapeHtml(heading.text)}</a>`).join("")}</nav></aside>`;
 
-  const body = `${breadcrumbs([{ href: "/business/", label: "Business directory" }, { label: title }])}<div class="article-layout"><article class="article-card"><p class="eyebrow">Business directory profile</p><h1 class="article-title">${escapeHtml(title)}</h1><p class="article-dek">${escapeHtml(description)}</p><div class="article-meta"><span>${categoryTermsForItem.map((term) => `<a class="pill" href="/business-category/${term.slug}/">${escapeHtml(term.name)}</a>`).join(" ")}</span><span>${locationTermsForItem.map((term) => `<a href="/business-location/${term.slug}/">${escapeHtml(term.name)}</a>`).join(", ")}</span><span>Updated <strong>${escapeHtml(humanDate(item.modified || item.date))}</strong></span></div>${renderMobileToc(prepared.headings)}<div class="prose">${prepared.html}</div><div class="source-note">Directory information is compiled from public sources and should be verified with the organisation before a commercial decision.</div>${renderAuthor()}${renderAdBanner("outro")}${related}</article>${sidebar}</div>`;
-  return renderPage({ title, description, canonical: urlFor(item.slug, "/business"), currentPath: urlFor(item.slug, "/business"), body, schema: { "@context": "https://schema.org", "@type": "ProfilePage", name: title, description, url: new URL(urlFor(item.slug, "/business"), origin).href, mainEntity: { "@type": "Organization", name: title, ...(contact.website?{url:contact.website,sameAs:[contact.website]}:{}), ...(contact.phone?{telephone:contact.phone}:{}), ...(contact.email?{email:contact.email}:{}), ...(contact.address?{address:contact.address}:{}) } } });
+  const body = `${breadcrumbs([{ href: "/business/", label: "Business directory" }, { label: title }])}<div class="article-layout"><article class="article-card"><p class="eyebrow">Business directory profile</p><h1 class="article-title">${escapeHtml(title)}</h1><p class="article-dek">${escapeHtml(description)}</p><div class="article-meta"><span>${categoryTermsForItem.map((term) => `<a class="pill" href="/business-category/${term.slug}/">${escapeHtml(term.name)}</a>`).join(" ")}</span><span>${locationTermsForItem.map((term) => `<a href="/business-location/${term.slug}/">${escapeHtml(term.name)}</a>`).join(", ")}</span><span>Updated <strong>${escapeHtml(humanDate(item.modified || item.date))}</strong></span></div>${renderMobileToc(prepared.headings)}<div class="prose">${prepared.html}</div><div class="source-note">Directory information is compiled from public sources and should be verified with the organisation before a commercial decision.</div>${renderAuthor()}${renderAdBanner("outro")}${related}</article>${sidebar}</div><script>document.querySelectorAll("[data-ga]").forEach(function(a){a.addEventListener("click",function(){if(window.gtag)gtag("event",a.dataset.ga,{listing_name:a.dataset.listing,page_path:location.pathname});});});</script>`;
+  const profileUrl = new URL(urlFor(item.slug, "/business"), origin).href;
+  const schema = [
+    { "@context": "https://schema.org", "@type": "ProfilePage", name: titleTag, description, url: profileUrl, dateModified: item.modified || item.date || buildDate, mainEntity: { "@type": "Organization", name: title, description, ...(contact.website ? { url: contact.website, sameAs: [contact.website] } : {}), ...(contact.phone ? { telephone: contact.phone } : {}), ...(contact.email ? { email: contact.email } : {}), ...(facts.address || city ? { address: { "@type": "PostalAddress", ...(facts.address ? { streetAddress: facts.address } : {}), ...(city ? { addressLocality: city } : {}), ...(stateName ? { addressRegion: stateName } : {}), addressCountry: "IN" } } : {}), ...(city ? { areaServed: [city, stateName].filter(Boolean).join(", ") } : {}), ...((facts.workstreams.length || facts.descriptor) ? { knowsAbout: [...facts.workstreams, facts.descriptor].filter(Boolean) } : {}), ...((contact.phone || contact.email) ? { contactPoint: { "@type": "ContactPoint", contactType: "sales", ...(contact.phone ? { telephone: contact.phone } : {}), ...(contact.email ? { email: contact.email } : {}) } } : {}) } },
+    { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${origin}/` }, { "@type": "ListItem", position: 2, name: "Business directory", item: `${origin}/business/` }, ...(categoryTerm ? [{ "@type": "ListItem", position: 3, name: category, item: `${origin}/business-category/${categoryTerm.slug}/` }] : []), { "@type": "ListItem", position: categoryTerm ? 4 : 3, name: title, item: profileUrl }] },
+  ];
+  return renderPage({ title: titleTag, description, canonical: urlFor(item.slug, "/business"), currentPath: urlFor(item.slug, "/business"), body, schema });
 }
 
 function renderHome() {
@@ -1553,7 +1684,7 @@ for (const category of categories) {
   const totalPages = Math.max(1, Math.ceil(cards.length / 12));
   for (let page = 1; page <= totalPages; page += 1) {
     const current = page === 1 ? `/category/${category.slug}/` : `/category/${category.slug}/page/${page}/`;
-    await writeRoute(current, renderArchive({ title: category.name, description: `VisitBest ${category.name.toLowerCase()} guides, comparisons, and explainers.`, cards: cards.slice((page - 1) * 12, page * 12), currentPath: current, page, totalPages, basePath: `/category/${category.slug}` }));
+    await writeRoute(current, renderArchive({ title: category.name, description: `VisitBest ${category.name.toLowerCase()} guides, comparisons, and explainers — ${cards.length} guides with rankings, comparisons and practical advice.`, cards: cards.slice((page - 1) * 12, page * 12), currentPath: current, page, totalPages, basePath: `/category/${category.slug}`, totalCount: cards.length, ...(page === 1 ? guideArchiveContent("category", category.name, cards) : {}) }));
   }
 }
 
@@ -1562,24 +1693,26 @@ for (const name of allLegacyCategoryNames) {
   const cards = legacyCards.filter((card) => card.category === name);
   const current = `/category/${slugify(name)}/`;
   addRoute(current, { title: name, type: "archive" });
-  await writeRoute(current, renderArchive({ title: name, description: `VisitBest ${name.toLowerCase()} guides and explainers.`, cards, currentPath: current, basePath: current }));
+  await writeRoute(current, renderArchive({ title: name, description: `VisitBest ${name.toLowerCase()} guides and explainers — ${cards.length} guides with rankings, comparisons and practical advice.`, cards, currentPath: current, basePath: current, totalCount: cards.length, ...guideArchiveContent("category", name, cards) }));
 }
 
 for (const tag of tags) {
   const cards = postCards.filter((card) => posts.find((item) => urlFor(item.slug) === card.href && item.tags?.includes(tag.id)));
   const current = `/tag/${tag.slug}/`;
-  await writeRoute(current, renderArchive({ title: tag.name, description: `VisitBest guides tagged ${tag.name}.`, cards, currentPath: current, basePath: current }));
+  await writeRoute(current, renderArchive({ title: tag.name, description: `VisitBest guides tagged ${tag.name} — ${cards.length} guides with rankings, comparisons and practical advice.`, cards, currentPath: current, basePath: current, totalCount: cards.length, ...guideArchiveContent("tag", tag.name, cards) }));
 }
 
 for (const term of businessCategories) {
-  const cards = business.filter((item) => item.business_category?.includes(term.id)).map(businessCard);
+  const members = business.filter((item) => item.business_category?.includes(term.id));
+  const cards = members.map(businessCard);
   const current = `/business-category/${term.slug}/`;
-  await writeRoute(current, renderArchive({ title: term.name, description: `Browse VisitBest business-directory profiles in ${term.name.toLowerCase()}.`, cards, currentPath: current, basePath: current }));
+  await writeRoute(current, renderArchive({ title: `${term.name} Businesses`, description: `${members.length} ${term.name.toLowerCase()} business profiles on VisitBest — services, products, address, phone, email and website where publicly listed. Compare and contact directly.`, cards, currentPath: current, basePath: current, totalCount: members.length, ...businessArchiveContent("category", term, members) }));
 }
 for (const term of businessLocations) {
-  const cards = business.filter((item) => item.business_location?.includes(term.id)).map(businessCard);
+  const members = business.filter((item) => item.business_location?.includes(term.id));
+  const cards = members.map(businessCard);
   const current = `/business-location/${term.slug}/`;
-  await writeRoute(current, renderArchive({ title: term.name, description: `Browse VisitBest business-directory profiles in ${term.name}.`, cards, currentPath: current, basePath: current }));
+  await writeRoute(current, renderArchive({ title: `Businesses in ${term.name}`, description: `${members.length} business profiles in ${term.name} on VisitBest — category, services, products, address, phone, email and website where publicly listed. Compare and contact directly.`, cards, currentPath: current, basePath: current, totalCount: members.length, ...businessArchiveContent("location", term, members) }));
 }
 
 // The supplied traffic export contains several historical taxonomy URLs that
@@ -1596,15 +1729,15 @@ for (const kind of taxonomyKinds) {
     const slug = current.split("/").filter(Boolean).at(-1);
     if (kind.known.has(slug)) continue;
     const title = kind.title(slug);
-    addRoute(current, { title, type: "archive" });
-    await writeRoute(current, renderArchive({ title, description: kind.description(slug), cards: [], currentPath: current, basePath: current }));
+    addRoute(current, { title, type: "archive", alias: true }); // Pack 676: empty archive sitemap me nahi, noindex
+    await writeRoute(current, renderArchive({ title, description: kind.description(slug), cards: [], currentPath: current, basePath: current, ...guideArchiveContent("archive", title, []) }));
   }
 }
 
 for (let page = 1; page <= 72; page += 1) {
   const current = page === 1 ? "/business/" : `/business/page/${page}/`;
   const cards = business.slice((page - 1) * 10, page * 10).map(businessCard);
-  await writeRoute(current, renderArchive({ title: page === 1 ? "Business Directory" : `Business Directory · Page ${page}`, description: "Explore public business profiles by category and city, with practical verification notes before you contact a company.", cards, currentPath: current, page, totalPages: 72, basePath: "/business" }));
+  await writeRoute(current, renderArchive({ title: "Business Directory", description: `Explore ${business.length} public business profiles by category and city on VisitBest — services, products, address, phone, email and website where publicly listed, with verification notes before you contact a company.`, cards, currentPath: current, page, totalPages: 72, basePath: "/business", totalCount: business.length, ...(page === 1 ? businessDirectoryContent() : {}) }));
 }
 
 for (let i = 0; i < calculatorPages.length; i++) {
