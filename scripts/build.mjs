@@ -926,6 +926,54 @@ function renderHome() {
 }
 
 
+// Pack 661 (22 Dec 2026): directory poll images + quick-answer table fix.
+// Owner screenshot: immigration poll raw naam buttons (658 markup me newline
+// ki wajah se purana card regex match hi nahi hota tha) aur quick table
+// congested, right side khaali TOC column. Fix saare 22 directory pages
+// (654-658): poll option ke saath usi listing ki exact photo/image (h3 naam
+// exact match), photo nahi to name-band initials tile — galat/dusri branch ki
+// photo kabhi nahi. Poll numbers/options/standings bilkul unchanged.
+// Quick table: full width, directory page par TOC empty column hatao,
+// colgroup se columns spread, phone ek hi line nowrap, upar-niche wrap nahi.
+function enhanceDirectoryPage(html, slug) {
+  const decode = (t) => String(t || "")
+    .replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"')
+    .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+  const esc = (t) => decode(t).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+  // Listing naam -> usi listing ki image (pehli exact h3 entry hi)
+  const imgByName = new Map();
+  for (const m of html.matchAll(/<h3>(?:\d+\.\s*)?([^<]+)<\/h3>([\s\S]*?)(?=<h3>|<h2|$)/g)) {
+    const name = decode(m[1].trim());
+    if (imgByName.has(name)) continue;
+    const img = m[2].slice(0, 2500).match(/<img src=['"]([^'"]+)['"] alt=['"]([^'"]*)/);
+    imgByName.set(name, img ? { src: img[1], alt: decode(img[2]) } : null);
+  }
+  let out = html.replace(/<ul(?: class="astro-poll")?>\s*(<li>[\s\S]*?<\/li>)\s*<\/ul><script>\(function\(\)\{var k="vb-poll-[^"]+";[\s\S]*?<\/script>/, (whole, items) => {
+    const opts = [...items.matchAll(/<li><button type="button" data-vote="([^"]+)">[^<]*<\/button> <span data-count="[^"]+">([\d,]+)<\/span><\/li>/g)]
+      .map((m) => ({ name: decode(m[1]), count: Number(m[2].replace(/,/g, "")) }));
+    if (!opts.length) return whole;
+    const total = opts.reduce((a, o) => a + o.count, 0);
+    const cards = opts.map((o) => {
+      const pct = total ? (o.count / total) * 100 : 0;
+      const initials = o.name.replace(/[^A-Za-z ]/g, " ").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase() || "VB";
+      const pic = imgByName.get(o.name);
+      const media = pic
+        ? `<img class="vb-poll-img" src="${pic.src}" alt="${esc(pic.alt || o.name + " photo")}" loading="lazy" decoding="async">`
+        : `<span class="vb-poll-nameband" aria-hidden="true"><strong>${initials}</strong><small>${esc(o.name.split(",")[0])}</small></span>`;
+      return `<div class="vb-poll-card" data-poll-card="${esc(o.name)}">${media}<div class="vb-poll-main"><div class="vb-poll-row"><strong>${esc(o.name)}</strong><span class="vb-poll-pct" data-poll-pct>${pct.toFixed(1)}%</span></div><div class="vb-poll-bar"><span data-poll-bar style="width:${pct.toFixed(1)}%"></span></div><div class="vb-poll-row vb-poll-sub"><span><span data-count="${esc(o.name)}">${o.count.toLocaleString("en-IN")}</span> votes</span><button type="button" class="vb-poll-vote" data-vote="${esc(o.name)}">Vote</button></div></div></div>`;
+    }).join("");
+    const style = `<style>.article-layout:has(.vb-quick-wrap){grid-template-columns:minmax(0,1fr)}.article-layout:has(.vb-quick-wrap) .toc-card{display:none}.vb-poll{display:grid;gap:.7rem;margin:1rem 0}.vb-poll-card{display:flex;gap:.9rem;align-items:center;background:#fffdf7;border:1px solid #e8ddc8;border-radius:14px;padding:.8rem 1rem;box-shadow:0 1px 4px rgba(36,51,79,.06)}.vb-poll .vb-poll-img{flex:0 0 88px;width:88px;height:88px;max-width:88px;max-height:88px;object-fit:contain;background:#fff8f1;border:1px solid #e8ddc8;border-radius:14px;margin:0;padding:4px;box-sizing:border-box}.vb-poll-nameband{flex:0 0 88px;width:88px;height:88px;border-radius:14px;background:linear-gradient(135deg,#24334f,#7b2d8b);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;text-align:center;padding:.4rem;box-sizing:border-box}.vb-poll-nameband strong{font-size:1.35rem;line-height:1}.vb-poll-nameband small{font-size:.58rem;line-height:1.15;opacity:.92;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.vb-poll-main{flex:1;min-width:0}.vb-poll-row{display:flex;justify-content:space-between;gap:1rem;align-items:center}.vb-poll-pct{font-weight:800;color:#24334f}.vb-poll-bar{height:10px;background:#f0e8d8;border-radius:99px;overflow:hidden;margin:.45rem 0}.vb-poll-bar span{display:block;height:100%;background:linear-gradient(90deg,#d9a441,#24334f);border-radius:99px;transition:width .4s}.vb-poll-sub{font-size:.88rem;color:#5b6472}.vb-poll-vote{border:0;border-radius:99px;background:#24334f;color:#fff;font-weight:700;padding:.45rem 1.1rem;cursor:pointer}.vb-poll-vote[disabled]{background:#b9c0cc;cursor:default}.vb-poll-card.vb-voted{outline:2px solid #d9a441}.vb-quick-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.25rem 0;border:1px solid #d9dee4;border-radius:14px;background:#fff;box-shadow:0 6px 24px rgba(36,51,79,.07)}.prose table.vb-quick-table{width:100%;min-width:880px;table-layout:fixed;border-collapse:separate;border-spacing:0;margin:0;font-size:.95rem;line-height:1.45}.vb-quick-table thead th{background:#24334f;color:#fff;text-align:left;font-size:.82rem;letter-spacing:.04em;text-transform:uppercase;padding:.85rem .9rem;border:0}.vb-quick-table th,.vb-quick-table td{padding:.8rem .9rem;vertical-align:top;overflow-wrap:break-word;word-break:normal;border-bottom:1px solid #e8eaed}.vb-quick-table tbody tr:nth-child(even)>td{background:#f7f9fc}.vb-quick-table tbody tr:hover>td{background:#fdf6ec}.vb-quick-table tbody tr:last-child>td{border-bottom:0}.vb-quick-table td:first-child{font-weight:800;color:#24334f;text-align:center}.vb-quick-table td:nth-child(2) strong{color:#17253e}.vb-quick-table td:nth-child(4){white-space:nowrap;font-weight:600;color:#17253e}@media(max-width:640px){.vb-poll .vb-poll-img,.vb-poll-nameband{flex-basis:64px;width:64px;height:64px;max-width:64px;max-height:64px}.vb-poll-nameband strong{font-size:1rem}.prose table.vb-quick-table{min-width:820px}}</style>`;
+    const script = `<script>(function(){var k="vb-poll-${slug}";var root=document.currentScript.previousElementSibling;function render(){var cards=[].slice.call(root.querySelectorAll("[data-poll-card]"));var total=cards.reduce(function(a,c){return a+parseInt(c.querySelector("[data-count]").textContent.replace(/,/g,""),10)},0);cards.forEach(function(c){var n=parseInt(c.querySelector("[data-count]").textContent.replace(/,/g,""),10);var pct=total?n/total*100:0;c.querySelector("[data-poll-pct]").textContent=pct.toFixed(1)+"%";c.querySelector("[data-poll-bar]").style.width=pct.toFixed(1)+"%";});}function apply(v){if(!v)return;var c=root.querySelector('[data-poll-card="'+v.replace(/"/g,'\\"')+'"]');if(!c)return;var s=c.querySelector("[data-count]");s.textContent=(parseInt(s.textContent.replace(/,/g,""),10)+1).toLocaleString("en-IN");c.classList.add("vb-voted");root.querySelectorAll("[data-vote]").forEach(function(b){b.disabled=true;if(b.dataset.vote===v)b.textContent="Voted ✓";});render();}apply(localStorage.getItem(k));root.querySelectorAll("[data-vote]").forEach(function(b){b.onclick=function(){if(localStorage.getItem(k))return;localStorage.setItem(k,b.dataset.vote);apply(b.dataset.vote);};});})();</script>`;
+    return `${style}<div class="vb-poll">${cards}</div>${script}`;
+  });
+  // Quick-answer table: full-width wrap + colgroup spread + phone alag line
+  out = out.replace(/(<h2[^>]*>Quick answer[\s\S]*?<\/h2>)\s*<table>([\s\S]*?)<\/table>/, (whole, head, inner) => {
+    const body = inner;
+    return `${head}<div class="vb-quick-wrap"><table class="vb-quick-table"><colgroup><col style="width:5%"><col style="width:24%"><col style="width:27%"><col style="width:22%"><col style="width:22%"></colgroup>${body}</table></div>`;
+  });
+  return out;
+}
+
 // Pack 629 (17 Dec 2026): astrologer + guest-post pages in site search (both indexes).
 const moduleSearchEntries = [
   ...directory658Pages.map((item) => ({ title: item.title, summary: item.summary, href: urlFor(item.slug), category: "Directory" })), ...directory655Pages.map((item) => ({ title: item.title, summary: item.summary, href: urlFor(item.slug), category: "Directory" })), ...directory654Pages.map((item) => ({ title: item.title, summary: item.summary, href: urlFor(item.slug), category: "Directory" })), ...astrologerPages.map((item) => ({ title: item.title, summary: item.summary, href: urlFor(item.slug), category: "Astrologers" })),
@@ -1192,9 +1240,9 @@ for (const entry of legacyPages) {
   await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: renderLegacyHtml(entry), datePublished: buildDate, dateModified: buildDate, category: entry.category === "Site" ? null : entry.category, image: editorialImage(entry.imageCluster, entry.slug), type: entry.type === "policy" ? "page" : "article" }));
 }
 
-for (const entry of directory658Pages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceAstrologerPoll(entry.html, entry.slug), datePublished: "2026-12-22", dateModified: "2026-12-22", category: null, image: { src: `/assets/directory658/cover-${entry.slug}-658.webp`, alt: entry.title }, ogImage: `/assets/directory659/cover-${entry.slug}-659.jpg`, type: "page" })); }
-for (const entry of directory655Pages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceAstrologerPoll(entry.html, entry.slug), datePublished: "2026-12-21", dateModified: "2026-12-21", category: null, image: { src: `/assets/directory657/cover-${entry.slug}-657.webp`, alt: entry.title }, ogImage: `/assets/directory659/cover-${entry.slug}-659.jpg`, type: "page" })); }
-for (const entry of directory654Pages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceAstrologerPoll(entry.html, entry.slug), datePublished: "2026-12-21", dateModified: "2026-12-21", category: null, image: { src: `/assets/directory656/cover-${entry.slug}-656.webp`, alt: entry.title }, ogImage: `/assets/directory659/cover-${entry.slug}-659.jpg`, type: "page" })); }
+for (const entry of directory658Pages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceDirectoryPage(entry.html, entry.slug), datePublished: "2026-12-22", dateModified: "2026-12-22", category: null, image: { src: `/assets/directory658/cover-${entry.slug}-658.webp`, alt: entry.title }, ogImage: `/assets/directory659/cover-${entry.slug}-659.jpg`, type: "page" })); }
+for (const entry of directory655Pages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceDirectoryPage(entry.html, entry.slug), datePublished: "2026-12-21", dateModified: "2026-12-21", category: null, image: { src: `/assets/directory657/cover-${entry.slug}-657.webp`, alt: entry.title }, ogImage: `/assets/directory659/cover-${entry.slug}-659.jpg`, type: "page" })); }
+for (const entry of directory654Pages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceDirectoryPage(entry.html, entry.slug), datePublished: "2026-12-21", dateModified: "2026-12-21", category: null, image: { src: `/assets/directory656/cover-${entry.slug}-656.webp`, alt: entry.title }, ogImage: `/assets/directory659/cover-${entry.slug}-659.jpg`, type: "page" })); }
 for (const entry of astrologerPages) { await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceAstrologerPoll(enhanceAstrologerArticle(entry), entry.slug), datePublished: "2026-12-16", dateModified: "2026-12-17", category: null, image: { src: `/assets/astrologers/cover-${entry.slug}-v2.webp`, alt: entry.title }, type: "page" })); }
 for (const entry of guestPages) {
   await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: entry.html, datePublished: "2026-12-16", dateModified: "2026-12-17", category: null, image: null, type: "page" }));
