@@ -408,9 +408,9 @@ export const polls = [
     factCardsTitle: "Winner prediction — key facts",
     factCards: [{"name": "🏆 The prediction at a glance", "rows": [["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Second", "ScoutOP"], ["Status", "Finale week — Top 5 finalists, finale Sun 20 December 2026"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-winner-prediction.jpg",
-    title: "Bigg Boss 20 Winner Prediction — Top 5 Finalists, Finale Sun 20 Dec — Open Poll",
-    h1: "Who Will Win Bigg Boss 20? Finale Winner Prediction (Open Poll)",
-    lead: "Updated 18 December 2026: the Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist — after aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. Qazi Touqeer leads the grand winner predictions with overwhelming musical fanbase support, closely chased by esports icon Scout and comedy sensation Gullu. Who will lift the trophy? This poll keeps its original options and standings exactly as voted; fan sentiment only.",
+    title: "Bigg Boss 20 Winner Prediction Result — Yung DSA Won, Qazi Led Fan Vote",
+    h1: "Bigg Boss 20 Winner Prediction — Result: Yung DSA Won",
+    lead: "Result, 20 December 2026: Yung DSA won Bigg Boss 20 and ₹50 lakh plus the trophy; Qazi Touqeer finished runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth. Qazi Touqeer led this winner-prediction fan vote all season — the poll below keeps its original options and standings exactly as voted. Open Poll, audience sentiment only.",
     heroBadge: "🏆 GRAND FINALE TROPHY POLL · OPEN POLL",
     leaderNote: "👑 WINNER PREDICTION LEADER: Qazi Touqeer holds #1 with 384,100 votes! Scout and Gullu are locked in a thriller for the runner-up position. [VisitBest Open Poll votes — not official votes.]",
     pollType: "winner",
@@ -433,7 +433,7 @@ export const polls = [
       "uditi-singh": 3200,
     },
     dangerIds: ["aman-gandhi", "rohed-khan", "uditi-singh"],
-    metaDesc: "Bigg Boss 20 winner prediction, updated 18 December 2026: Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, Aamrapali Dubey evicted (reported 17 December), finale Sunday 20 December, 9 PM JioHotstar / 10:30 PM Colors. Qazi Touqeer leading the trophy race in the Open Poll. Audience sentiment only.",
+    metaDesc: "Bigg Boss 20 winner prediction result: Yung DSA won on 20 December 2026, Qazi Touqeer runner-up after leading the fan vote. ScoutOP third, Gullu fourth, Arishfa Khan fifth.",
   },
   {
     slug: "bigg-boss-20-best-contestant",
@@ -868,10 +868,10 @@ export const polls = [
     factCardsTitle: "Evictions — key facts",
     factCards: [{"name": "🚪 The exits at a glance", "rows": [["Evictions (11)", "Rohed (Wk 2) · Isha (Wk 3) · Rhiti (Wk 4) · Aman (Wk 6) · Mary Kom (Wk 7) · Aasif (Wk 8) · Love Gill (Wk 12) · Mahhi Vij (Wk 13) · Uditi Singh (Wk 13) · Kanika Mann (Wk 14) · Aamrapali Dubey (Wk 15)"], ["Removed", "Nakul Dhull — Week 6"], ["Medical exit", "Manish Goel — Week 11"], ["No-eviction weeks", "1, 5, 9, 10, 11"]]}],
     image: "/assets/bb20-new/covers/bigg-boss-20-eviction-list.jpg",
-    title: "Bigg Boss 20 Eviction List Today — Aamrapali Evicted, Top 5 Finalists — Open Poll",
-    h1: "Bigg Boss 20 Eviction List — Aamrapali Out, Top 5 Finalists Left",
-    lead: "Updated 18 December 2026: Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth — the eleventh eviction of Bigg Boss 20. The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan, with Arishfa Khan the only female finalist; Kanika Mann finished seventh on 12 December. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. This page is the complete, confirmed eviction list, week by week: who left, who only lost a lifeline, and who is still in the house. Open Poll — for audience sentiment only; it does not decide nominations or evictions.",
-    heroBadge: "🚪 EVICTION LIST · AAMRAPALI EVICTED · TOP 5 FINALISTS · OPEN POLL",
+    title: "Bigg Boss 20 Eviction List — All 11 Evictions, Yung DSA Winner, Final Order",
+    h1: "Bigg Boss 20 Eviction List — Every Exit, Week by Week (Season Complete)",
+    lead: "Complete Bigg Boss 20 eviction list: 11 evictions from Rohed Khan (Week 2) to Aamrapali Dubey (finale week, sixth), plus Nakul Dhull removed in Week 6 and Manish Goel medical exit in Week 11. The season ended on 20 December 2026 — Yung DSA won ₹50 lakh plus the trophy, Qazi Touqeer runner-up, ScoutOP third, Gullu fourth, Arishfa Khan fifth. Every eliminated contestant, week by week, below. Open Poll — audience sentiment only.",
+    heroBadge: "🚪 EVICTION LIST COMPLETE · 11 EVICTIONS · YUNG DSA WINNER · 20 DEC 2026",
     leaderNote: "This Open Poll opened on 16 November 2026 — standings update as readers vote in this poll. Every exit it asks about is confirmed on air. The list below was last updated after Episode 92 (6 December 2026). [VisitBest Open Poll votes — not official votes.]",
     pollType: "eviction",
     optionIds: ["mary-kom", "aasif-khan", "nakul-dhull", "aman-gandhi", "rhiti-tiwari", "isha-rikhi", "rohed-khan"],
@@ -885,7 +885,7 @@ export const polls = [
       "rohed-khan": 96,
     },
     dangerIds: [],
-    metaDesc: "Bigg Boss 20 eviction list today, updated 18 December 2026: Aamrapali Dubey evicted in the finale-week mid-week eviction (reported 17 December), Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — every eliminated contestant week by week, from Rohed Khan to Aamrapali Dubey, plus Nakul Dhull's removal. Audience sentiment only.",
+    metaDesc: "Bigg Boss 20 eviction list complete: all 11 eliminated contestants week by week, from Rohed Khan to Aamrapali Dubey. Yung DSA won the 20 December 2026 finale, Qazi Touqeer runner-up.",
   },
   {
     slug: "bigg-boss-20-voting-week-11",
@@ -1042,14 +1042,14 @@ export const polls = [
   },
   {
     slug: "who-will-win-bigg-boss-20",
-    factCardsTitle: "Who will win — key facts",
-    factCards: [{"name": "🏆 The race at a glance", "rows": [["Open Poll leader", "Qazi Touqeer (fan votes)"], ["Second", "Yung DSA"], ["Status", "Finale week — Top 5 finalists"]]}],
+    factCardsTitle: "Who won — key facts",
+    factCards: [{"name": "🏆 Final result", "rows": [["Winner", "Yung DSA — ₹50 lakh + trophy"], ["Runner-up", "Qazi Touqeer"], ["3rd / 4th / 5th", "ScoutOP · Gullu · Arishfa Khan"], ["Finale", "20 December 2026"]]}],
     image: "/assets/bb20-new/covers/who-will-win-bigg-boss-20.jpg",
-    title: "Who Will Win Bigg Boss 20? Top 5 Finalists, Aamrapali Evicted — Winner Prediction & Fan Vote",
-    h1: "Who Will Win Bigg Boss 20? Top 5 Finalists — Qazi Touqeer Is the First Finalist",
-    lead: "Updated 18 December 2026: the Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan is the only female finalist. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth; Kanika Mann finished seventh on 12 December 2026. Qazi Touqeer — the Ticket to Finale winner — was the first confirmed finalist. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. VisitBest's prediction stands: Qazi Touqeer to win, Yung DSA his chief rival. Below is the case for each of the Top 5, the fan vote standings, and how the winner will be decided. Open Poll — for audience sentiment only; it does not decide evictions. Aamrapali Dubey's poll option and votes stay exactly as voted.",
-    heroBadge: "🏆 WHO WILL WIN BB20? · TOP 5 FINALISTS · UPDATED 18 DECEMBER 2026",
-    leaderNote: "🏆 VISITBEST PREDICTION: Qazi Touqeer to win Bigg Boss 20, with Yung DSA the chief rival. Top 5 finalists: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026); her option and votes on this poll stay exactly as readers voted. [VisitBest Open Poll votes — not official votes.]",
+    title: "Who Won Bigg Boss 20? Yung DSA Winner, Qazi Touqeer Runner-Up — Final Result",
+    h1: "Who Won Bigg Boss 20? Yung DSA Wins, Qazi Touqeer Runner-Up",
+    lead: "Yung DSA won Bigg Boss 20 at the grand finale on 20 December 2026, beating runner-up Qazi Touqeer — ScoutOP finished third, Gullu fourth and Arishfa Khan fifth. Yung DSA took home ₹50 lakh plus the trophy, announced by Salman Khan. This page tracked who would win all season: the fan vote below stays exactly as readers voted (Qazi led it), and the full final order, prize and finale story are linked from the winner page. Open Poll — audience sentiment only, never the official result.",
+    heroBadge: "🏆 YUNG DSA WINS BB20 · QAZI TOUQEER RUNNER-UP · FINALE 20 DEC 2026",
+    leaderNote: "🏆 RESULT: Yung DSA won Bigg Boss 20 on 20 December 2026; Qazi Touqeer is runner-up. Qazi led this fan vote — options and votes stay exactly as readers voted. [VisitBest Open Poll votes — not official votes.]",
     pollType: "winner-prediction",
     optionIds: ["qazi-touqeer", "yung-dsa", "scout", "arishfa-khan", "gullu", "amrapali-dubey"],
     voteDistribution: {
@@ -1064,7 +1064,7 @@ export const polls = [
     openedDate: "19 NOVEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Who will win Bigg Boss 20? Updated 18 December 2026: Top 5 finalists Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan — Arishfa Khan the only female finalist. Aamrapali Dubey evicted in the mid-week eviction (reported 17 December); finale Sunday 20 December, 9 PM JioHotstar / 10:30 PM Colors. Winner prediction and fan vote standings. Audience sentiment only.",
+    metaDesc: "Who won Bigg Boss 20? Yung DSA won the grand finale on 20 December 2026 and took ₹50 lakh plus the trophy. Qazi Touqeer runner-up, ScoutOP third, Gullu fourth, Arishfa Khan fifth — final result and fan vote.",
   },
   {
     slug: "bigg-boss-20-top-5-contestants",
@@ -2622,7 +2622,7 @@ export const polls = [
   {
     slug: "pinoy-big-brother-collab-3-voting",
     image: "/assets/bb-pbb-collab3/cover-voting.jpg",
-    title: "PBB Collab 3.0 Fan Vote — 4th Eviction Result, Daniela & Ronnie Out, Ahtisa & Andre In | VisitBest",
+    title: "PBB Collab 3.0 Voting — Vote to Save, 4th Eviction Result, 18 Housemates Remain",
     h1: "PBB Collab 3.0 Fan Vote — 4th Eviction Result & Latest Update",
     lead: "Updated 22 December 2026: Daniela Stranner (19.12% to save) and Ronnie Pasamba (6.6%) were evicted at the 4th eviction on Saturday 19 December 2026. On Sunday 20 December (Day 58) two new housemates entered — Ahtisa Manalo (Kapuso, Quezon) and Andre Flores (Kapamilya, Cebu) — taking the house back to 18 housemates from 26 entered, with 8 evicted. No eviction will happen over the holidays, and the finale (Big Night) date and Big Winner prize have not been announced yet. The official vote to save runs on Maya as announced on air when nominations are open; the fan vote below is the VisitBest Open Poll — audience sentiment only, never the official result, and its options stay unchanged until the next nominees are announced.",
     heroBadge: "PBB COLLAB 3.0 · FAN VOTE · UPDATED 22 DEC 2026 · 18 REMAIN",
@@ -2725,9 +2725,9 @@ export const polls = [
   {
     slug: "pinoy-big-brother-collab-3-nominations",
     image: "/assets/bb-pbb-collab3/cover-nominations.jpg",
-    title: "PBB Collab 3.0 4th Nominations — Daniela 18 Points, Ronnie 13, Primo Auto-Nominated | VisitBest",
+    title: "PBB Collab 3.0 Nominations — 5th Round Pending, 4th Result: Daniela & Ronnie Out",
     h1: "PBB Collab 3.0 Nominations — 4th Round: Daniela, Race, Primo, Ronnie, Lexi & Bela",
-    lead: "The 4th nominations of Pinoy Big Brother: Celebrity Collab Edition 3.0 were announced on Sunday 13 December 2026. Daniela Stranner topped the points with 18 for Kapamilya, ahead of Race Matias (5), with Primo Alterado automatically nominated after twice discussing nominations. For Kapuso, Ronnie Pasamba led with 13 points, ahead of Lexi Gonzales (5) and Bela Arcal (4). Gehlee Dangca — who broke a 5–5 tie involving Race Matias and Lorelaine Sañosa — and Lans Nagal hold Ligtask immunity. The six nominees faced the 4th eviction vote to save on 19 December, when Daniela Stranner and Ronnie Pasamba were evicted; Ahtisa Manalo and Andre Flores entered on 20 December and 18 housemates remain, with the 5th nominations not yet announced. Below: the full 4th-round table, how the points built up, and every nomination round so far, including the 3rd round that sent Raheel Bhyria and Shea Valerio home on 12 December.",
+    lead: "Latest, 22 December 2026: the 5th PBB Collab 3.0 nominations are not yet announced — Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, Ahtisa Manalo and Andre Flores entered on 20 December, and 18 housemates remain with no eviction over the holidays. Below: the full 4th nomination round (Daniela 18 points, Ronnie 13, Primo auto-nominated) and every round so far.",
     heroBadge: "PBB COLLAB 3.0 · NOMINATIONS · UPDATED 22 DEC 2026",
     leaderNote: "Open Poll leader right now: Lexi Gonzales \u2014 fan votes only, never the official result. This poll now covers the 4th nominations; Raheel Bhyria and Shea Valerio were evicted on 12 December.",
     pollType: "pbb-collab3",
@@ -10650,7 +10650,7 @@ export const polls = [
 {
   "slug": "bigg-boss-20-winner",
   "image": "/assets/bb20-new/covers/bigg-boss-20-finale.jpg",
-  "title": "Bigg Boss 20 Winner — Yung DSA Wins, Qazi Touqeer Runner-Up, Final Order & Prize | VisitBest",
+  "title": "Bigg Boss 20 Winner: Yung DSA Wins ₹50 Lakh, Qazi Touqeer Runner-Up",
   "h1": "Bigg Boss 20 Winner — Yung DSA Lifts the Trophy",
   "lead": "Updated 21 December 2026: Yung DSA (Harsh Machare) has won Bigg Boss 20, announced by Salman Khan at the grand finale on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors. Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth; Aamrapali Dubey had finished sixth in the finale-week mid-week eviction. Yung DSA takes home ₹50 lakh plus the trophy, and is reportedly the youngest Bigg Boss winner. The Open Poll below is fan sentiment only — it never decided the official result, and its options and votes stay exactly as voted.",
   "heroBadge": "🏆 BIGG BOSS 20 · WINNER YUNG DSA · QAZI TOUQEER RUNNER-UP · 20 DEC 2026",
@@ -12681,8 +12681,8 @@ export function biggBossSchema(item, isContestantsPage = false, isRulesPage = fa
     return {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
-      name: "Bigg Boss 20 Contestants List with Photos, Age, Bio & Journey (Updated Week 8)",
-      description: "Complete directory of all 18 Bigg Boss Season 20 housemates (16 originals plus 2 wild cards) with photos where available, corrected bios, occupations and Week 8 status. Includes the VisitBest Open Poll disclaimer.",
+      name: "Bigg Boss 20 Contestants List with Photos — Winner Yung DSA, All 18 Housemates",
+      description: "All 18 Bigg Boss 20 contestants with photos, age and bio. Yung DSA won on 20 December 2026, Qazi Touqeer runner-up, ScoutOP third — final placings and every eviction.",
       url: `${baseUri}/bigg-boss-20-contestants/`,
       image: `${baseUri}/assets/bb20-new/covers/bigg-boss-20-contestants.jpg`,
       mainEntity: {
@@ -37197,9 +37197,9 @@ export function renderBiggBossContestantsPage() {
     ${renderPollPills("bigg-boss-20-contestants")}
 
     <header class="bb-hero-section">
-      <div class="bb-hero-badge">👥 TOP 5 FINALISTS · FULL ROSTER OF 18 · UPDATED 18 DECEMBER 2026</div>
-      <h1 class="bb-hero-title">Bigg Boss 20 Contestants — Top 5 Finalists, Names With Photos</h1>
-      <p class="bb-hero-lead">Complete, updated directory of every Bigg Boss Season 20 housemate — all 16 originals plus wild cards Manish Goel and Nakul Dhull — with corrected ages where they can be verified, what each housemate was known for before the show, how their journey has actually gone into finale week (December 2026), and whether they are still in the house. Where a date of birth could not be reliably verified, we say so rather than guessing.</p>
+      <div class="bb-hero-badge">👥 ALL 18 CONTESTANTS · YUNG DSA WINNER · QAZI RUNNER-UP · 20 DEC 2026</div>
+      <h1 class="bb-hero-title">Bigg Boss 20 Contestants — All 18 Names With Photos, Winner & Final Order</h1>
+      <p class="bb-hero-lead">All 18 Bigg Boss 20 contestants with photos, age, bio and final placings: Yung DSA won the grand finale on 20 December 2026 (₹50 lakh + trophy), Qazi Touqeer finished runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth. Full result on the <a href="/bigg-boss-20-winner/">winner page</a> — <a href="/yung-dsa/">Yung DSA journey</a>, <a href="/qazi-touqeer/">Qazi Touqeer</a>, <a href="/scoutop/">ScoutOP</a> and the <a href="/bigg-boss-20-eviction-list/">complete eviction list</a>.</p>
     </header>
 
     ${bbCoverFigure("/assets/bb20-new/covers/bigg-boss-20-contestants.jpg", "Bigg Boss 20 contestants cover")}
@@ -37207,7 +37207,7 @@ export function renderBiggBossContestantsPage() {
     <section class="bb-status-summary">
       <h2>At a glance — who is still in?</h2>
       <ul>
-        <li><strong>Top 5 finalists (updated 18 December 2026):</strong> Qazi Touqeer (Ticket to Finale winner, first confirmed finalist), Tanmay 'Scout' Singh, Gullu (Kushal Tanwar), Yung DSA and Arishfa Khan — the only female finalist. Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), finishing sixth; Kanika Mann finished seventh on Saturday 12 December 2026. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors.</li>
+        <li><strong>Final result (20 December 2026):</strong> <a href="/yung-dsa/">Yung DSA</a> winner (₹50 lakh + trophy), <a href="/qazi-touqeer/">Qazi Touqeer</a> runner-up, <a href="/scoutop/">ScoutOP</a> third, Gullu fourth, Arishfa Khan fifth; Aamrapali Dubey sixth, Kanika Mann seventh. Full story: <a href="/bigg-boss-20-winner/">winner page</a> · <a href="/qazi-touqeer-public-winner/">public winner debate</a>.</li>
         <li><strong>Evicted (eleven):</strong> Rohed Khan (Week 2), Isha Rikhi (Week 3), Rhiti Tiwari (Week 4), Aman Gandhi (Week 6), MC Mary Kom (Week 7), Aasif Khan (Week 8), Love Gill (Week 12), Mahhi Vij (Week 13), Uditi Singh (Week 13), Kanika Mann (Week 14), Aamrapali Dubey (finale week, sixth)</li>
         <li><strong>Removed by Bigg Boss:</strong> Nakul Dhull (wild card, Week 6)</li>
         <li><strong>Left on medical grounds:</strong> Manish Goel (wild card, Week 11 — a severe leg injury; not a vote eviction)</li>
@@ -37221,9 +37221,9 @@ export function renderBiggBossContestantsPage() {
       <h2>All 18 housemates at a glance</h2>
       <div class="table-scroll">
         <table class="bb-leaderboard-table">
-          <thead><tr><th>Housemate</th><th>Known for</th><th>Status — Finale Week</th></tr></thead>
+          <thead><tr><th>Housemate</th><th>Known for</th><th>Final Status</th></tr></thead>
           <tbody>
-            ${contestants.map((c) => `<tr><td><strong>${c.name}</strong></td><td>${c.role}</td><td>${c.id === "amrapali-dubey" ? "Evicted — finale-week mid-week eviction, sixth (reported 17 December 2026)" : c.removed ? "Removed — Week 6" : c.left ? "Left — medical exit, Week 11" : c.evicted ? `Evicted — Week ${c.evictedWeek}` : c.id === "arishfa-khan" ? "Top 5 finalist — only female finalist" : "Top 5 finalist"}</td></tr>`).join("")}
+            ${contestants.map((c) => `<tr><td><strong>${c.name}</strong></td><td>${c.role}</td><td>${c.id === "amrapali-dubey" ? "Evicted — finale-week mid-week eviction, sixth (reported 17 December 2026)" : c.removed ? "Removed — Week 6" : c.left ? "Left — medical exit, Week 11" : c.evicted ? `Evicted — Week ${c.evictedWeek}` : c.id === "arishfa-khan" ? "5th place — only female finalist" : c.id === "yung-dsa" ? "🏆 Winner — ₹50 lakh + trophy" : c.id === "qazi-touqeer" ? "🥈 Runner-up" : c.id === "scout" ? "3rd place" : c.id === "gullu" ? "4th place" : "5th place"}</td></tr>`).join("")}
           </tbody>
         </table>
       </div>

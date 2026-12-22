@@ -277,7 +277,7 @@ for (const item of listPolls) addRoute(urlFor(item.slug), { title: item.title, t
 for (const item of busRoutes) addRoute(urlFor(item.slug), { title: item.title, type: "page" });
 addRoute(urlFor(busHub.slug), { title: busHub.title, type: "page" });
 for (const list of educationLists) addRoute(urlFor(list.slug), { title: list.title, type: "page" });
-addRoute(urlFor("bigg-boss-20-contestants"), { title: "Bigg Boss 20 Contestants — 6 Housemates Left Today, Names With Photos, Age & Bio", type: "page" });
+addRoute(urlFor("bigg-boss-20-contestants"), { title: "Bigg Boss 20 Contestants — All 18 Names With Photos, Winner Yung DSA", type: "page" });
 addRoute(urlFor("bigg-boss-20-voting-rules"), { title: "Bigg Boss 20 Voting Rules & Timings — How Official Voting Works", type: "page" });
 addRoute(urlFor("hottest-chinese-actors"), { title: "Hottest Chinese Actors in 2026: Top 25 Most Attractive & Popular C-Drama Stars", type: "article", dateModified: "2026-10-06" });
 addRoute(urlFor("lizards-species"), { title: "Lizard Species: Complete Guide to Types, Names, Pictures, Habitats & Identification", type: "article", dateModified: "2026-10-06" });
@@ -1614,8 +1614,8 @@ for (const list of educationLists) {
 
 const bbContestantsBody = `${renderBiggBossContestantsPage()}<style>${bbCss}</style><script>${bbClient}</script>`;
 await writeRoute(urlFor("bigg-boss-20-contestants"), renderPage({
-  title: "Bigg Boss 20 Contestants — 6 Housemates Left Today, Names With Photos, Age & Bio - VisitBest",
-  description: "Bigg Boss 20 contestants today, updated 13 December 2026: 6 housemates left — Qazi Touqeer (first finalist), ScoutOP, Gullu, Yung DSA, Aamrapali Dubey and Arishfa Khan — names with photos, age, bio, and all 18 housemates with who is evicted.",
+  title: "Bigg Boss 20 Contestants — All 18 Names With Photos, Winner Yung DSA - VisitBest",
+  description: "All 18 Bigg Boss 20 contestants with photos, age and bio: Yung DSA won on 20 December 2026, Qazi Touqeer runner-up, ScoutOP third, Gullu fourth, Arishfa Khan fifth — final order and every eviction.",
   canonical: urlFor("bigg-boss-20-contestants"),
   currentPath: urlFor("bigg-boss-20-contestants"),
   body: bbContestantsBody,
