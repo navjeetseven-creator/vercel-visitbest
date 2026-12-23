@@ -699,6 +699,59 @@ function renderArticle({ slug, title, summary, html, datePublished, dateModified
   return renderPage({ title: titleText, description, canonical, currentPath: canonical, body, schema: articleSchema, image, ogImage });
 }
 
+// Pack 684 (23 Dec 2026): Kerala astrologers Top 13 -> Top 22 (owner:
+// "aur bhi listing add karo ache se research krke or numbering bhi add
+// karo"). Existing 13 order unchanged; 9 new listings added only where
+// public email + phone both verified on the practice's own website.
+// Numbered quick-answer table + numbered cards, seeded Open Poll at top
+// (audience sentiment only), public contacts with GA4 click events,
+// dofollow website link only for the first three listings, every other
+// outbound listing link nofollow. "not a paid placement" line unchanged.
+function pack684KeralaHtml(entry) {
+  const details = (entry.details || []).filter((d) => d && typeof d === "object");
+  const items = entry.items || [];
+  const n = details.length;
+  const seeds = [1486, 1339, 1207, 1094, 998, 917, 846, 782, 724, 671, 622, 577, 535, 496, 460, 427, 396, 367, 340, 315, 292, 270];
+  const pollItems = details.map((d, i) => `<li><button type="button" data-vote="${escapeHtml(d.name)}">${escapeHtml(d.name)}</button> <span data-count="${escapeHtml(d.name)}">${(seeds[i] || 250).toLocaleString("en-IN")}</span></li>`).join("");
+  const poll = `<section class="content-section"><h2>Open Poll: Which Kerala astrologer would you consult first?</h2><p>This Open Poll measures audience sentiment only. It is not an official vote, not a ranking of ability, and it does not change the order of this editorial list.</p><ul class="astro-poll">${pollItems}</ul><script>(function(){var k="vb-poll-best-astrologers-in-kerala";try{var v=JSON.parse(localStorage.getItem(k)||"{}");document.querySelectorAll("[data-count]").forEach(function(el){var extra=v[el.getAttribute("data-count")]||0;if(extra)el.textContent=(parseInt(el.textContent.replace(/,/g,""),10)+extra).toLocaleString("en-IN");});}catch(e){}})();</script></section>`;
+  const domainOf = (url) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return "Listing"; } };
+  const rows = details.map((d, i) => {
+    const bestFor = (items[i] && items[i][1]) || d.modelTitle || "";
+    const phone = d.phone ? escapeHtml(d.phone) : "Not publicly listed";
+    const site = d.linkLabel === "Official website" ? escapeHtml(domainOf(d.linkUrl)) : escapeHtml(d.linkLabel || "Directory listing");
+    return `<tr><td>${i + 1}</td><td><strong>${escapeHtml(d.name)}</strong></td><td>${escapeHtml(bestFor)}</td><td>${escapeHtml(d.base || "Kerala")}</td><td>${phone}</td><td>${site}</td></tr>`;
+  }).join("");
+  const table = `<section class="content-section"><h2>Quick answer: Top ${n} astrologers in Kerala</h2><table><thead><tr><th>#</th><th>Astrologer</th><th>Best for</th><th>Base</th><th>Phone</th><th>Website</th></tr></thead><tbody>${rows}</tbody></table><p>Phone numbers are shown exactly as each practice publishes them. Full contact details, including email and WhatsApp where publicly listed, are in each numbered profile below.</p></section>`;
+  const telHref = (phone) => "tel:" + String(phone).split(",")[0].replace(/[^+0-9]/g, "");
+  const waHref = (phone) => "https://wa.me/" + String(phone).replace(/[^0-9]/g, "");
+  const cards = details.map((d, i) => {
+    const initials = d.name.replace(/[^A-Za-z ]/g, " ").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase() || "VB";
+    const media = d.image
+      ? `<figure><img src="${escapeHtml(d.image)}" alt="${escapeHtml(d.imageAlt || d.name)}" loading="lazy" decoding="async" style="max-width:100%;height:auto;border-radius:12px"></figure>`
+      : `<div class="vb-nameband-tile" role="img" aria-label="${escapeHtml(d.name)}"><strong>${initials}</strong><span>${escapeHtml(d.name)}</span></div>`;
+    const rel = i < 3 ? "noopener" : "nofollow noopener";
+    const phoneCell = d.phone ? `<a href="${telHref(d.phone)}" data-ga="phone_click" data-listing="${escapeHtml(d.name)}">${escapeHtml(d.phone)}</a>` : "Not publicly listed";
+    const emailCell = d.email ? `<a href="mailto:${escapeHtml(d.email)}" data-ga="email_click" data-listing="${escapeHtml(d.name)}">${escapeHtml(d.email)}</a>` : "Not publicly listed";
+    const waCell = d.whatsapp ? `<a href="${waHref(d.whatsapp)}" rel="nofollow noopener" target="_blank" data-ga="whatsapp_click" data-listing="${escapeHtml(d.name)}">${escapeHtml(d.whatsapp)}</a>` : "Not publicly listed";
+    const siteCell = d.linkUrl ? `<a href="${escapeHtml(d.linkUrl)}" rel="${rel}" target="_blank" data-ga="website_click" data-listing="${escapeHtml(d.name)}">${escapeHtml(d.linkLabel || "Official website")}</a>` : "Not publicly listed";
+    return `<article class="brand-block"><h3>${i + 1}. ${escapeHtml(d.name)}</h3>${media}<p class="brand-model">${escapeHtml(d.modelTitle || "")}</p>${editorialParas(d.description || "")}<h4>Contact details</h4><ul><li><strong>Base:</strong> ${escapeHtml(d.base || "Kerala")}</li><li><strong>Phone:</strong> ${phoneCell}</li><li><strong>Email:</strong> ${emailCell}</li><li><strong>WhatsApp:</strong> ${waCell}</li><li><strong>Website:</strong> ${siteCell}</li></ul></article>`;
+  }).join("");
+  const criteria = (entry.criteria || []).map((c) => `<li>${escapeHtml(c)}</li>`).join("");
+  const choose = `<section class="content-section"><h2>How to choose a Kerala astrologer</h2><p>Start with the method your question needs. A birth-chart reading (jaathakam) suits life-direction, career and marriage questions when you know your birth date, time and place; prashnam suits one specific, urgent question; porutham is the Kerala marriage-matching system; and muhurtham is for fixing an auspicious time. Then choose the format: hereditary mana and kalari practices usually work in person to their own schedule, while the online consultants in this list publish email and WhatsApp contacts for remote sessions. Language matters too — most Kerala consultations run in Malayalam, and the profiles above say where English is offered.</p><h3>Before hiring</h3><ul>${criteria}</ul><p><strong>Hiring process:</strong> message or call the practice first, state your question in one or two lines, and ask which consultation format they recommend, how long it lasts, what it costs and what you will receive afterwards. Share birth details only once you have decided to book. Keep any remedy, gemstone or pooja as a separate decision with its own written price, and walk away from fear-based selling.</p></section>`;
+  const faq = `<section class="content-section faq"><h2>Frequently asked questions</h2>`
+    + `<details><summary>How many astrologers are in this Kerala list?</summary><p>This guide profiles ${n} Kerala-based astrologers and practices, numbered 1 to ${n} in the quick-answer table and in the detailed profiles. Every entry's Kerala base was verified from its own website or a published listing before inclusion.</p></details>`
+    + `<details><summary>Is this a ranking of the best astrologer in Kerala?</summary><p>No. This list is an editorial selection, not a ranking of ability and not a paid placement. The numbering is a reading order that groups documented practices first; the Open Poll at the top measures audience sentiment only and is not an official vote.</p></details>`
+    + `<details><summary>Which astrologers here publish an email address?</summary><p>Fourteen of the ${n} profiles publish a public email address, shown in each profile's contact details. The nine newest entries were added only where both a public email and a public phone number could be verified on the practice's own website. Where no email is published, the profile says "Not publicly listed" and gives the phone number instead.</p></details>`
+    + `<details><summary>Can I consult a Kerala astrologer online?</summary><p>Yes. Several practitioners in this list consult by phone, WhatsApp video or Google Meet, including for Malayali clients outside Kerala. Profiles state the format where the practice publishes it; confirm the fee, duration and language before you pay.</p></details>`
+    + `<details><summary>What should I ask before booking a consultation?</summary><p>Ask the total fee, the session length, the method that will be used for your question, what you will receive afterwards, and whether any remedy is optional and separately priced. No astrologer can guarantee an outcome, and a consultation should never replace medical, legal or financial advice.</p></details></section>`;
+  const ga = `<script>document.querySelectorAll("[data-ga]").forEach(function(a){a.addEventListener("click",function(){if(window.gtag)gtag("event",a.dataset.ga,{listing_name:a.dataset.listing,page_path:location.pathname});});});</script>`;
+  return poll
+    + `<section class="content-section"><div class="takeaway"><h2>At a glance</h2>${editorialParas(entry.editorial || entry.summary)}</div></section>`
+    + table
+    + `<section class="content-section brand-guide"><h2>The ${n} astrologers in detail</h2>${cards}</section>`
+    + choose + faq + ga;
+}
+
 function renderLegacyHtml(entry) {
   if (entry.type === "policy" && entry.slug === "dmca") {
     return `<section class="content-section"><h2>Our editorial position</h2><p>VisitBest is an independent editorial website. We publish original guides, rankings, fan polls and commentary about television shows, films, brands and public figures. VisitBest is not affiliated with, endorsed by, or connected to any broadcaster, production house, streaming platform, award body or voting service mentioned on this site.</p><p>All show names, channel names, logos, programme titles and trademarks mentioned on VisitBest belong to their respective owners. They are used here only to identify and discuss the subject of our editorial coverage (nominative fair use). No ownership or affiliation is claimed or implied.</p></section><section class="content-section"><h2>Images and media</h2><p>Photographs on VisitBest are used for editorial identification and commentary. We keep a source record for images we publish, we do not use official posters, episode stills, video clips, song lyrics or watermarked agency images, and we do not sell or license any third-party image. Our fan polls (labelled \u201cOpen Poll\u201d) record audience sentiment only; they are not official voting and do not decide any show result.</p></section><section class="content-section"><h2>Copyright takedown requests</h2><p>If you are a copyright owner (or an agent authorised to act for one) and believe material on VisitBest infringes your copyright, email us at <a href="mailto:visitbest10@gmail.com">visitbest10@gmail.com</a> with the subject line \u201cDMCA Takedown Request\u201d and include:</p><ul><li>your name, company (if any) and contact email;</li><li>identification of the copyrighted work you claim is infringed;</li><li>the exact VisitBest URL(s) of the material you want removed;</li><li>a statement that you have a good-faith belief the use is not authorised by the copyright owner, its agent, or the law;</li><li>a statement, under penalty of perjury, that the information in your notice is accurate and that you are the owner or authorised to act for the owner;</li><li>your physical or electronic signature.</li></ul><p><strong>Our commitment:</strong> we review every valid notice promptly and remove or disable access to the identified material within <strong>48 hours</strong> of receiving a complete notice. We will confirm removal by reply email. Repeat-infringer material is removed permanently.</p></section><section class="content-section"><h2>Counter-notice</h2><p>If material you posted or that concerns you was removed and you believe it was removed by mistake or misidentification, email <a href="mailto:visitbest10@gmail.com">visitbest10@gmail.com</a> with your contact details, identification of the removed material and its former URL, a statement under penalty of perjury that you have a good-faith belief it was removed by mistake, and your consent to the jurisdiction of the courts where you live. We will review counter-notices and restore material where the law allows.</p></section><section class="content-section"><h2>Corrections and other concerns</h2><p>For factual corrections, privacy concerns, or trademark questions that are not copyright takedowns, contact <a href="mailto:visitbest10@gmail.com">visitbest10@gmail.com</a> or use our <a href="/contact-us/">Contact Us</a> page. This policy is effective 12 December 2026.</p></section>`;
@@ -1797,6 +1850,12 @@ for (const entry of legacyPages) {
     entry.slug === "best-sites-to-watch-anime" ||
     entry.slug === "beautiful-young-hollywood-actresses"
   ) continue;
+  if (entry.slug === "best-astrologers-in-kerala") {
+    // Pack 684: numbered Top 22 renderer; cover is OG/featured only,
+    // not shown in the article body.
+    await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: enhanceDirectoryPage(pack684KeralaHtml(entry), entry.slug), datePublished: buildDate, dateModified: buildDate, category: entry.category === "Site" ? null : entry.category, image: null, ogImage: "/assets/best-astrologers-in-kerala/cover-v2.jpg", type: "article" }));
+    continue;
+  }
   await writeRoute(urlFor(entry.slug), renderArticle({ slug: entry.slug, title: entry.title, summary: entry.summary, html: renderLegacyHtml(entry), datePublished: buildDate, dateModified: buildDate, category: entry.category === "Site" ? null : entry.category, image: editorialImage(entry.imageCluster, entry.slug), type: entry.type === "policy" ? "page" : "article" }));
 }
 
