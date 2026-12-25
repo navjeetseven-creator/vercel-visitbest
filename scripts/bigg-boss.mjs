@@ -7907,7 +7907,8 @@ export const polls = [
     {
       "id": "la-bola-negra",
       "label": "La Bola Negra",
-      "sub": "Best Drama · 7 nominations"
+      "sub": "Best Drama · 7 nominations · pictured: Javier Calvo",
+      "image": "/assets/bb-globes2027/javier-calvo.webp"
     },
     {
       "id": "the-invite",
@@ -8053,7 +8054,8 @@ export const polls = [
     {
       "id": "la-bola-negra",
       "label": "La Bola Negra",
-      "sub": "7 nominations · Spain"
+      "sub": "7 nominations · pictured: Javier Calvo",
+      "image": "/assets/bb-globes2027/javier-calvo.webp"
     },
     {
       "id": "possible-love",
@@ -8191,17 +8193,20 @@ export const polls = [
     {
       "id": "la-bola-negra",
       "label": "La Bola Negra",
-      "sub": "7 nominations · Spain"
+      "sub": "7 nominations · pictured: Javier Calvo",
+      "image": "/assets/bb-globes2027/javier-calvo.webp"
     },
     {
       "id": "the-debut",
       "label": "The Debut",
-      "sub": "6 nominations"
+      "sub": "6 nominations · pictured: Jesse Eisenberg",
+      "image": "/assets/bb-globes2027/jesse-eisenberg.webp"
     },
     {
       "id": "beef",
       "label": "Beef (TV)",
-      "sub": "5 TV nominations"
+      "sub": "5 TV nominations · pictured: Steven Yeun",
+      "image": "/assets/bb-globes2027/steven-yeun.webp"
     }
   ],
   "voteDistribution": {
@@ -8304,7 +8309,8 @@ export const polls = [
     {
       "id": "la-bola-negra",
       "label": "La Bola Negra",
-      "sub": "Spain"
+      "sub": "Spain · pictured: Javier Calvo",
+      "image": "/assets/bb-globes2027/javier-calvo.webp"
     },
     {
       "id": "dune-part-three",
