@@ -8862,11 +8862,11 @@ export const polls = [
     {
       "id": "2nd-miracle-in-cell-no-7",
       "label": "2nd Miracle in Cell No. 7",
-      "sub": "", "image": "/assets/bb-mmff2026/aga-muhlach.webp" },
+      "sub": "", "image": "/assets/bb-mmff2026/aga-muhlach-v2.webp" },
     {
       "id": "haunted-carnival",
       "label": "Haunted Carnival",
-      "sub": "", "image": "/assets/bb-mmff2026/julia-barretto.webp" },
+      "sub": "", "image": "/assets/bb-mmff2026/julia-barretto-v2.webp" },
     {
       "id": "a-perfect-marriage",
       "label": "A Perfect Marriage",
@@ -8874,7 +8874,7 @@ export const polls = [
     {
       "id": "amir",
       "label": "Amir",
-      "sub": "", "image": "/assets/bb-mmff2026/dennis-trillo.webp" },
+      "sub": "", "image": "/assets/bb-mmff2026/dennis-trillo-v2.webp" },
     {
       "id": "little-hope",
       "label": "Little Hope",
