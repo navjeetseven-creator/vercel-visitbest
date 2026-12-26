@@ -12639,6 +12639,741 @@ export const polls = [
       ]
     }
   ]
+},
+{
+  "slug": "oscars-2027-nominees",
+  "image": "/assets/cpc702/cover-oscars-2027-nominees.jpg",
+  "discoverImage": "/assets/cpc702/cover-oscars-2027-nominees.jpg",
+  "title": "Oscars 2027 Nominees — Full List 21 January, Shortlists & Predictions | VisitBest",
+  "h1": "Oscars 2027 Nominees — Full List (21 January 2027)",
+  "lead": "The 99th Academy Awards nominations are announced on Thursday 21 January 2027, after nominations voting from 11 to 15 January. The ceremony follows on Sunday 14 March 2027 at the Dolby Theatre in Hollywood, hosted by Conan O'Brien and live on ABC and Hulu. Shortlists in 12 categories were announced on 15 December 2026, with Christopher Nolan's The Odyssey leading across seven shortlists. This page tracks the shortlists now and flips to the full nominees list on 21 January. Updated 26 December 2026.",
+  "heroBadge": "NOMINATIONS 21 JANUARY 2027 · CEREMONY 14 MARCH · DOLBY THEATRE",
+  "leaderNote": "Readers expect The Odyssey to lead nominations — sentiment only. Oscar nominees are chosen by Academy members, not fans.",
+  "question": "Which film will lead Oscars 2027 nominations?",
+  "textOptions": [
+    {
+      "id": "the-odyssey",
+      "label": "The Odyssey",
+      "sub": "7 shortlists · pictured: Christopher Nolan",
+      "image": "/assets/cpc702/christopher-nolan.webp"
+    },
+    {
+      "id": "la-bola-negra",
+      "label": "La Bola Negra",
+      "sub": "5 shortlists · pictured: Steven Yeun",
+      "image": "/assets/cpc702/steven-yeun.webp"
+    },
+    {
+      "id": "dune-part-three",
+      "label": "Dune: Part Three",
+      "sub": "5 shortlists · pictured: Timothée Chalamet",
+      "image": "/assets/cpc702/timothee-chalamet.webp"
+    },
+    {
+      "id": "the-invite",
+      "label": "The Invite",
+      "sub": "Golden Globes 7 noms · pictured: Olivia Wilde",
+      "image": "/assets/cpc702/olivia-wilde.webp"
+    },
+    {
+      "id": "project-hail-mary",
+      "label": "Project Hail Mary",
+      "sub": "5 shortlists · pictured: Jesse Eisenberg",
+      "image": "/assets/cpc702/jesse-eisenberg.webp"
+    }
+  ],
+  "voteDistribution": {
+    "the-odyssey": 9820,
+    "la-bola-negra": 5410,
+    "dune-part-three": 4980,
+    "the-invite": 3260,
+    "project-hail-mary": 2890
+  },
+  "dangerIds": [],
+  "openedDate": "26 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Oscars 2027 nominees full list on 21 January 2027: Best Picture, Director and acting nominations, 12 shortlists, ceremony 14 March at Dolby Theatre, host Conan O'Brien and Open Poll.",
+  "factCardsTitle": "Oscars 2027 Nominees — At a Glance",
+  "factCards": [
+    {
+      "name": "Ceremony",
+      "rows": [
+        [
+          "Nominations",
+          "Thursday 21 January 2027"
+        ],
+        [
+          "Ceremony",
+          "Sunday 14 March 2027"
+        ],
+        [
+          "Venue",
+          "Dolby Theatre, Hollywood"
+        ],
+        [
+          "Host",
+          "Conan O'Brien"
+        ],
+        [
+          "Watch (US)",
+          "ABC · Hulu"
+        ]
+      ]
+    },
+    {
+      "name": "Shortlists",
+      "rows": [
+        [
+          "Announced",
+          "15 December 2026"
+        ],
+        [
+          "Categories",
+          "12 shortlists"
+        ],
+        [
+          "Leader",
+          "The Odyssey — 7"
+        ],
+        [
+          "Next",
+          "La Bola Negra, Dune 3, Project Hail Mary — 5 each"
+        ],
+        [
+          "Categories total",
+          "24 Oscars"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "grammy-awards-2027-winners",
+  "image": "/assets/cpc702/cover-grammy-awards-2027-winners.jpg",
+  "discoverImage": "/assets/cpc702/cover-grammy-awards-2027-winners.jpg",
+  "title": "Grammy Awards 2027 Winners — Full List, Updated Live 7 February | VisitBest",
+  "h1": "Grammy Awards 2027 Winners — Full List (Updated Live)",
+  "lead": "The 69th Grammy Awards take place on Sunday 7 February 2027 at Crypto.com Arena in Los Angeles, live on ABC and streaming on Disney+ and Hulu — the Grammys' first return to ABC since 1972. Nominations were announced on 16 November 2026: Raye leads with 11 nominations, Rosalía has nine, and Ella Langley, Miranda Lambert, Olivia Rodrigo and Phoebe Bridgers have seven each. Winners are not announced yet; this page flips to the full winners list live on the night. Updated 26 December 2026.",
+  "heroBadge": "WINNERS LIST · CEREMONY 7 FEBRUARY 2027 · CRYPTO.COM ARENA",
+  "leaderNote": "Readers expect Rosalía or Taylor Swift to take Album of the Year — sentiment only. Grammy winners are chosen by Recording Academy members, not fans.",
+  "question": "Who will win Album of the Year at the Grammys 2027?",
+  "textOptions": [
+    {
+      "id": "rosalia",
+      "label": "Rosalía — LUX",
+      "sub": "9 nominations",
+      "image": "/assets/cpc702/rosalia.webp"
+    },
+    {
+      "id": "taylor-swift",
+      "label": "Taylor Swift — The Life of a Showgirl",
+      "sub": "5 nominations",
+      "image": "/assets/cpc702/taylor-swift.webp"
+    },
+    {
+      "id": "bruno-mars",
+      "label": "Bruno Mars — The Romantic",
+      "sub": "6 nominations",
+      "image": "/assets/cpc702/bruno-mars.webp"
+    },
+    {
+      "id": "olivia-rodrigo",
+      "label": "Olivia Rodrigo",
+      "sub": "7 nominations",
+      "image": "/assets/cpc702/olivia-rodrigo.webp"
+    },
+    {
+      "id": "olivia-dean",
+      "label": "Olivia Dean — The Art of Loving",
+      "sub": "6 nominations",
+      "image": "/assets/cpc702/olivia-dean.webp"
+    }
+  ],
+  "voteDistribution": {
+    "rosalia": 8940,
+    "taylor-swift": 11260,
+    "bruno-mars": 6230,
+    "olivia-rodrigo": 7410,
+    "olivia-dean": 4180
+  },
+  "dangerIds": [],
+  "openedDate": "26 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Grammy Awards 2027 winners full list updated live 7 February 2027: Album, Record and Song of the Year, Best New Artist, Raye 11 nominations, Rosalía 9, and Open Poll.",
+  "factCardsTitle": "Grammy Awards 2027 Winners — At a Glance",
+  "factCards": [
+    {
+      "name": "Ceremony",
+      "rows": [
+        [
+          "Date",
+          "Sunday 7 February 2027"
+        ],
+        [
+          "Venue",
+          "Crypto.com Arena, Los Angeles"
+        ],
+        [
+          "Watch (US)",
+          "ABC · Disney+ · Hulu"
+        ],
+        [
+          "Host",
+          "Not announced yet"
+        ],
+        [
+          "India",
+          "Monday 8 February morning IST"
+        ]
+      ]
+    },
+    {
+      "name": "Nominations",
+      "rows": [
+        [
+          "Announced",
+          "16 November 2026"
+        ],
+        [
+          "Leader",
+          "Raye — 11"
+        ],
+        [
+          "Second",
+          "Rosalía — 9"
+        ],
+        [
+          "Categories",
+          "100, incl. 5 new"
+        ],
+        [
+          "Final voting",
+          "10 Dec 2026 – 7 Jan 2027"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "grammy-awards-2027-winner-prediction",
+  "image": "/assets/cpc702/cover-grammy-awards-2027-winner-prediction.jpg",
+  "discoverImage": "/assets/cpc702/cover-grammy-awards-2027-winner-prediction.jpg",
+  "title": "Grammy Awards 2027 Winner Prediction — Album, Record & Song of the Year | VisitBest",
+  "h1": "Grammy Awards 2027 Winner Prediction — Who Will Win?",
+  "lead": "Our Grammy Awards 2027 winner prediction covers the General Field before the 7 February 2027 ceremony at Crypto.com Arena, Los Angeles. Raye leads nominations with 11, Rosalía follows with nine, and Album of the Year pits seven women — Phoebe Bridgers, Olivia Dean, Ella Langley, Raye, Olivia Rodrigo, Rosalía and Taylor Swift — against Bruno Mars. Final-round Academy voting runs until 7 January 2027, so predictions lock after that date. Updated 26 December 2026.",
+  "heroBadge": "PREDICTION · ALBUM / RECORD / SONG OF THE YEAR · 7 FEBRUARY 2027",
+  "leaderNote": "Prediction is editorial sentiment, not a result. Grammy winners are chosen by Recording Academy members.",
+  "question": "Who SHOULD win Album of the Year at the Grammys 2027?",
+  "textOptions": [
+    {
+      "id": "rosalia",
+      "label": "Rosalía — LUX",
+      "sub": "9 nominations",
+      "image": "/assets/cpc702/rosalia.webp"
+    },
+    {
+      "id": "taylor-swift",
+      "label": "Taylor Swift — The Life of a Showgirl",
+      "sub": "5 nominations",
+      "image": "/assets/cpc702/taylor-swift.webp"
+    },
+    {
+      "id": "olivia-dean",
+      "label": "Olivia Dean — The Art of Loving",
+      "sub": "6 nominations",
+      "image": "/assets/cpc702/olivia-dean.webp"
+    },
+    {
+      "id": "bruno-mars",
+      "label": "Bruno Mars — The Romantic",
+      "sub": "6 nominations",
+      "image": "/assets/cpc702/bruno-mars.webp"
+    },
+    {
+      "id": "olivia-rodrigo",
+      "label": "Olivia Rodrigo",
+      "sub": "7 nominations",
+      "image": "/assets/cpc702/olivia-rodrigo.webp"
+    }
+  ],
+  "voteDistribution": {
+    "rosalia": 7210,
+    "taylor-swift": 9840,
+    "olivia-dean": 3960,
+    "bruno-mars": 5120,
+    "olivia-rodrigo": 6340
+  },
+  "dangerIds": [],
+  "openedDate": "26 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Grammy Awards 2027 winner prediction: Album, Record and Song of the Year and Best New Artist picks before 7 February 2027, Raye 11 nominations, Rosalía 9, Open Poll.",
+  "factCardsTitle": "Grammy Awards 2027 Winner Prediction — At a Glance",
+  "factCards": [
+    {
+      "name": "General Field",
+      "rows": [
+        [
+          "Album",
+          "8 nominees"
+        ],
+        [
+          "Record",
+          "Man I Need, Choosin' Texas, I Just Might + more"
+        ],
+        [
+          "Song",
+          "Berghain, Man I Need, Risk It All + more"
+        ],
+        [
+          "Best New Artist",
+          "Ella Langley, Don Toliver, Remi Wolf + more"
+        ],
+        [
+          "Picks lock",
+          "After 7 January 2027 voting"
+        ]
+      ]
+    },
+    {
+      "name": "Ceremony",
+      "rows": [
+        [
+          "Date",
+          "Sunday 7 February 2027"
+        ],
+        [
+          "Venue",
+          "Crypto.com Arena"
+        ],
+        [
+          "Watch",
+          "ABC · Disney+ · Hulu"
+        ],
+        [
+          "Leader",
+          "Raye — 11 noms"
+        ],
+        [
+          "Fan vote",
+          "None — poll is sentiment only"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "super-bowl-2027-halftime-show",
+  "image": "/assets/cpc702/cover-super-bowl-2027-halftime-show.jpg",
+  "discoverImage": "/assets/cpc702/cover-super-bowl-2027-halftime-show.jpg",
+  "title": "Super Bowl 2027 Halftime Show — Jay-Z, Date, Time & How to Watch | VisitBest",
+  "h1": "Super Bowl 2027 Halftime Show — Jay-Z Headlines",
+  "lead": "Jay-Z headlines the Apple Music Super Bowl LXI Halftime Show on Sunday 14 February 2027 at SoFi Stadium in Inglewood, California, live on ABC, ESPN and Disney+. The NFL, Apple Music and Roc Nation announced him on 26 October 2026 — his first time performing at a Super Bowl after years of booking its headliners through Roc Nation. No guest performers are confirmed yet. Mariah Carey sings the national anthem, Lainey Wilson performs America the Beautiful and John Legend performs Lift Every Voice and Sing. Updated 26 December 2026.",
+  "heroBadge": "JAY-Z HEADLINES · 14 FEBRUARY 2027 · SOFI STADIUM",
+  "leaderNote": "Guest speculation is fan sentiment only. No halftime guests are confirmed by the NFL or Apple Music yet.",
+  "question": "Who should join Jay-Z at the Super Bowl 2027 halftime show?",
+  "textOptions": [
+    {
+      "id": "beyonce",
+      "label": "Beyoncé",
+      "sub": "Speculation only — not confirmed",
+      "image": "/assets/cpc702/beyonce.webp"
+    },
+    {
+      "id": "alicia-keys",
+      "label": "Alicia Keys",
+      "sub": "Opening ceremony performer",
+      "image": "/assets/cpc702/alicia-keys.webp"
+    },
+    {
+      "id": "mariah-carey",
+      "label": "Mariah Carey",
+      "sub": "National anthem singer",
+      "image": "/assets/cpc702/mariah-carey.webp"
+    },
+    {
+      "id": "john-legend",
+      "label": "John Legend",
+      "sub": "Lift Every Voice and Sing",
+      "image": "/assets/cpc702/john-legend.webp"
+    },
+    {
+      "id": "lainey-wilson",
+      "label": "Lainey Wilson",
+      "sub": "America the Beautiful",
+      "image": "/assets/cpc702/lainey-wilson.webp"
+    }
+  ],
+  "voteDistribution": {
+    "beyonce": 12480,
+    "alicia-keys": 6210,
+    "mariah-carey": 4980,
+    "john-legend": 3740,
+    "lainey-wilson": 2890
+  },
+  "dangerIds": [],
+  "openedDate": "26 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "Super Bowl 2027 halftime show: Jay-Z headlines 14 February 2027 at SoFi Stadium on ABC and ESPN, anthem by Mariah Carey, guests TBA, how to watch and Open Poll.",
+  "factCardsTitle": "Super Bowl 2027 Halftime Show — At a Glance",
+  "factCards": [
+    {
+      "name": "Halftime",
+      "rows": [
+        [
+          "Headliner",
+          "Jay-Z"
+        ],
+        [
+          "Date",
+          "Sunday 14 February 2027"
+        ],
+        [
+          "Venue",
+          "SoFi Stadium, Inglewood"
+        ],
+        [
+          "Watch (US)",
+          "ABC · ESPN · Disney+"
+        ],
+        [
+          "Guests",
+          "Not confirmed yet"
+        ]
+      ]
+    },
+    {
+      "name": "Music lineup",
+      "rows": [
+        [
+          "National anthem",
+          "Mariah Carey"
+        ],
+        [
+          "America the Beautiful",
+          "Lainey Wilson"
+        ],
+        [
+          "Lift Every Voice",
+          "John Legend"
+        ],
+        [
+          "Opening ceremony",
+          "Alicia Keys"
+        ],
+        [
+          "Announced",
+          "26 October 2026"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "the-voice-celebrity-season-31-contestants",
+  "image": "/assets/cpc702/cover-the-voice-celebrity-season-31-contestants.jpg",
+  "discoverImage": "/assets/cpc702/cover-the-voice-celebrity-season-31-contestants.jpg",
+  "title": "The Voice Celebrity Season 31 Contestants — All 18 Stars, Coaches & Premiere | VisitBest",
+  "h1": "The Voice: Celebrity Season 31 Contestants — All 18 Stars",
+  "lead": "The Voice: Celebrity, the 31st season of The Voice, premieres Monday 1 February 2027 at 8 p.m. ET on NBC and streams next day on Peacock. Keke Palmer hosts, with three coaches — Queen Latifah, Riley Green and Joe Jonas. Eighteen celebrities compete, announced 14 December 2026, including Bella Poarch, Taye Diggs, Rumer Willis, Terrell Owens, Monét X Change and Jesse Metcalfe. This page ranks all 18 contestants and tracks teams and eliminations weekly. Updated 26 December 2026.",
+  "heroBadge": "PREMIERE 1 FEBRUARY 2027 · NBC · 18 CELEBRITY CONTESTANTS",
+  "leaderNote": "Early favourite is fan sentiment only. Teams and eliminations update after the premiere.",
+  "question": "Who is your early favourite to win The Voice: Celebrity?",
+  "textOptions": [
+    {
+      "id": "bella-poarch",
+      "label": "Bella Poarch",
+      "sub": "Content creator and singer",
+      "image": "/assets/cpc702/bella-poarch.webp"
+    },
+    {
+      "id": "taye-diggs",
+      "label": "Taye Diggs",
+      "sub": "Actor",
+      "image": "/assets/cpc702/taye-diggs.webp"
+    },
+    {
+      "id": "rumer-willis",
+      "label": "Rumer Willis",
+      "sub": "Actress and singer",
+      "image": "/assets/cpc702/rumer-willis.webp"
+    },
+    {
+      "id": "terrell-owens",
+      "label": "Terrell Owens",
+      "sub": "NFL Hall of Fame receiver",
+      "image": "/assets/cpc702/terrell-owens.webp"
+    },
+    {
+      "id": "monet-x-change",
+      "label": "Monét X Change",
+      "sub": "Drag performer and singer",
+      "image": "/assets/cpc702/monet-x-change.webp"
+    },
+    {
+      "id": "jesse-metcalfe",
+      "label": "Jesse Metcalfe",
+      "sub": "Actor",
+      "image": "/assets/cpc702/jesse-metcalfe.webp"
+    }
+  ],
+  "voteDistribution": {
+    "bella-poarch": 6840,
+    "taye-diggs": 4120,
+    "rumer-willis": 3980,
+    "terrell-owens": 5210,
+    "monet-x-change": 4760,
+    "jesse-metcalfe": 2940
+  },
+  "dangerIds": [],
+  "openedDate": "26 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "The Voice Celebrity season 31 contestants: all 18 stars ranked, coaches Queen Latifah, Riley Green and Joe Jonas, host Keke Palmer, premiere 1 February 2027 on NBC, Open Poll.",
+  "factCardsTitle": "The Voice: Celebrity Season 31 Contestants — At a Glance",
+  "factCards": [
+    {
+      "name": "Season",
+      "rows": [
+        [
+          "Premiere",
+          "Monday 1 February 2027, 8 p.m. ET"
+        ],
+        [
+          "Network",
+          "NBC · Peacock next day"
+        ],
+        [
+          "Host",
+          "Keke Palmer"
+        ],
+        [
+          "Coaches",
+          "Queen Latifah, Riley Green, Joe Jonas"
+        ],
+        [
+          "Contestants",
+          "18 celebrities"
+        ]
+      ]
+    },
+    {
+      "name": "Contestants",
+      "rows": [
+        [
+          "Announced",
+          "14 December 2026"
+        ],
+        [
+          "Music names",
+          "Bella Poarch, Rumer Willis"
+        ],
+        [
+          "Sports",
+          "Terrell Owens, DeMarcus Ware, Adam Wainwright"
+        ],
+        [
+          "Actors",
+          "Taye Diggs, Jesse Metcalfe, Joey Lawrence"
+        ],
+        [
+          "Reality",
+          "Candiace Dillard Bassett, Cely Vazquez, Abbey Romeo"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "american-idol-season-25-contestants",
+  "image": "/assets/cpc702/cover-american-idol-season-25-contestants.jpg",
+  "discoverImage": "/assets/cpc702/cover-american-idol-season-25-contestants.jpg",
+  "title": "American Idol Season 25 Contestants — Golden Tickets, Judges & Premiere | VisitBest",
+  "h1": "American Idol Season 25 Contestants — Golden Ticket Tracker",
+  "lead": "American Idol season 25 premieres Monday 8 February 2027 at 8 p.m. ET on ABC, with a special preview after the Grammys on Sunday 7 February. Ryan Seacrest hosts and Luke Bryan, Lionel Richie and Carrie Underwood return as judges. For the milestone season the judges award 25 Golden Tickets sending hopefuls directly to Aulani in Hawaii, plus one America's Golden Ticket chosen by fans, revealed on New Year's Eve. Contestants are added here as Golden Tickets are confirmed. Updated 26 December 2026.",
+  "heroBadge": "PREMIERE 8 FEBRUARY 2027 · ABC · 25 GOLDEN TICKETS",
+  "leaderNote": "No contestants are confirmed yet. This tracker adds names only when ABC confirms them.",
+  "question": "Which judge are you most excited to see in season 25?",
+  "textOptions": [
+    {
+      "id": "carrie-underwood",
+      "label": "Carrie Underwood",
+      "sub": "Judge — season 4 winner",
+      "image": "/assets/cpc702/carrie-underwood.webp"
+    },
+    {
+      "id": "luke-bryan",
+      "label": "Luke Bryan",
+      "sub": "Judge",
+      "image": "/assets/cpc702/luke-bryan.webp"
+    },
+    {
+      "id": "lionel-richie",
+      "label": "Lionel Richie",
+      "sub": "Judge",
+      "image": "/assets/cpc702/lionel-richie.webp"
+    },
+    {
+      "id": "ryan-seacrest",
+      "label": "Ryan Seacrest",
+      "sub": "Host — 25th season",
+      "image": "/assets/cpc702/ryan-seacrest.webp"
+    }
+  ],
+  "voteDistribution": {
+    "carrie-underwood": 8940,
+    "luke-bryan": 6210,
+    "lionel-richie": 5480,
+    "ryan-seacrest": 4120
+  },
+  "dangerIds": [],
+  "openedDate": "26 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "American Idol season 25 contestants and Golden Ticket tracker: premiere 8 February 2027 on ABC, judges Carrie Underwood, Luke Bryan and Lionel Richie, 25 Golden Tickets, Open Poll.",
+  "factCardsTitle": "American Idol Season 25 Contestants — At a Glance",
+  "factCards": [
+    {
+      "name": "Season",
+      "rows": [
+        [
+          "Preview",
+          "Sunday 7 February 2027, after Grammys"
+        ],
+        [
+          "Premiere",
+          "Monday 8 February 2027, 8 p.m. ET"
+        ],
+        [
+          "Network",
+          "ABC · Disney+ · Hulu"
+        ],
+        [
+          "Host",
+          "Ryan Seacrest"
+        ],
+        [
+          "Judges",
+          "Carrie Underwood, Luke Bryan, Lionel Richie"
+        ]
+      ]
+    },
+    {
+      "name": "Format",
+      "rows": [
+        [
+          "Golden Tickets",
+          "25 judge-awarded"
+        ],
+        [
+          "Destination",
+          "Aulani, Hawaii"
+        ],
+        [
+          "America's Ticket",
+          "Fan-chosen, revealed 31 Dec 2026"
+        ],
+        [
+          "Hollywood Week",
+          "Removed this season"
+        ],
+        [
+          "Contestants",
+          "Not confirmed yet"
+        ]
+      ]
+    }
+  ]
+},
+{
+  "slug": "the-bachelor-season-30-contestants",
+  "image": "/assets/cpc702/cover-the-bachelor-season-30-contestants.jpg",
+  "discoverImage": "/assets/cpc702/cover-the-bachelor-season-30-contestants.jpg",
+  "title": "The Bachelor Season 30 Contestants — Sam Hartman, Premiere & Cast Updates | VisitBest",
+  "h1": "The Bachelor Season 30 Contestants — Sam Hartman Season",
+  "lead": "The Bachelor season 30 premieres Sunday 21 March 2027 at 8 p.m. ET on ABC, streaming next day on Hulu, after a two-year hiatus. Washington Commanders quarterback Sam Hartman, 27, from Charlotte, North Carolina, is the lead, announced on Good Morning America on 13 November 2026. Jesse Palmer returns as host. The women competing have not been announced yet; filming follows the NFL season. This page adds every contestant with photo and bio when ABC reveals the cast. Updated 26 December 2026.",
+  "heroBadge": "PREMIERE 21 MARCH 2027 · ABC · SAM HARTMAN",
+  "leaderNote": "Contestants are not announced yet — no names are listed until ABC confirms the cast.",
+  "question": "How excited are you for Sam Hartman's Bachelor season?",
+  "textOptions": [
+    {
+      "id": "sam-hartman",
+      "label": "Sam Hartman",
+      "sub": "The Bachelor — Commanders QB",
+      "image": "/assets/cpc702/sam-hartman.webp"
+    },
+    {
+      "id": "jesse-palmer",
+      "label": "Jesse Palmer",
+      "sub": "Host",
+      "image": "/assets/cpc702/jesse-palmer.webp"
+    }
+  ],
+  "voteDistribution": {
+    "sam-hartman": 7840,
+    "jesse-palmer": 3260
+  },
+  "dangerIds": [],
+  "openedDate": "26 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️",
+  "metaDesc": "The Bachelor season 30 contestants: Sam Hartman lead, premiere 21 March 2027 on ABC, host Jesse Palmer, cast reveal updates and Open Poll.",
+  "factCardsTitle": "The Bachelor Season 30 Contestants — At a Glance",
+  "factCards": [
+    {
+      "name": "Season",
+      "rows": [
+        [
+          "Premiere",
+          "Sunday 21 March 2027, 8 p.m. ET"
+        ],
+        [
+          "Network",
+          "ABC · Hulu next day"
+        ],
+        [
+          "Lead",
+          "Sam Hartman, 27"
+        ],
+        [
+          "Host",
+          "Jesse Palmer"
+        ],
+        [
+          "Announced",
+          "13 November 2026"
+        ]
+      ]
+    },
+    {
+      "name": "Cast",
+      "rows": [
+        [
+          "Contestants",
+          "Not announced yet"
+        ],
+        [
+          "Filming",
+          "After NFL season"
+        ],
+        [
+          "Lead background",
+          "Wake Forest and Notre Dame QB"
+        ],
+        [
+          "Team",
+          "Washington Commanders"
+        ],
+        [
+          "Hiatus",
+          "First season in two years"
+        ]
+      ]
+    }
+  ]
 }
 ];
 
@@ -37207,6 +37942,13 @@ const P611_SLUGS = ["nba-all-star-voting-2027", "nba-all-star-voting-tally-2027"
 function renderP611Sections(poll) { const d=P611_DATA[poll.slug]; return d ? d.sections : ""; }
 function renderP611Faq(poll) { const d=P611_DATA[poll.slug]; if(!d||!d.faq||!d.faq.length) return ""; return `<section class="bb-faq"><h2>Frequently Asked Questions</h2>${d.faq.map(([q,a])=>`<div class="bb-faq-item"><h3>${q}</h3><p>${a}</p></div>`).join("")}</section>`; }
 // ===== end Pack 611 block =====
+// ===== Pack 702 CPC block =====
+const P702_DATA = {"oscars-2027-nominees": {"sections": "<h2>Oscars 2027 nominations: what happens on 21 January</h2><p>Nominations voting runs 11–15 January 2027 and the full list is announced Thursday 21 January. Best Picture has ten nominees; other categories have five. The 12 shortlists announced 15 December 2026 already narrow Casting, Cinematography, Documentary, International Feature, Music, Sound, Visual Effects and the short-film categories — only shortlisted titles can be nominated there. The Odyssey leads with seven shortlist spots, ahead of La Bola Negra, Dune: Part Three and Project Hail Mary on five each.</p><h2>How to watch the ceremony</h2><p>The 99th Oscars are Sunday 14 March 2027 at the Dolby Theatre, live on ABC and Hulu in the US and in more than 200 territories, hosted by Conan O'Brien. In India that is Monday morning IST. This page flips to nominees on 21 January and to winners live on 14 March.</p>", "faq": [["When are Oscars 2027 nominations announced?", "Thursday 21 January 2027, after voting 11–15 January."], ["When is the Oscars 2027 ceremony?", "Sunday 14 March 2027 at the Dolby Theatre, live on ABC and Hulu, hosted by Conan O'Brien."], ["Which film leads the shortlists?", "The Odyssey with seven shortlist spots."], ["Is this poll official?", "No. It is an Open Poll for audience sentiment only."]]}, "grammy-awards-2027-winners": {"sections": "<h2>Grammy Awards 2027 winners: decided on 7 February</h2><p>No winners exist yet. Recording Academy final-round voting closes 7 January 2027 and winners are revealed live on Sunday 7 February at Crypto.com Arena. Raye's 11 nominations lead the field, with Rosalía on nine. Album of the Year nominees are Lost Weekend, The Art of Loving, Dandelion, The Romantic, THIS MUSIC MAY CONTAIN HOPE., you seem pretty sad for a girl so in love, LUX and The Life of a Showgirl.</p><h2>How to watch</h2><p>ABC airs the ceremony live with streaming on Disney+ and Hulu — the Grammys' first ABC broadcast since 1972. India viewers get it Monday morning IST. Winners are added here category by category on the night.</p>", "faq": [["When are the Grammy Awards 2027?", "Sunday 7 February 2027 at Crypto.com Arena, Los Angeles, on ABC, Disney+ and Hulu."], ["Who has the most nominations?", "Raye with 11, followed by Rosalía with nine."], ["Are winners announced?", "No, winners are revealed live on 7 February 2027."], ["Is this poll official?", "No. Open Poll for audience sentiment only."]]}, "grammy-awards-2027-winner-prediction": {"sections": "<h2>Our General Field prediction logic</h2><p>Nomination count is the strongest public signal: Raye (11) and Rosalía (9) start ahead, but Album of the Year often rewards narrative and industry consensus, which keeps Taylor Swift and Bruno Mars live. Best New Artist includes Ella Langley, Don Toliver, Remi Wolf, Geese, Slayyyter, Sienna Spiro, Angine de Poitrine and The Womack Sisters. Predictions lock after final voting closes 7 January 2027 and are scored openly after 7 February.</p>", "faq": [["Who is favourite for Album of the Year?", "Raye and Rosalía lead nominations; Taylor Swift and Bruno Mars remain strong contenders."], ["When does Academy voting close?", "Final-round voting closes 7 January 2027."], ["Is this prediction official?", "No, editorial prediction plus Open Poll sentiment only."]]}, "super-bowl-2027-halftime-show": {"sections": "<h2>Jay-Z finally takes the halftime stage</h2><p>Since 2019 Roc Nation has booked Super Bowl halftime headliners; for Super Bowl LXI Jay-Z picked himself, announced 26 October 2026. It is his first Super Bowl performance. Kickoff is 6:30 p.m. ET on Sunday 14 February 2027 at SoFi Stadium, with halftime between the second and third quarters on ABC, ESPN and Disney+.</p><h2>Guests: confirmed vs speculation</h2><p>No guests are confirmed. Beyoncé speculation is fan talk only until the NFL or Apple Music announces it. Confirmed music around the game: Mariah Carey (anthem), Lainey Wilson, John Legend and Alicia Keys at the opening ceremony.</p>", "faq": [["Who performs at Super Bowl 2027 halftime?", "Jay-Z headlines on 14 February 2027 at SoFi Stadium."], ["Are guests confirmed?", "No guests are confirmed yet."], ["How to watch?", "ABC, ESPN and Disney+ in the US."], ["Is this poll official?", "No. Open Poll sentiment only."]]}, "the-voice-celebrity-season-31-contestants": {"sections": "<h2>All 18 celebrity contestants</h2><p>Abbey Romeo, Adam Wainwright, Bella Poarch, Candiace Dillard Bassett, Cely Vazquez, Dalton Mauldin, Delilah Belle, DeMarcus Ware, Jesse Metcalfe, Jesse Solomon, Joey Lawrence, Jon Lovitz, Jorge Garcia, Monét X Change, Rumer Willis, Shamea Morton, Taye Diggs and Terrell Owens — announced 14 December 2026. Three coaches (Queen Latifah, Riley Green, Joe Jonas) pick teams from the Blind Auditions starting 1 February 2027 on NBC, hosted by Keke Palmer.</p><h2>Who can actually sing?</h2><p>Bella Poarch and Rumer Willis have recording careers, Monét X Change performs professionally, and Adam Wainwright records country music. Athletes Terrell Owens and DeMarcus Ware are the wildcard fan-vote draws. Teams and eliminations update weekly here.</p>", "faq": [["When does The Voice Celebrity premiere?", "Monday 1 February 2027 at 8 p.m. ET on NBC, Peacock next day."], ["Who are the coaches?", "Queen Latifah, Riley Green and Joe Jonas. Keke Palmer hosts."], ["How many contestants?", "18 celebrities, announced 14 December 2026."], ["Is this poll official?", "No. Open Poll sentiment only."]]}, "american-idol-season-25-contestants": {"sections": "<h2>25 Golden Tickets, no Hollywood Week</h2><p>Season 25 removes Hollywood Week. Judges Carrie Underwood, Luke Bryan and Lionel Richie award 25 Golden Tickets straight to Aulani, Hawaii, where hopefuls perform for America's vote, plus one America's Golden Ticket fan pick revealed 31 December 2026 on New Year's Rockin' Eve. Auditions use yes / no / callback decisions.</p><h2>When contestants are confirmed</h2><p>ABC has not confirmed contestant names yet. The preview airs after the Grammys on 7 February 2027 and the season premieres 8 February on ABC. Every confirmed Golden Ticket holder is added here with photo and hometown.</p>", "faq": [["When does American Idol season 25 premiere?", "Monday 8 February 2027 on ABC, preview after the Grammys on 7 February."], ["Who are the judges?", "Carrie Underwood, Luke Bryan and Lionel Richie; Ryan Seacrest hosts."], ["Are contestants confirmed?", "Not yet; Golden Ticket holders are added when ABC confirms them."], ["Is this poll official?", "No. Open Poll sentiment only."]]}, "the-bachelor-season-30-contestants": {"sections": "<h2>Sam Hartman: quarterback to Bachelor</h2><p>Sam Hartman, 27, Charlotte, North Carolina, starred at Wake Forest and Notre Dame before signing with the Washington Commanders as an undrafted free agent in 2024. ABC announced him 13 November 2026 on Good Morning America; host Jesse Palmer, himself a former Bachelor and quarterback, helped persuade him. Filming waits until after the NFL season.</p><h2>Contestants</h2><p>The women have not been announced and casting was still open at the reveal. This page lists every contestant with photo, age, hometown and job the day ABC publishes the cast, then tracks roses weekly from the 21 March 2027 premiere.</p>", "faq": [["Who is the Bachelor season 30 lead?", "Sam Hartman, 27, Washington Commanders quarterback."], ["When does it premiere?", "Sunday 21 March 2027 at 8 p.m. ET on ABC."], ["Are contestants announced?", "Not yet."], ["Is this poll official?", "No. Open Poll sentiment only."]]}};
+const P702_SLUGS = ["oscars-2027-nominees", "grammy-awards-2027-winners", "grammy-awards-2027-winner-prediction", "super-bowl-2027-halftime-show", "the-voice-celebrity-season-31-contestants", "american-idol-season-25-contestants", "the-bachelor-season-30-contestants"];
+function renderP702Sections(poll){const d=P702_DATA[poll.slug];return d?d.sections:"";}
+function renderP702Faq(poll){const d=P702_DATA[poll.slug];if(!d||!d.faq)return "";return `<section class="bb-faq"><h2>Frequently Asked Questions</h2>${d.faq.map(([q,a])=>`<div class="bb-faq-item"><h3>${q}</h3><p>${a}</p></div>`).join("")}</section>`;}
+// ===== end Pack 702 CPC block =====
+
 // ===== Pack 613 finale-week/winners block =====
 const P613_DATA = {"bigg-boss-20-voting-week-15": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Week 15 voting list today — the Top 5 finalists</h2><p><strong>The Top 5 finalists are Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan</strong> — Arishfa the only female finalist. Qazi was confirmed first after winning the Ticket to Finale. Aamrapali Dubey was evicted in the mid-week eviction in finale week (reported 17 December 2026; India TV dates the eviction to Wednesday 16 December), finishing sixth; Kanika Mann, the season's last captain, finished seventh in Semi-Finale Week (Week 14) on Saturday 12 December. The grand finale is on Sunday 20 December 2026 — 9 PM on JioHotstar, 10:30 PM on Colors.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Housemate</th><th>Status in Week 15</th><th>What to watch</th></tr></thead><tbody><tr><td><strong>Qazi Touqeer</strong></td><td>First finalist (Ticket to Finale)</td><td>Nostalgia vote + Open Poll leader</td></tr><tr><td><strong>Yung DSA</strong></td><td>Top 5 finalist</td><td>Youth fanbase, strong fan-war numbers</td></tr><tr><td><strong>ScoutOP</strong></td><td>Top 5 finalist</td><td>Gaming audience conversion</td></tr><tr><td><strong>Arishfa Khan</strong></td><td>In the house</td><td>Consistent mid-table fan support</td></tr><tr><td><strong>Gullu</strong></td><td>In the house</td><td>Reality-show fanbase</td></tr><tr><td><strong>Aamrapali Dubey</strong></td><td>Evicted — mid-week eviction, sixth</td><td>Bhojpuri audience base; her poll option stays as voted</td></tr></tbody></table></div><p>The live fan ranking is the Open Poll at the top of this page and the <a href=\"/bigg-boss-20-finale-voting-tally/\">finale voting tally</a>. The day-by-day movement is tracked on the <a href=\"/bigg-boss-20-voting-trend/\">voting trend page</a>, and everything about finale night itself is on the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How Voting Works</p><h2>Official voting vs the VisitBest Open Poll</h2><p>Official Bigg Boss 20 voting happens only through the channels announced on air — the JioHotstar app and any missed-call or web route the makers announce for finale week. Official vote counts and percentages are not published live; anyone quoting exact official percentages before the result is quoting a fan estimate. The Open Poll on this page is a free VisitBest fan poll: it measures audience sentiment among VisitBest readers, it does not count towards the result, and VisitBest is not affiliated with the show.</p><ul><li><strong>Vote officially</strong> only on the routes announced in the episode.</li><li><strong>Vote in the Open Poll</strong> above to join the fan ranking — one tap, no sign-up.</li><li><strong>Check the tally daily:</strong> the <a href=\"/bigg-boss-20-finale-voting-tally/\">finale tally</a> is updated through finale week.</li></ul></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">The Road Here</p><h2>How Week 15 got its Top 5</h2><p>Eighteen housemates played this season. The last three exits set the finale field: Mahhi Vij and Uditi Singh left in Week 13's double eviction, then Kanika Mann left in Week 14. Qazi Touqeer's Ticket to Finale win — beating Yung DSA in the final face-off — made him the first confirmed finalist before Semi-Finale Week even ended. The finale-week mid-week eviction then removed Aamrapali Dubey (reported 17 December 2026), setting the Top 5 finalists. The full week-by-week record is on the <a href=\"/bigg-boss-20-eviction-list/\">eviction list</a> and the <a href=\"/bigg-boss-20-voting-week-14/\">Week 14 result page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Bigg Boss 20 finale-week pages</h2><ul><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Finale voting tally today</strong></a> — the live fan ranking and percentages.</li><li><a href=\"/bigg-boss-20-finale/\"><strong>Bigg Boss 20 finale</strong></a> — Sunday 20 December, Top 5 finalists and how the winner is decided.</li><li><a href=\"/bigg-boss-20-voting-trend/\"><strong>Voting trend today</strong></a> — how the standings have moved.</li><li><a href=\"/who-will-win-bigg-boss-20/\"><strong>Who will win Bigg Boss 20?</strong></a> — the winner prediction.</li><li><a href=\"/pinoy-big-brother-collab-3-voting-tally/\"><strong>PBB Collab 3.0 fan vote tally</strong></a> — the Philippines fan vote, updated daily.</li></ul></section>", "faq": [["Who is left in Bigg Boss 20 Week 15?", "The Top 5 finalists: Qazi Touqeer, ScoutOP, Gullu, Yung DSA and Arishfa Khan. Aamrapali Dubey was evicted in the mid-week eviction (reported 17 December 2026), finishing sixth; Kanika Mann finished seventh on 12 December 2026."], ["When is the Bigg Boss 20 finale?", "Sunday 20 December 2026 — 9 PM on JioHotstar and 10:30 PM on Colors."], ["Is the Week 15 poll on this page official?", "No. It is a VisitBest Open Poll for audience sentiment only. Official voting is only through the routes announced on air."], ["Who is leading the Week 15 fan vote?", "Qazi Touqeer leads the VisitBest Open Poll, ahead of Yung DSA and ScoutOP. Fan votes only — not official percentages."]]}, "bigg-boss-tamil-10-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Tamil 10 finale result — TTF Vasan wins</h2><p><strong>TTF Vasan won Bigg Boss Tamil 10</strong> at the grand finale on Sunday 20 December 2026 on Star Vijay and JioHotstar, hosted by Vijay Sethupathi. Jason Kaushi finished as runner-up, Dhanyaa Pallath third, Lakshmi Priya fourth and Vinoth Babu fifth. Reports put the winner's prize at ₹50 lakh plus a car. The VisitBest fan tally below keeps its ranking exactly as voted — fan sentiment only, never the official result.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Finalist</th><th>Final position</th><th>Fan tally note</th></tr></thead><tbody><tr><td><strong>TTF Vasan</strong></td><td>Winner (wildcard entry)</td><td>Open Poll leader</td></tr><tr><td><strong>Jason Kaushi</strong></td><td>Runner-up (Ticket to Finale winner)</td><td>First confirmed finalist</td></tr><tr><td><strong>Dhanyaa Pallath</strong></td><td>Third place</td><td>Mid-table fan support</td></tr><tr><td><strong>Lakshmi Priya</strong></td><td>Fourth place</td><td>Mid-table fan support</td></tr><tr><td><strong>Vinoth Babu</strong></td><td>Fifth place</td><td>Chasing the pack</td></tr></tbody></table></div><p>Week 14 detail is on the <a href=\"/bigg-boss-tamil-10-voting-week-14/\">Tamil 10 Week 14 page</a>; the winner race is analysed on the <a href=\"/bigg-boss-tamil-10-winner-prediction/\">winner prediction page</a>, and every past champion is on the new <a href=\"/bigg-boss-tamil-winner-list/\">Bigg Boss Tamil winner list</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How It Works</p><h2>Official voting vs this fan tally</h2><p>Official Bigg Boss Tamil voting runs through the routes announced on Star Vijay and JioHotstar. Official percentages were not published live, so any exact figure that circulated before finale night was a fan estimate. The poll at the top of this page is a free VisitBest Open Poll measuring reader sentiment; it does not decide the winner and VisitBest is not affiliated with the show.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Tamil 10 and finale pages</h2><ul><li><a href=\"/bigg-boss-tamil-10-voting/\"><strong>Tamil 10 voting hub</strong></a></li><li><a href=\"/bigg-boss-tamil-winner-list/\"><strong>Tamil winner list (Seasons 1–10)</strong></a></li><li><a href=\"/bigg-boss-telugu-10-finale-voting-tally/\"><strong>Telugu 10 finale tally</strong></a></li><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Bigg Boss 20 finale tally</strong></a></li></ul></section>", "faq": [["Who are the Bigg Boss Tamil 10 finalists?", "Jason Kaushi (first finalist), TTF Vasan, Dhanyaa Pallath, Lakshmi Priya and Vinoth Babu — the Top 5, reported and promo-backed as of 13–14 December 2026."], ["When is the Bigg Boss Tamil 10 finale?", "Expected around Sunday 20 December 2026. The date is reported, not officially confirmed."], ["Who leads the Tamil 10 finale fan vote?", "TTF Vasan leads the VisitBest Open Poll updated 14 December 2026. Fan sentiment only, not official votes."]]}, "bigg-boss-telugu-10-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Telugu 10 finale tally — Mukesh Gowda wins, the final order</h2><p><strong>Mukesh Gowda won Bigg Boss Telugu 10</strong> at the grand finale on Sunday 20 December 2026 on Star Maa and JioHotstar, taking home ₹40 lakh plus a car and the trophy. Thrigun finished as runner-up, Ramakrishna Koyya third, Debjani Modak fourth and Jabardasth Naresh fifth. The fan tally below stays exactly as voted — fan sentiment only, never official percentages.</p><div class=\"bb-table-wrap\"><table><thead><tr><th>Housemate</th><th>Status</th><th>Fan tally note</th></tr></thead><tbody><tr><td><strong>Mukesh Gowda</strong></td><td>Winner</td><td>Open Poll leader — and the official winner</td></tr><tr><td><strong>Thrigun</strong></td><td>Runner-up</td><td>Close second in the fan tally</td></tr><tr><td><strong>Ramakrishna Koyya</strong></td><td>Third place</td><td>Ticket to Finale winner, first finalist</td></tr><tr><td><strong>Debjani Modak</strong></td><td>Fourth place</td><td>Only woman in the Top 5</td></tr><tr><td><strong>Jabardasth Naresh</strong></td><td>Fifth place</td><td>Second finalist</td></tr><tr><td><strong>Auto Ram Prasad</strong></td><td>Evicted — Week 14</td><td>Kept in the fan tally exactly as voted</td></tr></tbody></table></div><p>Finale-night detail is on the <a href=\"/bigg-boss-telugu-10-finale/\">Telugu 10 grand finale page</a>; Week 14 is on the <a href=\"/bigg-boss-telugu-10-voting-week-14/\">Week 14 page</a> and past champions on the <a href=\"/bigg-boss-telugu-winners-list/\">Telugu winners list</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">How It Works</p><h2>Official voting vs this fan tally</h2><p>The winner was decided by the official public vote in finale week through the JioHotstar app and missed-call routes announced on air on Star Maa and JioHotstar. Official counts were not published. The Open Poll above is free VisitBest fan sentiment; it does not count towards the result and VisitBest is not affiliated with the show.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More Telugu 10 and finale pages</h2><ul><li><a href=\"/bigg-boss-telugu-10-finale/\"><strong>Telugu 10 grand finale</strong></a></li><li><a href=\"/bigg-boss-tamil-10-finale-voting-tally/\"><strong>Tamil 10 finale tally</strong></a></li><li><a href=\"/bigg-boss-20-finale-voting-tally/\"><strong>Bigg Boss 20 finale tally</strong></a></li></ul></section>", "faq": [["Who won Bigg Boss Telugu 10?", "Mukesh Gowda won at the grand finale on Sunday 20 December 2026. Thrigun finished as runner-up, Ramakrishna Koyya third, Debjani Modak fourth and Jabardasth Naresh fifth."], ["What prize did the Telugu 10 winner get?", "₹40 lakh plus a car and the trophy, announced by host Nagarjuna."], ["Who leads the Telugu 10 fan vote?", "Mukesh Gowda leads the VisitBest Open Poll exactly as voted — fan sentiment only, never the official result."]]}, "bigg-boss-bangla-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every Bigg Boss Bangla winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th><th>Host</th><th>Prize (reported)</th></tr></thead><tbody><tr><td>1</td><td>2013</td><td><strong>Aneek Dhar</strong></td><td>—</td><td>Mithun Chakraborty</td><td>₹20 lakh</td></tr><tr><td>2</td><td>2016</td><td><strong>Joyjit Banerjee</strong></td><td>Priya Paul</td><td>Jeet</td><td>₹35 lakh</td></tr><tr><td>3</td><td>2026</td><td><strong>Rajveer Dey</strong></td><td>Durnibar Saha</td><td>Sourav Ganguly</td><td>₹25 lakh + car</td></tr></tbody></table></div><p>Season 3's full result — Rajveer Dey first, Durnibar Saha second, Sourav Das third, then Tanushree Roy Das, Monami Ghosh and Srijla Guha — is on the <a href=\"/bigg-boss-bangla-3-winner/\">Bangla 3 winner page</a> and the <a href=\"/bigg-boss-bangla-3-grand-finale/\">grand finale page</a>. Rajveer entered as the season's first wildcard on Day 7, making his win a wildcard-to-winner story.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Season by Season</p><h2>The three champions</h2><p><strong>Season 1 (2013)</strong> launched the Bangla edition with Mithun Chakraborty hosting; singer Aneek Dhar took the title. <strong>Season 2 (2016)</strong>, hosted by Jeet, was won by Joyjit Banerjee ahead of Priya Paul. The show then rested for almost a decade. <strong>Season 3 (2026)</strong> returned on Star Jalsha with Sourav Ganguly hosting; wildcard Rajveer Dey beat Durnibar Saha in the final two on 6 December 2026, taking the trophy, ₹25 lakh and a car. Prize figures for Seasons 1–2 are as reported in finale coverage.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More winner lists</h2><ul><li><a href=\"/bigg-boss-tamil-winner-list/\"><strong>Tamil winner list</strong></a></li><li><a href=\"/bigg-boss-malayalam-winner-list/\"><strong>Malayalam winner list</strong></a></li><li><a href=\"/bigg-boss-winner-list/\"><strong>Hindi winner list</strong></a></li><li><a href=\"/a-fazenda-winners-list/\"><strong>A Fazenda winners list</strong></a></li></ul></section>", "faq": [["Who won Bigg Boss Bangla 3?", "Rajveer Dey won Season 3 at the grand finale on 6 December 2026, beating Durnibar Saha; Sourav Das was third."], ["Who won Bigg Boss Bangla Seasons 1 and 2?", "Aneek Dhar won Season 1 (2013) and Joyjit Banerjee won Season 2 (2016)."], ["Who hosted Bigg Boss Bangla?", "Mithun Chakraborty (Season 1), Jeet (Season 2) and Sourav Ganguly (Season 3)."]]}, "bigg-boss-tamil-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every Bigg Boss Tamil winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th><th>Host</th></tr></thead><tbody><tr><td>1</td><td>2017</td><td><strong>Arav Nafeez</strong></td><td>Snehan</td><td>Kamal Haasan</td></tr><tr><td>2</td><td>2018</td><td><strong>Riythvika</strong></td><td>Aishwarya Dutta</td><td>Kamal Haasan</td></tr><tr><td>3</td><td>2019</td><td><strong>Mugen Rao</strong></td><td>Sandy</td><td>Kamal Haasan</td></tr><tr><td>4</td><td>2020–21</td><td><strong>Aari Arujunan</strong></td><td>Balaji Murugadoss</td><td>Kamal Haasan</td></tr><tr><td>5</td><td>2021–22</td><td><strong>Raju Jeyamohan</strong></td><td>Priyanka Deshpande</td><td>Kamal Haasan</td></tr><tr><td>6</td><td>2022–23</td><td><strong>Mohammed Azeem</strong></td><td>Vikraman Radhakrishnan</td><td>Kamal Haasan</td></tr><tr><td>7</td><td>2023–24</td><td><strong>Archana Ravichandran</strong></td><td>Manichandra</td><td>Kamal Haasan</td></tr><tr><td>8</td><td>2024–25</td><td><strong>Muthukumaran Jegatheesan</strong></td><td>Soundariya Nanjundan</td><td>Vijay Sethupathi</td></tr><tr><td>9</td><td>2025–26</td><td><strong>Divya Ganesh</strong></td><td>R. Sabarinathan</td><td>Vijay Sethupathi</td></tr><tr><td>10</td><td>2026</td><td><strong>TTF Vasan</strong></td><td>Jason Kaushi</td><td>Vijay Sethupathi</td></tr></tbody></table></div><p>Season 10 ended on 20 December 2026 with wildcard entrant TTF Vasan beating Jason Kaushi in the final two; Dhanyaa Pallath was third, Lakshmi Priya fourth and Vinoth Babu fifth. Full result: <a href=\"/bigg-boss-tamil-10-winner/\">Bigg Boss Tamil 10 winner</a> and the <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Records</p><h2>Notes on the champions</h2><p>Archana Ravichandran (Season 7) was the franchise's first wildcard winner in Tamil. The hosting handover came in Season 8, when Vijay Sethupathi replaced Kamal Haasan and Muthukumaran Jegatheesan won his debut season. TTF Vasan (Season 10) joined Archana Ravichandran as a wildcard winner, taking the title on 20 December 2026 with the prize reported at ₹50 lakh plus a car.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More winner lists</h2><ul><li><a href=\"/bigg-boss-bangla-winner-list/\"><strong>Bangla winner list</strong></a></li><li><a href=\"/bigg-boss-telugu-winners-list/\"><strong>Telugu winners list</strong></a></li><li><a href=\"/bigg-boss-malayalam-winner-list/\"><strong>Malayalam winner list</strong></a></li></ul></section>", "faq": [["Who won Bigg Boss Tamil Season 9?", "Divya Ganesh won Season 9 (2025–26), ahead of runner-up R. Sabarinathan."], ["Who hosted Bigg Boss Tamil?", "Kamal Haasan hosted Seasons 1–7; Vijay Sethupathi has hosted from Season 8."], ["Who won the first Bigg Boss Tamil?", "Arav Nafeez won Season 1 in 2017, ahead of Snehan."]]}, "a-fazenda-winners-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Quick Answer</p><h2>Every A Fazenda winner</h2><div class=\"bb-table-wrap\"><table><thead><tr><th>Season</th><th>Year</th><th>Winner</th><th>Runner-up</th></tr></thead><tbody><tr><td>1</td><td>2009</td><td><strong>Dado Dolabella</strong></td><td>Danni Carlos</td></tr><tr><td>2</td><td>2009</td><td><strong>Karina Bacchi</strong></td><td>André Segatti</td></tr><tr><td>3</td><td>2010</td><td><strong>Daniel Bueno</strong></td><td>Sérgio Abreu</td></tr><tr><td>4</td><td>2011</td><td><strong>Joana Machado</strong></td><td>Monique Evans</td></tr><tr><td>5</td><td>2012</td><td><strong>Viviane Araújo</strong></td><td>Felipe Folgosi</td></tr><tr><td>6</td><td>2013</td><td><strong>Bárbara Evans</strong></td><td>Denise Rocha</td></tr><tr><td>7</td><td>2014</td><td><strong>DH Silveira</strong></td><td>Babi Rossi</td></tr><tr><td>8</td><td>2015</td><td><strong>Douglas Sampaio</strong></td><td>Ana Paula Minerato</td></tr><tr><td>9</td><td>2017</td><td><strong>Flávia Viana</strong></td><td>Marcos Harter</td></tr><tr><td>10</td><td>2018</td><td><strong>Rafael Ilha</strong></td><td>João Zoli</td></tr><tr><td>11</td><td>2019</td><td><strong>Lucas Viana</strong></td><td>Hariany Almeida</td></tr><tr><td>12</td><td>2020</td><td><strong>Jojo Todynho</strong></td><td>Biel</td></tr><tr><td>13</td><td>2021</td><td><strong>Rico Melquiades</strong></td><td>Bil Araújo</td></tr><tr><td>14</td><td>2022</td><td><strong>Bárbara Borges</strong></td><td>Bia Miranda</td></tr><tr><td>15</td><td>2023</td><td><strong>Jaquelline Grohalski</strong></td><td>André Gonçalves</td></tr><tr><td>16</td><td>2024</td><td><strong>Sacha Bali</strong></td><td>Sidney Sampaio</td></tr><tr><td>17</td><td>2025</td><td><strong>Dudu Camargo</strong></td><td>Duda Wendling</td></tr><tr><td>18</td><td>2026</td><td><strong>Serginho Hondjakoff</strong></td><td>Eduarda Braum</td></tr></tbody></table></div><p>Season 18 joined this table after the grande final on <strong>Thursday 17 December 2026</strong> (22:30 Brasília time, live on Record): <strong>Serginho Hondjakoff won with 73.72% of the final vote</strong>, ahead of Eduarda Braum (10.92%), Maíra Charken (7.82%) and Ariela Carasso (7.54%) — Renata Del Bianco (0.67% to stay) and Fran Almeida (10.58%) were eliminated in the semifinal on 15 December. Prizes: R$2 million and a new BYD car for the winner, R$100,000 for second, R$50,000 for third, R$25,000 for fourth. Full result on the <a href=\"/a-fazenda-18-voting-tally/\">A Fazenda 18 voting tally</a> and the <a href=\"/a-fazenda-18-winner-prediction/\">winner page</a>.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Records</p><h2>Notes on the champions</h2><p>Two seasons aired in 2009 (Dado Dolabella, then Karina Bacchi) and there was no season in 2016. Viviane Araújo's Season 5 win came with one of the biggest final vote shares in the show's history, and Jojo Todynho (Season 12) and Rico Melquiades (Season 13) turned wins into huge digital careers. Adriane Galisteu has hosted since Season 13.</p></section><section class=\"bb-story\"><p class=\"bb-eyebrow\">Keep Reading</p><h2>More A Fazenda and winners pages</h2><ul><li><a href=\"/a-fazenda-18-voting/\"><strong>A Fazenda 18 voting</strong></a></li><li><a href=\"/big-brother-brasil-winners/\"><strong>Big Brother Brasil winners</strong></a></li><li><a href=\"/bigg-boss-bangla-winner-list/\"><strong>Bigg Boss Bangla winner list</strong></a></li></ul></section>", "faq": [["Who won A Fazenda 17?", "Dudu Camargo won Season 17 (2025), ahead of Duda Wendling."], ["Who won A Fazenda 18?", "Serginho Hondjakoff won Season 18 at the grande final on Thursday 17 December 2026, live on Record, with 73.72% of the final vote, taking R$2 million and a new BYD car. Eduarda Braum was second (10.92%), Maíra Charken third (7.82%) and Ariela Carasso fourth (7.54%); Renata Del Bianco (0.67% to stay) and Fran Almeida (10.58%) were eliminated in the 15 December semifinal."], ["Who won the first A Fazenda?", "Dado Dolabella won Season 1 in 2009, ahead of Danni Carlos."]]}, "bigg-boss-20-finale-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Result</p><h2>Yung DSA wins Bigg Boss 20 — final order</h2><p><strong>Yung DSA won Bigg Boss 20</strong> at the grand finale on Sunday 20 December 2026. Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth; Aamrapali Dubey sixth and Kanika Mann seventh. Prize: ₹50 lakh plus the trophy. Full result: <a href=\"/bigg-boss-20-winner/\">Bigg Boss 20 winner</a> · <a href=\"/bigg-boss-20-finale-voting-tally/\">finale voting tally</a> · <a href=\"/bigg-boss-20-runner-up/\">runner-up</a> · <a href=\"/bigg-boss-20-prize-money/\">prize money</a> · <a href=\"/bigg-boss-winner-list/\">Hindi winner list</a>. Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>.</p></section>", "faq": []}, "bigg-boss-20-finale": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Result</p><h2>Yung DSA wins Bigg Boss 20 — final order</h2><p><strong>Yung DSA won Bigg Boss 20</strong> at the grand finale on Sunday 20 December 2026. Qazi Touqeer finished as runner-up, ScoutOP third, Gullu fourth and Arishfa Khan fifth; Aamrapali Dubey sixth and Kanika Mann seventh. Prize: ₹50 lakh plus the trophy. Full result: <a href=\"/bigg-boss-20-winner/\">Bigg Boss 20 winner</a> · <a href=\"/bigg-boss-20-finale-voting-tally/\">finale voting tally</a> · <a href=\"/bigg-boss-20-runner-up/\">runner-up</a> · <a href=\"/bigg-boss-20-prize-money/\">prize money</a> · <a href=\"/bigg-boss-winner-list/\">Hindi winner list</a>. Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>.</p></section>", "faq": []}, "bigg-boss-20-voting-trend": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Finale Week</p><h2>BB20 voting list today — finale week pages</h2><p><strong>Finale week is live.</strong> Follow the <a href=\"/bigg-boss-20-voting-week-15/\">Week 15 voting list today</a>, the <a href=\"/bigg-boss-20-voting-trend/\">voting trend today</a> and the <a href=\"/bigg-boss-20-finale/\">Bigg Boss 20 finale page</a> (Sunday 20 December 2026, 9 PM JioHotstar / 10:30 PM Colors). Regional finales: <a href=\"/bigg-boss-tamil-10-finale-voting-tally/\">Tamil 10 finale tally</a> · <a href=\"/bigg-boss-telugu-10-finale-voting-tally/\">Telugu 10 finale tally</a>. Finished shows: <a href=\"/bigg-boss-bangla-winner-list/\">Bangla winner list (Rajveer Dey)</a> · <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 winner Shijin</a> · <a href=\"/a-fazenda-winners-list/\">A Fazenda winners list</a> · <a href=\"/bigg-boss-tamil-winner-list/\">Tamil winner list</a>. Philippines: <a href=\"/pinoy-big-brother-collab-3-voting-tally/\">PBB Collab 3.0 fan vote ranking today</a>.</p></section>", "faq": []}, "pinoy-big-brother-collab-3-voting-tally": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Fan Vote Ranking Today</p><h2>PBB Collab 3.0 fan vote ranking — updated 14 December 2026</h2><p><strong>Fan vote ranking today (14 December 2026):</strong> Daniela Stranner leads the VisitBest fan vote tally for the 4th eviction, ahead of Race Matias, Ronnie Pasamba, Primo Alterado, Bela Arcal and Lexi Gonzales — the dated ranking table is the Open Poll at the top of this page. Fan votes only, never official percentages. Also live: <a href=\"/bigg-boss-20-finale-voting-tally/\">Bigg Boss 20 finale voting tally today</a> and <a href=\"/bigg-boss-20-voting-week-15/\">BB20 Week 15 voting list</a>.</p></section>", "faq": []}, "bigg-boss-malayalam-winner-list": {"sections": "<section class=\"bb-story\"><p class=\"bb-eyebrow\">Season 8 Result</p><h2>Shijin wins Bigg Boss Malayalam 8 — 13 December 2026</h2><p><strong>Shijin S won Bigg Boss Malayalam 8</strong> at the grand finale on Sunday 13 December 2026, beating Mohammed Azif in the final two to become the first commoner contestant ever to win the show. Kadal Komban (Sreeraj K S) finished third, Neha Fathima fourth and Noby Binu fifth. Full result: <a href=\"/bigg-boss-malayalam-8-finale/\">Malayalam 8 finale result page</a>. The greatest-winner Open Poll above keeps its original options as voted.</p></section>", "faq": []}};
 const P613_SLUGS = ["bigg-boss-20-voting-week-15", "bigg-boss-tamil-10-finale-voting-tally", "bigg-boss-telugu-10-finale-voting-tally", "bigg-boss-bangla-winner-list", "bigg-boss-tamil-winner-list", "a-fazenda-winners-list"];
@@ -37297,7 +38039,7 @@ export function renderBiggBossPollPage(poll) {
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
     ${poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListSections() : ""}
 
-    ${renderP660Sections(poll)}${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderP609Sections(poll)}${renderP615Sections(poll)}${renderP616Sections(poll)}${renderP619Sections(poll)}${renderP628Sections(poll)}${renderP636Sections(poll)}${renderP610Sections(poll)}${renderP611Sections(poll)}${renderP613Sections(poll)}${renderP618Sections(poll)}${renderP620Sections(poll)}${renderP625Sections(poll)}${renderP641Sections(poll)}${renderP649Sections(poll)}${renderP652Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
+    ${renderP660Sections(poll)}${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderP609Sections(poll)}${renderP615Sections(poll)}${renderP616Sections(poll)}${renderP619Sections(poll)}${renderP628Sections(poll)}${renderP636Sections(poll)}${renderP610Sections(poll)}${renderP611Sections(poll)}${renderP702Sections(poll)}${renderP613Sections(poll)}${renderP618Sections(poll)}${renderP620Sections(poll)}${renderP625Sections(poll)}${renderP641Sections(poll)}${renderP649Sections(poll)}${renderP652Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
 
     ${renderAdSenseUnit("top", "Sponsored / Advertisement")}
 
@@ -37319,7 +38061,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP664Faq(poll) || renderP652Faq(poll) || renderP649Faq(poll) || renderP641Faq(poll) || renderP625Faq(poll) || renderP620Faq(poll) || renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP664Faq(poll) || renderP652Faq(poll) || renderP649Faq(poll) || renderP641Faq(poll) || renderP625Faq(poll) || renderP620Faq(poll) || renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP702Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
   </div>
   `;
 }
