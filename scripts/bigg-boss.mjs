@@ -14096,16 +14096,73 @@ function renderCountryGraph(poll) {
 
 
 // Pack 595: family-scoped poll navigation (own-show family + voting hub + up to 6 related).
+// Pack 704: show-scoped navigation. Family = own show prefix, never default BB20.
+const SHOW_GROUPS = [
+  ["bigg-boss-bangla", "Bigg Boss Bangla", "bigg-boss-voting"],
+  ["bigg-boss-malayalam", "Bigg Boss Malayalam", "bigg-boss-malayalam-winner-list"],
+  ["bigg-boss-telugu", "Bigg Boss Telugu", "bigg-boss-telugu-winners-list"],
+  ["bigg-boss-tamil", "Bigg Boss Tamil", "bigg-boss-voting"],
+  ["bigg-boss-kannada", "Bigg Boss Kannada", "bigg-boss-kannada-winner-list"],
+  ["bigg-boss-marathi", "Bigg Boss Marathi", "bigg-boss-marathi-winner-list"],
+  ["bigg-boss-20", "Bigg Boss 20", "bigg-boss-20-guide"],
+  ["who-will-win-bigg-boss-20", "Bigg Boss 20", "bigg-boss-20-guide"],
+  ["bigg-boss", "Bigg Boss", "bigg-boss-voting"],
+  ["pinoy-big-brother", "Pinoy Big Brother", "pinoy-big-brother-collab-3"],
+  ["big-brother-vip-kosova", "Big Brother VIP Kosova", "big-brother-vip-kosova-5"],
+  ["big-brother-vip-albania", "Big Brother VIP Albania", "big-brother-vip-albania-6"],
+  ["big-brother-portugal", "Big Brother Portugal", "big-brother-portugal-all-stars"],
+  ["big-brother-mzansi", "Big Brother Mzansi", "big-brother-mzansi-7"],
+  ["big-brother-brasil", "Big Brother Brasil", "big-brother-brasil-27"],
+  ["big-brother-australia", "Big Brother Australia", "big-brother-australia-winners"],
+  ["gran-hermano-vip", "Gran Hermano VIP", "gran-hermano-vip-9"],
+  ["gran-hermano-chile", "Gran Hermano Chile", "gran-hermano-chile-3"],
+  ["gran-hermano-uruguay", "Gran Hermano Uruguay", "gran-hermano-uruguay-winners"],
+  ["a-fazenda", "A Fazenda", "a-fazenda-18-voting"],
+  ["star-academy", "Star Academy", "star-academy-14"],
+  ["danse-avec-les-stars", "Danse avec les stars", "danse-avec-les-stars-16"],
+  ["the-voice-france", "The Voice France", "the-voice-france-16"],
+  ["the-voice-celebrity", "The Voice Celebrity", "the-voice-celebrity-season-31-contestants"],
+  ["the-voice", "The Voice", "the-voice-30-winner"],
+  ["les-traitres", "Les Traîtres", "les-traitres-7"],
+  ["the-traitors-uk", "The Traitors UK", "the-traitors-uk-series-5"],
+  ["the-traitors-us", "The Traitors US", "the-traitors-us-season-5"],
+  ["oscars", "Oscars 2027", "oscars-2027"],
+  ["golden-globes", "Golden Globes 2027", "golden-globes-2027"],
+  ["grammy-awards", "Grammy Awards 2027", "grammy-awards-2027-winners"],
+  ["super-bowl", "Super Bowl 2027", "super-bowl-2027-halftime-show"],
+  ["american-idol", "American Idol", "american-idol-season-25-contestants"],
+  ["the-bachelor", "The Bachelor", "the-bachelor-season-30-contestants"],
+  ["iifa", "IIFA 2027", "iifa-2027"],
+  ["mmff", "MMFF 2026", "mmff-2026-best-movie-poll"],
+  ["eurovision", "Eurovision 2027", "eurovision-2027"],
+  ["vidbir", "Vidbir 2027", "vidbir-2027"],
+  ["benidorm-fest", "Benidorm Fest 2027", "benidorm-fest-2027"],
+  ["festivali-i-kenges", "Festivali i Këngës", "festivali-i-kenges-65"],
+  ["wish-music-awards", "Wish Music Awards", "wish-music-awards-12"],
+  ["golden-disc-awards", "Golden Disc Awards", "golden-disc-awards-2027-fan-vote-tally"],
+  ["miss-france", "Miss France", "miss-france-2027-results"],
+  ["dubai-bling", "Dubai Bling", "dubai-bling-season-4"],
+  ["alliance", "Alliance", "alliance-season-2"],
+  ["wie-is-de-mol", "Wie is de Mol", "wie-is-de-mol-27"],
+  ["dancing-with-the-stars-ireland", "Dancing with the Stars Ireland", "dancing-with-the-stars-ireland-10"],
+  ["strictly-come-dancing", "Strictly Come Dancing", "strictly-come-dancing-24-winner-prediction"],
+  ["im-a-celebrity", "I'm a Celebrity", "im-a-celebrity-26-winner"],
+  ["mr-trot", "Mr. Trot", "mr-trot-4"],
+  ["nba-all-star", "NBA All-Star 2027", "nba-all-star-voting-2027"],
+];
+function showGroup(slug) {
+  return SHOW_GROUPS.find(([prefix]) => slug === prefix || slug.startsWith(prefix + "-") || slug.startsWith(prefix)) || null;
+}
 function navSlugFamily(slug) {
-  const p = pollBySlug.get(slug);
-  if (p) return pollShowFamily(p);
-  if (slug.startsWith("bigg-boss-bangla-")) return "bangla";
-  if (slug.startsWith("bigg-boss-malayalam-")) return "malayalam";
-  if (slug.startsWith("bigg-boss-telugu-")) return "telugu";
-  if (slug.startsWith("bigg-boss-tamil-")) return "tamil";
-  if (slug.startsWith("bigg-boss-kannada-")) return "kannada";
-  if (slug.startsWith("bigg-boss-marathi-")) return "marathi";
-  return "hindi";
+  const g = showGroup(slug);
+  if (g) return g[0] === "bigg-boss-20" || g[0] === "who-will-win-bigg-boss-20" ? "hindi" : g[0];
+  return "other:" + slug.split("-").slice(0, 2).join("-");
+}
+function renderBreadcrumb(poll) {
+  const g = showGroup(poll.slug);
+  if (!g) return `<a href="/">Home</a> / <span>${poll.h1}</span>`;
+  if (g[2] === poll.slug) return `<a href="/">Home</a> / <span>${poll.h1}</span>`;
+  return `<a href="/">Home</a> / <a href="/${g[2]}/">${g[1]}</a> / <span>${poll.h1}</span>`;
 }
 const NAV_RELATED = ["bigg-boss-20-voting", "pinoy-big-brother-collab-3-voting-tally", "star-academy-14", "iifa-2027", "gran-hermano-vip-9", "big-brother-vip-albania-6", "big-brother-vip-kosova-5"];
 function renderPollPills(currentSlug) {
@@ -14324,10 +14381,17 @@ function renderPollPills(currentSlug) {
     ["wie-is-de-mol-27-contestants", "👥 WIDM Kandidaten"],
     ["wie-is-de-mol-27-voting-tally", "📊 Verdenking Tally"],
     ["wie-is-de-mol-27-eliminations", "🚪 WIDM Afvallers"],
+    ["oscars-2027-nominees", "🎬 Oscars 2027 Nominees"],
+    ["grammy-awards-2027-winners", "🎵 Grammy Awards 2027 Winners"],
+    ["grammy-awards-2027-winner-prediction", "🏆 Grammys Prediction"],
+    ["super-bowl-2027-halftime-show", "🏈 Super Bowl Halftime Show"],
+    ["the-voice-celebrity-season-31-contestants", "🎤 The Voice Celebrity Contestants"],
+    ["american-idol-season-25-contestants", "🇺🇸 American Idol Contestants"],
+    ["the-bachelor-season-30-contestants", "🌹 The Bachelor Contestants"],
   ];
   const family = navSlugFamily(currentSlug);
-  const related = NAV_RELATED.filter((s) => navSlugFamily(s) !== family).slice(0, 6);
-  const shown = links.filter(([slug]) => slug === "bigg-boss-voting" || navSlugFamily(slug) === family || related.includes(slug));
+  const shown = links.filter(([slug]) => navSlugFamily(slug) === family);
+  if (!shown.length) return "";
   return `<nav class="bb-pill-nav" aria-label="Poll Navigation">
     <span class="bb-nav-label">EXPLORE POLLS:</span>
     <div class="bb-pill-scroll">
@@ -37969,7 +38033,7 @@ export function renderBiggBossPollPage(poll) {
   return `
   <div class="container bb-page">
     <div class="bb-breadcrumbs">
-      ${(PBB3_SLUGS.includes(poll.slug) || BBVK5_SLUGS.includes(poll.slug) || BBVA6_SLUGS.includes(poll.slug) || GHVIP9_SLUGS.includes(poll.slug) || BBAU17_SLUGS.includes(poll.slug) || FAZENDA18_SLUGS.includes(poll.slug) || BBPTAS_SLUGS.includes(poll.slug) || GHUY1_SLUGS.includes(poll.slug) || BBMZANSI7_SLUGS.includes(poll.slug) || AMIDOL25_SLUGS.includes(poll.slug) || VIDBIR27_SLUGS.includes(poll.slug) || GHCL3_SLUGS.includes(poll.slug) || IAC26_SLUGS.includes(poll.slug) || VOICE30_SLUGS.includes(poll.slug) || STRICTLY24_SLUGS.includes(poll.slug) || BBAUW_SLUGS.includes(poll.slug) || BBPTW_SLUGS.includes(poll.slug) || GHUYW_SLUGS.includes(poll.slug) || BBMZW_SLUGS.includes(poll.slug) || BBBW_SLUGS.includes(poll.slug) || BBB27_SLUGS.includes(poll.slug) || MRTROT4_SLUGS.includes(poll.slug) || DWTSI10_SLUGS.includes(poll.slug) || SA14_SLUGS.includes(poll.slug) || IIFA27_SLUGS.includes(poll.slug) || P600_SLUGS.includes(poll.slug) || P610_SLUGS.includes(poll.slug) || P611_SLUGS.includes(poll.slug) || P613_SLUGS.includes(poll.slug) || P618_SLUGS.includes(poll.slug) || P620_SLUGS.includes(poll.slug)) ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-telugu-10-voting" || poll.slug === "bigg-boss-telugu-10-voting-week-13" || poll.slug === "bigg-boss-telugu-10-voting-week-14" || poll.slug === "bigg-boss-telugu-10-finale" || poll.slug === "bigg-boss-telugu-10-winner-prediction" || poll.slug === "bigg-boss-telugu-10-top-5-contestants") ? `<a href="/">Home</a> / <a href="/bigg-boss-telugu-winners-list/">Bigg Boss Telugu</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-malayalam-8-voting" || poll.slug === "bigg-boss-malayalam-8-voting-week-14" || poll.slug === "bigg-boss-malayalam-8-winner-prediction" || poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" || poll.slug === "bigg-boss-malayalam-8-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-malayalam-winner-list/">Bigg Boss Malayalam</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-tamil-10-voting" || poll.slug === "bigg-boss-tamil-10-voting-week-14" || poll.slug === "bigg-boss-tamil-10-winner-prediction" || poll.slug === "bigg-boss-tamil-10-top-5-contestants" || poll.slug === "bigg-boss-tamil-10-ticket-to-finale") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : (poll.slug === "bigg-boss-bangla-3-voting" || poll.slug === "bigg-boss-bangla-3-who-will-win" || poll.slug === "bigg-boss-bangla-3-grand-finale" || poll.slug === "bigg-boss-bangla-3-finalists" || poll.slug === "bigg-boss-bangla-3-winner") ? `<a href="/">Home</a> / <a href="/bigg-boss-voting/">Bigg Boss Voting</a> / <span>${poll.h1}</span>` : poll.slug === "bigg-boss-kannada-13-voting" ? `<a href="/">Home</a> / <a href="/bigg-boss-kannada-winner-list/">Bigg Boss Kannada</a> / <span>${poll.h1}</span>` : `<a href="/">Home</a> / <a href="/bigg-boss-20-guide/">Bigg Boss 20</a> / <span>${poll.h1}</span>`}
+      ${renderBreadcrumb(poll)}
     </div>
 
     ${renderPollPills(poll.slug)}
