@@ -421,6 +421,7 @@ function addHeadingIds(html) {
 }
 
 function itemImage(item) {
+  if (item?.slug === "event-management-companies-in-kochi") return { src: "/assets/event-management-companies-in-kochi/hero-v2.webp", alt: "Top 19 event management companies in Kochi — compiled cover of real event photographs" }; // Pack 722
   const featured = item?.featured_media ? mediaById.get(String(item.featured_media)) : null;
   const candidates = [featured?.source_url];
   const body = `${item?.content?.rendered || ""} ${item?.excerpt?.rendered || ""}`;
@@ -471,7 +472,7 @@ function taxonomyTerms(item, type = "category") {
 function relatedEntries(currentSlug, categoryName = "") {
   const live = posts
     .filter((item) => item.slug !== currentSlug)
-    .map((item) => ({ slug: item.slug, title: decodeEntities(item.title?.rendered), summary: truncate(item.excerpt?.rendered || item.content?.rendered), date: item.date, href: urlFor(item.slug), image: itemImage(item), category: taxonomyLabel(item)[0] || "Guide" }));
+    .map((item) => ({ slug: item.slug, title: item.slug === "event-management-companies-in-kochi" ? decodeEntities(item.title?.rendered).replace(/top 18/gi, "Top 19") : decodeEntities(item.title?.rendered), summary: truncate(String(item.excerpt?.rendered || item.content?.rendered || "").replace(/top 18 event management companies in Kochi/gi, "top 19 event management companies in Kochi")), date: item.date, href: urlFor(item.slug), image: itemImage(item), category: taxonomyLabel(item)[0] || "Guide" }));
   const legacy = legacyPages
     .filter((item) => item.slug !== currentSlug)
     .map((item) => ({ slug: item.slug, title: item.title, summary: item.summary, date: buildDate, href: urlFor(item.slug), image: editorialImage(item.imageCluster, item.slug), category: item.category }));
@@ -786,7 +787,7 @@ function fallbackForPage(page) {
 }
 
 function archiveCardFromPost(item) {
-  return { href: urlFor(item.slug), title: decodeEntities(item.title?.rendered), summary: truncate(item.excerpt?.rendered || item.content?.rendered), date: item.date, image: itemImage(item), category: taxonomyLabel(item)[0] || "Guide" };
+  return { href: urlFor(item.slug), title: item.slug === "event-management-companies-in-kochi" ? decodeEntities(item.title?.rendered).replace(/top 18/gi, "Top 19") : decodeEntities(item.title?.rendered), summary: truncate(String(item.excerpt?.rendered || item.content?.rendered || "").replace(/top 18 event management companies in Kochi/gi, "top 19 event management companies in Kochi")), date: item.date, image: itemImage(item), category: taxonomyLabel(item)[0] || "Guide" };
 }
 
 function archiveCardFromLegacy(item) {
@@ -1850,7 +1851,7 @@ ${extraFaq}
 }
 
 function renderSearch() {
-  const searchIndex = [...new Map([...posts.map((item) => ({ title: decodeEntities(item.title?.rendered), summary: truncate(item.excerpt?.rendered || item.content?.rendered), href: urlFor(item.slug), category: taxonomyLabel(item)[0] || "Guide" })), ...legacyPages.map((item) => ({ title: item.title, summary: item.summary, href: urlFor(item.slug), category: item.category })), ...business.map((item) => ({ title: decodeEntities(item.title?.rendered), summary: truncate(item.excerpt?.rendered || item.content?.rendered), href: urlFor(item.slug, "/business"), category: taxonomyLabel(item, "business_category")[0] || "Business" })), ...moduleSearchEntries].map((item) => [item.href, item])).values()];
+  const searchIndex = [...new Map([...posts.map((item) => ({ title: item.slug === "event-management-companies-in-kochi" ? decodeEntities(item.title?.rendered).replace(/top 18/gi, "Top 19") : decodeEntities(item.title?.rendered), summary: truncate(String(item.excerpt?.rendered || item.content?.rendered || "").replace(/top 18 event management companies in Kochi/gi, "top 19 event management companies in Kochi")), href: urlFor(item.slug), category: taxonomyLabel(item)[0] || "Guide" })), ...legacyPages.map((item) => ({ title: item.title, summary: item.summary, href: urlFor(item.slug), category: item.category })), ...business.map((item) => ({ title: decodeEntities(item.title?.rendered), summary: truncate(item.excerpt?.rendered || item.content?.rendered), href: urlFor(item.slug, "/business"), category: taxonomyLabel(item, "business_category")[0] || "Business" })), ...moduleSearchEntries].map((item) => [item.href, item])).values()];
   const body = `<div class="container search-page">${breadcrumbs([{ label: "Search" }])}<section class="page-intro"><p class="eyebrow">Find a guide</p><h1>Search VisitBest</h1><p>Search articles, restored guides, and business-directory profiles.</p></section><section class="section"><form class="search-form" id="search-form"><input id="search-query" name="q" type="search" placeholder="Try watches, pharma companies, chocolate…" aria-label="Search VisitBest"><button class="button button-primary" type="submit">Search</button></form><p class="search-result-count" id="search-count"></p><div class="search-results" id="search-results"></div></section></div><script>window.__VISITBEST_SEARCH__=${jsonLd(searchIndex)};</script>`;
   return renderPage({ title: "Search VisitBest Guides", description: "Search VisitBest articles and business-directory profiles.", canonical: "/search/", currentPath: "/search/", body });
 }
@@ -1884,6 +1885,10 @@ function pack719AuronDraft() {
 function pack721AuronLive(html, slug) {
   if (slug !== "event-management-companies-in-kochi") return html;
   let out = String(html || "");
+  // Pack 722 (27 Dec 2026): Top 18 reference har jagah Top 19 (content/FAQ/schema text).
+  out = out.replace(/top 18/gi, (m) => m[0] === "T" ? "Top 19" : "top 19");
+  out = out.replace(/\b18 event management companies\b/gi, "19 event management companies");
+  out = out.replace(/\b18 companies\b/gi, "19 companies");
   if (out.includes("Auron Event Productions")) return out;
   const draft = pack719AuronDraft();
   const style = (draft.match(/<style>[\s\S]*?<\/style>/) || [""])[0];
@@ -1920,7 +1925,7 @@ await writeRoute("/", renderHome());
 for (const item of posts) {
   const title = item.slug === "event-management-companies-in-kochi" ? decodeEntities(item.title?.rendered).replace("Top 18", "Top 19") : decodeEntities(item.title?.rendered);
   const category = taxonomyLabel(item)[0] || "Guide";
-  await writeRoute(urlFor(item.slug), renderArticle({ slug: item.slug, title, summary: item.excerpt?.rendered || item.content?.rendered, html: pack721AuronLive(pack675Enhance(pack709Rustic(localizeHtml(item.content?.rendered || ""), item.slug), item.slug), item.slug), datePublished: item.date, dateModified: item.slug === "event-management-companies-in-kochi" ? "2026-12-27" : item.modified, category, image: itemImage(item) }));
+  await writeRoute(urlFor(item.slug), renderArticle({ slug: item.slug, title, summary: item.slug === "event-management-companies-in-kochi" ? String(item.excerpt?.rendered || item.content?.rendered || "").replace(/top 18/gi, "top 19") : item.excerpt?.rendered || item.content?.rendered, html: pack721AuronLive(pack675Enhance(pack709Rustic(localizeHtml(item.content?.rendered || ""), item.slug), item.slug), item.slug), datePublished: item.date, dateModified: item.slug === "event-management-companies-in-kochi" ? "2026-12-27" : item.modified, category, image: itemImage(item), ogImage: item.slug === "event-management-companies-in-kochi" ? "/assets/event-management-companies-in-kochi/hero-v2.jpg" : null }));
 }
 
 for (const page of pages) {
@@ -2363,7 +2368,7 @@ await writeRoute("/search/", renderSearch());
 await writeRoute("/author/admin/", renderRedirect("/about/", "VisitBest Editorial Team"));
 
 const searchIndex = [...new Map([
-  ...posts.map((item) => ({ title: decodeEntities(item.title?.rendered), summary: truncate(item.excerpt?.rendered || item.content?.rendered), href: urlFor(item.slug), category: taxonomyLabel(item)[0] || "Guide" })),
+  ...posts.map((item) => ({ title: item.slug === "event-management-companies-in-kochi" ? decodeEntities(item.title?.rendered).replace(/top 18/gi, "Top 19") : decodeEntities(item.title?.rendered), summary: truncate(String(item.excerpt?.rendered || item.content?.rendered || "").replace(/top 18 event management companies in Kochi/gi, "top 19 event management companies in Kochi")), href: urlFor(item.slug), category: taxonomyLabel(item)[0] || "Guide" })),
   { title: "Top 20 Event Management Companies in India (2026): Verified Directory", summary: "Compare the top 20 event management companies in India by verified services, establishment, pricing transparency, and official websites.", href: urlFor("event-management-companies-in-india"), category: "Business" },
   ...legacyPages.filter((item) => item.slug !== "hottest-chinese-actors").map((item) => ({ title: item.title, summary: item.summary, href: urlFor(item.slug), category: item.category })),
   { title: "Hottest Chinese Actors in 2026: Top 25 Most Attractive & Popular C-Drama Stars", summary: "Discover the hottest Chinese actors of 2026, ranked by popularity, charisma, style, screen presence and fan appeal. Complete profiles for 25 stars.", href: urlFor("hottest-chinese-actors"), category: "Entertainment" },
