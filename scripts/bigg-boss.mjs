@@ -38080,6 +38080,61 @@ function renderP724Profiles(poll) {
 }
 // ===== end Pack 724 profiles =====
 
+// ===== Pack 725 profiles audit fix (owner: "profile sab pages m rakhe ha kya", 27 Dec 2026) =====
+// Audit 255 polls: contestants/cast pages 19/22 already had numbered profiles; missing 3 fixed here.
+// Facts checked 27 Dec 2026: Dubai Bling S4 cast Netflix press release via Tbreak + Fact Magazine/Curly Tales;
+// Alliance S2 Govinda Ally No.1 + Kunal Kemmu host + 14 Jan 2027 via Telegraph India + Variety India/Telly Express;
+// Bigg Boss Marathi 7 not officially announced, viral names unconfirmed via Prime Time 24 (host TBA).
+// Dubai photos reuse the page's existing verified poll images; Khalil/Zohra/Farhana + Alliance + Marathi name band (no verified photo).
+const P725_PROFILES = {
+"dubai-bling-season-4-cast": {
+  heading: "Dubai Bling Season 4 Cast — All 12 Profiles",
+  intro: "Netflix premieres season 4 on 7 January 2027 with eight returning cast members and four new faces. Each of the 12 named cast members is profiled below, returning stars first, then the newcomers. DJ Bliss is not returning this season.",
+  people: [
+    ["Safa Siddiqui","Returning cast · Fashion designer","/assets/bb-dubaibling4/safa-siddiqui.webp","Safa Siddiqui has been a central face of Dubai Bling since season 1, known for her fashion label, her close friendship with Zeina Khoury and some of the show's most talked-about confrontations. She returns for her fourth season."],
+    ["Zeina Khoury","Returning cast · Real-estate entrepreneur","/assets/bb-dubaibling4/zeina-khoury.webp","Zeina Khoury runs a Dubai real-estate business and is one of the franchise's original power players. Season 4 also brings her brother Khalil into the cast, which puts her family at the centre of the new season."],
+    ["Ebraheem Al Samadi","Returning cast · Entrepreneur","/assets/bb-dubaibling4/ebraheem-al-samadi.webp","Ebraheem Al Samadi, founder of the Forever Rose luxury brand, is the show's most polarising returning star. His clashes and reconciliations with Zeina and Safa have driven storylines in every season so far."],
+    ["Mona Kattan","Returning cast · KAYALI founder","/assets/bb-dubaibling4/mona-kattan.webp","Mona Kattan co-founded the Huda Beauty empire with her sister Huda and founded the fragrance brand KAYALI. She joined Dubai Bling as its most globally recognised business name and returns for season 4."],
+    ["Loujain Adada (LJ)","Returning cast · Model and actress","/assets/bb-dubaibling4/lj-loujain-adada.webp","Lebanese model and television personality Loujain Adada, known to viewers as LJ, has been part of the cast since season 1. Her friendship group with Danya and the others is again at the heart of the season."],
+    ["Danya Mohammed","Returning cast · Entrepreneur and content creator","/assets/bb-dubaibling4/danya-mohammed.webp","Emirati entrepreneur and content creator Danya Mohammed returns for season 4. Known for her fashion and beauty content, she has been one of the group's steady presences since the first season."],
+    ["Jwana Karim","Returning cast · Actress and socialite","/assets/bb-dubaibling4/jwana-karim.webp","Iraqi entrepreneur, actress and socialite Jwana Karim joined the show in season 2 and quickly became a fan favourite. She is back for her third season with the group."],
+    ["Farhana Bodi","Returning cast · Influencer and businesswoman",null,"Farhana Bodi, the Indian-born influencer and businesswoman based in Dubai, is listed among the eight returning cast members in the season 4 announcement. She has been part of the show since season 1."],
+    ["Shatha Hassoun","New cast · Singer","/assets/bb-dubaibling4/shatha-hassoun.webp","Iraqi-Moroccan singer Shatha Hassoun is the biggest music name to join Dubai Bling. A chart-topping Arab pop star, she makes her reality-TV debut with this friendship group in season 4."],
+    ["Faryal Makhdoom","New cast · Influencer and entrepreneur","/assets/bb-dubaibling4/faryal-makhdoom.webp","British-American influencer and entrepreneur Faryal Makhdoom, married to former world boxing champion Amir Khan, joins as a newcomer. She is already known to UK audiences from the BBC reality series she filmed with her husband."],
+    ["Khalil ElKhoury","New cast · Zeina Khoury's brother",null,"Khalil ElKhoury joins season 4 as Zeina Khoury's brother, making him the first sibling of an existing cast member to enter the main cast. Netflix has shared little else about him ahead of the premiere."],
+    ["Zohra Mankai","New cast",null,"Zohra Mankai completes the four newcomers announced for season 4. Little has been shared about her publicly before the premiere, so this profile will be expanded once the season airs and her role in the group is clear."]
+  ]
+},
+"alliance-season-2-contestants": {
+  heading: "Alliance Season 2 — Confirmed Profiles So Far",
+  intro: "Prime Video has confirmed 16 new Allies for the season premiering 14 January 2027, but only one contestant has been officially announced so far. Govinda was revealed as Ally No. 1; the remaining 15 names are not officially announced yet, so rumoured names are not listed as contestants here. Every confirmed Ally will be added below with a profile as Prime Video announces them.",
+  people: [
+    ["Govinda","Ally No. 1 · Bollywood actor",null,"Bollywood superstar Govinda makes his reality-show debut as the first confirmed contestant of Alliance Season 2, announced by Prime Video as Ally No. 1 with references to his Hero No. 1, Coolie No. 1 and Jodi No. 1 era. The 16 Allies live in the show's headquarters and compete in challenges set by The System, where alliances shift overnight."],
+    ["Kunal Kemmu","Host",null,"Actor-director Kunal Kemmu returns as host for season 2 after fronting the first season, which Mini Mathur won. He guides the 16 new Allies through the headquarters game from the 14 January 2027 premiere on Prime Video."]
+  ]
+},
+"bigg-boss-marathi-7-contestants": {
+  heading: "Bigg Boss Marathi 7 — Reported Names, None Confirmed",
+  intro: "Bigg Boss Marathi Season 7 has not been officially announced by Colors Marathi or the makers: there is no confirmed start date, host or contestant list yet. The seven names below come from a viral social-media list and are reported only — none of them is a confirmed contestant. This section will be replaced with confirmed housemate profiles the day the season is officially announced.",
+  people: [
+    ["Sanju Rathod","Reported name · Singer",null,"Sanju Rathod is a popular Marathi singer whose name appears on the viral reported list for season 7. His participation has not been confirmed by the makers or the channel."],
+    ["Akash Thosar","Reported name · Actor",null,"Akash Thosar is a Marathi film actor named on the viral reported list. There is no official word on whether he will enter the Bigg Boss Marathi house."],
+    ["Shriman Legend","Reported name · YouTuber and gamer",null,"Shriman Legend is a YouTuber and gamer whose name circulates on the reported list, following the show's recent pattern of casting digital creators. His entry is unconfirmed."],
+    ["Pranit More","Reported name · Comedian",null,"Comedian Pranit More is among the names in the viral post about possible season 7 contestants. The makers have given no official information about him or any other name on the list."],
+    ["Vinayak Mali","Reported name · Actor",null,"Actor Vinayak Mali appears on the same unconfirmed reported list. Until Colors Marathi announces the season, his name should be read as speculation, not casting."],
+    ["Vivek Rupesh","Reported name",null,"Vivek Rupesh is one of the seven names in the viral social-media post. No official announcement confirms his participation in Bigg Boss Marathi 7."],
+    ["Manoj Patil","Reported name",null,"Manoj Patil completes the viral reported list for season 7. Like every name here, he is reported only — the season itself is not yet officially announced."]
+  ]
+}
+};
+function renderP725Profiles(poll) {
+  const d = P725_PROFILES[poll.slug];
+  if (!d) return "";
+  const card = (p, i) => `<article class="bb-wiki-card"><div class="bb-wiki-media">${p[2] ? `<img src="${p[2]}" alt="${p[0]}" loading="lazy" decoding="async">` : `<span class="bb-img-placeholder bb-wiki-placeholder" aria-label="No verified photo yet for ${p[0]}">${p[0]}</span>`}<span class="bb-wiki-rank">#${i + 1}</span></div><div class="bb-wiki-content"><h3>${i + 1}. ${p[0]}</h3><div class="bb-wiki-meta"><span><strong>Role:</strong> ${p[1]}</span></div><p class="bb-wiki-bio">${p[3]}</p></div></article>`;
+  return `<section class="bb-leaderboard-section"><div class="bb-section-head"><p class="eyebrow">Contestant Profiles</p><h2>${d.heading}</h2><p>${d.intro}</p></div><div class="bb-contestants-wiki-grid">${d.people.map(card).join("")}</div></section>`;
+}
+// ===== end Pack 725 profiles =====
+
 // ===== end Pack 702 CPC block =====
 
 // ===== Pack 613 finale-week/winners block =====
@@ -38172,7 +38227,7 @@ export function renderBiggBossPollPage(poll) {
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
     ${poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListSections() : ""}
 
-    ${renderP660Sections(poll)}${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderP609Sections(poll)}${renderP615Sections(poll)}${renderP616Sections(poll)}${renderP619Sections(poll)}${renderP628Sections(poll)}${renderP636Sections(poll)}${renderP610Sections(poll)}${renderP611Sections(poll)}${renderP702Sections(poll)}${renderP724Profiles(poll)}${renderP613Sections(poll)}${renderP618Sections(poll)}${renderP620Sections(poll)}${renderP625Sections(poll)}${renderP641Sections(poll)}${renderP649Sections(poll)}${renderP652Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
+    ${renderP660Sections(poll)}${renderP593Sections(poll)}${renderP602Sections(poll)}${renderP599Sections(poll)}${renderP606Sections(poll)}${renderP609Sections(poll)}${renderP615Sections(poll)}${renderP616Sections(poll)}${renderP619Sections(poll)}${renderP628Sections(poll)}${renderP636Sections(poll)}${renderP610Sections(poll)}${renderP611Sections(poll)}${renderP702Sections(poll)}${renderP724Profiles(poll)}${renderP725Profiles(poll)}${renderP613Sections(poll)}${renderP618Sections(poll)}${renderP620Sections(poll)}${renderP625Sections(poll)}${renderP641Sections(poll)}${renderP649Sections(poll)}${renderP652Sections(poll)}${renderFactCards(poll)}${renderFanDebate(poll)}
 
     ${renderAdSenseUnit("top", "Sponsored / Advertisement")}
 
