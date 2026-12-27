@@ -1567,6 +1567,22 @@ const PACK675_SLUGS = new Set([
   "best-hair-straighteners-in-india", "top-electrical-companies-in-india",
   "highest-tax-paying-companies-in-india", "best-tiles-brands-in-india",
 ]);
+
+// Pack 709 (27 Dec 2026): Rustic Wedding Vows #12 Chandigarh guide update.
+// Owner-supplied + site-verified: rusticweddingvows.com, since 2013,
+// SCO 424 Sector 117 Mohali + SCO 126-127 Sector 34-A Chandigarh.
+function pack709Rustic(html, slug) {
+  if (slug !== "event-management-companies-in-chandigarh") return html;
+  let out = String(html || "");
+  out = out.replace(
+    /<tr><td>12<\/td><td><a href="#rustic-wedding-vows">Rustic Wedding Vows<\/a><\/td><td>Chandigarh<\/td><td>Wedding planning<\/td><td>Not published<\/td><\/tr>/,
+    `<tr><td>12</td><td><a href="#rustic-wedding-vows">Rustic Wedding Vows</a></td><td>Sector 34-A, Chandigarh &amp; Sector 117, Mohali</td><td>Wedding planning, decor and destination weddings since 2013</td><td>Not published</td></tr>`
+  );
+  const section = `<h3 class="wp-block-heading" id="rustic-wedding-vows"><strong>12. Rustic Wedding Vows</strong></h3><p class="vb-meta">Locality: Sector 34-A, Chandigarh &amp; Sector 117, Mohali | Focus: Wedding planning, decor and destination weddings | Website: <a href="https://rusticweddingvows.com" rel="nofollow noopener" target="_blank" data-ga="website_click" data-listing="Rustic Wedding Vows">rusticweddingvows.com</a></p><div class="vb-listing-media"><img src="/assets/directory709/rustic-wedding-vows-709.webp" alt="Rustic Wedding Vows wedding mandap decor" loading="lazy" style="max-width:100%;height:260px;object-fit:cover;display:block;margin:0 auto;border-radius:8px"></div><p>Rustic Wedding Vows is a Chandigarh–Mohali wedding planning studio founded in 2013, with an in-house team of over 25 planners, designers and production specialists. Its rustic-elegant style blends earthy textures with refined detail — marigolds and brass, ivory drapes and candlelight — and decor, stage, light and sound are handled under one roof.</p><p>The studio plans complete weddings as well as decor-only and day-of coordination, covering haldi, mehndi, sangeet, wedding and reception functions, guest hospitality and vendor management. It works across Chandigarh, Mohali, Panchkula, Punjab, Haryana, Himachal Pradesh and Delhi, and travels pan-India for destination weddings, with Himachal hill venues and Punjab heritage properties as home ground.</p><p><strong>Key facts:</strong></p><ul class="wp-block-list"><li>Planning weddings since 2013; in-house team of 25+</li><li>Offices: SCO 424, 3rd Floor, Sector 117, Mohali and SCO 126-127, 3rd Floor, Sector 34-A, Chandigarh – 160022</li><li>Phone / WhatsApp: <a href="tel:+919888139300" data-ga="phone_click" data-listing="Rustic Wedding Vows">+91 98881 39300</a>; alternate <a href="tel:+919888357537" data-ga="phone_click" data-listing="Rustic Wedding Vows">+91 98883 57537</a></li><li>Email: <a href="mailto:rusticweddingvows@gmail.com" data-ga="email_click" data-listing="Rustic Wedding Vows">rusticweddingvows@gmail.com</a></li><li>Website: <a href="https://rusticweddingvows.com" rel="nofollow noopener" target="_blank" data-ga="website_click" data-listing="Rustic Wedding Vows">rusticweddingvows.com</a></li><li>Services: wedding planning and coordination, decor and themes, destination weddings, stage/light/sound, guest hospitality, vendor management</li></ul>`;
+  out = out.replace(/<h3 class="wp-block-heading" id="rustic-wedding-vows">[\s\S]*?(?=<hr class="wp-block-separator)/, section);
+  out = out.replace("such as Rustic Wedding Vows, The Wedding Affair and Made In Heaven Wedding Planners", "such as The Wedding Affair and Made In Heaven Wedding Planners");
+  return out;
+}
 function pack675Enhance(html, slug) {
   if (!PACK675_SLUGS.has(slug)) return html;
   const decode = (t) => String(t || "")
@@ -1863,7 +1879,7 @@ await writeRoute("/", renderHome());
 for (const item of posts) {
   const title = decodeEntities(item.title?.rendered);
   const category = taxonomyLabel(item)[0] || "Guide";
-  await writeRoute(urlFor(item.slug), renderArticle({ slug: item.slug, title, summary: item.excerpt?.rendered || item.content?.rendered, html: pack675Enhance(localizeHtml(item.content?.rendered || ""), item.slug), datePublished: item.date, dateModified: item.modified, category, image: itemImage(item) }));
+  await writeRoute(urlFor(item.slug), renderArticle({ slug: item.slug, title, summary: item.excerpt?.rendered || item.content?.rendered, html: pack675Enhance(pack709Rustic(localizeHtml(item.content?.rendered || ""), item.slug), item.slug), datePublished: item.date, dateModified: item.modified, category, image: itemImage(item) }));
 }
 
 for (const page of pages) {
