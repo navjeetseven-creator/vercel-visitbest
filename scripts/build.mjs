@@ -1878,6 +1878,35 @@ function pack719AuronDraft() {
   return renderPage({ title: "Auron Event Productions — Kochi Position 3 Draft Preview | VisitBest", description: "Draft preview of Auron Event Productions at Position 3 in the VisitBest Kochi event management guide. Not live, awaiting client approval.", canonical: "/preview/auron-kochi-position-3-draft-710/", currentPath: "/preview/auron-kochi-position-3-draft-710/", body, robots: "noindex,nofollow", ogImage: "/assets/directory710/auron-kochi-draft-710.jpg" });
 }
 
+
+// Pack 721 (27 Dec 2026): Auron LIVE Position 3, go-live 27 Dec 2026, one year.
+// Client-approved draft (Pack 720) asli Kochi guide mein; Jaspira 3->4, sab shift, Top 19, koi delete nahi. Draft preview route removed.
+function pack721AuronLive(html, slug) {
+  if (slug !== "event-management-companies-in-kochi") return html;
+  let out = String(html || "");
+  if (out.includes("Auron Event Productions")) return out;
+  const draft = pack719AuronDraft();
+  const style = (draft.match(/<style>[\s\S]*?<\/style>/) || [""])[0];
+  const cardStart = draft.indexOf('<div class="vb712-frame vb712-card">');
+  const cardEnd = draft.indexOf("<h2>For approval");
+  let card = draft.slice(cardStart, cardEnd > cardStart ? cardEnd : undefined);
+  card = card.replace(/(<\/div>|<\/section>|\s)+$/, "").trim() + "</div>";
+  card = card.replace("<h3>3. Auron Event Productions</h3>", '<h3 class="wp-block-heading" id="auron-event-productions"><strong>3. Auron Event Productions</strong></h3>');
+  out = out.replaceAll("Top 18 Event Management Companies in Kochi", "Top 19 Event Management Companies in Kochi");
+  out = out.replace(/For corporate events, conferences, MICE events and product launches, use [^.]*\./,
+    "For corporate events, conferences, MICE events and product launches, use <strong>Auron Event Productions</strong>, <strong>Executive Events</strong>, <strong>Watermark Event Solutions LLP</strong>, <strong>Kalamaya Event Management</strong>, <strong>Icecube Events</strong>, <strong>Orange Art Factory</strong> or <strong>GoKraft</strong>.");
+  const names = ["Jaspira Wedding Planners","Magnolia Events","Unicorn Wedding Planners","SANS Events &amp; Wedding Planners","Impresario Celebrations","Eventia Event Designers","LaCasa Events","Melodia Event Management","Watermark Event Solutions LLP","Executive Events","Kalamaya Event Management","Icecube Events","Events Factorie","Red Carpet Events","Orange Art Factory","GoKraft"];
+  for (let n = 18; n >= 3; n--) {
+    const name = names[n - 3];
+    out = out.replace(new RegExp(`(<tr><td>)${n}(</td><td><a href="#[^"]+">${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</a>)`), `$1${n + 1}$2`);
+    out = out.replace(new RegExp(`(>(?:<strong>)?)${n}\\. (${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?:</strong>)?<)`, "g"), `$1${n + 1}. $2`);
+  }
+  out = out.replace(/(<tr><td>4<\/td><td><a href="#jaspira">)/,
+    '<tr><td>3</td><td><a href="#auron-event-productions">Auron Event Productions</a></td><td>Corporate, MICE and sports event production</td><td>Thrippunithura, Kochi</td></tr>$1');
+  out = out.replace(/(<h3[^>]*>(?:<strong>)?4\. Jaspira Wedding Planners)/, (m, g1) => style + card + "\n" + g1);
+  return out;
+}
+
 await fs.rm(distDir, { recursive: true, force: true });
 await fs.mkdir(distDir, { recursive: true });
 await fs.cp(publicDir, distDir, { recursive: true });
@@ -1886,12 +1915,12 @@ await fs.rm(path.join(distDir, "web-stories"), { recursive: true, force: true })
 await fs.rm(path.join(distDir, "bigg-boss-20-web-stories"), { recursive: true, force: true });
 
 await writeRoute("/", renderHome());
-await writeRoute("/preview/auron-kochi-position-3-draft-710/", pack719AuronDraft()); // Pack 719 client changes, no addRoute, no addRoute
+// Pack 721: draft preview removed after go-live.
 
 for (const item of posts) {
-  const title = decodeEntities(item.title?.rendered);
+  const title = item.slug === "event-management-companies-in-kochi" ? decodeEntities(item.title?.rendered).replace("Top 18", "Top 19") : decodeEntities(item.title?.rendered);
   const category = taxonomyLabel(item)[0] || "Guide";
-  await writeRoute(urlFor(item.slug), renderArticle({ slug: item.slug, title, summary: item.excerpt?.rendered || item.content?.rendered, html: pack675Enhance(pack709Rustic(localizeHtml(item.content?.rendered || ""), item.slug), item.slug), datePublished: item.date, dateModified: item.modified, category, image: itemImage(item) }));
+  await writeRoute(urlFor(item.slug), renderArticle({ slug: item.slug, title, summary: item.excerpt?.rendered || item.content?.rendered, html: pack721AuronLive(pack675Enhance(pack709Rustic(localizeHtml(item.content?.rendered || ""), item.slug), item.slug), item.slug), datePublished: item.date, dateModified: item.slug === "event-management-companies-in-kochi" ? "2026-12-27" : item.modified, category, image: itemImage(item) }));
 }
 
 for (const page of pages) {
