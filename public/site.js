@@ -9,7 +9,42 @@
     });
   }
 
-  const headings = Array.from(document.querySelectorAll('.prose h2[id], .prose h3[id]'));
+  // Pack 751: auto left contents rail for pages without a server TOC
+  // (reality/poll, category archives, hubs). Homepage/search skipped.
+  (function buildAutoRail() {
+    if (document.querySelector('.toc-card')) return;
+    var path = location.pathname;
+    if (path === '/' || path.indexOf('/search') === 0) return;
+    var main = document.querySelector('main#content') || document.querySelector('main');
+    if (!main) return;
+    var heads = Array.from(main.querySelectorAll('h2')).filter(function (h) {
+      return h.textContent.trim().length > 2 && !h.closest('.toc-card,.vb-notes,footer');
+    }).slice(0, 18);
+    if (heads.length < 3) return;
+    var used = {};
+    heads.forEach(function (h, i) {
+      if (!h.id) {
+        var slug = h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || ('section-' + i);
+        var base = slug, n = 2;
+        while (used[slug] || document.getElementById(slug)) { slug = base + '-' + n; n += 1; }
+        h.id = slug;
+      }
+      used[h.id] = 1;
+      h.style.scrollMarginTop = '6rem';
+    });
+    var aside = document.createElement('aside');
+    aside.className = 'toc-card vb-rail-auto';
+    aside.innerHTML = '<h2>In this guide</h2><nav aria-label="Table of contents">' + heads.map(function (h) {
+      return '<a href="#' + h.id + '" data-level="2"></a>';
+    }).join('') + '</nav>';
+    Array.from(aside.querySelectorAll('a')).forEach(function (a, i) { a.textContent = heads[i].textContent.trim(); });
+    var container = main.querySelector(':scope > .container') || main.firstElementChild;
+    if (!container) return;
+    container.classList.add('vb-rail-layout');
+    container.insertBefore(aside, container.firstChild);
+  })();
+
+  const headings = Array.from(document.querySelectorAll('main h2[id], main h3[id]')).filter(function (h) { return !h.closest('.toc-card'); });
   const tocLinks = new Map(Array.from(document.querySelectorAll('.toc-card a[href^="#"]')).map(function (link) {
     return [link.getAttribute('href').slice(1), link];
   }));
