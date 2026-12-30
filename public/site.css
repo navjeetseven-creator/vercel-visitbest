@@ -1162,3 +1162,39 @@ a.vb-name-pill:hover{background:#F2C230;transform:translateY(-2px);box-shadow:0 
 .vb-meta-bullet{list-style:none}
 @media(max-width:640px){.vb-meta-chips{padding:10px;gap:6px}.vb-meta-chip{font-size:13.5px;padding:5px 10px 5px 7px}}
 @media(prefers-reduced-motion:reduce){.vb-meta-chip{transition:none}.vb-meta-chip:hover{transform:none}}
+
+/* === Pack 757: A-to-Z exact fonts + highlights (owner: fonts/content sare pages, paragraph chhote, important highlight) === */
+:root{--vb-font-head:"Bricolage Grotesque","Avenir Next","Segoe UI",sans-serif;--vb-font-body:"Instrument Sans","Helvetica Neue",Arial,"Noto Sans Devanagari",sans-serif;--vb-font-mono:"IBM Plex Mono","SFMono-Regular",Menlo,Consolas,monospace}
+html body{font-family:var(--vb-font-body);font-size:1.125rem;line-height:1.6;color:#333A35}
+html body h1,html body h2,html body h3,html body h4,html body h5,html body h6,html body .article-title,html body .hero h1,html body .brand strong,html body .category-card strong,html body .card h3,html body .directory-card h3,html body .vb-faq summary,html body caption,html body .vb-verdict h2,html body .vb-choose-card h3{font-family:var(--vb-font-head);font-weight:800;letter-spacing:-.022em;color:#111512}
+html body .hero h1{color:#FAF9F4}
+html body p,html body li,html body td,html body .prose,html body input,html body select,html body textarea{font-family:var(--vb-font-body)}
+html body .prose{font-size:1.125rem;color:#333A35}
+html body .prose p{max-width:68ch}
+html body table td{font-family:var(--vb-font-body);font-size:1.03rem;line-height:1.55;color:#333A35}
+html body figure.wp-block-table td,html body table.vb-detail-table td{font-family:var(--vb-font-body);font-size:1.03rem}
+html body figure.wp-block-table td:first-child,html body table.vb-detail-table td:first-child{font-family:var(--vb-font-mono);font-size:.78rem}
+html body th,html body .eyebrow,html body .vb-note-label,html body .tag,html body .pill,html body .spec-chip,html body .vb-chip,html body .vb-meta-label,html body .toc-card h2,html body .button,html body .get-listed,html body .vb-buy-btn,html body .buy-button{font-family:var(--vb-font-mono)}
+html body button{font-family:var(--vb-font-body)}
+.vb-hl{background:#FFF3B8;border:1px solid #E8C93C;border-radius:999px;padding:.02em .42em;font-weight:700;color:#111512;white-space:nowrap}
+html body mark{background:#FFF3B8;color:#111512;padding:0 .25em;border-radius:4px}
+.vb-lead{color:#07332B}
+.vb-link-bullets{list-style:none;padding:0;display:grid;gap:8px;margin:16px 0}
+.vb-link-bullets li{background:#EAF0E8;border:1px solid #D8DDD6;border-radius:12px;padding:10px 14px 10px 38px;position:relative}
+.vb-link-bullets li::before{content:"✓";position:absolute;left:14px;color:#07332B;font-weight:800}
+.vb-link-bullets a{font-weight:700;color:#07332B}
+/* Pack 757 defects: serial compact, logo frame cap, spec spacing, contact cells */
+html body main table th:first-child,html body main table td:first-child{width:52px;min-width:52px;max-width:56px;text-align:center}
+html body table.vb-detail-table td:first-child,html body figure.wp-block-table td:first-child{width:200px;min-width:200px;max-width:none;text-align:left}
+.vb-logo-frame{max-width:520px;text-align:center;background:#EAF0E8}
+.vb-logo-frame img{max-height:300px;width:auto;max-width:100%;object-fit:contain;background:#fff;border-radius:12px;padding:10px}
+.vb-spec{margin-inline:.18em}
+.vb-contact-cell{white-space:nowrap;font-size:.95rem}
+.vb-contact-cell a{font-weight:700;color:#07332B}
+.vb-quick-card{background:#fff;border:2px solid #07332B;border-radius:20px;padding:20px 22px;margin:18px 0}
+.vb-quick-row{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid #D8DDD6}
+.vb-quick-row:last-child{border-bottom:0}
+.vb-quick-label{flex:0 0 220px;background:#EAF0E8;border-radius:12px;padding:8px 12px;font-weight:700;color:#07332B}
+.vb-quick-names{display:flex;flex-wrap:wrap;gap:8px}
+.vb-name-pill{background:#FFF6D8;border:1.5px solid #07332B;border-radius:999px;padding:6px 12px;font-weight:700;color:#111512;text-decoration:none}
+@media(max-width:640px){.vb-quick-row{flex-direction:column}.vb-quick-label{flex:none}}

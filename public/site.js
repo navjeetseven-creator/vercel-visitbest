@@ -492,3 +492,201 @@
     c[0].insertBefore(s,c[0].firstChild);
   });
 })();
+
+/* Pack 757: strict 2-3 line paragraphs + important highlights, all families.
+   Poll / Live Fan Debate / tables / cards / notes untouched. */
+(function(){
+  var SKIP='.poll,.vb-poll,[class*="debate"],[class*="poll"],table,.vb-note,.vb-verdict,.vb-quick-card,.vb-meta-chips,.toc-card,header,footer,nav,.vb-faq,figure,figcaption';
+  function balanced(h){var t=h.match(/<(\/?)(strong|em|a|b|i|span)\b[^>]*>/gi)||[];var d=0;for(var i=0;i<t.length;i++){d+=t[i][1]==='/'?-1:1;if(d<0)return false}return d===0}
+  function textLen(h){var d=document.createElement('div');d.innerHTML=h;return d.textContent.trim().length}
+  function clauseSplit(s){
+    var out=[s];
+    for(var guard=0;guard<8;guard++){
+      var idx=-1;for(var i=0;i<out.length;i++){if(textLen(out[i])>320){idx=i;break}}
+      if(idx<0)break;
+      var chunk=out[idx],mid=Math.floor(chunk.length/2),best=-1,bestDist=1e9;
+      var re=/[,;:]\s+|\s+—\s+|\s+–\s+|\s+-\s+/g,m;
+      while((m=re.exec(chunk))){var pos=m.index+m[0].length;var dist=Math.abs(pos-mid);if(pos>80&&pos<chunk.length-80&&dist<bestDist){best=pos;bestDist=dist}}
+      if(best<0)break;
+      var a=chunk.slice(0,best).trim(),b=chunk.slice(best).trim();
+      b=b.charAt(0).toUpperCase()+b.slice(1);
+      if(!balanced(a)||!balanced(b))break;
+      out.splice(idx,1,a,b);
+    }
+    return out;
+  }
+  function splitPara(p){
+    var html=p.innerHTML.trim();
+    if(textLen(html)<=320)return 0;
+    var sentences=html.split(/(?<=[.!?])\s+(?=[A-Z0-9"“'(])/);
+    var chunks=[],cur='';
+    sentences.forEach(function(s){
+      if(cur&&textLen(cur+' '+s)>300){chunks.push(cur);cur=s}else{cur=cur?cur+' '+s:s}
+    });
+    if(cur)chunks.push(cur);
+    var final=[];
+    chunks.forEach(function(c){clauseSplit(c).forEach(function(x){final.push(x)})});
+    if(final.length<2)return 0;
+    for(var i=0;i<final.length;i++){if(!balanced(final[i]))return 0}
+    var frag=document.createDocumentFragment();
+    final.forEach(function(c){var np=p.cloneNode(false);np.innerHTML=c;frag.appendChild(np)});
+    p.replaceWith(frag);
+    return final.length-1;
+  }
+  document.querySelectorAll('main p, article p, .prose p').forEach(function(p){
+    if(p.closest(SKIP))return;
+    var links=p.querySelectorAll('a');
+    if(links.length>=4&&p.textContent.trim().length>320){
+      var ul=document.createElement('ul');ul.className='vb-link-bullets';
+      links.forEach(function(a){var li=document.createElement('li');li.appendChild(a.cloneNode(true));ul.appendChild(li)});
+      p.replaceWith(ul);
+    }
+  });
+  var paras=Array.from(document.querySelectorAll('main p, article p, .prose p'));
+  paras.forEach(function(p){if(!p.closest(SKIP))splitPara(p)});
+  /* Bold lead-in "Label:" at paragraph start */
+  document.querySelectorAll('main p, article p, .prose p').forEach(function(p){
+    if(p.closest(SKIP)||p.querySelector('strong'))return;
+    var m=p.innerHTML.match(/^([A-Z][A-Za-z0-9 /&'-]{2,34}):\s+/);
+    if(m)p.innerHTML='<strong class="vb-lead">'+m[1]+':</strong> '+p.innerHTML.slice(m[0].length);
+  });
+  /* Highlight important: prices, %, ratings, years, counts, phone */
+  var PAT=/(₹\s?[\d,]+(?:\.\d+)?(?:\s?(?:lakh|crore|k|L))?|\$\s?[\d,]+|\b\d+(?:\.\d+)?\s?%|\b\d(?:\.\d)?\s?\/\s?5\b|\b\d(?:\.\d)?\s?★|\b(?:19|20)\d{2}\b|\b\d[\d,]*\+?\s(?:companies|listings|options|hotels|clinics|agencies|brands|colleges|schools|contestants|housemates|votes|reviews|years|days|rooms|guests)\b|\+91[\s-]?\d{5}[\s-]?\d{5})/g;
+  var roots=Array.from(document.querySelectorAll('main p, main li, article p, .prose p, .prose li, main table td'));
+  roots.forEach(function(root){
+    if(root.closest(SKIP)&&root.tagName!=='TD')return;
+    var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+      if(!n.nodeValue.trim())return NodeFilter.FILTER_REJECT;
+      var par=n.parentElement;
+      if(!par||par.closest('a,strong,code,.vb-hl,script,style'))return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }});
+    var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+    var done=0;
+    nodes.forEach(function(node){
+      if(done>=3)return;
+      var text=node.nodeValue;PAT.lastIndex=0;
+      if(!PAT.test(text))return;
+      PAT.lastIndex=0;
+      var frag=document.createDocumentFragment(),last=0,m;
+      while((m=PAT.exec(text))&&done<3){
+        if(m.index>last)frag.appendChild(document.createTextNode(text.slice(last,m.index)));
+        var s=document.createElement('span');s.className='vb-hl';s.textContent=m[0];frag.appendChild(s);
+        last=m.index+m[0].length;done++;
+      }
+      if(last<text.length)frag.appendChild(document.createTextNode(text.slice(last)));
+      node.replaceWith(frag);
+    });
+  });
+})();
+
+/* Pack 757 defect fixes: quick-answer rows, linkify, framed logos,
+   caption dedupe, entity decode, quick-table contact columns restore. */
+(function(){
+  /* 1) Quick Answer: consecutive paragraphs (post-splitter) -> rows+pills */
+  document.querySelectorAll('main h2').forEach(function(h){
+    if(!/quick answer|which .* should you (pick|choose)/i.test(h.textContent))return;
+    if(h.nextElementSibling&&h.nextElementSibling.classList.contains('vb-quick-card'))return;
+    var ps=[],el=h.nextElementSibling;
+    while(el&&el.tagName==='P'){ps.push(el);el=el.nextElementSibling}
+    if(!ps.length)return;
+    var rows=[];
+    ps.forEach(function(p){
+      var sentences=p.innerHTML.match(/[^.!?]+[.!?]+/g)||[p.innerHTML];
+      sentences.forEach(function(s){
+        var tmp=document.createElement('div');tmp.innerHTML=s;
+        var names=Array.from(tmp.querySelectorAll('strong')).map(function(b){return b.textContent.trim()}).filter(Boolean);
+        if(!names.length)return;
+        var text=tmp.textContent.trim();
+        var label=text.slice(0,text.indexOf(names[0])).replace(/\b(start with|use|look at|choose|pick|try|consider|go with|shortlist)\b[:,]?\s*$/i,'').replace(/[:,.\s]+$/,'').trim()||'Best for';
+        rows.push({label:label,names:names});
+      });
+    });
+    if(rows.length<2)return;
+    var card=document.createElement('div');card.className='vb-quick-card';
+    card.innerHTML='<p class="vb-quick-eyebrow">✓ Quick answer — pick by need</p>'+rows.map(function(r){
+      var pills=r.names.map(function(n){
+        var target=Array.from(document.querySelectorAll('main h3[id],main h2[id]')).find(function(x){return x.textContent.toLowerCase().indexOf(n.toLowerCase().slice(0,18))>-1});
+        return target?'<a class="vb-name-pill" href="#'+target.id+'"></a>':'<span class="vb-name-pill"></span>';
+      }).join('');
+      return '<div class="vb-quick-row"><span class="vb-quick-label"></span><span class="vb-quick-names">'+pills+'</span></div>';
+    }).join('');
+    Array.from(card.querySelectorAll('.vb-quick-row')).forEach(function(row,i){
+      row.querySelector('.vb-quick-label').textContent=rows[i].label;
+      Array.from(row.querySelectorAll('.vb-name-pill')).forEach(function(pill,j){pill.textContent=rows[i].names[j]});
+    });
+    ps[0].replaceWith(card);ps.slice(1).forEach(function(p){p.remove()});
+  });
+  /* 2) Linkify plain website/email/phone in detail tables */
+  document.querySelectorAll('main table td').forEach(function(td){
+    if(td.querySelector('a'))return;
+    var t=td.textContent.trim();
+    var href=null;
+    if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(t))href='mailto:'+t;
+    else if(/^(https?:\/\/)?(www\.)?[a-z0-9-]+(\.[a-z0-9-]+)+(\/\S*)?$/i.test(t)&&/\.(com|in|co|org|net|io|ai)(\/|$)/i.test(t))href=/^https?:/.test(t)?t:'https://'+t;
+    else if(/^\+?[\d][\d\s-]{8,}$/.test(t))href='tel:'+t.replace(/[\s-]/g,'');
+    if(href){var a=document.createElement('a');a.href=href;a.textContent=t;if(href.indexOf('http')===0){a.target='_blank';a.rel='noopener'}td.textContent='';td.appendChild(a)}
+  });
+  /* 3) Frame + cap unframed listing/logo images, caption from alt */
+  document.querySelectorAll('main img').forEach(function(img){
+    if(img.closest('figure,.vb-frame,.card-media,.toc-card,header,footer,[class*="poll"],[class*="debate"],.vb-nameband-tile,a'))return;
+    var fig=document.createElement('figure');fig.className='vb-frame vb-logo-frame';
+    img.replaceWith(fig);fig.appendChild(img);
+    var alt=(img.getAttribute('alt')||'').trim().replace(/^Pictured:\s*/i,'');
+    if(alt){var cap=document.createElement('figcaption');cap.className='vb-pictured';cap.textContent='Pictured: '+alt;fig.appendChild(cap)}
+  });
+  /* 4) Caption dedupe + entity decode in captions/headings */
+  document.querySelectorAll('figcaption,.vb-pictured,main h2,main h3').forEach(function(el){
+    if(/Pictured:\s*Pictured:/i.test(el.textContent))el.textContent=el.textContent.replace(/Pictured:\s*Pictured:\s*/gi,'Pictured: ');
+    if(/&#x27;|&#39;|&apos;/.test(el.textContent))el.textContent=el.textContent.replace(/&#x27;|&#39;|&apos;/g,"'");
+  });
+  document.querySelectorAll('main p,main li,main td').forEach(function(el){
+    if(el.children.length===0&&/&#x27;|&#39;/.test(el.textContent))el.textContent=el.textContent.replace(/&#x27;|&#39;/g,"'");
+  });
+  /* 5) Quick table: restore Phone/Email/Website columns from detail tables */
+  document.querySelectorAll('main table').forEach(function(table){
+    var ths=Array.from(table.querySelectorAll('thead th, tr:first-child th'));
+    if(ths.length<3||ths.length>5)return;
+    var heads=ths.map(function(th){return th.textContent.trim().toLowerCase()});
+    if(heads.indexOf('phone')>-1)return;
+    if(!heads.some(function(x){return /company|spa|name|brand|agency|clinic|hotel|school|college/.test(x)}))return;
+    var contacts={};
+    document.querySelectorAll('table.vb-detail-table, figure.wp-block-table table').forEach(function(dt){
+      var name='',c={};
+      dt.querySelectorAll('tr').forEach(function(r){
+        var cells=r.querySelectorAll('td,th');if(cells.length!==2)return;
+        var k=cells[0].textContent.trim().toLowerCase(),v=cells[1];
+        if(/company|name|spa|brand/.test(k))name=v.textContent.trim().toLowerCase();
+        if(/phone|mobile|call/.test(k))c.phone=v;
+        if(/email/.test(k))c.email=v;
+        if(/website|web|url/.test(k))c.website=v;
+      });
+      if(name)contacts[name]=c;
+    });
+    var rows=Array.from(table.querySelectorAll('tbody tr'));
+    if(!rows.length)return;
+    var any=false;
+    var cellData=rows.map(function(r){
+      var cells=r.querySelectorAll('td');if(cells.length<2)return null;
+      var nm=cells[1].textContent.trim().toLowerCase();
+      var key=Object.keys(contacts).find(function(k){return nm.indexOf(k.slice(0,18))>-1||k.indexOf(nm.slice(0,18))>-1});
+      var c=key?contacts[key]:{};
+      if(c.phone||c.email||c.website)any=true;
+      return c;
+    });
+    if(!any)return;
+    var headRow=ths[0].parentElement;
+    ['Phone','Email','Website'].forEach(function(label){var th=document.createElement('th');th.textContent=label;headRow.appendChild(th)});
+    rows.forEach(function(r,i){
+      var c=cellData[i]||{};
+      ['phone','email','website'].forEach(function(k){
+        var td=document.createElement('td');td.className='vb-contact-cell';
+        if(c[k])td.innerHTML=c[k].innerHTML;else td.textContent='—';
+        r.appendChild(td);
+      });
+    });
+    table.classList.add('vb-quick-table');
+  });
+})();
+/* Pack 757: decode stray entities in visible text */
+(function(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var n;while((n=w.nextNode())){if(/&#x27;|&#39;|&apos;/.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(/&#x27;|&#39;|&apos;/g,"'")}})();
