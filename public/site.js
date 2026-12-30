@@ -30,18 +30,26 @@
     layout.appendChild(aside);
   })();
 
-  // Pack 751: auto left contents rail for pages without a server TOC
-  // (reality/poll, category archives, hubs). Homepage/search skipped.
+  // Pack 755: CounterCrave left contents rail on ALL pages (owner:
+  // "sab pages pe kro sidebar"). Server-TOC pages keep their rail; every
+  // other page (homepage, search, archives, bus, tools, utility) gets an
+  // auto rail from its H2s, falling back to H3s / quick links on thin
+  // pages. Only a genuine 404 is excluded.
   (function buildAutoRail() {
+    if (document.querySelector('.toc-mobile')) document.body.classList.add('vb-has-toc-mobile');
     if (document.querySelector('.toc-card')) return;
-    var path = location.pathname;
-    if (path === '/' || path.indexOf('/search') === 0) return;
+    var h1 = document.querySelector('main h1');
+    if (h1 && /\b404\b|page not found|that page moved/i.test(h1.textContent)) return;
     var main = document.querySelector('main#content') || document.querySelector('main');
     if (!main) return;
-    var heads = Array.from(main.querySelectorAll('h2')).filter(function (h) {
-      return h.textContent.trim().length > 2 && !h.closest('.toc-card,.vb-notes,footer');
-    }).slice(0, 18);
-    if (heads.length < 3) return;
+    function usable(h) {
+      return h.textContent.trim().length > 2 && !h.closest('.toc-card,.vb-notes,footer,.site-footer');
+    }
+    var heads = Array.from(main.querySelectorAll('h2')).filter(usable).slice(0, 18);
+    if (heads.length < 3) {
+      var extra = Array.from(main.querySelectorAll('h3')).filter(usable);
+      heads = heads.concat(extra).slice(0, 18);
+    }
     var used = {};
     heads.forEach(function (h, i) {
       if (!h.id) {
@@ -53,16 +61,115 @@
       used[h.id] = 1;
       h.style.scrollMarginTop = '6rem';
     });
+    var links = heads.map(function (h) { return { href: '#' + h.id, text: h.textContent.trim() }; });
+    if (location.pathname === '/') {
+      var hero = main.querySelector('.hero');
+      if (hero) { if (!hero.id) hero.id = 'explore'; hero.style.scrollMarginTop = '6rem';
+        links.unshift({ href: '#explore', text: 'Explore' }); }
+      links.push({ href: '/guest-post/', text: 'Get Listed' });
+    }
+    if (links.length < 3) {
+      links = links.concat([
+        { href: '/', text: 'Home' },
+        { href: '/guest-post/', text: 'Get Listed' },
+        { href: '/search/', text: 'Search guides' },
+        { href: '/category/business/', text: 'Browse categories' }
+      ]).slice(0, 8);
+    }
     var aside = document.createElement('aside');
     aside.className = 'toc-card vb-rail-auto';
-    aside.innerHTML = '<h2>In this guide</h2><nav aria-label="Table of contents">' + heads.map(function (h) {
-      return '<a href="#' + h.id + '" data-level="2"></a>';
+    aside.innerHTML = '<h2>In this guide</h2><nav aria-label="Table of contents">' + links.map(function () {
+      return '<a href="#" data-level="2"></a>';
     }).join('') + '</nav>';
-    Array.from(aside.querySelectorAll('a')).forEach(function (a, i) { a.textContent = heads[i].textContent.trim(); });
-    var container = main.querySelector(':scope > .container') || main.firstElementChild;
-    if (!container) return;
+    Array.from(aside.querySelectorAll('a')).forEach(function (a, i) {
+      a.setAttribute('href', links[i].href);
+      a.textContent = links[i].text;
+    });
+    // Container: .container child if present; else first real element
+    // child (calculator pages start with <style>, then .calc-page);
+    // else wrap main's children so the grid has something to lay out.
+    var container = main.querySelector(':scope > .container');
+    if (!container) {
+      var first = Array.from(main.children).filter(function (el) {
+        return !/^(STYLE|SCRIPT|LINK)$/.test(el.tagName);
+      })[0];
+      if (first && main.children.length <= 3) {
+        container = first;
+      } else {
+        container = document.createElement('div');
+        container.className = 'container';
+        Array.from(main.childNodes).forEach(function (node) { container.appendChild(node); });
+        main.appendChild(container);
+      }
+    }
     container.classList.add('vb-rail-layout');
     container.insertBefore(aside, container.firstChild);
+  })();
+
+
+  // Pack 755: Quick Answer wall-of-bold-names -> framed use-case rows
+  // (label chip + name pills), owner screenshot. Presentation only:
+  // every name/label from the original paragraph is preserved.
+  (function quickAnswerCards() {
+    var heads = Array.from(document.querySelectorAll('main h2')).filter(function (h) {
+      return /quick answer|verdict|which .* should you (pick|choose)/i.test(h.textContent);
+    });
+    heads.forEach(function (h) {
+      var p = h.nextElementSibling;
+      if (!p || p.tagName !== 'P' || p.closest('.vb-quick-card')) return;
+      var html = p.innerHTML;
+      // Split into sentences keeping <strong> names intact.
+      var sentences = html.match(/[^.!?]+[.!?]+/g) || [];
+      sentences = sentences.map(function (s) { return s.trim(); }).filter(function (s) { return s.length > 15; });
+      if (sentences.length < 2) return;
+      var rows = sentences.map(function (s) {
+        var tmp = document.createElement('div'); tmp.innerHTML = s;
+        var names = Array.from(tmp.querySelectorAll('strong')).map(function (b) { return b.textContent.trim(); }).filter(Boolean);
+        var text = tmp.textContent.trim();
+        var label = text;
+        if (names.length) {
+          label = text.slice(0, text.indexOf(names[0])).replace(/\b(start with|use|look at|choose|pick|try|consider|go with|shortlist)\b[:,]?\s*$/i, '').replace(/[:,\s]+$/, '').trim();
+        } else {
+          label = text.replace(/[.!?]$/, '');
+        }
+        if (!label) label = 'Best for';
+        return { label: label, names: names, text: text };
+      });
+      if (!rows.some(function (r) { return r.names.length; })) return;
+      var card = document.createElement('div');
+      card.className = 'vb-quick-card';
+      card.innerHTML = '<p class="vb-quick-eyebrow">Quick answer — pick by need</p>' + rows.map(function (r) {
+        var pills = r.names.map(function (n) {
+          var target = Array.from(document.querySelectorAll('main h3[id], main h2[id]')).find(function (x) {
+            return x.textContent.toLowerCase().indexOf(n.toLowerCase().slice(0, 18)) > -1;
+          });
+          return target
+            ? '<a class="vb-name-pill" href="#' + target.id + '"></a>'
+            : '<span class="vb-name-pill"></span>';
+        }).join('');
+        return '<div class="vb-quick-row"><span class="vb-quick-label"></span><span class="vb-quick-names">' + pills + '</span></div>';
+      }).join('');
+      Array.from(card.querySelectorAll('.vb-quick-row')).forEach(function (row, i) {
+        row.querySelector('.vb-quick-label').textContent = rows[i].label;
+        Array.from(row.querySelectorAll('.vb-name-pill')).forEach(function (pill, j) { pill.textContent = rows[i].names[j]; });
+      });
+      p.replaceWith(card);
+    });
+  })();
+
+  // Pack 755: subtle scroll reveal + hover lift (owner: animation har
+  // section me). JS-gated so no-JS/reduced-motion users see everything.
+  (function reveal() {
+    if (!('IntersectionObserver' in window)) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var targets = document.querySelectorAll('.vb-quick-card,.vb-verdict,.vb-note,.vb-choose-card,.vb-good,.vb-watch,main h2,article figure,.category-card,.post-card');
+    if (!targets.length) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('vb-in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    targets.forEach(function (el) { el.classList.add('vb-reveal'); io.observe(el); });
   })();
 
   const headings = Array.from(document.querySelectorAll('main h2[id], main h3[id]')).filter(function (h) { return !h.closest('.toc-card'); });
