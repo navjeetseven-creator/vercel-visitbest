@@ -484,12 +484,25 @@ function relatedEntries(currentSlug, categoryName = "") {
 
 function renderHeader(currentPath = "") {
   const current = routePath(currentPath);
-  const item = (href, label) =>
-    `<li class="nav-item"><a href="${href}"${current === href ? ' aria-current="page"' : ""}>${label}</a></li>`;
-  const group = (href, label, children) =>
-    `<li class="nav-item has-sub"><a href="${href}"${current === href ? ' aria-current="page"' : ""} aria-haspopup="true">${label}<span class="caret" aria-hidden="true"></span></a><ul class="sub-menu">${children
-      .map(([childHref, childLabel]) => `<li><a href="${childHref}"${current === childHref ? ' aria-current="page"' : ""}>${childLabel}</a></li>`)
-      .join("")}</ul></li>`;
+  // Pack 746 header mega-menu (owner-approved 30 Dec 2026): slim single row,
+  // grouped dropdowns. Top-level label links to its hub; the caret button
+  // toggles the panel (hover/focus also open it on desktop via CSS).
+  const navId = (label) => "nav-" + label.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  const childLink = ([childHref, childLabel]) =>
+    `<li><a href="${childHref}"${current === childHref ? ' aria-current="page"' : ""}>${childLabel}</a></li>`;
+  const group = (href, label, children, panelClass = "") => {
+    const id = navId(label);
+    const active = current === href || children.some(([childHref]) => current === childHref);
+    return `<li class="nav-item has-sub${active ? " is-active" : ""}"><a class="nav-top" href="${href}"${current === href ? ' aria-current="page"' : ""}>${label}</a><button class="nav-caret" type="button" data-nav-toggle aria-expanded="false" aria-controls="${id}" aria-label="${label} menu"><span class="caret" aria-hidden="true"></span></button><ul class="sub-menu${panelClass}" id="${id}">${children.map(childLink).join("")}</ul></li>`;
+  };
+  const mega = (href, label, columns, panelClass = " sub-menu--mega") => {
+    const id = navId(label);
+    const flat = columns.flatMap(([, items]) => items);
+    const active = current === href || flat.some(([childHref]) => current === childHref);
+    return `<li class="nav-item has-sub has-mega${active ? " is-active" : ""}"><a class="nav-top" href="${href}"${current === href ? ' aria-current="page"' : ""}>${label}</a><button class="nav-caret" type="button" data-nav-toggle aria-expanded="false" aria-controls="${id}" aria-label="${label} menu"><span class="caret" aria-hidden="true"></span></button><div class="sub-menu${panelClass}" id="${id}">${columns
+      .map(([heading, items]) => `<div class="mega-col"><span class="mega-heading">${heading}</span><ul>${items.map(childLink).join("")}</ul></div>`)
+      .join("")}</div></li>`;
+  };
 
   // Tools dropdown (design pack 292): generated from this build's own
   // calculator registry (calculatorPages), so it can only ever link to tool
@@ -505,35 +518,105 @@ function renderHeader(currentPath = "") {
   const toolGroups = toolMenu
     .map(([heading, items]) => [heading, items.filter(([slug]) => liveToolSlugs.has(slug))])
     .filter(([, items]) => items.length > 0);
-  const toolsItem = toolGroups.length
-    ? `<li class="nav-item has-sub"><a href="#" aria-haspopup="true">Tools<span class="caret" aria-hidden="true"></span></a><div class="sub-menu sub-menu--tools">${toolGroups
-        .map(([heading, items]) => `<div class="tools-group"><span class="tools-heading">${heading}</span><ul>${items.map(([slug, label]) => `<li><a href="/${slug}/"${current === `/${slug}/` ? ' aria-current="page"' : ""}>${label}</a></li>`).join("")}</ul></div>`)
-        .join("")}</div></li>`
-    : "";
+  const toolColumns = toolGroups.map(([heading, items]) => [
+    "Tools — " + heading,
+    items.map(([slug, label]) => [`/${slug}/`, label]),
+  ]);
   const links = [
-    item("/", "Home"),
-    group("/bigg-boss-20-guide/", "Bigg Boss 20", [
-      ["/bigg-boss-20-guide/", "Guide"],
-      ["/bigg-boss-20-contestants/", "Contestants"],
-      ["/bigg-boss-20-voting/", "Voting — Open Poll"],
-      ["/bigg-boss-20-where-to-watch/", "Where to Watch"],
+    group("/bigg-boss-20-guide/", "Reality Shows", [
+      ["/bigg-boss-20-guide/", "Bigg Boss 20"],
+      ["/bigg-boss-20-voting/", "BB20 Voting & Polls"],
+      ["/bigg-boss-20-contestants/", "BB20 Contestants"],
+      ["/pinoy-big-brother-collab-3-voting-tally/", "Pinoy Big Brother"],
+      ["/big-brother-vip-kosova-5-voting-tally/", "Big Brother Global"],
+      ["/american-idol-25-voting/", "American Idol"],
+      ["/category/entertainment/", "Entertainment"],
     ]),
     group("/education/", "Education", [
-      ["/education/schools/", "Schools"],
+      ["/education/", "Education Hub"],
+      ["/education/schools/", "Top Schools"],
       ["/education/universities/", "Universities"],
       ["/education/medical-colleges/", "Medical Colleges"],
+      ["/category/education/", "Education Guides"],
     ]),
-    ...(toolsItem ? [toolsItem] : []),
-    item("/category/entertainment/", "Entertainment"),
-    item("/category/technology/", "Technology"),
-    item("/business/", "All Businesses"),
+    mega("/business/", "Businesses", [
+      ["Digital & IT", [
+        ["/best-digital-marketing-and-it-companies/", "Digital Marketing"],
+        ["/best-seo-companies-in-india/", "SEO Companies"],
+        ["/best-digital-marketing-agency-in-india/", "Digital Agencies in India"],
+        ["/business-category/software-company/", "Software Companies"],
+      ]],
+      ["Events & Wedding", [
+        ["/event-management-companies-in-india/", "Event Management"],
+        ["/wedding-planners-in-delhi/", "Wedding Planners Delhi"],
+        ["/best-wedding-venues-in-chandigarh/", "Wedding Venues"],
+        ["/best-wedding-photographers-in-chandigarh/", "Wedding Photographers"],
+      ]],
+      ["Health & Wellness", [
+        ["/best-dental-clinic-in-chandigarh/", "Dental Clinics"],
+        ["/best-hospitals-in-india/", "Hospitals"],
+        ["/tag/spa/", "Spa & Wellness"],
+        ["/astrologers-in-india/", "Astrologers"],
+      ]],
+      ["Directory", [
+        ["/business/", "All Businesses"],
+        ["/category/business/", "Business Categories"],
+        ["/guest-post/", "Guest Post"],
+        ["/advertise-with-us/", "Advertise With Us"],
+      ]],
+    ]),
+    group("/best-pharma-companies-in-india/", "Pharma", [
+      ["/best-pharma-companies-in-india/", "Best Pharma Companies"],
+      ["/business-category/pharmaceutical-company/", "Pharmaceutical Companies"],
+      ["/business-category/pharmaceutical-manufacturers/", "Manufacturers"],
+      ["/business-category/pharmaceutical-dealers/", "Dealers & Distributors"],
+      ["/business-category/pharmaceutical-consultants/", "Consultants"],
+      ["/business-category/pharmaceutical-packaging-solutions/", "Packaging"],
+      ["/business-category/pharmacy-institutes/", "Pharmacy Institutes"],
+      ["/business-category/ayurvedic-medicine-manufacturers/", "Ayurvedic"],
+      ["/business-category/biotechnology-companies/", "Biotech"],
+      ["/business-category/nutraceutical-manufacturing-company/", "Nutraceutical"],
+      ["/business-category/cosmetic-manufacturer/", "Cosmetics"],
+      ["/business-category/chemical-dealers/", "Chemical Dealers"],
+      ["/business-category/lab-instruments-supplies/", "Lab Instruments"],
+    ], " sub-menu--wide"),
+    group("/category/technology/", "Technology", [
+      ["/category/technology/", "Technology Guides"],
+      ["/business-category/software-company/", "Software Companies"],
+      ["/business-category/digital-health/", "Digital Health"],
+      ["/business-category/medical-technology-company/", "Medical Technology"],
+      ["/category/brands/", "Brands"],
+      ["/category/corporates/", "Corporates"],
+    ]),
+    group("/category/lifestyle/", "Lifestyle", [
+      ["/category/travel/", "Travel"],
+      ["/bus-time-table/", "Bus Time Table"],
+      ["/category/sports/", "Sports"],
+      ["/category/lifestyle/", "Lifestyle"],
+      ["/category/actress/", "Celebrity & Cinema"],
+      ["/category/nature/", "Nature"],
+      ["/category/science/", "Science"],
+    ]),
+    mega("/about/", "More", [
+      ["VisitBest", [
+        ["/about/", "About"],
+        ["/contact-us/", "Contact Us"],
+        ["/guest-post/", "Guest Post"],
+        ["/write-for-us/", "Write for Us"],
+        ["/advertise-with-us/", "Advertise With Us"],
+        ["/search/", "Search"],
+      ]],
+      ...toolColumns,
+    ], " sub-menu--mega sub-menu--more"),
   ];
   return `<a class="skip-link" href="#content">Skip to content</a>
   <header class="site-header"><div class="header-inner container">
     <a class="brand" href="/"><img class="brand-logo" src="/logo-horizontal.svg" alt="VisitBest" width="172" height="48"><span>Explore best in India</span></a>
     <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-nav">Menu</button>
-    <nav class="primary-nav" id="primary-nav" data-primary-nav aria-label="Primary navigation"><ul class="nav-list">${links.join("")}</ul></nav>
-    <form class="header-search" action="/search/" method="get"><input name="q" type="search" placeholder="Search guides…" aria-label="Search guides"><button class="button button-primary" type="submit">Search</button></form>
+    <nav class="primary-nav" id="primary-nav" data-primary-nav aria-label="Primary navigation"><ul class="nav-list" data-vb-menu="746">${links.join("")}</ul></nav>
+    <button class="header-search-toggle" type="button" data-search-toggle aria-expanded="false" aria-controls="header-search" aria-label="Search"><span aria-hidden="true">⌕</span></button>
+    <form class="header-search" id="header-search" action="/search/" method="get"><input name="q" type="search" placeholder="Search guides…" aria-label="Search guides"><button class="button button-primary" type="submit">Search</button></form>
+    <a class="button button-primary header-cta" href="/guest-post/">Get Listed</a>
   </div></header>`;
 }
 function renderFooter() {
