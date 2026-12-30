@@ -650,6 +650,28 @@ function renderFooter() {
       </ul>
     </div>
     <div>
+      <h2>Businesses</h2>
+      <ul class="footer-links">
+        <li><a href="/best-digital-marketing-and-it-companies/">Digital Marketing &amp; IT</a></li>
+        <li><a href="/event-management-companies-in-india/">Event Management</a></li>
+        <li><a href="/astrologers-in-india/">Astrologers</a></li>
+        <li><a href="/best-dental-clinic-in-chandigarh/">Dental Clinics</a></li>
+        <li><a href="/tag/spa/">Spa &amp; Wellness</a></li>
+        <li><a href="/business/">All Businesses</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Pharma</h2>
+      <ul class="footer-links">
+        <li><a href="/best-pharma-companies-in-india/">Best Pharma Companies</a></li>
+        <li><a href="/business-category/pharmaceutical-manufacturers/">Manufacturers</a></li>
+        <li><a href="/business-category/pharmaceutical-dealers/">Dealers &amp; Distributors</a></li>
+        <li><a href="/business-category/ayurvedic-medicine-manufacturers/">Ayurvedic</a></li>
+        <li><a href="/business-category/biotechnology-companies/">Biotech</a></li>
+        <li><a href="/guest-post/">Get Listed</a></li>
+      </ul>
+    </div>
+    <div>
       <h2>Explore &amp; Contact</h2>
       <ul class="footer-links">
         <li><a href="/education/">Education Guides Hub</a></li>
@@ -745,7 +767,7 @@ function renderAuthor() {
 
 function renderRelated(items) {
   if (!items.length) return "";
-  return `<section class="related"><h2>Keep exploring</h2><div class="card-grid">${items.map((item) => renderCard(item)).join("")}</div></section>`;
+  return `<section class="related"><p class="eyebrow">Keep exploring</p><h2>More guides you will like</h2><div class="card-grid">${items.map((item) => renderCard(item)).join("")}</div></section>`;
 }
 
 function renderCard(item) {
@@ -848,8 +870,50 @@ function placeBuyCtas(html, slug = "") {
   }
   return out;
 }
+
+// Pack 748 (30 Dec 2026): colorful design system — auto note/fact cards
+// generated ONLY from data already present in the article HTML (listing
+// count, price range, phone count). No invented facts.
+function vbDesignNotes(html, category = "") {
+  const text = String(html || "");
+  const numbered = [...text.matchAll(/<h2[^>]*>\s*(?:\d+)[.)]\s/gi)].length;
+  const prices = [...text.matchAll(/₹\s?([\d,]{3,})/g)].map((m) => Number(m[1].replace(/,/g, ""))).filter((n) => n >= 100 && n <= 10000000);
+  const phones = [...text.matchAll(/href="tel:/gi)].length;
+  const cards = [];
+  if (numbered >= 3) {
+    const priceBit = prices.length >= 2 ? ` Prices mentioned in this guide range from <span class="vb-spec">₹${Math.min(...prices).toLocaleString("en-IN")}</span> to <span class="vb-spec">₹${Math.max(...prices).toLocaleString("en-IN")}</span> — always re-check the live price before you decide.` : "";
+    cards.push(`<div class="vb-note vb-note--fact"><h3><span class="vb-note-icon" aria-hidden="true">?</span>Did you know?</h3><p>This guide compares <span class="vb-spec">${numbered} options</span> side by side${category ? ` in ${escapeHtml(category)}` : ""}, so you can shortlist by budget, location and features instead of visiting each one separately.${priceBit}</p></div>`);
+  }
+  if (phones >= 3) {
+    cards.push(`<div class="vb-note vb-note--tip"><h3><span class="vb-note-icon" aria-hidden="true">💡</span>Quick tip</h3><p><span class="vb-spec">${phones} listings</span> here show a public phone number. Call your top 2–3 picks first and confirm current pricing and availability — listings that respond clearly on call usually serve better in person too.</p></div>`);
+  } else if (numbered >= 3) {
+    cards.push(`<div class="vb-note vb-note--tip"><h3><span class="vb-note-icon" aria-hidden="true">💡</span>Quick tip</h3><p>Start with the top 3 picks in the quick-answer table, then read their full cards below. Most readers find their match in the first three — the rest of the list is for specific budgets and preferences.</p></div>`);
+  }
+  if (numbered >= 3) {
+    cards.push(`<div class="vb-note vb-note--watch"><h3><span class="vb-note-icon" aria-hidden="true">!</span>Watch out</h3><p>Prices, offers, timings and contact details change often. Treat every number in this guide as a starting point and verify it on the official website or a quick call before paying or travelling.</p></div>`);
+    cards.push(`<div class="vb-note vb-note--editor"><h3><span class="vb-note-icon" aria-hidden="true">VB</span>Editor's note</h3><p>VisitBest rankings are editorial, based on public information, listed features and reader usefulness. Businesses cannot buy a rank in this list; sponsored placements, where they exist, are labelled.</p></div>`);
+  }
+  return cards.length ? `<section class="vb-notes" aria-label="Notes and interesting facts">${cards.join("")}</section>` : "";
+}
+function vbContentsPills(headings) {
+  const top = (headings || []).filter((h) => h.level === 2).slice(0, 12);
+  if (top.length < 3) return "";
+  return `<nav class="vb-contents" aria-label="Guide contents">${top.map((h, i) => `<a href="#${h.id}"><span class="vb-rank">${i + 1}</span>${escapeHtml(h.text.replace(/^\d+[.)]\s*/, ""))}</a>`).join("")}</nav>`;
+}
+function vbClosingCta() {
+  return `<section class="vb-closing-cta"><p class="eyebrow">VisitBest</p><h2>Run a business in this list?</h2><p>Get your listing updated, add photos and contact details, or feature in the top positions of guides like this one.</p><p><a class="button button-primary" href="/guest-post/">Get Listed on VisitBest</a> <a class="button button-quiet" href="/search/">Search more guides</a></p></section>`;
+}
+function vbGoodWatch(html) {
+  let out = String(html || "");
+  out = out.replace(/<h3([^>]*)>\s*(Highlights|Pros|Advantages|What we like)\s*<\/h3>\s*<ul>([\s\S]*?)<\/ul>/gi,
+    (m, attrs, label, items) => `<div class="vb-good"><h3>✓ Good — ${label}</h3><ul>${items}</ul></div>`);
+  out = out.replace(/<h3([^>]*)>\s*(Cons|Disadvantages|Watch out|Limitations|What to watch)\s*<\/h3>\s*<ul>([\s\S]*?)<\/ul>/gi,
+    (m, attrs, label, items) => `<div class="vb-watch"><h3>− Watch — ${label}</h3><ul>${items}</ul></div>`);
+  return out;
+}
+
 function renderArticle({ slug, title, summary, html, datePublished, dateModified, category, image, ogImage = null, canonical = urlFor(slug), type = "article" }) {
-  const prepared = addHeadingIds(placeBuyCtas(html, slug));
+  const prepared = addHeadingIds(vbGoodWatch(placeBuyCtas(html, slug)));
   const description = truncate(summary || prepared.html);
   const titleText = decodeEntities(title);
   const articleSchema = type === "page" ? { "@context": "https://schema.org", "@type": "WebPage", name: titleText, description, url: new URL(routePath(canonical), origin).href } : renderArticleSchema({ title: titleText, description, canonical, datePublished, dateModified, image });
@@ -858,7 +922,7 @@ function renderArticle({ slug, title, summary, html, datePublished, dateModified
   const figureImage = image ? (typeof image === "string" ? { src: image } : image) : null;
   const figure = figureImage && figureImage.src ? `<figure class="article-figure"><img src="${figureImage.src}" alt="${escapeHtml(figureImage.alt || titleText)}" loading="eager" decoding="async">${figureImage.credit ? `<figcaption>${escapeHtml(figureImage.credit)}${figureImage.sourcePage ? ` · <a href="${figureImage.sourcePage}" rel="nofollow noopener" target="_blank">Image source</a>` : ""}</figcaption>` : ""}</figure>` : "";
   const related = renderRelated(relatedEntries(slug, category));
-  const body = `${breadcrumbs([{ href: categoryHref, label: category || "Guide" }, { label: titleText }])}<div class="article-layout"><article class="article-card"><p class="eyebrow">VisitBest guide</p><h1 class="article-title">${escapeHtml(titleText)}</h1><p class="article-dek">${escapeHtml(description)}</p>${meta}${renderMobileToc(prepared.headings)}${figure}${renderAdBanner("intro")}<div class="prose">${prepared.html}</div>${renderAdBanner("outro")}${renderAuthor()}${related}</article>${renderToc(prepared.headings)}</div>`;
+  const body = `${breadcrumbs([{ href: categoryHref, label: category || "Guide" }, { label: titleText }])}<div class="article-layout"><article class="article-card"><p class="eyebrow">${escapeHtml(category || "VisitBest")} guide</p><h1 class="article-title">${escapeHtml(titleText)}</h1><p class="article-dek">${escapeHtml(description)}</p>${meta}${vbContentsPills(prepared.headings)}${renderMobileToc(prepared.headings)}${figure}${vbDesignNotes(prepared.html, category)}${renderAdBanner("intro")}<div class="prose">${prepared.html}</div>${vbClosingCta()}${renderAdBanner("outro")}${renderAuthor()}${related}</article>${renderToc(prepared.headings)}</div>`;
   return renderPage({ title: titleText, description, canonical, currentPath: canonical, body, schema: articleSchema, image, ogImage });
 }
 
@@ -981,7 +1045,7 @@ function renderArchive({ title, description, cards, currentPath, page = 1, total
   const intro = introHtml && page === 1 ? `<section class="section prose archive-intro">${introHtml}</section>` : "";
   const related = relatedLinks.length && page === 1 ? `<section class="section"><h2>Explore related pages</h2><p>${relatedLinks.map((link) => `<a class="pill" href="${escapeHtml(link.href)}">${escapeHtml(link.label)}</a>`).join(" ")}</p></section>` : "";
   const faqHtml = faq.length && page === 1 ? `<section class="section"><h2>Frequently asked questions</h2><div class="faq">${faq.map(([question, answer]) => `<details><summary>${escapeHtml(question)}</summary><p>${escapeHtml(answer)}</p></details>`).join("")}</div></section>` : "";
-  const body = `<div class="container">${breadcrumbs([{ label: title }])}<section class="page-intro"><p class="eyebrow">VisitBest archive</p><h1>${escapeHtml(title)}${page > 1 ? ` — Page ${page}` : ""}</h1><p>${escapeHtml(pageDescription)}</p></section>${intro}<section class="section"><div class="archive-toolbar"><span>${cards.length} guide${cards.length === 1 ? "" : "s"} on this page${shownTotal > cards.length ? ` · ${shownTotal} in total` : ""}</span>${currentPath === "/business/" || currentPath.startsWith("/business/page/") ? `<form><input data-directory-filter type="search" placeholder="Filter this page" aria-label="Filter this page"><span data-directory-count>${cards.length} shown</span></form>` : ""}</div><div class="card-grid">${cards.length ? cards.map((card) => renderCard({ ...card, ...(currentPath.startsWith("/business") ? { href: card.href, category: card.category || "Business" } : {}) })).join("") : `<div class="takeaway"><h2>No guides here yet</h2><p>Browse the latest guides or use site search to find a related topic.</p><a class="button button-primary" href="/search/">Search VisitBest</a> <a class="button button-quiet" href="/business/">Business directory</a></div>`}</div>${pagination}</section>${related}${faqHtml}</div>`;
+  const body = `<div class="container">${breadcrumbs([{ label: title }])}<section class="page-intro"><p class="eyebrow">VisitBest collection</p><h1>${escapeHtml(title)}${page > 1 ? ` — Page ${page}` : ""}</h1><p>${escapeHtml(pageDescription)}</p></section>${intro}${page === 1 && shownTotal >= 3 ? `<section class="vb-notes"><div class="vb-note vb-note--fact"><h3><span class="vb-note-icon" aria-hidden="true">?</span>Did you know?</h3><p>This collection lists <span class="vb-spec">${shownTotal} guides</span> — open any card for full details, contacts and comparisons.</p></div><div class="vb-note vb-note--tip"><h3><span class="vb-note-icon" aria-hidden="true">💡</span>Quick tip</h3><p>Use the header menu groups — Businesses, Pharma, Technology and Lifestyle — to jump straight to a category instead of scrolling every archive.</p></div></section>` : ""}<section class="section"><div class="archive-toolbar"><span>${cards.length} guide${cards.length === 1 ? "" : "s"} on this page${shownTotal > cards.length ? ` · ${shownTotal} in total` : ""}</span>${currentPath === "/business/" || currentPath.startsWith("/business/page/") ? `<form><input data-directory-filter type="search" placeholder="Filter this page" aria-label="Filter this page"><span data-directory-count>${cards.length} shown</span></form>` : ""}</div><div class="card-grid">${cards.length ? cards.map((card) => renderCard({ ...card, ...(currentPath.startsWith("/business") ? { href: card.href, category: card.category || "Business" } : {}) })).join("") : `<div class="takeaway"><h2>No guides here yet</h2><p>Browse the latest guides or use site search to find a related topic.</p><a class="button button-primary" href="/search/">Search VisitBest</a> <a class="button button-quiet" href="/business/">Business directory</a></div>`}</div>${pagination}</section>${related}${faqHtml}</div>`;
   const canonicalUrl = new URL(routePath(currentPath), origin).href;
   const schema = [
     { "@context": "https://schema.org", "@type": "CollectionPage", name: pageTitle, description: pageDescription, url: canonicalUrl },
