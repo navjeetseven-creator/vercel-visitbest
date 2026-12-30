@@ -1198,3 +1198,28 @@ html body table.vb-detail-table td:first-child,html body figure.wp-block-table t
 .vb-quick-names{display:flex;flex-wrap:wrap;gap:8px}
 .vb-name-pill{background:#FFF6D8;border:1.5px solid #07332B;border-radius:999px;padding:6px 12px;font-weight:700;color:#111512;text-decoration:none}
 @media(max-width:640px){.vb-quick-row{flex-direction:column}.vb-quick-label{flex:none}}
+
+/* Pack 759: quick-table layout fix + highlights pills.
+   Root cause Kochi: detail-table td:first-child{width:200px} hit the #
+   serial column of the quick-comparison table (figure.wp-block-table),
+   and 7 columns squeezed into 740px min-width with overflow-wrap:anywhere
+   on links -> mid-word breaks, clipped email, website pushed out. */
+html body .vb-quick-wrap{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;max-width:100%;box-sizing:border-box;border:2px solid #07332B;border-radius:0 0 16px 16px;background:#fff;margin:0 0 1.25rem}
+html body .vb-quick-topscroll{overflow-x:auto;overflow-y:hidden;height:18px;margin:1.25rem 0 0;border:2px solid #07332B;border-bottom:0;border-radius:16px 16px 0 0;background:#EAF0E8;max-width:100%;box-sizing:border-box;-webkit-overflow-scrolling:touch}
+html body .vb-quick-topscroll>div{height:1px}
+html body table.vb-quick-table{table-layout:fixed;width:100%;border-collapse:separate;border-spacing:0;margin:0}
+html body table.vb-quick-table th,html body table.vb-quick-table td{word-break:normal;overflow-wrap:break-word;hyphens:none;vertical-align:top;padding:.75rem .85rem}
+html body table.vb-quick-table td a{word-break:keep-all;overflow-wrap:normal}
+html body table.vb-quick-table a[href^="tel:"],html body table.vb-quick-table a[href^="mailto:"],html body table.vb-quick-table a[href^="http"],html body table.vb-quick-table .vb-phone-line,html body table.vb-quick-table td.vb-contact-cell{white-space:nowrap;word-break:keep-all;overflow-wrap:normal}
+html body table.vb-quick-table th:first-child,html body table.vb-quick-table td:first-child,html body figure.wp-block-table table.vb-quick-table td:first-child{width:52px;min-width:52px;max-width:52px;text-align:center;white-space:nowrap;word-break:keep-all;overflow-wrap:normal;background:transparent;font-family:var(--vb-font-body);font-size:1rem;font-weight:800;color:#07332B;text-transform:none;letter-spacing:normal;padding-left:.4rem;padding-right:.4rem}
+html body table.vb-quick-table thead th{background:#07332B;color:#fff;font-family:var(--vb-font-mono);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;text-align:left;white-space:nowrap}
+html body table.vb-quick-table thead th:first-child{text-align:center;color:#F2C230}
+html body table.vb-quick-table tbody tr:nth-child(even)>td{background:#F7F6F1}
+html body table.vb-quick-table tbody tr:hover>td{background:#FFF6D8}
+/* Quick highlights: pill/chip list with check */
+html body .vb-highlights-label{font-family:var(--vb-font-mono);font-size:.8rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#07332B;margin:18px 0 10px}
+html body ul.vb-highlights{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px;padding:0}
+html body ul.vb-highlights>li{flex:1 1 280px;background:#EAF0E8;border:1.5px solid rgba(7,51,43,.35);border-radius:18px;padding:12px 16px 12px 42px;position:relative;line-height:1.5;margin:0}
+html body ul.vb-highlights>li::before{content:"✓";position:absolute;left:12px;top:11px;width:20px;height:20px;border-radius:50%;background:#1a7f4b;color:#fff;font-weight:800;font-size:.8rem;line-height:20px;text-align:center}
+html body ul.vb-highlights>li:nth-child(3n+2){background:#FFF6D8;border-color:rgba(154,106,0,.4)}
+html body ul.vb-highlights>li:nth-child(3n){background:#FDECE4;border-color:rgba(217,58,43,.3)}

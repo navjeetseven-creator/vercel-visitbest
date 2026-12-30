@@ -690,3 +690,56 @@
 })();
 /* Pack 757: decode stray entities in visible text */
 (function(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var n;while((n=w.nextNode())){if(/&#x27;|&#39;|&apos;/.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(/&#x27;|&#39;|&apos;/g,"'")}})();
+
+/* Pack 759: quick-table normalize (col widths + synced scrollbars)
+   + Quick highlights pills. Runs after Pack 757 contact-column restore. */
+(function(){
+  var W={'#':52,'no':52,'serial':52,'rank':56,'company':230,'spa':220,'brand':200,'name':230,'agency':230,'clinic':230,'hotel':220,'school':230,'college':230,'institution':230,'best for':210,'based in':170,'city':150,'location':170,'locality':170,'phone':155,'mobile':155,'email':235,'website':190,'web':190,'strength':210,'watch out':210,'rating':95,'price':130,'fees':140,'focus':200,'type':150};
+  function widthFor(label){
+    var k=label.trim().toLowerCase().replace(/[^a-z# ]/g,'').trim();
+    if(W[k])return W[k];
+    for(var key in W){if(k.indexOf(key)>-1)return W[key];}
+    return 175;
+  }
+  document.querySelectorAll('main table').forEach(function(table){
+    if(table.classList.contains('vb-detail-table'))return;
+    var ths=Array.from(table.querySelectorAll('thead th, tr:first-child th'));
+    if(ths.length<3)return;
+    var heads=ths.map(function(th){return th.textContent.trim()});
+    var isQuick=table.classList.contains('vb-quick-table')||heads[0]==='#'||/quick/i.test(table.className)||heads.some(function(x){return /best for/i.test(x)});
+    if(!isQuick)return;
+    table.classList.add('vb-quick-table');
+    table.classList.add('vb-cols-'+ths.length);
+    var old=table.querySelector('colgroup');if(old)old.remove();
+    var cg=document.createElement('colgroup'),total=0;
+    heads.forEach(function(h){var w=widthFor(h);total+=w;var c=document.createElement('col');c.style.width=w+'px';cg.appendChild(c);});
+    table.insertBefore(cg,table.firstChild);
+    table.style.minWidth=total+'px';
+    var wrap=table.closest('.vb-quick-wrap');
+    if(!wrap){
+      var scroll=table.closest('.table-scroll');
+      wrap=document.createElement('div');wrap.className='vb-quick-wrap';
+      if(scroll&&scroll.parentElement){scroll.parentElement.insertBefore(wrap,scroll);wrap.appendChild(table);scroll.remove();}
+      else if(table.parentElement){table.parentElement.insertBefore(wrap,table);wrap.appendChild(table);}
+    }
+    var top=wrap.previousElementSibling;
+    if(!top||!top.classList.contains('vb-quick-topscroll')){
+      top=document.createElement('div');top.className='vb-quick-topscroll';top.setAttribute('aria-hidden','true');
+      top.innerHTML='<div></div>';wrap.parentElement.insertBefore(top,wrap);
+    }
+    var inner=top.firstElementChild;
+    function syncSize(){inner.style.width=table.scrollWidth+'px';}
+    syncSize();window.addEventListener('resize',syncSize);
+    var lock=false;
+    top.addEventListener('scroll',function(){if(lock)return;lock=true;wrap.scrollLeft=top.scrollLeft;lock=false;});
+    wrap.addEventListener('scroll',function(){if(lock)return;lock=true;top.scrollLeft=wrap.scrollLeft;lock=false;});
+  });
+  /* Quick highlights -> pill/chip list */
+  document.querySelectorAll('main p').forEach(function(p){
+    if(!/^(quick\s+)?highlights?\s*:?$/i.test(p.textContent.trim()))return;
+    var ul=p.nextElementSibling;
+    if(!ul||ul.tagName!=='UL')return;
+    p.classList.add('vb-highlights-label');
+    ul.classList.add('vb-highlights');
+  });
+})();
