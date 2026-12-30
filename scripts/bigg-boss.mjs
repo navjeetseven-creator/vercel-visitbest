@@ -2602,10 +2602,10 @@ export const polls = [
   {
     slug: "pinoy-big-brother-collab-3",
     image: "/assets/bb-pbb-collab3/cover-hub.jpg",
-    title: "Pinoy Big Brother Collab 3.0 — Alden Richards Clinic Consultations, 18 Remain | VisitBest",
-    h1: "Pinoy Big Brother: Collab 3.0 — Alden Richards Holds Clinic Consultations as House Guest",
-    lead: "Updated 29 December 2026: in the Monday 28 December episode, Alden Richards entered Pinoy Big Brother Collab 3.0 as a celebrity house guest, not a housemate, in character as Dr Greyson Lazaro from Code Grey, which premieres on 11 January 2027, holding clinic consultations with the female housemates in a makeshift clinic. Eighteen housemates remain, with no eviction over the holidays, after Daniela Stranner and Ronnie Pasamba were evicted on 19 December. Pinoy Big Brother: Collab 3.0 premiered on 24 October 2026 on GMA Network, in collaboration with ABS-CBN Studios, split into Kapuso and Kapamilya teams.",
-    heroBadge: "PINOY BIG BROTHER · COLLAB 3.0 · ALDEN RICHARDS HOUSE GUEST · 18 REMAIN",
+    title: "Pinoy Big Brother Collab 3.0 — Alden Richards Gets Nameplate, 18 Remain | VisitBest",
+    h1: "Pinoy Big Brother: Collab 3.0 — Alden Richards Given a Nameplate, Pretends to Be a Housemate",
+    lead: "Updated 30 December 2026: in the Tuesday 29 December episode of Pinoy Big Brother Collab 3.0, Kuya gave celebrity house guest Alden Richards a nameplate and tasked him to pretend to be an official housemate; he remains a celebrity guest, staying until Kuya decides, not a competing housemate. Alden also led a year-end reflection session with the 18 housemates during the holiday eviction break. Eighteen housemates remain, with no eviction or nomination, after Daniela Stranner and Ronnie Pasamba were evicted on 19 December. Pinoy Big Brother: Collab 3.0 premiered on 24 October 2026 on GMA Network, in collaboration with ABS-CBN Studios, split into Kapuso and Kapamilya teams.",
+    heroBadge: "PINOY BIG BROTHER · COLLAB 3.0 · ALDEN RICHARDS NAMEPLATE · 18 REMAIN",
     leaderNote: "Open Poll leader right now: Team Kapamilya — fan votes only, never the official result",
     pollType: "pbb-collab3",
     question: "Which team are you backing in PBB Collab 3.0 — Kapuso or Kapamilya?",
@@ -2615,16 +2615,16 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Pinoy Big Brother Collab 3.0 hub, updated 29 December 2026: Alden Richards, as Dr Greyson Lazaro, held clinic consultations with the female housemates in the 28 December episode; 18 housemates remain, no holiday eviction.",
+    metaDesc: "Pinoy Big Brother Collab 3.0 hub, updated 30 December 2026: Kuya gave guest Alden Richards a nameplate on 29 December and tasked him to pretend to be an official housemate; he led the year-end reflection and 18 housemates remain, no holiday eviction.",
     factCardsTitle: "Collab 3.0 — key facts",
-    factCards: [{"name": "🗳️ Right now — 29 December 2026", "rows": [["House guest", "Alden Richards as Dr Greyson Lazaro (Code Grey, premieres 11 January 2027) — clinic consultations with the female housemates in the Monday 28 December episode"], ["Housemates left", "18"], ["Holiday eviction", "None — no eviction over Christmas and New Year"], ["Last evicted", "Daniela Stranner and Ronnie Pasamba — 19 December"], ["Official vote", "Vote to save on the Maya app when nominations are open, as announced on air"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"], ["House", "New Bahay ni Kuya, ELJ Communications Center, Quezon City"], ["Format", "Merged collab — celebrities and regulars together, Kapuso vs Kapamilya teams"]]}],
+    factCards: [{ name: "🗳️ Right now — 30 December 2026", rows: [["House guest", "Alden Richards — given a nameplate by Kuya on 29 December and tasked to pretend to be an official housemate; still a celebrity guest, staying until Kuya decides"], ["Year-end reflection", "Alden led the year-end reflection session with the 18 housemates on 29 December"], ["Housemates left", "18"], ["Holiday eviction", "None — no eviction or nomination over the holiday break"], ["Last evicted", "Daniela Stranner and Ronnie Pasamba — 19 December"], ["Official vote", "Vote to save on the Maya app when nominations are open, as announced on air"]] }, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"], ["House", "New Bahay ni Kuya, ELJ Communications Center, Quezon City"], ["Format", "Merged collab — celebrities and regulars together, Kapuso vs Kapamilya teams"]]}],
   },
   {
     slug: "pinoy-big-brother-collab-3-voting",
     image: "/assets/bb-pbb-collab3/cover-voting.jpg",
-    title: "PBB Collab 3.0 Voting — Alden Richards House Guest, 18 Housemates Remain",
-    h1: "PBB Collab 3.0 Fan Vote — Alden Richards' Clinic Day, 18 Housemates Remain",
-    lead: "Updated 29 December 2026: in the Monday 28 December episode, Alden Richards entered Pinoy Big Brother Collab 3.0 as a celebrity house guest, not a housemate, in character as Dr Greyson Lazaro from Code Grey, which premieres on 11 January 2027, holding clinic consultations with the female housemates in a makeshift clinic. Eighteen housemates remain, with no eviction over the holidays, after Daniela Stranner and Ronnie Pasamba were evicted on 19 December. The official vote to save runs on Maya as announced on air when nominations are open; the fan vote below is the VisitBest Open Poll — audience sentiment only, never the official result, and its options stay unchanged until the next nominees are announced.",
+    title: "PBB Collab 3.0 Voting — Alden Richards Nameplate Task, 18 Housemates Remain",
+    h1: "PBB Collab 3.0 Fan Vote — Alden Richards Pretends to Be a Housemate, 18 Remain",
+    lead: "Updated 30 December 2026: in the Tuesday 29 December episode of Pinoy Big Brother Collab 3.0, Kuya gave celebrity house guest Alden Richards a nameplate and tasked him to pretend to be an official housemate; he remains a celebrity guest, staying until Kuya decides, not a competing housemate. Alden also led a year-end reflection session with the 18 housemates during the holiday eviction break. Eighteen housemates remain, with no eviction or nomination, after Daniela Stranner and Ronnie Pasamba were evicted on 19 December. The official vote to save runs on Maya as announced on air when nominations are open; the fan vote below is the VisitBest Open Poll — audience sentiment only, never the official result, and its options stay unchanged until the next nominees are announced.",
     heroBadge: "PBB COLLAB 3.0 · FAN VOTE · ALDEN RICHARDS GUEST · 18 REMAIN",
     leaderNote: "Open Poll leader right now: Daniela Stranner \u2014 fan votes only, never the official result. Raheel Bhyria and Shea Valerio were evicted on 12 December and have been removed from this poll.",
     pollType: "pbb-collab3",
@@ -2635,9 +2635,9 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 fan vote, updated 29 December 2026: Alden Richards held clinic consultations as Dr Greyson Lazaro in the 28 December episode, 18 housemates remain with no holiday eviction — how the official Maya vote to save works and the Open Poll.",
+    metaDesc: "PBB Collab 3.0 fan vote, updated 30 December 2026: Alden Richards received a nameplate and a pretend-housemate task on 29 December, 18 housemates remain with no holiday eviction — how the official Maya vote to save works and the Open Poll.",
     factCardsTitle: "Latest — key facts",
-    factCards: [{"name": "🗳️ Right now — 29 December 2026", "rows": [["House guest", "Alden Richards as Dr Greyson Lazaro (Code Grey, premieres 11 January 2027) — clinic consultations with the female housemates in the Monday 28 December episode"], ["Housemates left", "18"], ["Holiday eviction", "None — no eviction over Christmas and New Year"], ["Last evicted", "Daniela Stranner and Ronnie Pasamba — 19 December"], ["Official vote", "Vote to save on the Maya app when nominations are open, as announced on air"]]}, {"name": "🗳️ The 3rd eviction at a glance", "rows": [["Nomination night", "Sunday 6 December 2026 (Day 44), live"], ["Kapamilya nominees", "Lorelaine Sañosa (9 pts) · Race Matias (9) · Shea Valerio (6)"], ["Kapuso nominees", "Mikee Quintos (17 pts) · Bela Arcal (3) · Raheel Bhyria (3)"], ["Immune (Ligtask winners)", "Daniela Stranner · Lans Nagal · Nathan Garcia · Ronnie Pasamba"], ["Eviction night", "Saturday 12 December 2026 (Day 50) — Raheel Bhyria (Kapuso, 27.38%) and Shea Valerio (Kapamilya, 24.57%) evicted"], ["Survived", "Mikee Quintos · Bela Arcal · Race Matias · Lorelaine Sañosa"], ["Next nominations", "Not announced — no holiday eviction; 18 remain"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Housemates left", "18 of 26 entered"], ["Official vote", "Vote to save — Maya app only, ₱1.00 per vote"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"]]}],
+    factCards: [{ name: "🗳️ Right now — 30 December 2026", rows: [["House guest", "Alden Richards — given a nameplate by Kuya on 29 December and tasked to pretend to be an official housemate; still a celebrity guest, staying until Kuya decides"], ["Year-end reflection", "Alden led the year-end reflection session with the 18 housemates on 29 December"], ["Housemates left", "18"], ["Holiday eviction", "None — no eviction or nomination over the holiday break"], ["Last evicted", "Daniela Stranner and Ronnie Pasamba — 19 December"], ["Official vote", "Vote to save on the Maya app when nominations are open, as announced on air"]] }, {"name": "🗳️ The 3rd eviction at a glance", "rows": [["Nomination night", "Sunday 6 December 2026 (Day 44), live"], ["Kapamilya nominees", "Lorelaine Sañosa (9 pts) · Race Matias (9) · Shea Valerio (6)"], ["Kapuso nominees", "Mikee Quintos (17 pts) · Bela Arcal (3) · Raheel Bhyria (3)"], ["Immune (Ligtask winners)", "Daniela Stranner · Lans Nagal · Nathan Garcia · Ronnie Pasamba"], ["Eviction night", "Saturday 12 December 2026 (Day 50) — Raheel Bhyria (Kapuso, 27.38%) and Shea Valerio (Kapamilya, 24.57%) evicted"], ["Survived", "Mikee Quintos · Bela Arcal · Race Matias · Lorelaine Sañosa"], ["Next nominations", "Not announced — no holiday eviction; 18 remain"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Housemates left", "18 of 26 entered"], ["Official vote", "Vote to save — Maya app only, ₱1.00 per vote"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"]]}],
   },
   {
     slug: "pinoy-big-brother-collab-3-contestants",
@@ -2702,9 +2702,9 @@ export const polls = [
   {
     slug: "pinoy-big-brother-collab-3-voting-tally",
     image: "/assets/bb-pbb-collab3/cover-tally.jpg",
-    title: "PBB Collab 3.0 Voting Tally — Alden Richards House Guest, 18 Remain | VisitBest",
-    h1: "PBB Collab 3.0 Voting Tally — Alden Richards' Clinic Consultations Air",
-    lead: "Updated 29 December 2026: in the Monday 28 December episode, Alden Richards entered Pinoy Big Brother Collab 3.0 as a celebrity house guest, not a housemate, in character as Dr Greyson Lazaro from Code Grey, which premieres on 11 January 2027, holding clinic consultations with the female housemates in a makeshift clinic. Eighteen housemates remain, with no eviction over the holidays, after Daniela Stranner and Ronnie Pasamba were evicted on 19 December. Daniela Stranner received 19.12% of the Kapamilya vote to save and Ronnie Pasamba 6.6% of the Kapuso vote at the 4th eviction. The fan vote tally board below is the VisitBest Open Poll ranking exactly as readers voted — fan sentiment only, never the official Maya result.",
+    title: "PBB Collab 3.0 Voting Tally — Alden Richards Nameplate Task, 18 Remain | VisitBest",
+    h1: "PBB Collab 3.0 Voting Tally — Alden Richards' Nameplate Task Airs",
+    lead: "Updated 30 December 2026: in the Tuesday 29 December episode of Pinoy Big Brother Collab 3.0, Kuya gave celebrity house guest Alden Richards a nameplate and tasked him to pretend to be an official housemate; he remains a celebrity guest, staying until Kuya decides, not a competing housemate. Alden also led a year-end reflection session with the 18 housemates during the holiday eviction break. Eighteen housemates remain, with no eviction or nomination, after Daniela Stranner and Ronnie Pasamba were evicted on 19 December. Daniela Stranner received 19.12% of the Kapamilya vote to save and Ronnie Pasamba 6.6% of the Kapuso vote at the 4th eviction. The fan vote tally board below is the VisitBest Open Poll ranking exactly as readers voted — fan sentiment only, never the official Maya result.",
     heroBadge: "PBB COLLAB 3.0 · VOTING TALLY · ALDEN RICHARDS GUEST · 18 REMAIN",
     leaderNote: "Result: Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) were evicted on 19 December — the Open Poll board below stays exactly as readers voted, fan sentiment only, never the official result.",
     pollType: "pbb-collab3",
@@ -2715,10 +2715,10 @@ export const polls = [
     openedDate: "9 DECEMBER 2026",
     buttonLabel: "Vote to Save",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 voting tally, updated 29 December 2026: Alden Richards' Dr Greyson Lazaro clinic consultations aired on 28 December, 18 housemates remain after Daniela and Ronnie were evicted on 19 December, plus the Open Poll fan tally.",
+    metaDesc: "PBB Collab 3.0 voting tally, updated 30 December 2026: Alden Richards was given a nameplate and a pretend-housemate task on 29 December, 18 housemates remain after Daniela and Ronnie were evicted on 19 December, plus the Open Poll fan tally.",
     factCardsTitle: "📊 The Result Board at a Glance",
     factCards: [
-      { name: "🗳️ Right now — 29 December 2026", rows: [["House guest", "Alden Richards as Dr Greyson Lazaro (Code Grey, premieres 11 January 2027) — clinic consultations with the female housemates in the Monday 28 December episode"], ["Housemates left", "18"], ["Holiday eviction", "None — no eviction over Christmas and New Year"], ["Last evicted", "Daniela Stranner and Ronnie Pasamba — 19 December"], ["Official vote", "Vote to save on the Maya app when nominations are open, as announced on air"]] },
+      { name: "🗳️ Right now — 30 December 2026", rows: [["House guest", "Alden Richards — given a nameplate by Kuya on 29 December and tasked to pretend to be an official housemate; still a celebrity guest, staying until Kuya decides"], ["Year-end reflection", "Alden led the year-end reflection session with the 18 housemates on 29 December"], ["Housemates left", "18"], ["Holiday eviction", "None — no eviction or nomination over the holiday break"], ["Last evicted", "Daniela Stranner and Ronnie Pasamba — 19 December"], ["Official vote", "Vote to save on the Maya app when nominations are open, as announced on air"]] },
       { name: "The Result — 12 December 2026", rows: [["Evicted (Kapuso)", "Raheel Bhyria — 27.38% of the vote to save"], ["Evicted (Kapamilya)", "Shea Valerio — 24.57% of the vote to save"], ["Survived", "Mikee Quintos · Bela Arcal · Race Matias · Lorelaine Sañosa"], ["Housemates left", "18 of 24"], ["Last updated", "Saturday, 12 December 2026"], ["Next nominations", "Not announced — no holiday eviction; 18 remain"]] },
       { name: "What This Tally Is (and Is Not)", rows: [["This tally", "The VisitBest Open Poll board from the 3rd-eviction voting week — free fan votes on this page"], ["The official vote", "Vote-to-save on the Maya app, ₱1.00 per vote"], ["Official result", "Raheel Bhyria 27.38% · Shea Valerio 24.57% — the safe nominees' percentages were not published in the result reports"], ["Nomination points", "Mikee 17 · Race 9 · Lorelaine 9 · Shea 6 · Bela 3 · Raheel 3"]] },
     ],
@@ -2879,10 +2879,10 @@ export const polls = [
   {
     slug: "big-brother-vip-albania-6",
     image: "/assets/bb-albania6/cover-hub.jpg",
-    title: "Big Brother VIP Albania 6 — Black Envelope Arrives, Dita Leader, 17 Remain | VisitBest",
-    h1: "Big Brother VIP Albania 6 — First Black Envelope Arrives, Opened at Tonight's Prime",
-    lead: "Updated 29 December 2026: the first black envelope of the season arrived in the Big Brother VIP Albania 6 house on Monday 28 December; the housemates were told not to touch it, and it will be opened at tonight's Tuesday 29 December Prime — its contents are not yet known. Dita Bej Shala is house leader, chosen on 27 December. Dylan Reka was the first evicted housemate, leaving at the Saturday 26 December Prime with the fewest save votes; 17 housemates remain and the prize is €200,000. The seven nominees are Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin, and one of them leaves tonight, Tuesday 29 December. Big Brother VIP Albania 6 premiered on Sunday 20 December 2026 on Top Channel, hosted by Ledion Liço.",
-    heroBadge: "BBVA 6 · BLACK ENVELOPE TONIGHT · DITA LEADER · 17 REMAIN",
+    title: "Big Brother VIP Albania 6 — Benard Evicted, Black Envelope: Kejsi vs Renee, 16 Remain | VisitBest",
+    h1: "Big Brother VIP Albania 6 — Benard Evicted, Black Envelope Puts Kejsi vs Renee Head-to-Head",
+    lead: "Updated 30 December 2026: Benard was evicted at the Tuesday 29 December Prime of Big Brother VIP Albania 6, leaving from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin) after facing Kevin in the studio; he did not return to the house, and 16 housemates remain. The first black envelope of the season was opened at the same Prime: Kejsi Borri and Renee Refo are now head-to-head in a televote after rule breaks — Kejsi made a remark to Arsid that Big Brother ruled broke the rules, and Renee threw beer over Arsid during an argument — and one of the two leaves on Saturday 2 January 2027. Dita Bej Shala, chosen house leader on 27 December, has lost the leader role after the cigarette-sharing rule was broken. Dylan Reka was the first evicted housemate, leaving at the Saturday 26 December Prime. The prize is €200,000. Big Brother VIP Albania 6 premiered on Sunday 20 December 2026 on Top Channel, hosted by Ledion Liço.",
+    heroBadge: "BBVA 6 · BENARD EVICTED · KEJSI vs RENEE · 16 REMAIN",
     leaderNote: "Open Poll leader right now: Season 2 — Luiz Ejlli's season — fan votes only, never the official result. This poll still asks about past seasons; its options are unchanged after the premiere.",
     pollType: "bbva6",
     question: "Which past Big Brother VIP Albania season was the best so far?",
@@ -2892,17 +2892,17 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Albania 6, updated 29 December 2026: the first black envelope arrived on 28 December and is opened at tonight's Prime, contents unknown. Dita Bej Shala is house leader, Dylan Reka was first evicted on 26 December, 17 remain, seven nominated with one out tonight.",
+    metaDesc: "Big Brother VIP Albania 6, updated 30 December 2026: Benard was evicted at the 29 December Prime, the black envelope put Kejsi Borri and Renee Refo head-to-head with one out on 2 January, Dita Bej Shala has lost the leader role and 16 remain.",
     factCardsTitle: "Albania 6 — key facts",
-    factCards: [{"name": "✉️ Right now — 29 December 2026", "rows": [["Black envelope", "First of the season — arrived Monday 28 December, housemates told not to touch it; opened at tonight's Prime, contents unknown"], ["House leader", "Dita Bej Shala — chosen 27 December"], ["Nominees", "Arsid · Samo · Fero · Diana · Benard · Blerta · Kevin — one leaves tonight, Tuesday 29 December"], ["Housemates left", "17"], ["First evicted", "Dylan Reka — 26 December Prime, fewest save votes"], ["Prize", "€200,000"]]}, {"name": "📺 Confirmed for Season 6", "rows": [["Premiere", "Sunday 20 December 2026, 21:00 — Top Channel"], ["Host", "Ledion Liço — appears in the official promo"], ["Live shows", "Tuesdays and Saturdays after the Sunday premiere"], ["Prize", "€200,000"], ["Live channels", "Big Brother VIP 1 and Big Brother VIP 2 on DigitAlb"], ["Special date", "The premiere also marks Top Channel's 25th anniversary"], ["Cast", "17 remain — 15 entered premiere night 20 Dec, Kevin Bogdo, Dita and Benardi entered 22 Dec; Dylan Reka evicted 26 Dec"], ["First televote", "Vote to save — Albano, Kevin, Dylan, Dita, Blerta and Anastasia; Dylan Reka left at the Saturday 26 December Prime Prime; Benardi safe"], ["Opinionists", "Arbër Hajdari + Monika Kryemadhi"], ["Fan Club", "Sundays 12:45 from next Sunday — Rozana Radi + Olti Curri"]]}, {"name": "🏆 The franchise so far", "rows": [["Seasons completed", "5 — from October 2021 to April 2026"], ["Winners", "Ilir Shaqiri · Luiz Ejlli · Egla Ceno · Besart “Gjesti” Kelmendi · Selin Bollati"], ["Hosts so far", "Arbana Osmani (Seasons 1–2) · Ledion Liço (Seasons 3–5)"], ["Season length", "120–137 days"], ["Housemates per season", "30–39"]]}],
+    factCards: [{ name: "✉️ Right now — 30 December 2026", rows: [["Evicted 29 December", "Benard — from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta, Kevin); faced Kevin in the studio and did not return to the house"], ["Black envelope", "Opened at the 29 December Prime — Kejsi Borri and Renee Refo are head-to-head in a televote; one leaves Saturday 2 January 2027"], ["Rule breaks", "Kejsi made a remark to Arsid that Big Brother ruled broke the rules; Renee threw beer over Arsid during an argument"], ["House leader", "Dita Bej Shala, chosen 27 December, has lost the leader role after the cigarette-sharing rule was broken"], ["Housemates left", "16"], ["First evicted", "Dylan Reka — 26 December Prime, fewest save votes"], ["Prize", "€200,000"]] }, {"name": "📺 Confirmed for Season 6", "rows": [["Premiere", "Sunday 20 December 2026, 21:00 — Top Channel"], ["Host", "Ledion Liço — appears in the official promo"], ["Live shows", "Tuesdays and Saturdays after the Sunday premiere"], ["Prize", "€200,000"], ["Live channels", "Big Brother VIP 1 and Big Brother VIP 2 on DigitAlb"], ["Special date", "The premiere also marks Top Channel's 25th anniversary"], ["Cast", "16 remain — 15 entered premiere night 20 Dec, Kevin Bogdo, Dita and Benardi entered 22 Dec; Dylan Reka evicted 26 Dec, Benard evicted 29 Dec"], ["First televote", "Vote to save — Albano, Kevin, Dylan, Dita, Blerta and Anastasia; Dylan Reka left at the Saturday 26 December Prime; Benardi was safe in that vote"], ["Opinionists", "Arbër Hajdari + Monika Kryemadhi"], ["Fan Club", "Sundays 12:45 — Rozana Radi + Olti Curri"]]}, {"name": "🏆 The franchise so far", "rows": [["Seasons completed", "5 — from October 2021 to April 2026"], ["Winners", "Ilir Shaqiri · Luiz Ejlli · Egla Ceno · Besart “Gjesti” Kelmendi · Selin Bollati"], ["Hosts so far", "Arbana Osmani (Seasons 1–2) · Ledion Liço (Seasons 3–5)"], ["Season length", "120–137 days"], ["Housemates per season", "30–39"]]}],
   },
   {
     slug: "big-brother-vip-albania-6-contestants",
     image: "/assets/bb-albania6/cover-contestants.jpg",
-    title: "Big Brother VIP Albania 6 Contestants — All 18 Housemates, Black Envelope Night | VisitBest",
-    h1: "Big Brother VIP Albania 6 Contestants — 17 Remain, Black Envelope Opened Tonight",
-    lead: "Updated 29 December 2026: the first black envelope of the season arrived in the Big Brother VIP Albania 6 house on Monday 28 December; the housemates were told not to touch it, and it will be opened at tonight's Tuesday 29 December Prime — its contents are not yet known. Dita Bej Shala is house leader, chosen on 27 December. Dylan Reka was the first evicted housemate, leaving at the Saturday 26 December Prime with the fewest save votes; 17 housemates remain and the prize is €200,000. The seven nominees are Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin, and one of them leaves tonight, Tuesday 29 December. Fifteen housemates entered on premiere night, Sunday 20 December 2026, live on Top Channel with host Ledion Liço, and three more entered on 22 December.",
-    heroBadge: "BBVA 6 · 17 REMAIN · BLACK ENVELOPE TONIGHT · DITA LEADER",
+    title: "Big Brother VIP Albania 6 Contestants — All 18 Housemates, 16 Remain | VisitBest",
+    h1: "Big Brother VIP Albania 6 Contestants — 16 Remain After Benard's Eviction",
+    lead: "Updated 30 December 2026: Benard was evicted at the Tuesday 29 December Prime of Big Brother VIP Albania 6, leaving from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin) after facing Kevin in the studio; he did not return to the house, and 16 housemates remain. The first black envelope of the season was opened at the same Prime: Kejsi Borri and Renee Refo are now head-to-head in a televote after rule breaks — Kejsi made a remark to Arsid that Big Brother ruled broke the rules, and Renee threw beer over Arsid during an argument — and one of the two leaves on Saturday 2 January 2027. Dita Bej Shala, chosen house leader on 27 December, has lost the leader role after the cigarette-sharing rule was broken. Dylan Reka was the first evicted housemate, leaving at the Saturday 26 December Prime. The prize is €200,000. Fifteen housemates entered on premiere night, Sunday 20 December 2026, live on Top Channel with host Ledion Liço, and three more entered on 22 December.",
+    heroBadge: "BBVA 6 · 16 REMAIN · BENARD EVICTED · KEJSI vs RENEE",
     leaderNote: "Open Poll leader right now: Luiz Ejlli — fan votes only, never the official result. This poll still asks about past winners; its options are unchanged after the premiere.",
     pollType: "bbva6",
     question: "Which past winner would you want back in the Big Brother VIP Albania house?",
@@ -2912,9 +2912,9 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Albania 6 contestants, updated 29 December 2026: all 18 housemates, Dita Bej Shala house leader, Dylan Reka first evicted on 26 December, 17 remaining, and the first black envelope opened at tonight's Prime.",
+    metaDesc: "Big Brother VIP Albania 6 contestants, updated 30 December 2026: all 18 housemates, 16 remaining after Benard's 29 December eviction, Kejsi Borri and Renee Refo head-to-head from the black envelope, Dita Bej Shala no longer leader.",
     factCardsTitle: "The cast — key facts",
-    factCards: [{"name": "✉️ Right now — 29 December 2026", "rows": [["Black envelope", "First of the season — arrived Monday 28 December, housemates told not to touch it; opened at tonight's Prime, contents unknown"], ["House leader", "Dita Bej Shala — chosen 27 December"], ["Nominees", "Arsid · Samo · Fero · Diana · Benard · Blerta · Kevin — one leaves tonight, Tuesday 29 December"], ["Housemates left", "17"], ["First evicted", "Dylan Reka — 26 December Prime, fewest save votes"], ["Prize", "€200,000"]]}, {"name": "👥 The cast — 18 housemates, updated 29 December 2026", "rows": [["Entered premiere night", "15 housemates — Albano Bogdo first, Fero last for the night"], ["Premiere", "Sunday 20 December 2026, 21:00 — Top Channel"], ["Host", "Ledion Liço"], ["Opinionists", "Arbër Hajdari + Monika Kryemadhi — both took their seats on premiere night"], ["Entered 22 December", "Kevin Bogdo, Dita and Benardi — house reached 18; 17 remain after Dylan Reka's eviction on 26 Dec"], ["First televote", "Vote to save: Albano, Kevin, Dylan, Dita, Blerta and Anastasia — Dylan Reka left at the Saturday 26 December Prime"], ["First leader", "Renée Refo — found the rabbit in Anastasia's gift box; on 22 Dec she added Anastasia to the first televote"]]}, {"name": "📺 What past casts looked like", "rows": [["Season 1 (2021–22)", "30 housemates"], ["Season 2 (2022–23)", "37 housemates"], ["Season 3 (2024)", "36 housemates"], ["Season 4 (2024–25)", "38 housemates"], ["Season 5 (2025–26)", "39 housemates"], ["Cast mix", "Celebrities — singers, actors, presenters and other public figures"]]}],
+    factCards: [{ name: "✉️ Right now — 30 December 2026", rows: [["Evicted 29 December", "Benard — from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta, Kevin); faced Kevin in the studio and did not return to the house"], ["Black envelope", "Opened at the 29 December Prime — Kejsi Borri and Renee Refo are head-to-head in a televote; one leaves Saturday 2 January 2027"], ["Rule breaks", "Kejsi made a remark to Arsid that Big Brother ruled broke the rules; Renee threw beer over Arsid during an argument"], ["House leader", "Dita Bej Shala, chosen 27 December, has lost the leader role after the cigarette-sharing rule was broken"], ["Housemates left", "16"], ["First evicted", "Dylan Reka — 26 December Prime, fewest save votes"], ["Prize", "€200,000"]] }, {"name": "👥 The cast — 18 housemates, updated 30 December 2026", "rows": [["Entered premiere night", "15 housemates — Albano Bogdo first, Fero last for the night"], ["Premiere", "Sunday 20 December 2026, 21:00 — Top Channel"], ["Host", "Ledion Liço"], ["Opinionists", "Arbër Hajdari + Monika Kryemadhi — both took their seats on premiere night"], ["Entered 22 December", "Kevin Bogdo, Dita and Benardi — house reached 18; 16 remain after Dylan Reka (26 Dec) and Benard (29 Dec) were evicted"], ["First televote", "Vote to save: Albano, Kevin, Dylan, Dita, Blerta and Anastasia — Dylan Reka left at the Saturday 26 December Prime"], ["First leader", "Renée Refo — found the rabbit in Anastasia's gift box; on 22 Dec she added Anastasia to the first televote"]]}, {"name": "📺 What past casts looked like", "rows": [["Season 1 (2021–22)", "30 housemates"], ["Season 2 (2022–23)", "37 housemates"], ["Season 3 (2024)", "36 housemates"], ["Season 4 (2024–25)", "38 housemates"], ["Season 5 (2025–26)", "39 housemates"], ["Cast mix", "Celebrities — singers, actors, presenters and other public figures"]]}],
   },
   {
     slug: "big-brother-vip-albania-winners",
@@ -2939,10 +2939,10 @@ export const polls = [
   {
     slug: "gran-hermano-vip-9",
     image: "/assets/bb-ghvip9/cover-hub.jpg",
-    title: "Gran Hermano VIP 9 — Three Nominados, Fifth Eviction Tonight 29 Dec, 9 Remain | VisitBest",
-    h1: "Gran Hermano VIP 9 — Nacho and Robert Saved, Three Nominados Face Tonight's Eviction",
-    lead: "Updated 29 December 2026: at the Noche de confesiones on Sunday 27 December, the audience saved Nacho de Borbón first and then Robert Mendoza, leaving Arturo Requejo, Lía Romero and Náyades Lospitao as the three remaining nominados. The fifth eviction takes place tonight, Tuesday 29 December, at the extraordinary gala Especial Etiqueta — moved to Tuesday because Thursday is New Year's Eve — with the vote to evict open in the Mediaset Infinity app. The third Hotel Navidad guest, kept secret until the gala, was Gerard Arias, who entered on 27 December alongside Maica Benedicto and Claudia Chacón; all three are guests, not contestants, so they cannot win or be evicted. Karmele Marchante was the fourth evicted housemate, evicted at Gala 6 on Tuesday 22 December against Arturo Requejo by 51.33% to 48.67%, leaving 9 housemates; Gianmarco Onestini was evicted on Thursday 17 December. Gran Hermano VIP 9 is the ninth celebrity season of Gran Hermano on Telecinco, hosted by Jorge Javier Vázquez (galas) and Ion Aramendi (Sunday debates). It premiered on 18 November 2026 with 14 official contestants.",
-    heroBadge: "GRAN HERMANO VIP 9 · 9 REMAIN · 3 NOMINADOS · FIFTH EVICTION TONIGHT 29 DEC",
+    title: "Gran Hermano VIP 9 — Especial Etiqueta Gala Held 29 Dec, Fifth Evictee Unconfirmed | VisitBest",
+    h1: "Gran Hermano VIP 9 — Especial Etiqueta Gala Held, Fifth Evictee Not Yet Confirmed",
+    lead: "Updated 30 December 2026: the extraordinary Especial Etiqueta gala was held on Tuesday 29 December, with Arturo Requejo, Lía Romero and Náyades Lospitao the three nominados facing the fifth eviction after the audience saved Nacho de Borbón first and then Robert Mendoza at the Noche de confesiones on Sunday 27 December. At this update the fifth evictee had not yet been confirmed in published sources, so this page does not name one; it will be updated once the result is confirmed. There is no gala on Thursday 31 December, New Year's Eve. Maica Benedicto, Claudia Chacón and Gerard Arias entered on 27 December as Hotel Navidad guests, not contestants, so they cannot win or be evicted. Karmele Marchante was the fourth evicted housemate, on Tuesday 22 December, leaving 9 housemates before the 29 December gala; Gianmarco Onestini was evicted on Thursday 17 December. Gran Hermano VIP 9 is the ninth celebrity season of Gran Hermano on Telecinco, hosted by Jorge Javier Vázquez (galas) and Ion Aramendi (Sunday debates). It premiered on 18 November 2026 with 14 official contestants.",
+    heroBadge: "GRAN HERMANO VIP 9 · GALA HELD 29 DEC · FIFTH EVICTEE UNCONFIRMED",
     leaderNote: "Open Poll leader right now: Gianmarco Onestini — Paloma González walked out on 8 December and has been removed from this poll; 9 housemates remain — Gianmarco himself was evicted on 17 December. Fan votes only, never the official result",
     pollType: "ghvip9",
     question: "Who is your favourite to win Gran Hermano VIP 9?",
@@ -2952,17 +2952,17 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano VIP 9 hub, updated 29 December 2026: Nacho de Borbón and Robert Mendoza were saved on 27 December, leaving Arturo Requejo, Lía Romero and Náyades Lospitao nominated for tonight's fifth eviction at the Especial Etiqueta gala. Nine remain; Gerard Arias is the third Hotel Navidad guest.",
+    metaDesc: "Gran Hermano VIP 9 hub, updated 30 December 2026: the Especial Etiqueta gala was held on 29 December with Arturo Requejo, Lía Romero and Náyades Lospitao nominated; the fifth evictee is not yet confirmed in published sources. Nacho and Robert were saved on 27 December.",
     factCardsTitle: "GH VIP 9 — key facts",
-    factCards: [{"name": "🗳️ The season right now — 29 December 2026", "rows": [["Housemates left", "9 of 14 official contestants"], ["Saved 27 December", "Nacho de Borbón first, then Robert Mendoza — audience save at the Noche de confesiones"], ["Nominados tonight", "Arturo Requejo · Lía Romero · Náyades Lospitao"], ["Fifth eviction", "Tonight, Tuesday 29 December — extraordinary gala Especial Etiqueta (moved; Thursday is New Year's Eve)"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants; entered 27 December"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Last evicted", "Karmele Marchante — fourth evicted, 22 December"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "Wednesday 18 November 2026, 21:45"], ["Watch on", "Telecinco · 24h live feed on Mediaset Infinity"], ["Hosts", "Jorge Javier Vázquez (galas) · Ion Aramendi (Sunday debates)"], ["House", "Tres Cantos, Madrid — the GH 20 / GH Dúo 4 house"], ["Prize", "€100,000"]]}],
+    factCards: [{ name: "🗳️ Right now — 30 December 2026", rows: [["Especial Etiqueta gala", "Held Tuesday 29 December — fifth eviction gala (moved; Thursday 31 December is New Year's Eve, no gala)"], ["Nominados at the gala", "Arturo Requejo · Lía Romero · Náyades Lospitao"], ["Fifth evictee", "Not yet confirmed in published sources at this update — no name or percentage published here until confirmed"], ["Saved 27 December", "Nacho de Borbón first, then Robert Mendoza — audience save at the Noche de confesiones"], ["Housemates before the gala", "9 of 14 official contestants"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants; entered 27 December"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Last confirmed evicted", "Karmele Marchante — fourth evicted, 22 December"]] }, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "Wednesday 18 November 2026, 21:45"], ["Watch on", "Telecinco · 24h live feed on Mediaset Infinity"], ["Hosts", "Jorge Javier Vázquez (galas) · Ion Aramendi (Sunday debates)"], ["House", "Tres Cantos, Madrid — the GH 20 / GH Dúo 4 house"], ["Prize", "€100,000"]]}],
   },
   {
     slug: "gran-hermano-vip-9-voting",
     image: "/assets/bb-ghvip9/cover-voting.jpg",
-    title: "Gran Hermano VIP 9 Voting — Three Nominados, Fifth Eviction Tonight 29 December | VisitBest",
-    h1: "Gran Hermano VIP 9 Voting — Arturo, Lía and Náyades Face Tonight's Eviction",
-    lead: "Updated 29 December 2026: at the Noche de confesiones on Sunday 27 December, the audience saved Nacho de Borbón first and then Robert Mendoza, leaving Arturo Requejo, Lía Romero and Náyades Lospitao as the three remaining nominados. The fifth eviction takes place tonight, Tuesday 29 December, at the extraordinary gala Especial Etiqueta — moved to Tuesday because Thursday is New Year's Eve — with the vote to evict open in the Mediaset Infinity app. The third Hotel Navidad guest, kept secret until the gala, was Gerard Arias, who entered on 27 December alongside Maica Benedicto and Claudia Chacón; all three are guests, not contestants, so they cannot win or be evicted. Karmele Marchante was the fourth evicted housemate, evicted at Gala 6 on Tuesday 22 December against Arturo Requejo by 51.33% to 48.67%, leaving 9 housemates; Gianmarco Onestini was evicted on Thursday 17 December. Official voting is free and vote-to-evict in the Mediaset Infinity app.",
-    heroBadge: "GH VIP 9 · 9 REMAIN · 3 NOMINADOS · VOTE TO EVICT TONIGHT 29 DEC",
+    title: "Gran Hermano VIP 9 Voting — Especial Etiqueta Gala Held 29 December | VisitBest",
+    h1: "Gran Hermano VIP 9 Voting — Arturo, Lía and Náyades Faced the 29 December Gala",
+    lead: "Updated 30 December 2026: the extraordinary Especial Etiqueta gala was held on Tuesday 29 December, with Arturo Requejo, Lía Romero and Náyades Lospitao the three nominados facing the fifth eviction after the audience saved Nacho de Borbón first and then Robert Mendoza at the Noche de confesiones on Sunday 27 December. At this update the fifth evictee had not yet been confirmed in published sources, so this page does not name one; it will be updated once the result is confirmed. There is no gala on Thursday 31 December, New Year's Eve. Maica Benedicto, Claudia Chacón and Gerard Arias entered on 27 December as Hotel Navidad guests, not contestants, so they cannot win or be evicted. Karmele Marchante was the fourth evicted housemate, on Tuesday 22 December, leaving 9 housemates before the 29 December gala; Gianmarco Onestini was evicted on Thursday 17 December. Official voting is free and vote-to-evict in the Mediaset Infinity app.",
+    heroBadge: "GH VIP 9 · GALA HELD 29 DEC · FIFTH EVICTEE UNCONFIRMED",
     leaderNote: "Open Poll leader right now: Pipi Estrada — the nominado fans most want evicted; Carlos Corbacho was the expulsado on 10 December and the current nominados are Arturo Requejo, Lía Romero and Náyades Lospitao, facing tonight’s fifth eviction. Fan votes only, never the official result",
     pollType: "ghvip9",
     question: "Who should be evicted (expulsado) from Gran Hermano VIP 9 this week?",
@@ -2972,17 +2972,17 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano VIP 9 voting, updated 29 December 2026: Arturo Requejo, Lía Romero and Náyades Lospitao are the nominados after Nacho de Borbón and Robert Mendoza were saved on 27 December; the fifth eviction is tonight, Tuesday 29 December, at the Especial Etiqueta gala, vote to evict in the Mediaset Infinity app.",
+    metaDesc: "Gran Hermano VIP 9 voting, updated 30 December 2026: Arturo Requejo, Lía Romero and Náyades Lospitao were the nominados at the Especial Etiqueta gala held on 29 December after Nacho de Borbón and Robert Mendoza were saved; the fifth evictee is not yet confirmed.",
     factCardsTitle: "GH VIP 9 voting — key facts",
-    factCards: [{"name": "🗳️ The season right now — 29 December 2026", "rows": [["Housemates left", "9 of 14 official contestants"], ["Saved 27 December", "Nacho de Borbón first, then Robert Mendoza — audience save at the Noche de confesiones"], ["Nominados tonight", "Arturo Requejo · Lía Romero · Náyades Lospitao"], ["Fifth eviction", "Tonight, Tuesday 29 December — extraordinary gala Especial Etiqueta (moved; Thursday is New Year's Eve)"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants; entered 27 December"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Last evicted", "Karmele Marchante — fourth evicted, 22 December"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco"], ["Housemates left", "9 of 14 official contestants"], ["Galas", "Expanding to Tuesdays + Thursdays · Sunday Noche de confesiones continues"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
+    factCards: [{ name: "🗳️ Right now — 30 December 2026", rows: [["Especial Etiqueta gala", "Held Tuesday 29 December — fifth eviction gala (moved; Thursday 31 December is New Year's Eve, no gala)"], ["Nominados at the gala", "Arturo Requejo · Lía Romero · Náyades Lospitao"], ["Fifth evictee", "Not yet confirmed in published sources at this update — no name or percentage published here until confirmed"], ["Saved 27 December", "Nacho de Borbón first, then Robert Mendoza — audience save at the Noche de confesiones"], ["Housemates before the gala", "9 of 14 official contestants before the 29 December gala — fifth evictee not yet confirmed"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants; entered 27 December"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Last confirmed evicted", "Karmele Marchante — fourth evicted, 22 December"]] }, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco"], ["Housemates left", "9 of 14 official contestants"], ["Galas", "Expanding to Tuesdays + Thursdays · Sunday Noche de confesiones continues"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
   },
   {
     slug: "gran-hermano-vip-9-contestants",
     image: "/assets/bb-ghvip9/cover-contestants.jpg",
-    title: "Gran Hermano VIP 9 Contestants — All 14 Housemates, 9 Remain, Three Guests | VisitBest",
-    h1: "Gran Hermano VIP 9 Contestants — All 14 Housemates, Nine Remain, Hotel Navidad Guests",
-    lead: "Updated 29 December 2026: at the Noche de confesiones on Sunday 27 December, the audience saved Nacho de Borbón first and then Robert Mendoza, leaving Arturo Requejo, Lía Romero and Náyades Lospitao as the three remaining nominados. The fifth eviction takes place tonight, Tuesday 29 December, at the extraordinary gala Especial Etiqueta — moved to Tuesday because Thursday is New Year's Eve — with the vote to evict open in the Mediaset Infinity app. The third Hotel Navidad guest, kept secret until the gala, was Gerard Arias, who entered on 27 December alongside Maica Benedicto and Claudia Chacón; all three are guests, not contestants, so they cannot win or be evicted. Karmele Marchante was the fourth evicted housemate, evicted at Gala 6 on Tuesday 22 December against Arturo Requejo by 51.33% to 48.67%, leaving 9 housemates; Gianmarco Onestini was evicted on Thursday 17 December. Fourteen official contestants entered the Gran Hermano VIP 9 house on Wednesday 18 November 2026.",
-    heroBadge: "GH VIP 9 · 14 CONTESTANTS · 9 REMAIN · 3 HOTEL NAVIDAD GUESTS",
+    title: "Gran Hermano VIP 9 Contestants — All 14 Housemates, Three Hotel Navidad Guests | VisitBest",
+    h1: "Gran Hermano VIP 9 Contestants — All 14 Housemates and the Hotel Navidad Guests",
+    lead: "Updated 30 December 2026: the extraordinary Especial Etiqueta gala was held on Tuesday 29 December, with Arturo Requejo, Lía Romero and Náyades Lospitao the three nominados facing the fifth eviction after the audience saved Nacho de Borbón first and then Robert Mendoza at the Noche de confesiones on Sunday 27 December. At this update the fifth evictee had not yet been confirmed in published sources, so this page does not name one; it will be updated once the result is confirmed. There is no gala on Thursday 31 December, New Year's Eve. Maica Benedicto, Claudia Chacón and Gerard Arias entered on 27 December as Hotel Navidad guests, not contestants, so they cannot win or be evicted. Karmele Marchante was the fourth evicted housemate, on Tuesday 22 December, leaving 9 housemates before the 29 December gala; Gianmarco Onestini was evicted on Thursday 17 December. Fourteen official contestants entered the Gran Hermano VIP 9 house on Wednesday 18 November 2026.",
+    heroBadge: "GH VIP 9 · 14 CONTESTANTS · 3 HOTEL NAVIDAD GUESTS · GALA HELD 29 DEC",
     leaderNote: "Open Poll leader right now: Gianmarco Onestini — Paloma González (walked 8 December) and Carlos Corbacho (expulsado 10 December) have been removed; the 9 remaining housemates are listed. Fan votes only, never the official result",
     pollType: "ghvip9",
     question: "Who is your favourite Gran Hermano VIP 9 housemate?",
@@ -2992,17 +2992,17 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano VIP 9 contestants, updated 29 December 2026: all 14 official housemates listed, 9 remain after Karmele Marchante's eviction, and Hotel Navidad guests Maica Benedicto, Claudia Chacón and Gerard Arias entered on 27 December as guests, not contestants.",
+    metaDesc: "Gran Hermano VIP 9 contestants, updated 30 December 2026: all 14 official housemates listed, 9 in the house before the 29 December gala (fifth evictee not yet confirmed), and Hotel Navidad guests Maica Benedicto, Claudia Chacón and Gerard Arias as guests, not contestants.",
     factCardsTitle: "The cast — key facts",
-    factCards: [{"name": "🗳️ The season right now — 29 December 2026", "rows": [["Housemates left", "9 of 14 official contestants"], ["Saved 27 December", "Nacho de Borbón first, then Robert Mendoza — audience save at the Noche de confesiones"], ["Nominados tonight", "Arturo Requejo · Lía Romero · Náyades Lospitao"], ["Fifth eviction", "Tonight, Tuesday 29 December — extraordinary gala Especial Etiqueta (moved; Thursday is New Year's Eve)"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants; entered 27 December"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Last evicted", "Karmele Marchante — fourth evicted, 22 December"]]}, {"name": "👥 The cast at a glance", "rows": [["Official contestants", "14 — twelve pre-confirmed, two surprise launch-night entries"], ["The +1", "Belén Esteban — infiltrada on a secret mission, NOT a contestant"], ["Out so far", "Cristina Porta — evicted 3 December 2026 · Paloma González — walked out 8 December 2026 · Carlos Corbacho — evicted 10 December 2026 · Gianmarco Onestini — evicted 17 December 2026 · Karmele Marchante — evicted 22 December 2026"], ["Still in the house", "9"], ["Oldest / youngest", "Karmele Marchante, 80 · Náyades Lospitao, 22"], ["Returning players", "Arturo Requejo (GH 11) · Gianmarco Onestini (GH VIP 7)"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco · Mediaset Infinity"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Prize", "€100,000"]]}],
+    factCards: [{ name: "🗳️ Right now — 30 December 2026", rows: [["Especial Etiqueta gala", "Held Tuesday 29 December — fifth eviction gala (moved; Thursday 31 December is New Year's Eve, no gala)"], ["Nominados at the gala", "Arturo Requejo · Lía Romero · Náyades Lospitao"], ["Fifth evictee", "Not yet confirmed in published sources at this update — no name or percentage published here until confirmed"], ["Saved 27 December", "Nacho de Borbón first, then Robert Mendoza — audience save at the Noche de confesiones"], ["Housemates before the gala", "9 of 14 official contestants"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants; entered 27 December"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Last confirmed evicted", "Karmele Marchante — fourth evicted, 22 December"]] }, {"name": "👥 The cast at a glance", "rows": [["Official contestants", "14 — twelve pre-confirmed, two surprise launch-night entries"], ["The +1", "Belén Esteban — infiltrada on a secret mission, NOT a contestant"], ["Out so far", "Cristina Porta — evicted 3 December 2026 · Paloma González — walked out 8 December 2026 · Carlos Corbacho — evicted 10 December 2026 · Gianmarco Onestini — evicted 17 December 2026 · Karmele Marchante — evicted 22 December 2026"], ["Still in the house", "9 before the 29 December gala — fifth evictee not yet confirmed"], ["Oldest / youngest", "Karmele Marchante, 80 · Náyades Lospitao, 22"], ["Returning players", "Arturo Requejo (GH 11) · Gianmarco Onestini (GH VIP 7)"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco · Mediaset Infinity"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Prize", "€100,000"]]}],
   },
   {
     slug: "gran-hermano-vip-9-evictions",
     image: "/assets/bb-ghvip9/cover-evictions.jpg",
-    title: "Gran Hermano VIP 9 Evictions — Karmele Fourth Evicted, Fifth Eviction Tonight | VisitBest",
-    h1: "Gran Hermano VIP 9 Evictions — Karmele Fourth Out, Fifth Eviction Tonight 29 Dec",
-    lead: "Updated 29 December 2026: at the Noche de confesiones on Sunday 27 December, the audience saved Nacho de Borbón first and then Robert Mendoza, leaving Arturo Requejo, Lía Romero and Náyades Lospitao as the three remaining nominados. The fifth eviction takes place tonight, Tuesday 29 December, at the extraordinary gala Especial Etiqueta — moved to Tuesday because Thursday is New Year's Eve — with the vote to evict open in the Mediaset Infinity app. The third Hotel Navidad guest, kept secret until the gala, was Gerard Arias, who entered on 27 December alongside Maica Benedicto and Claudia Chacón; all three are guests, not contestants, so they cannot win or be evicted. Karmele Marchante was the fourth evicted housemate, evicted at Gala 6 on Tuesday 22 December against Arturo Requejo by 51.33% to 48.67%, leaving 9 housemates; Gianmarco Onestini was evicted on Thursday 17 December. The exit record runs in order, from Cristina Porta first to Karmele Marchante fourth, plus Paloma González's walk-out.",
-    heroBadge: "GH VIP 9 · EVICTIONS · 4 EVICTED · 9 REMAIN · FIFTH EVICTION TONIGHT",
+    title: "Gran Hermano VIP 9 Evictions — Karmele Fourth Evicted, Fifth Result Unconfirmed | VisitBest",
+    h1: "Gran Hermano VIP 9 Evictions — Karmele Fourth Out, Fifth Evictee Not Yet Confirmed",
+    lead: "Updated 30 December 2026: the extraordinary Especial Etiqueta gala was held on Tuesday 29 December, with Arturo Requejo, Lía Romero and Náyades Lospitao the three nominados facing the fifth eviction after the audience saved Nacho de Borbón first and then Robert Mendoza at the Noche de confesiones on Sunday 27 December. At this update the fifth evictee had not yet been confirmed in published sources, so this page does not name one; it will be updated once the result is confirmed. There is no gala on Thursday 31 December, New Year's Eve. Maica Benedicto, Claudia Chacón and Gerard Arias entered on 27 December as Hotel Navidad guests, not contestants, so they cannot win or be evicted. Karmele Marchante was the fourth evicted housemate, on Tuesday 22 December, leaving 9 housemates before the 29 December gala; Gianmarco Onestini was evicted on Thursday 17 December. The exit record runs in order, from Cristina Porta first to Karmele Marchante fourth, plus Paloma González's walk-out.",
+    heroBadge: "GH VIP 9 · EVICTIONS · 4 EVICTED CONFIRMED · FIFTH UNCONFIRMED",
     leaderNote: "Open Poll leader right now: Cristina Porta's eviction — fan votes only, never the official result",
     pollType: "ghvip9",
     question: "Which Gran Hermano VIP 9 eviction-night moment shocked you the most?",
@@ -3012,17 +3012,17 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano VIP 9 evictions, updated 29 December 2026: Karmele Marchante fourth evicted on 22 December, Gianmarco Onestini third, Carlos Corbacho second, Cristina Porta first, plus Paloma González's walk-out. Nine remain; Arturo, Lía and Náyades face tonight's fifth eviction.",
+    metaDesc: "Gran Hermano VIP 9 evictions, updated 30 December 2026: Karmele Marchante fourth evicted on 22 December, Gianmarco Onestini third, Carlos Corbacho second, Cristina Porta first, plus Paloma González's walk-out. The 29 December gala's fifth evictee is not yet confirmed.",
     factCardsTitle: "Evictions — key facts",
-    factCards: [{"name": "🗳️ The season right now — 29 December 2026", "rows": [["Housemates left", "9 of 14 official contestants"], ["Saved 27 December", "Nacho de Borbón first, then Robert Mendoza — audience save at the Noche de confesiones"], ["Nominados tonight", "Arturo Requejo · Lía Romero · Náyades Lospitao"], ["Fifth eviction", "Tonight, Tuesday 29 December — extraordinary gala Especial Etiqueta (moved; Thursday is New Year's Eve)"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants; entered 27 December"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Last evicted", "Karmele Marchante — fourth evicted, 22 December"]]}, {"name": "🚪 Exits at a glance", "rows": [["Walked — 8 December 2026 (Day 21)", "Paloma González — voluntary walk-out after rows in the house"], ["Left — 25 November 2026 (Day 8)", "Belén Esteban — infiltrada mission ended; declined to become a contestant"], ["Evicted — 3 December 2026 (Day 16)", "Cristina Porta — 55.1% of the vote to evict, against Gianmarco Onestini 44.9%"], ["Saved — 6 December 2026 (Day 19)", "Karmele Marchante — only 7.1% of the evict vote"], ["Evicted — 10 December 2026 (Day 23)", "Carlos Corbacho — second expulsado; Náyades Lospitao and Robert Mendoza survived (no verified vote % published)"], ["Reported nominados", "Arturo Requejo · Lía Romero · Náyades Lospitao — fifth eviction tonight, Tuesday 29 December"], ["Show nights", "Extraordinary gala Especial Etiqueta tonight, Tuesday 29 December — fifth eviction"], ["Official vote", "Free vote to evict — Mediaset Infinity app"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco"], ["Housemates left", "9 of 14 official contestants"], ["Galas", "Expanding to Tuesdays + Thursdays · Sunday Noche de confesiones"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
+    factCards: [{ name: "🗳️ Right now — 30 December 2026", rows: [["Especial Etiqueta gala", "Held Tuesday 29 December — fifth eviction gala (moved; Thursday 31 December is New Year's Eve, no gala)"], ["Nominados at the gala", "Arturo Requejo · Lía Romero · Náyades Lospitao"], ["Fifth evictee", "Not yet confirmed in published sources at this update — no name or percentage published here until confirmed"], ["Saved 27 December", "Nacho de Borbón first, then Robert Mendoza — audience save at the Noche de confesiones"], ["Housemates before the gala", "9 of 14 official contestants before the 29 December gala — fifth evictee not yet confirmed"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants; entered 27 December"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Last confirmed evicted", "Karmele Marchante — fourth evicted, 22 December"]] }, {"name": "🚪 Exits at a glance", "rows": [["Walked — 8 December 2026 (Day 21)", "Paloma González — voluntary walk-out after rows in the house"], ["Left — 25 November 2026 (Day 8)", "Belén Esteban — infiltrada mission ended; declined to become a contestant"], ["Evicted — 3 December 2026 (Day 16)", "Cristina Porta — 55.1% of the vote to evict, against Gianmarco Onestini 44.9%"], ["Saved — 6 December 2026 (Day 19)", "Karmele Marchante — only 7.1% of the evict vote"], ["Evicted — 10 December 2026 (Day 23)", "Carlos Corbacho — second expulsado; Náyades Lospitao and Robert Mendoza survived (no verified vote % published)"], ["Reported nominados", "Arturo Requejo · Lía Romero · Náyades Lospitao — fifth eviction at the gala held Tuesday 29 December; evictee not yet confirmed"], ["Show nights", "Extraordinary gala Especial Etiqueta held Tuesday 29 December — fifth eviction; no gala Thursday 31 December (New Year's Eve)"], ["Official vote", "Free vote to evict — Mediaset Infinity app"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco"], ["Housemates left", "9 of 14 official contestants"], ["Galas", "Expanding to Tuesdays + Thursdays · Sunday Noche de confesiones"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
   },
   {
     slug: "gran-hermano-vip-9-winner-prediction",
     image: "/assets/bb-ghvip9/cover-prediction.jpg",
-    title: "Gran Hermano VIP 9 Winner Prediction — 9 Remain, Three Nominados Tonight | VisitBest",
-    h1: "Gran Hermano VIP 9 Winner Prediction — Nine Remain, Fifth Eviction Tonight",
-    lead: "Updated 29 December 2026: at the Noche de confesiones on Sunday 27 December, the audience saved Nacho de Borbón first and then Robert Mendoza, leaving Arturo Requejo, Lía Romero and Náyades Lospitao as the three remaining nominados. The fifth eviction takes place tonight, Tuesday 29 December, at the extraordinary gala Especial Etiqueta — moved to Tuesday because Thursday is New Year's Eve — with the vote to evict open in the Mediaset Infinity app. The third Hotel Navidad guest, kept secret until the gala, was Gerard Arias, who entered on 27 December alongside Maica Benedicto and Claudia Chacón; all three are guests, not contestants, so they cannot win or be evicted. Karmele Marchante was the fourth evicted housemate, evicted at Gala 6 on Tuesday 22 December against Arturo Requejo by 51.33% to 48.67%, leaving 9 housemates; Gianmarco Onestini was evicted on Thursday 17 December. No finale date has been announced for Gran Hermano VIP 9.",
-    heroBadge: "GH VIP 9 · WINNER PREDICTION · 9 REMAIN · 3 NOMINADOS",
+    title: "Gran Hermano VIP 9 Winner Prediction — Gala Held 29 Dec, Fifth Evictee Unconfirmed | VisitBest",
+    h1: "Gran Hermano VIP 9 Winner Prediction — Fifth Eviction Gala Held, Result Unconfirmed",
+    lead: "Updated 30 December 2026: the extraordinary Especial Etiqueta gala was held on Tuesday 29 December, with Arturo Requejo, Lía Romero and Náyades Lospitao the three nominados facing the fifth eviction after the audience saved Nacho de Borbón first and then Robert Mendoza at the Noche de confesiones on Sunday 27 December. At this update the fifth evictee had not yet been confirmed in published sources, so this page does not name one; it will be updated once the result is confirmed. There is no gala on Thursday 31 December, New Year's Eve. Maica Benedicto, Claudia Chacón and Gerard Arias entered on 27 December as Hotel Navidad guests, not contestants, so they cannot win or be evicted. Karmele Marchante was the fourth evicted housemate, on Tuesday 22 December, leaving 9 housemates before the 29 December gala; Gianmarco Onestini was evicted on Thursday 17 December. No finale date has been announced for Gran Hermano VIP 9.",
+    heroBadge: "GH VIP 9 · WINNER PREDICTION · GALA HELD 29 DEC · RESULT UNCONFIRMED",
     leaderNote: "Open Poll leader right now: Gianmarco Onestini — Paloma González walked out on 8 December and has been removed from the Top 5; 9 housemates remain — Gianmarco himself was evicted on 17 December. Fan votes only, never the official result",
     pollType: "ghvip9",
     question: "Who will win Gran Hermano VIP 9?",
@@ -3032,9 +3032,9 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano VIP 9 winner prediction, updated 29 December 2026: 9 housemates left, Arturo Requejo, Lía Romero and Náyades Lospitao facing tonight's fifth eviction after Nacho and Robert were saved, plus the VisitBest Open Poll.",
+    metaDesc: "Gran Hermano VIP 9 winner prediction, updated 30 December 2026: Arturo Requejo, Lía Romero and Náyades Lospitao faced the fifth eviction at the 29 December gala after Nacho and Robert were saved; the evictee is not yet confirmed, plus the VisitBest Open Poll.",
     factCardsTitle: "Winner race — key facts",
-    factCards: [{"name": "🗳️ The season right now — 29 December 2026", "rows": [["Housemates left", "9 of 14 official contestants"], ["Saved 27 December", "Nacho de Borbón first, then Robert Mendoza — audience save at the Noche de confesiones"], ["Nominados tonight", "Arturo Requejo · Lía Romero · Náyades Lospitao"], ["Fifth eviction", "Tonight, Tuesday 29 December — extraordinary gala Especial Etiqueta (moved; Thursday is New Year's Eve)"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants; entered 27 December"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Last evicted", "Karmele Marchante — fourth evicted, 22 December"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco · Mediaset Infinity"], ["Housemates left", "9 of 14 official contestants"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
+    factCards: [{ name: "🗳️ Right now — 30 December 2026", rows: [["Especial Etiqueta gala", "Held Tuesday 29 December — fifth eviction gala (moved; Thursday 31 December is New Year's Eve, no gala)"], ["Nominados at the gala", "Arturo Requejo · Lía Romero · Náyades Lospitao"], ["Fifth evictee", "Not yet confirmed in published sources at this update — no name or percentage published here until confirmed"], ["Saved 27 December", "Nacho de Borbón first, then Robert Mendoza — audience save at the Noche de confesiones"], ["Housemates before the gala", "9 of 14 official contestants before the 29 December gala — fifth evictee not yet confirmed"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants; entered 27 December"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Last confirmed evicted", "Karmele Marchante — fourth evicted, 22 December"]] }, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco · Mediaset Infinity"], ["Housemates left", "9 of 14 official contestants"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
   },
 {
     slug: "big-brother-australia-17-winner",
@@ -3419,10 +3419,10 @@ export const polls = [
 {
     slug: "big-brother-portugal-all-stars",
     image: "/assets/bb-bbptas/cover-hub.jpg",
-    title: "Big Brother Portugal All Stars: Miguel Vicente Last Leader, Five Finalists, Finale 31 December",
-    h1: "Big Brother All Stars Portugal — Miguel Vicente Elected Last House Leader",
-    lead: "Updated 29 December 2026: Miguel Vicente was elected the last house leader by his fellow finalists in the early hours of Monday 28 December. Catarina Miranda contested the result, citing her earlier power of lights, but Big Brother ruled that power only barred leader trials, not a peer election, so Miguel Vicente keeps the leadership. Renata Reis was evicted at the gala on Sunday 27 December, the season's last eviction: Miguel Vicente was saved first, and Luís Gonçalves then beat Renata Reis 67–33 in the save vote. The five finalists are Catarina Miranda, Helena Isabel, Jéssica Gomes, Luís Gonçalves and Miguel Vicente. The finale is on New Year's Eve night, Thursday 31 December 2026 on TVI, for a €50,000 prize. Joana Albuquerque was evicted on 20 December and Rúben Boa Nova was expelled on 13 December. Below: the VisitBest Open Poll (fan sentiment only), the complete eviction history and the official TVI voting routes.",
-    heroBadge: "5 FINALISTS · MIGUEL VICENTE LAST LEADER · FINALE 31 DECEMBER 2026",
+    title: "Big Brother Portugal All Stars: Host Sleeps in House, Five Finalists, Finale Tomorrow 31 December",
+    h1: "Big Brother All Stars Portugal — Maria Botelho Moniz Sleeps in the House Before the Finale",
+    lead: "Updated 30 December 2026: host Maria Botelho Moniz entered the Big Brother All Stars house on Tuesday night 29 December and slept there with the five finalists, bringing them news from outside ahead of the finale. The finalists are unchanged — Catarina Miranda, Miguel Vicente (elected last house leader by the fellow finalists on 28 December), Helena Isabel, Luís Gonçalves and Jéssica Gomes. Renata Reis was the last housemate evicted, on Sunday 27 December. The finale is tomorrow, Thursday 31 December 2026 on TVI, for a €50,000 prize. Joana Albuquerque was evicted on 20 December and Rúben Boa Nova was expelled on 13 December. Below: the VisitBest Open Poll (fan sentiment only), the complete eviction history and the official TVI voting routes.",
+    heroBadge: "5 FINALISTS · HOST SLEPT IN HOUSE 29 DEC · FINALE TOMORROW 31 DECEMBER 2026",
     leaderNote: "Rúben Boa Nova still leads this Open Poll as readers voted it — but he was expelled on 13 December in his first save vote, and Catarina Miranda is now the first finalist. The poll keeps its original options and standings; fan sentiment only, never the official TVI result.",
     pollType: "bbptas",
     question: "Who is your favourite to win Big Brother All Stars Portugal?",
@@ -3441,10 +3441,10 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother All Stars Portugal, updated 29 December 2026: Miguel Vicente was elected last house leader by the fellow finalists on 28 December, a result Catarina Miranda contested; five finalists remain for the Thursday 31 December TVI finale, €50,000 prize.",
+    metaDesc: "Big Brother All Stars Portugal, updated 30 December 2026: host Maria Botelho Moniz entered and slept in the house on 29 December with the five finalists; the finale is tomorrow, Thursday 31 December on TVI, €50,000 prize.",
     factCardsTitle: "Big Brother All Stars Portugal — At a Glance",
     factCards: [
-      { name: "🏆 Right now — 29 December 2026", rows: [["Last house leader", "Miguel Vicente — elected by the fellow finalists early Monday 28 December"], ["Contested", "Catarina Miranda cited her earlier power of lights; Big Brother ruled it only barred leader trials, not a peer election"], ["Finalists", "Catarina Miranda · Helena Isabel · Jéssica Gomes · Luís Gonçalves · Miguel Vicente"], ["Last evicted", "Renata Reis — 27 December, lost the save vote 33–67 to Luís Gonçalves"], ["Finale", "Thursday 31 December 2026, TVI — €50,000 prize"]] },
+      { name: "🏆 Right now — 30 December 2026", rows: [["Host in the house", "Maria Botelho Moniz entered and slept in the house on Tuesday night 29 December, bringing the finalists outside news"], ["Finalists", "Catarina Miranda · Miguel Vicente · Helena Isabel · Luís Gonçalves · Jéssica Gomes"], ["Last house leader", "Miguel Vicente — elected by the fellow finalists early Monday 28 December"], ["Last evicted", "Renata Reis — 27 December, lost the save vote 33–67 to Luís Gonçalves"], ["Finale", "Tomorrow, Thursday 31 December 2026, TVI — €50,000 prize"]] },
       { name: "First All Stars in Portugal", rows: [["Edition", "TVI's first Big Brother All Stars — a new edition, not a Desafio Final"], ["Premiere", "Sunday 6 September 2026"], ["Finale", "Thursday 31 December 2026 — New Year's Eve"]] },
       { name: "Prize & house", rows: [["Prize", "€50,000 plus a unique champion's trophy"], ["The house", "The Malveira house (Mafra, near Ericeira)"], ["Produced by", "Endemol Portugal for TVI"]] },
       { name: "The team", rows: [["Host (Galas & Especial)", "Maria Botelho Moniz"], ["Extra", "Marta Cardoso"], ["Diários", "Nuno Eiró"]] },
@@ -3455,10 +3455,10 @@ export const polls = [
 {
     slug: "big-brother-portugal-all-stars-winner-prediction",
     image: "/assets/bb-bbptas/cover-prediction.jpg",
-    title: "Big Brother Portugal All Stars Winner Prediction: Five Finalists, Finale 31 December",
-    h1: "Who Will Win Big Brother All Stars Portugal? Five Finalists, Finale 31 December",
-    lead: "Updated 29 December 2026: Miguel Vicente was elected the last house leader by his fellow finalists in the early hours of Monday 28 December. Catarina Miranda contested the result, citing her earlier power of lights, but Big Brother ruled that power only barred leader trials, not a peer election, so Miguel Vicente keeps the leadership. Renata Reis was evicted at the gala on Sunday 27 December, the season's last eviction: Miguel Vicente was saved first, and Luís Gonçalves then beat Renata Reis 67–33 in the save vote. The five finalists are Catarina Miranda, Helena Isabel, Jéssica Gomes, Luís Gonçalves and Miguel Vicente. The finale is on New Year's Eve night, Thursday 31 December 2026 on TVI, for a €50,000 prize. This page re-weighs the winner race; the Open Poll below keeps its original options and standings exactly as voted — audience sentiment only, never the official TVI result.",
-    heroBadge: "WINNER PREDICTION · 5 FINALISTS · MIGUEL VICENTE LAST LEADER · FINAL 31 DECEMBER",
+    title: "Big Brother Portugal All Stars Winner Prediction: Five Finalists, Finale Tomorrow 31 December",
+    h1: "Who Will Win Big Brother All Stars Portugal? Five Finalists, Finale Tomorrow",
+    lead: "Updated 30 December 2026: host Maria Botelho Moniz entered the Big Brother All Stars house on Tuesday night 29 December and slept there with the five finalists, bringing them news from outside ahead of the finale. The finalists are unchanged — Catarina Miranda, Miguel Vicente (elected last house leader by the fellow finalists on 28 December), Helena Isabel, Luís Gonçalves and Jéssica Gomes. Renata Reis was the last housemate evicted, on Sunday 27 December. The finale is tomorrow, Thursday 31 December 2026 on TVI, for a €50,000 prize. This page re-weighs the winner race; the Open Poll below keeps its original options and standings exactly as voted — audience sentiment only, never the official TVI result.",
+    heroBadge: "WINNER PREDICTION · 5 FINALISTS · HOST IN HOUSE 29 DEC · FINAL TOMORROW 31 DECEMBER",
     leaderNote: "Rúben Boa Nova still leads this prediction Open Poll as voted — but he was expelled on 13 December. Catarina Miranda is the first finalist. Fan sentiment only; only TVI's official vote decides the winner.",
     pollType: "bbptas",
     question: "Who do you predict will win Big Brother All Stars Portugal on 31 December?",
@@ -3474,10 +3474,10 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother All Stars Portugal winner prediction, updated 29 December 2026: Miguel Vicente elected last house leader on 28 December, leaving finalists Catarina Miranda, Helena Isabel, Jéssica Gomes, Luís Gonçalves and Miguel Vicente for the 31 December finale.",
+    metaDesc: "Big Brother All Stars Portugal winner prediction, updated 30 December 2026: Maria Botelho Moniz slept in the house with finalists Catarina Miranda, Miguel Vicente, Helena Isabel, Luís Gonçalves and Jéssica Gomes ahead of tomorrow's 31 December finale.",
     factCardsTitle: "The Prediction at a Glance",
     factCards: [
-      { name: "🏆 Right now — 29 December 2026", rows: [["Last house leader", "Miguel Vicente — elected by the fellow finalists early Monday 28 December"], ["Contested", "Catarina Miranda cited her earlier power of lights; Big Brother ruled it only barred leader trials, not a peer election"], ["Finalists", "Catarina Miranda · Helena Isabel · Jéssica Gomes · Luís Gonçalves · Miguel Vicente"], ["Last evicted", "Renata Reis — 27 December, lost the save vote 33–67 to Luís Gonçalves"], ["Finale", "Thursday 31 December 2026, TVI — €50,000 prize"]] },
+      { name: "🏆 Right now — 30 December 2026", rows: [["Host in the house", "Maria Botelho Moniz entered and slept in the house on Tuesday night 29 December, bringing the finalists outside news"], ["Finalists", "Catarina Miranda · Miguel Vicente · Helena Isabel · Luís Gonçalves · Jéssica Gomes"], ["Last house leader", "Miguel Vicente — elected by the fellow finalists early Monday 28 December"], ["Last evicted", "Renata Reis — 27 December, lost the save vote 33–67 to Luís Gonçalves"], ["Finale", "Tomorrow, Thursday 31 December 2026, TVI — €50,000 prize"]] },
       { name: "The favourite", rows: [["Name", "Ruben Boa Nova — EXPELLED 13 December"], ["Evidence", "64% likes in TVI's Week 13 ranking (3 December) — the only housemate above 50%"], ["The catch", "His first public save vote, on 13 December, expelled him — likes are not save votes"]] },
       { name: "The challengers", rows: [["Catarina Miranda", "2nd in TVI's ranking; won the first Passaporte para a Final on 13 December — first finalist"], ["Miguel Vicente", "Top of the final closed vote on 6 December with 39%"], ["Helena Isabel", "Cristina Ferreira's pick on Dois às 10"]] },
       { name: "The dark horse", rows: [["Name", "Luís Gonçalves"], ["Evidence", "First saved four times — shares up to 48%"], ["The catch", "Last in TVI's likes ranking — but survived the 13 December gala"]] },
@@ -3952,10 +3952,10 @@ export const polls = [
 {
     slug: "big-brother-brasil-27",
     image: "/assets/bb-bbb27/cover-hub.jpg",
-    title: "Big Brother Brasil 27 — Premiere 11 January 2027, Seleção BBB and What Is Confirmed",
-    h1: "Big Brother Brasil 27: Everything Confirmed for the 11 January Premiere",
-    lead: "BBB is back on Monday 11 January 2027 — 100 days of it, ending 20 April, with Tadeu Schmidt hosting his sixth season on Globo. The cast has NOT been announced, and this page will not pretend otherwise: every celebrity name currently circulating is a rumour until Globo says it. What IS confirmed is the most interesting launch mechanic in years. From 8 to 10 January, the Seleção BBB puts 20 Pipoca candidates into five glass houses — one per region of Brazil, four candidates in each (two men, two women) — and a Gshow public vote sends the top man and top woman from each region into the house: ten Pipocas chosen by the country before the show even starts. Add the returning Veteranos group, the Camarotes, a QR-code \"Você no BBB\" slot, a Sunday Paredão split across two programmes and a live Tuesday eviction chat, and BBB 27 is the most restructured season in years. The prize has not been announced. Here is everything that is actually known — and one very Brazilian question to argue about in the poll.",
-    heroBadge: "HUB — PREMIERES MONDAY 11 JANUARY 2027 · GLOBO · CAST NOT YET ANNOUNCED",
+    title: "Big Brother Brasil 27 — Glass House Cities Announced, Premiere 11 January 2027",
+    h1: "Big Brother Brasil 27: Glass House Cities and Venues Announced for Seleção BBB",
+    lead: "Updated 30 December 2026: on Tuesday 29 December, Globo announced on Mais Você the five Glass House cities and venues for the Seleção BBB — Manaus (Sumaúma Park), Fortaleza (Iguatemi Bosque), Brasília (Conjunto Nacional), Rio de Janeiro (Nova América) and Curitiba (Jockey Plaza). From 8 to 10 January 2027, 20 Pipoca candidates in the five glass houses compete for 10 places in the house, decided by gshow voting. Big Brother Brasil 27 premieres on Monday 11 January 2027 on Globo, with Tadeu Schmidt hosting his sixth season, and runs 100 days with Pipoca, Camarote and Veteranos groups. No cast names have been confirmed by Globo — every celebrity name currently circulating is unconfirmed until Globo announces it — and the prize has not been announced. Here is everything that is actually known, and one very Brazilian question to argue about in the poll.",
+    heroBadge: "BBB 27 · GLASS HOUSE CITIES ANNOUNCED 29 DEC · PREMIERES 11 JANUARY 2027 · GLOBO",
     leaderNote: "Juliette Freire tops this Veteranos wish-list poll — the BBB 21 phenomenon is the champion fans most want back in the house. Globo has announced no returning names; this poll is pure fan sentiment.",
     pollType: "bbb27",
     question: "BBB 27 brings back a Veteranos group — which past champion should return?",
@@ -3972,11 +3972,11 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother Brasil 27 premieres 11 January 2027 on Globo with Tadeu Schmidt. The Seleção BBB glass houses (8–10 Jan), the three groups, the new format twists — and what is NOT yet known: the cast and the prize.",
+    metaDesc: "Big Brother Brasil 27, updated 30 December 2026: Globo announced the five Seleção BBB Glass House cities and venues on 29 December — Manaus, Fortaleza, Brasília, Rio de Janeiro and Curitiba. Seleção 8–10 January, premiere 11 January 2027; no cast confirmed.",
     factCardsTitle: "BBB 27 — At a Glance",
     factCards: [
-      { name: "The season", rows: [["Premieres", "Monday 11 January 2027, Globo"], ["Length", "100 days — finale 20 April 2027"], ["Host", "Tadeu Schmidt — his 6th season"], ["Groups", "Pipoca · Camarote · Veteranos"], ["Prize", "Not yet announced"], ["Cast", "Not yet announced — beware rumour lists"]] },
-      { name: "Seleção BBB — the glass houses", rows: [["When", "8–10 January 2027"], ["What", "5 glass houses, one per region of Brazil"], ["Who", "20 Pipoca candidates — quartets of 2 men + 2 women per region"], ["The vote", "Gshow public vote sends the top man and top woman per region in — 10 Pipocas"], ["New", "Glass-house candidates also play daily provas for advantages"]] },
+      { name: "🏠 Right now — 30 December 2026", rows: [["Announced 29 December", "Globo revealed the five Glass House cities and venues on Mais Você"], ["North", "Manaus — Sumaúma Park"], ["Northeast", "Fortaleza — Iguatemi Bosque"], ["Centre-West", "Brasília — Conjunto Nacional"], ["Southeast", "Rio de Janeiro — Nova América"], ["South", "Curitiba — Jockey Plaza"], ["Seleção BBB", "8–10 January 2027 — 20 Pipoca candidates for 10 house places, gshow voting"], ["Premieres", "Monday 11 January 2027, Globo — Tadeu Schmidt hosts; 100 days"], ["Cast", "No names confirmed by Globo — circulating lists are unconfirmed"], ["Prize", "Not yet announced"]] },
+      { name: "Seleção BBB — the glass houses", rows: [["When", "8–10 January 2027"], ["What", "5 glass houses, one per region of Brazil"], ["Cities", "Manaus (Sumaúma Park) · Fortaleza (Iguatemi Bosque) · Brasília (Conjunto Nacional) · Rio de Janeiro (Nova América) · Curitiba (Jockey Plaza)"], ["Who", "20 Pipoca candidates — quartets of 2 men + 2 women per region"], ["The vote", "Gshow public vote sends the top man and top woman per region in — 10 Pipocas"], ["New", "Glass-house candidates also compete in challenges for in-game advantages"]] },
       { name: "More new mechanics", rows: [["Você no BBB", "A QR-code entry route: 10 drawn entrants face a panel, 2 finalists go to a public vote, 1 takes a house place"], ["Sunday Paredão", "The nomination block is split across two programmes"], ["Tuesday", "A live eviction chat on open TV"], ["Sincerão", "Reformulated for Season 27"]] },
       { name: "How BBB voting works", rows: [["Voto da Torcida", "Free, unlimited, on Gshow"], ["CPF vote", "One verified vote per person"], ["The mix", "50/50, as since BBB 24"]] }
     ]
@@ -4085,10 +4085,10 @@ export const polls = [
 {
     slug: "star-academy-14",
     image: "/assets/bb-staracademy14/cover-hub.jpg",
-    title: "Star Academy 14 (2026) — Anniversary Teams, Evaluations Today, 6 Élèves Restants | VisitBest",
-    h1: "Star Academy 14 — Anniversary Teams Formed, Evaluations Today, Six Élèves Remain",
-    lead: "Updated 29 December 2026: the Star Academy tour repechage vote opened on Monday 28 December, with eight former élèves — Elija, Antoine, Amel, Morgan, Tracy, Brieuc, Ydriss and Kylian — competing for the ninth place on the 2027 tour only, not a return to the competition; the result comes at the 25th-anniversary Prime on Saturday 2 January 2027, when there will be no elimination. Six former students arrived at the château on Monday 28 December for anniversary week: Team Étoile is Zoé, Noémie and Félix with Axel, Charles Doré and Alice, and Team Starman is Isabella, Cameron and Leeloo with Anne-Laure Sibon, Enola Cox and Mélissa. The teams face evaluations today, Tuesday 29 December, judged by former teachers Kamel Ouali, Oscar Sisto and Marlène Schaff. Maud was eliminated at Prime 12 on Saturday 26 December, and six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Maud keeps her place on the 2027 tour. Star Academy 14 began on Saturday 10 October 2026 on TF1 with 17 élèves entering the Château des Vives-Eaux in Dammarie-les-Lys.",
-    heroBadge: "STAR ACADEMY 2026 · ANNIVERSARY WEEK · EVALUATIONS TODAY · 6 ÉLÈVES RESTANTS",
+    title: "Star Academy 14 (2026) — Evaluations Done, No Nominations, 6 Élèves Restants | VisitBest",
+    h1: "Star Academy 14 — Anniversary Evaluations Done in Duos, No Nominations, Six Élèves Remain",
+    lead: "Updated 30 December 2026: the Star Academy 14 anniversary-week evaluations took place on Tuesday 29 December, in duos pairing current élèves with former students — singing: Noémie with Charles against Cameron with Anne-Laure; dance: Zoé with Axel against Isabella with Enola; theatre: Félix with Alice against Leeloo with Mélissa. Director Mosimann was absent. There were no nominations and nobody is in danger: the evaluations earn team points only for the 25th-anniversary Prime on Saturday 2 January 2027, and the official points have not been announced. The tour repechage vote, opened on 28 December with eight former élèves competing for the ninth tour place, remains open until 2 January, with no official standings published. Six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on Saturday 26 December; there is no elimination at the 2 January Prime. Star Academy 14 began on Saturday 10 October 2026 on TF1 with 17 élèves entering the Château des Vives-Eaux in Dammarie-les-Lys.",
+    heroBadge: "STAR ACADEMY 2026 · EVALUATIONS DONE 29 DEC · NO NOMINATIONS · 6 ÉLÈVES RESTANTS",
     leaderNote: "Open Poll leader right now: Cameron — he topped both December sondages of the nommés. Fan votes only; the official vote is a paid SMS to 71500, France métropolitaine only.",
     pollType: "sa14",
     question: "Sondage — who is your favourite to win Star Academy 2026?",
@@ -4107,10 +4107,10 @@ export const polls = [
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Star Academy 14 hub, updated 29 December 2026: the tour repechage vote opened on 28 December, six former students arrived for anniversary week in Team Étoile and Team Starman, evaluations today, and six élèves remain.",
+    metaDesc: "Star Academy 14 hub, updated 30 December 2026: the 29 December anniversary evaluations were done in current + former duos with no nominations, team points only for the 2 January Prime; the repechage vote is open and six élèves remain.",
     factCardsTitle: "Star Academy 14 — At a Glance",
     factCards: [
-      { name: "🎤 Right now — 29 December 2026", rows: [["Repechage vote", "Opened Monday 28 December — 8 former élèves compete for the 9th tour place only; result at the anniversary Prime, Saturday 2 January 2027"], ["Team Étoile", "Zoé · Noémie · Félix, with Axel, Charles Doré and Alice (arrived 28 December)"], ["Team Starman", "Isabella · Cameron · Leeloo, with Anne-Laure Sibon, Enola Cox and Mélissa (arrived 28 December)"], ["Evaluations", "Today, Tuesday 29 December — judged by Kamel Ouali, Oscar Sisto and Marlène Schaff"], ["Élèves remaining", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Latest éliminée", "Maud — Prime 12, Saturday 26 December; no elimination at the 2 January Prime"]] },
+      { name: "🎤 Right now — 30 December 2026", rows: [["Evaluations 29 December", "Done in current + former student duos — singing Noémie/Charles vs Cameron/Anne-Laure, dance Zoé/Axel vs Isabella/Enola, theatre Félix/Alice vs Leeloo/Mélissa"], ["Nominations", "None — nobody in danger; team points only for the 2 January anniversary Prime, official points not announced"], ["Director", "Mosimann was absent from the 29 December evaluations"], ["Repechage vote", "Open until 2 January — 8 former élèves compete for the 9th tour place only; no official standings published"], ["Élèves remaining", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Latest éliminée", "Maud — Prime 12, Saturday 26 December; no elimination at the 2 January Prime"]] },
       { name: "The season", rows: [["Premiere", "Saturday 10 October 2026, TF1 — the format's 25th anniversary season"], ["Host / Director", "Nikos Aliagas hosts the primes; Quentin Mosimann (season 7 winner) directs"], ["Parrain", "Vianney; hymn: Céline Dion, Dans un autre monde"], ["Château", "Château des Vives-Eaux, Dammarie-les-Lys; primes from Studio 217"]] },
       { name: "Where it stands", rows: [["Remaining", "6 élèves — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Latest éliminé", "Maud, prime 12, Saturday 26 December 2026"], ["Next prime", "25th-anniversary Prime, Saturday 2 January 2027, TF1 — no elimination"], ["Finale", "Date not yet announced by TF1"]] },
       { name: "The prize", rows: [["Winner receives", "€100,000 advance + Sony Music recording contract"], ["Tournée", "Eight élèves tour in 2027; the ninth tour place is decided by the repechage vote, result 2 January"], ["Official vote", "Paid SMS to 71500 or call 3480 — €0.99 + SMS/call price, France only"]] },
@@ -4119,10 +4119,10 @@ export const polls = [
 {
     slug: "star-academy-14-winner-prediction",
     image: "/assets/bb-staracademy14/cover-gagnant.jpg",
-    title: "Star Academy 2026 Gagnant — Sondage : Équipes Anniversaire, 6 Élèves Restants | VisitBest",
-    h1: "Qui Sera le Gagnant de Star Academy 2026 ? — Anniversary Teams, Six Remain",
-    lead: "Updated 29 December 2026: the Star Academy tour repechage vote opened on Monday 28 December, with eight former élèves — Elija, Antoine, Amel, Morgan, Tracy, Brieuc, Ydriss and Kylian — competing for the ninth place on the 2027 tour only, not a return to the competition; the result comes at the 25th-anniversary Prime on Saturday 2 January 2027, when there will be no elimination. Six former students arrived at the château on Monday 28 December for anniversary week: Team Étoile is Zoé, Noémie and Félix with Axel, Charles Doré and Alice, and Team Starman is Isabella, Cameron and Leeloo with Anne-Laure Sibon, Enola Cox and Mélissa. The teams face evaluations today, Tuesday 29 December, judged by former teachers Kamel Ouali, Oscar Sisto and Marlène Schaff. Maud was eliminated at Prime 12 on Saturday 26 December, and six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Maud keeps her place on the 2027 tour, and the repechage decides the ninth tour place.",
-    heroBadge: "SONDAGE GAGNANT · ANNIVERSARY WEEK · 6 ÉLÈVES RESTANTS",
+    title: "Star Academy 2026 Gagnant — Sondage : Évaluations en Duos, 6 Élèves Restants | VisitBest",
+    h1: "Qui Sera le Gagnant de Star Academy 2026 ? — Duo Evaluations Done, Six Remain",
+    lead: "Updated 30 December 2026: the Star Academy 14 anniversary-week evaluations took place on Tuesday 29 December, in duos pairing current élèves with former students — singing: Noémie with Charles against Cameron with Anne-Laure; dance: Zoé with Axel against Isabella with Enola; theatre: Félix with Alice against Leeloo with Mélissa. Director Mosimann was absent. There were no nominations and nobody is in danger: the evaluations earn team points only for the 25th-anniversary Prime on Saturday 2 January 2027, and the official points have not been announced. The tour repechage vote, opened on 28 December with eight former élèves competing for the ninth tour place, remains open until 2 January, with no official standings published. Six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on Saturday 26 December; there is no elimination at the 2 January Prime. Maud keeps her place on the 2027 tour, and the repechage decides the ninth tour place.",
+    heroBadge: "SONDAGE GAGNANT · ÉVALUATIONS 29 DÉCEMBRE · 6 ÉLÈVES RESTANTS",
     leaderNote: "Cameron leads this prediction poll, as he led both December sondages — fan votes only. TF1 publishes no official percentages; the official vote is a paid SMS to 71500, France only.",
     pollType: "sa14",
     question: "Qui sera le gagnant — who will win Star Academy 2026?",
@@ -4141,10 +4141,10 @@ export const polls = [
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Star Academy 2026 gagnant sondage, updated 29 December 2026: six élèves remain after Maud's Prime 12 elimination, split into Team Étoile and Team Starman for anniversary week. Evidence and the winner prediction Open Poll.",
+    metaDesc: "Star Academy 2026 gagnant sondage, updated 30 December 2026: six élèves remain after Maud's Prime 12 elimination; the 29 December duo evaluations brought no nominations. Evidence and the winner prediction Open Poll.",
     factCardsTitle: "The Gagnant Race — At a Glance",
     factCards: [
-      { name: "🎤 Right now — 29 December 2026", rows: [["Repechage vote", "Opened Monday 28 December — 8 former élèves compete for the 9th tour place only; result at the anniversary Prime, Saturday 2 January 2027"], ["Team Étoile", "Zoé · Noémie · Félix, with Axel, Charles Doré and Alice (arrived 28 December)"], ["Team Starman", "Isabella · Cameron · Leeloo, with Anne-Laure Sibon, Enola Cox and Mélissa (arrived 28 December)"], ["Evaluations", "Today, Tuesday 29 December — judged by Kamel Ouali, Oscar Sisto and Marlène Schaff"], ["Élèves remaining", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Latest éliminée", "Maud — Prime 12, Saturday 26 December; no elimination at the 2 January Prime"]] },
+      { name: "🎤 Right now — 30 December 2026", rows: [["Evaluations 29 December", "Done in current + former student duos — singing Noémie/Charles vs Cameron/Anne-Laure, dance Zoé/Axel vs Isabella/Enola, theatre Félix/Alice vs Leeloo/Mélissa"], ["Nominations", "None — nobody in danger; team points only for the 2 January anniversary Prime, official points not announced"], ["Director", "Mosimann was absent from the 29 December evaluations"], ["Repechage vote", "Open until 2 January — 8 former élèves compete for the 9th tour place only; no official standings published"], ["Élèves remaining", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Latest éliminée", "Maud — Prime 12, Saturday 26 December; no elimination at the 2 January Prime"]] },
       { name: "Sondage evidence", rows: [["Stars-Actu, 11 Dec", "Cameron 20.04% · Zoé 19.14% · Maud 15.64% · Félix 15.51% · Kylian 15.15% · Mélina 14.52% (nommés only)"], ["EstimationsTV, 10 Dec", "Cameron 26.16% · Zoé 16.63% · Félix 15.74% · Maud 15.22%"], ["Figaro critics' ranking", "Isabella 18/20 · Leeloo 17.5 · Zoé 15.75 · Mélina 15 · Noémie 15"], ["Official percentages", "TF1 publishes none — every % in circulation is a sondage"]] },
       { name: "The records", rows: [["Most immunités", "Isabella (primes 1 and 3) and Zoé (primes 5 and 7)"], ["Best tableau chanté-dansé", "Isabella, 17.2/20 on Carmen — season record"], ["First 20/20", "Mélina, from director Mosimann in late October"], ["Tour places", "Eight places decided; ninth place by repechage vote, result 2 January 2027"]] },
       { name: "Who can vote", rows: [["Official vote", "SMS to 71500 / call 3480 — €0.99 + SMS/call price"], ["Where", "France métropolitaine only — Belgium, Switzerland and Québec cannot vote"], ["Finale", "Date not yet announced by TF1"]] },
@@ -4153,9 +4153,9 @@ export const polls = [
 {
     slug: "star-academy-14-voting",
     image: "/assets/bb-staracademy14/cover-voting.jpg",
-    title: "Star Academy Vote — Repechage Tournée Ouvert, Sondage et Vote SMS au 71500 | VisitBest",
-    h1: "Star Academy Vote — Tour Repechage Vote Open, Six Remain, SMS Guide",
-    lead: "Updated 29 December 2026: the Star Academy tour repechage vote opened on Monday 28 December, with eight former élèves — Elija, Antoine, Amel, Morgan, Tracy, Brieuc, Ydriss and Kylian — competing for the ninth place on the 2027 tour only, not a return to the competition; the result comes at the 25th-anniversary Prime on Saturday 2 January 2027, when there will be no elimination. Six former students arrived at the château on Monday 28 December for anniversary week: Team Étoile is Zoé, Noémie and Félix with Axel, Charles Doré and Alice, and Team Starman is Isabella, Cameron and Leeloo with Anne-Laure Sibon, Enola Cox and Mélissa. The teams face evaluations today, Tuesday 29 December, judged by former teachers Kamel Ouali, Oscar Sisto and Marlène Schaff. Maud was eliminated at Prime 12 on Saturday 26 December, and six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Maud keeps her place on the 2027 tour. The official Star Academy vote is by SMS to 71500 from a French line in France métropolitaine.",
+    title: "Star Academy Vote — Repechage Tournée Ouvert Jusqu'au 2 Janvier, Vote SMS au 71500 | VisitBest",
+    h1: "Star Academy Vote — Tour Repechage Vote Open to 2 January, Six Remain, SMS Guide",
+    lead: "Updated 30 December 2026: the Star Academy 14 anniversary-week evaluations took place on Tuesday 29 December, in duos pairing current élèves with former students — singing: Noémie with Charles against Cameron with Anne-Laure; dance: Zoé with Axel against Isabella with Enola; theatre: Félix with Alice against Leeloo with Mélissa. Director Mosimann was absent. There were no nominations and nobody is in danger: the evaluations earn team points only for the 25th-anniversary Prime on Saturday 2 January 2027, and the official points have not been announced. The tour repechage vote, opened on 28 December with eight former élèves competing for the ninth tour place, remains open until 2 January, with no official standings published. Six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on Saturday 26 December; there is no elimination at the 2 January Prime. The official Star Academy vote is by SMS to 71500 from a French line in France métropolitaine.",
     heroBadge: "SONDAGE · REPECHAGE TOURNÉE OUVERT · VOTE SMS 71500 · 6 RESTANTS",
     leaderNote: "Cameron leads this sondage of the six remaining élèves — fan votes only, free and worldwide. The official vote is a paid SMS to 71500, France métropolitaine only.",
     pollType: "sa14",
@@ -4175,22 +4175,22 @@ export const polls = [
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Star Academy vote guide, updated 29 December 2026: the tour repechage public vote opened on 28 December for the ninth tour place, result 2 January 2027, plus how to vote officially by SMS to 71500 and the free Open Poll.",
+    metaDesc: "Star Academy vote guide, updated 30 December 2026: the tour repechage vote remains open until the 2 January 2027 anniversary Prime with no official standings, plus how to vote officially by SMS to 71500 and the free Open Poll.",
     factCardsTitle: "The Official Vote — At a Glance",
     factCards: [
-      { name: "🎤 Right now — 29 December 2026", rows: [["Repechage vote", "Opened Monday 28 December — 8 former élèves compete for the 9th tour place only; result at the anniversary Prime, Saturday 2 January 2027"], ["Team Étoile", "Zoé · Noémie · Félix, with Axel, Charles Doré and Alice (arrived 28 December)"], ["Team Starman", "Isabella · Cameron · Leeloo, with Anne-Laure Sibon, Enola Cox and Mélissa (arrived 28 December)"], ["Evaluations", "Today, Tuesday 29 December — judged by Kamel Ouali, Oscar Sisto and Marlène Schaff"], ["Élèves remaining", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Latest éliminée", "Maud — Prime 12, Saturday 26 December; no elimination at the 2 January Prime"]] },
+      { name: "🎤 Right now — 30 December 2026", rows: [["Evaluations 29 December", "Done in current + former student duos — singing Noémie/Charles vs Cameron/Anne-Laure, dance Zoé/Axel vs Isabella/Enola, theatre Félix/Alice vs Leeloo/Mélissa"], ["Nominations", "None — nobody in danger; team points only for the 2 January anniversary Prime, official points not announced"], ["Director", "Mosimann was absent from the 29 December evaluations"], ["Repechage vote", "Open until 2 January — 8 former élèves compete for the 9th tour place only; no official standings published"], ["Élèves remaining", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Latest éliminée", "Maud — Prime 12, Saturday 26 December; no elimination at the 2 January Prime"]] },
       { name: "How to vote", rows: [["By SMS", "Text the nommé's number (1, 2, 3…) to 71500"], ["By phone", "Call 3480 and follow the prompts"], ["TF1+ app", "The vote button prepares the same premium SMS — there is no free vote"], ["Cost", "€0.99 per vote + price of the SMS/call"]] },
       { name: "The rules", rows: [["Who can vote", "France métropolitaine only — Belgium, Switzerland, Québec excluded"], ["Caps (reported)", "49 votes/day per line, 199 per voting round"], ["Vote type", "Vote to SAVE your favourite nommé — public alone decides since prime 9"], ["When", "Opens at the nommés announcement in the quotidienne, closes live in the prime"]] },
-      { name: "Next vote", rows: [["Repechage", "Vote opened 28 December — result at the anniversary Prime, Saturday 2 January 2027, no elimination"], ["Nommés", "No nommés for the 2 January anniversary Prime — repechage result instead"], ["Official percentages", "TF1 publishes none — sondages are estimations only"]] },
+      { name: "Next vote", rows: [["Repechage", "Vote opened 28 December, open until 2 January — result at the anniversary Prime, Saturday 2 January 2027, no elimination; no official standings published"], ["Nommés", "No nommés for the 2 January anniversary Prime — repechage result instead"], ["Official percentages", "TF1 publishes none — sondages are estimations only"]] },
     ],
   },
 {
     slug: "star-academy-14-contestants",
     image: "/assets/bb-staracademy14/cover-candidats.jpg",
-    title: "Star Academy 2026 Candidats — Les 17 Élèves, 6 Restants, Équipes Anniversaire | VisitBest",
-    h1: "Les Candidats de Star Academy 2026 — Six Élèves Remain, Anniversary Teams Formed",
-    lead: "Updated 29 December 2026: the Star Academy tour repechage vote opened on Monday 28 December, with eight former élèves — Elija, Antoine, Amel, Morgan, Tracy, Brieuc, Ydriss and Kylian — competing for the ninth place on the 2027 tour only, not a return to the competition; the result comes at the 25th-anniversary Prime on Saturday 2 January 2027, when there will be no elimination. Six former students arrived at the château on Monday 28 December for anniversary week: Team Étoile is Zoé, Noémie and Félix with Axel, Charles Doré and Alice, and Team Starman is Isabella, Cameron and Leeloo with Anne-Laure Sibon, Enola Cox and Mélissa. The teams face evaluations today, Tuesday 29 December, judged by former teachers Kamel Ouali, Oscar Sisto and Marlène Schaff. Maud was eliminated at Prime 12 on Saturday 26 December, and six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Maud keeps her place on the 2027 tour. Seventeen élèves entered the Château des Vives-Eaux on 10 October 2026, aged 18 to 26.",
-    heroBadge: "LES 17 CANDIDATS · 6 RESTANTS · TEAM ÉTOILE vs TEAM STARMAN",
+    title: "Star Academy 2026 Candidats — Les 17 Élèves, 6 Restants, Évaluations en Duos | VisitBest",
+    h1: "Les Candidats de Star Academy 2026 — Six Élèves Remain, Evaluations Done in Duos",
+    lead: "Updated 30 December 2026: the Star Academy 14 anniversary-week evaluations took place on Tuesday 29 December, in duos pairing current élèves with former students — singing: Noémie with Charles against Cameron with Anne-Laure; dance: Zoé with Axel against Isabella with Enola; theatre: Félix with Alice against Leeloo with Mélissa. Director Mosimann was absent. There were no nominations and nobody is in danger: the evaluations earn team points only for the 25th-anniversary Prime on Saturday 2 January 2027, and the official points have not been announced. The tour repechage vote, opened on 28 December with eight former élèves competing for the ninth tour place, remains open until 2 January, with no official standings published. Six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on Saturday 26 December; there is no elimination at the 2 January Prime. Seventeen élèves entered the Château des Vives-Eaux on 10 October 2026, aged 18 to 26.",
+    heroBadge: "LES 17 CANDIDATS · 6 RESTANTS · ÉVALUATIONS EN DUOS 29 DÉCEMBRE",
     leaderNote: "Cameron leads this favourite-élève poll — fan votes only. All 17 candidats are profiled below, remaining and éliminés alike.",
     pollType: "sa14",
     question: "Who is your favourite candidat of Star Academy 2026?",
@@ -4209,10 +4209,10 @@ export const polls = [
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Star Academy 2026 candidats, updated 29 December 2026: all 17 élèves profiled, the 6 remaining after Maud's Prime 12 elimination, the anniversary-week teams and the eight repechage candidates for the ninth tour place.",
+    metaDesc: "Star Academy 2026 candidats, updated 30 December 2026: all 17 élèves profiled, the 6 remaining after Maud's Prime 12 elimination, the 29 December duo evaluations with no nominations and the eight repechage candidates for the ninth tour place.",
     factCardsTitle: "The Promo 2026 — At a Glance",
     factCards: [
-      { name: "🎤 Right now — 29 December 2026", rows: [["Repechage vote", "Opened Monday 28 December — 8 former élèves compete for the 9th tour place only; result at the anniversary Prime, Saturday 2 January 2027"], ["Team Étoile", "Zoé · Noémie · Félix, with Axel, Charles Doré and Alice (arrived 28 December)"], ["Team Starman", "Isabella · Cameron · Leeloo, with Anne-Laure Sibon, Enola Cox and Mélissa (arrived 28 December)"], ["Evaluations", "Today, Tuesday 29 December — judged by Kamel Ouali, Oscar Sisto and Marlène Schaff"], ["Élèves remaining", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Latest éliminée", "Maud — Prime 12, Saturday 26 December; no elimination at the 2 January Prime"]] },
+      { name: "🎤 Right now — 30 December 2026", rows: [["Evaluations 29 December", "Done in current + former student duos — singing Noémie/Charles vs Cameron/Anne-Laure, dance Zoé/Axel vs Isabella/Enola, theatre Félix/Alice vs Leeloo/Mélissa"], ["Nominations", "None — nobody in danger; team points only for the 2 January anniversary Prime, official points not announced"], ["Director", "Mosimann was absent from the 29 December evaluations"], ["Repechage vote", "Open until 2 January — 8 former élèves compete for the 9th tour place only; no official standings published"], ["Élèves remaining", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Latest éliminée", "Maud — Prime 12, Saturday 26 December; no elimination at the 2 January Prime"]] },
       { name: "The cast", rows: [["Entered", "17 élèves, 10 October 2026, aged 18–26"], ["Still in", "6 élèves — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Already out", "11 — 1 abandon (Khalil) + 10 éliminés, Maud most recently"], ["Firsts", "Félix, first Québécois ever; Brieuc from Belgium, Leeloo Franco-Belgian"]] },
       { name: "The château team", rows: [["Director", "Quentin Mosimann — season 7 winner, first ex-winner to direct"], ["Host", "Nikos Aliagas (primes), Karima Charni (after)"], ["Parrain", "Vianney"], ["Teachers", "Sofia Morgavi (chant), Jonathan Jenvrin (danse), Alain Degois (théâtre), Ladji Doucouré (sport)"]] },
       { name: "The season", rows: [["Château", "Château des Vives-Eaux, Dammarie-les-Lys"], ["Next prime", "25th-anniversary Prime, Saturday 2 January 2027, TF1 — no elimination"], ["Prize", "€100,000 + Sony Music contract"]] },
@@ -4221,10 +4221,10 @@ export const polls = [
 {
     slug: "star-academy-14-eliminations",
     image: "/assets/bb-staracademy14/cover-elimines.jpg",
-    title: "Star Academy 2026 Éliminés — Maud Éliminée au Prime 12, Repechage Ouvert | VisitBest",
-    h1: "Les Éliminés de Star Academy 2026 — Maud Out at Prime 12, Repechage Vote Open",
-    lead: "Updated 29 December 2026: the Star Academy tour repechage vote opened on Monday 28 December, with eight former élèves — Elija, Antoine, Amel, Morgan, Tracy, Brieuc, Ydriss and Kylian — competing for the ninth place on the 2027 tour only, not a return to the competition; the result comes at the 25th-anniversary Prime on Saturday 2 January 2027, when there will be no elimination. Six former students arrived at the château on Monday 28 December for anniversary week: Team Étoile is Zoé, Noémie and Félix with Axel, Charles Doré and Alice, and Team Starman is Isabella, Cameron and Leeloo with Anne-Laure Sibon, Enola Cox and Mélissa. The teams face evaluations today, Tuesday 29 December, judged by former teachers Kamel Ouali, Oscar Sisto and Marlène Schaff. Maud was eliminated at Prime 12 on Saturday 26 December, and six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Maud keeps her place on the 2027 tour. The elimination order runs prime by prime from the first departures to Maud at Prime 12, and there is no elimination at the 2 January anniversary Prime.",
-    heroBadge: "11 DÉPARTS · MAUD 26 DÉCEMBRE · REPECHAGE OUVERT · 6 RESTANTS",
+    title: "Star Academy 2026 Éliminés — Maud Éliminée au Prime 12, Aucune Élimination le 2 Janvier | VisitBest",
+    h1: "Les Éliminés de Star Academy 2026 — Maud Out at Prime 12, No Elimination on 2 January",
+    lead: "Updated 30 December 2026: the Star Academy 14 anniversary-week evaluations took place on Tuesday 29 December, in duos pairing current élèves with former students — singing: Noémie with Charles against Cameron with Anne-Laure; dance: Zoé with Axel against Isabella with Enola; theatre: Félix with Alice against Leeloo with Mélissa. Director Mosimann was absent. There were no nominations and nobody is in danger: the evaluations earn team points only for the 25th-anniversary Prime on Saturday 2 January 2027, and the official points have not been announced. The tour repechage vote, opened on 28 December with eight former élèves competing for the ninth tour place, remains open until 2 January, with no official standings published. Six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on Saturday 26 December; there is no elimination at the 2 January Prime. The elimination order runs prime by prime from the first departures to Maud at Prime 12, and there is no elimination at the 2 January anniversary Prime.",
+    heroBadge: "11 DÉPARTS · MAUD 26 DÉCEMBRE · ÉVALUATIONS 29 DÉCEMBRE · 6 RESTANTS",
     leaderNote: "Kylian leads this most-unlucky-éliminé poll — out at the doors of the tour while the sondages had Mélina last. Fan votes only.",
     pollType: "sa14",
     question: "Who was the most unlucky éliminé of Star Academy 2026?",
@@ -4243,13 +4243,13 @@ export const polls = [
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Star Academy 2026 éliminés, updated 29 December 2026: full elimination order prime by prime, Maud most recently at Prime 12, the tour repechage vote open for the ninth tour place and no elimination on 2 January. Six élèves remain.",
+    metaDesc: "Star Academy 2026 éliminés, updated 30 December 2026: full elimination order prime by prime, Maud most recently at Prime 12, no nominations from the 29 December evaluations and no elimination on 2 January. Six élèves remain.",
     factCardsTitle: "The Éliminations — At a Glance",
     factCards: [
-      { name: "🎤 Right now — 29 December 2026", rows: [["Repechage vote", "Opened Monday 28 December — 8 former élèves compete for the 9th tour place only; result at the anniversary Prime, Saturday 2 January 2027"], ["Team Étoile", "Zoé · Noémie · Félix, with Axel, Charles Doré and Alice (arrived 28 December)"], ["Team Starman", "Isabella · Cameron · Leeloo, with Anne-Laure Sibon, Enola Cox and Mélissa (arrived 28 December)"], ["Evaluations", "Today, Tuesday 29 December — judged by Kamel Ouali, Oscar Sisto and Marlène Schaff"], ["Élèves remaining", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Latest éliminée", "Maud — Prime 12, Saturday 26 December; no elimination at the 2 January Prime"]] },
+      { name: "🎤 Right now — 30 December 2026", rows: [["Evaluations 29 December", "Done in current + former student duos — singing Noémie/Charles vs Cameron/Anne-Laure, dance Zoé/Axel vs Isabella/Enola, theatre Félix/Alice vs Leeloo/Mélissa"], ["Nominations", "None — nobody in danger; team points only for the 2 January anniversary Prime, official points not announced"], ["Director", "Mosimann was absent from the 29 December evaluations"], ["Repechage vote", "Open until 2 January — 8 former élèves compete for the 9th tour place only; no official standings published"], ["Élèves remaining", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Latest éliminée", "Maud — Prime 12, Saturday 26 December; no elimination at the 2 January Prime"]] },
       { name: "The order", rows: [["Abandon", "Khalil — walked out 14 October, nominations cancelled"], ["Primes 3–5", "Elija (24 Oct) · Antoine (31 Oct) · Morgan (6 Nov)"], ["Primes 6–8", "Tracy (14 Nov) · Amel (20 Nov) · Ydriss (28 Nov)"], ["Primes 9–10", "Brieuc (5 Dec) · Kylian (11 Dec)"]] },
       { name: "How éliminations work", rows: [["Nommés", "Usually 3, from the weekday évaluations"], ["Until prime 8", "Public saved one, élèves saved a second, third éliminé"], ["From prime 9", "Élèves' save removed — public vote alone decides"], ["Percentages", "TF1 publishes none"]] },
-      { name: "Still standing", rows: [["8 élèves", "6 élèves — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Next prime", "25th-anniversary Prime, Saturday 2 January 2027, TF1 — no elimination"]] },
+      { name: "Still standing", rows: [["6 élèves", "6 élèves — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Next prime", "25th-anniversary Prime, Saturday 2 January 2027, TF1 — no elimination"]] },
     ],
   },
 {
@@ -4379,10 +4379,10 @@ export const polls = [
 {
   "slug": "big-brother-vip-albania-6-voting",
   "image": "/assets/bb-albania6/cover-voting.jpg",
-  "title": "Big Brother VIP Albania 6 Voting — Votimi: 7 Nominated, Black Envelope Tonight | VisitBest",
-  "h1": "Big Brother VIP Albania 6 Voting (Votimi) — Seven Nominated, One Out Tonight",
-  "lead": "Updated 29 December 2026: the first black envelope of the season arrived in the Big Brother VIP Albania 6 house on Monday 28 December; the housemates were told not to touch it, and it will be opened at tonight's Tuesday 29 December Prime — its contents are not yet known. Dita Bej Shala is house leader, chosen on 27 December. Dylan Reka was the first evicted housemate, leaving at the Saturday 26 December Prime with the fewest save votes; 17 housemates remain and the prize is €200,000. The seven nominees are Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin, and one of them leaves tonight, Tuesday 29 December. Big Brother VIP Albania 6 premiered on Sunday 20 December 2026 on Top Channel with 15 housemates, and three more entered on 22 December, taking the house to 18.",
-  "heroBadge": "VOTIMI · 7 NOMINATED · ONE LEAVES TONIGHT 29 DEC · BLACK ENVELOPE",
+  "title": "Big Brother VIP Albania 6 Voting — Votimi: Kejsi vs Renee Head-to-Head | VisitBest",
+  "h1": "Big Brother VIP Albania 6 Voting (Votimi) — Kejsi vs Renee, One Leaves 2 January",
+  "lead": "Updated 30 December 2026: Benard was evicted at the Tuesday 29 December Prime of Big Brother VIP Albania 6, leaving from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin) after facing Kevin in the studio; he did not return to the house, and 16 housemates remain. The first black envelope of the season was opened at the same Prime: Kejsi Borri and Renee Refo are now head-to-head in a televote after rule breaks — Kejsi made a remark to Arsid that Big Brother ruled broke the rules, and Renee threw beer over Arsid during an argument — and one of the two leaves on Saturday 2 January 2027. Dita Bej Shala, chosen house leader on 27 December, has lost the leader role after the cigarette-sharing rule was broken. Dylan Reka was the first evicted housemate, leaving at the Saturday 26 December Prime. The prize is €200,000. Big Brother VIP Albania 6 premiered on Sunday 20 December 2026 on Top Channel with 15 housemates, and three more entered on 22 December, taking the house to 18.",
+  "heroBadge": "VOTIMI · KEJSI vs RENEE · ONE LEAVES 2 JANUARY · 16 REMAIN",
   "leaderNote": "Luiz Ejlli leads this Open Poll, which still asks about past winners. It measures VisitBest audience sentiment only and is not the official Big Brother VIP Albania televote.",
   "pollType": "bbva6",
   "question": "Which past Big Brother VIP Albania winner had the strongest public support?",
@@ -4429,27 +4429,31 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Big Brother VIP Albania 6 votimi guide, updated 29 December 2026: seven nominated with one out tonight, Tuesday 29 December, the first black envelope opened at the same Prime, Dita Bej Shala house leader, Dylan Reka first evicted and 17 remaining.",
+  "metaDesc": "Big Brother VIP Albania 6 votimi guide, updated 30 December 2026: Kejsi Borri and Renee Refo are head-to-head after the black envelope, one leaves on 2 January, Benard was evicted on 29 December and 16 remain.",
   "factCardsTitle": "Big Brother VIP Albania 6 Voting (Votimi) — At a Glance",
   "factCards": [
     {
-      "name": "✉️ Right now — 29 December 2026",
+      "name": "✉️ Right now — 30 December 2026",
       "rows": [
         [
+          "Evicted 29 December",
+          "Benard — from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta, Kevin); faced Kevin in the studio and did not return to the house"
+        ],
+        [
           "Black envelope",
-          "First of the season — arrived Monday 28 December, housemates told not to touch it; opened at tonight's Prime, contents unknown"
+          "Opened at the 29 December Prime — Kejsi Borri and Renee Refo are head-to-head in a televote; one leaves Saturday 2 January 2027"
+        ],
+        [
+          "Rule breaks",
+          "Kejsi made a remark to Arsid that Big Brother ruled broke the rules; Renee threw beer over Arsid during an argument"
         ],
         [
           "House leader",
-          "Dita Bej Shala — chosen 27 December"
-        ],
-        [
-          "Nominees",
-          "Arsid · Samo · Fero · Diana · Benard · Blerta · Kevin — one leaves tonight, Tuesday 29 December"
+          "Dita Bej Shala, chosen 27 December, has lost the leader role after the cigarette-sharing rule was broken"
         ],
         [
           "Housemates left",
-          "17"
+          "16"
         ],
         [
           "First evicted",
@@ -4479,11 +4483,11 @@ export const polls = [
       "rows": [
         [
           "Cast",
-          "17 remain — 15 premiere night + Kevin Bogdo, Dita and Benardi on 22 Dec; Dylan Reka evicted 26 Dec"
+          "16 remain — 15 premiere night + Kevin Bogdo, Dita and Benardi on 22 Dec; Dylan Reka evicted 26 Dec, Benard evicted 29 Dec"
         ],
         [
           "Official vote",
-          "First televote is vote to save (Albano, Kevin, Dylan, Dita, Blerta and Anastasia; Dylan Reka left Sat 26 Dec) — SMS/app/site method still not announced; past-season routes only below"
+          "The first televote was vote to save (Albano, Kevin, Dylan, Dita, Blerta and Anastasia; Dylan Reka left Sat 26 Dec); the current head-to-head is Kejsi Borri vs Renee Refo, one out Sat 2 Jan — past-season voting routes below"
         ]
       ]
     },
@@ -4505,10 +4509,10 @@ export const polls = [
 {
   "slug": "big-brother-vip-albania-6-winner-prediction",
   "image": "/assets/bb-albania6/cover-winner-prediction.jpg",
-  "title": "Big Brother VIP Albania 6 Winner Prediction — Kush Fiton? Black Envelope Night | VisitBest",
-  "h1": "Big Brother VIP Albania 6 Winner Prediction: Kush Fiton? — 17 Remain, Dita Leader",
-  "lead": "Updated 29 December 2026: the first black envelope of the season arrived in the Big Brother VIP Albania 6 house on Monday 28 December; the housemates were told not to touch it, and it will be opened at tonight's Tuesday 29 December Prime — its contents are not yet known. Dita Bej Shala is house leader, chosen on 27 December. Dylan Reka was the first evicted housemate, leaving at the Saturday 26 December Prime with the fewest save votes; 17 housemates remain and the prize is €200,000. The seven nominees are Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin, and one of them leaves tonight, Tuesday 29 December. Kush fiton — who wins Big Brother VIP Albania 6 is still wide open.",
-  "heroBadge": "KUSH FITON? · WINNER PREDICTION · 17 REMAIN · BLACK ENVELOPE TONIGHT",
+  "title": "Big Brother VIP Albania 6 Winner Prediction — Kush Fiton? 16 Remain, Benard Out | VisitBest",
+  "h1": "Big Brother VIP Albania 6 Winner Prediction: Kush Fiton? — 16 Remain, Kejsi vs Renee Next",
+  "lead": "Updated 30 December 2026: Benard was evicted at the Tuesday 29 December Prime of Big Brother VIP Albania 6, leaving from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin) after facing Kevin in the studio; he did not return to the house, and 16 housemates remain. The first black envelope of the season was opened at the same Prime: Kejsi Borri and Renee Refo are now head-to-head in a televote after rule breaks — Kejsi made a remark to Arsid that Big Brother ruled broke the rules, and Renee threw beer over Arsid during an argument — and one of the two leaves on Saturday 2 January 2027. Dita Bej Shala, chosen house leader on 27 December, has lost the leader role after the cigarette-sharing rule was broken. Dylan Reka was the first evicted housemate, leaving at the Saturday 26 December Prime. The prize is €200,000. Kush fiton — who wins Big Brother VIP Albania 6 is still wide open.",
+  "heroBadge": "KUSH FITON? · WINNER PREDICTION · 16 REMAIN · BENARD EVICTED",
   "leaderNote": "Gjesti Kelmendi narrowly leads Luiz Ejlli in this Open Poll, which still asks about past winners. It is audience sentiment only, not an official result.",
   "pollType": "bbva6",
   "question": "If a past winner returned for Season 6, who would win again?",
@@ -4555,27 +4559,31 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Kush fiton Big Brother VIP Albania 6? Winner prediction updated 29 December 2026: Dita Bej Shala house leader, Dylan Reka first evicted, 17 housemates remain, seven nominated for tonight and the first black envelope opened at the Prime.",
+  "metaDesc": "Kush fiton Big Brother VIP Albania 6? Winner prediction updated 30 December 2026: Benard evicted on 29 December, 16 housemates remain, Kejsi Borri and Renee Refo head-to-head from the black envelope and Dita Bej Shala no longer leader.",
   "factCardsTitle": "Big Brother VIP Albania 6 Winner Prediction — At a Glance",
   "factCards": [
     {
-      "name": "✉️ Right now — 29 December 2026",
+      "name": "✉️ Right now — 30 December 2026",
       "rows": [
         [
+          "Evicted 29 December",
+          "Benard — from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta, Kevin); faced Kevin in the studio and did not return to the house"
+        ],
+        [
           "Black envelope",
-          "First of the season — arrived Monday 28 December, housemates told not to touch it; opened at tonight's Prime, contents unknown"
+          "Opened at the 29 December Prime — Kejsi Borri and Renee Refo are head-to-head in a televote; one leaves Saturday 2 January 2027"
+        ],
+        [
+          "Rule breaks",
+          "Kejsi made a remark to Arsid that Big Brother ruled broke the rules; Renee threw beer over Arsid during an argument"
         ],
         [
           "House leader",
-          "Dita Bej Shala — chosen 27 December"
-        ],
-        [
-          "Nominees",
-          "Arsid · Samo · Fero · Diana · Benard · Blerta · Kevin — one leaves tonight, Tuesday 29 December"
+          "Dita Bej Shala, chosen 27 December, has lost the leader role after the cigarette-sharing rule was broken"
         ],
         [
           "Housemates left",
-          "17"
+          "16"
         ],
         [
           "First evicted",
@@ -4609,7 +4617,7 @@ export const polls = [
         ],
         [
           "Cast",
-          "17 housemates remain — 15 premiere night + 3 on 22 Dec; Dylan Reka evicted 26 Dec"
+          "16 housemates remain — 15 premiere night + 3 on 22 Dec; Dylan Reka evicted 26 Dec, Benard evicted 29 Dec"
         ]
       ]
     },
@@ -4631,10 +4639,10 @@ export const polls = [
 {
   "slug": "big-brother-vip-albania-6-evictions",
   "image": "/assets/bb-albania6/cover-evictions.jpg",
-  "title": "Big Brother VIP Albania 6 Evictions — Kush Del? Black Envelope, 7 Nominated | VisitBest",
-  "h1": "Big Brother VIP Albania 6 Evictions (Kush Del?) — Black Envelope Opened Tonight",
-  "lead": "Updated 29 December 2026: the first black envelope of the season arrived in the Big Brother VIP Albania 6 house on Monday 28 December; the housemates were told not to touch it, and it will be opened at tonight's Tuesday 29 December Prime — its contents are not yet known. Dita Bej Shala is house leader, chosen on 27 December. Dylan Reka was the first evicted housemate, leaving at the Saturday 26 December Prime with the fewest save votes; 17 housemates remain and the prize is €200,000. The seven nominees are Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin, and one of them leaves tonight, Tuesday 29 December. Kush del — who leaves Big Brother VIP Albania 6 next is decided tonight, Tuesday 29 December, at the same Prime where the black envelope is opened.",
-  "heroBadge": "KUSH DEL? · BLACK ENVELOPE TONIGHT · 17 REMAIN · 7 NOMINATED",
+  "title": "Big Brother VIP Albania 6 Evictions — Kush Del? Benard Out, Kejsi vs Renee Next | VisitBest",
+  "h1": "Big Brother VIP Albania 6 Evictions (Kush Del?) — Benard Out, One of Kejsi or Renee Leaves 2 January",
+  "lead": "Updated 30 December 2026: Benard was evicted at the Tuesday 29 December Prime of Big Brother VIP Albania 6, leaving from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin) after facing Kevin in the studio; he did not return to the house, and 16 housemates remain. The first black envelope of the season was opened at the same Prime: Kejsi Borri and Renee Refo are now head-to-head in a televote after rule breaks — Kejsi made a remark to Arsid that Big Brother ruled broke the rules, and Renee threw beer over Arsid during an argument — and one of the two leaves on Saturday 2 January 2027. Dita Bej Shala, chosen house leader on 27 December, has lost the leader role after the cigarette-sharing rule was broken. Dylan Reka was the first evicted housemate, leaving at the Saturday 26 December Prime. The prize is €200,000. Kush del — who leaves Big Brother VIP Albania 6 next is one of Kejsi Borri and Renee Refo, decided on Saturday 2 January 2027.",
+  "heroBadge": "KUSH DEL? · BENARD EVICTED · KEJSI vs RENEE · 16 REMAIN",
   "leaderNote": "Luiz Ejlli leads the survival poll, which still asks about past winners. It is VisitBest audience sentiment only and does not predict an official eviction.",
   "pollType": "bbva6",
   "question": "Which past winner would survive a first Big Brother VIP Albania nomination?",
@@ -4681,27 +4689,31 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Kush del from Big Brother VIP Albania 6? Updated 29 December 2026: the first black envelope is opened at tonight's Prime, Dita Bej Shala is house leader, Dylan Reka was first evicted on 26 December, 17 remain and seven are nominated, one out tonight.",
+  "metaDesc": "Kush del from Big Brother VIP Albania 6? Updated 30 December 2026: Benard was evicted on 29 December, the black envelope put Kejsi Borri and Renee Refo head-to-head with one out on 2 January, and 16 housemates remain.",
   "factCardsTitle": "Big Brother VIP Albania 6 Evictions (Kush Del?) — At a Glance",
   "factCards": [
     {
-      "name": "✉️ Right now — 29 December 2026",
+      "name": "✉️ Right now — 30 December 2026",
       "rows": [
         [
+          "Evicted 29 December",
+          "Benard — from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta, Kevin); faced Kevin in the studio and did not return to the house"
+        ],
+        [
           "Black envelope",
-          "First of the season — arrived Monday 28 December, housemates told not to touch it; opened at tonight's Prime, contents unknown"
+          "Opened at the 29 December Prime — Kejsi Borri and Renee Refo are head-to-head in a televote; one leaves Saturday 2 January 2027"
+        ],
+        [
+          "Rule breaks",
+          "Kejsi made a remark to Arsid that Big Brother ruled broke the rules; Renee threw beer over Arsid during an argument"
         ],
         [
           "House leader",
-          "Dita Bej Shala — chosen 27 December"
-        ],
-        [
-          "Nominees",
-          "Arsid · Samo · Fero · Diana · Benard · Blerta · Kevin — one leaves tonight, Tuesday 29 December"
+          "Dita Bej Shala, chosen 27 December, has lost the leader role after the cigarette-sharing rule was broken"
         ],
         [
           "Housemates left",
-          "17"
+          "16"
         ],
         [
           "First evicted",
@@ -4731,7 +4743,7 @@ export const polls = [
       "rows": [
         [
           "Cast",
-          "17 housemates remain — Dylan Reka evicted 26 Dec"
+          "16 housemates remain — Dylan Reka evicted 26 Dec, Benard evicted 29 Dec"
         ],
         [
           "First televote",
@@ -5631,8 +5643,8 @@ export const polls = [
   "slug": "star-academy-14-voting-tally",
   "image": "/assets/bb-staracademy14/cover-voting.jpg",
   "title": "Star Academy 14 Voting Tally — Repechage Tournée, Sondage et Classement | VisitBest",
-  "h1": "Star Academy 14 Voting Tally — Repechage Vote Open, Classement du Jour",
-  "lead": "Updated 29 December 2026: the Star Academy tour repechage vote opened on Monday 28 December, with eight former élèves — Elija, Antoine, Amel, Morgan, Tracy, Brieuc, Ydriss and Kylian — competing for the ninth place on the 2027 tour only, not a return to the competition; the result comes at the 25th-anniversary Prime on Saturday 2 January 2027, when there will be no elimination. Six former students arrived at the château on Monday 28 December for anniversary week: Team Étoile is Zoé, Noémie and Félix with Axel, Charles Doré and Alice, and Team Starman is Isabella, Cameron and Leeloo with Anne-Laure Sibon, Enola Cox and Mélissa. The teams face evaluations today, Tuesday 29 December, judged by former teachers Kamel Ouali, Oscar Sisto and Marlène Schaff. Maud was eliminated at Prime 12 on Saturday 26 December, and six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Maud keeps her place on the 2027 tour. The tally board below is the VisitBest Open Poll sondage exactly as readers voted. TF1 publishes no official percentages, so this classement is fan sentiment.",
+  "h1": "Star Academy 14 Voting Tally — Repechage Vote Open to 2 January, Classement du Jour",
+  "lead": "Updated 30 December 2026: the Star Academy 14 anniversary-week evaluations took place on Tuesday 29 December, in duos pairing current élèves with former students — singing: Noémie with Charles against Cameron with Anne-Laure; dance: Zoé with Axel against Isabella with Enola; theatre: Félix with Alice against Leeloo with Mélissa. Director Mosimann was absent. There were no nominations and nobody is in danger: the evaluations earn team points only for the 25th-anniversary Prime on Saturday 2 January 2027, and the official points have not been announced. The tour repechage vote, opened on 28 December with eight former élèves competing for the ninth tour place, remains open until 2 January, with no official standings published. Six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on Saturday 26 December; there is no elimination at the 2 January Prime. The tally board below is the VisitBest Open Poll sondage exactly as readers voted. TF1 publishes no official percentages, so this classement is fan sentiment.",
   "heroBadge": "STAR ACADEMY 14 · SONDAGE · REPECHAGE OUVERT · 6 RESTANTS",
   "leaderNote": "Cameron leads the tally — fan votes only. TF1 publishes no official percentages; the official vote is a paid SMS to 71500, France only.",
   "pollType": "sa14",
@@ -5704,27 +5716,27 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Star Academy 14 voting tally and sondage classement, updated 29 December 2026: tour repechage vote open for the ninth tour place, anniversary-week evaluations today, six élèves remain. TF1 publishes no official percentages.",
+  "metaDesc": "Star Academy 14 voting tally and sondage classement, updated 30 December 2026: tour repechage vote open until 2 January with no official standings, anniversary evaluations done 29 December, six élèves remain. TF1 publishes no official percentages.",
   "factCardsTitle": "📊 The Tally at a Glance",
   "factCards": [
     {
-      "name": "🎤 Right now — 29 December 2026",
+      "name": "🎤 Right now — 30 December 2026",
       "rows": [
         [
+          "Evaluations 29 December",
+          "Done in current + former student duos — singing Noémie/Charles vs Cameron/Anne-Laure, dance Zoé/Axel vs Isabella/Enola, theatre Félix/Alice vs Leeloo/Mélissa"
+        ],
+        [
+          "Nominations",
+          "None — nobody in danger; team points only for the 2 January anniversary Prime, official points not announced"
+        ],
+        [
+          "Director",
+          "Mosimann was absent from the 29 December evaluations"
+        ],
+        [
           "Repechage vote",
-          "Opened Monday 28 December — 8 former élèves compete for the 9th tour place only; result at the anniversary Prime, Saturday 2 January 2027"
-        ],
-        [
-          "Team Étoile",
-          "Zoé · Noémie · Félix, with Axel, Charles Doré and Alice (arrived 28 December)"
-        ],
-        [
-          "Team Starman",
-          "Isabella · Cameron · Leeloo, with Anne-Laure Sibon, Enola Cox and Mélissa (arrived 28 December)"
-        ],
-        [
-          "Evaluations",
-          "Today, Tuesday 29 December — judged by Kamel Ouali, Oscar Sisto and Marlène Schaff"
+          "Open until 2 January — 8 former élèves compete for the 9th tour place only; no official standings published"
         ],
         [
           "Élèves remaining",
@@ -5762,10 +5774,10 @@ export const polls = [
 {
   "slug": "star-academy-14-nominations",
   "image": "/assets/bb-staracademy14/cover-voting.jpg",
-  "title": "Star Academy 14 Nominations — Anniversary Week, Repechage Tournée Ouvert | VisitBest",
-  "h1": "Star Academy 14 Nominations — No Elimination on 2 January, Repechage Vote Open",
-  "lead": "Updated 29 December 2026: the Star Academy tour repechage vote opened on Monday 28 December, with eight former élèves — Elija, Antoine, Amel, Morgan, Tracy, Brieuc, Ydriss and Kylian — competing for the ninth place on the 2027 tour only, not a return to the competition; the result comes at the 25th-anniversary Prime on Saturday 2 January 2027, when there will be no elimination. Six former students arrived at the château on Monday 28 December for anniversary week: Team Étoile is Zoé, Noémie and Félix with Axel, Charles Doré and Alice, and Team Starman is Isabella, Cameron and Leeloo with Anne-Laure Sibon, Enola Cox and Mélissa. The teams face evaluations today, Tuesday 29 December, judged by former teachers Kamel Ouali, Oscar Sisto and Marlène Schaff. Maud was eliminated at Prime 12 on Saturday 26 December, and six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Maud keeps her place on the 2027 tour. This page carries the full nomination history of the season.",
-  "heroBadge": "STAR ACADEMY 14 · ANNIVERSARY WEEK · REPECHAGE OUVERT · 6 RESTANTS",
+  "title": "Star Academy 14 Nominations — No Nominations This Week, Repechage Tournée Ouvert | VisitBest",
+  "h1": "Star Academy 14 Nominations — None From the 29 December Evaluations, Repechage Open",
+  "lead": "Updated 30 December 2026: the Star Academy 14 anniversary-week evaluations took place on Tuesday 29 December, in duos pairing current élèves with former students — singing: Noémie with Charles against Cameron with Anne-Laure; dance: Zoé with Axel against Isabella with Enola; theatre: Félix with Alice against Leeloo with Mélissa. Director Mosimann was absent. There were no nominations and nobody is in danger: the evaluations earn team points only for the 25th-anniversary Prime on Saturday 2 January 2027, and the official points have not been announced. The tour repechage vote, opened on 28 December with eight former élèves competing for the ninth tour place, remains open until 2 January, with no official standings published. Six élèves remain — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on Saturday 26 December; there is no elimination at the 2 January Prime. This page carries the full nomination history of the season.",
+  "heroBadge": "STAR ACADEMY 14 · NO NOMINATIONS · REPECHAGE OUVERT · 6 RESTANTS",
   "leaderNote": "Mélina was eliminated at prime 11 and Félix was saved by the public; six élèves remain, Maud went out at prime 12 on 26 December, and the repechage for the ninth tour place is decided at the anniversary Prime on 2 January 2027 with no elimination. The Open Poll below is unchanged — fan votes only; the official vote is a paid SMS to 71500, France only.",
   "pollType": "sa14",
   "question": "Qui ne mérite pas d'être nommé — who least deserves nomination this week?",
@@ -5833,27 +5845,27 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Star Academy 14 nominations, updated 29 December 2026: anniversary-week teams face evaluations today, the tour repechage vote is open for the ninth tour place, six élèves remain — full nomination history.",
+  "metaDesc": "Star Academy 14 nominations, updated 30 December 2026: the 29 December duo evaluations produced no nominations, team points only for the 2 January Prime; the tour repechage vote is open and six élèves remain — full nomination history.",
   "factCardsTitle": "📊 The Tally at a Glance",
   "factCards": [
     {
-      "name": "🎤 Right now — 29 December 2026",
+      "name": "🎤 Right now — 30 December 2026",
       "rows": [
         [
+          "Evaluations 29 December",
+          "Done in current + former student duos — singing Noémie/Charles vs Cameron/Anne-Laure, dance Zoé/Axel vs Isabella/Enola, theatre Félix/Alice vs Leeloo/Mélissa"
+        ],
+        [
+          "Nominations",
+          "None — nobody in danger; team points only for the 2 January anniversary Prime, official points not announced"
+        ],
+        [
+          "Director",
+          "Mosimann was absent from the 29 December evaluations"
+        ],
+        [
           "Repechage vote",
-          "Opened Monday 28 December — 8 former élèves compete for the 9th tour place only; result at the anniversary Prime, Saturday 2 January 2027"
-        ],
-        [
-          "Team Étoile",
-          "Zoé · Noémie · Félix, with Axel, Charles Doré and Alice (arrived 28 December)"
-        ],
-        [
-          "Team Starman",
-          "Isabella · Cameron · Leeloo, with Anne-Laure Sibon, Enola Cox and Mélissa (arrived 28 December)"
-        ],
-        [
-          "Evaluations",
-          "Today, Tuesday 29 December — judged by Kamel Ouali, Oscar Sisto and Marlène Schaff"
+          "Open until 2 January — 8 former élèves compete for the 9th tour place only; no official standings published"
         ],
         [
           "Élèves remaining",
@@ -5870,7 +5882,7 @@ export const polls = [
       "rows": [
         [
           "Leader",
-          "No nommés yet for prime 11"
+          "No nommés — anniversary week, no elimination at the 2 January Prime"
         ],
         [
           "Last updated",
@@ -5891,10 +5903,10 @@ export const polls = [
 {
   "slug": "gran-hermano-vip-9-voting-tally",
   "image": "/assets/bb-ghvip9/cover-voting.jpg",
-  "title": "Gran Hermano VIP 9 Voting Tally — Clasificación Hoy, Three Nominados | VisitBest",
-  "h1": "Gran Hermano VIP 9 Voting Tally — La Clasificación de Hoy, 29 December",
-  "lead": "Updated 29 December 2026: at the Noche de confesiones on Sunday 27 December, the audience saved Nacho de Borbón first and then Robert Mendoza, leaving Arturo Requejo, Lía Romero and Náyades Lospitao as the three remaining nominados. The fifth eviction takes place tonight, Tuesday 29 December, at the extraordinary gala Especial Etiqueta — moved to Tuesday because Thursday is New Year's Eve — with the vote to evict open in the Mediaset Infinity app. The third Hotel Navidad guest, kept secret until the gala, was Gerard Arias, who entered on 27 December alongside Maica Benedicto and Claudia Chacón; all three are guests, not contestants, so they cannot win or be evicted. Karmele Marchante was the fourth evicted housemate, evicted at Gala 6 on Tuesday 22 December against Arturo Requejo by 51.33% to 48.67%, leaving 9 housemates; Gianmarco Onestini was evicted on Thursday 17 December. The tally board below is the VisitBest Open Poll exactly as readers voted it — its options and standings are unchanged. The official vote is free, vote-to-evict, in the Mediaset Infinity app — Telecinco publishes no live percentages.",
-  "heroBadge": "GH VIP 9 · CLASIFICACIÓN · 3 NOMINADOS · VOTO PARA EXPULSAR",
+  "title": "Gran Hermano VIP 9 Voting Tally — Clasificación Hoy, Gala Held 29 Dec | VisitBest",
+  "h1": "Gran Hermano VIP 9 Voting Tally — La Clasificación de Hoy, 30 December",
+  "lead": "Updated 30 December 2026: the extraordinary Especial Etiqueta gala was held on Tuesday 29 December, with Arturo Requejo, Lía Romero and Náyades Lospitao the three nominados facing the fifth eviction after the audience saved Nacho de Borbón first and then Robert Mendoza at the Noche de confesiones on Sunday 27 December. At this update the fifth evictee had not yet been confirmed in published sources, so this page does not name one; it will be updated once the result is confirmed. There is no gala on Thursday 31 December, New Year's Eve. Maica Benedicto, Claudia Chacón and Gerard Arias entered on 27 December as Hotel Navidad guests, not contestants, so they cannot win or be evicted. Karmele Marchante was the fourth evicted housemate, on Tuesday 22 December, leaving 9 housemates before the 29 December gala; Gianmarco Onestini was evicted on Thursday 17 December. The tally board below is the VisitBest Open Poll exactly as readers voted it — its options and standings are unchanged. The official vote is free, vote-to-evict, in the Mediaset Infinity app — Telecinco publishes no live percentages.",
+  "heroBadge": "GH VIP 9 · CLASIFICACIÓN · GALA HELD 29 DEC · VOTO PARA EXPULSAR",
   "leaderNote": "Pipi Estrada leads the evict tally — the name fans most want out in this poll; tonight’s nominados are Arturo Requejo, Lía Romero and Náyades Lospitao. Fan votes only, never the official Mediaset result.",
   "pollType": "ghvip9",
   "question": "Who should be expulsado — who leads the evict tally today?",
@@ -5934,27 +5946,31 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Gran Hermano VIP 9 voting tally and clasificación, updated 29 December 2026: nine remain and three nominados — Arturo Requejo, Lía Romero and Náyades Lospitao — face tonight's fifth eviction after Nacho and Robert were saved. VisitBest Open Poll standings unchanged; Telecinco publishes no live percentages.",
+  "metaDesc": "Gran Hermano VIP 9 voting tally and clasificación, updated 30 December 2026: Arturo Requejo, Lía Romero and Náyades Lospitao faced the fifth eviction at the 29 December Especial Etiqueta gala; the evictee is not yet confirmed. Open Poll standings unchanged; Telecinco publishes no live percentages.",
   "factCardsTitle": "📊 The Tally at a Glance",
   "factCards": [
     {
-      "name": "🗳️ The season right now — 29 December 2026",
+      "name": "🗳️ Right now — 30 December 2026",
       "rows": [
         [
-          "Housemates left",
-          "9 of 14 official contestants"
+          "Especial Etiqueta gala",
+          "Held Tuesday 29 December — fifth eviction gala (moved; Thursday 31 December is New Year's Eve, no gala)"
+        ],
+        [
+          "Nominados at the gala",
+          "Arturo Requejo · Lía Romero · Náyades Lospitao"
+        ],
+        [
+          "Fifth evictee",
+          "Not yet confirmed in published sources at this update — no name or percentage published here until confirmed"
         ],
         [
           "Saved 27 December",
           "Nacho de Borbón first, then Robert Mendoza — audience save at the Noche de confesiones"
         ],
         [
-          "Nominados tonight",
-          "Arturo Requejo · Lía Romero · Náyades Lospitao"
-        ],
-        [
-          "Fifth eviction",
-          "Tonight, Tuesday 29 December — extraordinary gala Especial Etiqueta (moved; Thursday is New Year's Eve)"
+          "Housemates before the gala",
+          "9 of 14 official contestants"
         ],
         [
           "Hotel Navidad guests",
@@ -5965,7 +5981,7 @@ export const polls = [
           "Free vote to evict — Mediaset Infinity app"
         ],
         [
-          "Last evicted",
+          "Last confirmed evicted",
           "Karmele Marchante — fourth evicted, 22 December"
         ]
       ]
@@ -22852,7 +22868,7 @@ function renderBbva6WinnerProfileBlocks(poll) {
         ${bio.map(([k, v]) => `<div class="bb-fact-row"><span class="bb-fact-k">${k}</span><span class="bb-fact-v">${v}</span></div>`).join("")}
       </div>
       <p>${w.note}</p>
-      <p class="bb-nowline"><strong>The run-in:</strong> Season 6 premiered on Sunday 20 December 2026; 17 housemates remain after Dylan Reka was evicted on 26 December, with seven nominees facing tonight’s Prime and the first black envelope to be opened — a new name joins this list in spring 2027. This page's Open Poll is fan sentiment only and never changes the official record above.</p>
+      <p class="bb-nowline"><strong>The run-in:</strong> Season 6 premiered on Sunday 20 December 2026; 16 housemates remain after Dylan Reka was evicted on 26 December and Benard at the Tuesday 29 December Prime, where the black envelope was opened and put Kejsi Borri and Renee Refo head-to-head in a televote, with one of them to leave on Saturday 2 January 2027 — a new name joins this list in spring 2027. This page's Open Poll is fan sentiment only and never changes the official record above.</p>
     </div>`;
   }).join("");
 }
@@ -22860,23 +22876,23 @@ function renderBbva6WinnerProfileBlocks(poll) {
 
 const BBVA6_CAST = [
   { name: "Albano Bogdo", photo: "/assets/bb-albania6/albano-bogdo.webp", known: "Comedian", entered: "Premiere night — 1st entrant", status: "In the house", note: "One of Albania's best-known comedians, Albano Bogdo was the first official housemate of Season 6, opening the premiere-night entries on Top Channel. On 22 December his brother Kevin entered and the pair had to choose who stayed: Albano chose Kevin and Kevin chose Albano, so both went automatically into the first vote-to-save televote; Dylan Reka was the housemate evicted on 26 December." },
-  { name: "Renée Refo", photo: "/assets/bb-albania6/renee-refo.webp", known: "Second entrant; first leader", entered: "Premiere night — 2nd entrant", status: "In the house — first leader of the season", note: "Renée Refo (also spelled Rene Refo or Reffo in coverage) entered second. She opened Anastasia's gift in the bedroom, found the rabbit hidden in the box, and was declared the first leader of the house. That leadership carried a real power at the Tuesday 22 December Prime: she could add one more housemate to the first televote or leave it as it was, and she added Anastasia." },
+  { name: "Renée Refo", photo: "/assets/bb-albania6/renee-refo.webp", known: "Second entrant; first leader", entered: "Premiere night — 2nd entrant", status: "In the house — first leader of the season; head-to-head televote against Kejsi Borri, one leaves Saturday 2 January 2027", note: "Renée Refo (also spelled Rene Refo or Reffo in coverage) entered second. She opened Anastasia's gift in the bedroom, found the rabbit hidden in the box, and was declared the first leader of the house. That leadership carried a real power at the Tuesday 22 December Prime: she could add one more housemate to the first televote or leave it as it was, and she added Anastasia. The black envelope opened at the 29 December Prime put her head-to-head in a televote against Kejsi Borri after rule breaks — Renee threw beer over Arsid during an argument — and one of the two leaves on Saturday 2 January 2027." },
   { name: "Anastasia", photo: null, known: "26, former miss, mother of four", entered: "Premiere night — 3rd entrant", status: "In the house", note: "Anastasia, 26, a former miss and mother of four children, entered third; no surname has been published for her. She was given a rabbit in a box as a gift twist: had the other housemates not spotted it, she would have become the first leader — instead Renée Refo found it. On 22 December leader Renée added Anastasia to the first vote-to-save televote, Dylan Reka was evicted from that televote on 26 December." },
-  { name: "Kejsi Borri", photo: "/assets/bb-albania6/kejsi-borri.webp", known: "Mateo Borri's sister, now a contestant", entered: "Premiere night — 4th entrant", status: "In the house", note: "Kejsi Borri entered fourth, returning to the Big Brother house this time as a contestant in her own right — she is the sister of Mateo Borri." },
+  { name: "Kejsi Borri", photo: "/assets/bb-albania6/kejsi-borri.webp", known: "Mateo Borri's sister, now a contestant", entered: "Premiere night — 4th entrant", status: "In the house — head-to-head televote against Renee Refo, one leaves Saturday 2 January 2027", note: "Kejsi Borri entered fourth, returning to the Big Brother house this time as a contestant in her own right — she is the sister of Mateo Borri. The black envelope opened at the 29 December Prime put her head-to-head in a televote against Renee Refo after rule breaks — Kejsi made a remark to Arsid that Big Brother ruled broke the rules — and one of the two leaves on Saturday 2 January 2027." },
   { name: "Xhevahir Zeneli", photo: "/assets/bb-albania6/xhevahir-zeneli.webp", known: "Actor, 65", entered: "Premiere night — 5th entrant", status: "In the house", note: "Xhevahir Zeneli, 65, an icon of Albanian cinematography, entered fifth — the veteran actor of the premiere-night line-up." },
-  { name: "Blerta Çelaj", photo: null, known: "Sixth entrant", entered: "Premiere night — 6th entrant", status: "In the house — nominated for tonight’s Prime (29 December)", note: "Blerta Çelaj was the sixth housemate to enter on premiere night. On 22 December her partner Benardi entered and the pair had to choose who stayed: Blerta chose Benardi and Benardi chose himself, so Benardi became an official housemate, while Blerta herself went into the first vote-to-save televote. She is one of the seven nominees facing tonight’s Prime, where the first black envelope is opened." },
+  { name: "Blerta Çelaj", photo: null, known: "Sixth entrant", entered: "Premiere night — 6th entrant", status: "In the house — was in the seven-person televote at the 29 December Prime; Benard was evicted", note: "Blerta Çelaj was the sixth housemate to enter on premiere night. On 22 December her partner Benardi entered and the pair had to choose who stayed: Blerta chose Benardi and Benardi chose himself, so Benardi became an official housemate, while Blerta herself went into the first vote-to-save televote. She was one of the seven nominees at the Tuesday 29 December Prime, where Benard was evicted and the black envelope was opened." },
   { name: "Klodian Çela", photo: null, known: "Returning housemate — back after 16 years", entered: "Premiere night — 7th entrant", status: "In the house", note: "Klodian Çela (also spelled Klodijan) entered seventh, returning to Big Brother 16 years after his first time in the house." },
-  { name: "Samo", photo: null, known: "Singer, 30 — born in Germany, raised in Kosovo, lives in Switzerland", entered: "Premiere night — 8th entrant", status: "In the house — nominated for tonight’s Prime (29 December)", note: "Samo, 30, a singer born in Germany, raised in Kosovo and living in Switzerland, entered eighth; no surname has been published for him. He is a former Përputhen participant. He is one of the seven nominees facing tonight’s Prime." },
+  { name: "Samo", photo: null, known: "Singer, 30 — born in Germany, raised in Kosovo, lives in Switzerland", entered: "Premiere night — 8th entrant", status: "In the house — was in the seven-person televote at the 29 December Prime; Benard was evicted", note: "Samo, 30, a singer born in Germany, raised in Kosovo and living in Switzerland, entered eighth; no surname has been published for him. He is a former Përputhen participant. He was one of the seven nominees at the Tuesday 29 December Prime, where Benard was evicted." },
   { name: "Françeska Rustem", photo: "/assets/bb-albania6/franceska-rustem.webp", known: "Presenter — left Procesi Sportiv to enter", entered: "Premiere night — 9th entrant", status: "In the house", note: "Françeska Rustem entered ninth, leaving her presenting role on Procesi Sportiv to join the house. Selin Bollati replaces her on Procesi Sportiv — Selin is not a housemate this season." },
-  { name: "Diana Proko", photo: "/assets/bb-albania6/diana-proko.webp", known: "Actress — back in Albania after 27 years", entered: "Premiere night — 10th entrant", status: "In the house — nominated for tonight’s Prime (29 December)", note: "Actress Diana Proko entered tenth, returning to Albania after 27 years away to join the house. She is one of the seven nominees facing tonight’s Prime." },
+  { name: "Diana Proko", photo: "/assets/bb-albania6/diana-proko.webp", known: "Actress — back in Albania after 27 years", entered: "Premiere night — 10th entrant", status: "In the house — was in the seven-person televote at the 29 December Prime; Benard was evicted", note: "Actress Diana Proko entered tenth, returning to Albania after 27 years away to join the house. She was one of the seven nominees at the Tuesday 29 December Prime, where Benard was evicted." },
   { name: "Eixhi Qose", photo: "/assets/bb-albania6/eixhi-qose.webp", known: "Singer — ex-The Voice Kids Albania", entered: "Premiere night — 11th entrant", status: "In the house", note: "Singer Eixhi Qose, who first sang on The Voice Kids Albania, entered eleventh." },
-  { name: "Dylan Reka", photo: "/assets/bb-albania6/dylan-reka.webp", known: "Singer", entered: "Premiere night", status: "Evicted — 26 December 2026 (first out)", note: "Singer Dylan Reka entered on premiere night. Reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi, so VisitBest lists the three without claiming an order. On 22 December his grandmother Dita entered and the pair had to choose who stayed: Dylan chose Dita and Dita chose Dylan, so both went automatically into the first vote-to-save televote. He was evicted on 26 December 2026, the first housemate out; 17 remain." },
+  { name: "Dylan Reka", photo: "/assets/bb-albania6/dylan-reka.webp", known: "Singer", entered: "Premiere night", status: "Evicted — 26 December 2026 (first out)", note: "Singer Dylan Reka entered on premiere night. Reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi, so VisitBest lists the three without claiming an order. On 22 December his grandmother Dita entered and the pair had to choose who stayed: Dylan chose Dita and Dita chose Dylan, so both went automatically into the first vote-to-save televote. He was evicted on 26 December 2026, the first housemate out; Benard followed at the 29 December Prime, and 16 remain." },
   { name: "Fabio", photo: null, known: "Father of two", entered: "Premiere night", status: "In the house", note: "Fabio, a father of two, entered on premiere night; no surname has been published for him. Reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi, so VisitBest lists the three without claiming an order." },
-  { name: "Arsidi Moriqi", photo: null, known: "Lawyer / jurist", entered: "Premiere night", status: "In the house — nominated for tonight’s Prime (29 December)", note: "Arsidi Moriqi, a lawyer, entered on premiere night. Reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi, so VisitBest lists the three without claiming an order. He is one of the seven nominees facing tonight’s Prime." },
-  { name: "Fero", photo: "/assets/bb-albania6/fero.webp", known: "Rapper — real name Feronit Shabani", entered: "Premiere night — last entrant of the night", status: "In the house — nominated for tonight’s Prime (29 December)", note: "Rapper Fero, real name Feronit Shabani, was the last housemate to enter on premiere night — the fifteenth of the night. Three more housemates entered on 22 December, and later entrants in the coming weeks are still possible. He is one of the seven nominees facing tonight’s Prime, where the first black envelope is opened." },
-  { name: "Kevin Bogdo", photo: null, known: "Albano Bogdo's brother", entered: "22 December Prime", status: "In the house — nominated for tonight’s Prime (29 December)", note: "Kevin Bogdo, Albano Bogdo's brother, entered at the first regular Prime on Tuesday 22 December. The brothers were paired in a stay-or-go choice: Albano chose Kevin to continue and Kevin chose Albano, so neither settled it and both went automatically into the first vote-to-save televote; Dylan Reka was the housemate evicted on 26 December." },
-  { name: "Dita", photo: null, known: "Dylan Reka's grandmother", entered: "22 December Prime", status: "In the house — current leader", note: "Dita, Dylan Reka's grandmother, entered at the first regular Prime on Tuesday 22 December; no surname has been published for her in the sources checked. Gazeta Express reported her entry, describing her as TikTok-famous and the widow of academic Gudar Beqiraj. Paired with Dylan in a stay-or-go choice, Dylan chose Dita and Dita chose Dylan, so both went automatically into the first vote-to-save televote. As Dita Bej Shala she is the current leader of the house." },
-  { name: "Benardi", photo: null, known: "Blerta Çelaj's partner", entered: "22 December Prime", status: "In the house — nominated for tonight’s Prime (29 December)", note: "Benardi (also written Benard), Blerta Çelaj's partner, entered at the first regular Prime on Tuesday 22 December; no surname has been published for him in the sources checked. Paired with Blerta in a stay-or-go choice, Blerta chose Benardi to stay and Benardi chose himself, so he became an official housemate; he is one of the seven nominees facing tonight’s Prime." },
+  { name: "Arsidi Moriqi", photo: null, known: "Lawyer / jurist", entered: "Premiere night", status: "In the house — was in the seven-person televote at the 29 December Prime; Benard was evicted", note: "Arsidi Moriqi, a lawyer, entered on premiere night. Reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi, so VisitBest lists the three without claiming an order. He was one of the seven nominees at the Tuesday 29 December Prime, where Benard was evicted." },
+  { name: "Fero", photo: "/assets/bb-albania6/fero.webp", known: "Rapper — real name Feronit Shabani", entered: "Premiere night — last entrant of the night", status: "In the house — was in the seven-person televote at the 29 December Prime; Benard was evicted", note: "Rapper Fero, real name Feronit Shabani, was the last housemate to enter on premiere night — the fifteenth of the night. Three more housemates entered on 22 December, and later entrants in the coming weeks are still possible. He was one of the seven nominees at the Tuesday 29 December Prime, where Benard was evicted and the black envelope was opened." },
+  { name: "Kevin Bogdo", photo: null, known: "Albano Bogdo's brother", entered: "22 December Prime", status: "In the house — was in the seven-person televote at the 29 December Prime; Benard was evicted", note: "Kevin Bogdo, Albano Bogdo's brother, entered at the first regular Prime on Tuesday 22 December. The brothers were paired in a stay-or-go choice: Albano chose Kevin to continue and Kevin chose Albano, so neither settled it and both went automatically into the first vote-to-save televote; Dylan Reka was the housemate evicted on 26 December. At the 29 December Prime Kevin faced Benard in the studio, and Benard was evicted and did not return." },
+  { name: "Dita", photo: null, known: "Dylan Reka's grandmother", entered: "22 December Prime", status: "In the house — no longer leader", note: "Dita, Dylan Reka's grandmother, entered at the first regular Prime on Tuesday 22 December; no surname has been published for her in the sources checked. Gazeta Express reported her entry, describing her as TikTok-famous and the widow of academic Gudar Beqiraj. Paired with Dylan in a stay-or-go choice, Dylan chose Dita and Dita chose Dylan, so both went automatically into the first vote-to-save televote. Dita Bej Shala is no longer leader of the house: she has lost the leader role after the cigarette-sharing rule was broken." },
+  { name: "Benardi", photo: null, known: "Blerta Çelaj's partner", entered: "22 December Prime", status: "Evicted — 29 December 2026 Prime (second out)", note: "Benardi (also written Benard), Blerta Çelaj's partner, entered at the first regular Prime on Tuesday 22 December; no surname has been published for him in the sources checked. Paired with Blerta in a stay-or-go choice, Blerta chose Benardi to stay and Benardi chose himself, so he became an official housemate. He was one of the seven nominees at the Tuesday 29 December Prime, where he faced Kevin in the studio, was evicted and did not return to the house; 16 housemates remain." },
 ];
 
 function renderBbva6CastBlocks() {
@@ -22908,9 +22924,9 @@ function renderBbva6HubSections() {
     storySection(
       "22 December Prime",
       "Three entered, house now 18 — first televote set, six at risk",
-      `<p><strong>Updated 23 December 2026:</strong> at the first regular Prime on <strong>Tuesday 22 December</strong>, three new housemates entered — <strong>Kevin Bogdo</strong>, Albano Bogdo's brother; <strong>Dita</strong>, Dylan Reka's grandmother; and <strong>Benardi</strong>, Blerta Çelaj's partner — taking the house from 15 to <strong>18</strong>. Nobody was evicted that night and nobody has left yet.</p>
-    <p><strong>The stay-or-go choices:</strong> each newcomer was paired with an existing housemate and the pair had to choose who stayed. Albano chose Kevin and Kevin chose Albano; Dylan chose Dita and Dita chose Dylan — neither pair settled it, so <strong>Albano, Kevin, Dylan and Dita</strong> went automatically into nomination for the first televote. Blerta chose Benardi to stay and Benardi chose himself, so <strong>Benardi is officially a housemate and safe</strong> from the televote, while <strong>Blerta</strong> herself went into it.</p>
-    <p><strong>The leader's call:</strong> first leader <strong>Renée Refo</strong> could add one more housemate to the televote or leave it as it was; she added <strong>Anastasia</strong>. The first televote is therefore a <strong>vote to save</strong> — “Kë doni të shpëtoni?” — among <strong>Albano, Kevin, Dylan, Dita, Blerta and Anastasia</strong>, and the <strong>least-voted housemate leaves at the Saturday 26 December Prime</strong>, the season's first departure.</p>
+      `<p><strong>Updated 23 December 2026:</strong> at the first regular Prime on <strong>Tuesday 22 December</strong>, three new housemates entered — <strong>Kevin Bogdo</strong>, Albano Bogdo's brother; <strong>Dita</strong>, Dylan Reka's grandmother; and <strong>Benardi</strong>, Blerta Çelaj's partner — taking the house from 15 to <strong>18</strong>. Nobody was evicted that night.</p>
+    <p><strong>The stay-or-go choices:</strong> each newcomer was paired with an existing housemate and the pair had to choose who stayed. Albano chose Kevin and Kevin chose Albano; Dylan chose Dita and Dita chose Dylan — neither pair settled it, so <strong>Albano, Kevin, Dylan and Dita</strong> went automatically into nomination for the first televote. Blerta chose Benardi to stay and Benardi chose himself, so <strong>Benardi became an official housemate and was safe</strong> from that televote, while <strong>Blerta</strong> herself went into it.</p>
+    <p><strong>The leader's call:</strong> first leader <strong>Renée Refo</strong> could add one more housemate to the televote or leave it as it was; she added <strong>Anastasia</strong>. The first televote was therefore a <strong>vote to save</strong> — “Kë doni të shpëtoni?” — among <strong>Albano, Kevin, Dylan, Dita, Blerta and Anastasia</strong>, and <strong>Dylan Reka was evicted at the Saturday 26 December Prime</strong>, the season's first departure.</p>
     <p><strong>Still unannounced:</strong> the Season 6 prize amount and the voting method — no SMS number, app or voting site for this season has been published in the sources checked, so past-season routes stay labelled past-season only. Former housemates at the premiere were guests, not contestants, and Selin Bollati is not a housemate this season.</p>`
     ) +
     storySection(
@@ -22919,12 +22935,12 @@ function renderBbva6HubSections() {
       `<p>Season 6 is <strong>Ledion Liço's</strong> fourth straight season in the host's chair — he took over from Arbana Osmani at Season 3. The opinionists are <strong>Arbër Hajdari</strong> and <strong>Monika Kryemadhi</strong>, who took their seats on premiere night.</p>
     ${renderStoryPhoto("/assets/bb-albania6/ledion-lico.webp", "Ledion Liço, host of Big Brother VIP Albania 6", "Ledion Liço — host of Big Brother VIP Albania since Season 3.")}
     <p><strong>The schedule:</strong> after the one-off Sunday premiere — which also marked Top Channel's 25th anniversary — regular live shows run on <strong>Tuesdays and Saturdays</strong>. The <strong>Fan Club</strong> runs on Sundays at <strong>12:45</strong>, hosted by <strong>Rozana Radi</strong> and <strong>Olti Curri</strong>. The house is carried live around the clock on DigitAlb's two dedicated channels, <strong>Big Brother VIP 1</strong> and <strong>Big Brother VIP 2</strong>.</p>
-    <p><strong>Still unannounced:</strong> the Season 6 prize amount (every past season carried €100,000) and the voting method. Dylan Reka was evicted on Saturday 26 December, 17 housemates remain, and seven nominees — Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin — face tonight’s Tuesday 29 December Prime, where the season’s first black envelope (which arrived on Monday 28 December) is opened; how viewers cast the vote is still to be announced in the sources checked.</p>`
+    <p><strong>Still unannounced:</strong> the Season 6 prize amount (every past season carried €100,000) and the voting method. Dylan Reka was evicted on Saturday 26 December and Benard at the Tuesday 29 December Prime, where he faced Kevin in the studio and did not return; 16 housemates remain. The season’s first black envelope (which arrived on Monday 28 December) was opened at that Prime: Kejsi Borri and Renee Refo are head-to-head in a televote after rule breaks, and one of them leaves on Saturday 2 January 2027. Dita Bej Shala is no longer leader, having lost the role after the cigarette-sharing rule was broken; how viewers cast the vote is still to be announced in the sources checked.</p>`
     ) +
     storySection(
       "How Official Voting Works",
       "Season 6 method not announced — past-season routes labelled",
-      `<p><strong>Top Channel has not announced how Season 6 voting works.</strong> No SMS number, app or voting site for this season has been published in the sources checked, Seven nominees — Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin — face tonight’s Prime, one of them leaves, and the first black envelope is opened; Dylan Reka was evicted on 26 December and 17 housemates remain, with Dita Bej Shala as leader. The routes below are how recent seasons reportedly worked — <strong>past-season only</strong>, until Top Channel confirms Season 6 rules:</p>
+      `<p><strong>Top Channel has not announced how Season 6 voting works.</strong> No SMS number, app or voting site for this season has been published in the sources checked. Benard was evicted at the Tuesday 29 December Prime from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin) after facing Kevin in the studio; Dylan Reka had been evicted on 26 December, and 16 housemates remain. The black envelope was opened at the same Prime, putting Kejsi Borri and Renee Refo head-to-head in a televote, with one of them to leave on Saturday 2 January 2027, and Dita Bej Shala is no longer leader. The routes below are how recent seasons reportedly worked — <strong>past-season only</strong>, until Top Channel confirms Season 6 rules:</p>
     <ul>
       <li><strong>By SMS from Albania (past seasons):</strong> 56666.</li>
       <li><strong>By SMS from Kosovo (past seasons):</strong> 55099.</li>
@@ -22939,8 +22955,8 @@ function renderBbva6HubSections() {
       `<div class="bb-steps-grid">
         <a class="bb-step-card" href="/big-brother-vip-albania-6-contestants/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">👥</div>
-          <h3>Contestants — 17 Remain</h3>
-          <p>18 entered and 17 remain — Dylan Reka was evicted on 26 December; seven nominees face tonight’s Prime.</p>
+          <h3>Contestants — 16 Remain</h3>
+          <p>18 entered and 16 remain — Dylan Reka was evicted on 26 December and Benard at the 29 December Prime.</p>
           <p style="margin-top:0.5rem;"><strong>Open the contestants page →</strong></p>
         </a>
         <a class="bb-step-card" href="/big-brother-vip-albania-winners/" style="display:block;text-decoration:none;color:inherit;">
@@ -22963,7 +22979,7 @@ function renderBbva6HubSections() {
       `<p>Big Brother VIP Albania puts a house of Albanian celebrities — the <em>banorë</em> — under 24-hour camera surveillance, cut off from the outside world, for a season that has lasted between 120 and 137 days. The game runs on a weekly rhythm:</p>
     <ul>
       <li><strong>Nominations (nominimet):</strong> at least once a week the housemates secretly nominate two housemates they want to face the public vote; the housemates with the most nominations go up for eviction.</li>
-      <li><strong>The public televote:</strong> viewers decide by televote who leaves at the Prime; some rounds use save/favourite framing, and favourite votes can carry immunity. Season 6's first televote, set on 22 December, used save wording — “Kë doni të shpëtoni?” (who do you want to save?) — and Dylan Reka was evicted on Saturday 26 December. Tonight seven nominees face the Prime and the first black envelope is opened.</li>
+      <li><strong>The public televote:</strong> viewers decide by televote who leaves at the Prime; some rounds use save/favourite framing, and favourite votes can carry immunity. Season 6's first televote, set on 22 December, used save wording — “Kë doni të shpëtoni?” (who do you want to save?) — and Dylan Reka was evicted on Saturday 26 December. At the Tuesday 29 December Prime, Benard was evicted from the seven-person televote and the first black envelope was opened, putting Kejsi Borri and Renee Refo head-to-head in a televote with one of them to leave on Saturday 2 January 2027.</li>
       <li><strong>Twists:</strong> the format carries the Pandora's Box twist (<em>Kutia e Pandorës</em>) — a housemate who opens the box unleashes good and bad consequences on the whole house — and other twist devices.</li>
       <li><strong>The final week:</strong> nominations stop deciding. In the final week the viewers vote for which of the remaining housemates should win the prize and be crowned the winner (fituesi).</li>
     </ul>
@@ -22986,7 +23002,7 @@ function renderBbva6HubSections() {
       "Keep Reading",
       "More Big Brother on VisitBest",
       `<ul>
-      <li><a href="/big-brother-vip-albania-6-contestants/"><strong>BBVA 6 contestants</strong></a> — 18 entered, 17 remain after Dylan Reka’s eviction on 26 December.</li>
+      <li><a href="/big-brother-vip-albania-6-contestants/"><strong>BBVA 6 contestants</strong></a> — 18 entered, 16 remain after Dylan Reka’s eviction on 26 December and Benard’s at the 29 December Prime.</li>
       <li><a href="/big-brother-vip-albania-winners/"><strong>BBVA winners</strong></a> — all five past winners, runners-up, prizes and hosts.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>Big Brother VIP Kosova 5</strong></a> — the Kosova season hub: 30 entered, 16 remain after Prime 18.</li>
       <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss and Big Brother editions, in one place.</li>
@@ -22999,25 +23015,25 @@ function renderBbva6ContestantsSections() {
   return (
     storySection(
       "Quick Answer",
-      "18 entered, 17 remain — here they are",
-      `<p><strong>Fifteen housemates entered Big Brother VIP Albania 6 on Sunday 20 December 2026</strong>, live on Top Channel with host Ledion Liço and opinionists Arbër Hajdari and Monika Kryemadhi. Comedian <strong>Albano Bogdo</strong> entered first and rapper <strong>Fero</strong> was the last entrant of the night. Reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi, so they are listed below without an order claim. Three housemates — Anastasia, Samo and Fabio — are published by first or stage name only, because no surname has been published for them. Three more entered at the Tuesday 22 December Prime — Kevin Bogdo, Dita and Benardi — taking the house to 18, and nobody has left yet. Later entrants are still possible: past seasons fielded 30–39 housemates in total, adding names as they ran.</p>
-    <p><strong>Night one:</strong> Anastasia's gift hid a rabbit in a box; Renée Refo found it and was declared the first leader of the house; on 22 December she used that leadership to add Anastasia to the first televote. Dylan Reka was evicted on 26 December, so 17 remain; seven nominees — Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin — face tonight’s Prime, where the first black envelope is opened, and Dita Bej Shala is leader. Former housemates at the premiere were guests only, Selin Bollati replaces Françeska Rustem on Procesi Sportiv rather than entering the house, and the pre-premiere leaked names did not enter.</p>`
+      "18 entered, 16 remain — here they are",
+      `<p><strong>Fifteen housemates entered Big Brother VIP Albania 6 on Sunday 20 December 2026</strong>, live on Top Channel with host Ledion Liço and opinionists Arbër Hajdari and Monika Kryemadhi. Comedian <strong>Albano Bogdo</strong> entered first and rapper <strong>Fero</strong> was the last entrant of the night. Reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi, so they are listed below without an order claim. Three housemates — Anastasia, Samo and Fabio — are published by first or stage name only, because no surname has been published for them. Three more entered at the Tuesday 22 December Prime — Kevin Bogdo, Dita and Benardi — taking the house to 18. Dylan Reka was evicted on 26 December and Benard at the 29 December Prime, so 16 remain. Later entrants are still possible: past seasons fielded 30–39 housemates in total, adding names as they ran.</p>
+    <p><strong>Night one:</strong> Anastasia's gift hid a rabbit in a box; Renée Refo found it and was declared the first leader of the house; on 22 December she used that leadership to add Anastasia to the first televote. Dylan Reka was evicted on 26 December and Benard at the Tuesday 29 December Prime, so 16 remain; the black envelope was opened at that Prime, putting Kejsi Borri and Renee Refo head-to-head in a televote with one of them to leave on Saturday 2 January 2027, and Dita Bej Shala is no longer leader. Former housemates at the premiere were guests only, Selin Bollati replaces Françeska Rustem on Procesi Sportiv rather than entering the house, and the pre-premiere leaked names did not enter.</p>`
     ) +
     storySection(
       "Entered 22 December — First Televote Set",
       "Kevin Bogdo, Dita and Benardi in; six at risk, Benardi safe",
-      `<p><strong>Updated 23 December 2026:</strong> three new housemates entered at the first regular Prime on <strong>Tuesday 22 December</strong>, taking the house to <strong>18</strong>, and nobody has left yet. Each newcomer was paired with an existing housemate in a stay-or-go choice:</p>
+      `<p><strong>Updated 23 December 2026:</strong> three new housemates entered at the first regular Prime on <strong>Tuesday 22 December</strong>, taking the house to <strong>18</strong>. Each newcomer was paired with an existing housemate in a stay-or-go choice:</p>
     <ul>
       <li><strong>Kevin Bogdo</strong> (Albano Bogdo's brother): Albano chose Kevin and Kevin chose Albano, so both went automatically into the first televote.</li>
       <li><strong>Dita</strong> (Dylan Reka's grandmother): Dylan chose Dita and Dita chose Dylan, so both went automatically into the first televote.</li>
-      <li><strong>Benardi</strong> (Blerta Çelaj's partner): Blerta chose Benardi and Benardi chose himself, so Benardi is officially a housemate and <strong>safe</strong> from the televote, while Blerta herself went into it.</li>
+      <li><strong>Benardi</strong> (Blerta Çelaj's partner): Blerta chose Benardi and Benardi chose himself, so Benardi became an official housemate and was <strong>safe</strong> from that televote, while Blerta herself went into it.</li>
       <li><strong>Leader's addition:</strong> first leader Renée Refo could add one more housemate or leave the televote as it was; she added <strong>Anastasia</strong>.</li>
     </ul>
-    <p>The first televote is a <strong>vote to save</strong> — <strong>Albano, Kevin, Dylan, Dita, Blerta and Anastasia</strong> — and the <strong>least-voted housemate leaves at the Saturday 26 December Prime</strong>. No verified photos of Kevin, Dita or Benardi are published here yet; each stays photo-less rather than carrying a wrong face.</p>`
+    <p>The first televote was a <strong>vote to save</strong> — <strong>Albano, Kevin, Dylan, Dita, Blerta and Anastasia</strong> — and <strong>Dylan Reka was evicted at the Saturday 26 December Prime</strong>. No verified photos of Kevin, Dita or Benardi are published here yet; each stays photo-less rather than carrying a wrong face.</p>`
     ) +
     storySection(
-      "The 18 Who Entered — 17 Remain",
-      "Every housemate so far, profiled — Dylan Reka evicted 26 December, seven nominees tonight",
+      "The 18 Who Entered — 16 Remain",
+      "Every housemate so far, profiled — Dylan Reka evicted 26 December, Benard evicted 29 December",
       renderBbva6CastBlocks()
     ) +
     storySection(
@@ -23035,7 +23051,7 @@ function renderBbva6ContestantsSections() {
           <tr><td><strong>Season 3 (2024)</strong></td><td>36</td><td><strong>Egla Ceno</strong></td></tr>
           <tr><td><strong>Season 4 (2024–25)</strong></td><td>38</td><td><strong>Besart “Gjesti” Kelmendi</strong></td></tr>
           <tr><td><strong>Season 5 (2025–26)</strong></td><td>39</td><td><strong>Selin Bollati</strong></td></tr>
-          <tr><td><strong>Season 6 (2026–27)</strong></td><td>18 entered so far (15 premiere night + 3 on 22 Dec)</td><td><strong>Premiered 20 December 2026; Dylan Reka out 26 Dec, 17 remain</strong></td></tr>
+          <tr><td><strong>Season 6 (2026–27)</strong></td><td>18 entered so far (15 premiere night + 3 on 22 Dec)</td><td><strong>Premiered 20 December 2026; Dylan Reka out 26 Dec, Benard out 29 Dec, 16 remain</strong></td></tr>
         </tbody>
       </table>
     </div>
@@ -23062,7 +23078,7 @@ function renderBbva6WinnersSections() {
     storySection(
       "Quick Answer",
       "The full winners table — every VIP season, S1 to S5",
-      `<p><strong>Five seasons, five winners, one prize: €100,000 every time.</strong> The complete record is below; Season 6, which premiered on Sunday 20 December 2026 and has 17 housemates remaining after Dylan Reka’s eviction on 26 December, with seven nominees facing tonight’s Prime, is listed at the bottom with its winner still to be decided.</p>
+      `<p><strong>Five seasons, five winners, one prize: €100,000 every time.</strong> The complete record is below; Season 6, which premiered on Sunday 20 December 2026 and has 16 housemates remaining after Dylan Reka’s eviction on 26 December and Benard’s at the 29 December Prime, is listed at the bottom with its winner still to be decided.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -23098,7 +23114,7 @@ ${rows}
       "More Albania 6 on VisitBest",
       `<ul>
       <li><a href="/big-brother-vip-albania-6/"><strong>BBVA 6 hub</strong></a> — everything confirmed about the new season, the format and the glossary.</li>
-      <li><a href="/big-brother-vip-albania-6-contestants/"><strong>BBVA 6 contestants</strong></a> — 18 entered, 17 remain after Dylan Reka’s eviction on 26 December.</li>
+      <li><a href="/big-brother-vip-albania-6-contestants/"><strong>BBVA 6 contestants</strong></a> — 18 entered, 16 remain after Dylan Reka’s eviction on 26 December and Benard’s at the 29 December Prime.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>Big Brother VIP Kosova 5</strong></a> — the Kosova season hub, with its own eviction record and winner prediction.</li>
       <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss and Big Brother editions.</li>
     </ul>`
@@ -23135,12 +23151,12 @@ function renderBbva6HubFaq() {
   return bbva6FaqShell("Big Brother VIP Albania 6 FAQs", [
     ["When did Big Brother VIP Albania 6 start?", "On Sunday 20 December 2026 at 21:00, on Top Channel. Fifteen housemates entered on premiere night. After the Sunday launch, regular live shows run on Tuesdays and Saturdays, and the Fan Club runs on Sundays at 12:45 with Rozana Radi and Olti Curri."],
     ["Who hosts Big Brother VIP Albania 6?", "Ledion Liço — Season 6 is his fourth in a row after Seasons 3, 4 and 5. Arbana Osmani hosted Seasons 1 and 2. The opinionists are Arbër Hajdari and Monika Kryemadhi."],
-    ["Who is in the Big Brother VIP Albania 6 cast?", "Seventeen housemates remain of the 18 who entered; Dylan Reka was evicted on 26 December. Fifteen entered on premiere night: Albano Bogdo (first), Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero (last for the night). Kevin Bogdo, Dita and Benardi entered on 22 December. Seven nominees face tonight’s Prime, where the first black envelope is opened, and later entrants are still possible."],
+    ["Who is in the Big Brother VIP Albania 6 cast?", "Sixteen housemates remain of the 18 who entered; Dylan Reka was evicted on 26 December and Benard at the Tuesday 29 December Prime. Fifteen entered on premiere night: Albano Bogdo (first), Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero (last for the night). Kevin Bogdo, Dita and Benardi entered on 22 December. The black envelope was opened at the 29 December Prime: Kejsi Borri and Renee Refo are head-to-head in a televote after rule breaks, and one of them leaves on Saturday 2 January 2027. Later entrants are still possible."],
     ["Who is the first leader of the house?", "Renée Refo found the rabbit hidden in Anastasia's gift box and was declared the first leader of the house. On 22 December she used that leadership to add Anastasia to the first televote."],
     ["What is the Big Brother VIP Albania 6 prize?", "Not announced for Season 6. Every VIP season so far has carried €100,000, but Top Channel has not stated this season's figure."],
     ["Where can I watch Big Brother VIP Albania 6 live?", "The live shows air on Top Channel on Tuesdays and Saturdays, and the house is carried live around the clock on DigitAlb's two dedicated channels, Big Brother VIP 1 and Big Brother VIP 2."],
     ["Were the leaked pre-premiere names in the cast?", "No. The names in pre-premiere leaked lists did not enter on premiere night, and former housemates who appeared at the premiere were guests only. Selin Bollati is not a housemate — she replaces Françeska Rustem on Procesi Sportiv."],
-    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. It still asks about past seasons, with its options unchanged. Dylan Reka was evicted on 26 December; seven nominees face tonight’s Prime and the first black envelope is opened. The first televote was a vote to save among Albano, Kevin, Dylan, Dita, Blerta and Anastasia, set on 22 December, but the voting method has not been announced; past-season routes were SMS 56666 from Albania and 55099 from Kosovo, the My Vodafone app, and voto.top-channel.tv."],
+    ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. It still asks about past seasons, with its options unchanged. Dylan Reka was evicted on 26 December and Benard at the 29 December Prime, where the black envelope was opened and put Kejsi Borri and Renee Refo head-to-head in a televote, with one of them to leave on Saturday 2 January 2027. The first televote was a vote to save among Albano, Kevin, Dylan, Dita, Blerta and Anastasia, set on 22 December, but the voting method has not been announced; past-season routes were SMS 56666 from Albania and 55099 from Kosovo, the My Vodafone app, and voto.top-channel.tv."],
   ]);
 }
 
@@ -23148,8 +23164,8 @@ function renderBbva6ContestantsFaq() {
   return bbva6FaqShell("BBVA 6 Contestants FAQs", [
     ["Who entered Big Brother VIP Albania 6 on premiere night?", "Fifteen housemates: Albano Bogdo (first), Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero (last for the night). Reports differ on the exact order of Dylan Reka, Fabio and Arsidi Moriqi."],
     ["Why do Anastasia, Samo and Fabio have no surname here?", "Because no surname has been published for them in premiere coverage. The same applies to Dita and Benardi, who entered on 22 December — no surname has been published for them in the sources checked. VisitBest publishes them by the first or stage name the show uses, rather than guessing."],
-    ["Who is the first leader, and has anyone been evicted yet?", "Renée Refo found the rabbit in Anastasia's gift box and was declared first leader; on 22 December she added Anastasia to the first televote. Renée was the first leader; Dita Bej Shala is the current leader. Dylan Reka was evicted on 26 December, 17 remain, and seven nominees face tonight’s Prime."],
-    ["Will more housemates enter Season 6?", "Three already have: Kevin Bogdo, Dita and Benardi entered on 22 December, taking the house to 18; Dylan Reka was evicted on 26 December, so 17 remain. More are possible — past seasons fielded 30–39 housemates in total, adding late entries and replacements as they ran, so 18 entrants so far is a starting line-up rather than a confirmed final total."],
+    ["Who is the first leader, and has anyone been evicted yet?", "Renée Refo found the rabbit in Anastasia's gift box and was declared first leader; on 22 December she added Anastasia to the first televote. Renée was the first leader; Dita Bej Shala is no longer leader, having lost the role after the cigarette-sharing rule was broken. Dylan Reka was evicted on 26 December and Benard at the Tuesday 29 December Prime, so 16 remain; the black envelope opened at that Prime put Kejsi Borri and Renee Refo head-to-head in a televote, with one of them to leave on Saturday 2 January 2027."],
+    ["Will more housemates enter Season 6?", "Three already have: Kevin Bogdo, Dita and Benardi entered on 22 December, taking the house to 18; Dylan Reka was evicted on 26 December and Benard at the 29 December Prime, so 16 remain. More are possible — past seasons fielded 30–39 housemates in total, adding late entries and replacements as they ran, so 18 entrants so far is a starting line-up rather than a confirmed final total."],
     ["Are Luiz Ejlli or Selin Bollati in the house?", "No. Former housemates at the premiere, including Luiz Ejlli, were guests only. Selin Bollati replaces Françeska Rustem on Procesi Sportiv — she is not a housemate this season."],
     ["Are there photos on this page?", "Yes — identity-verified portraits of housemates where a verified photograph could be found, each checked against a labelled reference before publishing. A housemate without a verified photo — including Kevin Bogdo, Dita and Benardi, who entered on 22 December — stays photo-less rather than carrying a wrong face."],
     ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. It still asks about past winners, with its options unchanged."],
@@ -23161,7 +23177,7 @@ function renderBbva6WinnersFaq() {
     ["Who won each season of Big Brother VIP Albania?", "Season 1: Ilir Shaqiri (runner-up Donald Veshaj). Season 2: Luiz Ejlli (runner-up Krist Aliaj Dragot). Season 3: Egla Ceno (runner-up Julian Deda). Season 4: Besart “Gjesti” Kelmendi (runner-up Rozana Radi). Season 5: Selin Bollati (runner-up Miri Shahini). Every winner took the €100,000 prize."],
     ["Who hosted Big Brother VIP Albania?", "Arbana Osmani hosted Seasons 1 and 2. Ledion Liço took over from Season 3 and has hosted Seasons 3, 4 and 5 — and hosts Season 6, which premiered on 20 December 2026."],
     ["What was the longest Big Brother VIP Albania season?", "Season 1 — 137 days, from 5 October 2021 to 18 February 2022, with 30 housemates. Seasons 2 and 3 ran 134 days; Seasons 4 and 5 ran 120 days, and Season 5 fielded the biggest cast, 39 housemates."],
-    ["When did Season 6 start, and when will its winner be known?", "Season 6 premiered on Sunday 20 December 2026 on Top Channel, with 15 housemates entering on premiere night and three more on 22 December — 17 remain after Dylan Reka was evicted on 26 December, with seven nominees facing tonight’s Prime. On past seasons' lengths (120–137 days), its winner would be decided in spring 2027 — the Season 6 row in the table on this page is marked “winner to be decided” until then."],
+    ["When did Season 6 start, and when will its winner be known?", "Season 6 premiered on Sunday 20 December 2026 on Top Channel, with 15 housemates entering on premiere night and three more on 22 December — 16 remain after Dylan Reka was evicted on 26 December and Benard at the 29 December Prime. On past seasons' lengths (120–137 days), its winner would be decided in spring 2027 — the Season 6 row in the table on this page is marked “winner to be decided” until then."],
     ["Who won the original Big Brother Albania?", "The original civilian version ran nine seasons from 2008 to 2017. Its last season, a couples edition in 2017, was won by the couple Danjel Dedndreaj and Fotini Derxho."],
     ["Are there photos on this page?", "Yes — verified portraits of Ilir Shaqiri, Luiz Ejlli, Besart “Gjesti” Kelmendi and Selin Bollati, each checked against an independent reference before publishing. Egla Ceno's portrait is held until a clearly verifiable photograph is available — VisitBest never publishes a photo it cannot verify."],
     ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result, does not change the official record in the table, and VisitBest is not connected to the show."],
@@ -23172,14 +23188,14 @@ const GHVIP9_SLUGS = ["gran-hermano-vip-9", "gran-hermano-vip-9-voting", "gran-h
 
 const GHVIP9_PROFILES = [
   { name: "Raquel Bollo", photo: "/assets/bb-ghvip9/raquel-bollo.webp", age: 51, known: "TV collaborator", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house — holds the maletín", note: "TV collaborator at the centre of the season's first twist: during Belén Esteban's infiltrada week, Belén handed her the maletín, and Raquel used it to nominate Lía Romero directly in round 1. Raquel herself has never been nominated." },
-  { name: "Arturo Requejo", photo: "/assets/bb-ghvip9/arturo-requejo.webp", age: 50, known: "Gran Hermano 11 alumnus", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house — nominado for tonight’s fifth eviction (29 December)", note: "An alumnus of Gran Hermano 11, back in the house years later. Arturo volunteered for his group in the round 2 platform nominations — and was then taken off the list in secret by Paloma González's audience-favourite save, the season's biggest hidden move so far. He is one of the three nominados facing tonight’s fifth eviction at the Especial Etiqueta gala." },
-  { name: "Raquel Mosquera", photo: "/assets/bb-ghvip9/raquel-mosquera.webp", age: 57, known: "Hairdresser", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house", note: "Hairdresser, widow of Pedro Carrasco and a two-time Supervivientes contestant. Raquel was nominated in the five-way first round and was the first housemate saved, at the extra show on Thursday 26 November. She survived that round and is not among tonight’s nominados." },
-  { name: "Pipi Estrada", photo: "/assets/bb-ghvip9/pipi-estrada.webp", age: 69, known: "Sports journalist", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house", note: "Sports journalist. Pipi was nominated in round 1 and saved at the Sunday 29 November debate, on the night the blind tally showed Cristina Porta in clear danger at 51% against Gianmarco Onestini's 12.2%. He survived that round and is not among tonight’s nominados." },
+  { name: "Arturo Requejo", photo: "/assets/bb-ghvip9/arturo-requejo.webp", age: 50, known: "Gran Hermano 11 alumnus", entered: "Day 1 (18 November 2026)", exited: "—", status: "Nominado at the 29 December Especial Etiqueta gala — fifth evictee not yet confirmed in published sources at the 30 December update", note: "An alumnus of Gran Hermano 11, back in the house years later. Arturo volunteered for his group in the round 2 platform nominations — and was then taken off the list in secret by Paloma González's audience-favourite save, the season's biggest hidden move so far. He was one of the three nominados at the Tuesday 29 December Especial Etiqueta gala; the fifth evictee is not yet confirmed in published sources at this 30 December update." },
+  { name: "Raquel Mosquera", photo: "/assets/bb-ghvip9/raquel-mosquera.webp", age: 57, known: "Hairdresser", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house", note: "Hairdresser, widow of Pedro Carrasco and a two-time Supervivientes contestant. Raquel was nominated in the five-way first round and was the first housemate saved, at the extra show on Thursday 26 November. She survived that round and was not among the 29 December nominados." },
+  { name: "Pipi Estrada", photo: "/assets/bb-ghvip9/pipi-estrada.webp", age: 69, known: "Sports journalist", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house", note: "Sports journalist. Pipi was nominated in round 1 and saved at the Sunday 29 November debate, on the night the blind tally showed Cristina Porta in clear danger at 51% against Gianmarco Onestini's 12.2%. He survived that round and was not among the 29 December nominados." },
   { name: "Nacho de Borbón", photo: "/assets/bb-ghvip9/nacho-de-borbon.webp", age: 26, known: "Model", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house — saved first on 27 December", note: "Model and La isla de las tentaciones alumnus, a distant relative of King Felipe VI. Nacho was one of the two surprise launch-night entries — and he entered alongside his ex, Náyades Lospitao, which the house noticed immediately. The audience saved him first at the Sunday 27 December Noche de confesiones." },
   { name: "Katrin Ortega", photo: "/assets/bb-ghvip9/katrin-ortega.webp", age: 45, known: "Mayor of Parauta (Málaga)", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house", note: "Mayor of Parauta, a small town in Málaga province, who left her PSOE membership in October 2026 to take this place in the house — one of the least media-exposed profiles of the edition, and one of its most talked-about castings." },
   { name: "Robert Mendoza", photo: "/assets/bb-ghvip9/robert-mendoza.webp", age: 43, known: "Violinist", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house — saved second on 27 December", note: "Violinist and arranger, and the partner of Jessica Bueno. Robert volunteered for his group in the round 2 platform nominations — a show of confidence that kept him on the list even after Karmele Marchante's save at the Sunday debate. At the fourth gala on Thursday 10 December he survived the eviction vote that expelled Carlos Corbacho. The audience saved him second, after Nacho de Borbón, at the Sunday 27 December Noche de confesiones." },
-  { name: "Náyades Lospitao", photo: "/assets/bb-ghvip9/nayades-lospitao.webp", age: 22, known: "Law graduate — La isla de las tentaciones 11 alumna", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house — nominada for tonight’s fifth eviction (29 December)", note: "Law graduate from Badajoz and, at 22, the youngest housemate in the house. Náyades entered with her ex Nacho de Borbón also in the cast, and was nominated in round 2 when her pair with Karmele Marchante could not agree a name. Karmele was saved at the 6 December debate, and at the fourth gala on Thursday 10 December Náyades survived the eviction vote that expelled Carlos Corbacho. She is one of the three nominadas facing tonight’s fifth eviction at the Especial Etiqueta gala." },
-  { name: "Lía Romero", age: 28, known: "Nurse & model — Traitors España alumna", entered: "Day 1 (18 November 2026)", exited: "—", status: "In the house — nominada for tonight’s fifth eviction (29 December)", note: "Canarian nurse and model, a Traitors España alumna, and the second surprise launch-night entry. Lía was directly nominated in round 1 by Raquel Bollo using Belén Esteban's maletín, and was saved at the Sunday 29 November debate. She is one of the three nominadas facing tonight’s fifth eviction at the Especial Etiqueta gala." },
+  { name: "Náyades Lospitao", photo: "/assets/bb-ghvip9/nayades-lospitao.webp", age: 22, known: "Law graduate — La isla de las tentaciones 11 alumna", entered: "Day 1 (18 November 2026)", exited: "—", status: "Nominada at the 29 December Especial Etiqueta gala — fifth evictee not yet confirmed in published sources at the 30 December update", note: "Law graduate from Badajoz and, at 22, the youngest housemate in the house. Náyades entered with her ex Nacho de Borbón also in the cast, and was nominated in round 2 when her pair with Karmele Marchante could not agree a name. Karmele was saved at the 6 December debate, and at the fourth gala on Thursday 10 December Náyades survived the eviction vote that expelled Carlos Corbacho. She was one of the three nominadas at the Tuesday 29 December Especial Etiqueta gala; the fifth evictee is not yet confirmed in published sources at this 30 December update." },
+  { name: "Lía Romero", age: 28, known: "Nurse & model — Traitors España alumna", entered: "Day 1 (18 November 2026)", exited: "—", status: "Nominada at the 29 December Especial Etiqueta gala — fifth evictee not yet confirmed in published sources at the 30 December update", note: "Canarian nurse and model, a Traitors España alumna, and the second surprise launch-night entry. Lía was directly nominated in round 1 by Raquel Bollo using Belén Esteban's maletín, and was saved at the Sunday 29 November debate. She was one of the three nominadas at the Tuesday 29 December Especial Etiqueta gala; the fifth evictee is not yet confirmed in published sources at this 30 December update." },
 ];
 
 const GHVIP9_EXITED = [
@@ -23241,13 +23257,13 @@ function renderGhvip9HubSections() {
     storySection(
       "The Format — How GH VIP 9 Runs Each Week",
       "Galas expanding to Tuesdays and Thursdays, Sunday Noche de confesiones, and the house watched around the clock",
-      `<p><strong>The weekly rhythm is expanding:</strong> Telecinco is expanding the <strong>galas to Tuesdays and Thursdays</strong>, hosted by Jorge Javier Vázquez, while the Sunday <strong>Noche de confesiones</strong> with Ion Aramendi continues. The fifth eviction is tonight, Tuesday 29 December, at the extraordinary gala Especial Etiqueta — moved because Thursday is New Year’s Eve — with Arturo Requejo, Lía Romero and Náyades Lospitao as the nominados, after the audience saved Nacho de Borbón first and Robert Mendoza second at the Sunday 27 December Noche de confesiones. The Hotel Navidad guests Maica Benedicto, Claudia Chacón and Gerard Arias (entered 27 December) are guests, not contestants, and this page will say so plainly until the show confirms it. Between shows, the house runs on the <strong>24-hour live feed</strong> — two signals on Mediaset Infinity — and the companion show <strong>GH: Al otro lado de la casa</strong>, with Adara Molinero, covers the house from the other side.</p>
+      `<p><strong>The weekly rhythm is expanding:</strong> Telecinco is expanding the <strong>galas to Tuesdays and Thursdays</strong>, hosted by Jorge Javier Vázquez, while the Sunday <strong>Noche de confesiones</strong> with Ion Aramendi continues. The extraordinary gala Especial Etiqueta was held on Tuesday 29 December — moved because Thursday is New Year’s Eve, so there is no gala on Thursday 31 December — with Arturo Requejo, Lía Romero and Náyades Lospitao as the nominados, after the audience saved Nacho de Borbón first and Robert Mendoza second at the Sunday 27 December Noche de confesiones; the fifth evictee is not yet confirmed in published sources at this 30 December update. The Hotel Navidad guests Maica Benedicto, Claudia Chacón and Gerard Arias (entered 27 December) are guests, not contestants, and this page will say so plainly until the show confirms it. Between shows, the house runs on the <strong>24-hour live feed</strong> — two signals on Mediaset Infinity — and the companion show <strong>GH: Al otro lado de la casa</strong>, with Adara Molinero, covers the house from the other side.</p>
     <p><strong>The house:</strong> the contestants live in the Gran Hermano house at Tres Cantos, Madrid — the same house built for Gran Hermano 20 and used for GH Dúo 4, redistributed for this edition. Its novelties this season include a <strong>spa and therma area with a jacuzzi</strong> — and a <strong>robotic dog</strong> wandering the house, the edition's most talked-about piece of set dressing. The season is produced by Mediaset España with Zeppelin TV.</p>
     <p><strong>The nominations twist:</strong> this edition has already rung the changes on how nominados are made — round 1 used a direct maletín nomination alongside the regular vote, and round 2 replaced the classic confesionario round with the group-platform mechanic (agree a name in 90 seconds, or the whole group is nominated). Expect the format to keep moving: Gran Hermano's producers rarely run the same mechanic twice in a row.</p>`
     ) +
     storySection(
       "The Season in Numbers",
-      "GH VIP 9 counted — cast, votes and records at 29 December 2026",
+      "GH VIP 9 counted — cast, votes and records at 30 December 2026",
       `<div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -23255,12 +23271,12 @@ function renderGhvip9HubSections() {
         </thead>
         <tbody>
           <tr><td><strong>Official contestants</strong></td><td>14 (plus 1 infiltrada — '14+1')</td></tr>
-          <tr><td><strong>Still in the house</strong></td><td>9 of 14 official contestants (29 December 2026)</td></tr>
+          <tr><td><strong>In the house before the 29 December gala</strong></td><td>9 of 14 official contestants; the fifth evictee is not yet confirmed in published sources at this 30 December update</td></tr>
           <tr><td><strong>Premiere audience share</strong></td><td>15.7% — most-watched in its slot (18 November)</td></tr>
           <tr><td><strong>Prize</strong></td><td>€100,000</td></tr>
           <tr><td><strong>Age span of the cast</strong></td><td>22 (Náyades Lospitao) to 80 (Karmele Marchante)</td></tr>
-          <tr><td><strong>Evictions so far</strong></td><td>4 — Cristina Porta (55.1%, 3 Dec) · Carlos Corbacho (10 Dec) · Gianmarco Onestini (17 Dec) · Karmele Marchante (51.33%, 22 Dec); plus Paloma González walked out (8 Dec)</td></tr>
-          <tr><td><strong>Tonight</strong></td><td>Fifth eviction at the Especial Etiqueta gala — nominados Arturo Requejo, Lía Romero, Náyades Lospitao</td></tr>
+          <tr><td><strong>Confirmed evictions before the 29 December gala</strong></td><td>4 — Cristina Porta (55.1%, 3 Dec) · Carlos Corbacho (10 Dec) · Gianmarco Onestini (17 Dec) · Karmele Marchante (51.33%, 22 Dec); plus Paloma González walked out (8 Dec)</td></tr>
+          <tr><td><strong>29 December gala</strong></td><td>Especial Etiqueta gala held — nominados Arturo Requejo, Lía Romero, Náyades Lospitao; the fifth evictee is not yet confirmed in published sources at this 30 December update</td></tr>
           <tr><td><strong>Closest save</strong></td><td>Karmele Marchante — 7.1% of the evict vote (6 December)</td></tr>
           <tr><td><strong>Returning Gran Hermano players</strong></td><td>2 — Arturo Requejo (GH 11), Gianmarco Onestini (GH VIP 7)</td></tr>
         </tbody>
@@ -23273,14 +23289,14 @@ function renderGhvip9HubSections() {
       `<div class="bb-steps-grid">
         <a class="bb-step-card" href="/gran-hermano-vip-9-voting/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">🗳️</div>
-          <h3>Voting — Fifth Eviction Tonight, 29 December</h3>
-          <p>Nacho de Borbón and Robert Mendoza were saved on 27 December; Arturo Requejo, Lía Romero and Náyades Lospitao face tonight’s fifth eviction at the Especial Etiqueta gala. How the free official vote-to-evict works in the Mediaset Infinity app.</p>
+          <h3>Voting — The 29 December Especial Etiqueta Gala</h3>
+          <p>Nacho de Borbón and Robert Mendoza were saved on 27 December; the Especial Etiqueta gala was held on 29 December with Arturo Requejo, Lía Romero and Náyades Lospitao as nominados, and the fifth evictee is not yet confirmed in published sources at this 30 December update. How the free official vote-to-evict works in the Mediaset Infinity app.</p>
           <p style="margin-top:0.5rem;"><strong>Open the voting page →</strong></p>
         </a>
         <a class="bb-step-card" href="/gran-hermano-vip-9-contestants/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">👥</div>
           <h3>Contestants — All 14 Housemates</h3>
-          <p>The full official cast list: ages, what each housemate is known for, and who is still in the house — plus why the cast is '14+1', not 15.</p>
+          <p>The full official cast list: ages, what each housemate is known for, and who was in the house before the 29 December gala — plus why the cast is '14+1', not 15.</p>
           <p style="margin-top:0.5rem;"><strong>Open the contestants page →</strong></p>
         </a>
         <a class="bb-step-card" href="/gran-hermano-vip-9-evictions/" style="display:block;text-decoration:none;color:inherit;">
@@ -23329,7 +23345,7 @@ function renderGhvip9HubSections() {
       <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss and Big Brother editions, in one place.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>Big Brother VIP Kosova 5</strong></a> — the Kosova season: 16 housemates remain after Prime 18 on 28 December 2026; Donika was evicted on 25 December and the international swap lands on 8 January 2027.</li>
       <li><a href="/pinoy-big-brother-collab-3/"><strong>Pinoy Big Brother: Collab 3.0</strong></a> — the Philippines season: 18 housemates remain, with no holiday eviction; Alden Richards entered as a celebrity house guest on 28 December 2026.</li>
-      <li><a href="/big-brother-vip-albania-6/"><strong>Big Brother VIP Albania 6</strong></a> — the Albania season: 17 housemates remain, Dylan Reka was evicted on 26 December, and seven nominees face tonight’s Prime, where the first black envelope is opened.</li>
+      <li><a href="/big-brother-vip-albania-6/"><strong>Big Brother VIP Albania 6</strong></a> — the Albania season: 16 housemates remain, Dylan Reka was evicted on 26 December and Benard at the 29 December Prime, where the black envelope was opened and put Kejsi Borri and Renee Refo head-to-head in a televote.</li>
     </ul>`
     )
   );
@@ -23339,8 +23355,8 @@ function renderGhvip9VotingSections() {
   return (
     storySection(
       "Quick Answer",
-      "Nacho and Robert saved — three nominados face tonight’s fifth eviction",
-      `<p><strong>The audience saved Nacho de Borbón first and Robert Mendoza second at the Sunday 27 December Noche de confesiones. The remaining nominados — Arturo Requejo, Lía Romero and Náyades Lospitao — face the fifth eviction tonight, Tuesday 29 December, at the extraordinary gala Especial Etiqueta (moved because Thursday is New Year's Eve). Nine housemates remain of the 14 official contestants. Gerard Arias entered on 27 December as the third Hotel Navidad guest, alongside Maica Benedicto and Claudia Chacón — guests, not contestants. The table below records the earlier round that evicted Carlos Corbacho on 10 December.</strong></p>
+      "Nacho and Robert saved — the 29 December gala held, fifth evictee not yet confirmed",
+      `<p><strong>The audience saved Nacho de Borbón first and Robert Mendoza second at the Sunday 27 December Noche de confesiones. The remaining nominados — Arturo Requejo, Lía Romero and Náyades Lospitao — went into the extraordinary gala Especial Etiqueta, held on Tuesday 29 December (moved because Thursday is New Year's Eve, so there is no gala on Thursday 31 December); the fifth evictee is not yet confirmed in published sources at this 30 December update, and no new nominees are named here. Nine housemates were in the house before that gala, of the 14 official contestants. Gerard Arias entered on 27 December as the third Hotel Navidad guest, alongside Maica Benedicto and Claudia Chacón — guests, not contestants. The table below records the earlier round that evicted Carlos Corbacho on 10 December.</strong></p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -23366,7 +23382,7 @@ function renderGhvip9VotingSections() {
       <li><strong>Limits:</strong> a per-round vote limit applies, and votes are counted after the app's anti-fraud validation, as the app's own confirmation screen states.</li>
       <li><strong>The result:</strong> the nominee with the most votes to leave is the expulsado, announced live by Jorge Javier Vázquez at the gala.</li>
     </ul>
-    <p>Galas are expanding to Tuesdays and Thursdays and the Sunday Noche de confesiones continues — tonight’s fifth eviction is at the Tuesday 29 December Especial Etiqueta gala, with Arturo Requejo, Lía Romero and Náyades Lospitao as the nominados. Votes on fan sites, and likes or comments on social media, have no effect — only votes in the official app count.</p>`
+    <p>Galas are expanding to Tuesdays and Thursdays and the Sunday Noche de confesiones continues — the Tuesday 29 December Especial Etiqueta gala was held with Arturo Requejo, Lía Romero and Náyades Lospitao as the nominados, the fifth evictee is not yet confirmed in published sources at this 30 December update, and there is no gala on Thursday 31 December (New Year's Eve). Votes on fan sites, and likes or comments on social media, have no effect — only votes in the official app count.</p>`
     ) +
     storySection(
       "The Story of This Round",
@@ -23384,7 +23400,7 @@ function renderGhvip9VotingSections() {
       "More GH VIP 9 on VisitBest",
       `<ul>
       <li><a href="/gran-hermano-vip-9-contestants/"><strong>GH VIP 9 contestants</strong></a> — all 14 official housemates, with ages, backgrounds and status.</li>
-      <li><a href="/gran-hermano-vip-9-evictions/"><strong>GH VIP 9 evictions</strong></a> — four evictions so far, Paloma González's walk-out and Belén Esteban's infiltrada exit, with dates.</li>
+      <li><a href="/gran-hermano-vip-9-evictions/"><strong>GH VIP 9 evictions</strong></a> — the four confirmed evictions before the 29 December gala, Paloma González's walk-out and Belén Esteban's infiltrada exit, with dates.</li>
       <li><a href="/gran-hermano-vip-9-winner-prediction/"><strong>GH VIP 9 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
       <li><a href="/gran-hermano-vip-9/"><strong>GH VIP 9 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
     </ul>`
@@ -23397,7 +23413,7 @@ function renderGhvip9VotingProfiles(poll) {
   return storySection(
     "The 10 December Vote, Profiled",
     "Carlos Corbacho evicted — Náyades Lospitao and Robert Mendoza survived",
-    renderGhvip9ProfileBlocks(poll, people, "Carlos Corbacho was evicted at the fourth gala on Thursday 10 December; since then Gianmarco Onestini (17 December) and Karmele Marchante (22 December) have also been evicted and 9 housemates remain. Nacho de Borbón and Robert Mendoza were saved on 27 December, and Arturo Requejo, Lía Romero and Náyades Lospitao face tonight’s fifth eviction. This page's Open Poll is fan sentiment only; the official vote is free in the Mediaset Infinity app."),
+    renderGhvip9ProfileBlocks(poll, people, "Carlos Corbacho was evicted at the fourth gala on Thursday 10 December; since then Gianmarco Onestini (17 December) and Karmele Marchante (22 December) have also been evicted and 9 housemates were in the house before the 29 December gala. Nacho de Borbón and Robert Mendoza were saved on 27 December, and the Especial Etiqueta gala was held on 29 December with Arturo Requejo, Lía Romero and Náyades Lospitao as nominados; the fifth evictee is not yet confirmed in published sources at this 30 December update. This page's Open Poll is fan sentiment only; the official vote is free in the Mediaset Infinity app."),
   );
 }
 
@@ -23409,7 +23425,7 @@ function renderGhvip9ContestantsSections() {
     storySection(
       "Quick Answer",
       "All 14 official contestants — the full GH VIP 9 cast list",
-      `<p><strong>Fourteen official contestants entered Gran Hermano VIP 9 on 18 November 2026.</strong> Nine are still in the house; the four evictees so far — Cristina Porta, Carlos Corbacho, Gianmarco Onestini and Karmele Marchante — and Paloma González, who walked out on 8 December, are listed with the cast below. The Hotel Navidad guests Maica Benedicto, Claudia Chacón and Gerard Arias are guests, not contestants. Belén Esteban's row is marked separately — she was the infiltrada, never an official contestant.</p>
+      `<p><strong>Fourteen official contestants entered Gran Hermano VIP 9 on 18 November 2026.</strong> Nine were in the house before the 29 December Especial Etiqueta gala, and the fifth evictee is not yet confirmed in published sources at this 30 December update; the four confirmed evictees before that gala — Cristina Porta, Carlos Corbacho, Gianmarco Onestini and Karmele Marchante — and Paloma González, who walked out on 8 December, are listed with the cast below. The Hotel Navidad guests Maica Benedicto, Claudia Chacón and Gerard Arias are guests, not contestants. Belén Esteban's row is marked separately — she was the infiltrada, never an official contestant.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -23437,7 +23453,7 @@ ${rows}
     storySection(
       "The Stories Inside the Cast",
       "The exes, the returners, and the woman who was never a contestant",
-      `<p><strong>The exes:</strong> Náyades Lospitao and Nacho de Borbón met on La isla de las tentaciones 11 and entered this house as former partners — the season's built-in storyline, and the reason both were watched from the first night. Both are still in the house: Náyades survived the 10 December eviction vote that expelled Carlos Corbacho.</p>
+      `<p><strong>The exes:</strong> Náyades Lospitao and Nacho de Borbón met on La isla de las tentaciones 11 and entered this house as former partners — the season's built-in storyline, and the reason both were watched from the first night. Náyades survived the 10 December eviction vote that expelled Carlos Corbacho and was a nominada at the 29 December Especial Etiqueta gala, with the fifth evictee is not yet confirmed in published sources at this 30 December update; Nacho was saved first on 27 December.</p>
     <p><strong>The returners:</strong> Arturo Requejo played Gran Hermano 11; Gianmarco Onestini played GH VIP 7 and has since worked the international reality circuit, including a runner-up finish on Telemundo's La Casa de los Famosos All-Stars. Experience shows in the numbers: Gianmarco has already won an eviction duel, and Arturo has already been saved — by someone else's power — once.</p>
     <p><strong>The fifteenth person:</strong> no cast page is complete without her — Belén Esteban, the GH VIP 3 winner who spent launch week inside the house as the infiltrada. She is profiled in full on the <a href="/gran-hermano-vip-9-evictions/"><strong>evictions page</strong></a>, because her story belongs to the season's exits, not its cast.</p>`
     ) +
@@ -23445,7 +23461,7 @@ ${rows}
       "Keep Reading",
       "More GH VIP 9 on VisitBest",
       `<ul>
-      <li><a href="/gran-hermano-vip-9-voting/"><strong>GH VIP 9 voting</strong></a> — tonight's fifth eviction, the three nominados and the free vote-to-evict guide.</li>
+      <li><a href="/gran-hermano-vip-9-voting/"><strong>GH VIP 9 voting</strong></a> — the 29 December Especial Etiqueta gala, the three nominados and the free vote-to-evict guide.</li>
       <li><a href="/gran-hermano-vip-9-evictions/"><strong>GH VIP 9 evictions</strong></a> — every eviction and exit, with dates.</li>
       <li><a href="/gran-hermano-vip-9-winner-prediction/"><strong>GH VIP 9 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
       <li><a href="/gran-hermano-vip-9/"><strong>GH VIP 9 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
@@ -23457,8 +23473,8 @@ ${rows}
 function renderGhvip9ContestantsProfiles(poll) {
   return storySection(
     "The Housemates, Profiled",
-    "The nine still in the GH VIP 9 house",
-    renderGhvip9ProfileBlocks(poll, GHVIP9_PROFILES, "nine contestants remain at 29 December 2026, with Arturo Requejo, Lía Romero and Náyades Lospitao facing tonight's fifth eviction, and the finale is expected around February 2027. This page's Open Poll is fan sentiment only; official voting is free in the Mediaset Infinity app."),
+    "The nine in the GH VIP 9 house before the 29 December gala",
+    renderGhvip9ProfileBlocks(poll, GHVIP9_PROFILES, "nine contestants were in the house before the 29 December 2026 Especial Etiqueta gala, held with Arturo Requejo, Lía Romero and Náyades Lospitao as nominados; the fifth evictee is not yet confirmed in published sources at this 30 December update, and the finale is expected around February 2027. This page's Open Poll is fan sentiment only; official voting is free in the Mediaset Infinity app."),
   );
 }
 
@@ -23466,8 +23482,8 @@ function renderGhvip9EvictionsSections() {
   return (
     storySection(
       "Quick Answer",
-      "The exit record so far — four expulsados, one walk-out, one infiltrada exit",
-      `<p><strong>Six people have left the Gran Hermano VIP 9 house, and nine contestants remain.</strong> Karmele Marchante was the fourth expulsada, evicted on 22 December 2026 with 51.33% of the vote to evict against Arturo Requejo’s 48.67%; Gianmarco Onestini was evicted on 17 December. Before them, Carlos Corbacho was evicted at the fourth gala on Thursday 10 December 2026 (Day 23), ahead of Náyades Lospitao and Robert Mendoza, who survived — no verified vote percentage has been published. Arturo Requejo, Lía Romero and Náyades Lospitao face tonight’s fifth eviction at the Especial Etiqueta gala. Paloma González walked out on Tuesday 8 December (Day 21) and returned to the studio on 10 December, quoted saying 'Me arrepiento' ('I regret it'). Cristina Porta was evicted on Thursday 3 December 2026 (Day 16). Belén Esteban left on Wednesday 25 November (Day 8) — not an eviction: she was the infiltrada, and she declined to become an official contestant. Eleven contestants remain; the new nominados are confirmed: Pipi Estrada, Lía Romero, Gianmarco Onestini and Raquel Mosquera.</p>
+      "The exit record before the 29 December gala — four confirmed expulsados, one walk-out, one infiltrada exit",
+      `<p><strong>Six people had left the Gran Hermano VIP 9 house before the 29 December gala, and nine contestants were in the house before that gala; the fifth evictee is not yet confirmed in published sources at this 30 December update.</strong> Karmele Marchante was the fourth expulsada, evicted on 22 December 2026 with 51.33% of the vote to evict against Arturo Requejo’s 48.67%; Gianmarco Onestini was evicted on 17 December. Before them, Carlos Corbacho was evicted at the fourth gala on Thursday 10 December 2026 (Day 23), ahead of Náyades Lospitao and Robert Mendoza, who survived — no verified vote percentage has been published. The Especial Etiqueta gala was held on Tuesday 29 December with Arturo Requejo, Lía Romero and Náyades Lospitao as nominados. Paloma González walked out on Tuesday 8 December (Day 21) and returned to the studio on 10 December, quoted saying 'Me arrepiento' ('I regret it'). Cristina Porta was evicted on Thursday 3 December 2026 (Day 16). Belén Esteban left on Wednesday 25 November (Day 8) — not an eviction: she was the infiltrada, and she declined to become an official contestant.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -23480,7 +23496,7 @@ function renderGhvip9EvictionsSections() {
           <tr><td><strong>10 December 2026</strong></td><td>Day 23</td><td><strong>Carlos Corbacho</strong></td><td>Evicted — second expulsado; Náyades Lospitao and Robert Mendoza survived (no verified vote % published)</td></tr>
           <tr><td><strong>17 December 2026</strong></td><td>—</td><td><strong>Gianmarco Onestini</strong></td><td>Evicted — third expulsado</td></tr>
           <tr><td><strong>22 December 2026</strong></td><td>—</td><td><strong>Karmele Marchante</strong></td><td>Evicted — fourth expulsada, 51.33% to evict against Arturo Requejo’s 48.67%</td></tr>
-          <tr><td><strong>29 December 2026</strong></td><td>Tonight</td><td><strong>Arturo Requejo · Lía Romero · Náyades Lospitao</strong></td><td>Nominados for the fifth eviction at the Especial Etiqueta gala</td></tr>
+          <tr><td><strong>29 December 2026</strong></td><td>—</td><td><strong>Arturo Requejo · Lía Romero · Náyades Lospitao</strong></td><td>Especial Etiqueta gala held — the fifth evictee is not yet confirmed in published sources at this 30 December update</td></tr>
         </tbody>
       </table>
     </div>`
@@ -23498,7 +23514,7 @@ function renderGhvip9EvictionsSections() {
     storySection(
       "Eviction 2 — Thursday 10 December 2026 (Day 23)",
       "Carlos Corbacho, the second expulsado — and Paloma's studio return",
-      `<p>The same 3 December gala built the second list under the new <strong>group-platform mechanic</strong>: groups had 90 seconds to agree a name, or the whole group was nominated. The first list of five — Carlos Corbacho (chosen by his group), Arturo Requejo (volunteered), Robert Mendoza (volunteered), and Náyades Lospitao with Karmele Marchante (a pair that could not agree) — was cut twice before the vote even closed. <strong>Paloma González</strong>, immune as the house's audience favourite, secretly saved Arturo, and was sanctioned for revealing it: no nominating for her in the next round. Then, at the Sunday 6 December debate — the 'Noche de confesiones' with Ion Aramendi — <strong>Karmele Marchante was saved with only 7.1%</strong> of the evict vote, against blind scores of 49.6%, 29.6% and 13.7% for the other three. At the fourth gala on <strong>Thursday 10 December</strong>, <strong>Carlos Corbacho was evicted</strong> — the season's second expulsado — while <strong>Náyades Lospitao and Robert Mendoza survived</strong>; no verified vote percentage for the eviction has been published. Paloma González, who had walked out on 8 December, came to the studio for the gala and was quoted saying 'Me arrepiento' ('I regret it'). Eleven contestants remained that night; Gianmarco Onestini (17 December) and Karmele Marchante (22 December) have since been evicted, leaving nine. Arturo Requejo, Lía Romero and Náyades Lospitao face tonight's fifth eviction at the Especial Etiqueta gala.</p>`
+      `<p>The same 3 December gala built the second list under the new <strong>group-platform mechanic</strong>: groups had 90 seconds to agree a name, or the whole group was nominated. The first list of five — Carlos Corbacho (chosen by his group), Arturo Requejo (volunteered), Robert Mendoza (volunteered), and Náyades Lospitao with Karmele Marchante (a pair that could not agree) — was cut twice before the vote even closed. <strong>Paloma González</strong>, immune as the house's audience favourite, secretly saved Arturo, and was sanctioned for revealing it: no nominating for her in the next round. Then, at the Sunday 6 December debate — the 'Noche de confesiones' with Ion Aramendi — <strong>Karmele Marchante was saved with only 7.1%</strong> of the evict vote, against blind scores of 49.6%, 29.6% and 13.7% for the other three. At the fourth gala on <strong>Thursday 10 December</strong>, <strong>Carlos Corbacho was evicted</strong> — the season's second expulsado — while <strong>Náyades Lospitao and Robert Mendoza survived</strong>; no verified vote percentage for the eviction has been published. Paloma González, who had walked out on 8 December, came to the studio for the gala and was quoted saying 'Me arrepiento' ('I regret it'). Eleven contestants remained that night; Gianmarco Onestini (17 December) and Karmele Marchante (22 December) were then evicted, leaving nine before the 29 December Especial Etiqueta gala, held with Arturo Requejo, Lía Romero and Náyades Lospitao as nominados; the fifth evictee is not yet confirmed in published sources at this 30 December update.</p>`
     ) +
     storySection(
       "Every Nomination So Far",
@@ -23512,17 +23528,17 @@ function renderGhvip9EvictionsSections() {
           <tr><td><strong>Round 1 — 25 November 2026</strong></td><td><strong>Raquel Mosquera · Cristina Porta · Gianmarco Onestini · Pipi Estrada · Lía Romero</strong> (Lía directly, by Raquel Bollo's maletín)</td><td>Mosquera (26 Nov) · Pipi Estrada and Lía Romero (29 Nov debate)</td><td><strong>Cristina Porta evicted</strong> — 55.1% vs 44.9%, 3 December</td></tr>
           <tr><td><strong>Round 2 — 3 December 2026</strong></td><td><strong>Carlos Corbacho · Arturo Requejo · Robert Mendoza · Náyades Lospitao · Karmele Marchante</strong> (group-platform mechanic)</td><td>Arturo Requejo (secret save by Paloma González) · Karmele Marchante (6 Dec debate, 7.1%)</td><td><strong>Carlos Corbacho evicted</strong> — 10 December; Náyades and Robert survived</td></tr>
           <tr><td><strong>Round 3</strong></td><td><strong>Pipi Estrada · Lía Romero · Gianmarco Onestini · Raquel Mosquera</strong></td><td>—</td><td>Raquel Bollo's briefcase swap replaced Náyades Lospitao with Pipi Estrada; Gianmarco Onestini was evicted on 17 December</td></tr>
-          <tr><td><strong>Current round — 29 December 2026</strong></td><td><strong>Arturo Requejo · Lía Romero · Náyades Lospitao</strong></td><td>Nacho de Borbón (saved first) · Robert Mendoza (saved second), 27 December</td><td>Fifth eviction tonight at the Especial Etiqueta gala</td></tr>
+          <tr><td><strong>29 December 2026 round</strong></td><td><strong>Arturo Requejo · Lía Romero · Náyades Lospitao</strong></td><td>Nacho de Borbón (saved first) · Robert Mendoza (saved second), 27 December</td><td>Especial Etiqueta gala held — the fifth evictee is not yet confirmed in published sources at this 30 December update</td></tr>
         </tbody>
       </table>
     </div>
-    <p>Two rounds, two completely different mechanics — a classic nomination round supercharged by the maletín in the first, and the 90-second group-platform vote in the second. Since then Gianmarco Onestini (17 December) and Karmele Marchante (22 December) have been evicted, and Arturo Requejo, Lía Romero and Náyades Lospitao face tonight’s fifth eviction after Nacho de Borbón and Robert Mendoza were saved on 27 December.</p>`
+    <p>Two rounds, two completely different mechanics — a classic nomination round supercharged by the maletín in the first, and the 90-second group-platform vote in the second. Since then Gianmarco Onestini (17 December) and Karmele Marchante (22 December) were evicted; Nacho de Borbón and Robert Mendoza were saved on 27 December, and the Especial Etiqueta gala was held on 29 December with Arturo Requejo, Lía Romero and Náyades Lospitao as nominados — the fifth evictee is not yet confirmed in published sources at this 30 December update.</p>`
     ) +
     storySection(
       "Keep Reading",
       "More GH VIP 9 on VisitBest",
       `<ul>
-      <li><a href="/gran-hermano-vip-9-voting/"><strong>GH VIP 9 voting</strong></a> — tonight's fifth eviction, the three nominados and the vote-to-evict guide.</li>
+      <li><a href="/gran-hermano-vip-9-voting/"><strong>GH VIP 9 voting</strong></a> — the 29 December Especial Etiqueta gala, the three nominados and the vote-to-evict guide.</li>
       <li><a href="/gran-hermano-vip-9-contestants/"><strong>GH VIP 9 contestants</strong></a> — all 14 official housemates, with ages, backgrounds and status.</li>
       <li><a href="/gran-hermano-vip-9-winner-prediction/"><strong>GH VIP 9 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
       <li><a href="/gran-hermano-vip-9/"><strong>GH VIP 9 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
@@ -23535,8 +23551,8 @@ function renderGhvip9EvictionsProfiles(poll) {
   const people = [...GHVIP9_EXITED];
   return storySection(
     "The Eviction Story, Profiled",
-    "The six who left the GH VIP 9 house",
-    renderGhvip9ProfileBlocks(poll, people, "four housemates have been evicted, one has walked out and the infiltrada has left; nine contestants remain, with the fifth eviction tonight. This page's Open Poll is fan sentiment only."),
+    "The six who left the GH VIP 9 house before the 29 December gala",
+    renderGhvip9ProfileBlocks(poll, people, "four housemates had been evicted, one had walked out and the infiltrada had left before the 29 December Especial Etiqueta gala; nine contestants were in the house before that gala, and the fifth evictee is not yet confirmed in published sources at this 30 December update. This page's Open Poll is fan sentiment only."),
   );
 }
 
@@ -23544,8 +23560,8 @@ function renderGhvip9PredictionSections() {
   return (
     storySection(
       "Quick Answer",
-      "The 11 December Top 5 — overtaken by evictions, nine remain",
-      `<p><strong>VisitBest's Top 5 as ranked on 11 December was: 1. Gianmarco Onestini, 2. Karmele Marchante, 3. Raquel Bollo, 4. Arturo Requejo, 5. Raquel Mosquera — but Gianmarco was evicted on 17 December and Karmele on 22 December, so the top two are out of the race and this ranking stands as the dated record, not a current prediction. Nine housemates remain, and Arturo Requejo, Lía Romero and Náyades Lospitao face tonight's fifth eviction.</strong> Paloma González led this list until she walked out of the house on 8 December — a favourite who leaves cannot win, so the ranking is rebuilt without her. What is left is built on the only hard popularity evidence a young season produces — the season's one completed eviction duel and the published blind percentages from the save votes — not on unofficial fan polls, which anyone can flood and which do not decide anything.</p>
+      "The 11 December Top 5 — overtaken by evictions, nine before the 29 December gala",
+      `<p><strong>VisitBest's Top 5 as ranked on 11 December was: 1. Gianmarco Onestini, 2. Karmele Marchante, 3. Raquel Bollo, 4. Arturo Requejo, 5. Raquel Mosquera — but Gianmarco was evicted on 17 December and Karmele on 22 December, so the top two are out of the race and this ranking stands as the dated record, not a current prediction. Nine housemates were in the house before the 29 December Especial Etiqueta gala, held with Arturo Requejo, Lía Romero and Náyades Lospitao as nominados; the fifth evictee is not yet confirmed in published sources at this 30 December update.</strong> Paloma González led this list until she walked out of the house on 8 December — a favourite who leaves cannot win, so the ranking is rebuilt without her. What is left is built on the only hard popularity evidence a young season produces — the season's one completed eviction duel and the published blind percentages from the save votes — not on unofficial fan polls, which anyone can flood and which do not decide anything.</p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -23577,7 +23593,7 @@ function renderGhvip9PredictionSections() {
       "What Would Change This Ranking",
       "The next confirmed vote is the next hard evidence",
       `<ul>
-      <li><strong>Tonight's fifth eviction:</strong> Arturo Requejo, Lía Romero and Náyades Lospitao are the nominados at the Especial Etiqueta gala, after Nacho de Borbón and Robert Mendoza were saved on 27 December. Gianmarco Onestini (17 December) and Karmele Marchante (22 December) are already out.</li>
+      <li><strong>The 29 December gala:</strong> the Especial Etiqueta gala was held with Arturo Requejo, Lía Romero and Náyades Lospitao as nominados, after Nacho de Borbón and Robert Mendoza were saved on 27 December; the fifth evictee is not yet confirmed in published sources at this 30 December update, so no ranking change is made from it here. Gianmarco Onestini (17 December) and Karmele Marchante (22 December) are already out.</li>
       <li><strong>The next audience-favourite result:</strong> Paloma's walk-out vacated the favourite title — a first win for anyone else now rewrites this list.</li>
       <li><strong>The aftershock of Paloma's exit:</strong> her alliance — Arturo above all — lost its protector on 8 December; watch whether the house now targets the players she shielded.</li>
       <li><strong>The endgame:</strong> the finale date has not been announced (the season is expected to run about three months from 18 November, pointing to February 2027), and the prize is €100,000. In this format the final is decided by the public vote — duel form all season long.</li>
@@ -23588,7 +23604,7 @@ function renderGhvip9PredictionSections() {
       "Keep Reading",
       "More GH VIP 9 on VisitBest",
       `<ul>
-      <li><a href="/gran-hermano-vip-9-voting/"><strong>GH VIP 9 voting</strong></a> — tonight's fifth eviction, the three nominados and the vote-to-evict guide.</li>
+      <li><a href="/gran-hermano-vip-9-voting/"><strong>GH VIP 9 voting</strong></a> — the 29 December Especial Etiqueta gala, the three nominados and the vote-to-evict guide.</li>
       <li><a href="/gran-hermano-vip-9-evictions/"><strong>GH VIP 9 evictions</strong></a> — every eviction and exit, with dates.</li>
       <li><a href="/gran-hermano-vip-9-contestants/"><strong>GH VIP 9 contestants</strong></a> — all 14 official housemates, with ages, backgrounds and status.</li>
       <li><a href="/gran-hermano-vip-9/"><strong>GH VIP 9 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
@@ -23626,8 +23642,8 @@ function ghvip9FaqShell(title, items) {
 function renderGhvip9HubFaq() {
   return ghvip9FaqShell("Gran Hermano VIP 9 FAQs", [
     ["What is Gran Hermano VIP 9?", "It is the ninth celebrity season of Gran Hermano, Spain's Big Brother, on Telecinco. It premiered on Wednesday 18 November 2026 at 21:45, is hosted by Jorge Javier Vázquez (galas, expanding to Tuesdays and Thursdays) and Ion Aramendi (Sunday Noche de confesiones), and is played in the Tres Cantos house in Madrid for a €100,000 prize."],
-    ["How many housemates are left in GH VIP 9?", "Nine of the 14 official contestants: Arturo Requejo, Pipi Estrada, Katrin Ortega, Raquel Mosquera, Raquel Bollo, Nacho de Borbón, Náyades Lospitao, Lía Romero and Robert Mendoza. Cristina Porta (3 December 2026), Carlos Corbacho (10 December), Gianmarco Onestini (17 December) and Karmele Marchante (22 December) have been evicted, and Paloma González walked out on 8 December 2026. Arturo, Lía and Náyades face tonight’s fifth eviction. Belén Esteban also left, on 25 November — but she was the infiltrada on a secret mission, never an official contestant."],
-    ["When are the GH VIP 9 galas and debates?", "Telecinco is expanding the galas to Tuesdays and Thursdays with Jorge Javier Vázquez, and the Sunday Noche de confesiones with Ion Aramendi continues. The fifth eviction is tonight, Tuesday 29 December 2026, at the extraordinary gala Especial Etiqueta, moved because Thursday is New Year’s Eve. The 24-hour live feed runs on Mediaset Infinity."],
+    ["How many housemates are left in GH VIP 9?", "Nine of the 14 official contestants were in the house before the 29 December Especial Etiqueta gala: Arturo Requejo, Pipi Estrada, Katrin Ortega, Raquel Mosquera, Raquel Bollo, Nacho de Borbón, Náyades Lospitao, Lía Romero and Robert Mendoza; the fifth evictee is not yet confirmed in published sources at this 30 December update. Cristina Porta (3 December 2026), Carlos Corbacho (10 December), Gianmarco Onestini (17 December) and Karmele Marchante (22 December) have been evicted, and Paloma González walked out on 8 December 2026. Arturo, Lía and Náyades were the nominados at that gala. Belén Esteban also left, on 25 November — but she was the infiltrada on a secret mission, never an official contestant."],
+    ["When are the GH VIP 9 galas and debates?", "Telecinco is expanding the galas to Tuesdays and Thursdays with Jorge Javier Vázquez, and the Sunday Noche de confesiones with Ion Aramendi continues. The extraordinary gala Especial Etiqueta was held on Tuesday 29 December 2026, moved because Thursday is New Year’s Eve, so there is no gala on Thursday 31 December; the fifth evictee is not yet confirmed in published sources at this 30 December update. The 24-hour live feed runs on Mediaset Infinity."],
     ["How does official voting work in GH VIP 9?", "It is free and vote-to-evict: open the Mediaset Infinity app, log in, press VOTA and choose the housemate you want OUT. The nominee with the most votes to leave is expelled (expulsado). A per-round limit applies and votes count after anti-fraud validation."],
     ["When is the GH VIP 9 finale, and what is the prize?", "The finale date has not been announced; the season is expected to run about three months from 18 November 2026, which points to around February 2027. The prize is €100,000."],
     ["Why does one housemate have no photo?", "VisitBest publishes only verified photographs of the correct person. Lía Romero stays photo-less for now: after a wide search, no portrait of her could be verified against an independent labelled reference — three candidates turned out to be three different people. A verified photo will be added if one becomes available."],
@@ -23637,8 +23653,8 @@ function renderGhvip9HubFaq() {
 
 function renderGhvip9VotingFaq() {
   return ghvip9FaqShell("GH VIP 9 Voting FAQs", [
-    ["Who is nominated for the next eviction in GH VIP 9?", "Arturo Requejo, Lía Romero and Náyades Lospitao. The audience saved Nacho de Borbón first and Robert Mendoza second at the Sunday 27 December Noche de confesiones, leaving those three to face the fifth eviction tonight, Tuesday 29 December, at the Especial Etiqueta gala. In the previous round, Carlos Corbacho was evicted on 10 December 2026 ahead of Náyades Lospitao and Robert Mendoza, who survived."],
-    ["Who was evicted on 10 December 2026?", "Carlos Corbacho, the season's second expulsado, at the fourth gala on Thursday 10 December 2026. Náyades Lospitao and Robert Mendoza survived the vote, and no verified vote percentage for Carlos's eviction has been published. Nine housemates remain at 29 December, after Gianmarco Onestini (17 December) and Karmele Marchante (22 December) were also evicted."],
+    ["Who was nominated at the 29 December gala in GH VIP 9?", "Arturo Requejo, Lía Romero and Náyades Lospitao. The audience saved Nacho de Borbón first and Robert Mendoza second at the Sunday 27 December Noche de confesiones, leaving those three as nominados at the Especial Etiqueta gala, held on Tuesday 29 December; the fifth evictee is not yet confirmed in published sources at this 30 December update, and no new nominees are named here. In the previous round, Carlos Corbacho was evicted on 10 December 2026 ahead of Náyades Lospitao and Robert Mendoza, who survived."],
+    ["Who was evicted on 10 December 2026?", "Carlos Corbacho, the season's second expulsado, at the fourth gala on Thursday 10 December 2026. Náyades Lospitao and Robert Mendoza survived the vote, and no verified vote percentage for Carlos's eviction has been published. Nine housemates were in the house before the 29 December gala, after Gianmarco Onestini (17 December) and Karmele Marchante (22 December) were also evicted."],
     ["How do I vote in Gran Hermano VIP 9?", "Voting is free and vote-to-evict in the Mediaset Infinity app: open the app, log in or register, press VOTA, choose the housemate you want OUT and confirm. The nominee with the most votes to leave is expelled. A per-round limit applies, and votes count after anti-fraud validation."],
     ["Is GH VIP 9 voting to save or to evict?", "To evict (expulsar). This season the public votes for the housemate they want OUT of the house — se vota para expulsar, no para salvar — the opposite framing to vote-to-save seasons."],
     ["Why was Paloma González sanctioned?", "Paloma was immune as the house's audience favourite and secretly saved Arturo Requejo from the nomination list. After she revealed the save, the show sanctioned her: she could not nominate in the next round. She later walked out of the house, on 8 December 2026, and returned to the studio at the 10 December gala, where she was quoted saying 'Me arrepiento' ('I regret it')."],
@@ -23649,8 +23665,8 @@ function renderGhvip9VotingFaq() {
 function renderGhvip9ContestantsFaq() {
   return ghvip9FaqShell("GH VIP 9 Contestants FAQs", [
     ["How many contestants joined Gran Hermano VIP 9 — 14 or 15?", "Fourteen official contestants: twelve confirmed by Telecinco before launch, plus two surprise launch-night entries, Nacho de Borbón and Lía Romero. The '15' in some launch coverage counts Belén Esteban, who entered as an infiltrada on a secret mission and was never a contestant — the season is '14+1'."],
-    ["Who has left GH VIP 9?", "Six people: Karmele Marchante, evicted on 22 December 2026; Gianmarco Onestini, evicted on 17 December; Carlos Corbacho, evicted on 10 December 2026 (Day 23); Paloma González, who walked out on 8 December 2026 (Day 21); Cristina Porta, evicted on 3 December 2026 (Day 16); and Belén Esteban, whose infiltrada mission ended on 25 November (Day 8). Nine contestants remain."],
-    ["Who is the oldest and youngest housemate?", "Karmele Marchante was the edition's veteran at 80 before her eviction on 22 December 2026; Náyades Lospitao is the youngest at 22 and faces tonight's fifth eviction."],
+    ["Who has left GH VIP 9?", "Six people: Karmele Marchante, evicted on 22 December 2026; Gianmarco Onestini, evicted on 17 December; Carlos Corbacho, evicted on 10 December 2026 (Day 23); Paloma González, who walked out on 8 December 2026 (Day 21); Cristina Porta, evicted on 3 December 2026 (Day 16); and Belén Esteban, whose infiltrada mission ended on 25 November (Day 8). Nine contestants were in the house before the 29 December gala; the fifth evictee is not yet confirmed in published sources at this 30 December update."],
+    ["Who is the oldest and youngest housemate?", "Karmele Marchante was the edition's veteran at 80 before her eviction on 22 December 2026; Náyades Lospitao is the youngest at 22 and was a nominada at the 29 December Especial Etiqueta gala."],
     ["Who hosts Gran Hermano VIP 9?", "Jorge Javier Vázquez hosts the galas (expanding to Tuesdays and Thursdays) and Ion Aramendi the Sunday Noche de confesiones. Adara Molinero presents the companion show GH: Al otro lado de la casa on Mediaset Infinity."],
     ["Why does Carlos Corbacho have no age listed?", "His age has not been published in the season's cast coverage checked for this page, so VisitBest prints 'Not published' rather than guess."],
     ["Why does Lía Romero have no photo?", "VisitBest publishes only verified photographs of the correct person. After a wide search across news, official and social sources, no portrait of Lía could be verified against an independent labelled reference — the candidates found were three different people. She stays photo-less rather than risk a wrong face."],
@@ -23663,18 +23679,18 @@ function renderGhvip9EvictionsFaq() {
     ["Who was evicted first from GH VIP 9?", "Cristina Porta, on Thursday 3 December 2026 (Day 16), with 55.1% of the vote to evict in the final duel against Gianmarco Onestini, who survived on 44.9%."],
     ["Was Belén Esteban evicted?", "No. Belén Esteban was never an official contestant: she entered as the infiltrada on a secret mission, and on 25 November 2026 she declined to become a contestant and left the house. She returned on 3 December to confess the role."],
     ["What was the maletín?", "The briefcase Belén Esteban handed to Raquel Bollo during the infiltrada week. Raquel used it at the first nominations to put Lía Romero directly on the nomination list."],
-    ["Who is nominated for the next eviction?", "Arturo Requejo, Lía Romero and Náyades Lospitao face tonight’s fifth eviction at the Especial Etiqueta gala, after Nacho de Borbón and Robert Mendoza were saved on 27 December. Karmele Marchante was evicted most recently, on 22 December 2026."],
-    ["How are GH VIP 9 evictions decided?", "By a free public vote to evict in the Mediaset Infinity app: the nominee with the most votes to leave is expelled (expulsado) at the gala. Galas are expanding to Tuesdays and Thursdays with the Sunday Noche de confesiones continuing; tonight’s fifth eviction is at the Tuesday 29 December Especial Etiqueta gala."],
+    ["Who was nominated at the 29 December gala?", "Arturo Requejo, Lía Romero and Náyades Lospitao were the nominados at the Especial Etiqueta gala, held on Tuesday 29 December after Nacho de Borbón and Robert Mendoza were saved on 27 December; the fifth evictee is not yet confirmed in published sources at this 30 December update. Karmele Marchante was evicted most recently, on 22 December 2026."],
+    ["How are GH VIP 9 evictions decided?", "By a free public vote to evict in the Mediaset Infinity app: the nominee with the most votes to leave is expelled (expulsado) at the gala. Galas are expanding to Tuesdays and Thursdays with the Sunday Noche de confesiones continuing; the Tuesday 29 December Especial Etiqueta gala was held with Arturo Requejo, Lía Romero and Náyades Lospitao as nominados, and there is no gala on Thursday 31 December (New Year's Eve)."],
     ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. Official voting is free in the Mediaset Infinity app."],
   ]);
 }
 
 function renderGhvip9PredictionFaq() {
   return ghvip9FaqShell("GH VIP 9 Winner Prediction FAQs", [
-    ["Who is predicted to win Gran Hermano VIP 9?", "VisitBest's Top 5 of 11 December was led by Gianmarco Onestini, but he was evicted on 17 December 2026 and second-placed Karmele Marchante on 22 December, so that ranking is a dated record rather than a current prediction. Nine housemates remain, with Arturo Requejo, Lía Romero and Náyades Lospitao facing tonight's fifth eviction."],
+    ["Who is predicted to win Gran Hermano VIP 9?", "VisitBest's Top 5 of 11 December was led by Gianmarco Onestini, but he was evicted on 17 December 2026 and second-placed Karmele Marchante on 22 December, so that ranking is a dated record rather than a current prediction. Nine housemates were in the house before the 29 December gala, held with Arturo Requejo, Lía Romero and Náyades Lospitao as nominados; the fifth evictee is not yet confirmed in published sources at this 30 December update."],
     ["What is the prediction based on?", "The audience-favourite result, the season's completed eviction duel (Gianmarco 44.9% against Cristina Porta's 55.1%) and the published blind percentages from the save votes (Karmele saved with 7.1%). Unofficial fan polls are not used, because they can be flooded and do not decide anything."],
     ["When is the GH VIP 9 finale and what is the prize?", "The finale date has not been announced; the season is expected to run about three months from 18 November 2026, pointing to around February 2027. The prize is €100,000."],
-    ["Could a nominado still win?", "Yes — Arturo Requejo, Lía Romero and Náyades Lospitao face tonight's fifth eviction, and surviving a public vote is itself evidence in this format. Gianmarco Onestini and Karmele Marchante, the top two of the 11 December Top 5, have since been evicted and can no longer win."],
+    ["Could a nominado still win?", "Yes — Arturo Requejo, Lía Romero and Náyades Lospitao were the nominados at the 29 December Especial Etiqueta gala, and surviving a public vote is itself evidence in this format; the fifth evictee is not yet confirmed in published sources at this 30 December update. Gianmarco Onestini and Karmele Marchante, the top two of the 11 December Top 5, have since been evicted and can no longer win."],
     ["Is the poll on this page the official vote?", "No. The VisitBest Open Poll is a fan poll for audience sentiment only — it does not count towards any result and VisitBest is not connected to the show. The winner is decided by the official public vote in the Mediaset Infinity app."],
   ]);
 }
@@ -35394,11 +35410,11 @@ function p593Faq(title, items) {
 }
 function p593AlbaniaCards(current) {
   const all = [
-    ["🏠", "Albania 6 Hub", "17 remain, Dylan Reka out 26 Dec, black envelope tonight — host, opinionists and Season 6 facts.", "/big-brother-vip-albania-6/", "Open the hub"],
-    ["🗳️", "Votimi — Voting", "Seven nominees tonight — what is confirmed, what is past-season practice and what Top Channel must still announce.", "/big-brother-vip-albania-6-voting/", "Open voting"],
-    ["👥", "Banorët — Contestants", "18 entered, 17 remain — Dylan Reka evicted 26 December.", "/big-brother-vip-albania-6-contestants/", "Open contestants"],
-    ["🚪", "Kush Del? — Evictions", "Dylan Reka out 26 Dec; seven nominees tonight, first black envelope opened.", "/big-brother-vip-albania-6-evictions/", "Open evictions"],
-    ["🏆", "Kush Fiton? — Prediction", "Winner prediction with 17 remaining and Dita Bej Shala leading, on five seasons of evidence.", "/big-brother-vip-albania-6-winner-prediction/", "Open prediction"],
+    ["🏠", "Albania 6 Hub", "16 remain, Dylan Reka out 26 Dec, Benard out 29 Dec — host, opinionists and Season 6 facts.", "/big-brother-vip-albania-6/", "Open the hub"],
+    ["🗳️", "Votimi — Voting", "Kejsi Borri vs Renee Refo head-to-head, one leaves 2 Jan — what is confirmed and what Top Channel must still announce.", "/big-brother-vip-albania-6-voting/", "Open voting"],
+    ["👥", "Banorët — Contestants", "18 entered, 16 remain — Dylan Reka evicted 26 December, Benard 29 December.", "/big-brother-vip-albania-6-contestants/", "Open contestants"],
+    ["🚪", "Kush Del? — Evictions", "Dylan Reka out 26 Dec, Benard out 29 Dec; black envelope opened, Kejsi vs Renee head-to-head.", "/big-brother-vip-albania-6-evictions/", "Open evictions"],
+    ["🏆", "Kush Fiton? — Prediction", "Winner prediction with 16 remaining and Dita Bej Shala no longer leader, on five seasons of evidence.", "/big-brother-vip-albania-6-winner-prediction/", "Open prediction"],
     ["⭐", "Past Winners", "Ilir, Luiz, Egla, Gjesti and Selin — dates, runners-up, prizes and hosts.", "/big-brother-vip-albania-winners/", "Open winners"]
   ];
   return p593Cards(all.filter((c) => c[3] !== current));
@@ -35751,12 +35767,12 @@ function renderP600Faq(poll) {
 
 function renderP593AlbaniaVotingSections(poll) {
   return (
-    storySection("Quick Answer — Votimi", "Can you vote in Big Brother VIP Albania 6 today?", `<p><strong>Seven nominees face tonight’s Prime and the first black envelope is opened — but the voting method is still unannounced in the sources checked.</strong> Dylan Reka was evicted on 26 December and 17 housemates remain. Season 6 premiered on <strong>Sunday 20 December 2026 at 21:00</strong> on Top Channel and <strong>15 housemates entered</strong>; three more entered on Tuesday 22 December — Kevin Bogdo, Dita and Benardi — taking the house to <strong>18</strong>. The first televote is a <strong>vote to save</strong> among <strong>Albano, Kevin, Dylan, Dita, Blerta and Anastasia</strong>, with the least-voted housemate leaving at the <strong>Saturday 26 December Prime</strong>; Benardi is safe and nobody was evicted on 22 December. Top Channel has still <strong>not announced the Season 6 voting method</strong>: no SMS number, app or voting site for this season has been published in the sources checked. The Open Poll at the top of this page is VisitBest audience sentiment only, and it still asks about past winners. This guide separates what is confirmed, how <em>televotimi</em> worked in recent seasons, and what must still be announced before anyone should send an SMS or open a voting page.</p>
-    ${p593Table(["Question", "Answer at 29 Dec 2026", "Status"], [
+    storySection("Quick Answer — Votimi", "Can you vote in Big Brother VIP Albania 6 today?", `<p><strong>Benard was evicted at the Tuesday 29 December Prime and the black envelope was opened, putting Kejsi Borri and Renee Refo head-to-head in a televote with one of them to leave on Saturday 2 January 2027 — but the voting method is still unannounced in the sources checked.</strong> Dylan Reka was evicted on 26 December and 16 housemates remain. Season 6 premiered on <strong>Sunday 20 December 2026 at 21:00</strong> on Top Channel and <strong>15 housemates entered</strong>; three more entered on Tuesday 22 December — Kevin Bogdo, Dita and Benardi — taking the house to <strong>18</strong>. The first televote was a <strong>vote to save</strong> among <strong>Albano, Kevin, Dylan, Dita, Blerta and Anastasia</strong>, and Dylan Reka was evicted at the <strong>Saturday 26 December Prime</strong>; Benardi was safe in that round and nobody was evicted on 22 December. Top Channel has still <strong>not announced the Season 6 voting method</strong>: no SMS number, app or voting site for this season has been published in the sources checked. The Open Poll at the top of this page is VisitBest audience sentiment only, and it still asks about past winners. This guide separates what is confirmed, how <em>televotimi</em> worked in recent seasons, and what must still be announced before anyone should send an SMS or open a voting page.</p>
+    ${p593Table(["Question", "Answer at 30 Dec 2026", "Status"], [
       ["<strong>When did Season 6 start?</strong>", "Sunday 20 December 2026, 21:00, Top Channel; live shows then run Tuesdays and Saturdays", "<strong>Premiered</strong>"],
       ["<strong>Who hosts?</strong>", "Ledion Liço, with opinionists Arbër Hajdari and Monika Kryemadhi", "<strong>Confirmed</strong>"],
-      ["<strong>Who are the banorët?</strong>", "17 remain of 18 entered — Dylan Reka evicted 26 Dec; Dita Bej Shala is leader", "<strong>17 remain</strong>"],
-      ["<strong>Who is nominated tonight?</strong>", "Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin — one leaves at tonight’s Prime, where the first black envelope is opened", "<strong>Tonight 29 Dec</strong>"],
+      ["<strong>Who are the banorët?</strong>", "16 remain of 18 entered — Dylan Reka evicted 26 Dec, Benard 29 Dec; Dita Bej Shala is no longer leader", "<strong>16 remain</strong>"],
+      ["<strong>Who is in the head-to-head televote?</strong>", "Kejsi Borri vs Renee Refo, after the black envelope was opened at the 29 December Prime — one of them leaves on Saturday 2 January 2027", "<strong>Leaves Sat 2 Jan 2027</strong>"],
       ["<strong>Is official voting open?</strong>", "No Season 6 voting method published in the sources checked", "<strong>Method not announced</strong>"],
       ["<strong>Season 6 voting channels/cost?</strong>", "No Top Channel announcement found", "<strong>To be announced</strong>"],
       ["<strong>Prize?</strong>", "€100,000 in Seasons 1–5; Season 6 figure not stated", "<strong>Past-season fact</strong>"]
@@ -35769,7 +35785,7 @@ function renderP593AlbaniaVotingSections(poll) {
       <li><strong>I preferuari i publikut</strong> is the viewers' favourite; favourite rounds have carried immunity and save powers.</li>
       <li><strong>Fituesi / fituesja</strong> is the winner; the final is a vote-to-win among the remaining finalists.</li>
     </ul>
-    <p>The save-versus-evict wording matters. Albanian seasons have mixed favourite/save rounds with nomination televotes, so a blanket claim that every weekly vote is simply “most eviction votes leaves” is too crude. The safe summary is: housemates nominate, the public televote decides who leaves, some rounds ask viewers to save a favourite, and the final week asks who should win. Season 6's first televote uses the save wording — “Kë doni të shpëtoni?” (who do you want to save?) — set on 22 December; the channels, cost and limits for casting that vote are still to be announced.</p>`) +
+    <p>The save-versus-evict wording matters. Albanian seasons have mixed favourite/save rounds with nomination televotes, so a blanket claim that every weekly vote is simply “most eviction votes leaves” is too crude. The safe summary is: housemates nominate, the public televote decides who leaves, some rounds ask viewers to save a favourite, and the final week asks who should win. Season 6's first televote used the save wording — “Kë doni të shpëtoni?” (who do you want to save?) — set on 22 December; the channels, cost and limits for casting a vote are still to be announced in the sources checked.</p>`) +
     storySection("Diaspora Viewing", "Albania, Kosovo and the diaspora — why the country graph looks the way it does", `<p>Big Brother VIP Albania is not only an Albania story. Casts draw performers from Albania and Kosovo, DigitAlb sells the 24/7 house channels beyond the home market, and Albanian-speaking audiences are large in Germany, Italy, Greece, Switzerland and the United States. Official-count-based estimates put Albanian/Kosovo citizens in Germany at about 455,000, Albanian citizens in Italy at about 415,000, Albanian citizens in Greece at about 375,000, Albanian main-language speakers in Switzerland at about 303,000 and people reporting Albanian ancestry in the United States at about 229,000. Definitions differ, so those figures should not be added into one neat total — but they explain why Prime-night conversation travels so far.</p>
     <p>The country graph on this page is a labelled representation of the VisitBest Open Poll audience, not official televote geography. Official voting eligibility for Season 6 — especially whether online voting works from abroad — remains unconfirmed until Top Channel publishes the rules.</p>`) +
     storySection("Season 6 Team", "Ledion Liço, Arbër Hajdari and Monika Kryemadhi", `<p><strong>Ledion Liço</strong> hosts for a fourth straight season, and the opinionists <strong>Arbër Hajdari</strong> and <strong>Monika Kryemadhi</strong> took their seats on premiere night, Sunday 20 December 2026. The <strong>Fan Club</strong> runs on Sundays at 12:45 with Rozana Radi and Olti Curri, and regular live shows run on Tuesdays and Saturdays.</p>
@@ -35783,14 +35799,14 @@ function renderP593AlbaniaVotingSections(poll) {
 
 function renderP593AlbaniaPredictionSections(poll) {
   return (
-    storySection("Quick Answer — Kush Fiton?", "Who wins Big Brother VIP Albania 6?", `<p><em>Kush fiton?</em> — who wins? — is a real race now: <strong>15 housemates entered on premiere night, Sunday 20 December 2026</strong> — Albano Bogdo, Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero. Renée Refo was declared first leader after finding the rabbit in Anastasia's gift box, Top Channel's official video reports. Three more entered on Tuesday 22 December — Kevin Bogdo, Dita and Benardi — taking the house to 18. Dylan Reka was evicted on 26 December, 17 remain, Dita Bej Shala is leader, and seven nominees — Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin — face tonight’s Prime, where the first black envelope is opened. The prize and voting method are still unannounced and later entrants are still possible — so any prediction today is an opening-days reading, not a verdict. The Open Poll above still asks which past winner would win again; its options and standings are unchanged.</p>
+    storySection("Quick Answer — Kush Fiton?", "Who wins Big Brother VIP Albania 6?", `<p><em>Kush fiton?</em> — who wins? — is a real race now: <strong>15 housemates entered on premiere night, Sunday 20 December 2026</strong> — Albano Bogdo, Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero. Renée Refo was declared first leader after finding the rabbit in Anastasia's gift box, Top Channel's official video reports. Three more entered on Tuesday 22 December — Kevin Bogdo, Dita and Benardi — taking the house to 18. Dylan Reka was evicted on 26 December and Benard at the Tuesday 29 December Prime, so 16 remain; Dita Bej Shala is no longer leader, and the black envelope opened at that Prime put Kejsi Borri and Renee Refo head-to-head in a televote, with one of them to leave on Saturday 2 January 2027. The prize and voting method are still unannounced and later entrants are still possible — so any prediction today is an opening-days reading, not a verdict. The Open Poll above still asks which past winner would win again; its options and standings are unchanged.</p>
     ${p593Table(["Season", "Winner", "Runner-up", "Days", "Housemates", "Prediction lesson"], [
       ["<strong>Season 1</strong>", "<strong>Ilir Shaqiri</strong>", "Donald Veshaj", "137", "30", "A long season rewards stamina; Ilir won 35%–30% in the closest final"],
       ["<strong>Season 2</strong>", "<strong>Luiz Ejlli</strong>", "Krist Aliaj Dragot", "134", "37", "A phenomenon can swallow the season — story plus fan army"],
       ["<strong>Season 3</strong>", "<strong>Egla Ceno</strong>", "Julian Deda", "134", "36", "Authority and screen presence can beat louder housemates"],
       ["<strong>Season 4</strong>", "<strong>Gjesti Kelmendi</strong>", "Rozana Radi", "120", "38", "Cross-border support matters; Gjesti arrived from Kosova and won"],
       ["<strong>Season 5</strong>", "<strong>Selin Bollati</strong>", "Miri Shahini", "120", "39", "The biggest cast still produced a clear public choice"],
-      ["<strong>Season 6</strong>", "<strong>To be decided</strong>", "—", "Under way", "18 entered so far", "Dylan Reka out 26 Dec; seven nominees and black envelope tonight"]
+      ["<strong>Season 6</strong>", "<strong>To be decided</strong>", "—", "Under way", "18 entered so far", "Dylan Reka out 26 Dec, Benard out 29 Dec; Kejsi vs Renee head-to-head, one leaves 2 Jan"]
     ])}`) +
     storySection("What Usually Wins in Albania", "Fan armies, story, survival and Prime-night control", `<ul>
       <li><strong>An organised fan base.</strong> Close televotes are decided by supporters who vote every round, not by casual approval. Albania, Kosovo and diaspora networks all count when eligibility allows.</li>
@@ -35805,8 +35821,8 @@ function renderP593AlbaniaPredictionSections(poll) {
     storySection("Season 6 Watchlist", "What to look for in the first weeks", `<ul>
       <li><strong>Who entered with an existing fan army?</strong> Singers start with reach; actors and presenters may start with trust.</li>
       <li><strong>Who represents Kosovo and the diaspora?</strong> Cross-border identity has already produced a winner.</li>
-      <li><strong>What does leadership carry?</strong> Renée Refo was first leader; Dita Bej Shala leads the house now.</li>
-      <li><strong>Who survives tonight?</strong> Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin are nominated, one leaves tonight, and the first black envelope — in the house since Monday, untouched — is opened. Dita Bej Shala leads the house.</li>
+      <li><strong>What does leadership carry?</strong> Renée Refo was first leader; Dita Bej Shala is no longer leader, having lost the role after the cigarette-sharing rule was broken.</li>
+      <li><strong>Who survives the head-to-head?</strong> Benard was evicted at the 29 December Prime and the black envelope was opened: Kejsi Borri and Renee Refo are head-to-head in a televote after rule breaks, and one of them leaves on Saturday 2 January 2027.</li>
       <li><strong>Is the prize still €100,000?</strong> It was in Seasons 1–5, but Season 6's figure has not been stated.</li>
     </ul>`) +
     storySection("Albania 6 on VisitBest", "The complete Season 6 set", p593AlbaniaCards("/big-brother-vip-albania-6-winner-prediction/"))
@@ -35815,12 +35831,12 @@ function renderP593AlbaniaPredictionSections(poll) {
 
 function renderP593AlbaniaEvictionsSections(poll) {
   return (
-    storySection("Quick Answer — Kush Del?", "Who leaves Big Brother VIP Albania 6 first?", `<p><strong>Dylan Reka was evicted on 26 December — and seven nominees face tonight.</strong> <em>Kush del?</em> means “who leaves?” Fifteen housemates entered on premiere night, Sunday 20 December 2026, and three more entered at the Tuesday 22 December Prime — Kevin Bogdo, Dita and Benardi — taking the house to 18, with no eviction that night. Dylan Reka was the first housemate evicted, on 26 December; 17 remain. Seven nominees — Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin — face tonight’s Prime, one leaves, and the first black envelope is opened. This page is the live eviction record from the first <em>nominim</em>.</p>
+    storySection("Quick Answer — Kush Del?", "Who leaves Big Brother VIP Albania 6 first?", `<p><strong>Dylan Reka was evicted on 26 December and Benard at the Tuesday 29 December Prime — 16 housemates remain.</strong> <em>Kush del?</em> means “who leaves?” Fifteen housemates entered on premiere night, Sunday 20 December 2026, and three more entered at the Tuesday 22 December Prime — Kevin Bogdo, Dita and Benardi — taking the house to 18, with no eviction that night. Dylan Reka was the first housemate evicted, on 26 December, and Benard the second, at the Tuesday 29 December Prime after facing Kevin in the studio; 16 remain. The black envelope was opened at that Prime, putting Kejsi Borri and Renee Refo head-to-head in a televote, with one of them to leave on Saturday 2 January 2027. This page is the live eviction record from the first <em>nominim</em>.</p>
     ${p593Table(["Stage", "What happens", "Season 6 status"], [
       ["<strong>Premiere</strong>", "15 banorë entered live on Top Channel", "<strong>Sun 20 Dec 2026 — done</strong>"],
       ["<strong>First eviction</strong>", "Dylan Reka evicted from the first vote-to-save televote", "<strong>Sat 26 Dec 2026</strong>"],
       ["<strong>Televotimi</strong>", "Public votes to save; least-voted housemate leaves", "<strong>Vote to save; method not announced</strong>"],
-      ["<strong>Tonight</strong>", "Seven nominees — Arsid, Samo, Fero, Diana, Benard, Blerta, Kevin; one leaves; first black envelope opened", "<strong>Tue 29 Dec Prime</strong>"],
+      ["<strong>Second eviction</strong>", "Benard evicted from the seven-person televote after facing Kevin in the studio; black envelope opened — Kejsi Borri vs Renee Refo head-to-head, one leaves Sat 2 Jan 2027", "<strong>Tue 29 Dec Prime</strong>"],
       ["<strong>Finale</strong>", "Vote-to-win among finalists", "<strong>Date TBA</strong>"]
     ])}`) +
     storySection("How Nominim Works", "Nominations, twists and the public decision", `<p>The established pattern is secret nominations at least once a week: each housemate names two people, and the most-nominated face the public vote. Discussing nominations is punishable, weekly tasks wager the shopping budget, and voluntary walks are usually followed by replacements. In practice, Albanian seasons are heavily twist-driven. Automatic nominations, Pandora's Box, saving chains, favourite immunity and head-to-head televotes have all changed who was actually at risk.</p>
@@ -35832,13 +35848,14 @@ function renderP593AlbaniaEvictionsSections(poll) {
       <li><strong>I preferuari i publikut:</strong> viewers' favourite rounds have granted immunity and save powers.</li>
     </ul>
     <p>Season 6's first twists are already on the record: Anastasia's rabbit in a box made Renée Refo first leader, and on 22 December three paired entrants (Kevin Bogdo, Dita and Benardi) forced stay-or-go choices that set the first televote, with Renée adding Anastasia and Benardi safe. The other twists above are past-season tools the production may reuse, adapt or drop; VisitBest labels each Season 6 twist only when it is announced or seen on air.</p>`) +
-    storySection("Live Eviction Table", "The Season 6 elimination record starts here", `<p>Every confirmed departure will be added below with the Prime date, nomination context and any official vote detail Top Channel publishes. Dylan Reka was evicted on 26 December and 17 remain; seven nominees face tonight’s Prime, where the first black envelope is opened.</p>
+    storySection("Live Eviction Table", "The Season 6 elimination record starts here", `<p>Every confirmed departure will be added below with the Prime date, nomination context and any official vote detail Top Channel publishes. Dylan Reka was evicted on 26 December and Benard at the 29 December Prime, and 16 remain; the black envelope was opened at that Prime, putting Kejsi Borri and Renee Refo head-to-head in a televote.</p>
     ${p593Table(["Prime / date", "Banor", "How they left", "Official detail"], [
       ["<strong>20 Dec 2026</strong>", "<strong>15 housemates entered</strong>", "Premiere night — no eviction", "Renée Refo declared first leader"],
       ["<strong>22 Dec 2026</strong>", "<strong>Kevin Bogdo, Dita, Benardi entered</strong>", "First regular Prime — no eviction; house now 18", "Paired stay-or-go choices; Benardi officially a housemate and safe"],
       ["<strong>22 Dec 2026</strong>", "<strong>First televote set — 6 at risk</strong>", "Vote to save: Albano, Kevin, Dylan, Dita, Blerta, Anastasia", "Leader Renée Refo added Anastasia"],
-      ["<strong>26 Dec 2026</strong>", "<strong>Dylan Reka</strong>", "Evicted — first out; 17 remain", "First vote-to-save televote"],
-      ["<strong>28–29 Dec 2026</strong>", "<strong>First black envelope</strong>", "Arrived Monday 28 Dec, housemates told not to touch it; opened at tonight’s Prime", "Seven nominees: Arsid, Samo, Fero, Diana, Benard, Blerta, Kevin — one leaves tonight"]
+      ["<strong>26 Dec 2026</strong>", "<strong>Dylan Reka</strong>", "Evicted — first out", "First vote-to-save televote"],
+      ["<strong>29 Dec 2026</strong>", "<strong>Benard</strong>", "Evicted — second out; 16 remain", "Seven-person televote; faced Kevin in the studio and did not return"],
+      ["<strong>29 Dec 2026</strong>", "<strong>First black envelope opened</strong>", "Kejsi Borri vs Renee Refo head-to-head televote after rule breaks — one leaves Sat 2 Jan 2027", "Envelope had arrived Monday 28 Dec"]
     ])}
     <p>Past seasons lasted 120–137 days with 30–39 housemates, so the eviction table will grow far beyond the premiere-night line-up. Late entries, returns and double evictions are part of the Albanian pattern; each will be recorded as it happens, not back-filled from rumour.</p>`) +
     storySection("Survival Evidence", "Which past winner would survive a first nomination?", `<p>The survival poll still asks about past winners, unchanged after the premiere, and it carries a serious point: first nominations punish housemates who are loud without allies, famous without warmth, or strategic before trust exists. Past winners survived because each built a public story quickly enough that a nomination became a rallying moment rather than an exit.</p>
@@ -36066,7 +36083,7 @@ function renderP593ChilePredictionSections(poll) {
 
 function renderP593ExistingUpdates(poll) {
   if (poll.slug === "big-brother-vip-albania-6" || poll.slug === "big-brother-vip-albania-6-contestants" || poll.slug === "big-brother-vip-albania-winners") {
-    return storySection("23 December Update", "18 in the house — first televote set, six at risk, out Saturday 26 December", `<p><strong>Updated 23 December 2026:</strong> at the first regular Prime on <strong>Tuesday 22 December</strong>, three new housemates entered Big Brother VIP Albania 6 — <strong>Kevin Bogdo</strong> (Albano Bogdo's brother), <strong>Dita</strong> (Dylan Reka's grandmother) and <strong>Benardi</strong> (Blerta Çelaj's partner) — taking the house to <strong>18</strong>; nobody was evicted and nobody has left yet. Paired stay-or-go choices put <strong>Albano, Kevin, Dylan, Dita and Blerta</strong> into the first televote, <strong>Benardi is officially a housemate and safe</strong>, and leader <strong>Renée Refo</strong> added <strong>Anastasia</strong>. The televote is a <strong>vote to save</strong> and the <strong>least-voted housemate leaves at the Saturday 26 December Prime</strong>. Season 6 prize and voting method remain unannounced; past-season SMS/app routes stay labelled past-season only.</p>${p593AlbaniaCards("/" + poll.slug + "/")}`);
+    return storySection("30 December Update", "16 remain — Benard evicted 29 December, Kejsi vs Renee head-to-head", `<p><strong>Updated 30 December 2026:</strong> <strong>Benard was evicted at the Tuesday 29 December Prime</strong> from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin) after facing Kevin in the studio; he did not return, and <strong>16 housemates remain</strong>. Dylan Reka had been evicted on 26 December. The black envelope was opened at the same Prime: <strong>Kejsi Borri and Renee Refo are head-to-head in a televote</strong> after rule breaks, and one of them leaves on <strong>Saturday 2 January 2027</strong>. <strong>Dita Bej Shala is no longer leader</strong>, having lost the role after the cigarette-sharing rule was broken. Season 6 voting method remains unannounced in the sources checked; past-season SMS/app routes stay labelled past-season only.</p>${p593AlbaniaCards("/" + poll.slug + "/")}`);
   }
   if (poll.slug === "big-brother-mzansi-7" || poll.slug === "big-brother-mzansi-winners") {
     return storySection("12 December Update", "Premiere date still unannounced — 17 January is unconfirmed", `<p><strong>Checked 12 December 2026:</strong> Big Brother Mzansi 7 is confirmed for Mzansi Magic (DStv 161), auditions opened on 20 October for South African citizens aged 21+, and applications are reported to close on 1 January 2027. Premiere date, host, prize, cast and voting rules have not been announced. A 17 January 2027 launch date is <strong>unconfirmed</strong>; recent January launches make it plausible, not official. The Bazozwa reunion special arrives first, on 13 December, with a Liema Pantsi bonus special reported for late January.</p>${p593MzansiCards("/" + poll.slug + "/")}`);
@@ -36532,15 +36549,15 @@ function renderP593Faq(poll) {
   switch (poll.slug) {
     case "big-brother-vip-albania-6-voting":
       return p593Faq("Big Brother VIP Albania 6 Votimi — FAQs", [
-        ["How do I vote in Big Brother VIP Albania 6 (votimi)?", "Seven nominees — Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin — face tonight’s Prime, where the first black envelope is opened, but Top Channel has not announced the televotimi rules or channels in the sources checked. Recent seasons reportedly used SMS Albania 56666, SMS Kosovo 55099, the My Vodafone app and voto.top-channel.tv, but those are past-season routes until Top Channel confirms Season 6 channels, cost and geography."],
-        ["When did Big Brother VIP Albania 6 start?", "Sunday 20 December 2026 at 21:00 on Top Channel; 15 housemates entered on premiere night and three more on 22 December, taking the house to 18; Dylan Reka was evicted on 26 December and 17 remain. Live shows run on Tuesdays and Saturdays."],
-        ["Who are the Season 6 banorët?", "Seventeen remain of eighteen entered: fifteen entered on premiere night — Albano Bogdo (first), Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero (last for the night) — and Kevin Bogdo, Dita and Benardi entered on 22 December. Dylan Reka was evicted on 26 December; later entrants are still possible."],
+        ["How do I vote in Big Brother VIP Albania 6 (votimi)?", "Benard was evicted at the Tuesday 29 December Prime and the black envelope was opened, putting Kejsi Borri and Renee Refo head-to-head in a televote with one of them to leave on Saturday 2 January 2027, but Top Channel has not announced the televotimi rules or channels in the sources checked. Recent seasons reportedly used SMS Albania 56666, SMS Kosovo 55099, the My Vodafone app and voto.top-channel.tv, but those are past-season routes until Top Channel confirms Season 6 channels, cost and geography."],
+        ["When did Big Brother VIP Albania 6 start?", "Sunday 20 December 2026 at 21:00 on Top Channel; 15 housemates entered on premiere night and three more on 22 December, taking the house to 18; Dylan Reka was evicted on 26 December and Benard at the 29 December Prime, so 16 remain. Live shows run on Tuesdays and Saturdays."],
+        ["Who are the Season 6 banorët?", "Sixteen remain of eighteen entered: fifteen entered on premiere night — Albano Bogdo (first), Renée Refo, Anastasia, Kejsi Borri, Xhevahir Zeneli, Blerta Çelaj, Klodian Çela, Samo, Françeska Rustem, Diana Proko, Eixhi Qose, Dylan Reka, Fabio, Arsidi Moriqi and Fero (last for the night) — and Kevin Bogdo, Dita and Benardi entered on 22 December. Dylan Reka was evicted on 26 December and Benard at the 29 December Prime; later entrants are still possible."],
         ["Is the VisitBest Open Poll the official televote?", "No. It is audience sentiment only and does not decide nominations, evictions or the winner. Only Top Channel's own televotimi counts, and VisitBest is not connected to the show."],
         ["Can the diaspora vote?", "Unconfirmed for Season 6. DigitAlb viewing reaches diaspora audiences, but official voting eligibility and online geography must come from Top Channel's Season 6 announcement."]
       ]);
     case "big-brother-vip-albania-6-winner-prediction":
       return p593Faq("Kush Fiton? Big Brother VIP Albania 6 — FAQs", [
-        ["Kush fiton Big Brother VIP Albania 6 — who will win?", "The race started on 20 December 2026; 17 housemates remain after Dylan Reka was evicted on 26 December, Dita Bej Shala is leader, and seven nominees face tonight’s Prime, where the first black envelope is opened. This page's poll still asks which past winner would win again, unchanged."],
+        ["Kush fiton Big Brother VIP Albania 6 — who will win?", "The race started on 20 December 2026; 16 housemates remain after Dylan Reka was evicted on 26 December and Benard at the 29 December Prime; Dita Bej Shala is no longer leader, and Kejsi Borri and Renee Refo are head-to-head in a televote, with one of them to leave on Saturday 2 January 2027. This page's poll still asks which past winner would win again, unchanged."],
         ["Who won Big Brother VIP Albania before?", "Ilir Shaqiri (Season 1), Luiz Ejlli (Season 2), Egla Ceno (Season 3), Gjesti Kelmendi (Season 4) and Selin Bollati (Season 5)."],
         ["What is the Season 6 prize?", "Not stated yet. The prize was €100,000 in each of Seasons 1–5."],
         ["Who hosts Season 6?", "Ledion Liço, for a fourth straight season, with opinionists Arbër Hajdari and Monika Kryemadhi."],
@@ -36548,10 +36565,10 @@ function renderP593Faq(poll) {
       ]);
     case "big-brother-vip-albania-6-evictions":
       return p593Faq("Kush Del? Big Brother VIP Albania 6 Evictions — FAQs", [
-        ["Kush del first from Big Brother VIP Albania 6?", "Dylan Reka was evicted on 26 December, the first housemate out; 17 remain. Seven nominees — Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin — face tonight’s Prime, one leaves, and the first black envelope is opened."],
+        ["Kush del first from Big Brother VIP Albania 6?", "Dylan Reka was evicted on 26 December, the first housemate out, and Benard at the Tuesday 29 December Prime, the second; 16 remain. The black envelope was opened at that Prime, putting Kejsi Borri and Renee Refo head-to-head in a televote, with one of them to leave on Saturday 2 January 2027."],
         ["What does nominim mean?", "Nominim is nomination. Housemates secretly nominate, the most-nominated face the public televote, and the result is announced at a Prime."],
-        ["When are evictions announced?", "Live shows run Tuesdays and Saturdays after the Sunday 20 December premiere. Dylan Reka was evicted at the Saturday 26 December Prime; tonight seven nominees face the Prime and the first black envelope is opened."],
-        ["Are twists confirmed for Season 6?", "Yes: the premiere-night rabbit-in-a-box twist made Renée Refo first leader, and on 22 December paired stay-or-go choices for the three new entrants set the first televote, with Renée adding Anastasia and Benardi safe. The first black envelope arrived on Monday 28 December and is opened at tonight’s Prime; Pandora's Box, round-trip tickets and saving chains remain past-season tools."],
+        ["When are evictions announced?", "Live shows run Tuesdays and Saturdays after the Sunday 20 December premiere. Dylan Reka was evicted at the Saturday 26 December Prime and Benard at the Tuesday 29 December Prime, where the black envelope was opened."],
+        ["Are twists confirmed for Season 6?", "Yes: the premiere-night rabbit-in-a-box twist made Renée Refo first leader, and on 22 December paired stay-or-go choices for the three new entrants set the first televote, with Renée adding Anastasia and Benardi safe. The first black envelope arrived on Monday 28 December and was opened at the 29 December Prime, putting Kejsi Borri and Renee Refo head-to-head in a televote after rule breaks, with one of them to leave on Saturday 2 January 2027; Pandora's Box, round-trip tickets and saving chains remain past-season tools."],
         ["Does this Open Poll decide who leaves?", "No. It is VisitBest audience sentiment only. Only Top Channel's official televotimi decides an eviction, and VisitBest is not connected to the show."]
       ]);
     case "big-brother-mzansi-7-voting":
@@ -36671,14 +36688,14 @@ function renderP602Sections(poll) {
   );
   if (poll.slug === "gran-hermano-vip-9-voting-tally") return (
     storySection("Clasificación de Hoy", "Gran Hermano VIP 9 voting tally: who is most wanted out?",
-      `<p>This is the live tally board for <strong>Gran Hermano VIP 9</strong>: the nominados ranked by how strongly fans want each of them — Tonight, Tuesday 29 December, is the fifth eviction at the extraordinary Especial Etiqueta gala: nominados Arturo Requejo, Lía Romero and Náyades Lospitao, after Nacho de Borbón and Robert Mendoza were saved on 27 December. Nine housemates remain; Gianmarco Onestini was evicted on 17 December and Karmele Marchante fourth on 22 December (51.33% to Arturo's 48.67%). Gerard Arias is the third Hotel Navidad guest, with Maica Benedicto and Claudia Chacón — guests, not contestants. The board below is the earlier round as voted: <em>expulsado</em> in the VisitBest Open Poll. The official vote is a <strong>free vote-to-evict in the Mediaset Infinity app</strong>, and Telecinco publishes no live percentages — the only official numbers fans ever see are the duel and save figures revealed on gala nights, like Gianmarco Onestini winning the first eviction duel 44.9% against 55.1%, or Karmele Marchante surviving with just 7.1% of the evict vote. So this board is honestly labelled: the VisitBest Open Poll tally, seeded in proportion to our <a href="/gran-hermano-vip-9-voting/">GH VIP 9 voting poll</a>, updated as readers vote, and never the official result. Last updated Saturday, 12 December 2026.</p>
-      <p><strong>Pipi Estrada leads this evict tally</strong> as voted in that earlier round, after Raquel Bollo's briefcase swap replaced Náyades Lospitao with him in the nominations. Raquel Mosquera, saved first back in round 1, now faces the vote for real and sits second on this board. Lía Romero, the surprise launch-night entry, is third. And the favourite is in danger: Gianmarco Onestini, the Open Poll's winner-prediction leader, is nominado this week and polls lowest on the evict board — which in a vote-to-evict is exactly where a favourite wants to be. Eleven housemates remain after Paloma González walked on 8 December and Carlos Corbacho became the second expulsado on 10 December.</p>`) +
+      `<p>This is the live tally board for <strong>Gran Hermano VIP 9</strong>: the nominados ranked by how strongly fans want each of them — The extraordinary Especial Etiqueta gala was held on Tuesday 29 December: nominados Arturo Requejo, Lía Romero and Náyades Lospitao, after Nacho de Borbón and Robert Mendoza were saved on 27 December, and the fifth evictee is not yet confirmed in published sources at this 30 December update. Nine housemates were in the house before that gala; Gianmarco Onestini was evicted on 17 December and Karmele Marchante fourth on 22 December (51.33% to Arturo's 48.67%). Gerard Arias entered as the third Hotel Navidad guest, with Maica Benedicto and Claudia Chacón — guests, not contestants, and there is no gala on Thursday 31 December (New Year's Eve). The board below is the earlier round as voted: <em>expulsado</em> in the VisitBest Open Poll. The official vote is a <strong>free vote-to-evict in the Mediaset Infinity app</strong>, and Telecinco publishes no live percentages — the only official numbers fans ever see are the duel and save figures revealed on gala nights, like Gianmarco Onestini winning the first eviction duel 44.9% against 55.1%, or Karmele Marchante surviving with just 7.1% of the evict vote. So this board is honestly labelled: the VisitBest Open Poll tally, seeded in proportion to our <a href="/gran-hermano-vip-9-voting/">GH VIP 9 voting poll</a>, updated as readers vote, and never the official result. The board itself was last updated Saturday, 12 December 2026, and is kept as that earlier round was voted.</p>
+      <p><strong>Pipi Estrada led this evict tally</strong> as voted in that earlier round, after Raquel Bollo's briefcase swap replaced Náyades Lospitao with him in the nominations. Raquel Mosquera, saved first back in round 1, sat second on this board. Lía Romero, the surprise launch-night entry, was third. And Gianmarco Onestini, then the Open Poll's winner-prediction leader, was nominado that week and polled lowest on the evict board — which in a vote-to-evict is exactly where a favourite wants to be; he was later evicted on 17 December. Eleven housemates remained at that point, after Paloma González walked on 8 December and Carlos Corbacho became the second expulsado on 10 December.</p>`) +
     storySection("Cómo Votar", "How the official vote works in Spain",
       `<p>Official voting is <strong>free and vote-to-evict</strong>: open the Mediaset Infinity app, find the Gran Hermano VIP vote, and choose the nominado you want <em>expulsado</em>. There is no SMS vote and no website vote — pages promising either are not official. The season runs three galas a week with Jorge Javier Vázquez and Ion Aramendi, the prize is €100,000, and the briefcase (<em>maletín</em>) twists — Belén Esteban's maletín in Raquel Bollo's hands, the swap that nominated Pipi — have made this the most mechanically volatile Spanish season in years. Because the vote is to evict, the tally above reads upside down compared with save-vote shows: the top of this board is the danger seat, and the bottom is safety.</p>
-      <p>That inversion is why a daily tally matters here. In a save vote, a quiet housemate drifts out unnoticed; in an evict vote, a loud one is hunted. Pipi's position at the top of this board, Raquel Mosquera's slide from first-saved to second-most-wanted-out, and Gianmarco's protected status at the bottom are the three stories of the week — and the Open Poll, the standings table and the voting graph under it let you watch all three move day by day. The country graph shows where this audience votes from: Spain first, with the Spanish-speaking diaspora behind it.</p>`) +
+      <p>That inversion is why a daily tally matters here. In a save vote, a quiet housemate drifts out unnoticed; in an evict vote, a loud one is hunted. Pipi's position at the top of this earlier-round board, Raquel Mosquera's slide from first-saved to second-most-wanted-out, and Gianmarco's protected status at the bottom were the three stories of that week — and the Open Poll, the standings table and the voting graph under it show how that board stood as voted. The country graph shows where this audience votes from: Spain first, with the Spanish-speaking diaspora behind it.</p>`) +
     storySection("La Semana en Contexto", "The season so far, and what happens next",
-      `<p>Gran Hermano VIP 9 premiered on 18 November 2026 on Telecinco. Cristina Porta was the first expulsada on 3 December with 55.1% in the duel; Karmele Marchante was saved on 6 December with only 7.1% wanting her out; Paloma González walked on 8 December, day 21; and Carlos Corbacho was expulsado on 10 December, leaving eleven. Tonight's nominados are Arturo Requejo, Lía Romero and Náyades Lospitao; the earlier round had Pipi Estrada, Lía Romero, Gianmarco Onestini and Raquel Mosquera — were confirmed with the briefcase-swap mechanism that has defined the season's nominations. VisitBest's winner-prediction top five runs Gianmarco, Karmele, Raquel Bollo, Arturo Requejo and Raquel Mosquera, which makes this week's board a genuine stress test: if the favourite can be nominated and still poll safest on an evict tally, the prediction holds; if Pipi's swap-nomination turns into a sympathy save, the whole board flips.</p>
-      <p>Follow the full set: the <a href="/gran-hermano-vip-9/">GH VIP 9 hub</a>, the <a href="/gran-hermano-vip-9-voting/">voting page</a>, <a href="/gran-hermano-vip-9-contestants/">contestants</a>, <a href="/gran-hermano-vip-9-evictions/">evictions</a> and the <a href="/gran-hermano-vip-9-winner-prediction/">winner prediction</a>. This tally re-bases to the new nominados after every gala.</p>`) +
+      `<p>Gran Hermano VIP 9 premiered on 18 November 2026 on Telecinco. Cristina Porta was the first expulsada on 3 December with 55.1% in the duel; Karmele Marchante was saved on 6 December with only 7.1% wanting her out; Paloma González walked on 8 December, day 21; and Carlos Corbacho was expulsado on 10 December, leaving eleven. The 29 December Especial Etiqueta gala was held with Arturo Requejo, Lía Romero and Náyades Lospitao as nominados, after Nacho de Borbón and Robert Mendoza were saved on 27 December; the fifth evictee is not yet confirmed in published sources at this 30 December update. The earlier round on this board had Pipi Estrada, Lía Romero, Gianmarco Onestini and Raquel Mosquera, confirmed with the briefcase-swap mechanism that has defined the season's nominations. VisitBest's 11 December winner-prediction top five ran Gianmarco, Karmele, Raquel Bollo, Arturo Requejo and Raquel Mosquera, and Gianmarco (17 December) and Karmele (22 December) have since been evicted.</p>
+      <p>Follow the full set: the <a href="/gran-hermano-vip-9/">GH VIP 9 hub</a>, the <a href="/gran-hermano-vip-9-voting/">voting page</a>, <a href="/gran-hermano-vip-9-contestants/">contestants</a>, <a href="/gran-hermano-vip-9-evictions/">evictions</a> and the <a href="/gran-hermano-vip-9-winner-prediction/">winner prediction</a>. This tally is re-based only when a new set of nominados is confirmed in published sources.</p>`) +
     storySection("Historial de la Temporada", "Every eviction and walk so far",
       `<div class="table-scroll"><table class="bb-leaderboard-table"><thead><tr><th>Date</th><th>Event</th><th>Official figure</th></tr></thead><tbody>
       <tr><td><strong>18 Nov 2026</strong></td><td>Premiere on Telecinco</td><td>—</td></tr>
@@ -36688,12 +36705,12 @@ function renderP602Sections(poll) {
       <tr><td><strong>10 Dec</strong></td><td>Carlos Corbacho expulsado</td><td>Second expulsado</td></tr>
       <tr><td><strong>17 Dec</strong></td><td>Gianmarco Onestini expulsado</td><td>Third expulsado</td></tr>
       <tr><td><strong>22 Dec</strong></td><td>Karmele Marchante expulsada</td><td>51.33% vs Arturo 48.67%</td></tr>
-      <tr><td><strong>29 Dec</strong></td><td>Tonight: Arturo, Lía, Náyades nominados</td><td>Especial Etiqueta gala; 9 remain</td></tr>
+      <tr><td><strong>29 Dec</strong></td><td>Especial Etiqueta gala held: Arturo, Lía, Náyades nominados</td><td>Fifth evictee not yet confirmed in published sources at the 30 December update; 9 in the house before the gala</td></tr>
       </tbody></table></div>
-      <p>That short table explains the board above it. This audience has already shown it will expel a confrontational housemate in a duel, protect an entertainer almost unanimously, and watch a favourite get nominated by a twist rather than by the house. Nine remain, the prize is €100,000, and the three-gala week means the clasificación can be rewritten twice before the next expulsión. The winner-prediction board — Gianmarco, Karmele, Raquel Bollo, Arturo, Raquel Mosquera — is the long race; this tally is the weekly one, and the two only agree when the favourite is also the safest, which this week he is. Bookmark this page and return after each gala: the board re-bases to the new nominados, the danger seat moves, and the clasificación you see is always the current week's race, never last week's.</p>`) +
-    storySection("Cómo Leer Esta Clasificación", "How to read this tally — and the week ahead",
-      `<p>Three habits make this board useful instead of decorative. First, watch the gap, not the rank: Pipi Estrada's lead over Raquel Mosquera is wide enough that a single gala storyline will not close it, while Lía Romero and Gianmarco Onestini are separated by a margin one bad edit could flip — in a vote-to-evict, the quiet middle is where evictions are actually decided, because the loudest housemate mobilises defenders as well as attackers. Second, remember what the official numbers we do have say about this house: Cristina Porta left with 55.1% in a two-person duel, Karmele survived with only 7.1% wanting her out, and Gianmarco won his duel 44.9% to 55.1% — this audience punishes confrontation and protects entertainment value, which is precisely the pattern the Open Poll board is showing. Third, treat every briefcase twist as a board reset: the maletín mechanics have already replaced one nominado with another this week, and a single swap can move a housemate from safest to most-wanted-out overnight, as Náyades Lospitao's escape and Pipi's nomination proved.</p>
-      <p>The week ahead runs on the season's three-gala rhythm, and each gala is a tally event: nominations harden, the briefcase holder shows a hand, and the evict vote concentrates. If Pipi's number keeps climbing, the story is a coronation of the obvious; if Raquel Mosquera closes the gap, the story is the house turning on a former favourite; and if Gianmarco's safety margin shrinks, the winner prediction itself is in play. This page updates as readers vote and re-bases to the new nominados after every gala, so the clasificación you see is always this week's race — bookmark it alongside the <a href="/gran-hermano-vip-9-voting/">voting page</a> and check both after each gala night. For Spanish readers: esta clasificación es la encuesta abierta de VisitBest, no el voto oficial de Mediaset Infinity, que es gratuito y para expulsar. Vota en la aplicación oficial para decidir la expulsión, y vota aquí para mover la clasificación que sigue la audiencia cada día de gala.</p>`) +
+      <p>That short table explains the board above it. This audience has already shown it will expel a confrontational housemate in a duel, protect an entertainer almost unanimously, and watch a favourite get nominated by a twist rather than by the house. Nine were in the house before the 29 December gala and the prize is €100,000. The 11 December winner-prediction board — Gianmarco, Karmele, Raquel Bollo, Arturo, Raquel Mosquera — stands as a dated record, with Gianmarco and Karmele since evicted; this tally keeps the earlier round as voted until a confirmed result lets it re-base.</p>`) +
+    storySection("Cómo Leer Esta Clasificación", "How to read this tally — the earlier round as voted",
+      `<p>Three habits make this board useful instead of decorative. First, watch the gap, not the rank: Pipi Estrada's lead over Raquel Mosquera on this earlier-round board was wide, while Lía Romero and Gianmarco Onestini were separated by a narrow margin — in a vote-to-evict, the quiet middle is where evictions are actually decided, because the loudest housemate mobilises defenders as well as attackers. Second, remember what the official numbers we do have say about this house: Cristina Porta left with 55.1% in a two-person duel, Karmele survived with only 7.1% wanting her out, and Gianmarco won his duel 44.9% to 55.1% — this audience punishes confrontation and protects entertainment value, which is precisely the pattern this Open Poll board showed. Third, treat every briefcase twist as a board reset: the maletín mechanics replaced one nominado with another in that round, and a single swap can move a housemate from safest to most-wanted-out overnight, as Náyades Lospitao's escape and Pipi's nomination proved.</p>
+      <p>The 29 December Especial Etiqueta gala has been held, the fifth evictee is not yet confirmed in published sources at this 30 December update, and there is no gala on Thursday 31 December (New Year's Eve); the Hotel Navidad guests Maica Benedicto, Claudia Chacón and Gerard Arias are guests, not contestants. This page keeps the earlier-round board as voted and re-bases only when a confirmed result and new nominados are published — check it alongside the <a href="/gran-hermano-vip-9-voting/">voting page</a>. For Spanish readers: esta clasificación es la encuesta abierta de VisitBest, no el voto oficial de Mediaset Infinity, que es gratuito y para expulsar. Vota en la aplicación oficial para decidir la expulsión, y vota aquí para mover la clasificación que sigue la audiencia cada día de gala.</p>`) +
     p602Profiles(poll, "The nominados, profiled")
   );
   if (poll.slug === "big-brother-vip-kosova-5-voting-tally") return (
@@ -36781,9 +36798,9 @@ function renderP602Faq(poll) {
       ["Who has been nommé most often?", "Ydriss and Amel were each saved by the élèves twice before the save was removed; Félix has faced and survived public votes including primes 5, 9, 10 and 11."],
     ]],
     "gran-hermano-vip-9-voting-tally": ["GH VIP 9 Tally — FAQs", [
-      ["¿Quién va a ser expulsado de Gran Hermano VIP 9?", "Tonight (29 December, Especial Etiqueta) the nominados are Arturo Requejo, Lía Romero and Náyades Lospitao. In the VisitBest Open Poll tally from the earlier round, Pipi Estrada was the name fans most wanted out. Fan sentiment only — Telecinco publishes no live percentages."],
+      ["¿Quién va a ser expulsado de Gran Hermano VIP 9?", "The Especial Etiqueta gala was held on 29 December with Arturo Requejo, Lía Romero and Náyades Lospitao as nominados; the fifth evictee is not yet confirmed in published sources at this 30 December update. In the VisitBest Open Poll tally from the earlier round, Pipi Estrada was the name fans most wanted out. Fan sentiment only — Telecinco publishes no live percentages."],
       ["Is this the official Mediaset vote?", "No. The official vote is free, vote-to-evict, in the Mediaset Infinity app. This page is the VisitBest Open Poll tally and does not count in the show."],
-      ["Who are the nominados this week?", "Arturo Requejo, Lía Romero and Náyades Lospitao, facing tonight's fifth eviction (29 December, Especial Etiqueta). Nacho de Borbón and Robert Mendoza were saved on 27 December. Nine housemates remain."],
+      ["Who were the nominados at the 29 December gala?", "Arturo Requejo, Lía Romero and Náyades Lospitao, at the Especial Etiqueta gala held on 29 December. Nacho de Borbón and Robert Mendoza were saved on 27 December. Nine housemates were in the house before that gala; the fifth evictee is not yet confirmed in published sources at this 30 December update."],
       ["Who has been expulsado so far?", "Cristina Porta (3 December), Carlos Corbacho (10 December), Gianmarco Onestini (17 December) and Karmele Marchante (22 December). Paloma González walked on 8 December."],
       ["How do I vote officially?", "In the Mediaset Infinity app, free, choosing who you want expulsado. There is no SMS or website vote."],
       ["What is the prize?", "€100,000. The season premiered on 18 November 2026 on Telecinco with Jorge Javier Vázquez and Ion Aramendi."],
