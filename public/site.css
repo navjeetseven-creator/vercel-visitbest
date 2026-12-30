@@ -1107,3 +1107,45 @@ figure.wp-block-table td a[href^="http"]::before,table.vb-detail-table td a[href
 .card-media{border-radius:16px;overflow:hidden;border:1.5px solid #D8DDD6;background:#EAF0E8;padding:8px}
 .card-media img{border-radius:12px}
 .vb-nameband-tile{border-radius:18px;border:1.5px solid #D8DDD6;box-shadow:0 10px 30px rgba(7,51,43,.08)}
+
+/* === Pack 755: left rail on ALL pages === */
+html body .vb-rail-layout{display:grid;grid-template-columns:272px minmax(0,1fr);column-gap:1.6rem;align-items:start;width:min(1280px,calc(100% - 2rem));margin-left:auto;margin-right:auto}
+html body .vb-rail-layout>*{grid-column:2;min-width:0}
+html body .vb-rail-layout>.toc-card{display:block;grid-column:1;grid-row:1/span 99;position:sticky;top:5.6rem;max-height:calc(100vh - 6.6rem);overflow:auto;background:#07332B;border:none;border-radius:18px;padding:1.1rem .8rem;color:#EAF0E8;margin-top:1rem}
+html body .vb-rail-layout>.toc-card h2{color:#F2C230;font-family:var(--vb-font-mono,monospace);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;margin:0 0 .8rem;padding:0 .55rem}
+html body .vb-rail-layout>.toc-card a{color:#fff}
+html body .vb-rail-layout>.toc-card a.is-active{background:#F2C230;color:#111512;font-weight:800}
+@media(max-width:1099px){
+ html body .vb-rail-layout{grid-template-columns:minmax(0,1fr)}
+ html body .vb-rail-layout>*{grid-column:1}
+ html body .vb-rail-layout>.toc-card{grid-row:auto;position:static;max-height:none;order:-1;margin:1rem 0}
+}
+@media(max-width:768px){
+ /* Mobile: rail block above content; server rail hidden only when a
+    toc-mobile block already covers it (no duplicate). */
+ html body .article-layout>.toc-card{display:block;position:static;max-height:none;order:-1;margin:0 0 1rem}
+ html body.vb-has-toc-mobile .article-layout>.toc-card{display:none}
+ html body .vb-rail-layout>.toc-card{display:block;position:static;max-height:none;margin:1rem 0}
+}
+
+/* Pack 755: Quick Answer framed use-case rows + animation */
+.vb-quick-card{background:#FFF6D8;border:2px solid #07332B;border-radius:20px;padding:22px 24px;margin:22px 0;box-shadow:0 10px 28px rgba(7,51,43,.10)}
+.vb-quick-eyebrow{font-family:var(--vb-font-mono,monospace);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:#9a6a00;margin:0 0 14px;font-weight:600}
+.vb-quick-row{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-start;padding:13px 0;border-top:1.5px dashed rgba(7,51,43,.25)}
+.vb-quick-row:first-of-type{border-top:none;padding-top:2px}
+.vb-quick-label{flex:0 1 240px;font-weight:700;color:#07332B;line-height:1.35}
+.vb-quick-label::before{content:"\2713  ";color:#1a7f4b;font-weight:800}
+.vb-quick-names{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 320px}
+.vb-name-pill{display:inline-block;background:#fff;border:1.5px solid #07332B;border-radius:999px;padding:6px 13px;font-weight:600;font-size:.94rem;color:#111512;text-decoration:none;transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
+a.vb-name-pill:hover{background:#F2C230;transform:translateY(-2px);box-shadow:0 6px 14px rgba(7,51,43,.18)}
+.vb-reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.vb-reveal.vb-in{opacity:1;transform:none}
+.vb-verdict,.vb-note,.vb-choose-card,.vb-good,.category-card,.post-card{transition:transform .2s ease,box-shadow .2s ease}
+.vb-verdict:hover,.vb-note:hover,.vb-choose-card:hover,.category-card:hover,.post-card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(7,51,43,.14)}
+.toc-card a{transition:background .2s ease,color .2s ease,transform .2s ease}
+@media(max-width:640px){.vb-quick-label{flex-basis:100%}.vb-quick-card{padding:18px}}
+@media(prefers-reduced-motion:reduce){
+ .vb-reveal{opacity:1;transform:none;transition:none}
+ .vb-verdict,.vb-note,.vb-choose-card,.vb-good,.category-card,.post-card,.vb-name-pill,.toc-card a{transition:none}
+ .vb-verdict:hover,.vb-note:hover,.vb-choose-card:hover,.category-card:hover,.post-card:hover,a.vb-name-pill:hover{transform:none}
+}
