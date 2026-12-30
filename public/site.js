@@ -297,3 +297,23 @@
     });
   }
 })();
+
+/* Pack 754: mark 2-column label/value tables as detail tables */
+(function(){document.querySelectorAll("table:not(.vb710-table)").forEach(function(t){
+  var rows=t.querySelectorAll("tr");if(rows.length<3)return;
+  var ok=0;rows.forEach(function(r){var c=r.querySelectorAll("td,th");if(c.length===2&&c[0].querySelector("strong"))ok++;});
+  if(ok>=Math.ceil(rows.length*0.7))t.classList.add("vb-detail-table");
+});})();
+
+/* Pack 754: frame listing/section images with caption band (no text over image) */
+(function(){
+  document.querySelectorAll(".prose img, .brand-block img, .article-card img").forEach(function(img){
+    if(img.closest("figure,.vb-frame,.vb-listing-media,.card-media,header,nav,button,[data-vote]"))return;
+    if(img.closest(".poll,.debate,[class*=poll],[class*=debate]"))return;
+    var w=img.getAttribute("width");if(w&&parseInt(w,10)<80)return;
+    var fig=document.createElement("figure");fig.className="vb-frame";
+    img.parentNode.insertBefore(fig,img);fig.appendChild(img);
+    var alt=(img.getAttribute("alt")||"").trim();
+    if(alt&&!/logo/i.test(alt)){var cap=document.createElement("figcaption");cap.className="vb-pictured";cap.textContent="Pictured: "+alt;fig.appendChild(cap);}
+  });
+})();

@@ -744,12 +744,14 @@ function renderPage({ title, description, canonical = "/", body, currentPath = "
   // Pack 749: every template family gets note/fact cards. Pages rendered
   // outside renderArticle (homepage, business profiles, reality, education,
   // bus, list polls) receive them here, appended after the body content.
+  const vbRich = body.includes("vb-verdict") ? {top:"",mid:"",bottom:""} : vbRichBoxes(body, "", canonical);
+  const vbBodyRich = vbInjectMid(vbPicturedCaptions(vbFaqAccordion(vbSplitParagraphs(body))), vbRich.mid);
   const vbNotesFallback = body.includes("vb-notes") ? "" : vbDesignNotes(body, "", canonical);
-  const bodyWithNotes = vbNotesFallback ? `${body}<div class="container">${vbNotesFallback}</div>` : body;
+  const bodyWithNotes = `${vbRich.top ? `<div class="container">${vbRich.top}</div>` : ""}${vbBodyRich}${vbNotesFallback || vbRich.bottom ? `<div class="container">${vbNotesFallback}${vbRich.bottom}</div>` : ""}`;
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="${escapeHtml(robots)}"><meta property="og:type" content="website"><meta property="og:site_name" content="VisitBest"><meta property="og:url" content="${canonicalUrl}"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;600;700&display=swap"><link rel="stylesheet" href="/site.css?v=753">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=753" defer></script></body></html>`;
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"><link rel="stylesheet" href="/site.css?v=754">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=754" defer></script></body></html>`;
 }
 
 function breadcrumbs(items) {
@@ -881,6 +883,93 @@ function placeBuyCtas(html, slug = "") {
 // (listings as H3), reality, guest-post, business profiles and homepage
 // got zero cards. Cards are generated ONLY from data already present in
 // the page HTML (counts, prices, phones, poll options). No invented facts.
+
+// Pack 754: design richness — short paragraphs, boxes everywhere.
+function vbPlainLen(html){return String(html||"").replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim().length;}
+function vbSplitParagraphs(html){
+  return String(html||"").replace(/<p([^>]*)>([\s\S]*?)<\/p>/gi,(m,attrs,inner)=>{
+    if(/vb-note|vb-spec|eyebrow|article-dek|toc-|poll|debate/i.test(attrs))return m;
+    if(/<(table|ul|ol|div|figure|details|section|h[1-6]|blockquote|img|button|input)\b/i.test(inner))return m;
+    if(vbPlainLen(inner)<=320)return m;
+    // tokenise into sentences keeping inline tags, close/reopen stack per chunk
+    let parts=inner.split(/(?<=[.!?])\s+(?=[A-Z0-9"“'(])/);
+    parts=parts.flatMap((x)=>vbPlainLen(x)>340?x.split(/(?<=;)\s+|\s+—\s+(?=[A-Z])|(?<=,)\s+(?=(?:and|but|while|whereas|so that)\b)/):[x]);
+    if(parts.length<2)return m;
+    const chunks=[];let cur="";
+    for(const part of parts){
+      if(cur&&vbPlainLen(cur+" "+part)>300){chunks.push(cur.trim());cur=part;}
+      else cur=cur?cur+" "+part:part;
+    }
+    if(cur.trim())chunks.push(cur.trim());
+    if(chunks.length<2)return m;
+    const balance=(chunk)=>{
+      const stack=[];const re=/<\/?(a|strong|em|b|i|span|code)\b[^>]*>/gi;let t;
+      while((t=re.exec(chunk))){const tag=t[1].toLowerCase();
+        if(t[0][1]==="/"){const i=stack.lastIndexOf(tag);if(i>=0)stack.splice(i,1);}
+        else if(!/\/>$/.test(t[0]))stack.push(tag);}
+      return {open:stack,close:stack.slice().reverse().map(x=>`</${x}>`).join("")};
+    };
+    let carry=[];
+    return chunks.map((chunk)=>{
+      const prefix=carry.map(x=>`<${x}>`).join("");
+      const b=balance(prefix+chunk);carry=b.open;
+      return `<p${attrs}>${prefix}${chunk}${b.close}</p>`;
+    }).join("");
+  });
+}
+function vbFaqAccordion(html){
+  let out=String(html||"");
+  out=out.replace(/(<h[23][^>]*>\s*(?:FAQs?|Frequently asked questions)[^<]*<\/h[23]>)([\s\S]*?)(?=<h2[\s>]|$)/i,(m,head,body)=>{
+    const items=[...body.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>\s*(<p[\s\S]*?<\/p>)/gi)];
+    if(items.length<2)return m;
+    const acc=items.map((it,i)=>`<details class="vb-faq"${i===0?" open":""}><summary>${it[1].replace(/<[^>]+>/g,"")}</summary>${it[2]}</details>`).join("");
+    return head+acc;
+  });
+  return out;
+}
+function vbPicturedCaptions(html){
+  return String(html||"").replace(/<figure([^>]*)>\s*(<img[^>]*\balt="([^"]{8,140})"[^>]*>)\s*<\/figure>/gi,
+    (m,attrs,img,alt)=>/logo/i.test(alt)?m:`<figure${attrs}>${img}<figcaption class="vb-pictured">Pictured: ${alt}</figcaption></figure>`);
+}
+function vbRichBoxes(html,category="",slug=""){
+  const text=String(html||"");const path=String(slug||"");
+  if(/(^|\/)(search|404|privacy-policy|dmca|terms|contact-us|about|about-us)(\/|$)/.test(path))return{top:"",mid:"",bottom:""};
+  if(text.length<2500)return{top:"",mid:"",bottom:""};
+  const isPoll=/Open Poll/i.test(text)&&/voting|contestants|eviction|bigg-boss|pinoy|tally|finale|winner-list|reality/i.test(path);
+  const isEvent=/event/.test(path);const isGuest=/guest-post/.test(path);
+  const heads=[...text.matchAll(/<h[23][^>]*>\s*(?:<strong>)?\s*(\d+)[.)]\s*([^<]{3,70})/gi)].map(m=>m[2].replace(/<[^>]+>/g,"").trim());
+  const options=Math.max(heads.length,[...text.matchAll(/class="brand-block"/gi)].length,[...text.matchAll(/VisitBest recommendation/gi)].length);
+  const phones=[...text.matchAll(/href="tel:/gi)].length;
+  const sites=[...text.matchAll(/href="https?:\/\/(?!visitbest\.in)/gi)].length;
+  const prices=[...text.matchAll(/₹\s?([\d,]{3,})/g)].map(m=>Number(m[1].replace(/,/g,""))).filter(n=>n>=100&&n<=10000000);
+  const priceRange=prices.length>=2&&Math.min(...prices)!==Math.max(...prices)?`₹${Math.min(...prices).toLocaleString("en-IN")}–₹${Math.max(...prices).toLocaleString("en-IN")}`:"";
+  const chips=[options>=3?`${options} options compared`:"",phones>=3?`${phones} phone numbers`:"",priceRange?`Prices ${priceRange}`:"",sites>=3?`${sites} official links`:""].filter(Boolean);
+  const chipRow=chips.length?`<div class="vb-chips" aria-label="Page highlights">${chips.map(c=>`<span class="vb-chip">${escapeHtml(c)}</span>`).join("")}</div>`:"";
+  const top3=heads.slice(0,3);
+  const verdict=!isPoll&&top3.length>=2?`<section class="vb-verdict"><p class="eyebrow">Quick answer</p><h2>Start with these ${top3.length}</h2><p>Short on time? Begin with <strong>${escapeHtml(top3[0])}</strong>${top3[1]?`, then compare <strong>${escapeHtml(top3[1])}</strong>`:""}${top3[2]?` and <strong>${escapeHtml(top3[2])}</strong>`:""}.</p><p>Full details, contacts and honest notes for every option are in the cards below.</p>${chipRow}</section>`
+    :chipRow?`<section class="vb-verdict"><p class="eyebrow">At a glance</p>${chipRow}</section>`:"";
+  const choose=!isPoll&&top3.length>=2?`<section class="vb-choose"><p class="eyebrow">Decision rules</p><h2>How to choose in 60 seconds</h2><div class="vb-choose-grid">${top3.map((n,i)=>`<article class="vb-choose-card"><span class="vb-rank">${i+1}</span><h3>${escapeHtml(n)}</h3><p>${i===0?"Our first pick to check — read its full card, then verify price and availability directly.":i===1?"The strongest alternative — compare it against the first pick on budget and location.":"Worth shortlisting if the first two do not fit your budget, date or area."}</p></article>`).join("")}</div></section>`:"";
+  const rules=isPoll
+    ?["Check the updated date first — standings change every episode","Open Poll is audience sentiment, never official voting","Verify results only on the broadcaster's own channels"]
+    :isGuest
+    ?["Email visitbest10@gmail.com with business name and city","Say which guide and position you want","We reply with the next steps and terms"]
+    :[`Call your top 2–3 picks ${isEvent?"before booking":"before you commit"} and confirm current pricing`,"Check recent reviews for service quality, not just star rating","Get the final quote, inclusions and cancellation terms in writing"];
+  const mistakes=isPoll
+    ?["Treating social-media rumours as confirmed evictions","Confusing Open Poll standings with official vote counts","Sharing last week's tally as this week's result"]
+    :["Choosing only on the lowest price without checking what is included","Paying an advance before verifying the business and its reviews","Skipping the written quote, then arguing over add-ons later"];
+  const bottom=`<section class="vb-rules"><div class="vb-rules-col vb-rules--do"><p class="eyebrow">Decision rules</p><h2>Do this</h2><ul>${rules.map(r=>`<li>${escapeHtml(r)}</li>`).join("")}</ul></div><div class="vb-rules-col vb-rules--dont"><p class="eyebrow">Common mistakes</p><h2>Watch out for</h2><ul>${mistakes.map(r=>`<li>${escapeHtml(r)}</li>`).join("")}</ul></div></section><div class="vb-skip"><strong>Skip the guesswork:</strong> if a listing here will not state its price, inclusions or terms clearly ${isEvent?"before booking":"up front"}, move to the next option on this page.</div>`;
+  const links=[...text.matchAll(/<a href="(\/[a-z0-9-]+\/)"[^>]*>([^<]{8,60})<\/a>/gi)].map(m=>({href:m[1],label:m[2].trim()})).filter((v,i,a)=>a.findIndex(x=>x.href===v.href)===i&&v.href!==path).slice(0,3);
+  const keep=links.length>=2?`<nav class="vb-keep" aria-label="Keep comparing"><p class="eyebrow">Keep comparing</p>${links.map(l=>`<a href="${l.href}">${escapeHtml(l.label)} →</a>`).join("")}</nav>`:"";
+  return{top:verdict,mid:choose+keep,bottom};
+}
+function vbInjectMid(html,mid){
+  if(!mid)return html;
+  const heads=[...String(html).matchAll(/<h2[\s>]/gi)];
+  if(heads.length<3)return html+mid;
+  const at=heads[Math.floor(heads.length/2)].index;
+  return html.slice(0,at)+mid+html.slice(at);
+}
+
 function vbDesignNotes(html, category = "", slug = "") {
   const text = String(html || "");
   const path = String(slug || "");
@@ -966,7 +1055,8 @@ function vbGoodWatch(html) {
 }
 
 function renderArticle({ slug, title, summary, html, datePublished, dateModified, category, image, ogImage = null, canonical = urlFor(slug), type = "article" }) {
-  const prepared = addHeadingIds(vbGoodWatch(placeBuyCtas(html, slug)));
+  const rich = vbRichBoxes(html, category, slug);
+  const prepared = addHeadingIds(vbInjectMid(vbPicturedCaptions(vbFaqAccordion(vbSplitParagraphs(vbGoodWatch(placeBuyCtas(html, slug))))), rich.mid));
   const description = truncate(summary || prepared.html);
   const titleText = decodeEntities(title);
   const articleSchema = type === "page" ? { "@context": "https://schema.org", "@type": "WebPage", name: titleText, description, url: new URL(routePath(canonical), origin).href } : renderArticleSchema({ title: titleText, description, canonical, datePublished, dateModified, image });
@@ -975,7 +1065,7 @@ function renderArticle({ slug, title, summary, html, datePublished, dateModified
   const figureImage = image ? (typeof image === "string" ? { src: image } : image) : null;
   const figure = figureImage && figureImage.src ? `<figure class="article-figure"><img src="${figureImage.src}" alt="${escapeHtml(figureImage.alt || titleText)}" loading="eager" decoding="async">${figureImage.credit ? `<figcaption>${escapeHtml(figureImage.credit)}${figureImage.sourcePage ? ` · <a href="${figureImage.sourcePage}" rel="nofollow noopener" target="_blank">Image source</a>` : ""}</figcaption>` : ""}</figure>` : "";
   const related = renderRelated(relatedEntries(slug, category));
-  const body = `${breadcrumbs([{ href: categoryHref, label: category || "Guide" }, { label: titleText }])}<div class="article-layout"><article class="article-card"><p class="eyebrow">${escapeHtml(category || "VisitBest")} guide</p><h1 class="article-title">${escapeHtml(titleText)}</h1><p class="article-dek">${escapeHtml(description)}</p>${meta}${vbContentsPills(prepared.headings)}${renderMobileToc(prepared.headings)}${figure}${vbDesignNotes(prepared.html, category, slug)}${renderAdBanner("intro")}<div class="prose">${prepared.html}</div>${vbClosingCta()}${renderAdBanner("outro")}${renderAuthor()}${related}</article>${renderToc(prepared.headings)}</div>`;
+  const body = `${breadcrumbs([{ href: categoryHref, label: category || "Guide" }, { label: titleText }])}<div class="article-layout"><article class="article-card"><p class="eyebrow">${escapeHtml(category || "VisitBest")} guide</p><h1 class="article-title">${escapeHtml(titleText)}</h1><p class="article-dek">${escapeHtml(description)}</p>${meta}${vbContentsPills(prepared.headings)}${renderMobileToc(prepared.headings)}${figure}${rich.top}${vbDesignNotes(prepared.html, category, slug)}${renderAdBanner("intro")}<div class="prose">${prepared.html}</div>${rich.bottom}${vbClosingCta()}${renderAdBanner("outro")}${renderAuthor()}${related}</article>${renderToc(prepared.headings)}</div>`;
   return renderPage({ title: titleText, description, canonical, currentPath: canonical, body, schema: articleSchema, image, ogImage });
 }
 
