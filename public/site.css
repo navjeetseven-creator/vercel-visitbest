@@ -955,3 +955,8 @@ blockquote{border-left:6px solid var(--vb-mustard);background:var(--vb-cream);bo
   .article-card{border-radius:16px}
   .vb-contents a{font-size:.8rem}
 }
+/* Pack 750: directory panel contrast — sage bg needs dark text (was white on pale green) */
+.directory-panel{color:#111512}
+.directory-panel h3{color:#07332B}
+.directory-panel p{color:#333A35}
+.directory-panel .button-quiet{background:#fff;color:#07332B;border-color:#07332B}
