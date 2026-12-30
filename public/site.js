@@ -424,3 +424,71 @@
     if(alt&&!/logo/i.test(alt)){var cap=document.createElement("figcaption");cap.className="vb-pictured";cap.textContent="Pictured: "+alt;fig.appendChild(cap);}
   });
 })();
+
+/* Pack 756: smart meta bulletin — pipe meta lines -> framed emoji chips */
+(function(){
+  var ICONS=[[/localit|location|area|based|address|city/i,'📍'],[/focus|special|best for|known for/i,'🎯'],[/founded|established|since|year/i,'📅'],[/rating|rated|stars|review/i,'⭐'],[/price|fee|cost|budget|₹/i,'💰'],[/phone|call|mobile|contact number/i,'📞'],[/website|web|site/i,'🌐'],[/email|mail/i,'✉️'],[/whatsapp/i,'💬'],[/hours|timing|open/i,'🕐'],[/services|treatments|offer/i,'🛎️'],[/strength/i,'💪'],[/watch out|caution|note/i,'⚠️'],[/category|type/i,'🏷️'],[/updated/i,'🗓️'],[/read/i,'⏱️'],[/company|brand|name/i,'🏢'],[/owner|founder/i,'👤'],[/experience/i,'🏆']];
+  function icon(label){for(var i=0;i<ICONS.length;i++)if(ICONS[i][0].test(label))return ICONS[i][1];return '📌';}
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+  function valueHtml(label,value){
+    var v=esc(value);
+    var email=value.match(/[\w.+-]+@[\w-]+\.[\w.]+/);
+    if(email)return '<a href="mailto:'+email[0]+'">'+v+'</a>';
+    if(/whatsapp/i.test(label)){var d=value.replace(/\D/g,'');if(d.length>=10)return '<a href="https://wa.me/'+(d.length===10?'91'+d:d)+'" target="_blank" rel="noopener">'+v+'</a>';}
+    if(/phone|call|mobile/i.test(label)){var p=value.replace(/[^\d+]/g,'');if(p.replace(/\D/g,'').length>=10)return '<a href="tel:'+p+'">'+v+'</a>';}
+    var url=value.match(/(?:https?:\/\/)?(?:www\.)?[\w-]+\.(?:com|in|co\.in|org|net)(?:\/\S*)?/i);
+    if(/website|web/i.test(label)&&url)return '<a href="'+(/^https?:/.test(url[0])?url[0]:'https://'+url[0])+'" target="_blank" rel="noopener">'+v+'</a>';
+    return v;
+  }
+  function chip(label,value){
+    return '<span class="vb-meta-chip"><span class="vb-meta-emoji" aria-hidden="true">'+icon(label)+'</span><span class="vb-meta-label">'+esc(label)+'</span><span class="vb-meta-value">'+valueHtml(label,value)+'</span></span>';
+  }
+  function parseSegment(seg){
+    seg=seg.trim();if(!seg)return null;
+    var m=seg.match(/^([^:]{2,28}):\s*(.+)$/);
+    if(m)return{label:m[1].trim(),value:m[2].trim()};
+    m=seg.match(/^(Founded|Established|Since)\s+(.+)$/i);
+    if(m)return{label:m[1],value:m[2].trim()};
+    return{label:'Info',value:seg};
+  }
+  /* 1) p.vb-meta + any plain pipe meta paragraph in article */
+  document.querySelectorAll('main p.vb-meta, main .prose p, main article p').forEach(function(p){
+    if(p.closest('.poll,.debate,[class*=poll],[class*=debate],table,nav,footer,.vb-note,.vb-quick-card'))return;
+    var text=p.textContent.trim();
+    var isMeta=p.classList.contains('vb-meta');
+    if(!isMeta&&!(text.indexOf(' | ')>=0&&/^[A-Z][^:]{1,28}:/.test(text)&&text.length<320))return;
+    var segs=text.split(/\s*\|\s*/).map(parseSegment).filter(Boolean);
+    if(segs.length<2&&!isMeta)return;
+    var box=document.createElement('div');box.className='vb-meta-chips';box.setAttribute('aria-label','Quick facts');
+    box.innerHTML=segs.map(function(s){return chip(s.label,s.value);}).join('');
+    p.replaceWith(box);
+  });
+  /* 2) article-meta (Updated / read time) -> chips */
+  document.querySelectorAll('.article-meta').forEach(function(el){
+    var items=Array.from(el.querySelectorAll('span')).map(function(s){return s.textContent.trim();}).filter(Boolean);
+    if(!items.length)return;
+    el.classList.add('vb-meta-chips');
+    el.innerHTML=items.map(function(t){
+      var m=t.match(/^(Updated)\s+(.+)$/i);if(m)return chip(m[1],m[2]);
+      m=t.match(/^(.+?)\s+(min read)$/i);if(m)return chip('Read',m[1]+' '+m[2]);
+      return chip('Info',t);
+    }).join('');
+  });
+  /* 3) Highlights / Full details / GOOD-WATCH label bullets -> emoji + bold label */
+  document.querySelectorAll('.vb-good li, .vb-watch li, main h4 + ul li').forEach(function(li){
+    if(li.querySelector('.vb-meta-emoji'))return;
+    var strong=li.querySelector('strong');
+    var label=strong?strong.textContent.replace(/:$/,'').trim():'';
+    if(!label){var m=li.textContent.trim().match(/^([^:]{2,28}):/);if(m)label=m[1].trim();}
+    if(!label||label.length>28)return;
+    var s=document.createElement('span');s.className='vb-meta-emoji';s.setAttribute('aria-hidden','true');s.textContent=icon(label)+' ';
+    li.insertBefore(s,li.firstChild);li.classList.add('vb-meta-bullet');
+  });
+  /* 4) detail-table label cells -> emoji prefix */
+  document.querySelectorAll('table.vb-detail-table tr').forEach(function(r){
+    var c=r.querySelectorAll('td,th');if(c.length!==2||c[0].querySelector('.vb-meta-emoji'))return;
+    var label=c[0].textContent.trim();if(!label||label.length>32)return;
+    var s=document.createElement('span');s.className='vb-meta-emoji';s.setAttribute('aria-hidden','true');s.textContent=icon(label)+' ';
+    c[0].insertBefore(s,c[0].firstChild);
+  });
+})();

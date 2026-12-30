@@ -1149,3 +1149,16 @@ a.vb-name-pill:hover{background:#F2C230;transform:translateY(-2px);box-shadow:0 
  .vb-verdict,.vb-note,.vb-choose-card,.vb-good,.category-card,.post-card,.vb-name-pill,.toc-card a{transition:none}
  .vb-verdict:hover,.vb-note:hover,.vb-choose-card:hover,.category-card:hover,.post-card:hover,a.vb-name-pill:hover{transform:none}
 }
+
+/* Pack 756: smart meta bulletin chips */
+.vb-meta-chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px;padding:14px;background:linear-gradient(135deg,#EAF0E8,#FFF6D8);border:1.5px solid #07332B;border-radius:16px;box-shadow:0 4px 14px rgba(7,51,43,.08)}
+.vb-meta-chip{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid #D8DDD6;border-radius:999px;padding:6px 12px 6px 8px;font-size:14.5px;line-height:1.35;transition:transform .18s ease,box-shadow .18s ease}
+.vb-meta-chip:hover{transform:translateY(-2px);box-shadow:0 6px 14px rgba(7,51,43,.14)}
+.vb-meta-emoji{font-size:16px;line-height:1}
+.vb-meta-label{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#07332B;background:#F2C230;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.vb-meta-value{color:#111512;font-weight:600}
+.vb-meta-value a{color:#07332B;text-decoration:underline;text-underline-offset:2px}
+.article-meta.vb-meta-chips{margin:12px 0}
+.vb-meta-bullet{list-style:none}
+@media(max-width:640px){.vb-meta-chips{padding:10px;gap:6px}.vb-meta-chip{font-size:13.5px;padding:5px 10px 5px 7px}}
+@media(prefers-reduced-motion:reduce){.vb-meta-chip{transition:none}.vb-meta-chip:hover{transform:none}}
