@@ -777,3 +777,64 @@ table[class$="-table"] tr.due-row { background: var(--accent-soft); font-weight:
    navy on navy — invisible (owner screenshot, 17 Nov 2026). Force every
    heading level inside the panel to white. */
 .result h4 { color: #fff; }
+
+/* =====================================================================
+   Pack 746 header mega-menu (owner-approved 30 Dec 2026)
+   Slim single sticky row: logo | 7 grouped menus | search icon | CTA.
+   Append-only; wins ties against earlier header rules.
+   ===================================================================== */
+.header-inner { min-height: 64px; gap: .55rem; position: relative; }
+.brand-logo { width: 138px; height: 38px; }
+.brand span { font-size: .56rem; }
+.primary-nav { flex: 1; flex-wrap: nowrap; justify-content: center; }
+.nav-list { flex-wrap: nowrap; gap: 0; }
+.nav-item { display: inline-flex; align-items: center; }
+.primary-nav a.nav-top { padding: .5rem .18rem .5rem .55rem; font-size: .86rem; }
+.nav-item.is-active > a.nav-top { color: var(--accent-dark); background: var(--cream); }
+.nav-caret { border: 0; background: transparent; color: #4f596b; cursor: pointer; padding: .5rem .45rem .5rem .1rem; border-radius: 8px; line-height: 1; }
+.nav-caret .caret { margin-left: 0; }
+.nav-caret:hover, .nav-caret:focus-visible { color: var(--accent-dark); background: var(--cream); outline: none; }
+.nav-item.is-open > .sub-menu { opacity: 1; visibility: visible; transform: none; }
+.sub-menu { top: calc(100% + 10px); }
+.sub-menu--wide { display: grid; grid-template-columns: repeat(2, minmax(190px, auto)); gap: 0 .6rem; }
+.sub-menu--mega { display: grid; grid-template-columns: repeat(4, minmax(168px, auto)); gap: .2rem 1.2rem; padding: .9rem 1rem; max-width: min(94vw, 860px); }
+.has-mega { position: static; }
+.has-mega > .sub-menu { left: 50%; transform: translate(-50%, 4px); }
+.has-mega:hover > .sub-menu, .has-mega:focus-within > .sub-menu, .has-mega.is-open > .sub-menu { transform: translate(-50%, 0); }
+.mega-col ul { list-style: none; margin: 0; padding: 0; }
+.mega-heading { display: block; font-size: .7rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; color: var(--accent); padding: .3rem .7rem .35rem; white-space: nowrap; }
+.sub-menu--more { grid-template-columns: repeat(5, minmax(150px, auto)); max-width: min(96vw, 980px); max-height: 82vh; overflow-y: auto; }
+.header-search-toggle { flex: 0 0 auto; width: 38px; height: 38px; border: 1px solid var(--line); border-radius: 9px; background: #fff; color: var(--ink); font-size: 1.25rem; line-height: 1; cursor: pointer; }
+.header-search-toggle:hover, .header-search-toggle:focus-visible { color: var(--accent-dark); border-color: var(--accent); outline: none; }
+.header-search { display: none; }
+.header-search.is-open { display: flex; position: absolute; top: calc(100% + 8px); right: 0; z-index: 70; background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 18px 50px rgba(32,45,70,.14); padding: .55rem; margin-left: 0; }
+.header-search.is-open input { width: 230px; }
+.header-cta { flex: 0 0 auto; padding: .55rem .95rem; font-size: .84rem; }
+@media (max-width: 1180px) {
+  .primary-nav a.nav-top { font-size: .8rem; padding-left: .4rem; }
+  .brand-logo { width: 118px; height: 33px; }
+  .header-cta { padding: .5rem .7rem; }
+}
+@media (max-width: 980px) {
+  .header-inner { min-height: 60px; flex-wrap: nowrap; padding-block: .4rem; }
+  .brand span { display: none; }
+  .menu-toggle { order: 4; margin-left: 0; }
+  .header-search-toggle { order: 3; margin-left: auto; }
+  .header-cta { display: none; }
+  .primary-nav { top: 100%; max-height: calc(100vh - 64px); overflow-y: auto; padding: .6rem 1rem 1rem; }
+  .nav-list { align-items: stretch; }
+  .nav-item { display: flex; flex-wrap: wrap; align-items: center; border-bottom: 1px solid #f0f1f3; }
+  .nav-item > a.nav-top { flex: 1; padding: .7rem .4rem; font-size: .98rem; }
+  .nav-caret { padding: .7rem .8rem; }
+  .nav-caret .caret { display: inline-block; transition: transform .15s ease; }
+  .nav-item.is-open > .nav-caret .caret { transform: rotate(180deg); }
+  .primary-nav .sub-menu { display: none; flex: 1 1 100%; position: static; transform: none; padding: 0 0 .6rem 1rem; }
+  .primary-nav .nav-item.is-open > .sub-menu { display: block; }
+  .primary-nav .sub-menu--mega, .primary-nav .sub-menu--more { display: none; }
+  .primary-nav .nav-item.is-open > .sub-menu--mega, .primary-nav .nav-item.is-open > .sub-menu--more { display: block; max-height: none; overflow: visible; }
+  .has-mega > .sub-menu { left: auto; transform: none; }
+  .sub-menu--wide { grid-template-columns: 1fr; }
+  .mega-heading { padding-left: .4rem; }
+  .header-search.is-open { left: 0; right: 0; }
+  .header-search.is-open input { flex: 1; width: auto; min-width: 0; }
+}
