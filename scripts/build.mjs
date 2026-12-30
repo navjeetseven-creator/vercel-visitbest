@@ -1509,6 +1509,8 @@ function pack683Photos(html) {
   return out;
 }
 function pack674Expand(html, slug) {
+  const procLabel = /event-management/.test(slug) ? "Booking process" : "Hiring process";
+  const beforeLabel = /event-management/.test(slug) ? "Before booking" : "Before hiring";
   const cat = (() => {
     const s = slug;
     if (/seo|digital-marketing-agency/.test(s)) return { kind: "agency", work: "starts with an audit and goal-setting, followed by keyword and competitor research, technical fixes, a content plan, on-page and off-page work, and monthly reporting that sets the next month's priorities", check: "ranking and traffic reports from the last 6-12 months, a sample monthly report, who will actually do the work, and a clear list of deliverables in the contract", price: "a retainer usually depends on the scope of work, the number of pages and the competition; a cheap package often covers only the basics, so compare quotes by deliverables, not just by the monthly rate" };
@@ -1526,7 +1528,7 @@ function pack674Expand(html, slug) {
     return m ? strip(m[1]) : "";
   };
   return String(html || "").replace(/<section class='content-section'><h3>(\d+)\. ([^<]+)<\/h3>([\s\S]*?)(?=<section class='content-section'>|<section class="content-section">|<script>document\.querySelectorAll|$)/g, (whole, num, nameRaw, body) => {
-    if (body.includes("In detail —")) return whole;
+    if (body.includes("<h4>In detail")) return whole; // Pack 742: embedded detail hai toh template duplicate mat lagao
     const name = strip(nameRaw);
     const bestFor = field(body, "Best for");
     const services = field(body, "Services");
@@ -1548,10 +1550,10 @@ function pack674Expand(html, slug) {
     const paras = [];
     paras.push(`<p>${openers[seed]}${bestFor ? ` Their biggest strength is considered to be <strong>${bestFor}</strong>.` : ""}${hq ? ` They are based in ${hq}, so meetings and coordination can be easier for clients nearby, while clients in other cities should first confirm the quality of their remote process and reporting.` : ""}${founded && !/not publicly/i.test(founded) ? ` The company has been operating since ${founded}, which is a sign of experience — still, being an older company is no guarantee of quality, so do look at recent work.` : ""}${team && !/not publicly/i.test(team) ? ` The team size is stated as ${team}, which gives an idea of how many projects they can handle at once.` : ""}</p>`);
     if (services) paras.push(`<p><strong>Services in detail:</strong> ${name} offers ${services}. Every service has a different scope, so on the first call ask clearly what exactly your package includes, what will be charged separately and what you will have to arrange yourself. If a company hesitates to give the scope in writing, the risk of extra charges later is higher.</p>`);
-    paras.push(`<p><strong>Hiring process:</strong> In this category, a sound process usually ${cat.work}. When you talk to ${name}, confirm this process step by step — how many days each step will take, what update you will get at each step and who is responsible if there is a delay. Good companies keep the process clear from day one, so if the answers are vague, it is better to compare with another company.</p>`);
+    paras.push(`<p><strong>${procLabel}:</strong> In this category, a sound process usually ${cat.work}. When you talk to ${name}, confirm this process step by step — how many days each step will take, what update you will get at each step and who is responsible if there is a delay. Good companies keep the process clear from day one, so if the answers are vague, it is better to compare with another company.</p>`);
     paras.push(`<p><strong>Understanding the pricing:</strong> ${price && !/not publicly/i.test(price) ? `Their publicly listed price / minimum budget is <strong>${price}</strong>. ` : `Their exact price is not publicly listed, so you will need to ask for a quote. `}Here, ${cat.price}. Before paying any advance, get the total amount, taxes, payment milestones and refund or cancellation terms in a single written document.</p>`);
     if (highlights.length) paras.push(`<p><strong>Pros:</strong> ${highlights.join("; ")}. These points set them apart from other companies, but weigh each one against your own needs — paying extra for a feature you will not use is not money well spent.</p>`);
-    paras.push(`<p><strong>Before hiring:</strong> Before finalising ${name}, do verify ${cat.check}. ${about ? `Public information about the company says: ${about} ` : ""}Get quotes from two or three companies for the same scope and compare them, then choose the one that gives clear answers on scope, timeline and support.</p>`);
+    paras.push(`<p><strong>${beforeLabel}:</strong> Before finalising ${name}, do verify ${cat.check}. ${about ? `Public information about the company says: ${about} ` : ""}Get quotes from two or three companies for the same scope and compare them, then choose the one that gives clear answers on scope, timeline and support.</p>`);
     const block = `<h4>In detail — ${name}</h4>${paras.join("")}`;
     const at = body.indexOf("<h4>Full details</h4>");
     const newBody = at >= 0 ? body.slice(0, at) + block + body.slice(at) : body + block;
