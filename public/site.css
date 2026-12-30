@@ -1004,3 +1004,15 @@ body .article-layout:has(.vb-quick-wrap) .toc-card{display:block;position:sticky
  body .article-layout:has(.vb-quick-wrap) .toc-card{display:none}
  .container.vb-rail-layout>.toc-card{display:block;position:static;max-height:none;margin:0 0 1rem}
 }
+
+/* === Pack 752: rail + Archivo hardening (cache-busted via ?v=752) === */
+body h1,body h2,body h3,body h4,body .article-title,body .hero h1,body .brand strong,body .category-card strong{font-family:"Archivo","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:800;letter-spacing:-.01em}
+body .toc-card h2,body .site-footer h2{font-family:"IBM Plex Mono",ui-monospace,monospace}
+@media(min-width:1100px){
+ body .article-layout{display:grid;grid-template-columns:272px minmax(0,1fr);gap:1.6rem;width:min(1280px,calc(100% - 2rem));margin:0 auto;align-items:start}
+ body .article-layout>.toc-card{display:block;grid-column:1;grid-row:1;position:sticky;top:5.6rem;max-height:calc(100vh - 6.6rem);overflow:auto;background:#07332B;border:none;border-radius:18px;padding:1.1rem .8rem;color:#EAF0E8}
+ body .article-layout>article{grid-column:2;grid-row:1;min-width:0}
+ body .container.vb-rail-layout{display:grid;grid-template-columns:272px minmax(0,1fr);column-gap:1.6rem;align-items:start}
+ body .container.vb-rail-layout>*{grid-column:2;min-width:0}
+ body .container.vb-rail-layout>.toc-card{display:block;grid-column:1;grid-row:1/span 99;position:sticky;top:5.6rem;max-height:calc(100vh - 6.6rem);overflow:auto;background:#07332B;border:none;border-radius:18px;padding:1.1rem .8rem;color:#EAF0E8}
+}
