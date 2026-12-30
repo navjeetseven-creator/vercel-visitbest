@@ -405,10 +405,17 @@
   }
 })();
 
-/* Pack 754: mark 2-column label/value tables as detail tables */
-(function(){document.querySelectorAll("table:not(.vb710-table)").forEach(function(t){
+/* Pack 754+760: mark 2-column label/value tables as detail tables.
+   760: paid/featured markup (table.vb710-table, plain-text labels, no
+   <strong>) was excluded, so Pack 757's 52px serial rule squeezed its
+   label column and labels overlapped values (Auron Kochi screenshot).
+   Include every 2-col table whose first cells are short labels. */
+(function(){document.querySelectorAll("main table").forEach(function(t){
+  if(t.classList.contains("vb-quick-table"))return;
   var rows=t.querySelectorAll("tr");if(rows.length<3)return;
-  var ok=0;rows.forEach(function(r){var c=r.querySelectorAll("td,th");if(c.length===2&&c[0].querySelector("strong"))ok++;});
+  var ok=0;rows.forEach(function(r){var c=r.querySelectorAll("td,th");
+    if(c.length===2){var lab=c[0].textContent.trim();
+      if(lab&&lab.length<=32&&(c[0].querySelector("strong")||t.classList.contains("vb710-table")||!/\d{4}|@|https?:/.test(lab)))ok++;}});
   if(ok>=Math.ceil(rows.length*0.7))t.classList.add("vb-detail-table");
 });})();
 
@@ -741,5 +748,55 @@
     if(!ul||ul.tagName!=='UL')return;
     p.classList.add('vb-highlights-label');
     ul.classList.add('vb-highlights');
+  });
+})();
+
+/* Pack 760b: quick-table contact fill + email/website overflow guard.
+   Phone column was all "—" on Kochi: Auron phone lives in the paid
+   vb710 detail table (now classified vb-detail-table above) and in
+   tel: links with data-listing. Fill any —/empty Phone/Email/Website
+   cell from detail tables + tel links; published values only. */
+(function(){
+  var contacts={};
+  function norm(x){return (x||'').trim().toLowerCase().replace(/\s+/g,' ')}
+  document.querySelectorAll('table.vb-detail-table, table.vb710-table, figure.wp-block-table table').forEach(function(dt){
+    var name='',c={};
+    dt.querySelectorAll('tr').forEach(function(r){
+      var cells=r.querySelectorAll('td,th');if(cells.length!==2)return;
+      var k=norm(cells[0].textContent),v=cells[1];
+      if(/company|name|spa|brand|agency|clinic/.test(k)&&!name)name=norm(v.textContent);
+      if(/phone|mobile|call/.test(k)&&!/not published|not publicly/.test(norm(v.textContent)))c.phone=v.innerHTML;
+      if(/email/.test(k)&&!/not published|not publicly/.test(norm(v.textContent)))c.email=v.innerHTML;
+      if(/website|web|url/.test(k)&&!/not published|not publicly/.test(norm(v.textContent)))c.website=v.innerHTML;
+    });
+    if(name)contacts[name]=Object.assign(contacts[name]||{},c);
+  });
+  document.querySelectorAll('main a[href^="tel:"][data-listing]').forEach(function(a){
+    var name=norm(a.getAttribute('data-listing'));if(!name)return;
+    var c=contacts[name]=contacts[name]||{};
+    if(!c.phone)c.phone='<a href="'+a.getAttribute('href')+'">'+a.getAttribute('href').replace('tel:','')+'</a>';
+  });
+  document.querySelectorAll('table.vb-quick-table').forEach(function(table){
+    var ths=Array.from(table.querySelectorAll('thead th, tr:first-child th'));
+    var heads=ths.map(function(th){return norm(th.textContent)});
+    var idx={phone:heads.indexOf('phone'),email:heads.indexOf('email'),website:heads.indexOf('website')};
+    if(idx.phone<0&&idx.email<0&&idx.website<0)return;
+    table.querySelectorAll('tbody tr').forEach(function(r){
+      var cells=r.querySelectorAll('td');if(cells.length<2)return;
+      var nm=norm(cells[1].textContent);
+      var key=Object.keys(contacts).find(function(k){return nm===k||nm.indexOf(k.slice(0,18))>-1||k.indexOf(nm.slice(0,18))>-1});
+      if(!key)return;var c=contacts[key];
+      ['phone','email','website'].forEach(function(k){
+        if(idx[k]<0||!cells[idx[k]]||!c[k])return;
+        var cur=cells[idx[k]].textContent.trim();
+        if(cur==='—'||cur==='-'||cur===''){cells[idx[k]].innerHTML=c[k];cells[idx[k]].classList.add('vb-contact-cell');}
+      });
+    });
+    /* last column flexible: header dark bg reaches table edge */
+    var cols=table.querySelectorAll('colgroup col');
+    if(cols.length)cols[cols.length-1].style.width='auto';
+    table.querySelectorAll('td a[href^="mailto:"],td a[href^="http"]').forEach(function(a){
+      if(!a.title)a.title=a.textContent.trim();
+    });
   });
 })();

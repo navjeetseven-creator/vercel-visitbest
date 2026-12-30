@@ -1223,3 +1223,31 @@ html body ul.vb-highlights>li{flex:1 1 280px;background:#EAF0E8;border:1.5px sol
 html body ul.vb-highlights>li::before{content:"✓";position:absolute;left:12px;top:11px;width:20px;height:20px;border-radius:50%;background:#1a7f4b;color:#fff;font-weight:800;font-size:.8rem;line-height:20px;text-align:center}
 html body ul.vb-highlights>li:nth-child(3n+2){background:#FFF6D8;border-color:rgba(154,106,0,.4)}
 html body ul.vb-highlights>li:nth-child(3n){background:#FDECE4;border-color:rgba(217,58,43,.3)}
+
+/* === Pack 760: detail-table label/value overlap fix (owner Auron Kochi
+   screenshot: Company/Address/Services/Best For labels overlapped values).
+   Root cause: paid table.vb710-table had no detail CSS and Pack 757's
+   main-table 52px serial rule squeezed its label column. Lock every
+   detail variant: label 200px mono nowrap, value takes the rest. === */
+html body .vb710-tablewrap{border:2px solid #07332B;border-radius:18px;overflow:hidden;background:#fff;margin:18px 0}
+html body table.vb-detail-table,html body table.vb710-table,html body figure.wp-block-table table:not(.vb-quick-table){table-layout:fixed;width:100%;border-collapse:collapse;margin:0}
+html body table.vb-detail-table td,html body table.vb-detail-table th,html body table.vb710-table td,html body table.vb710-table th,html body figure.wp-block-table table:not(.vb-quick-table) td,html body figure.wp-block-table table:not(.vb-quick-table) th{padding:14px 18px;border-bottom:1px solid #D8DDD6;vertical-align:top;line-height:1.55;word-break:normal;overflow-wrap:break-word;hyphens:none;box-sizing:border-box}
+html body table.vb-detail-table tr:last-child td,html body table.vb710-table tr:last-child td,html body figure.wp-block-table table:not(.vb-quick-table) tr:last-child td{border-bottom:0}
+html body table.vb-detail-table tr:nth-child(even)>td,html body table.vb710-table tr:nth-child(even)>td,html body figure.wp-block-table table:not(.vb-quick-table) tr:nth-child(even)>td{background:#F7F6F1}
+html body main table.vb-detail-table td:first-child,html body main table.vb-detail-table th:first-child,html body main table.vb710-table td:first-child,html body main table.vb710-table th:first-child,html body main figure.wp-block-table table:not(.vb-quick-table) td:first-child,html body main figure.wp-block-table table:not(.vb-quick-table) th:first-child{width:200px;min-width:200px;max-width:200px;background:#EAF0E8!important;font-family:var(--vb-font-mono);font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#07332B;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html body main table.vb-detail-table td:last-child,html body main table.vb710-table td:last-child,html body main figure.wp-block-table table:not(.vb-quick-table) td:last-child{width:auto;min-width:0;font-family:var(--vb-font-body);font-size:1.03rem;color:#333A35}
+html body table.vb710-table td a{font-weight:700;color:#07332B;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+@media(max-width:640px){
+ html body table.vb-detail-table,html body table.vb710-table,html body figure.wp-block-table table:not(.vb-quick-table){table-layout:auto}
+ html body table.vb-detail-table tr,html body table.vb710-table tr,html body figure.wp-block-table table:not(.vb-quick-table) tr{display:block;border-bottom:1px solid #D8DDD6}
+ html body table.vb-detail-table td,html body table.vb710-table td,html body figure.wp-block-table table:not(.vb-quick-table) td{display:block;width:auto;min-width:0;max-width:none;border-bottom:0;padding:8px 16px}
+ html body main table.vb-detail-table td:first-child,html body main table.vb710-table td:first-child,html body main figure.wp-block-table table:not(.vb-quick-table) td:first-child{width:auto;min-width:0;max-width:none;white-space:normal;padding-bottom:2px}
+}
+
+/* Pack 760b: quick-table email/website overflow + header full width.
+   Long emails (nowrap keep-all from 759) overflowed into Website column
+   and past the border; header dark bg ended short of the table edge. */
+html body table.vb-quick-table thead,html body table.vb-quick-table thead tr{background:#07332B}
+html body table.vb-quick-table td.vb-contact-cell,html body table.vb-quick-table td:has(>a[href^="mailto:"]),html body table.vb-quick-table td:has(>a[href^="http"]){overflow:hidden;max-width:0;text-overflow:ellipsis;white-space:nowrap}
+html body table.vb-quick-table td a[href^="mailto:"],html body table.vb-quick-table td a[href^="http"]{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;word-break:normal}
+html body table.vb-quick-table td a[href^="tel:"]{white-space:nowrap}
