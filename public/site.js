@@ -766,7 +766,7 @@
       var k=norm(cells[0].textContent),v=cells[1];
       if(/company|name|spa|brand|agency|clinic/.test(k)&&!name)name=norm(v.textContent);
       if(/phone|mobile|call/.test(k)&&!/not published|not publicly/.test(norm(v.textContent)))c.phone=v.innerHTML;
-      if(/email/.test(k)&&!/not published|not publicly/.test(norm(v.textContent)))c.email=v.innerHTML;
+      if(/email/.test(k)&&!/not published|not publicly/.test(norm(v.textContent))){var cf=v.querySelector('[data-cfemail]');if(cf){var hex=cf.getAttribute('data-cfemail'),key=parseInt(hex.slice(0,2),16),dec='';for(var j=2;j<hex.length;j+=2)dec+=String.fromCharCode(parseInt(hex.slice(j,j+2),16)^key);c.email='<a href="mailto:'+dec+'">'+dec+'</a>'}else c.email=v.innerHTML}
       if(/website|web|url/.test(k)&&!/not published|not publicly/.test(norm(v.textContent)))c.website=v.innerHTML;
     });
     if(name)contacts[name]=Object.assign(contacts[name]||{},c);
@@ -798,5 +798,94 @@
     table.querySelectorAll('td a[href^="mailto:"],td a[href^="http"]').forEach(function(a){
       if(!a.title)a.title=a.textContent.trim();
     });
+  });
+})();
+
+/* Pack 761 render-fix: inline-style lock (beats any cascade/inline
+   <style> in paid blocks) + robust quick contact fill by anchor slug,
+   heading id, data-listing and row order. Runs last. */
+(function(){
+  function norm(x){return (x||'').trim().toLowerCase().replace(/\s+/g,' ')}
+  function slug(x){return norm(x).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+  /* 1) Detail tables: classify + colgroup + inline label width */
+  var detailTables=[];
+  document.querySelectorAll('main table').forEach(function(t){
+    if(t.classList.contains('vb-quick-table'))return;
+    var rows=Array.from(t.querySelectorAll('tr'));if(rows.length<3)return;
+    var two=rows.filter(function(r){return r.querySelectorAll('td,th').length===2}).length;
+    if(two<Math.ceil(rows.length*0.7))return;
+    t.classList.add('vb-detail-table');detailTables.push(t);
+    t.style.setProperty('table-layout','fixed','important');
+    t.style.setProperty('width','100%','important');
+    t.style.setProperty('min-width','0','important');
+    var cg=t.querySelector('colgroup');if(cg)cg.remove();
+    cg=document.createElement('colgroup');
+    var c1=document.createElement('col');c1.style.width='200px';
+    var c2=document.createElement('col');c2.style.width='auto';
+    cg.appendChild(c1);cg.appendChild(c2);t.insertBefore(cg,t.firstChild);
+    rows.forEach(function(r){
+      var cells=r.querySelectorAll('td,th');if(cells.length!==2)return;
+      cells[0].style.setProperty('width','200px','important');
+      cells[0].style.setProperty('min-width','200px','important');
+      cells[0].style.setProperty('max-width','200px','important');
+      cells[1].style.setProperty('min-width','0','important');
+      cells[1].style.setProperty('white-space','normal','important');
+    });
+    var wrap=t.closest('.vb710-tablewrap,.table-scroll,.vb-quick-wrap');
+    if(wrap)wrap.style.setProperty('overflow-x','auto','important');
+  });
+  /* 2) Contacts keyed by name, slug and preceding heading id */
+  var contacts={};
+  function put(key,c){if(!key)return;contacts[key]=Object.assign(contacts[key]||{},c)}
+  detailTables.forEach(function(dt){
+    var name='',c={};
+    dt.querySelectorAll('tr').forEach(function(r){
+      var cells=r.querySelectorAll('td,th');if(cells.length!==2)return;
+      var k=norm(cells[0].textContent).replace(/^[^a-z]+/,''),v=cells[1];
+      if(/^(company|name|spa|brand|agency|clinic)/.test(k)&&!name)name=norm(v.textContent);
+      if(/phone|mobile|call/.test(k)&&!/not published|not publicly/.test(norm(v.textContent)))c.phone=v.innerHTML;
+      if(/email/.test(k)&&!/not published|not publicly/.test(norm(v.textContent))){var cf=v.querySelector('[data-cfemail]');if(cf){var hex=cf.getAttribute('data-cfemail'),key=parseInt(hex.slice(0,2),16),dec='';for(var j=2;j<hex.length;j+=2)dec+=String.fromCharCode(parseInt(hex.slice(j,j+2),16)^key);c.email='<a href="mailto:'+dec+'">'+dec+'</a>'}else c.email=v.innerHTML}
+      if(/website|web|url/.test(k)&&!/not published|not publicly/.test(norm(v.textContent)))c.website=v.innerHTML;
+    });
+    put(name,c);put(slug(name),c);
+    var el=dt,head=null;
+    while(el&&!head){el=el.previousElementSibling;
+      if(el){head=el.matches&&el.matches('h2,h3,h4')?el:el.querySelector&&el.querySelector('h2,h3,h4')}}
+    if(head&&head.id)put(head.id,c);
+    dt.setAttribute('data-vb761-name',name);
+  });
+  document.querySelectorAll('main a[data-listing]').forEach(function(a){
+    var name=norm(a.getAttribute('data-listing')),href=a.getAttribute('href')||'';
+    var c={};
+    if(href.indexOf('tel:')===0)c.phone='<a href="'+href+'">'+href.replace('tel:','')+'</a>';
+    if(href.indexOf('mailto:')===0)c.email='<a href="'+href+'">'+href.replace('mailto:','')+'</a>';
+    if(/website_click/.test(a.getAttribute('data-ga')||''))c.website='<a href="'+href+'" target="_blank" rel="noopener">'+a.textContent.trim()+'</a>';
+    put(name,c);put(slug(name),c);
+  });
+  /* 3) Fill quick rows: anchor slug -> name -> prefix -> order */
+  document.querySelectorAll('table.vb-quick-table').forEach(function(table){
+    var ths=Array.from(table.querySelectorAll('thead th, tr:first-child th'));
+    var heads=ths.map(function(th){return norm(th.textContent)});
+    var idx={phone:heads.indexOf('phone'),email:heads.indexOf('email'),website:heads.indexOf('website')};
+    var cols=table.querySelectorAll('colgroup col');
+    if(cols.length&&cols[cols.length-1].style.width==='auto')cols[cols.length-1].style.width='190px';
+    table.querySelectorAll('tbody tr').forEach(function(r,i){
+      var cells=r.querySelectorAll('td');if(cells.length<2)return;
+      var link=cells[1].querySelector('a[href^="#"]');
+      var anchor=link?(link.getAttribute('href')||'').slice(1):'';
+      var nm=norm(cells[1].textContent);
+      var c=contacts[anchor]||contacts[nm]||contacts[slug(nm)];
+      if(!c){var key=Object.keys(contacts).find(function(k){return k.length>4&&(nm.indexOf(k.slice(0,18))>-1||k.indexOf(nm.slice(0,18))>-1)});c=key?contacts[key]:null}
+      if(!c&&detailTables[i]){var dn=detailTables[i].getAttribute('data-vb761-name');c=contacts[dn]}
+      if(!c)return;
+      ['phone','email','website'].forEach(function(k){
+        if(idx[k]<0||!cells[idx[k]]||!c[k])return;
+        var cur=cells[idx[k]].textContent.trim();
+        if(cur==='—'||cur==='-'||cur===''||/\[email/i.test(cur)||/not published/i.test(cur)&&k!=='email'){
+          cells[idx[k]].innerHTML=c[k];cells[idx[k]].classList.add('vb-contact-cell');
+        }
+      });
+    });
+    table.querySelectorAll('td a').forEach(function(a){if(!a.title)a.title=a.textContent.trim()});
   });
 })();
