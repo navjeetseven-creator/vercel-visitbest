@@ -741,10 +741,15 @@ function renderPage({ title, description, canonical = "/", body, currentPath = "
   // 12 Dec). Lazy loader kept for below-fold in-content units.
   const adLazy = `<script>(function(){var push=function(el){if(el.dataset.vbPushed)return;el.dataset.vbPushed="1";(window.adsbygoogle=window.adsbygoogle||[]).push({});};var lazy=document.querySelectorAll("ins.adsbygoogle[data-vb-lazy]");if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){push(e.target);io.unobserve(e.target);}});},{rootMargin:"600px 0px"});lazy.forEach(function(el){io.observe(el);});}else{lazy.forEach(push);}})();</script>`;
   const adsenseTag = `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6008816938247526" crossorigin="anonymous"></script>`;
+  // Pack 749: every template family gets note/fact cards. Pages rendered
+  // outside renderArticle (homepage, business profiles, reality, education,
+  // bus, list polls) receive them here, appended after the body content.
+  const vbNotesFallback = body.includes("vb-notes") ? "" : vbDesignNotes(body, "", canonical);
+  const bodyWithNotes = vbNotesFallback ? `${body}<div class="container">${vbNotesFallback}</div>` : body;
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="${escapeHtml(robots)}"><meta property="og:type" content="website"><meta property="og:site_name" content="VisitBest"><meta property="og:url" content="${canonicalUrl}"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="stylesheet" href="/site.css">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${body}</main>${renderFooter()}${adLazy}<script src="/site.js" defer></script></body></html>`;
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="stylesheet" href="/site.css">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js" defer></script></body></html>`;
 }
 
 function breadcrumbs(items) {
@@ -871,29 +876,74 @@ function placeBuyCtas(html, slug = "") {
   return out;
 }
 
-// Pack 748 (30 Dec 2026): colorful design system — auto note/fact cards
-// generated ONLY from data already present in the article HTML (listing
-// count, price range, phone count). No invented facts.
-function vbDesignNotes(html, category = "") {
+// Pack 749 (30 Dec 2026): note/fact cards on ALL template families.
+// Pack 748 only triggered on numbered-H2 articles, so directory guides
+// (listings as H3), reality, guest-post, business profiles and homepage
+// got zero cards. Cards are generated ONLY from data already present in
+// the page HTML (counts, prices, phones, poll options). No invented facts.
+function vbDesignNotes(html, category = "", slug = "") {
   const text = String(html || "");
-  const numbered = [...text.matchAll(/<h2[^>]*>\s*(?:\d+)[.)]\s/gi)].length;
+  const path = String(slug || "");
+  if (/(^|\/)(search|404|privacy-policy|dmca|terms|contact-us|about|about-us)(\/|$)/.test(path)) return "";
+  if (text.length < 2500) return "";
+  const numbered = [...text.matchAll(/<h[23][^>]*>\s*(?:\d+)[.)]\s/gi)].length;
+  const h3s = [...text.matchAll(/<h3[\s>]/gi)].length;
+  const brandBlocks = [...text.matchAll(/class="brand-block"/gi)].length;
+  const pollOptions = [...text.matchAll(/data-vote=/gi)].length;
+  const factRows = [...text.matchAll(/<dt>/gi)].length;
   const prices = [...text.matchAll(/₹\s?([\d,]{3,})/g)].map((m) => Number(m[1].replace(/,/g, ""))).filter((n) => n >= 100 && n <= 10000000);
   const phones = [...text.matchAll(/href="tel:/gi)].length;
+  const recCount = [...text.matchAll(/VisitBest recommendation/gi)].length;
+  const isPoll = /voting|contestants|eviction|bigg-boss|pinoy|tally|finale|winner-list|reality/i.test(path) && /Open Poll/i.test(text);
+  const isBusiness = /(^|\/)business\//.test(path);
+  const isHome = path === "" || path === "/";
+  const isGuestPost = /guest-post/.test(path);
+  const isEvent = /event/.test(path);
+  const options = Math.max(numbered, brandBlocks, recCount);
+  const priceBit = prices.length >= 2 && Math.min(...prices) !== Math.max(...prices)
+    ? ` Prices mentioned on this page range from <span class="vb-spec">₹${Math.min(...prices).toLocaleString("en-IN")}</span> to <span class="vb-spec">₹${Math.max(...prices).toLocaleString("en-IN")}</span> — always re-check the current price before you decide.` : "";
   const cards = [];
-  if (numbered >= 3) {
-    const priceBit = prices.length >= 2 ? ` Prices mentioned in this guide range from <span class="vb-spec">₹${Math.min(...prices).toLocaleString("en-IN")}</span> to <span class="vb-spec">₹${Math.max(...prices).toLocaleString("en-IN")}</span> — always re-check the live price before you decide.` : "";
-    cards.push(`<div class="vb-note vb-note--fact"><h3><span class="vb-note-icon" aria-hidden="true">?</span>Did you know?</h3><p>This guide compares <span class="vb-spec">${numbered} options</span> side by side${category ? ` in ${escapeHtml(category)}` : ""}, so you can shortlist by budget, location and features instead of visiting each one separately.${priceBit}</p></div>`);
+  // Interesting fact
+  if (isPoll) {
+    cards.push(`<div class="vb-note vb-note--fact"><h3><span class="vb-note-icon" aria-hidden="true">?</span>Did you know?</h3><p>${pollOptions >= 3 ? `The Open Poll on this page lists <span class="vb-spec">${pollOptions} options</span>. ` : ""}Open Polls on VisitBest measure audience sentiment only — they are not official voting and they do not decide any show result.</p></div>`);
+  } else if (options >= 3) {
+    cards.push(`<div class="vb-note vb-note--fact"><h3><span class="vb-note-icon" aria-hidden="true">?</span>Did you know?</h3><p>This guide compares <span class="vb-spec">${options} options</span> side by side${category ? ` in ${escapeHtml(category)}` : ""}, so you can shortlist by budget, location and features instead of visiting each one separately.${priceBit}</p></div>`);
+  } else if (isBusiness && factRows >= 2) {
+    cards.push(`<div class="vb-note vb-note--fact"><h3><span class="vb-note-icon" aria-hidden="true">?</span>Did you know?</h3><p>This profile summarises <span class="vb-spec">${factRows} key facts</span> about the business in the sidebar, with contact details where publicly listed.${priceBit}</p></div>`);
+  } else if (h3s >= 3) {
+    cards.push(`<div class="vb-note vb-note--fact"><h3><span class="vb-note-icon" aria-hidden="true">?</span>Did you know?</h3><p>This page covers <span class="vb-spec">${h3s} detailed sections</span> — use the contents links above to jump straight to the part you need.${priceBit}</p></div>`);
+  } else {
+    cards.push(`<div class="vb-note vb-note--fact"><h3><span class="vb-note-icon" aria-hidden="true">?</span>Did you know?</h3><p>VisitBest guides are built from publicly listed information and updated as details change.${priceBit}</p></div>`);
   }
+  // Quick tip
   if (phones >= 3) {
-    cards.push(`<div class="vb-note vb-note--tip"><h3><span class="vb-note-icon" aria-hidden="true">💡</span>Quick tip</h3><p><span class="vb-spec">${phones} listings</span> here show a public phone number. Call your top 2–3 picks first and confirm current pricing and availability — listings that respond clearly on call usually serve better in person too.</p></div>`);
-  } else if (numbered >= 3) {
+    cards.push(`<div class="vb-note vb-note--tip"><h3><span class="vb-note-icon" aria-hidden="true">💡</span>Quick tip</h3><p><span class="vb-spec">${phones} listings</span> here show a public phone number. Call your top 2–3 picks first and confirm current pricing and availability ${isEvent ? "before booking" : "before you commit"} — listings that respond clearly on call usually serve better in person too.</p></div>`);
+  } else if (isPoll) {
+    cards.push(`<div class="vb-note vb-note--tip"><h3><span class="vb-note-icon" aria-hidden="true">💡</span>Quick tip</h3><p>Check the updated date at the top of this page first — standings, nominations and evictions can change with every episode, and the newest update is always at the top.</p></div>`);
+  } else if (isGuestPost) {
+    cards.push(`<div class="vb-note vb-note--tip"><h3><span class="vb-note-icon" aria-hidden="true">💡</span>Quick tip</h3><p>Write to <a href="mailto:visitbest10@gmail.com">visitbest10@gmail.com</a> with your business name, city and the guide you want to feature in — that one email is enough to start.</p></div>`);
+  } else if (isHome) {
+    cards.push(`<div class="vb-note vb-note--tip"><h3><span class="vb-note-icon" aria-hidden="true">💡</span>Quick tip</h3><p>Use the header menu groups — Reality Shows, Education, Businesses, Pharma, Technology and Lifestyle — to jump straight to a category instead of scrolling the whole homepage.</p></div>`);
+  } else if (options >= 3) {
     cards.push(`<div class="vb-note vb-note--tip"><h3><span class="vb-note-icon" aria-hidden="true">💡</span>Quick tip</h3><p>Start with the top 3 picks in the quick-answer table, then read their full cards below. Most readers find their match in the first three — the rest of the list is for specific budgets and preferences.</p></div>`);
+  } else {
+    cards.push(`<div class="vb-note vb-note--tip"><h3><span class="vb-note-icon" aria-hidden="true">💡</span>Quick tip</h3><p>Shortlist 2–3 options that fit your budget and location, then verify the details directly with each one ${isEvent ? "before booking" : "before you commit"}.</p></div>`);
   }
-  if (numbered >= 3) {
-    cards.push(`<div class="vb-note vb-note--watch"><h3><span class="vb-note-icon" aria-hidden="true">!</span>Watch out</h3><p>Prices, offers, timings and contact details change often. Treat every number in this guide as a starting point and verify it on the official website or a quick call before paying or travelling.</p></div>`);
+  // Watch out
+  if (isPoll) {
+    cards.push(`<div class="vb-note vb-note--watch"><h3><span class="vb-note-icon" aria-hidden="true">!</span>Watch out</h3><p>Episode results, voting windows and eviction news change fast, and social media often reports rumours as facts. Verify official voting and results only on the broadcaster's own channels.</p></div>`);
+  } else {
+    cards.push(`<div class="vb-note vb-note--watch"><h3><span class="vb-note-icon" aria-hidden="true">!</span>Watch out</h3><p>Prices, offers, timings and contact details change often. Treat every number on this page as a starting point and verify it on the official website or a quick call before paying or travelling.</p></div>`);
+  }
+  // Editor's note
+  if (isPoll) {
+    cards.push(`<div class="vb-note vb-note--editor"><h3><span class="vb-note-icon" aria-hidden="true">VB</span>Editor's note</h3><p>VisitBest is not affiliated with any broadcaster, production house or streaming platform. Open Polls record audience sentiment only; unconfirmed reports are labelled as reported.</p></div>`);
+  } else if (isBusiness) {
+    cards.push(`<div class="vb-note vb-note--editor"><h3><span class="vb-note-icon" aria-hidden="true">VB</span>Editor's note</h3><p>This profile is built from publicly listed information. If this is your business and a detail is wrong or missing, email <a href="mailto:visitbest10@gmail.com">visitbest10@gmail.com</a> and we will update it.</p></div>`);
+  } else {
     cards.push(`<div class="vb-note vb-note--editor"><h3><span class="vb-note-icon" aria-hidden="true">VB</span>Editor's note</h3><p>VisitBest rankings are editorial, based on public information, listed features and reader usefulness. Businesses cannot buy a rank in this list; sponsored placements, where they exist, are labelled.</p></div>`);
   }
-  return cards.length ? `<section class="vb-notes" aria-label="Notes and interesting facts">${cards.join("")}</section>` : "";
+  return `<section class="vb-notes" aria-label="Notes and interesting facts">${cards.join("")}</section>`;
 }
 function vbContentsPills(headings) {
   const top = (headings || []).filter((h) => h.level === 2).slice(0, 12);
@@ -905,10 +955,13 @@ function vbClosingCta() {
 }
 function vbGoodWatch(html) {
   let out = String(html || "");
-  out = out.replace(/<h3([^>]*)>\s*(Highlights|Pros|Advantages|What we like)\s*<\/h3>\s*<ul>([\s\S]*?)<\/ul>/gi,
-    (m, attrs, label, items) => `<div class="vb-good"><h3>✓ Good — ${label}</h3><ul>${items}</ul></div>`);
-  out = out.replace(/<h3([^>]*)>\s*(Cons|Disadvantages|Watch out|Limitations|What to watch)\s*<\/h3>\s*<ul>([\s\S]*?)<\/ul>/gi,
-    (m, attrs, label, items) => `<div class="vb-watch"><h3>− Watch — ${label}</h3><ul>${items}</ul></div>`);
+  out = out.replace(/<h([34])([^>]*)>\s*(Highlights|Pros|Advantages|What we like|Strengths)\s*<\/h\1>\s*<ul>([\s\S]*?)<\/ul>/gi,
+    (m, lvl, attrs, label, items) => `<div class="vb-good"><h3>✓ Good — ${label}</h3><ul>${items}</ul></div>`);
+  out = out.replace(/<h([34])([^>]*)>\s*(Cons|Disadvantages|Watch out|Limitations|What to watch|Weaknesses)\s*<\/h\1>\s*<ul>([\s\S]*?)<\/ul>/gi,
+    (m, lvl, attrs, label, items) => `<div class="vb-watch"><h3>− Watch — ${label}</h3><ul>${items}</ul></div>`);
+  // Pack 749: directory recommendation blockquotes render as GOOD boxes.
+  out = out.replace(/<blockquote[^>]*>\s*<p>\s*(?:<strong>)?\s*(VisitBest recommendation|Key point)\s*:?\s*(?:<\/strong>)?\s*([\s\S]*?)<\/p>\s*<\/blockquote>/gi,
+    (m, label, rest) => `<div class="vb-good"><h3>✓ Good — ${label}</h3><p>${rest}</p></div>`);
   return out;
 }
 
@@ -922,7 +975,7 @@ function renderArticle({ slug, title, summary, html, datePublished, dateModified
   const figureImage = image ? (typeof image === "string" ? { src: image } : image) : null;
   const figure = figureImage && figureImage.src ? `<figure class="article-figure"><img src="${figureImage.src}" alt="${escapeHtml(figureImage.alt || titleText)}" loading="eager" decoding="async">${figureImage.credit ? `<figcaption>${escapeHtml(figureImage.credit)}${figureImage.sourcePage ? ` · <a href="${figureImage.sourcePage}" rel="nofollow noopener" target="_blank">Image source</a>` : ""}</figcaption>` : ""}</figure>` : "";
   const related = renderRelated(relatedEntries(slug, category));
-  const body = `${breadcrumbs([{ href: categoryHref, label: category || "Guide" }, { label: titleText }])}<div class="article-layout"><article class="article-card"><p class="eyebrow">${escapeHtml(category || "VisitBest")} guide</p><h1 class="article-title">${escapeHtml(titleText)}</h1><p class="article-dek">${escapeHtml(description)}</p>${meta}${vbContentsPills(prepared.headings)}${renderMobileToc(prepared.headings)}${figure}${vbDesignNotes(prepared.html, category)}${renderAdBanner("intro")}<div class="prose">${prepared.html}</div>${vbClosingCta()}${renderAdBanner("outro")}${renderAuthor()}${related}</article>${renderToc(prepared.headings)}</div>`;
+  const body = `${breadcrumbs([{ href: categoryHref, label: category || "Guide" }, { label: titleText }])}<div class="article-layout"><article class="article-card"><p class="eyebrow">${escapeHtml(category || "VisitBest")} guide</p><h1 class="article-title">${escapeHtml(titleText)}</h1><p class="article-dek">${escapeHtml(description)}</p>${meta}${vbContentsPills(prepared.headings)}${renderMobileToc(prepared.headings)}${figure}${vbDesignNotes(prepared.html, category, slug)}${renderAdBanner("intro")}<div class="prose">${prepared.html}</div>${vbClosingCta()}${renderAdBanner("outro")}${renderAuthor()}${related}</article>${renderToc(prepared.headings)}</div>`;
   return renderPage({ title: titleText, description, canonical, currentPath: canonical, body, schema: articleSchema, image, ogImage });
 }
 
