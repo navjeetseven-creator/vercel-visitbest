@@ -9,6 +9,27 @@
     });
   }
 
+// Pack 753: repair server rail when malformed article body HTML (stray
+  // </section>/extra </div> in old posts) closes .article-layout early and
+  // leaves aside.toc-card as a sibling below the article (Kochi event guide).
+  (function repairServerRail() {
+    var layout = document.querySelector('.article-layout');
+    var aside = document.querySelector('aside.toc-card');
+    if (!layout || !aside || layout.contains(aside)) return;
+    var article = layout.querySelector(':scope > article');
+    // Move stray siblings between layout and aside (closing CTA, ad outro,
+    // related guides) back inside the article so they keep article width.
+    if (article) {
+      var node = layout.nextElementSibling;
+      while (node && node !== aside) {
+        var next = node.nextElementSibling;
+        article.appendChild(node);
+        node = next;
+      }
+    }
+    layout.appendChild(aside);
+  })();
+
   // Pack 751: auto left contents rail for pages without a server TOC
   // (reality/poll, category archives, hubs). Homepage/search skipped.
   (function buildAutoRail() {

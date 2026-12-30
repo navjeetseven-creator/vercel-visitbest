@@ -1016,3 +1016,26 @@ body .toc-card h2,body .site-footer h2{font-family:"IBM Plex Mono",ui-monospace,
  body .container.vb-rail-layout>*{grid-column:2;min-width:0}
  body .container.vb-rail-layout>.toc-card{display:block;grid-column:1;grid-row:1/span 99;position:sticky;top:5.6rem;max-height:calc(100vh - 6.6rem);overflow:auto;background:#07332B;border:none;border-radius:18px;padding:1.1rem .8rem;color:#EAF0E8}
 }
+
+/* === Pack 753: directory rail visible left + homepage hero contrast === */
+/* Hero: Pack751 h1 colour rule (#111512) overrode .hero h1 white at equal
+   specificity, leaving dark text on the dark-green hero. */
+body .hero h1{color:#FAF9F4}
+body .hero p:not(.eyebrow){color:#EAF0E8}
+body .hero .eyebrow{color:#F2C230}
+/* Rail: VB670 inline <style> .article-layout:has(.vb-quick-wrap) (0,2,0)
+   beat Pack752 body .article-layout (0,1,1), keeping 1fr/280px columns.
+   html body prefix (0,2,2) wins; rail left 272px, article right. */
+@media(min-width:1100px){
+ html body .article-layout,html body .article-layout:has(.vb-quick-wrap){display:grid;grid-template-columns:272px minmax(0,1fr);gap:1.6rem;width:min(1280px,calc(100% - 2rem));margin:0 auto;align-items:start}
+ html body .article-layout>.toc-card,html body .article-layout:has(.vb-quick-wrap)>.toc-card{display:block;grid-column:1;grid-row:1;position:sticky;top:5.6rem;max-height:calc(100vh - 6.6rem);overflow:auto;background:#07332B;border:none;border-radius:18px;padding:1.1rem .8rem;color:#EAF0E8}
+ html body .article-layout>article{grid-column:2;grid-row:1;min-width:0}
+}
+@media(max-width:1099px){
+ html body .article-layout,html body .article-layout:has(.vb-quick-wrap){grid-template-columns:minmax(0,1fr)}
+ html body .article-layout>.toc-card{grid-column:1;grid-row:auto;order:-1;position:static;max-height:none}
+ html body .article-layout>article{grid-column:1;grid-row:auto}
+}
+@media(max-width:768px){
+ html body .article-layout>.toc-card{display:none}
+}
