@@ -1909,3 +1909,57 @@ if(/species|animals|birds|fish|trees|flowers|hospitals/.test(slug)){
  var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fit787,150);});
  window.addEventListener('load',fit787);
 }catch(e){}})();
+
+/* Pack789 amend (owner anime screenshot "no side bar designing bakwas"):
+   entertainment/guide pages par proper left sticky rail. Server toc
+   kabhi article ke andar / layout ke bahar reh jata hai aur upar crammed
+   strip ban jata hai; use layout ka pehla child banao, duplicate TOC
+   strip hatao, Related box article ke end me rakho (rail ki jagah nahi).
+   Reality full-stretch (784) untouched, poll/debate untouched. */
+(function(){try{
+ if(document.body.classList.contains('vb-reality-full'))return;
+ var slug=location.pathname;
+ if(/(bigg-boss|pinoy-big-brother|indian-idol|big-brother|star-academy|the-traitors|love-island|survivor|masterchef)/i.test(slug)||document.querySelector('.bb-page'))return;
+ var layout=document.querySelector('.article-layout');
+ var article=layout?layout.querySelector(':scope > article'):document.querySelector('main article');
+ if(!layout||!article)return;
+ var tocs=Array.from(document.querySelectorAll('aside.toc-card,.toc-card'));
+ var rail=tocs[0]||null;
+ /* duplicate toc-cards / crammed in-article TOC strips hatao */
+ tocs.slice(1).forEach(function(el){el.remove();});
+ article.querySelectorAll('nav,div,section,aside').forEach(function(el){
+   if(el===rail||el.closest('.toc-card')||el.classList.contains('toc-mobile'))return;
+   var t=(el.textContent||'').replace(/\s+/g,' ').trim();
+   if(/^in this guide\b/i.test(t)&&el.querySelectorAll('a[href^="#"]').length>=3&&t.length<1200)el.remove();
+ });
+ if(!rail){
+   var heads=Array.from(article.querySelectorAll('h2')).filter(function(h){return h.textContent.trim().length>2;}).slice(0,18);
+   if(heads.length<3)return;
+   heads.forEach(function(h,i){if(!h.id)h.id='vb789-sec-'+i;});
+   rail=document.createElement('aside');rail.className='toc-card vb-rail-auto';
+   rail.innerHTML='<h2>In this guide</h2><nav aria-label="Table of contents"></nav>';
+   var nav=rail.querySelector('nav');
+   heads.forEach(function(h){var a=document.createElement('a');a.href='#'+h.id;a.dataset.level='2';a.textContent=h.textContent.trim();nav.appendChild(a);});
+ }
+ /* rail hamesha layout ka pehla child = left column */
+ if(rail.parentElement!==layout||layout.firstElementChild!==rail)layout.insertBefore(rail,layout.firstChild);
+ rail.classList.add('vb-rail-proper');
+ /* Related guides rail column me nahi, article end me */
+ document.querySelectorAll('main .related,main [class*="related"]').forEach(function(el){
+   if(el.closest('article')||el.closest('.toc-card'))return;
+   if(el.querySelector('a'))article.appendChild(el);
+ });
+ /* mobile TOC na ho to rail links se banao (ek hi TOC mobile par) */
+ if(!document.querySelector('details.toc-mobile')){
+   var links=Array.from(rail.querySelectorAll('a[href^="#"]'));
+   if(links.length>=3){
+     var det=document.createElement('details');det.className='toc-mobile';
+     det.innerHTML='<summary>In this guide</summary><nav aria-label="Table of contents"></nav>';
+     var mnav=det.querySelector('nav');
+     links.forEach(function(a){var c=a.cloneNode(true);c.classList.remove('is-active');mnav.appendChild(c);});
+     var meta=article.querySelector('.article-meta');
+     if(meta)meta.insertAdjacentElement('afterend',det);else article.insertBefore(det,article.firstChild);
+     document.body.classList.add('vb-has-toc-mobile');
+   }
+ }
+}catch(e){}})();
