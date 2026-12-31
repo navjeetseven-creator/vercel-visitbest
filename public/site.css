@@ -1610,3 +1610,18 @@ html body.vb-reality790 main p{max-width:72ch}
  html body.vb-reality790 main table.vb-poll-table790 td.vb-poll-option790{min-width:180px!important}
  html body.vb-reality790 td.vb-poll-option790 strong{max-width:100px!important}
 }
+
+/* Pack792 anime rail + Zen captions/glance rendered fix */
+@media(min-width:1100px){
+ html body.vb792-guide .vb792-layout{display:grid!important;grid-template-columns:272px minmax(0,1fr)!important;gap:28px!important;align-items:start!important}
+ html body.vb792-guide .vb792-rail{position:sticky!important;top:96px!important;grid-column:1!important;background:#07332B!important;border-radius:18px!important;padding:18px 14px!important;max-height:calc(100vh - 120px)!important;overflow:auto!important;width:auto!important}
+ html body.vb792-guide .vb792-layout>article,.vb792-layout>div{grid-column:2!important;min-width:0!important}
+}
+html body.vb792-guide .vb792-rail h2,html body.vb792-guide .vb792-rail .toc-title{color:#F2C230!important;font-family:var(--vb-font-mono,monospace)!important;font-size:.78rem!important;letter-spacing:.16em!important;text-transform:uppercase!important;margin:0 0 10px!important}
+html body.vb792-guide .vb792-rail nav{display:flex!important;flex-direction:column!important;gap:2px!important}
+html body.vb792-guide .vb792-rail a{display:block!important;color:#fff!important;text-transform:none!important;white-space:normal!important;padding:10px 14px!important;border-radius:12px!important;line-height:1.4!important}
+html body.vb792-guide .vb792-rail a.is-active,html body.vb792-guide .vb792-rail a.active{background:#F2C230!important;color:#07332B!important;font-weight:700!important}
+@media(max-width:1099px){html body.vb792-guide .vb792-rail{display:none!important}}
+html body.vb-reality792 main table.vb-poll-table790 figcaption,html body.vb-reality792 main table.vb-poll-table790 .vb-pictured,html body.vb-reality792 main table.vb-poll-table790 [class*="caption"]{display:none!important}
+html body.vb-reality792 td.vb-poll-option790 strong{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;max-width:170px!important}
+html body.vb-reality792 .vb-glance790{display:flex!important;flex-wrap:wrap!important;gap:8px!important;align-items:center!important;min-height:0!important}
