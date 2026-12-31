@@ -2189,3 +2189,65 @@ if(/species|animals|birds|fish|trees|flowers|hospitals/.test(slug)){
  window.addEventListener('load',fix793);
  setTimeout(fix793,500);
 }catch(e){}})();
+
+
+/* Pack794 anime rail: direct id, breadcrumbs/auto-rail se bahar, malformed
+   layout repair, inline !important guard late scripts ke against. */
+(function(){try{
+ var slug=location.pathname;
+ if(document.querySelector('.bb-page')||/(bigg-boss|pinoy-big-brother|indian-idol|big-brother|star-academy|the-traitors|love-island|survivor|masterchef)/i.test(slug))return;
+ function fix794(){
+  var main=document.querySelector('main');if(!main)return;
+  var article=main.querySelector('.article-layout>article')||main.querySelector('article');if(!article)return;
+  var layout=article.closest('.article-layout');
+  if(!layout){layout=document.createElement('div');layout.className='article-layout';article.parentNode.insertBefore(layout,article);layout.appendChild(article);}
+  layout.classList.add('vb794-layout');layout.classList.remove('vb-rail-layout');
+  var rail=document.getElementById('vb-guide-rail')||main.querySelector('aside.toc-card')||main.querySelector('.toc-card:not(.toc-mobile)');
+  if(!rail){
+   var heads=Array.from(article.querySelectorAll('h2')).filter(function(h){return h.textContent.trim().length>2}).slice(0,18);
+   if(heads.length<3)return;
+   rail=document.createElement('aside');rail.innerHTML='<h2>In this guide</h2><nav aria-label="Table of contents"></nav>';
+   var nav=rail.querySelector('nav');
+   heads.forEach(function(h,i){if(!h.id)h.id='vb794-sec-'+i;var a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent.trim();nav.appendChild(a);});
+  }
+  rail.id='vb-guide-rail';rail.classList.add('toc-card','vb-rail-proper','vb794-rail');
+  main.querySelectorAll('.toc-card:not(#vb-guide-rail):not(.toc-mobile)').forEach(function(el){el.remove();});
+  main.querySelectorAll('nav.breadcrumbs.vb-rail-layout,.vb-rail-layout').forEach(function(el){if(el!==layout)el.classList.remove('vb-rail-layout');});
+  if(rail.parentElement!==layout||layout.firstElementChild!==rail)layout.insertBefore(rail,layout.firstChild);
+  if(article.parentElement!==layout)layout.appendChild(article);
+  /* nested legacy TOC/Related: toc hatao, related article end */
+  article.querySelectorAll('.prose .article-sidebar .toc-list,.prose .toc-list').forEach(function(el){el.remove();});
+  main.querySelectorAll('[class*="related"]').forEach(function(el){
+   if(el.closest('article')||el.closest('#vb-guide-rail')||!el.querySelector('a'))return;
+   article.appendChild(el);
+  });
+  var desktop=window.matchMedia&&window.matchMedia('(min-width:1100px)').matches;
+  if(desktop){
+   layout.style.setProperty('display','grid','important');
+   layout.style.setProperty('grid-template-columns','272px minmax(0,1fr)','important');
+   layout.style.setProperty('gap','1.6rem','important');
+   layout.style.setProperty('width','min(1280px,calc(100% - 2rem))','important');
+   layout.style.setProperty('margin','0 auto','important');
+   rail.style.setProperty('display','block','important');
+   rail.style.setProperty('grid-column','1','important');
+   rail.style.setProperty('grid-row','1','important');
+   rail.style.setProperty('position','sticky','important');
+   rail.style.setProperty('top','96px','important');
+   rail.style.setProperty('background','#07332B','important');
+   article.style.setProperty('grid-column','2','important');
+   article.style.setProperty('grid-row','1','important');
+   var rnav=rail.querySelector('nav');
+   if(rnav){rnav.style.setProperty('display','flex','important');rnav.style.setProperty('flex-direction','column','important');}
+   rail.querySelectorAll('a').forEach(function(a){a.style.setProperty('display','block','important');a.style.setProperty('color','#fff','important');a.style.setProperty('white-space','normal','important');});
+  }else{
+   rail.style.setProperty('display','none','important');
+   layout.style.setProperty('display','block','important');
+  }
+  document.body.classList.add('vb794-guide');
+ }
+ fix794();
+ document.addEventListener('DOMContentLoaded',fix794);
+ window.addEventListener('load',fix794);
+ window.addEventListener('resize',fix794);
+ [300,1000,2500].forEach(function(ms){setTimeout(fix794,ms);});
+}catch(e){}})();

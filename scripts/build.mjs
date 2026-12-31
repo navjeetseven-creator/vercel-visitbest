@@ -751,7 +751,7 @@ function renderPage({ title, description, canonical = "/", body, currentPath = "
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="${escapeHtml(robots)}"><meta property="og:type" content="website"><meta property="og:site_name" content="VisitBest"><meta property="og:url" content="${canonicalUrl}"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"><link rel="stylesheet" href="/site.css?v=793">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=793" defer></script></body></html>`;
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"><link rel="stylesheet" href="/site.css?v=794">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=794" defer></script></body></html>`;
 }
 
 function breadcrumbs(items) {
@@ -759,8 +759,8 @@ function breadcrumbs(items) {
 }
 
 function renderToc(headings) {
-  if (!headings.length) return `<aside class="toc-card"><h2>In this guide</h2><p class="toc-empty">Sections will appear here as this guide grows.</p></aside>`;
-  return `<aside class="toc-card"><h2>In this guide</h2><nav aria-label="Table of contents">${headings.map((heading) => `<a href="#${heading.id}" data-level="${heading.level}">${escapeHtml(heading.text)}</a>`).join("")}</nav></aside>`;
+  if (!headings.length) return `<aside id="vb-guide-rail" class="toc-card vb794-rail"><h2>In this guide</h2><p class="toc-empty">Sections will appear here as this guide grows.</p></aside>`;
+  return `<aside id="vb-guide-rail" class="toc-card vb794-rail"><h2>In this guide</h2><nav aria-label="Table of contents">${headings.map((heading) => `<a href="#${heading.id}" data-level="${heading.level}">${escapeHtml(heading.text)}</a>`).join("")}</nav></aside>`;
 }
 
 function renderMobileToc(headings) {
@@ -1154,7 +1154,7 @@ function renderArticle({ slug, title, summary, html, datePublished, dateModified
   const figureImage = image ? (typeof image === "string" ? { src: image } : image) : null;
   const figure = figureImage && figureImage.src ? `<figure class="article-figure"><img src="${figureImage.src}" alt="${escapeHtml(figureImage.alt || titleText)}" loading="eager" decoding="async">${figureImage.credit ? `<figcaption>${escapeHtml(figureImage.credit)}${figureImage.sourcePage ? ` · <a href="${figureImage.sourcePage}" rel="nofollow noopener" target="_blank">Image source</a>` : ""}</figcaption>` : ""}</figure>` : "";
   const related = renderRelated(relatedEntries(slug, category));
-  const body = `${breadcrumbs([{ href: categoryHref, label: category || "Guide" }, { label: titleText }])}<div class="article-layout">${renderToc(prepared.headings)}<article class="article-card"><p class="eyebrow">${escapeHtml(category || "VisitBest")} guide</p><h1 class="article-title">${escapeHtml(titleText)}</h1><p class="article-dek">${escapeHtml(description)}</p>${meta}${renderMobileToc(prepared.headings)}${figure}${rich.top}${vbDesignNotes(prepared.html, category, slug)}${renderAdBanner("intro")}<div class="prose">${prepared.html}</div>${rich.bottom}${vbClosingCta()}${renderAdBanner("outro")}${renderAuthor()}${related}</article></div>`;
+  const body = `${breadcrumbs([{ href: categoryHref, label: category || "Guide" }, { label: titleText }])}<div class="article-layout vb794-layout">${renderToc(prepared.headings)}<article class="article-card"><p class="eyebrow">${escapeHtml(category || "VisitBest")} guide</p><h1 class="article-title">${escapeHtml(titleText)}</h1><p class="article-dek">${escapeHtml(description)}</p>${meta}${renderMobileToc(prepared.headings)}${figure}${rich.top}${vbDesignNotes(prepared.html, category, slug)}${renderAdBanner("intro")}<div class="prose">${prepared.html}</div>${rich.bottom}${vbClosingCta()}${renderAdBanner("outro")}${renderAuthor()}${related}</article></div>`;
   return renderPage({ title: titleText, description, canonical, currentPath: canonical, body, schema: articleSchema, image, ogImage });
 }
 
