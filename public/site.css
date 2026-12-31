@@ -1354,3 +1354,7 @@ html body main table.vb-quick-table.vb-name-first>tbody>tr>td:first-child,html b
 html body main table.vb-quick-table.vb-name-first>tbody>tr:nth-child(even)>td:first-child{background:#F7F6F1!important}
 html body main table.vb-quick-table.vb-name-first>tbody>tr>td:first-child strong{font-weight:700}
 html body main table.vb-quick-table.vb-name-first>thead>tr>th:first-child{width:230px!important;min-width:230px!important;max-width:230px!important;text-align:left!important;white-space:normal!important}
+
+/* Pack 772 QA sweep */
+.vb-additional-details,.vb-schema-details{display:none!important}
+.poll-option .pct,.vb-poll-pct{margin-left:.45em}

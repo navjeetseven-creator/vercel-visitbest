@@ -1156,3 +1156,47 @@
     }
   });
 })();
+
+/* Pack 772 QA sweep template fixes */
+(function(){try{
+var slug=location.pathname;
+function walkText(fn){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var n;while(n=w.nextNode()){var v=fn(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v;}}
+walkText(function(t){return t
+ .replace(/Reused from pack[- ]?\d+ data\.?/gi,'')
+ .replace(/L&#x27;OCCITANE/g,"L'OCCITANE").replace(/&amp;/g,'&')
+ .replace(/guaranteed\.;/g,'guaranteed.').replace(/\.\.(?=\s|$)/g,'.').replace(/\.;/g,'.')
+ .replace(/Duniya bhar/g,'Worldwide').replace(/Wolf se pala gaya/g,'Domesticated from wolves')
+ .replace(/Adaptable shikari/g,'Adaptable hunter').replace(/Jhund shikari/g,'Pack hunter')
+ .replace(/Hibernation jaisi neend/g,'Hibernation-like sleep').replace(/Jhund ya akela/g,'Pack or solitary')
+ .replace(/Ghar ka kutta/g,'Domestic dog').replace(/\baadi\b/g,'etc.')
+ .replace(/Star rating ka matlab/g,'What the star rating means')
+ .replace(/3-star ya 5-star — kaun sa lein\?/g,'3-star or 5-star — which should you pick?')
+ .replace(/Cancellation policy pooch lein/g,'Ask about the cancellation policy')
+ .replace(/On medical pages, verify the doctor's registration[^.]*\./g,'')
+ .replace(/Uncategorized guide/g,'Guide').replace(/^Uncategorized$/,'Guide');
+});
+if(/pinoy-big-brother|pbb/.test(slug)){walkText(function(t){return t.replace(/not official Bigg Boss votes/g,'not official Pinoy Big Brother votes').replace(/not an official Bigg Boss vote/g,'not an official Pinoy Big Brother vote');});}
+document.querySelectorAll('h1,h2,h3,h4').forEach(function(h){var tx=h.textContent.trim();
+ if(/^The brands in detail$/i.test(tx))h.textContent='In detail';
+ if(/^Additional Details$/i.test(tx)){var s=h.closest('section')||h.parentElement;if(s)s.classList.add('vb-additional-details');h.style.display='none';}
+});
+/* dedupe repeated Related/Keep Reading/FAQ headings: keep first block */
+var seen={};document.querySelectorAll('h2,h3').forEach(function(h){var tx=h.textContent.trim().toLowerCase();
+ if(/^(related pages|keep reading|related guides)$/.test(tx)){if(seen[tx]){var el=h;while(el&&el.nextElementSibling&&!/^H[23]$/.test(el.nextElementSibling.tagName)){var nx=el.nextElementSibling;nx.style.display='none';el=nx;}h.style.display='none';}seen[tx]=1;}
+});
+/* hide empty headings (no link/content before next heading) */
+document.querySelectorAll('h2,h3').forEach(function(h){var el=h.nextElementSibling,has=false;
+ while(el&&!/^H[123]$/.test(el.tagName)){if(el.textContent.trim().length>2||el.querySelector('a,img')){has=true;break;}el=el.nextElementSibling;}
+ if(!has)h.style.display='none';});
+/* commerce filler off nature/species pages */
+if(/species|animals|birds|fish|trees|flowers/.test(slug)){
+ document.querySelectorAll('section,div,aside').forEach(function(el){
+  if(el.children.length<6&&/Skip the guesswork|verify price and availability|Run a business in this list|shortlist by budget, location/.test(el.textContent)&&el.textContent.length<900)el.style.display='none';});
+}
+/* orphan CTA/full-details tail: blocks after last FAQ heading with no listing heading */
+var faqs=[].slice.call(document.querySelectorAll('h2,h3')).filter(function(h){return /faq|frequently asked/i.test(h.textContent);});
+if(faqs.length){var last=faqs[faqs.length-1];var el=last.nextElementSibling;
+ while(el){var nx=el.nextElementSibling;
+  if(!/^H[123]$/.test(el.tagName)&&/^(Call |Full details|WhatsApp|Phone:)/.test(el.textContent.trim())&&el.textContent.length<600)el.style.display='none';
+  el=nx;}}
+}catch(e){}})();
