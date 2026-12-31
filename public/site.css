@@ -1309,3 +1309,30 @@ html body .vb-compact-top .vb-quick-card{margin:14px 0}
 @media(max-width:640px){html body .vb-lede{padding:12px 14px}html body .vb-lede-chip{font-size:.72rem}}
 html body .vb-compact-top>.vb-contents{display:none}
 html body .vb-compact-top .article-dek{margin:.4rem 0 .6rem}
+
+/* === Pack 770: table overlap audit A-to-Z (owner canine-species:
+   columns overlap, first column cut, habitat/key-point colliding).
+   Causes: table min-width pushed article grid wider than viewport
+   (grid items min-width:auto), nowrap highlight pills inside cells
+   spilled into next column, unknown headers got default 175px,
+   reality/bus tables never normalized. === */
+html body .article-layout,html body .article-layout>*{min-width:0!important}
+html body main .vb-quick-wrap{max-width:100%!important;width:100%!important;box-sizing:border-box!important;overflow-x:auto!important;overflow-y:hidden!important}
+html body main table.vb-quick-table{table-layout:fixed!important;width:100%!important;box-sizing:border-box!important}
+html body main table.vb-quick-table th,html body main table.vb-quick-table td{white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important;overflow:hidden!important;box-sizing:border-box!important;vertical-align:top!important}
+html body main table.vb-quick-table thead th{white-space:normal!important;line-height:1.35!important}
+html body main table.vb-quick-table td .vb-hl,html body main table.vb-quick-table td .vb-spec,html body main table td .vb-hl,html body main table td .vb-spec{white-space:normal!important;display:inline!important}
+html body main table.vb-quick-table th:first-child,html body main table.vb-quick-table td:first-child{white-space:nowrap!important;overflow:visible!important}
+html body main table.vb-quick-table td.vb-contact-cell,html body main table.vb-quick-table td:has(>a[href^="mailto:"]),html body main table.vb-quick-table td:has(>a[href^="http"]){white-space:nowrap!important;text-overflow:ellipsis!important}
+html body main table.vb-quick-table td a[href^="tel:"]{white-space:nowrap!important}
+html body main table:not(.vb-detail-table):not(.vb710-table) td,html body main table:not(.vb-detail-table):not(.vb710-table) th{overflow-wrap:break-word;word-break:normal}
+
+/* === Pack 770 add: duplicate TOC + breadcrumb chips (owner 31 Dec).
+   Rail IN THIS GUIDE is the one TOC; in-content TOC hidden.
+   Breadcrumbs horizontal mono chips, no numbers, wrap mobile. === */
+html body .vb-toc-dupe{display:none!important}
+@media(min-width:901px){html body details.toc-mobile{display:none!important}}
+html body nav.breadcrumbs,html body .vb-crumbs{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:6px!important;list-style:none!important;margin:14px 0 18px!important;padding:0!important;font-family:var(--vb-font-mono,monospace)!important;font-size:11.5px!important;letter-spacing:.06em!important;text-transform:uppercase!important}
+html body nav.breadcrumbs a,html body nav.breadcrumbs>span:not(.sep),html body .vb-crumbs a,html body .vb-crumbs>span:not(.sep){display:inline-flex!important;align-items:center!important;background:#eaf0e8!important;color:#07332b!important;border:1px solid #cfdccf!important;border-radius:999px!important;padding:5px 11px!important;text-decoration:none!important;font-weight:700!important;max-width:100%!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
+html body nav.breadcrumbs a:hover{background:#f2c230!important}
+html body nav.breadcrumbs .sep,html body .vb-crumbs .sep{color:#8a958a!important;font-weight:700!important}

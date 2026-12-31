@@ -977,3 +977,84 @@
   });
   article.classList.add('vb-compact-top');
 })();
+
+/* Pack 770: normalize EVERY multi-column table (species, reality
+   tally, bus, education, brands, directory) — proper widths per
+   header, wrap, synced scrollbar, first column visible. Detail
+   2-column tables untouched. Runs last. */
+(function(){
+  var W={'#':52,'sr no':60,'serial':52,'rank':56,'week':90,'species':170,'scientific name':185,'weight':100,'height':100,'habitat':195,'key point':225,'contestant':205,'profession':165,'open poll votes':125,'vote share':105,'status':165,'status danger level':175,'direct action':145,'evicted':185,'actually evicted confirmed on air':215,'readers most predicted evictee visitbest open poll':235,'result':130,'what happened':300,'nominated contestants':300,'departure time':130,'route':215,'via':195,'bus type':135,'is this timing correct':150,'company':230,'spa':220,'brand':200,'name':230,'agency':230,'clinic':230,'hotel':220,'school':230,'college':230,'institution':230,'course':200,'duration':120,'eligibility':190,'best for':210,'based in':170,'city':150,'location':170,'locality':170,'phone':155,'mobile':155,'email':235,'website':190,'strength':210,'watch out':210,'rating':95,'price':130,'fees':140,'focus':200,'type':150,'services':220,'area':170,'address':230,'timing':140,'day':110,'date':130,'votes':120,'share':105,'age':80,'country':150,'language':140,'genre':150,'platform':150};
+  function widthFor(label){
+    var k=label.trim().toLowerCase().replace(/[^a-z# ]/g,' ').replace(/\s+/g,' ').trim();
+    if(W[k])return W[k];
+    var best=null;
+    for(var key in W){if(k.indexOf(key)>-1&&(!best||key.length>best.length))best=key;}
+    return best?W[best]:175;
+  }
+  document.querySelectorAll('main table').forEach(function(table){
+    if(table.classList.contains('vb-detail-table')||table.classList.contains('vb710-table'))return;
+    if(table.closest('.poll,.debate,[class*="debate"]'))return;
+    var ths=Array.from(table.querySelectorAll('thead th, tr:first-child th'));
+    if(ths.length<3)return;
+    var heads=ths.map(function(th){return th.textContent.trim()});
+    table.classList.add('vb-quick-table');
+    var old=table.querySelector('colgroup');if(old)old.remove();
+    var cg=document.createElement('colgroup'),total=0;
+    heads.forEach(function(h){var w=widthFor(h);total+=w;var c=document.createElement('col');c.style.width=w+'px';cg.appendChild(c);});
+    table.insertBefore(cg,table.firstChild);
+    table.style.setProperty('min-width',total+'px','important');
+    table.style.setProperty('table-layout','fixed','important');
+    var wrap=table.closest('.vb-quick-wrap');
+    if(!wrap){
+      var scroll=table.closest('.table-scroll,figure');
+      wrap=document.createElement('div');wrap.className='vb-quick-wrap';
+      if(table.parentElement){table.parentElement.insertBefore(wrap,table);wrap.appendChild(table);}
+    }
+    wrap.scrollLeft=0;
+    var top=wrap.previousElementSibling;
+    if(!top||!top.classList.contains('vb-quick-topscroll')){
+      top=document.createElement('div');top.className='vb-quick-topscroll';top.setAttribute('aria-hidden','true');
+      top.innerHTML='<div></div>';
+      if(wrap.parentElement)wrap.parentElement.insertBefore(top,wrap);
+    }
+    var inner=top.firstElementChild;
+    function syncSize(){if(inner)inner.style.width=table.scrollWidth+'px';}
+    syncSize();window.addEventListener('resize',syncSize);
+    if(!top.dataset.vb770){top.dataset.vb770='1';var lock=false;
+      top.addEventListener('scroll',function(){if(lock)return;lock=true;wrap.scrollLeft=top.scrollLeft;lock=false;});
+      wrap.addEventListener('scroll',function(){if(lock)return;lock=true;top.scrollLeft=wrap.scrollLeft;lock=false;});
+    }
+  });
+})();
+
+/* Pack 770 add: one TOC only + breadcrumb chips. Runs last. */
+(function(){
+  var rail=document.querySelector('aside.toc-card,.toc-card');
+  if(rail){
+    document.querySelectorAll('article h2,article h3,article h4,main h2,main h3').forEach(function(h){
+      if(h.closest('.toc-card'))return;
+      if(/^table of contents$/i.test(h.textContent.trim())){
+        h.classList.add('vb-toc-dupe');
+        var n=h.nextElementSibling;
+        while(n&&/^(UL|OL|NAV|DIV|P)$/.test(n.tagName)&&n.querySelector('a[href^="#"]')){
+          n.classList.add('vb-toc-dupe'); n=n.nextElementSibling;
+        }
+      }
+    });
+    document.querySelectorAll('article .toc,article .table-of-contents,article [class*="toc-"],article [id*="toc"]').forEach(function(el){
+      if(!el.closest('.toc-card')&&!el.classList.contains('toc-mobile'))el.classList.add('vb-toc-dupe');
+    });
+  }
+  document.querySelectorAll('nav.breadcrumbs,[aria-label="Breadcrumbs"],[aria-label="Breadcrumb"]').forEach(function(nav){
+    nav.classList.add('vb-crumbs');
+    nav.querySelectorAll('ol,ul').forEach(function(list){
+      Array.from(list.children).forEach(function(li){nav.insertBefore(li.firstElementChild||li,list);});
+      list.remove();
+    });
+    Array.from(nav.childNodes).forEach(function(node){
+      if(node.nodeType===3&&/^\s*\d+[.)]?\s*$/.test(node.textContent))node.remove();
+      if(node.nodeType===1)node.textContent=node.textContent.replace(/^\s*\d+[.)]\s*/,'');
+    });
+    nav.querySelectorAll('.sep').forEach(function(s){s.textContent='›';});
+  });
+})();
