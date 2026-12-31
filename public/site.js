@@ -1232,3 +1232,16 @@ page.querySelectorAll('.vb-rules,.vb-skip').forEach(function(e){e.remove();});
 /* Pack 773 bus type departures big number */
 (function(){try{document.querySelectorAll('.bus-page .bus-type-card p').forEach(function(p){
  var m=p.textContent.match(/^(\d+)\s+departures/);if(m)p.innerHTML='<strong style="font-family:Bricolage Grotesque,sans-serif;font-size:28px;color:#07332B">'+m[1]+'</strong> departures a day';});}catch(e){}})();
+
+/* Pack 775 article AI heroes Batch 1 */
+(function(){try{
+var H={"pinoy-big-brother-collab-3-voting-tally": "Reality-show voting stage with spotlights", "event-management-companies-in-kochi": "Event mandap by the Kochi backwaters", "best-dental-clinic-in-chandigarh": "Modern dental clinic treatment room", "best-hospitals-in-india": "Large multi-specialty hospital building in India", "canine-species": "Wild canine pack in a forest habitat", "best-ac-brands-in-india": "Split air conditioner in an Indian living room", "best-solar-companies-in-india": "Rooftop solar panels on an Indian home", "best-spa-in-delhi": "Calm spa therapy room in Delhi", "best-astrologer-in-mumbai": "Astrology desk with kundli chart and diya in Mumbai", "best-digital-marketing-agency-in-bangalore": "Digital marketing team working in a Bangalore office", "wedding-planners-in-delhi": "Decorated wedding mandap in Delhi", "best-packers-and-movers-in-delhi": "Movers loading household goods into a truck in Delhi", "best-digital-marketing-agency-in-usa": "Marketing office overlooking a US city skyline", "best-seo-agencies-in-usa": "SEO analytics dashboards on office screens", "it-staffing-companies-in-usa": "Corporate office lobby in the USA", "best-astrologer-in-chicago": "Astrology desk overlooking the Chicago skyline", "bigg-boss-20-voting-week-14": "Reality-show house living-area set with camera lights", "best-coaching-institute-in-chandigarh": "Coaching classroom with students in Chandigarh", "best-driving-school-in-mohali": "Driving-school car on a Mohali road", "event-management-companies-in-delhi": "Outdoor event stage and lawn setup in Delhi"};
+var slug=location.pathname.replace(/^\/|\/$/g,'');var cap=H[slug];if(!cap||document.querySelector('.vb-ai-hero'))return;
+var main=document.querySelector('main article,main .article-body,main')||document.body;
+var fig=document.createElement('figure');fig.className='vb-ai-hero';
+fig.innerHTML='<img src="/assets/aihero775/'+slug+'-ai-775.webp" alt="'+cap+' (AI illustration)" width="1600" height="900" fetchpriority="high"><figcaption>Pictured: '+cap+' — AI illustration.</figcaption>';
+var anchor=main.querySelector('h1');
+var lede=anchor?anchor.closest('header,section,div'):null;
+if(lede&&lede.parentNode&&lede!==main)lede.after(fig);else if(anchor)anchor.after(fig);else main.prepend(fig);
+document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"]').forEach(function(m){m.setAttribute('content','https://visitbest.in/assets/aihero775/'+slug+'-ai-775-og.jpg');});
+}catch(e){}})();
