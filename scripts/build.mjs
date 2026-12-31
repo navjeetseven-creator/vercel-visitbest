@@ -970,9 +970,57 @@ function vbInjectMid(html,mid){
   return html.slice(0,at)+mid+html.slice(at);
 }
 
+
+// Pack 763 Phase 2 notes Batch 1: hand-written per-page notes from
+// existing listing data only (counts, founded years, localities, focus).
+const VB_PHASE2_NOTES = {
+"event-management-companies-in-kochi": [
+["fact","?","Did you know?","Of the <span class=\"vb-spec\">19 Kochi companies</span> here, 12 list a founding year between 2002 and 2018 — and five of them started before 2010, so this is a mature wedding market, not a new one."],
+["tip","💡","Quick tip","The top Kochi listings focus on destination and luxury weddings around Vyttila, Vennala and Kadavanthra. On your first call, ask who handles venue booking and guest logistics — that is where destination weddings usually slip."],
+["watch","!","Watch out","Most Kochi listings here do not publish a phone number in this guide, so start from their website or email. Confirm your date is actually free before booking anything else around it."],
+["editor","VB","Editor's note","This Kochi list mixes wedding specialists with corporate and MICE planners. Rankings are editorial; any sponsored placement is labelled as such."]],
+"event-management-companies-in-mumbai": [
+["fact","?","Did you know?","Mumbai's <span class=\"vb-spec\">20 listings</span> run from Wizcraft and Percept ICE at the large-format end to boutique wedding planners — few Indian cities put both scales in one shortlist."],
+["tip","💡","Quick tip","Split your Mumbai shortlist by event type first: corporate and brand work needs production depth, weddings need design and hospitality. The same company rarely leads at both."],
+["watch","!","Watch out","Mumbai venue rules, permissions and sound limits vary by location and date. Ask your planner to confirm them in writing before booking, not after the advance is paid."],
+["editor","VB","Editor's note","Rankings here are editorial, based on public information and listed specialisations. Sponsored placements, where they exist, are labelled."]],
+"event-management-companies-in-delhi": [
+["fact","?","Did you know?","Delhi's <span class=\"vb-spec\">20 listings</span> include exhibition specialists like Panache Exhibitions alongside wedding and corporate planners — the capital's expo calendar shapes this list."],
+["tip","💡","Quick tip","For a Delhi exhibition or trade show, shortlist companies that list exhibitions as a core focus. Wedding-led teams often subcontract stall fabrication, which adds cost and delay."],
+["watch","!","Watch out","Peak wedding dates in Delhi book out early, and prices move with the season. Lock the date and the inclusions in writing before booking your venue around a planner."],
+["editor","VB","Editor's note","This Delhi ranking is editorial, built from publicly listed focus areas and services. Sponsored placements, where they exist, are labelled."]],
+"event-management-companies-in-bangalore": [
+["fact","?","Did you know?","Bangalore's <span class=\"vb-spec\">18 listings</span> include companies founded as early as 1984, with four of the six dated firms starting before 2010 — sports, music and corporate events lead their focus areas."],
+["tip","💡","Quick tip","Several Bangalore listings are offices of firms headquartered elsewhere. Ask whether your event team sits in Indiranagar, Langford Road or Seshadripuram, or flies in for the show."],
+["watch","!","Watch out","A network office is not the same as a full local production team. Confirm who owns fabrication, AV and on-ground staffing before booking a Bangalore event."],
+["editor","VB","Editor's note","Rankings are editorial, based on public listings and stated specialisations. Sponsored placements, where they exist, are labelled."]],
+"event-management-companies-in-chennai": [
+["fact","?","Did you know?","Seven of Chennai's <span class=\"vb-spec\">20 listings</span> are Chennai offices of companies headquartered in Mumbai or Bengaluru, while local firms cluster in Thiruvanmiyur, Mylapore and Mogappair."],
+["tip","💡","Quick tip","For Chennai corporate events, compare a local-headquarters firm with a network office. Local teams usually respond faster on venue and vendor changes."],
+["watch","!","Watch out","Check whether the Chennai office can sign and service your contract itself, or whether decisions route through another city's headquarters before booking."],
+["editor","VB","Editor's note","This Chennai ranking is editorial, based on publicly listed focus and office locations. Sponsored placements, where they exist, are labelled."]],
+"event-management-companies-in-hyderabad": [
+["fact","?","Did you know?","Hyderabad's <span class=\"vb-spec\">17 listings</span> lean corporate: conferences, MICE and brand activations sit alongside themed weddings, with KW Conferences specialising in conference organising."],
+["tip","💡","Quick tip","For a Hyderabad conference, shortlist planners who list delegate management and MICE as core work. Wedding-led teams rarely run registration and speaker logistics well."],
+["watch","!","Watch out","Confirm venue capacity, AV inclusions and delegate-count pricing in the first quote. Hyderabad conference costs shift quickly when headcount changes before booking."],
+["editor","VB","Editor's note","Rankings here are editorial, based on public information and listed specialisations. Sponsored placements, where they exist, are labelled."]],
+"event-management-companies-in-kolkata": [
+["fact","?","Did you know?","Kolkata's <span class=\"vb-spec\">20 listings</span> are experienced: six of the seven companies with a founding year started before 2010, and concerts, fashion shows and MICE lead their focus areas."],
+["tip","💡","Quick tip","Local Kolkata headquarters sit around Tangra and Phoolbagan, while six listings are offices of Mumbai or Bengaluru firms. Ask where your production team is actually based."],
+["watch","!","Watch out","For Kolkata concerts and fashion shows, confirm in-house AV and fabrication versus rented gear. It changes both the quote and show-day reliability before booking."],
+["editor","VB","Editor's note","This Kolkata ranking is editorial, built from publicly listed focus areas. Sponsored placements, where they exist, are labelled."]],
+"event-management-companies-in-jaipur": [
+["fact","?","Did you know?","Jaipur's <span class=\"vb-spec\">20 listings</span> are built around palace, fort and heritage weddings, with dated firms going back to 1996 and offices from Kukas to Vaishali Nagar and Tonk Road."],
+["tip","💡","Quick tip","For a Jaipur heritage wedding, ask which palaces and forts the planner has actually produced events in. Venue relationships decide permissions, timings and guest flow."],
+["watch","!","Watch out","Heritage venues carry restrictions on decor, sound and timings that hotels do not. Get those limits in writing before booking a Jaipur palace or fort date."],
+["editor","VB","Editor's note","Rankings are editorial, based on public listings and wedding specialisations. Sponsored placements, where they exist, are labelled."]]
+};
+
 function vbDesignNotes(html, category = "", slug = "") {
   const text = String(html || "");
   const path = String(slug || "");
+  const vbOverride = VB_PHASE2_NOTES[path.replace(/^\/+|\/+$/g, "")];
+  if (vbOverride) return `<section class="vb-notes" aria-label="Notes and interesting facts">${vbOverride.map(([kind, icon, title, text]) => `<div class="vb-note vb-note--${kind}"><h3><span class="vb-note-icon" aria-hidden="true">${icon}</span>${title}</h3><p>${text}</p></div>`).join("")}</section>`;
   if (/(^|\/)(search|404|privacy-policy|dmca|terms|contact-us|about|about-us)(\/|$)/.test(path)) return "";
   if (text.length < 2500) return "";
   const numbered = [...text.matchAll(/<h[23][^>]*>\s*(?:\d+)[.)]\s/gi)].length;
