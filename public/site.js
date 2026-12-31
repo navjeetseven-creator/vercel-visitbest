@@ -1631,3 +1631,79 @@ if(/species|animals|birds|fish|trees|flowers|hospitals/.test(slug)){
   });
 })();
 }catch(e){}})();
+
+/* Pack 782: rendered-fail fix.
+   About root: 771 direct handler + 780 capture-sync + 780 bubble
+   fallback race (timeout state checks) = inconsistent after reload,
+   ad overlay could also intercept. 782: ONE capture handler toggles
+   exactly once and stops propagation so no other handler runs.
+   NY root: col widths total 1242px > ~960px container, email cut,
+   website off-screen. 782: fit columns to container (>=640px),
+   email ellipsis+title, website hostname, no column deleted. */
+(function(){
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest?e.target.closest('.vb-about-toggle'):null;
+    if(!btn)return;
+    e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
+    var box=btn.closest('.vb-about-list');
+    var body=box?box.querySelector('.vb-about-body'):null;
+    if(!body)return;
+    var open=body.hidden;
+    body.hidden=!open;
+    btn.setAttribute('aria-expanded',String(open));
+    var ar=btn.querySelector('.vb-about-arrow');
+    if(ar)ar.textContent=open?'▼':'▶';
+    if(box)box.classList.toggle('is-open',open);
+  },true);
+  /* dedupe about boxes if script re-ran */
+  var boxes=document.querySelectorAll('.vb-about-list');
+  for(var i=1;i<boxes.length;i++)boxes[i].remove();
+
+  var BASE={'#':44,'name':176,'company':176,'agency':176,'clinic':176,'spa':168,'brand':160,'best for':152,'location':124,'based in':124,'city':112,'locality':124,'phone':128,'mobile':128,'email':168,'website':138,'web':138,'rating':84,'price':110,'focus':150,'type':120,'strength':160,'watch out':160};
+  function fit(){
+    document.querySelectorAll('table.vb-quick-table').forEach(function(t){
+      var wrap=t.closest('.vb-quick-wrap');if(!wrap)return;
+      var ths=Array.from(t.querySelectorAll('thead th'));
+      if(ths.length<4)return;
+      var heads=ths.map(function(th){return th.textContent.trim().toLowerCase()});
+      if(heads.indexOf('email')<0&&heads.indexOf('website')<0)return;
+      /* tag contact cells + link titles + website hostname */
+      t.querySelectorAll('tbody tr').forEach(function(r){
+        var cells=r.querySelectorAll('td');
+        heads.forEach(function(h,idx){
+          var td=cells[idx];if(!td)return;
+          if(h==='email'||h==='website'||h==='phone'){
+            td.classList.add('vb-c-'+h);
+            td.querySelectorAll('a').forEach(function(a){
+              if(!a.title)a.title=a.textContent.trim();
+              if(h==='website'){
+                try{var u=new URL(a.href);a.textContent=u.hostname.replace(/^www\./,'');}catch(_){}
+              }
+            });
+          }
+        });
+      });
+      var avail=wrap.clientWidth;
+      var top=wrap.previousElementSibling;
+      if(avail<640){wrap.classList.remove('vb-fit');if(top)top.classList.remove('vb-fit-hide');return;}
+      var widths=heads.map(function(h){return BASE[h]||150});
+      var total=widths.reduce(function(a,b){return a+b},0);
+      var scale=Math.min(1,avail/total);
+      var cols=t.querySelectorAll('colgroup col');
+      if(cols.length!==heads.length){
+        var old=t.querySelector('colgroup');if(old)old.remove();
+        var cg=document.createElement('colgroup');
+        heads.forEach(function(){cg.appendChild(document.createElement('col'))});
+        t.insertBefore(cg,t.firstChild);cols=cg.querySelectorAll('col');
+      }
+      widths.forEach(function(w,idx){cols[idx].style.width=Math.floor(w*scale)+'px';});
+      t.style.setProperty('min-width','0','important');
+      t.style.setProperty('width','100%','important');
+      wrap.classList.add('vb-fit');wrap.scrollLeft=0;
+      if(top&&top.classList.contains('vb-quick-topscroll'))top.classList.add('vb-fit-hide');
+    });
+  }
+  fit();
+  var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fit,150);});
+  window.addEventListener('load',fit);
+})();
