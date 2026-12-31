@@ -1475,3 +1475,12 @@ html body .page-intro h1,html body .hero h1,html body .card h3,html body .catego
 .vb-guide-card strong{display:block;margin:6px 0 4px;font-family:"Bricolage Grotesque",sans-serif;font-size:1.02rem;line-height:1.25}
 .vb-guide-card span{font-size:.88rem;color:#555}
 @media(max-width:640px){.vb-guide-grid{grid-template-columns:1fr}.vb-cat-count{flex:1 1 42%}}
+
+/* Pack 780 USA defects: About toggle clickable above ad overlays;
+   quick-table single header (777 top:0 reinforced, topscroll slim) */
+html body .vb-about-list{position:relative;z-index:5}
+html body .vb-about-toggle{position:relative;z-index:6;pointer-events:auto!important;min-height:44px}
+html body .vb-about-list .ad-placement,html body .vb-about-list ins.adsbygoogle{position:static!important}
+html body .vb-quick-wrap{position:relative}
+html body .vb-quick-wrap table.vb-quick-table>thead>tr>th{top:0!important}
+html body .vb-quick-topscroll{height:14px!important;background:#EAF0E8!important}

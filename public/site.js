@@ -1386,3 +1386,57 @@ if(document.readyState!=='loading')edu();else document.addEventListener('DOMCont
   }
   if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",run); else run();
 })();
+
+/* Pack 780 USA defects: About toggle delegated handler.
+   Root: 771 direct listener works in isolation, but owner click on
+   USA hub did nothing (arrow stayed) — ad overlay / re-render can
+   swallow or orphan the direct handler. Delegated capture handler
+   on document survives both; dedupes double-toggle via timestamp. */
+(function(){
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest?e.target.closest('.vb-about-toggle'):null;
+    if(!btn)return;
+    var now=Date.now();
+    if(btn.dataset.vb780&&now-(+btn.dataset.vb780)<350)return;
+    btn.dataset.vb780=String(now);
+    var box=btn.closest('.vb-about-list');
+    var body=box?box.querySelector('.vb-about-body'):null;
+    if(!body)return;
+    /* direct 771 handler also fires on bubble; it toggles first,
+       so here only sync state if it did not run: check after tick */
+    setTimeout(function(){
+      var open=!body.hidden;
+      btn.setAttribute('aria-expanded',String(open));
+      var ar=btn.querySelector('.vb-about-arrow');
+      if(ar)ar.textContent=open?'▼':'▶';
+      if(box)box.classList.toggle('is-open',open);
+    },0);
+  },true);
+  /* if direct handler was orphaned, capture handler above only
+     syncs; force toggle when aria/body unchanged after click */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest?e.target.closest('.vb-about-toggle'):null;
+    if(!btn||btn.dataset.vb780done)return;
+    var box=btn.closest('.vb-about-list');
+    var body=box?box.querySelector('.vb-about-body'):null;
+    if(!body)return;
+    var before=body.hidden;
+    setTimeout(function(){
+      if(body.hidden===before){
+        body.hidden=!before;
+        btn.setAttribute('aria-expanded',String(!body.hidden));
+        var ar=btn.querySelector('.vb-about-arrow');
+        if(ar)ar.textContent=!body.hidden?'▼':'▶';
+        if(box)box.classList.toggle('is-open',!body.hidden);
+      }
+    },30);
+  },false);
+  /* NY quick table: strip any duplicate header row, single thead */
+  document.querySelectorAll('table.vb-quick-table').forEach(function(t){
+    var heads=t.querySelectorAll('thead tr');
+    for(var i=1;i<heads.length;i++)heads[i].remove();
+    var wrap=t.closest('.vb-quick-wrap');
+    if(wrap&&t.querySelectorAll('tbody tr').length>10)wrap.classList.add('vb-long-wrap');
+    if(wrap)wrap.scrollTop=0;
+  });
+})();
