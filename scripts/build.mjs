@@ -751,7 +751,7 @@ function renderPage({ title, description, canonical = "/", body, currentPath = "
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="${escapeHtml(robots)}"><meta property="og:type" content="website"><meta property="og:site_name" content="VisitBest"><meta property="og:url" content="${canonicalUrl}"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"><link rel="stylesheet" href="/site.css?v=770">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=770" defer></script></body></html>`;
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"><link rel="stylesheet" href="/site.css?v=771">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=771" defer></script></body></html>`;
 }
 
 function breadcrumbs(items) {
@@ -1867,9 +1867,34 @@ function pack683Photos(html) {
     (whole, name) => img(name) || whole);
   return out;
 }
+function vbWording771(html, slug) {
+  // Pack 771: wording sense by vertical (owner 31 Dec dental screenshot:
+  // "Before hiring matlab kya job lga rehe ho clinic ko"). Hiring only
+  // where a team/agency is actually hired (digital/IT/app/SEO/software);
+  // clinics/spa/event/wedding/services book, education admits,
+  // immigration applies, law engages.
+  const s = String(slug || "");
+  if (/seo|digital-marketing|marketing-agenc|advertising|branding-agenc|app-development|software|web-development|website-development|it-staffing|staff-augmentation|chatbot|ar-vr|development-companies|technology-companies|it-companies|recruitment/.test(s)) return html;
+  let proc = "Booking process", before = "Before booking";
+  if (/dental|clinic|lasik|hair-transplant|ivf|hospital|doctor|physiotherap|dermatolog|fertility|eye-care/.test(s)) before = "Before booking your appointment";
+  else if (/astrolog/.test(s)) { proc = "Consultation process"; before = "Before booking your consultation"; }
+  else if (/coaching|ielts|schools|colleges|institutes|academy|tuition/.test(s)) { proc = "Admission process"; before = "Before admission"; }
+  else if (/immigration/.test(s)) { proc = "Application process"; before = "Before applying"; }
+  else if (/law-firms|advocates|lawyers|legal/.test(s)) { proc = "Engagement process"; before = "Before engaging"; }
+  return String(html || "")
+    .replace(/Before hiring/g, before)
+    .replace(/before hiring/g, before.charAt(0).toLowerCase() + before.slice(1))
+    .replace(/Hiring process/g, proc)
+    .replace(/hiring process/g, proc.charAt(0).toLowerCase() + proc.slice(1))
+    .replace(/would you hire first/g, "would you book first")
+    .replace(/Would you hire first/g, "Would you book first")
+    .replace(/before you hire/g, "before you book")
+    .replace(/Before you hire/g, "Before you book");
+}
 function pack674Expand(html, slug) {
-  const procLabel = /event-management/.test(slug) ? "Booking process" : "Hiring process";
-  const beforeLabel = /event-management/.test(slug) ? "Before booking" : "Before hiring";
+  const hireSlug = /seo|digital-marketing|marketing-agenc|advertising|branding-agenc|app-development|software|web-development|website-development|it-staffing|staff-augmentation|chatbot|ar-vr|development-companies|technology-companies|it-companies|recruitment/.test(slug);
+  const procLabel = hireSlug ? "Hiring process" : (/astrolog/.test(slug) ? "Consultation process" : /coaching|ielts|schools|colleges|institutes|academy|tuition/.test(slug) ? "Admission process" : /immigration/.test(slug) ? "Application process" : /law-firms|advocates|lawyers|legal/.test(slug) ? "Engagement process" : "Booking process");
+  const beforeLabel = hireSlug ? "Before hiring" : (/dental|clinic|lasik|hair-transplant|ivf|hospital|doctor|physiotherap|dermatolog|fertility|eye-care/.test(slug) ? "Before booking your appointment" : /astrolog/.test(slug) ? "Before booking your consultation" : /coaching|ielts|schools|colleges|institutes|academy|tuition/.test(slug) ? "Before admission" : /immigration/.test(slug) ? "Before applying" : /law-firms|advocates|lawyers|legal/.test(slug) ? "Before engaging" : "Before booking");
   const cat = (() => {
     const s = slug;
     if (/seo|digital-marketing-agency/.test(s)) return { kind: "agency", work: "starts with an audit and goal-setting, followed by keyword and competitor research, technical fixes, a content plan, on-page and off-page work, and monthly reporting that sets the next month's priorities", check: "ranking and traffic reports from the last 6-12 months, a sample monthly report, who will actually do the work, and a clear list of deliverables in the contract", price: "a retainer usually depends on the scope of work, the number of pages and the competition; a cheap package often covers only the basics, so compare quotes by deliverables, not just by the monthly rate" };
@@ -1931,6 +1956,7 @@ function enhanceDirectoryPage(html, slug) {
   html = pack674Photos(html);
   html = pack683Photos(html);
   html = pack674Expand(html, slug);
+  html = vbWording771(html, slug);
   const decode = (t) => String(t || "")
     .replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"')
     .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");

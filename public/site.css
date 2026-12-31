@@ -1336,3 +1336,21 @@ html body nav.breadcrumbs,html body .vb-crumbs{display:flex!important;flex-wrap:
 html body nav.breadcrumbs a,html body nav.breadcrumbs>span:not(.sep),html body .vb-crumbs a,html body .vb-crumbs>span:not(.sep){display:inline-flex!important;align-items:center!important;background:#eaf0e8!important;color:#07332b!important;border:1px solid #cfdccf!important;border-radius:999px!important;padding:5px 11px!important;text-decoration:none!important;font-weight:700!important;max-width:100%!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
 html body nav.breadcrumbs a:hover{background:#f2c230!important}
 html body nav.breadcrumbs .sep,html body .vb-crumbs .sep{color:#8a958a!important;font-weight:700!important}
+
+
+/* Pack 771: About toggle button (details/summary open fix) */
+html body .vb-about-toggle{display:flex;align-items:center;gap:.55rem;width:100%;background:none;border:0;cursor:pointer;text-align:left;font-family:var(--vb-font-head);font-weight:800;font-size:1.05rem;padding:.65rem 0;color:#07332B}
+html body .vb-about-arrow{font-size:.8rem;color:#D93A2B;flex:0 0 auto}
+html body .vb-about-body[hidden]{display:none!important}
+html body .vb-about-list.is-open{padding-bottom:1rem}
+
+/* Pack 771 amend: summary/quick table first NAME column full wrap
+   (owner best-hospitals-in-india: ALL INDIA INSTITUT… truncated).
+   Detail-label mono/uppercase/nowrap/ellipsis style was leaking from
+   figure.wp-block-table td:first-child into >=3-col summary tables.
+   Name-first tables (JS adds .vb-name-first when first header is not
+   #/serial/rank) get normal Instrument Sans, full wrapped name. */
+html body main table.vb-quick-table.vb-name-first>tbody>tr>td:first-child,html body main figure.wp-block-table table.vb-quick-table.vb-name-first>tbody>tr>td:first-child{width:230px!important;min-width:230px!important;max-width:230px!important;background:transparent!important;font-family:var(--vb-font-body)!important;font-size:1rem!important;font-weight:600!important;letter-spacing:normal!important;text-transform:none!important;color:#111512!important;text-align:left!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:break-word!important;word-break:normal!important}
+html body main table.vb-quick-table.vb-name-first>tbody>tr:nth-child(even)>td:first-child{background:#F7F6F1!important}
+html body main table.vb-quick-table.vb-name-first>tbody>tr>td:first-child strong{font-weight:700}
+html body main table.vb-quick-table.vb-name-first>thead>tr>th:first-child{width:230px!important;min-width:230px!important;max-width:230px!important;text-align:left!important;white-space:normal!important}

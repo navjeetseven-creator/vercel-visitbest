@@ -937,7 +937,36 @@
   }
   var introText=intro.map(function(n){return n.textContent.replace(/\s+/g,' ').trim();}).join(' ');
   if(introText.length<400)return;
-  var first=(introText.match(/^[^.!?]+[.!?]/)||[introText.slice(0,240)])[0].trim();
+  /* Pack 771: lede duplicate-title fix (owner dental screenshot:
+     "...(2026)18 Best Dental..." bina space, koi matlab nahi).
+     Strip repeated H1/title from intro start, fix missing space,
+     pick a meaningful sentence, never the title again. */
+  introText=introText.replace(/\)(?=\d)/g,') ').replace(/([a-z])([A-Z]\d)/g,'$1 $2');
+  var h1El=document.querySelector('main h1,article h1');
+  var h1Text=h1El?h1El.textContent.replace(/\s+/g,' ').trim():'';
+  function stripTitle(t){
+    if(!h1Text)return t;
+    var core=h1Text.replace(/\s*[—–-]\s*.*/,'').trim();
+    [h1Text,core].forEach(function(x){
+      if(x&&t.toLowerCase().indexOf(x.toLowerCase())===0)t=t.slice(x.length).replace(/^[\s—–\-:.]+/,'');
+    });
+    return t;
+  }
+  introText=stripTitle(stripTitle(introText));
+  var sentences=introText.match(/[^.!?]+[.!?]/g)||[];
+  var first='';
+  for(var si=0;si<sentences.length;si++){
+    var cand=stripTitle(sentences[si].trim());
+    if(cand.length<45)continue;
+    if(/big detailed guide|detailed guide with|detailed, researched guide/i.test(cand))continue;
+    if(h1Text&&cand.toLowerCase().indexOf(h1Text.slice(0,30).toLowerCase())>-1)continue;
+    first=cand;break;
+  }
+  if(!first){
+    var cnt=introText.match(/\b(\d{1,3})\s+(options|companies|spas|brands|colleges|listings|choices|clinics)\b/i);
+    first=cnt?('Compare '+cnt[1]+' '+cnt[2]+' side by side — phone, email, website and key details where publicly listed, plus what to check before you book.')
+             :'Compare the shortlist side by side — contact details where publicly listed, plus what to check before you book.';
+  }
   if(first.length>240)first=first.slice(0,237).replace(/\s+\S*$/,'')+'…';
   var chips=[];
   var count=introText.match(/\b(\d{1,3})\s+(options|companies|spas|brands|colleges|listings|choices)\b/i);
@@ -963,14 +992,26 @@
   var howNodes=[];
   if(how){var hn=how;while(hn&&hn!==listAnchor&&!hn.contains(listAnchor)){
     howNodes.push(hn);hn=hn.nextElementSibling;if(hn&&hn.tagName==='H2')break;}}
-  var about=document.createElement('details');about.className='vb-about-list';
-  var sum=document.createElement('summary');
-  sum.textContent='About this list — background & how we checked';
+  /* Pack 771: About open fix — native details/summary click was not
+     opening for owner; explicit button toggle, no conflict possible. */
+  var about=document.createElement('div');about.className='vb-about-list';
+  var sum=document.createElement('button');sum.type='button';sum.className='vb-about-toggle';
+  sum.setAttribute('aria-expanded','false');
+  sum.innerHTML='<span class="vb-about-arrow" aria-hidden="true">▶</span> About this list — background &amp; how we checked';
+  var aboutBody=document.createElement('div');aboutBody.className='vb-about-body';aboutBody.hidden=true;
+  sum.addEventListener('click',function(){
+    var open=aboutBody.hidden;
+    aboutBody.hidden=!open;
+    sum.setAttribute('aria-expanded',String(open));
+    var ar=sum.querySelector('.vb-about-arrow');if(ar)ar.textContent=open?'▼':'▶';
+    about.classList.toggle('is-open',open);
+  });
   about.appendChild(sum);
   intro.forEach(function(n){
     if(/official logo|substitute mark|described, never illustrated/i.test(n.textContent))n.classList.add('vb-footnote');
-    about.appendChild(n);
+    aboutBody.appendChild(n);
   });
+  about.appendChild(aboutBody);
   var ref=listAnchor;
   move.concat([about]).concat(howNodes).forEach(function(n){
     ref.insertAdjacentElement('afterend',n);ref=n;
@@ -1056,5 +1097,62 @@
       if(node.nodeType===1)node.textContent=node.textContent.replace(/^\s*\d+[.)]\s*/,'');
     });
     nav.querySelectorAll('.sep').forEach(function(s){s.textContent='›';});
+  });
+})();
+
+
+/* Pack 771: wording sense safety net (build pipeline vbWording771 is
+   primary; this catches cached/legacy templates). Hiring only
+   digital/IT/app/SEO/agency slugs; clinic/dental/spa/event/wedding/
+   services = booking, education = admission, immigration =
+   application, law = engagement, astrologer = consultation. */
+(function(){
+  var slug=location.pathname;
+  if(/seo|digital-marketing|marketing-agenc|advertising|branding-agenc|app-development|software|web-development|website-development|it-staffing|staff-augmentation|chatbot|ar-vr|development-companies|technology-companies|it-companies|recruitment/.test(slug))return;
+  var proc='Booking process',before='Before booking';
+  if(/dental|clinic|lasik|hair-transplant|ivf|hospital|doctor|physiotherap|dermatolog|fertility|eye-care/.test(slug))before='Before booking your appointment';
+  else if(/astrolog/.test(slug)){proc='Consultation process';before='Before booking your consultation';}
+  else if(/coaching|ielts|schools|colleges|institutes|academy|tuition/.test(slug)){proc='Admission process';before='Before admission';}
+  else if(/immigration/.test(slug)){proc='Application process';before='Before applying';}
+  else if(/law-firms|advocates|lawyers|legal/.test(slug)){proc='Engagement process';before='Before engaging';}
+  var main=document.querySelector('main');if(!main)return;
+  var walker=document.createTreeWalker(main,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+    var p=n.parentElement;
+    if(!p||/^(SCRIPT|STYLE|TEXTAREA)$/.test(p.tagName))return NodeFilter.FILTER_REJECT;
+    return /hiring|hire first|before you hire/i.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT;
+  }});
+  var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+  nodes.forEach(function(n){
+    n.nodeValue=n.nodeValue
+      .replace(/Before hiring/g,before)
+      .replace(/before hiring/g,before.charAt(0).toLowerCase()+before.slice(1))
+      .replace(/Hiring process/g,proc)
+      .replace(/hiring process/g,proc.charAt(0).toLowerCase()+proc.slice(1))
+      .replace(/would you hire first/g,'would you book first')
+      .replace(/Would you hire first/g,'Would you book first')
+      .replace(/before you hire/g,'before you book')
+      .replace(/Before you hire/g,'Before you book');
+  });
+})();
+
+/* Pack 771 amend: name-first summary tables (hospitals etc.) — first
+   column is a NAME, not a detail label/serial. Mark + widen to 230px,
+   full wrapped name, no mono/ellipsis (CSS .vb-name-first). Runs last. */
+(function(){
+  document.querySelectorAll('main table').forEach(function(table){
+    if(table.classList.contains('vb-detail-table')||table.classList.contains('vb710-table'))return;
+    if(table.closest('.poll,.debate,[class*="debate"]'))return;
+    var ths=Array.from(table.querySelectorAll('thead th, tr:first-child th'));
+    if(ths.length<3)return;
+    var first=ths[0].textContent.trim().toLowerCase();
+    if(/^(#|no\.?|sr\.?\s*no\.?|serial|rank|week)$/.test(first))return;
+    table.classList.add('vb-quick-table');table.classList.add('vb-name-first');
+    var cols=table.querySelectorAll('colgroup col');
+    if(cols.length===ths.length){
+      var old=parseInt(cols[0].style.width,10)||175;
+      cols[0].style.width='230px';
+      var total=0;cols.forEach(function(c){total+=parseInt(c.style.width,10)||175;});
+      table.style.setProperty('min-width',total+'px','important');
+    }
   });
 })();
