@@ -1484,3 +1484,18 @@ html body .vb-about-list .ad-placement,html body .vb-about-list ins.adsbygoogle{
 html body .vb-quick-wrap{position:relative}
 html body .vb-quick-wrap table.vb-quick-table>thead>tr>th{top:0!important}
 html body .vb-quick-topscroll{height:14px!important;background:#EAF0E8!important}
+
+/* Pack 781: seeded Open Poll (missing-poll pages) */
+.vb-poll781 .vb-poll{display:grid;gap:.7rem;margin:1rem 0}
+.vb-poll781 .vb-poll-card{display:flex;gap:.8rem;align-items:center;background:#fffdf7;border:1px solid #e8ddc8;border-radius:14px;padding:.8rem 1rem;box-shadow:0 1px 4px rgba(36,51,79,.06)}
+.vb-poll781 .vb-poll-avatar{flex:0 0 52px;width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#f6e7c8,#e9d29a);color:#6b4e12;display:flex;align-items:center;justify-content:center;font-weight:800}
+.vb-poll781-img{flex:0 0 52px;width:52px;height:52px;border-radius:50%;object-fit:cover}
+.vb-poll781 .vb-poll-main{flex:1;min-width:0}
+.vb-poll781 .vb-poll-row{display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.vb-poll781 .vb-poll-pct{font-weight:800;color:#24334f}
+.vb-poll781 .vb-poll-bar{height:10px;background:#f0e8d8;border-radius:99px;overflow:hidden;margin:.45rem 0}
+.vb-poll781 .vb-poll-bar span{display:block;height:100%;background:linear-gradient(90deg,#d9a441,#24334f);border-radius:99px;transition:width .4s}
+.vb-poll781 .vb-poll-sub{font-size:.88rem;color:#5b6472}
+.vb-poll781 .vb-poll-vote{border:0;border-radius:99px;background:#24334f;color:#fff;font-weight:700;padding:.45rem 1.1rem;cursor:pointer;min-height:36px}
+.vb-poll781 .vb-poll-vote[disabled]{background:#b9c0cc;cursor:default}
+.vb-poll781 .vb-poll-card.vb-voted{outline:2px solid #d9a441}

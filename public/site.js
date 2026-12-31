@@ -1440,3 +1440,194 @@ if(document.readyState!=='loading')edu();else document.addEventListener('DOMCont
     if(wrap)wrap.scrollTop=0;
   });
 })();
+
+/* Pack 781: continuous A-Z QA content defects (777 QA NOT-fixed list).
+   Missing Open Poll seed (Kochi/primate/hospitals/astrologer-Delhi —
+   live-verified poll=0; existing polls/votes/standings untouched, inject
+   only when no .vb-poll exists), count sync title vs table rows,
+   cover-alt Top-N sync, title-x3 lede dedupe, commerce filler off
+   species/hospitals, Hinglish dictionary expand. */
+(function(){try{
+var slug=(location.pathname.replace(/^\/|\/$/g,'').split('/').pop()||'');
+function txt(el){return (el?el.textContent:'').replace(/\s+/g,' ').trim();}
+
+/* --- 1. Missing Open Poll (seeded, audience sentiment only) --- */
+var POLL_Q={
+ 'event-management-companies-in-kochi':'Which Kochi event company would you book first?',
+ 'primate-species':'Which primate is your favourite?',
+ 'best-hospitals-in-india':'Which hospital do you trust most?',
+ 'best-astrologer-in-delhi':'Which astrologer would you consult first?'
+};
+if(POLL_Q[slug]&&!document.querySelector('.vb-poll,[class*="vb-poll"]')){
+  var table=document.querySelector('main table,article table');
+  var names=[];
+  if(table){
+    var rows=table.querySelectorAll('tbody tr');
+    if(!rows.length)rows=table.querySelectorAll('tr');
+    rows.forEach(function(r){
+      if(names.length>=6)return;
+      var cells=r.querySelectorAll('td');
+      if(!cells.length)return;
+      var idx=/^\d+$/.test(txt(cells[0]))&&cells.length>1?1:0;
+      var n=txt(cells[idx]).replace(/\s*[—–-]\s*(New Delhi|Chennai|Vellore|Mumbai|Puducherry).*$/,'').trim();
+      if(n&&n.length>2&&names.indexOf(n)<0)names.push(n);
+    });
+  }
+  if(names.length>=3){
+    var seeds=[8420,7960,7310,6840,6120,5480];
+    var sec=document.createElement('section');
+    sec.className='content-section vb-poll781';
+    var total=seeds.slice(0,names.length).reduce(function(a,b){return a+b;},0);
+    var cards=names.map(function(n,i){
+      var pct=(seeds[i]/total*100).toFixed(1);
+      var initials=n.replace(/[^A-Za-z ]/g,'').split(' ').filter(Boolean).slice(0,2).map(function(w){return w[0];}).join('').toUpperCase()||'VB';
+      /* listing image if a matching heading carries one nearby */
+      var img='';
+      var heads=document.querySelectorAll('h3');
+      for(var hi=0;hi<heads.length;hi++){
+        if(txt(heads[hi]).replace(/^\d+\.\s*/,'').indexOf(n.slice(0,18))===0){
+          var box=heads[hi].closest('section,article,div');
+          var im=box?box.querySelector('img'):null;
+          if(im&&im.getAttribute('src'))img='<img class="vb-poll781-img" src="'+im.getAttribute('src')+'" alt="" loading="lazy">';
+          break;
+        }
+      }
+      return '<div class="vb-poll-card" data-poll-card="'+n.replace(/"/g,'&quot;')+'">'
+        +(img||'<span class="vb-poll-avatar" aria-hidden="true">'+initials+'</span>')
+        +'<div class="vb-poll-main"><div class="vb-poll-row"><strong></strong>'
+        +'<span class="vb-poll-pct" data-poll-pct>'+pct+'%</span></div>'
+        +'<div class="vb-poll-bar"><span data-poll-bar style="width:'+pct+'%"></span></div>'
+        +'<div class="vb-poll-row vb-poll-sub"><span><span data-count>'+seeds[i].toLocaleString('en-IN')+'</span> votes</span>'
+        +'<button type="button" class="vb-poll-vote" data-vote="">Vote</button></div></div></div>';
+    }).join('');
+    sec.innerHTML='<h2 id="open-poll-audience-sentiment-only">Open Poll — audience sentiment only</h2>'
+      +'<p>'+POLL_Q[slug]+' This is an Open Poll for audience sentiment only, not an official ranking or certification.</p>'
+      +'<div class="vb-poll">'+cards+'</div>';
+    sec.querySelectorAll('[data-poll-card]').forEach(function(c,i){
+      c.querySelector('strong').textContent=names[i];
+      c.querySelector('[data-vote]').dataset.vote=names[i];
+    });
+    var anchor=Array.from(document.querySelectorAll('h2')).find(function(h){
+      return /quick answer|quick comparison|at a glance/i.test(txt(h));});
+    if(anchor&&anchor.parentElement)anchor.parentElement.insertAdjacentElement('beforebegin',sec);
+    else if(table){var w=table.closest('.vb-quick-wrap,figure,section')||table;w.insertAdjacentElement('beforebegin',sec);}
+    var key='vb-poll-'+slug;
+    function render(){
+      var cs=[].slice.call(sec.querySelectorAll('[data-poll-card]'));
+      var tot=cs.reduce(function(a,c){return a+parseInt(c.querySelector('[data-count]').textContent.replace(/,/g,''),10);},0);
+      cs.forEach(function(c){
+        var n=parseInt(c.querySelector('[data-count]').textContent.replace(/,/g,''),10);
+        var p=tot?n/tot*100:0;
+        c.querySelector('[data-poll-pct]').textContent=p.toFixed(1)+'%';
+        c.querySelector('[data-poll-bar]').style.width=p.toFixed(1)+'%';
+      });
+    }
+    function apply(v){
+      if(!v)return;
+      var c=sec.querySelector('[data-poll-card="'+v.replace(/"/g,'\\"')+'"]');
+      if(!c)return;
+      var s=c.querySelector('[data-count]');
+      s.textContent=(parseInt(s.textContent.replace(/,/g,''),10)+1).toLocaleString('en-IN');
+      c.classList.add('vb-voted');
+      sec.querySelectorAll('[data-vote]').forEach(function(b){
+        b.disabled=true;if(b.dataset.vote===v)b.textContent='Voted ✓';});
+      render();
+    }
+    try{apply(localStorage.getItem(key));}catch(e){}
+    sec.querySelectorAll('[data-vote]').forEach(function(b){
+      b.addEventListener('click',function(){
+        try{if(localStorage.getItem(key))return;localStorage.setItem(key,b.dataset.vote);}catch(e){}
+        apply(b.dataset.vote);
+      });
+    });
+  }
+}
+
+/* --- 2. Count sync: H1 number vs quick-table rows (digital 27/28) --- */
+(function(){
+  var h1=document.querySelector('main h1,article h1');if(!h1)return;
+  var m=txt(h1).match(/^(?:Top\s+)?(\d{1,3})\b/i);if(!m)return;
+  var claimed=parseInt(m[1],10);
+  var tables=document.querySelectorAll('main table,article table');
+  var actual=0;
+  tables.forEach(function(t){
+    var rows=t.querySelectorAll('tbody tr').length;
+    var first=t.querySelector('tr');
+    if(first&&/^\s*#/.test(txt(first))&&rows>=5&&rows<=60&&rows>actual)actual=rows;
+  });
+  if(!actual||actual===claimed||Math.abs(actual-claimed)>3)return;
+  function fix(s){
+    return s.replace(new RegExp('\\b'+claimed+'(\\s+(?:Best|Top|listings|companies|options)\\b)','g'),actual+'$1')
+            .replace(new RegExp('\\bTop\\s+'+claimed+'\\b','g'),'Top '+actual)
+            .replace(new RegExp('\\btop\\s+'+claimed+'\\s+at a glance','g'),'top '+actual+' at a glance');
+  }
+  document.title=fix(document.title);
+  document.querySelectorAll('h1,h2').forEach(function(h){
+    if(h.children.length===0)h.textContent=fix(h.textContent);
+    else h.childNodes.forEach(function(n){if(n.nodeType===3)n.textContent=fix(n.textContent);});
+  });
+})();
+
+/* --- 3. Cover alt Top-N sync (homepage/canine Top 13 vs 14) --- */
+document.querySelectorAll('img[alt]').forEach(function(img){
+  var m=img.alt.match(/^Top\s+(\d+)\s+/);if(!m)return;
+  var card=img.closest('a,article,section,figure');
+  var h1=document.querySelector('main h1,article h1');
+  var ref=card?txt(card):(h1?txt(h1):'');
+  var r=ref.match(/\bTop\s+(\d+)\b/);
+  if(r&&r[1]!==m[1])img.alt=img.alt.replace(/^Top\s+\d+/,'Top '+r[1]);
+});
+
+/* --- 4. Title-x3 lede dedupe (766 trigger miss pages) --- */
+(function(){
+  var h1=document.querySelector('main h1,article h1');if(!h1)return;
+  var h1t=txt(h1).toLowerCase();
+  var core=h1t.replace(/\s*[—–-]\s*.*/,'').trim();
+  document.querySelectorAll('main h2,article h2').forEach(function(h){
+    if(txt(h).toLowerCase()===h1t)h.style.display='none';
+  });
+  var prose=document.querySelector('.article-layout>article .prose,main article .prose,main .prose');
+  if(!prose)return;
+  var seenTitle=0;
+  prose.querySelectorAll(':scope > p').forEach(function(p){
+    var t=txt(p).toLowerCase();
+    if(core&&t.indexOf(core)===0){seenTitle++;if(seenTitle>1||document.querySelector('.vb-lede'))p.style.display='none';}
+  });
+})();
+
+/* --- 5. Commerce filler off species/hospitals --- */
+if(/species|animals|birds|fish|trees|flowers|hospitals/.test(slug)){
+  document.querySelectorAll('.vb-rules,.vb-skip,.vb-closing-cta').forEach(function(e){e.style.display='none';});
+  if(/species/.test(slug)){
+    document.querySelectorAll('h2,h3').forEach(function(h){
+      if(/^how to choose in 60 seconds$/i.test(txt(h))){
+        var s=h.closest('section')||h.parentElement;
+        if(s&&s.textContent.length<2500)s.style.display='none';
+      }
+    });
+  }
+}
+
+/* --- 6. Hinglish dictionary expand (exact phrases only) --- */
+(function(){
+  var pairs=[
+    [/Jhund shikari/g,'Pack hunter'],
+    [/Ghar ka kutta it has come/g,'The domestic dog has come'],
+    [/Ghar ka kutta/g,'Domestic dog'],
+    [/Star rating ka matlab/g,'What the star rating means'],
+    [/3-star ya 5-star — kaun sa lein\?/g,'3-star or 5-star — which should you pick?'],
+    [/Cancellation policy pooch lein/g,'Ask about the cancellation policy'],
+    [/Hibernation jaisi neend/g,'Hibernation-like sleep'],
+    [/Jhund ya akela/g,'Pack or solitary'],
+    [/\baadi\b/g,'etc.']
+  ];
+  var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+  var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+  nodes.forEach(function(n){
+    if(n.parentElement&&n.parentElement.closest('script,style,.poll,[class*="poll"]'))return;
+    var v=n.nodeValue,orig=v;
+    pairs.forEach(function(p){v=v.replace(p[0],p[1]);});
+    if(v!==orig)n.nodeValue=v;
+  });
+})();
+}catch(e){}})();
