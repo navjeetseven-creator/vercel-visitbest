@@ -1518,3 +1518,13 @@ html body.vb-reality-full .article-layout>article{grid-column:1}
 html body.vb-reality-full .toc-card,html body.vb-reality-full details.toc-mobile{display:none!important}
 html body.vb-reality-full .container.vb-rail-layout,html body.vb-reality-full .vb-rail-layout{grid-template-columns:minmax(0,1fr)}
 html body.vb-reality-full .vb-rail-layout>*{grid-column:1}
+
+/* Pack 785 padding unify: search/guide/poll cards + no-rail full width */
+html body .search-result{padding:18px 20px;box-sizing:border-box}
+html body .vb-guide-card{padding:18px 20px;box-sizing:border-box}
+html body .vb-poll781 .vb-poll-card{padding:14px 18px;box-sizing:border-box}
+html body.vb-no-rail785 .container{max-width:min(1280px,calc(100% - 2rem))}
+@media(max-width:640px){
+ html body .search-result,html body .vb-guide-card{padding:16px 18px}
+ html body .vb-poll781 .vb-poll-card{padding:12px 14px}
+}

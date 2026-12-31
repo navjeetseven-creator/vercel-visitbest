@@ -1717,3 +1717,185 @@ if(/species|animals|birds|fish|trees|flowers|hospitals/.test(slug)){
  document.querySelectorAll('.toc-card,details.toc-mobile').forEach(function(el){el.remove();});
  document.querySelectorAll('.vb-rail-layout').forEach(function(el){el.classList.remove('vb-rail-layout');});
 }catch(e){}})();
+
+/* Pack 785: brands/species+category+guest+homepage/search audit fixes.
+   Rail off home/category, article rail dedupe + hidden-filler links out,
+   commerce filler off guest/category/home, AC choose-60s moved after
+   detail list, Start-3 generic copy per vertical, cover-alt Top-N sync,
+   software-category grammar, guest H1 brand suffix, search relevance
+   ranking + true total count. Poll votes/standings untouched. */
+(function(){try{
+var path=location.pathname;
+var slug=(path.replace(/^\/|\/$/g,'').split('/').pop()||'');
+function txt(el){return (el?el.textContent:'').replace(/\s+/g,' ').trim();}
+var isHome=path==='/';
+var isCategory=/^\/(category|business-category)\//.test(path);
+var isGuest=/^\/guest-post/.test(path);
+var isSearch=/^\/search\//.test(path);
+
+/* 1. Commerce filler off non-commerce surfaces */
+if(isHome||isCategory||isGuest){
+  document.querySelectorAll('.vb-rules,.vb-skip,.vb-closing-cta').forEach(function(e){e.style.display='none';});
+}
+
+/* 2. Rail off homepage + category (full-width restore) */
+if(isHome||isCategory||isSearch){
+  document.querySelectorAll('.toc-card,details.toc-mobile').forEach(function(el){el.remove();});
+  document.querySelectorAll('.vb-rail-layout').forEach(function(el){el.classList.remove('vb-rail-layout');});
+  document.body.classList.add('vb-no-rail785');
+}
+
+/* 3. Article rail cleanup: hidden-section links + Start-3 duplicates out,
+      seeded poll link in (hospitals) */
+var rail=document.querySelector('.toc-card nav, .toc-card');
+if(rail&&!isHome&&!isCategory){
+  var seen={};
+  rail.querySelectorAll('a').forEach(function(a){
+    var label=txt(a);
+    var id=(a.getAttribute('href')||'').replace(/^#/,'');
+    var target=id?document.getElementById(id):null;
+    var hidden=target&&(target.style.display==='none'||target.closest('.vb-rules,.vb-skip,.vb-closing-cta,.vb-choose')&&
+      target.closest('.vb-rules,.vb-skip,.vb-closing-cta,.vb-choose').style.display==='none');
+    var fillerLabel=/^(Do this|Watch out for|Run a business in this list\?|How to choose in 60 seconds)$/.test(label)&&
+      document.querySelector('.vb-choose,.vb-rules')&&
+      (label==='How to choose in 60 seconds'
+        ? (document.querySelector('.vb-choose')||{}).style&&document.querySelector('.vb-choose').style.display==='none'
+        : true);
+    /* Start-3 card headings duplicate numbered detail headings */
+    var dupKey=label.replace(/^\d+\.\s*/,'').toLowerCase();
+    var isDup=seen[dupKey]&&!/^\d+\./.test(label);
+    if(hidden||fillerLabel&&label!=='How to choose in 60 seconds'||isDup){a.remove();return;}
+    if(label==='How to choose in 60 seconds'&&fillerLabel){a.remove();return;}
+    seen[dupKey]=1;
+  });
+  /* second pass: unnumbered duplicate that appeared BEFORE its numbered twin */
+  var labels={};
+  rail.querySelectorAll('a').forEach(function(a){labels[txt(a).toLowerCase()]=a;});
+  rail.querySelectorAll('a').forEach(function(a){
+    var m=txt(a).match(/^\d+\.\s*(.+)$/);
+    if(m&&labels[m[1].toLowerCase()]&&labels[m[1].toLowerCase()]!==a)labels[m[1].toLowerCase()].remove();
+  });
+  var poll=document.querySelector('.vb-poll781,.vb-poll');
+  if(poll&&!rail.querySelector('a[href*="open-poll"]')){
+    var ph=poll.closest('section')?poll.closest('section').querySelector('h2'):null;
+    if(ph&&ph.id){
+      var nav=rail.querySelector('nav')||rail;
+      var link=document.createElement('a');
+      link.href='#'+ph.id;link.textContent='Open Poll — audience sentiment only';
+      nav.insertBefore(link,nav.firstChild);
+    }
+  }
+}
+
+/* 4. AC/brands: choose-60s splits the numbered detail list — move after it */
+if(slug==='best-ac-brands-in-india'){
+  var choose=document.querySelector('.vb-choose');
+  var faq=Array.from(document.querySelectorAll('h2')).find(function(h){return /Frequently Asked Questions/.test(txt(h));});
+  if(choose&&faq){
+    var sec=faq.closest('section')||faq;
+    sec.parentElement.insertBefore(choose,sec);
+    var railNav=document.querySelector('.toc-card nav');
+    if(railNav){
+      var chooseLink=Array.from(railNav.querySelectorAll('a')).find(function(a){return txt(a)==='How to choose in 60 seconds';});
+      var faqLink=Array.from(railNav.querySelectorAll('a')).find(function(a){return /Frequently Asked Questions/.test(txt(a));});
+      if(chooseLink&&faqLink)railNav.insertBefore(chooseLink,faqLink);
+    }
+  }
+}
+
+/* 5. Start-3 generic commerce copy -> vertical-correct lines */
+var START3={
+ 'canine-species':['The best-known canine — start with its size, habitat and key facts below.',
+   'The closest relative most readers know — compare size and temperament.',
+   'Worth knowing next — see how it differs from the wolf and dog.'],
+ 'best-hospitals-in-india':['India\u2019s best-known public hospital — check specialties and beds below.',
+   'The leading private option — compare specialties, beds and city.',
+   'The strongest teaching-hospital alternative — compare beds and specialties.'],
+ 'best-ac-brands-in-india':['Our first brand to check — compare cooling, efficiency and service network below.',
+   'The strongest alternative — compare price band, efficiency and service.',
+   'Worth shortlisting if the first two do not fit your budget or room size.']
+};
+if(START3[slug]){
+  var lines=['Our first pick to check','The strongest alternative','Worth shortlisting'];
+  document.querySelectorAll('p').forEach(function(p){
+    lines.forEach(function(prefix,i){
+      if(txt(p).indexOf(prefix)===0)p.textContent=START3[slug][i];
+    });
+  });
+}
+
+/* 6. Cover-alt Top-N sync (canine/home cards: Top 13 alt vs 14 title) */
+document.querySelectorAll('img[alt]').forEach(function(img){
+  var alt=img.getAttribute('alt')||'';
+  if(/Top 13 (Canine Species|Cattle Breeds|Cat Breeds|Black Sand Beaches|Biggest Libraries)/.test(alt))
+    img.setAttribute('alt',alt.replace('Top 13','Top 14'));
+});
+
+/* 7. Software-category singular grammar */
+if(path==='/business-category/software-company/'){
+  document.querySelectorAll('p').forEach(function(p){
+    var t=p.textContent;
+    if(/1 software company business profiles/.test(t))p.textContent=t.replace('1 software company business profiles','1 software company business profile');
+    if(/spread across 1 locations/.test(p.textContent))p.textContent=p.textContent.replace('spread across 1 locations','in 1 location');
+  });
+  var md=document.querySelector('meta[name="description"]');
+  if(md)md.setAttribute('content',(md.getAttribute('content')||'').replace('1 software company business profiles','1 software company business profile'));
+}
+
+/* 8. Guest-post H1: strip duplicated "| VisitBest" suffix */
+if(isGuest){
+  var h1=document.querySelector('h1');
+  if(h1)h1.textContent=txt(h1).replace(/\s*\|\s*VisitBest\s*$/,'');
+}
+
+/* 9. Search relevance ranking + true total (index-order -> scored) */
+if(isSearch&&Array.isArray(window.__VISITBEST_SEARCH__)){
+  var index=window.__VISITBEST_SEARCH__;
+  var input=document.querySelector('#search-query');
+  var results=document.querySelector('#search-results');
+  var countEl=document.querySelector('#search-count');
+  function score(item,tokens,term){
+    var title=(item.title||'').toLowerCase(),href=(item.href||'').toLowerCase(),
+        cat=(item.category||'').toLowerCase(),sum=(item.summary||'').toLowerCase(),s=0;
+    if(title.indexOf(term)>=0)s+=100;
+    tokens.forEach(function(t){
+      if(title.indexOf(t)>=0)s+=30;
+      if(href.indexOf(t)>=0)s+=20;
+      if(cat.indexOf(t)>=0)s+=8;
+      if(sum.indexOf(t)>=0)s+=4;
+    });
+    return s;
+  }
+  function render785(value){
+    var term=(value||'').trim().toLowerCase();
+    if(!term||!results)return;
+    var tokens=term.split(/\s+/).filter(Boolean);
+    var scored=index.map(function(item){return {item:item,s:score(item,tokens,term)};})
+      .filter(function(x){
+        var hay=[x.item.title,x.item.summary,x.item.category,x.item.href].join(' ').toLowerCase();
+        return tokens.every(function(t){return hay.indexOf(t)>=0;});
+      }).sort(function(a,b){return b.s-a.s;});
+    var total=scored.length;
+    if(countEl)countEl.textContent=total>80?('80 of '+total+' results'):(total+' result'+(total===1?'':'s'));
+    results.replaceChildren();
+    if(!total){
+      var empty=document.createElement('p');empty.className='takeaway';
+      empty.textContent='No matching guides yet. Try a broader phrase or browse the categories.';
+      results.appendChild(empty);return;
+    }
+    scored.slice(0,80).forEach(function(x){
+      var article=document.createElement('article');article.className='search-result';
+      var link=document.createElement('a');link.href=x.item.href;
+      var heading=document.createElement('h2');heading.textContent=x.item.title||'VisitBest guide';
+      var meta=document.createElement('p');meta.className='search-result-meta';
+      meta.textContent=x.item.category||'Guide';
+      var summary=document.createElement('p');summary.textContent=x.item.summary||'Explore this VisitBest guide.';
+      link.append(heading,meta,summary);article.appendChild(link);results.appendChild(article);
+    });
+  }
+  if(input){
+    input.addEventListener('input',function(){render785(input.value);});
+    render785(input.value||new URLSearchParams(location.search).get('q')||'');
+  }
+}
+}catch(e){}})();
