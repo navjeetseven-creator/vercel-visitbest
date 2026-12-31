@@ -898,3 +898,82 @@
     if(art)art.appendChild(n);
   }
 });})();
+
+/* Pack 766: article top redesign — list jaldi start ho (owner 31 Dec:
+   long bold intro, list bahut late start hoti ha). Compact above fold:
+   H1/meta -> Quick Answer verdict -> lede chips -> use-case rows ->
+   quick table. Hero figure, notes grid, intro ad, long intro and
+   pre-table "How to choose" move below the quick table (intro inside
+   framed About-this-list details, filler as footnote). Intro lives in
+   article > .prose before first H2/poll/quick section. No verified
+   fact deleted, poll/debate untouched. */
+(function(){
+  var article=document.querySelector('.article-layout>article')||document.querySelector('main article');
+  if(!article||article.querySelector('.vb-lede'))return;
+  var verdict=article.querySelector(':scope > .vb-verdict');
+  var notes=article.querySelector(':scope > .vb-notes');
+  var prose=article.querySelector(':scope > .prose');
+  if((!verdict&&!notes)||!prose)return;
+  var table=prose.querySelector('table.vb-quick-table')||Array.from(prose.querySelectorAll('table')).find(function(t){
+    var th=t.querySelector('th');return th&&th.textContent.trim()==='#';});
+  var listAnchor=null;
+  if(table)listAnchor=table.closest('.vb-quick-wrap,figure')||table;
+  if(!listAnchor){
+    var lh=Array.from(prose.querySelectorAll('h2')).find(function(h){
+      return /quick comparison|shortlist|comparison table/i.test(h.textContent);});
+    if(lh)listAnchor=lh.closest('section')||lh;
+  }
+  if(!listAnchor)return;
+  /* intro: prose children before first H2 / poll / quick-table section */
+  var intro=[];
+  for(var i=0;i<prose.children.length;i++){
+    var node=prose.children[i];
+    if(node===listAnchor||node.contains(listAnchor))break;
+    if(node.tagName==='H2')break;
+    if(node.querySelector&&node.querySelector('.vb-poll,[class*="vb-poll"]'))break;
+    if(/^(STYLE|SCRIPT|LINK)$/.test(node.tagName))continue;
+    if(node.classList&&node.classList.contains('ad-placement'))continue;
+    if(node.textContent.replace(/\s+/g,' ').trim().length>30)intro.push(node);
+  }
+  var introText=intro.map(function(n){return n.textContent.replace(/\s+/g,' ').trim();}).join(' ');
+  if(introText.length<400)return;
+  var first=(introText.match(/^[^.!?]+[.!?]/)||[introText.slice(0,240)])[0].trim();
+  if(first.length>240)first=first.slice(0,237).replace(/\s+\S*$/,'')+'…';
+  var chips=[];
+  var count=introText.match(/\b(\d{1,3})\s+(options|companies|spas|brands|colleges|listings|choices)\b/i);
+  if(count)chips.push('📋 '+count[1]+' '+count[2]+' compared');
+  (introText.split(/[.!?]/)[0]||'').split(',').slice(1,6).forEach(function(s){
+    s=s.replace(/^(and|for|with|in)\s+/i,'').trim();
+    if(s.length>3&&s.length<34&&!/^\d+$/.test(s))chips.push('✓ '+s.charAt(0).toUpperCase()+s.slice(1));
+  });
+  var lede=document.createElement('div');lede.className='vb-lede';
+  lede.innerHTML='<p class="vb-lede-text"></p>'+(chips.length?'<div class="vb-lede-chips">'+chips.slice(0,6).map(function(){return '<span class="vb-lede-chip"></span>';}).join('')+'</div>':'');
+  lede.querySelector('.vb-lede-text').textContent=first;
+  Array.from(lede.querySelectorAll('.vb-lede-chip')).forEach(function(c,j){c.textContent=chips[j];});
+  (verdict||notes).insertAdjacentElement('afterend',lede);
+  var move=[];
+  var hero=article.querySelector(':scope > figure.article-figure');
+  if(hero)move.push(hero);
+  if(notes)move.push(notes);
+  var ad=article.querySelector(':scope > .ad-intro');
+  if(ad)move.push(ad);
+  var how=Array.from(prose.querySelectorAll('h2')).find(function(h){
+    return /^how to choose/i.test(h.textContent.trim())&&!/60 seconds/i.test(h.textContent)&&
+      (h.compareDocumentPosition(listAnchor)&Node.DOCUMENT_POSITION_FOLLOWING);});
+  var howNodes=[];
+  if(how){var hn=how;while(hn&&hn!==listAnchor&&!hn.contains(listAnchor)){
+    howNodes.push(hn);hn=hn.nextElementSibling;if(hn&&hn.tagName==='H2')break;}}
+  var about=document.createElement('details');about.className='vb-about-list';
+  var sum=document.createElement('summary');
+  sum.textContent='About this list — background & how we checked';
+  about.appendChild(sum);
+  intro.forEach(function(n){
+    if(/official logo|substitute mark|described, never illustrated/i.test(n.textContent))n.classList.add('vb-footnote');
+    about.appendChild(n);
+  });
+  var ref=listAnchor;
+  move.concat([about]).concat(howNodes).forEach(function(n){
+    ref.insertAdjacentElement('afterend',n);ref=n;
+  });
+  article.classList.add('vb-compact-top');
+})();

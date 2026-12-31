@@ -1294,3 +1294,18 @@ html body .toc-card{scrollbar-width:thin;scrollbar-color:rgba(242,194,48,.55) tr
 html body .toc-card::-webkit-scrollbar{width:6px}
 html body .toc-card::-webkit-scrollbar-thumb{background:rgba(242,194,48,.55);border-radius:999px}
 html body .toc-card::-webkit-scrollbar-track{background:transparent}
+
+/* Pack 766: compact article top, list jaldi start */
+html body .vb-lede{background:#EAF0E8;border:2px solid #07332B;border-radius:16px;padding:14px 18px;margin:14px 0}
+html body .vb-lede-text{font-size:1.02rem;line-height:1.5;margin:0;font-weight:600;color:#111512}
+html body .vb-lede-chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.65rem}
+html body .vb-lede-chip{background:#fff;border:1.5px solid #07332B;border-radius:999px;padding:.28rem .7rem;font-family:var(--vb-font-mono,monospace);font-size:.78rem;font-weight:700}
+html body .vb-about-list{background:#FFF6D8;border:2px dashed #07332B;border-radius:16px;padding:6px 18px;margin:1.4rem 0}
+html body .vb-about-list summary{cursor:pointer;font-family:var(--vb-font-head);font-weight:800;font-size:1.05rem;padding:.65rem 0;color:#07332B}
+html body .vb-about-list p{line-height:1.6}
+html body .vb-about-list .vb-footnote{font-size:.82rem;color:#555;border-top:1px solid #d8d2b8;padding-top:.6rem}
+html body .vb-compact-top .vb-verdict{padding:16px 20px;margin:14px 0}
+html body .vb-compact-top .vb-quick-card{margin:14px 0}
+@media(max-width:640px){html body .vb-lede{padding:12px 14px}html body .vb-lede-chip{font-size:.72rem}}
+html body .vb-compact-top>.vb-contents{display:none}
+html body .vb-compact-top .article-dek{margin:.4rem 0 .6rem}
