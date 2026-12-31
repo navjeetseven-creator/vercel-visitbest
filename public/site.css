@@ -1558,3 +1558,34 @@ html body .vb-meta-chip a{overflow-wrap:anywhere}
 html body main .vb-quick-wrap.vb-fit787{overflow-x:hidden!important}
 html body main .vb-quick-wrap.vb-fit787 table.vb-quick-table{min-width:0!important;width:100%!important}
 html body main table.vb-quick-table td.vb-c-phone,html body main table.vb-quick-table td.vb-c-email,html body main table.vb-quick-table td.vb-c-website{overflow:hidden!important;text-overflow:ellipsis!important}
+
+/* Pack789 traffic-first: double-rail empty space fix. Auto-rail wraps main
+   (.vb-rail-layout 272px+1fr) while inner .article-layout also reserves
+   272px for a server toc that does not exist on renderArticle pages
+   (anime screenshot) -> blank column, content squeezed right/down.
+   Inner layout single column when no toc inside; breadcrumb one row. */
+html body .vb-rail-layout .article-layout:not(:has(>.toc-card)){grid-template-columns:minmax(0,1fr)!important;width:100%!important;margin:0!important}
+html body .vb-rail-layout .article-layout:not(:has(>.toc-card))>article{grid-column:1!important;grid-row:1!important}
+html body .vb-rail-layout>.breadcrumbs,html body main .breadcrumbs{display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;align-items:center!important}
+@media(max-width:1099px){html body .vb-rail-layout .article-layout{grid-template-columns:minmax(0,1fr)!important;width:100%!important}html body .vb-rail-layout .article-layout>article{grid-column:1!important}}
+
+/* Pack789 amend: proper left sticky rail (anime/entertainment guides).
+   Crammed top strip kabhi nahi: nav block, ek link ek line, white text
+   normal case, mustard label + active pill, proper padding. */
+@media(min-width:1100px){
+ html body .article-layout:has(>.toc-card.vb-rail-proper){display:grid!important;grid-template-columns:272px minmax(0,1fr)!important;gap:1.6rem!important;width:min(1280px,calc(100% - 2rem))!important;margin:0 auto!important;align-items:start!important}
+ html body .article-layout>.toc-card.vb-rail-proper{display:block!important;grid-column:1!important;grid-row:1!important;position:sticky!important;top:var(--vb-sticky-top,5.6rem)!important;max-height:calc(100vh - var(--vb-header-h,66px) - 24px)!important;overflow:auto!important;background:#07332B!important;border:none!important;border-radius:18px!important;padding:18px 14px!important;color:#EAF0E8!important;width:auto!important;min-width:0!important}
+ html body .article-layout:has(>.toc-card.vb-rail-proper)>article{grid-column:2!important;grid-row:1!important;min-width:0!important}
+ html body .toc-card.vb-rail-proper h2{color:#F2C230!important;font-family:var(--vb-font-mono,monospace)!important;font-size:.78rem!important;letter-spacing:.18em!important;text-transform:uppercase!important;margin:0 0 .8rem!important;padding:0 .55rem!important}
+ html body .toc-card.vb-rail-proper nav{display:block!important}
+ html body .toc-card.vb-rail-proper a{display:block!important;color:#fff!important;font-family:var(--vb-font-body,inherit)!important;font-size:.92rem!important;font-weight:600!important;line-height:1.45!important;text-transform:none!important;letter-spacing:normal!important;padding:10px 14px!important;margin:2px 0!important;border-radius:12px!important;border-left:none!important;overflow-wrap:break-word!important}
+ html body .toc-card.vb-rail-proper a[data-level="3"]{padding-left:26px!important;font-size:.86rem!important;font-weight:400!important;color:#DCE8DF!important}
+ html body .toc-card.vb-rail-proper a:hover{background:rgba(242,194,48,.25)!important;color:#fff!important}
+ html body .toc-card.vb-rail-proper a.is-active{background:#F2C230!important;color:#111512!important;font-weight:800!important}
+}
+@media(max-width:1099px){
+ html body .article-layout>.toc-card.vb-rail-proper{display:none!important}
+ html body details.toc-mobile{display:block!important}
+ html body details.toc-mobile nav{display:block!important}
+ html body details.toc-mobile a{display:block!important;text-transform:none!important}
+}
