@@ -1205,10 +1205,10 @@ if(faqs.length){var last=faqs[faqs.length-1];var el=last.nextElementSibling;
 (function(){try{
 var page=document.querySelector('.bus-page'); if(!page||page.dataset.vb773)return; page.dataset.vb773='1';
 var img=page.querySelector('.bus-hero img');
-if(img){img.src='/assets/bus773/haryana-roadways-volvo-ai-773.webp';img.alt='Haryana Roadways Volvo bus at a bus terminal (AI illustration)';img.removeAttribute('loading');}
+if(img){img.src='/assets/bus774/haryana-roadways-bus-ai-774-v2.webp';img.alt='Ordinary Haryana Roadways bus at a bus stand (AI illustration)';img.removeAttribute('loading');}
 var cap=page.querySelector('.bus-hero figcaption');
-if(cap)cap.textContent='Pictured: Haryana Roadways Volvo bus — AI illustration, not a photograph of a specific departure.';
-document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"]').forEach(function(m){m.setAttribute('content','https://visitbest.in/assets/bus773/haryana-roadways-volvo-ai-773-og.jpg');});
+if(cap)cap.textContent='Pictured: Ordinary Haryana Roadways bus at a bus stand — AI illustration, not a photograph of a specific departure.';
+document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"]').forEach(function(m){m.setAttribute('content','https://visitbest.in/assets/bus774/haryana-roadways-bus-ai-774-v2-og.jpg');});
 var facts=page.querySelector('.bus-facts dl');
 if(facts){
  var stats=document.createElement('div');stats.className='vb-bus-stats';var fareRows=[];
