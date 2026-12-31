@@ -751,7 +751,7 @@ function renderPage({ title, description, canonical = "/", body, currentPath = "
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="${escapeHtml(robots)}"><meta property="og:type" content="website"><meta property="og:site_name" content="VisitBest"><meta property="og:url" content="${canonicalUrl}"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"><link rel="stylesheet" href="/site.css?v=787">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=787" defer></script></body></html>`;
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"><link rel="stylesheet" href="/site.css?v=788">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=788" defer></script></body></html>`;
 }
 
 function breadcrumbs(items) {
@@ -1102,7 +1102,48 @@ function vbGoodWatch(html) {
   return out;
 }
 
+
+// Pack 788 (31 Dec 2026): categories bana kar standalone pages reassign (owner approved).
+// Slug-rule classifier: har standalone guide apni family category me; site/policy pages excluded.
+// Existing post/legacy category tabhi override hoti hai jab slug family clear ho (event guides
+// Business se, pharma Corporates se, uncategorized nature/travel/brands me). Poll untouched.
+const VB788_RULES = [
+  ["Guest Post", /^guest-post/],
+  ["Sports", /super-bowl|nba-all-star|messi-vs|lebron-james/],
+  ["Reality Shows", /bigg-boss|big-brother|pinoy-big-brother|indian-idol|star-academy|the-traitors|love-island|survivor|masterchef|a-fazenda|la-casa|voice-kids|khatron|dance-deewane|sa-re-ga-ma|roadies|splitsvilla|secret-story|iifa|filmfare|oscars|grammys|miss-universe|miss-world|beauty-pageant|voting|winner-prediction|housemates|contestants|gran-hermano|les-traitres|wie-is-de-mol|dancing-with-the-stars|danse-avec|strictly-come|the-voice|mr-trot|dubai-bling|alliance-season|eurovision|benidorm-fest|festivali|vidbir|golden-disc|golden-globes|grammy|miss-france|pbb|scoutop|qazi-touqeer|yung-dsa|box-office|-poll/],
+  ["Bus Time Table", /roadways-bus|bus-time-table|bus-timetable|bus-timings/],
+  ["Wedding", /wedding|bridal|shaadi|marriage-hall/],
+  ["Event Management", /event-management|event-planner|banquet|catering|dj-|makeup-artist|mehndi|decorator/],
+  ["Astrologers", /astrolog|vastu|numerolog|tarot|palmist/],
+  ["Spa & Wellness", /spa|salon|massage|wellness|yoga|gym|fitness-cent|beauty-parlour/],
+  ["Healthcare", /dental|hospital|clinic|doctor|ivf|lasik|hair-transplant|physiotherap|ayurved|homeopath|diagnostic|eye-care|fertility/],
+  ["Pharma", /pharma|pharmaceutical|medicine|drug|pesticide|agrochemical|chemical-compan|biotech/],
+  ["Digital Marketing", /digital-marketing|seo|advertising-agenc|social-media|ppc|content-marketing|influencer-marketing|branding-agenc|marketing-agenc|pr-agenc|public-relations/],
+  ["Technology", /app-development|software|it-company|it-companies|it-staffing|web-development|website-development|ai-development|shopify|ecommerce-development|mobile-app|dating-app|game-development|blockchain|cloud|cyber|data-analytics|machine-learning|saas|tech-compan|computer|pdf-editor|calculator|hosting|domain/],
+  ["Home Services", /packers-and-movers|moving-compan|solar|pest-control|cleaning-service|plumber|electrician|carpenter|interior-design|architect|construction-compan|real-estate|property-dealer|security-service|driving-school|car-rental|photographer|photo-studio/],
+  ["Education", /school|college|universit|coaching|institute|education|cbse|icse|exam|upsc|jee|neet|course|training-cent|play-school|kindergarten/],
+  ["Nature", /species|animal|bird|parrot|primate|cat|dog|canine|feline|cattle|horse|fish|snake|lizard|endangered|wildlife|flower|plant|tree|lemon|fruit|galliformes|nimbu/],
+  ["Travel", /beach|places-to-visit|tourist|travel|hotel|resort|hill-station|waterfall|temple|fort|palace|museum|zoo|adventure-activit|trekking|camping|airline|casino|libraries|famous-places|places-for|pyramids/],
+  ["Sports", /cricket|football|ipl|kabaddi|badminton|tennis|olympic|sports|bat-in|player|super-bowl|nba|messi|lebron|ronaldo/],
+  ["Science", /planet|science|space|astronomy|physics|chemistry/],
+  ["Actress", /actress|actresses/],
+  ["Entertainment", /actor|singer|celebrity|bollywood|hollywood|anime|movie|film|web-series|ott|shayari|song|music|dance-academ|comedian|influential-women|fashion-designer|richest|tallest|handsome|rapper|motivational-speaker|followed-person|sidhu-moose|net-worth|avengers|mmff|beautiful-.*women|most-beautiful/],
+  ["Brands", /brand|perfume|watch|shoe|sneaker|laptop|phone|mobile|television|air-conditioner|refrigerator|washing-machine|geyser|water-purifier|best-ro-|ro-under|mixer|grinder|headphone|earbud|joystick|flatware|tiles|newspaper|coffee|whiskey|beer|wine|bike|scooter|mattress|sofa|furniture|kitchen|skincare|cosmetic|lipstick|shampoo|soap|toothpaste|detergent|stove|juicer|ceiling-fan|speaker|blender|wall-putty|hair-straightener|moisturizer|pressure-cooker|jewellers/],
+  ["Lifestyle", /lifestyle|fashion|beauty|health|fitness|weight|diet|food|restaurant|cafe|bakery|hostel|paying-guest|pg-in-|gift|christmas|diwali|valentine|birthday|pet|chocolate|leaders-in-history|photography-books/],
+  ["Business", /compan|agenc|consultant|manufacturer|dealer|distributor|supplier|exporter|importer|wholesale|franchise|startup|business/],
+];
+const VB788_SITE_PAGES = new Set(["about","advertise-with-us","contact-us","dmca","privacy-policy","search","tools","write-for-us","terms","terms-and-conditions"]);
+function vb788Category(slug) {
+  const clean = String(slug || "").replace(/^\/+|\/+$/g, "").split("/").pop();
+  if (!clean || VB788_SITE_PAGES.has(clean)) return null;
+  if (String(slug).startsWith("/education/") || String(slug).startsWith("education/")) return "Education";
+  for (const [name, pattern] of VB788_RULES) if (pattern.test(clean)) return name;
+  return null;
+}
+const VB788_NEW_CATEGORIES = ["Reality Shows","Bus Time Table","Event Management","Wedding","Astrologers","Spa & Wellness","Healthcare","Pharma","Digital Marketing","Home Services","Guest Post"];
+
 function renderArticle({ slug, title, summary, html, datePublished, dateModified, category, image, ogImage = null, canonical = urlFor(slug), type = "article" }) {
+  category = vb788Category(slug) || category; // Pack 788 breadcrumb/pill family category
   const rich = vbRichBoxes(html, category, slug);
   const prepared = addHeadingIds(vbInjectMid(vbPicturedCaptions(vbFaqAccordion(vbSplitParagraphs(vbGoodWatch(placeBuyCtas(html, slug))))), rich.mid));
   const description = truncate(summary || prepared.html);
@@ -1204,11 +1245,11 @@ function fallbackForPage(page) {
 }
 
 function archiveCardFromPost(item) {
-  return { href: urlFor(item.slug), title: item.slug === "event-management-companies-in-kochi" ? decodeEntities(item.title?.rendered).replace(/top 18/gi, "Top 19") : decodeEntities(item.title?.rendered), summary: truncate(String(item.excerpt?.rendered || item.content?.rendered || "").replace(/top 18 event management companies in Kochi/gi, "top 19 event management companies in Kochi")), date: item.date, image: itemImage(item), category: taxonomyLabel(item)[0] || "Guide" };
+  return { href: urlFor(item.slug), title: item.slug === "event-management-companies-in-kochi" ? decodeEntities(item.title?.rendered).replace(/top 18/gi, "Top 19") : decodeEntities(item.title?.rendered), summary: truncate(String(item.excerpt?.rendered || item.content?.rendered || "").replace(/top 18 event management companies in Kochi/gi, "top 19 event management companies in Kochi")), date: item.date, image: itemImage(item), category: vb788Category(item.slug) || taxonomyLabel(item)[0] || "Guide" };
 }
 
 function archiveCardFromLegacy(item) {
-  return { href: urlFor(item.slug), title: item.title, summary: item.summary, date: buildDate, image: editorialImage(item.imageCluster, item.slug), category: item.category };
+  return { href: urlFor(item.slug), title: item.title, summary: item.summary, date: buildDate, image: editorialImage(item.imageCluster, item.slug), category: vb788Category(item.slug) || item.category };
 }
 
 // Pack 676 (22 Dec 2026): GSC crawled/discovered-not-indexed fix.
@@ -2474,16 +2515,39 @@ for (const item of business) await writeRoute(urlFor(item.slug, "/business"), re
 
 const postCards = posts.map(archiveCardFromPost);
 const legacyCards = legacyPages.filter((item) => !["privacy-policy", "tools"].includes(item.slug)).map(archiveCardFromLegacy);
-for (const category of categories) {
-  const cards = [...postCards.filter((card) => card.category === category.name), ...legacyCards.filter((card) => card.category === category.name)];
+// Pack 788: standalone module pages bhi category archive me (pehle sirf posts+legacy the).
+const vb788Standalone = [
+  ...directory654Pages, ...directory655Pages, ...directory658Pages, ...directory663Pages,
+  ...directory668Pages, ...directory679Pages, ...directory682Pages, ...directory686Pages,
+  ...directory693Pages, ...directory705Pages, ...directory706Pages, ...directory723Pages,
+  ...directory727Pages, ...directory735Pages, ...directory737Pages, ...directory739Pages,
+  ...directory740Pages, ...directory744Pages, ...directory758Pages, ...directory764Pages,
+  ...directory769Pages, ...astrologerPages, ...guestPages,
+].map((entry) => ({ href: urlFor(entry.slug), title: entry.title, summary: entry.summary || entry.title, date: buildDate, image: entry.image ? (typeof entry.image === "string" ? { src: entry.image, alt: entry.title } : entry.image) : null, category: vb788Category(entry.slug) }));
+const vb788ModuleCards = [
+  ...bbPolls.map((item) => ({ href: urlFor(item.slug), title: item.h1 || item.title, summary: item.metaDesc || item.h1 || item.title, category: vb788Category(item.slug) || "Reality Shows" })),
+  ...listPolls.map((item) => ({ href: urlFor(item.slug), title: item.h1 || item.title, summary: item.metaDesc || item.h1 || item.title, category: vb788Category(item.slug) || "Entertainment" })),
+  { href: urlFor(busHub.slug), title: busHub.title, summary: busHub.metaDesc || busHub.title, category: "Bus Time Table" },
+  ...busRoutes.map((item) => ({ href: urlFor(item.slug), title: item.title, summary: item.metaDesc || item.title, category: "Bus Time Table" })),
+  ...educationLists.map((item) => ({ href: urlFor(item.slug), title: item.title, summary: item.metaDesc || item.summary || item.title, category: "Education" })),
+  ...calculatorPages.map((item) => ({ href: urlFor(item.slug), title: item.title, summary: item.meta || item.title, category: "Technology" })),
+  ...(contentPackManifest.pages || []).map((p) => ({ href: p.path, title: p.title, summary: p.title, category: vb788Category(p.path) || "Education" })),
+];
+const vb788Seen = new Set([...postCards, ...legacyCards].map((card) => card.href));
+const vb788ExtraCards = [...vb788Standalone, ...vb788ModuleCards].filter((card) => card.category && card.title && !vb788Seen.has(card.href) && vb788Seen.add(card.href));
+const vb788AllCards = [...postCards, ...legacyCards, ...vb788ExtraCards];
+const vb788Categories = [...categories, ...VB788_NEW_CATEGORIES.filter((name) => !categories.some((c) => c.name.toLowerCase() === name.toLowerCase())).map((name) => ({ name, slug: slugify(name), vb788New: true }))];
+for (const category of vb788Categories) {
+  if (category.vb788New) addRoute(`/category/${category.slug}/`, { title: category.name, type: "archive", alias: true }); // Pack 788: sitemap/indexing hold
+  const cards = vb788AllCards.filter((card) => card.category === category.name);
   const totalPages = Math.max(1, Math.ceil(cards.length / 12));
   for (let page = 1; page <= totalPages; page += 1) {
     const current = page === 1 ? `/category/${category.slug}/` : `/category/${category.slug}/page/${page}/`;
-    await writeRoute(current, renderArchive({ title: category.name, description: `VisitBest ${category.name.toLowerCase()} guides, comparisons, and explainers — ${cards.length} guides with rankings, comparisons and practical advice.`, cards: cards.slice((page - 1) * 12, page * 12), currentPath: current, page, totalPages, basePath: `/category/${category.slug}`, totalCount: cards.length, ...(page === 1 ? guideArchiveContent("category", category.name, cards) : {}) }));
+    await writeRoute(current, renderArchive({ title: category.name, description: `VisitBest ${category.name.toLowerCase()} guides, comparisons, and explainers — ${cards.length} guides with rankings, comparisons and practical advice.`, cards: cards.slice((page - 1) * 12, page * 12), currentPath: current, page, totalPages, basePath: `/category/${category.slug}`, totalCount: cards.length, ...(category.vb788New ? { robots: "noindex,follow" } : {}), ...(page === 1 ? guideArchiveContent("category", category.name, cards) : {}) }));
   }
 }
 
-const allLegacyCategoryNames = [...new Set(legacyCards.map((card) => card.category))].filter((name) => name && !categories.some((category) => category.name.toLowerCase() === name.toLowerCase()));
+const allLegacyCategoryNames = [...new Set(legacyCards.map((card) => card.category))].filter((name) => name && !vb788Categories.some((category) => category.name.toLowerCase() === name.toLowerCase()));
 for (const name of allLegacyCategoryNames) {
   const cards = legacyCards.filter((card) => card.category === name);
   const current = `/category/${slugify(name)}/`;
