@@ -1233,15 +1233,66 @@ page.querySelectorAll('.vb-rules,.vb-skip').forEach(function(e){e.remove();});
 (function(){try{document.querySelectorAll('.bus-page .bus-type-card p').forEach(function(p){
  var m=p.textContent.match(/^(\d+)\s+departures/);if(m)p.innerHTML='<strong style="font-family:Bricolage Grotesque,sans-serif;font-size:28px;color:#07332B">'+m[1]+'</strong> departures a day';});}catch(e){}})();
 
-/* Pack 775 article AI heroes Batch 1 */
+/* Pack 776: real header height + education table widths/scroll sync */
+(function(){function setH(){var h=document.querySelector('.site-header');if(h)document.documentElement.style.setProperty('--vb-header-h',Math.ceil(h.getBoundingClientRect().height)+'px');}
+setH();window.addEventListener('resize',setH);window.addEventListener('load',setH);
+function edu(){document.querySelectorAll('table.edu-table,table.edu-quick-table').forEach(function(t){
+ var widths=t.classList.contains('edu-quick-table')?[64,300,150,466]:[64,300,150,140,150,330,110,110,150,150,220,170,150];
+ /* edu-table 12 cols: rank/institution/city/state/type/evidence/students/teachers/campus/facilities/fact/notable/rating -> trim */
+ if(!t.classList.contains('edu-quick-table'))widths=[64,290,145,135,145,320,105,105,145,145,210,160,150];
+ var cg=t.querySelector('colgroup');if(cg)cg.remove();cg=document.createElement('colgroup');
+ widths.slice(0,t.rows[0]?t.rows[0].cells.length:widths.length).forEach(function(w){var c=document.createElement('col');c.style.width=w+'px';cg.appendChild(c);});
+ t.insertBefore(cg,t.firstChild);t.style.minWidth=widths.reduce(function(a,b){return a+b},0)+'px';
+ var wrap=t.parentElement;if(wrap&&!wrap.previousElementSibling?.classList.contains('vb-topscroll')){
+  var top=document.createElement('div');top.className='vb-topscroll';top.style.overflowX='auto';top.style.maxWidth='100%';
+  top.innerHTML='<div style="height:1px;width:'+t.style.minWidth+'"></div>';wrap.parentNode.insertBefore(top,wrap);
+  var syncing=false;top.addEventListener('scroll',function(){if(!syncing){syncing=true;wrap.scrollLeft=top.scrollLeft;syncing=false;}});
+  wrap.addEventListener('scroll',function(){if(!syncing){syncing=true;top.scrollLeft=wrap.scrollLeft;syncing=false;}});}
+});}
+if(document.readyState!=='loading')edu();else document.addEventListener('DOMContentLoaded',edu);setTimeout(edu,600);})();
+
+/* Pack 777 A-to-Z template QA fixes */
 (function(){try{
-var H={"pinoy-big-brother-collab-3-voting-tally": "Reality-show voting stage with spotlights", "event-management-companies-in-kochi": "Event mandap by the Kochi backwaters", "best-dental-clinic-in-chandigarh": "Modern dental clinic treatment room", "best-hospitals-in-india": "Large multi-specialty hospital building in India", "canine-species": "Wild canine pack in a forest habitat", "best-ac-brands-in-india": "Split air conditioner in an Indian living room", "best-solar-companies-in-india": "Rooftop solar panels on an Indian home", "best-spa-in-delhi": "Calm spa therapy room in Delhi", "best-astrologer-in-mumbai": "Astrology desk with kundli chart and diya in Mumbai", "best-digital-marketing-agency-in-bangalore": "Digital marketing team working in a Bangalore office", "wedding-planners-in-delhi": "Decorated wedding mandap in Delhi", "best-packers-and-movers-in-delhi": "Movers loading household goods into a truck in Delhi", "best-digital-marketing-agency-in-usa": "Marketing office overlooking a US city skyline", "best-seo-agencies-in-usa": "SEO analytics dashboards on office screens", "it-staffing-companies-in-usa": "Corporate office lobby in the USA", "best-astrologer-in-chicago": "Astrology desk overlooking the Chicago skyline", "bigg-boss-20-voting-week-14": "Reality-show house living-area set with camera lights", "best-coaching-institute-in-chandigarh": "Coaching classroom with students in Chandigarh", "best-driving-school-in-mohali": "Driving-school car on a Mohali road", "event-management-companies-in-delhi": "Outdoor event stage and lawn setup in Delhi"};
-var slug=location.pathname.replace(/^\/|\/$/g,'');var cap=H[slug];if(!cap||document.querySelector('.vb-ai-hero'))return;
-var main=document.querySelector('main article,main .article-body,main')||document.body;
-var fig=document.createElement('figure');fig.className='vb-ai-hero';
-fig.innerHTML='<img src="/assets/aihero775/'+slug+'-ai-775.webp" alt="'+cap+' (AI illustration)" width="1600" height="900" fetchpriority="high"><figcaption>Pictured: '+cap+' — AI illustration.</figcaption>';
-var anchor=main.querySelector('h1');
-var lede=anchor?anchor.closest('header,section,div'):null;
-if(lede&&lede.parentNode&&lede!==main)lede.after(fig);else if(anchor)anchor.after(fig);else main.prepend(fig);
-document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"]').forEach(function(m){m.setAttribute('content','https://visitbest.in/assets/aihero775/'+slug+'-ai-775-og.jpg');});
+ /* header height: ResizeObserver, ignore nav-open growth */
+ var hdr=document.querySelector('.site-header');
+ function setH2(){if(!hdr||document.body.classList.contains('nav-open'))return;
+  var h=Math.ceil(hdr.getBoundingClientRect().height);
+  if(h>40&&h<140)document.documentElement.style.setProperty('--vb-header-h',h+'px');}
+ setH2();if(window.ResizeObserver&&hdr)new ResizeObserver(setH2).observe(hdr);
+ window.addEventListener('load',setH2);
+ /* long tables: real vertical scrollport so sticky thead top:0 works;
+    dedupe edu double topscroll (770 vb-quick-topscroll + 776 vb-topscroll) */
+ document.querySelectorAll('.vb-topscroll').forEach(function(el){
+  var n=el.nextElementSibling;
+  if(n&&n.previousElementSibling&&document.querySelector('.vb-quick-topscroll'))el.remove();});
+ document.querySelectorAll('main table').forEach(function(t){
+  var rows=t.querySelectorAll('tbody tr').length;
+  var wrap=t.closest('.vb-quick-wrap,.table-scroll,.table-wrap,.vb-comp-wrap,.vb710-tablewrap,.edu-table-wrap,.edu-quick-table-wrap,div[class$="-table-wrap"]');
+  if(wrap&&rows>10)wrap.classList.add('vb-long-wrap');});
+ /* search page: auto-rail is noise above the form */
+ if(/^\/search\/?$/.test(location.pathname)){
+  document.querySelectorAll('.vb-rail-layout>.toc-card').forEach(function(el){el.remove();});
+  document.querySelectorAll('.vb-rail-layout').forEach(function(el){el.classList.remove('vb-rail-layout');});}
+ /* Additional Details: only hide its own small block, never article */
+ document.querySelectorAll('.vb-additional-details').forEach(function(el){
+  if(el.textContent.length>4000||el.querySelector('article,table'))el.classList.remove('vb-additional-details');});
+ /* duplicate FAQ headings: keep first */
+ var faqSeen=0;document.querySelectorAll('h2,h3').forEach(function(h){
+  if(/^frequently asked questions$/i.test(h.textContent.trim())){faqSeen++;if(faqSeen>1)h.style.display='none';}});
+ /* empty Related/Popular headings with no links before next heading */
+ document.querySelectorAll('h2,h3').forEach(function(h){
+  if(!/^(related|popular)\b/i.test(h.textContent.trim()))return;
+  var el=h.nextElementSibling,has=false;
+  while(el&&!/^H[123]$/.test(el.tagName)){if(el.querySelector&&el.querySelector('a')){has=true;break;}el=el.nextElementSibling;}
+  if(!has)h.style.display='none';});
+ /* paragraph rule: split long prose paragraphs ~210 chars (2-3 lines) */
+ document.querySelectorAll('main article .prose>p,main .prose>p').forEach(function(p){
+  if(p.closest('.poll,.vb-poll,table,.vb-note,figure,nav,header,footer'))return;
+  var txt=p.textContent.replace(/\s+/g,' ').trim();
+  if(txt.length<=240||p.querySelector('a,img,strong,em,span'))return;
+  var parts=txt.match(/[^.!?]+[.!?]+["']?\s*/g);if(!parts||parts.length<2)return;
+  var chunks=[],cur='';parts.forEach(function(s){if((cur+s).length>210&&cur){chunks.push(cur.trim());cur=s;}else cur+=s;});
+  if(cur.trim())chunks.push(cur.trim());if(chunks.length<2)return;
+  p.textContent=chunks[0];
+  var anchor=p;chunks.slice(1).forEach(function(c){var np=document.createElement('p');np.textContent=c;anchor.after(np);anchor=np;});});
 }catch(e){}})();
