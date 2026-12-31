@@ -751,7 +751,7 @@ function renderPage({ title, description, canonical = "/", body, currentPath = "
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="${escapeHtml(robots)}"><meta property="og:type" content="website"><meta property="og:site_name" content="VisitBest"><meta property="og:url" content="${canonicalUrl}"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"><link rel="stylesheet" href="/site.css?v=794">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=794" defer></script></body></html>`;
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"><link rel="stylesheet" href="/site.css?v=795">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=795" defer></script></body></html>`;
 }
 
 function breadcrumbs(items) {
@@ -2440,6 +2440,19 @@ function pack721AuronLive(html, slug) {
 await fs.rm(distDir, { recursive: true, force: true });
 await fs.mkdir(distDir, { recursive: true });
 await fs.cp(publicDir, distDir, { recursive: true });
+// Pack 795: 8 legacy slugs skipped in legacyPages loop ship as static public/<slug>/index.html
+// bypassing renderArticle (unversioned assets, no rail). Post-process copied static HTML.
+for (const slug of ["construction-companies-in-chandigarh","construction-companies-in-hyderabad","hottest-chinese-actors","lizards-species","most-beautiful-bollywood-actresses","best-cricket-bat-in-india","best-sites-to-watch-anime","beautiful-young-hollywood-actresses"]) {
+  const f = path.join(distDir, slug, "index.html");
+  try {
+    let h = await fs.readFile(f, "utf8");
+    h = h.replaceAll('href="/site.css"', 'href="/site.css?v=795"').replaceAll('src="/site.js"', 'src="/site.js?v=795"');
+    h = h.replace('<div class="article-layout">', '<div class="article-layout vb794-layout vb795-static">');
+    h = h.replace('<aside class="article-sidebar">', '<aside id="vb-guide-rail" class="article-sidebar toc-card vb794-rail vb795-rail">');
+    await fs.writeFile(f, h);
+  } catch {}
+}
+
 // Web Stories removed site-wide (owner order, 27 Nov 2026): never ship the story folders.
 await fs.rm(path.join(distDir, "web-stories"), { recursive: true, force: true });
 await fs.rm(path.join(distDir, "bigg-boss-20-web-stories"), { recursive: true, force: true });
