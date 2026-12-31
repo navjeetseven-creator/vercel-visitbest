@@ -2056,3 +2056,101 @@ if(/species|animals|birds|fish|trees|flowers|hospitals/.test(slug)){
   }
  });
 })();
+
+/* Pack792 rendered FAIL fix: 789/790 scripts missed live structures
+   (anime toc inside breadcrumb nav / article not direct child;
+   Zen captions + glance generated in other containers). Idempotent,
+   runs late too. Poll votes/standings/debate untouched. */
+(function(){
+ function fix792(){
+  var slug=location.pathname;
+  var reality=!!document.querySelector('.bb-page')||/(bigg-boss|pinoy-big-brother|indian-idol|big-brother|star-academy|the-traitors|love-island|survivor|masterchef)/i.test(slug);
+  if(reality){
+   document.body.classList.add('vb-reality790','vb-reality792');
+   var leader=null,total=0,options=0;
+   document.querySelectorAll('main table').forEach(function(t){
+    var heads=Array.from(t.querySelectorAll('th')).map(function(x){return x.textContent.trim().toLowerCase()});
+    if(heads.indexOf('option')<0||!heads.some(function(h){return /votes/.test(h)}))return;
+    t.classList.add('vb-poll-table790');
+    var rows=Array.from(t.querySelectorAll('tbody tr')).filter(function(r){return r.querySelectorAll('td').length>=4});
+    options=Math.max(options,rows.length);
+    rows.forEach(function(r,i){
+     var cells=r.querySelectorAll('td'),opt=cells[1];
+     opt.querySelectorAll('figcaption,.vb-pictured,[class*="caption"]').forEach(function(c){c.remove()});
+     var fig=opt.querySelector('figure');
+     if(fig){while(fig.firstChild)fig.parentNode.insertBefore(fig.firstChild,fig);fig.remove()}
+     /* stray Pictured text nodes hatao */
+     Array.from(opt.childNodes).forEach(function(n){
+      if(n.nodeType===3&&/pictured/i.test(n.nodeValue))n.remove();
+     });
+     opt.querySelectorAll('*').forEach(function(el){
+      if(el.children.length===0&&/^(\s*Pictured:\s*)+/i.test(el.textContent)&&el.tagName!=='STRONG')el.remove();
+     });
+     var img=opt.querySelector('img');
+     if(img){img.classList.add('vb-poll-photo790');img.removeAttribute('width');img.removeAttribute('height')}
+     var name=((opt.querySelector('strong')||{}).textContent||(img?img.alt:'')).trim();
+     var votes=parseInt((cells[3].textContent||'').replace(/[^\d]/g,''),10)||0;
+     if(!r.dataset.vb792){total+=votes;r.dataset.vb792='1';r.dataset.votes=votes}
+     else total+=parseInt(r.dataset.votes||'0',10);
+     if(i===0&&name)leader={name:name,votes:votes,share:cells[4]?cells[4].textContent.trim():''};
+     opt.classList.add('vb-poll-option790');
+    });
+   });
+   document.querySelectorAll('main figcaption,main .vb-pictured').forEach(function(c){
+    if(c.closest('table')){c.remove();return}
+    c.textContent=c.textContent.replace(/^(\s*Pictured:\s*)+/i,'');
+   });
+   /* At a Glance: sabse chhota container jisme dono text hon */
+   if(leader){
+    var cands=Array.from(document.querySelectorAll('main section,main div,main aside')).filter(function(el){
+     var t=el.textContent.replace(/\s+/g,' ');
+     return /at a glance/i.test(t)&&/options compared/i.test(t)&&!el.querySelector('table')&&t.length<400;
+    }).sort(function(a,b){return a.textContent.length-b.textContent.length});
+    var box=cands[0];
+    if(box&&!box.classList.contains('vb-glance790')){
+     box.classList.add('vb-glance790');
+     var upd=(document.body.textContent.match(/Updated\s+(\d{1,2}\s+\w+\s+\d{4})/)||[])[1]||'';
+     box.innerHTML='<span class="vb-glance790-label">At a glance</span>'
+      +'<span class="vb-glance790-chip">🏆 Leader: <strong></strong></span>'
+      +'<span class="vb-glance790-chip">🗳️ <strong>'+leader.votes.toLocaleString('en-IN')+'</strong> Open Poll votes'+(leader.share?' · '+leader.share:'')+'</span>'
+      +'<span class="vb-glance790-chip">'+options+' options</span>'
+      +'<span class="vb-glance790-chip">Total '+total.toLocaleString('en-IN')+' votes</span>'
+      +(upd?'<span class="vb-glance790-chip">Updated '+upd+'</span>':'');
+     box.querySelector('.vb-glance790-chip strong').textContent=leader.name;
+    }
+   }
+   return;
+  }
+  /* Non-reality guide (anime): article kahin bhi ho, toc breadcrumb
+     nav ke andar bhi ho to nikaal kar left rail banao */
+  var article=document.querySelector('main article')||document.querySelector('article');
+  if(!article)return;
+  var layout=article.closest('.article-layout')||article.parentElement;
+  var tocs=Array.from(document.querySelectorAll('.toc-card')).filter(function(el){return !el.classList.contains('toc-mobile')});
+  var rail=tocs[0]||null;
+  tocs.slice(1).forEach(function(el){el.remove()});
+  if(!rail){
+   var heads=Array.from(article.querySelectorAll('h2')).filter(function(h){return h.textContent.trim().length>2}).slice(0,18);
+   if(heads.length<3)return;
+   heads.forEach(function(h,i){if(!h.id)h.id='vb792-sec-'+i});
+   rail=document.createElement('aside');rail.className='toc-card vb-rail-auto';
+   rail.innerHTML='<h2>In this guide</h2><nav aria-label="Table of contents"></nav>';
+   var nav=rail.querySelector('nav');
+   heads.forEach(function(h){var a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent.trim();nav.appendChild(a)});
+  }
+  /* crammed strip: breadcrumb nav ke andar toc ho to bahar nikalo */
+  if(rail.parentElement!==layout||layout.firstElementChild!==rail)layout.insertBefore(rail,layout.firstElementChild);
+  layout.classList.add('vb792-layout');
+  rail.classList.add('vb-rail-proper','vb792-rail');
+  /* Related left column se article end me */
+  document.querySelectorAll('main .related,main [class*="related"]').forEach(function(el){
+   if(el.closest('article')||el.closest('.toc-card')||!el.querySelector('a'))return;
+   article.appendChild(el);
+  });
+  document.body.classList.add('vb792-guide');
+ }
+ fix792();
+ document.addEventListener('DOMContentLoaded',fix792);
+ window.addEventListener('load',fix792);
+ setTimeout(fix792,400);setTimeout(fix792,1200);
+})();
