@@ -1200,3 +1200,35 @@ if(faqs.length){var last=faqs[faqs.length-1];var el=last.nextElementSibling;
   if(!/^H[123]$/.test(el.tagName)&&/^(Call |Full details|WhatsApp|Phone:)/.test(el.textContent.trim())&&el.textContent.length<600)el.style.display='none';
   el=nx;}}
 }catch(e){}})();
+
+/* Pack 773 bus layout */
+(function(){try{
+var page=document.querySelector('.bus-page'); if(!page||page.dataset.vb773)return; page.dataset.vb773='1';
+var img=page.querySelector('.bus-hero img');
+if(img){img.src='/assets/bus773/haryana-roadways-volvo-ai-773.webp';img.alt='Haryana Roadways Volvo bus at a bus terminal (AI illustration)';img.removeAttribute('loading');}
+var cap=page.querySelector('.bus-hero figcaption');
+if(cap)cap.textContent='Pictured: Haryana Roadways Volvo bus — AI illustration, not a photograph of a specific departure.';
+document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"]').forEach(function(m){m.setAttribute('content','https://visitbest.in/assets/bus773/haryana-roadways-volvo-ai-773-og.jpg');});
+var facts=page.querySelector('.bus-facts dl');
+if(facts){
+ var stats=document.createElement('div');stats.className='vb-bus-stats';var fareRows=[];
+ facts.querySelectorAll(':scope > div').forEach(function(d){
+  var dt=d.querySelector('dt'),dd=d.querySelector('dd');if(!dt||!dd)return;
+  if(/fare/i.test(dt.textContent)){
+   dd.innerHTML.split(/<br\s*\/?>/i).forEach(function(part){
+    var t=part.replace(/<[^>]+>/g,'').trim();var i=t.lastIndexOf(':');
+    if(i>0)fareRows.push([t.slice(0,i).trim(),t.slice(i+1).trim()]);});
+  }else{var c=document.createElement('div');c.className='vb-bus-stat';c.appendChild(dt.cloneNode(true));c.appendChild(dd.cloneNode(true));stats.appendChild(c);}
+ });
+ facts.replaceWith(stats);
+ if(fareRows.length){var tb=document.createElement('table');tb.className='vb-bus-fares';
+  tb.innerHTML='<thead><tr><th>Bus type</th><th>Fare as published</th></tr></thead><tbody>'+fareRows.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>';}).join('')+'</tbody>';
+  stats.after(tb);}
+}
+/* commerce filler off bus pages */
+page.querySelectorAll('.vb-rules,.vb-skip').forEach(function(e){e.remove();});
+}catch(e){}})();
+
+/* Pack 773 bus type departures big number */
+(function(){try{document.querySelectorAll('.bus-page .bus-type-card p').forEach(function(p){
+ var m=p.textContent.match(/^(\d+)\s+departures/);if(m)p.innerHTML='<strong style="font-family:Bricolage Grotesque,sans-serif;font-size:28px;color:#07332B">'+m[1]+'</strong> departures a day';});}catch(e){}})();

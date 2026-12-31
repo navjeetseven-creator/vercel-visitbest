@@ -1358,3 +1358,35 @@ html body main table.vb-quick-table.vb-name-first>thead>tr>th:first-child{width:
 /* Pack 772 QA sweep */
 .vb-additional-details,.vb-schema-details{display:none!important}
 .poll-option .pct,.vb-poll-pct{margin-left:.45em}
+
+/* Pack 773 bus layout */
+.bus-page .bus-hero-block{display:block!important}
+.bus-page .bus-hero{margin:0 0 18px;background:#fff;border:2px solid #07332B;border-radius:20px;overflow:hidden;box-shadow:0 10px 28px rgba(7,51,43,.14)}
+.bus-page .bus-hero img{width:100%;height:auto;display:block;aspect-ratio:21/9;object-fit:cover}
+.bus-page .bus-hero figcaption{background:#EAF0E8;padding:10px 16px;font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.04em;color:#07332B}
+.bus-page .bus-hero-side{display:block}
+.bus-page .vb-bus-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.bus-page .vb-bus-stat{background:#FFF6D8;border:1.5px dashed #07332B;border-radius:16px;padding:14px 16px}
+.bus-page .vb-bus-stat dt{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#07332B}
+.bus-page .vb-bus-stat dd{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:22px;margin:4px 0 0;color:#111512}
+.bus-page .vb-bus-fares{width:100%;border-collapse:collapse;background:#fff;border:2px solid #07332B;border-radius:16px;overflow:hidden;margin:12px 0 18px}
+.bus-page .vb-bus-fares th{background:#07332B;color:#F2C230;font-family:"IBM Plex Mono",monospace;text-align:left;padding:12px 16px}
+.bus-page .vb-bus-fares td{padding:11px 16px;border-top:1px solid #EAF0E8}
+.bus-page .vb-bus-fares td:last-child{font-weight:700;white-space:nowrap}
+.bus-page .bus-highlights ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;list-style:none;padding:0}
+.bus-page .bus-highlights li{background:#FDECE4;border-radius:14px;padding:12px 14px}
+.bus-page .bus-stops-chain{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.bus-page .bus-stop-chip{background:#07332B;color:#fff;border-radius:999px;padding:8px 14px;font-weight:700}
+.bus-page .bus-stop-arrow{color:#D93A2B;font-weight:800}
+@media(max-width:640px){.bus-page .bus-hero img{aspect-ratio:16/10}.bus-page .vb-bus-stats{grid-template-columns:1fr 1fr}}
+
+/* Pack 773 sticky headers + bus type cards */
+table thead th{position:sticky;top:64px;z-index:30;background:#07332B!important;color:#F2C230}
+.bus-table thead th,.vb-bus-fares thead th{top:64px}
+.bus-page .bus-type-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;align-items:stretch}
+.bus-page .bus-type-card{background:#fff;border:2px solid #07332B;border-radius:18px;padding:0 18px 16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 18px rgba(7,51,43,.10)}
+.bus-page .bus-type-card::before{content:"🚌";display:block;background:linear-gradient(90deg,#07332B,#0d5c4d);color:#fff;margin:0 -18px 14px;padding:10px 18px;font-size:20px}
+.bus-page .bus-type-card h3{font-family:"Bricolage Grotesque",sans-serif;font-size:20px;margin:0 0 6px}
+.bus-page .bus-type-card p{margin:2px 0;color:#333}
+.bus-page .bus-type-card .bus-type-fare{margin-top:auto;background:#FFF6D8;border:1.5px dashed #07332B;border-radius:999px;padding:7px 12px;font-weight:700;font-size:14px}
+@media(max-width:640px){table thead th{top:56px}}
