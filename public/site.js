@@ -1296,3 +1296,93 @@ if(document.readyState!=='loading')edu();else document.addEventListener('DOMCont
   p.textContent=chunks[0];
   var anchor=p;chunks.slice(1).forEach(function(c){var np=document.createElement('p');np.textContent=c;anchor.after(np);anchor=np;});});
 }catch(e){}})();
+
+/* Pack 778: category pages — clear counts, Guides/Articles section alag,
+   Businesses/Directory section alag, relevant existing guides assign
+   (software-company/digital-health sirf 1 profile the). No duplicate articles. */
+(function(){
+  var m=location.pathname.match(/^\/business-category\/([^/]+)\/?$/);
+  if(!m) return;
+  var slug=m[1];
+  var GUIDES={
+    "software-company":[
+      ["best-software-companies-in-mohali","Best Software Companies in Mohali","Software firms, services and contacts compared"],
+      ["best-digital-marketing-and-it-companies","Best Digital Marketing and IT Companies","IT services and digital teams in one list"],
+      ["best-it-companies-in-chandigarh","Best IT Companies in Chandigarh","Chandigarh IT employers and service firms"],
+      ["it-companies-in-hyderabad","IT Companies in Hyderabad","Hyderabad tech companies guide"],
+      ["best-healthcare-app-development-companies","Best Healthcare App Development Companies","Health-tech app builders compared"],
+      ["best-banking-app-development-companies","Best Banking App Development Companies","Fintech and banking app developers"],
+      ["best-crm-development-companies","Best CRM Development Companies","CRM software builders compared"],
+      ["best-erp-software-companies-in-india","Best ERP Software Companies in India","ERP vendors and implementation partners"],
+      ["best-saas-development-companies","Best SaaS Development Companies","SaaS product development firms"],
+      ["best-ecommerce-app-development-companies","Best Ecommerce App Development Companies","Online-store app developers"],
+      ["best-fintech-app-development-companies","Best Fintech App Development Companies","Payments and finance app builders"],
+      ["guest-post-it-software-companies","Guest Post: IT & Software Companies","Publish on VisitBest technology pages"]
+    ],
+    "digital-health":[
+      ["best-healthcare-app-development-companies","Best Healthcare App Development Companies","Health-tech app builders compared"],
+      ["best-telemedicine-app-development-companies","Best Telemedicine App Development Companies","Teleconsultation platform developers"],
+      ["best-fitness-app-development-companies","Best Fitness App Development Companies","Fitness and wellness app builders"],
+      ["best-hospitals-in-india","Best Hospitals in India","Top hospitals compared with contacts"],
+      ["best-dental-clinic-in-chandigarh","Best Dental Clinic in Chandigarh","Dental clinics, cost and phone compared"]
+    ],
+    "medical-technology-company":[
+      ["best-healthcare-app-development-companies","Best Healthcare App Development Companies","Health-tech builders compared"],
+      ["best-hospitals-in-india","Best Hospitals in India","Top hospitals compared"]
+    ],
+    "cosmetic-manufacturer":[["best-cosmetics-brands-in-india","Best Cosmetics Brands in India","Cosmetic brands compared"]],
+    "cosmetic-dealers":[["best-cosmetics-brands-in-india","Best Cosmetics Brands in India","Cosmetic brands compared"]],
+    "mobile-phone-dealers":[["best-mobile-phone-brands-in-india","Best Mobile Phone Brands in India","Phone brands compared"]],
+    "educational-institutions":[
+      ["education","Education Guides on VisitBest","Schools, universities and coaching guides"],
+      ["best-education-app-development-companies","Best Education App Development Companies","Ed-tech app builders compared"],
+      ["list-of-educational-websites-in-india","List of Educational Websites in India","Learning websites compared"]
+    ],
+    "pharmaceutical-company":[
+      ["best-pharma-companies-in-india","Best Pharma Companies in India","Top pharma companies compared"],
+      ["pharma-companies-in-chennai","Pharma Companies in Chennai","Chennai pharma directory guide"],
+      ["pharma-companies-in-bangalore","Pharma Companies in Bangalore","Bangalore pharma directory guide"],
+      ["pharma-companies-in-hyderabad","Pharma Companies in Hyderabad","Hyderabad pharma directory guide"]
+    ]
+  };
+  function run(){
+    var main=document.querySelector("main")||document.body;
+    var cards=main.querySelectorAll(".card-grid .card, .card-grid > *");
+    var toolbar=main.querySelector(".archive-toolbar");
+    var total=cards.length;
+    var introText=main.textContent||"";
+    var tm=introText.match(/lists\s+(\d+)\s+[^.]*?profiles?\b/i);
+    if(tm) total=parseInt(tm[1],10);
+    var guides=GUIDES[slug]||[];
+    var h1=main.querySelector("h1");
+    if(h1 && !main.querySelector(".vb-cat-counts")){
+      var bar=document.createElement("div");
+      bar.className="vb-cat-counts";
+      bar.innerHTML='<div class="vb-cat-count vb-cat-count--guides"><strong>'+guides.length+'</strong>Guides / Articles</div>'
+        +'<div class="vb-cat-count"><strong>'+total+'</strong>Businesses / Directory listings</div>';
+      var intro=h1.closest("section")||h1.parentNode;
+      intro.appendChild(bar);
+    }
+    var grid=main.querySelector(".card-grid");
+    if(grid && !main.querySelector(".vb-cat-section--businesses")){
+      var bh=document.createElement("div");
+      bh.className="vb-cat-section vb-cat-section--businesses";
+      bh.innerHTML="<h2>Businesses in this category ("+total+")</h2><p>Directory profiles listed under this category. Open any card for address, services and public contact details.</p>";
+      grid.parentNode.insertBefore(bh,grid);
+    }
+    if(guides.length && grid && !main.querySelector(".vb-cat-section--guides")){
+      var gs=document.createElement("section");
+      gs.className="vb-cat-section vb-cat-section--guides";
+      gs.innerHTML="<h2>Guides &amp; articles ("+guides.length+")</h2><p>VisitBest guides related to this category — comparisons, lists and explainers.</p>"
+        +'<div class="vb-guide-grid">'+guides.map(function(g){
+          return '<a class="vb-guide-card" href="/'+g[0]+'/"><span class="vb-guide-eyebrow">Guide</span><strong>'+g[1]+'</strong><span>'+g[2]+'</span></a>';
+        }).join("")+"</div>";
+      var biz=main.querySelector(".vb-cat-section--businesses");
+      if(biz) biz.parentNode.insertBefore(gs,biz); else grid.parentNode.insertBefore(gs,grid);
+    }
+    if(toolbar){
+      toolbar.innerHTML="<span>"+guides.length+" guides · "+total+" businesses in this category</span>";
+    }
+  }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",run); else run();
+})();

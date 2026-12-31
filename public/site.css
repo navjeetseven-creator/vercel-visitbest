@@ -1459,3 +1459,19 @@ html body .page-intro h1,html body .hero h1,html body .card h3,html body .catego
  html body .toc-card{padding:16px 12px!important}
  html body .archive-toolbar{padding:12px 14px}
 }
+
+/* Pack 778 category counts + guides/businesses sections */
+.vb-cat-counts{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 4px}
+.vb-cat-count{background:#EAF0E8;border:1.5px solid #07332B;border-radius:14px;padding:10px 16px;font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:#07332B}
+.vb-cat-count strong{font-size:1.25rem;display:block;font-family:"Bricolage Grotesque",sans-serif}
+.vb-cat-count--guides{background:#FFF6D8}
+.vb-cat-section{margin:26px 0 8px}
+.vb-cat-section h2{margin:0 0 4px}
+.vb-cat-section p{margin:0 0 12px;color:#444;max-width:65ch}
+.vb-guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.vb-guide-card{display:block;background:#fff;border:1.5px solid #d8ddd4;border-radius:16px;padding:16px;text-decoration:none;color:#111512;box-shadow:0 2px 0 #07332B}
+.vb-guide-card:hover{border-color:#07332B;background:#FFF6D8}
+.vb-guide-card .vb-guide-eyebrow{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:#8a6d00}
+.vb-guide-card strong{display:block;margin:6px 0 4px;font-family:"Bricolage Grotesque",sans-serif;font-size:1.02rem;line-height:1.25}
+.vb-guide-card span{font-size:.88rem;color:#555}
+@media(max-width:640px){.vb-guide-grid{grid-template-columns:1fr}.vb-cat-count{flex:1 1 42%}}
