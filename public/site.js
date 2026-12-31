@@ -2154,3 +2154,38 @@ if(/species|animals|birds|fish|trees|flowers|hospitals/.test(slug)){
  window.addEventListener('load',fix792);
  setTimeout(fix792,400);setTimeout(fix792,1200);
 })();
+
+/* Pack793 anime sidebar: nested legacy layout unwrap + duplicate strip
+   hatao + outer toc hamesha layout ka pehla child. Reality untouched. */
+(function(){try{
+ var slug=location.pathname;
+ if(document.querySelector('.bb-page')||/(bigg-boss|pinoy-big-brother|indian-idol|big-brother|star-academy|the-traitors|love-island|survivor|masterchef)/i.test(slug))return;
+ function fix793(){
+  document.querySelectorAll('nav.breadcrumbs.vb-rail-layout').forEach(function(n){n.classList.remove('vb-rail-layout')});
+  document.querySelectorAll('main .vb-contents').forEach(function(el){el.remove()});
+  var outer=document.querySelector('main .article-layout');
+  if(!outer)return;
+  var article=outer.querySelector(':scope > article');
+  var rail=outer.querySelector(':scope > aside.toc-card')||document.querySelector('main aside.toc-card');
+  if(rail&&article){
+   if(rail.parentElement!==outer||outer.firstElementChild!==rail)outer.insertBefore(rail,outer.firstChild);
+   rail.classList.add('vb-rail-proper','vb793-rail');
+  }
+  /* nested legacy .article-layout inside prose: TOC block hatao,
+     Related blocks outer article end me, phir unwrap */
+  document.querySelectorAll('main .prose .article-layout').forEach(function(inner){
+   inner.querySelectorAll('.article-sidebar .sidebar-block').forEach(function(block){
+    if(block.querySelector('.toc-list')||/table of contents/i.test(block.textContent.slice(0,80))){block.remove();return}
+    if(article&&block.querySelector('a'))article.appendChild(block);
+   });
+   inner.querySelectorAll('.article-sidebar').forEach(function(sb){if(!sb.textContent.trim())sb.remove()});
+   while(inner.firstChild)inner.parentNode.insertBefore(inner.firstChild,inner);
+   inner.remove();
+  });
+  document.body.classList.add('vb793-guide');
+ }
+ fix793();
+ document.addEventListener('DOMContentLoaded',fix793);
+ window.addEventListener('load',fix793);
+ setTimeout(fix793,500);
+}catch(e){}})();

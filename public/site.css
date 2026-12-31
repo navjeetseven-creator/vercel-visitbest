@@ -1625,3 +1625,28 @@ html body.vb792-guide .vb792-rail a.is-active,html body.vb792-guide .vb792-rail 
 html body.vb-reality792 main table.vb-poll-table790 figcaption,html body.vb-reality792 main table.vb-poll-table790 .vb-pictured,html body.vb-reality792 main table.vb-poll-table790 [class*="caption"]{display:none!important}
 html body.vb-reality792 td.vb-poll-option790 strong{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;max-width:170px!important}
 html body.vb-reality792 .vb-glance790{display:flex!important;flex-wrap:wrap!important;gap:8px!important;align-items:center!important;min-height:0!important}
+
+/* Pack793 anime sidebar server/template fix. Root: renderArticle toc
+   article ke BAAD tha + vb-contents duplicate strip + post HTML ke andar
+   nested legacy .article-layout/.article-sidebar (anime) double grid
+   banata tha; auto-rail breadcrumb nav ko vb-rail-layout bana deta tha.
+   Ab toc server par pehla child, ye CSS kisi JS class par depend nahi. */
+html body main nav.breadcrumbs.vb-rail-layout{display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;grid-template-columns:none!important;width:min(1280px,calc(100% - 2rem))!important;margin:0 auto!important}
+html body .vb-contents{display:none!important}
+@media(min-width:1100px){
+ html body main .article-layout:has(>aside.toc-card){display:grid!important;grid-template-columns:272px minmax(0,1fr)!important;gap:1.6rem!important;width:min(1280px,calc(100% - 2rem))!important;margin:0 auto!important;align-items:start!important}
+ html body main .article-layout>aside.toc-card{display:block!important;grid-column:1!important;grid-row:1!important;position:sticky!important;top:var(--vb-sticky-top,96px)!important;max-height:calc(100vh - 120px)!important;overflow:auto!important;background:#07332B!important;border:none!important;border-radius:18px!important;padding:18px 14px!important;color:#EAF0E8!important;width:auto!important;min-width:0!important;order:0!important}
+ html body main .article-layout:has(>aside.toc-card)>article{grid-column:2!important;grid-row:1!important;min-width:0!important;width:auto!important}
+ html body main .article-layout>aside.toc-card nav{display:flex!important;flex-direction:column!important;gap:2px!important}
+ html body main .article-layout>aside.toc-card a{display:block!important;color:#fff!important;text-transform:none!important;white-space:normal!important;padding:10px 14px!important;border-radius:12px!important;line-height:1.45!important}
+ html body main .article-layout>aside.toc-card a.is-active,html body main .article-layout>aside.toc-card a.active{background:#F2C230!important;color:#07332B!important;font-weight:700!important}
+}
+@media(max-width:1099px){
+ html body main .article-layout>aside.toc-card{display:none!important}
+ html body main .article-layout:has(>aside.toc-card){grid-template-columns:minmax(0,1fr)!important}
+ html body main .article-layout:has(>aside.toc-card)>article{grid-column:1!important}
+}
+/* nested legacy layout post HTML ke andar: double grid band */
+html body main .prose .article-layout{display:block!important;grid-template-columns:none!important;width:100%!important;margin:0!important}
+html body main .prose .article-sidebar{position:static!important;width:auto!important;max-width:none!important;margin:1rem 0!important}
+html body main .prose .article-sidebar .toc-list,html body main .prose .article-sidebar .vb-toc-dupe{display:none!important}
