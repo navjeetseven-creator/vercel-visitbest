@@ -1650,3 +1650,23 @@ html body .vb-contents{display:none!important}
 html body main .prose .article-layout{display:block!important;grid-template-columns:none!important;width:100%!important;margin:0!important}
 html body main .prose .article-sidebar{position:static!important;width:auto!important;max-width:none!important;margin:1rem 0!important}
 html body main .prose .article-sidebar .toc-list,html body main .prose .article-sidebar .vb-toc-dupe{display:none!important}
+
+
+/* Pack794 anime rail direct-id fix. 793 selector main .article-layout>aside.toc-card
+   rendered strip raha: rail kabhi breadcrumbs/auto-rail container me, kabhi
+   malformed post HTML se layout ke bahar. Ab server id #vb-guide-rail +
+   .vb794-layout, CSS id-specific, JS inline guard bhi. */
+@media(min-width:1100px){
+ html body main .vb794-layout{display:grid!important;grid-template-columns:272px minmax(0,1fr)!important;gap:1.6rem!important;width:min(1280px,calc(100% - 2rem))!important;margin:0 auto!important;align-items:start!important}
+ html body main #vb-guide-rail{display:block!important;grid-column:1!important;grid-row:1!important;position:sticky!important;top:96px!important;max-height:calc(100vh - 120px)!important;overflow:auto!important;background:#07332B!important;border:none!important;border-radius:18px!important;padding:18px 14px!important;color:#EAF0E8!important;width:auto!important;min-width:0!important;order:0!important;float:none!important}
+ html body main .vb794-layout>article{grid-column:2!important;grid-row:1!important;min-width:0!important;width:auto!important}
+ html body main #vb-guide-rail h2{color:#F2C230!important;text-transform:uppercase!important;letter-spacing:.18em!important;font-size:.78rem!important;margin:0 0 .8rem!important;padding:0 .55rem!important}
+ html body main #vb-guide-rail nav{display:flex!important;flex-direction:column!important;gap:2px!important}
+ html body main #vb-guide-rail a{display:block!important;color:#fff!important;text-transform:none!important;white-space:normal!important;padding:10px 14px!important;border-radius:12px!important;line-height:1.45!important}
+ html body main #vb-guide-rail a.is-active,html body main #vb-guide-rail a.active{background:#F2C230!important;color:#07332B!important;font-weight:700!important}
+}
+@media(max-width:1099px){
+ html body main #vb-guide-rail{display:none!important}
+ html body main .vb794-layout{display:block!important}
+}
+html body main nav.breadcrumbs #vb-guide-rail{display:none!important}
