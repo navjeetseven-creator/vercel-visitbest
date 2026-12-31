@@ -1519,12 +1519,42 @@ html body.vb-reality-full .toc-card,html body.vb-reality-full details.toc-mobile
 html body.vb-reality-full .container.vb-rail-layout,html body.vb-reality-full .vb-rail-layout{grid-template-columns:minmax(0,1fr)}
 html body.vb-reality-full .vb-rail-layout>*{grid-column:1}
 
-/* Pack 785 padding unify: search/guide/poll cards + no-rail full width */
-html body .search-result{padding:18px 20px;box-sizing:border-box}
-html body .vb-guide-card{padding:18px 20px;box-sizing:border-box}
-html body .vb-poll781 .vb-poll-card{padding:14px 18px;box-sizing:border-box}
-html body.vb-no-rail785 .container{max-width:min(1280px,calc(100% - 2rem))}
-@media(max-width:640px){
- html body .search-result,html body .vb-guide-card{padding:16px 18px}
- html body .vb-poll781 .vb-poll-card{padding:12px 14px}
+/* Pack 787 directory+USA family audit fixes.
+   Audit 31 Dec: Kochi notes landed INSIDE figure.wp-block-table
+   (766 move target was inside the figure) -> narrow/squeezed;
+   dental/spa/digital lede picked the meaningless "Where it is not
+   public..." sentence; listing meta chips existed only on Kochi
+   (pipe-meta pages), Full-details bullets elsewhere; 782 table fit
+   skipped tables without Email/Website (dental/spa); tablet
+   769-1099 rail rendered as a full static block above the article
+   and 777 hid the mobile TOC, so tablet list started very late
+   and mobile had no TOC. Wording passed 7/7, untouched. */
+/* notes: always full article width, horizontal wide cards */
+html body .vb-notes{width:100%!important;max-width:100%!important;box-sizing:border-box}
+html body .vb-notes>.vb-note{min-width:0!important;overflow-wrap:break-word}
+@media(min-width:641px){
+ html body .vb-notes:has(>.vb-note:nth-child(1):last-child){grid-template-columns:minmax(0,1fr)!important}
+ html body .vb-notes:has(>.vb-note:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))!important}
 }
+/* tablet/mobile: rail collapses to the in-article mobile TOC,
+   never a full link block above H1/list (reality-full unaffected:
+   784 removes rail+toc-mobile there) */
+@media(max-width:1099px){
+ html body .article-layout>.toc-card,html body .vb-rail-layout>.toc-card{display:none!important}
+ html body:has(.toc-card) details.toc-mobile{display:block!important}
+ html body details.toc-mobile{margin:12px 0;border:2px solid #07332B;border-radius:14px;background:#EAF0E8;padding:10px 16px;box-sizing:border-box}
+ html body details.toc-mobile summary{cursor:pointer;font-family:var(--vb-font-head);font-weight:800;color:#07332B;padding:.4rem 0}
+ html body details.toc-mobile a{display:block;padding:8px 10px;border-radius:10px;color:#07332B;text-decoration:none;font-weight:600}
+ html body details.toc-mobile a.is-active{background:#F2C230;color:#111512}
+}
+/* listing Full-details -> meta chips: long values wrap inside chip */
+html body ul.vb-meta-chips{list-style:none}
+html body .vb-meta-chips>li.vb-meta-chip{max-width:100%;box-sizing:border-box;align-items:flex-start}
+html body .vb-meta-chip .vb-meta-value{overflow-wrap:anywhere;word-break:normal;min-width:0}
+html body .vb-meta-chip .vb-meta-label{font-family:var(--vb-font-mono,monospace);font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#07332B;flex:0 0 auto;padding-top:.15rem}
+html body .vb-meta-chip a{overflow-wrap:anywhere}
+/* table fit (785 JS tags every >=4-col quick table, not only
+   email/website ones): no horizontal scroll at >=640 container */
+html body main .vb-quick-wrap.vb-fit787{overflow-x:hidden!important}
+html body main .vb-quick-wrap.vb-fit787 table.vb-quick-table{min-width:0!important;width:100%!important}
+html body main table.vb-quick-table td.vb-c-phone,html body main table.vb-quick-table td.vb-c-email,html body main table.vb-quick-table td.vb-c-website{overflow:hidden!important;text-overflow:ellipsis!important}

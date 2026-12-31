@@ -1718,184 +1718,194 @@ if(/species|animals|birds|fish|trees|flowers|hospitals/.test(slug)){
  document.querySelectorAll('.vb-rail-layout').forEach(function(el){el.classList.remove('vb-rail-layout');});
 }catch(e){}})();
 
-/* Pack 785: brands/species+category+guest+homepage/search audit fixes.
-   Rail off home/category, article rail dedupe + hidden-filler links out,
-   commerce filler off guest/category/home, AC choose-60s moved after
-   detail list, Start-3 generic copy per vertical, cover-alt Top-N sync,
-   software-category grammar, guest H1 brand suffix, search relevance
-   ranking + true total count. Poll votes/standings untouched. */
+/* Pack 787 directory+USA audit fixes (see append.css header).
+   Poll votes/standings, Live Fan Debate, comments untouched;
+   no column deleted; wording already correct, untouched. */
 (function(){try{
-var path=location.pathname;
-var slug=(path.replace(/^\/|\/$/g,'').split('/').pop()||'');
-function txt(el){return (el?el.textContent:'').replace(/\s+/g,' ').trim();}
-var isHome=path==='/';
-var isCategory=/^\/(category|business-category)\//.test(path);
-var isGuest=/^\/guest-post/.test(path);
-var isSearch=/^\/search\//.test(path);
+ var slug=location.pathname;
+ if(document.body.classList.contains('vb-reality-full'))return;
+ var article=document.querySelector('.article-layout>article')||document.querySelector('main article');
+ if(!article)return;
+ function txt(el){return (el?el.textContent:'').replace(/\s+/g,' ').trim();}
 
-/* 1. Commerce filler off non-commerce surfaces */
-if(isHome||isCategory||isGuest){
-  document.querySelectorAll('.vb-rules,.vb-skip,.vb-closing-cta').forEach(function(e){e.style.display='none';});
-}
+ /* 1) Notes rescue: never inside figure/table/wrap/aside/rail.
+    Move to just after the quick-table wrap (766 intent), else
+    append to article. Card content/order unchanged. */
+ document.querySelectorAll('.vb-notes').forEach(function(n){
+   var p=n.parentElement;
+   var bad=!p||p.closest('figure,table,.vb-quick-wrap,.vb710-tablewrap,aside,.toc-card')||p.classList.contains('article-layout');
+   if(!bad)return;
+   var wrap=article.querySelector('.vb-quick-wrap');
+   var target=wrap?(wrap.closest('figure')||wrap):null;
+   if(target&&target.parentElement)target.insertAdjacentElement('afterend',n);
+   else article.appendChild(n);
+ });
 
-/* 2. Rail off homepage + category (full-width restore) */
-if(isHome||isCategory||isSearch){
-  document.querySelectorAll('.toc-card,details.toc-mobile').forEach(function(el){el.remove();});
-  document.querySelectorAll('.vb-rail-layout').forEach(function(el){el.classList.remove('vb-rail-layout');});
-  document.body.classList.add('vb-no-rail785');
-}
+ /* 2) Meaningful lede: replace generic filler sentence; create
+    compact lede when 766 skipped (short-intro USA/directory). */
+ var h1=document.querySelector('main h1,article h1');
+ var quick=article.querySelector('table.vb-quick-table');
+ var rows=quick?quick.querySelectorAll('tbody tr').length:0;
+ var noun=/moving/.test(slug)?'moving companies':/solar/.test(slug)?'solar companies':
+   /dental|clinic/.test(slug)?'clinics':/spa/.test(slug)?'spas':
+   /event/.test(slug)?'event companies':/digital|marketing|agency/.test(slug)?'agencies':'options';
+ var goodLede=rows?('Compare '+rows+' '+noun+' side by side — phone, email, website and key details where publicly listed, plus what to check before you '+
+   (/digital|marketing|agency|seo|software/.test(slug)?'hire.':'book.')):'';
+ var ledeText=article.querySelector('.vb-lede-text');
+ if(ledeText&&goodLede&&(/where it is not public|not publicly listed.*clearly written|big detailed guide|detailed, researched guide/i.test(txt(ledeText))||txt(ledeText).length<45)){
+   ledeText.textContent=goodLede;
+ }
+ if(!article.querySelector('.vb-lede')&&quick&&rows>=5){
+   var lede=document.createElement('div');lede.className='vb-lede';
+   var lp=document.createElement('p');lp.className='vb-lede-text';lp.textContent=goodLede;
+   lede.appendChild(lp);
+   var anchor=article.querySelector(':scope > .vb-verdict')||article.querySelector('.article-meta')||h1;
+   if(anchor)anchor.insertAdjacentElement('afterend',lede);
+   article.classList.add('vb-compact-top');
+   /* city/state link block + choose-in-60 before the table push
+      the list late on USA hubs: move after quick table, order
+      kept, poll stays at top untouched. */
+   var wrap2=quick.closest('.vb-quick-wrap')||quick;
+   var prose=quick.closest('.prose')||article;
+   var movers=[];
+   Array.from(prose.querySelectorAll('h2')).forEach(function(h){
+     if(h.compareDocumentPosition(wrap2)&Node.DOCUMENT_POSITION_PRECEDING)return;
+     if(!/by city|by state|how to choose in 60 seconds/i.test(txt(h)))return;
+     var sec=h.closest('section');
+     if(sec&&sec!==prose&&!sec.contains(wrap2)){movers.push(sec);return;}
+     var node=h;while(node&&node!==wrap2&&!node.contains(wrap2)){
+       movers.push(node);var nx=node.nextElementSibling;
+       if(nx&&nx.tagName==='H2')break;node=nx;}
+   });
+   var ref=wrap2;
+   movers.forEach(function(m){if(m!==ref&&!m.contains(ref)){ref.insertAdjacentElement('afterend',m);ref=m;}});
+ }
 
-/* 3. Article rail cleanup: hidden-section links + Start-3 duplicates out,
-      seeded poll link in (hospitals) */
-var rail=document.querySelector('.toc-card nav, .toc-card');
-if(rail&&!isHome&&!isCategory){
-  var seen={};
-  rail.querySelectorAll('a').forEach(function(a){
-    var label=txt(a);
-    var id=(a.getAttribute('href')||'').replace(/^#/,'');
-    var target=id?document.getElementById(id):null;
-    var hidden=target&&(target.style.display==='none'||target.closest('.vb-rules,.vb-skip,.vb-closing-cta,.vb-choose')&&
-      target.closest('.vb-rules,.vb-skip,.vb-closing-cta,.vb-choose').style.display==='none');
-    var fillerLabel=/^(Do this|Watch out for|Run a business in this list\?|How to choose in 60 seconds)$/.test(label)&&
-      document.querySelector('.vb-choose,.vb-rules')&&
-      (label==='How to choose in 60 seconds'
-        ? (document.querySelector('.vb-choose')||{}).style&&document.querySelector('.vb-choose').style.display==='none'
-        : true);
-    /* Start-3 card headings duplicate numbered detail headings */
-    var dupKey=label.replace(/^\d+\.\s*/,'').toLowerCase();
-    var isDup=seen[dupKey]&&!/^\d+\./.test(label);
-    if(hidden||fillerLabel&&label!=='How to choose in 60 seconds'||isDup){a.remove();return;}
-    if(label==='How to choose in 60 seconds'&&fillerLabel){a.remove();return;}
-    seen[dupKey]=1;
+ /* 3) Listing meta chips: Full-details label bullets -> chips.
+    Links/nodes moved intact (tel/mailto/website/WhatsApp keep
+    working + GA4 handlers on anchors unaffected). Highlights
+    and poll/debate lists untouched. */
+ var ICONS=[[/phone|call|mobile/i,'📞'],[/whatsapp/i,'💬'],[/email/i,'✉️'],[/website|web/i,'🌐'],
+  [/address|area|location|based|hq|locality|city/i,'📍'],[/price|fee|cost|budget/i,'💰'],
+  [/founded|established|since|year/i,'🗓️'],[/team/i,'👥'],[/rating|review/i,'⭐'],
+  [/services|focus|best for/i,'🎯'],[/timing|hours|open/i,'🕐']];
+ function icon(l){for(var i=0;i<ICONS.length;i++)if(ICONS[i][0].test(l))return ICONS[i][1];return '📌';}
+ article.querySelectorAll('h4').forEach(function(h){
+   if(!/full details/i.test(txt(h)))return;
+   var ul=h.nextElementSibling;
+   if(!ul||ul.tagName!=='UL'||ul.classList.contains('vb-meta-chips'))return;
+   var lis=Array.from(ul.querySelectorAll(':scope > li'));
+   var labelled=lis.filter(function(li){var s=li.querySelector('strong');return s&&/:$/.test(txt(s));});
+   if(lis.length<3||labelled.length<Math.ceil(lis.length*0.7))return;
+   ul.classList.add('vb-meta-chips');ul.setAttribute('aria-label','Quick facts');
+   lis.forEach(function(li){
+     if(li.classList.contains('vb-meta-chip'))return;
+     var strong=li.querySelector('strong');
+     var label=strong?txt(strong).replace(/:$/,''):'Info';
+     li.classList.add('vb-meta-chip');li.classList.remove('vb-meta-bullet');
+     var em=li.querySelector('.vb-meta-emoji');
+     if(!em){em=document.createElement('span');em.className='vb-meta-emoji';em.setAttribute('aria-hidden','true');em.textContent=icon(label);
+     li.insertBefore(em,li.firstChild);}
+     if(strong){strong.classList.add('vb-meta-label');strong.textContent=label;}
+     /* wrap remaining value nodes for wrap control */
+     var val=document.createElement('span');val.className='vb-meta-value';
+     Array.from(li.childNodes).forEach(function(n){
+       if(n!==em&&n!==strong)val.appendChild(n);});
+     if(val.firstChild&&val.firstChild.nodeType===3)val.firstChild.nodeValue=val.firstChild.nodeValue.replace(/^\s+/,'');
+     li.appendChild(val);
+   });
+ });
+
+ /* 3b) Spa-style listings: consecutive bold-label paragraphs
+    (Address/Phone/Email/Price...) -> same meta chips. */
+ var labelRe=/^(address|phone|mobile|email|website|price|price\/fees|fees|area|location|timing|hours)$/i;
+ var runs=[],cur=[];
+ Array.from(article.querySelectorAll('p')).forEach(function(pp){
+   var s=pp.querySelector(':scope > strong:first-child');
+   var lab=s?txt(s).replace(/:$/,''):'';
+   if(s&&labelRe.test(lab)&&!pp.closest('.vb-notes,.vb-verdict,table,[class*="poll"]'))cur.push(pp);
+   else{if(cur.length)runs.push(cur);cur=[];}
+ });
+ if(cur.length)runs.push(cur);
+ runs.forEach(function(run){
+   if(run.length<3)return;
+   var ul=document.createElement('ul');ul.className='vb-meta-chips';ul.setAttribute('aria-label','Quick facts');
+   run[0].insertAdjacentElement('beforebegin',ul);
+   run.forEach(function(pp){
+     var li=document.createElement('li');li.className='vb-meta-chip';
+     var strong=pp.querySelector(':scope > strong:first-child');
+     var label=txt(strong).replace(/:$/,'');
+     var em=document.createElement('span');em.className='vb-meta-emoji';em.setAttribute('aria-hidden','true');em.textContent=icon(label);
+     li.appendChild(em);
+     strong.classList.add('vb-meta-label');strong.textContent=label;li.appendChild(strong);
+     var val=document.createElement('span');val.className='vb-meta-value';
+     Array.from(pp.childNodes).forEach(function(n){val.appendChild(n);});
+     if(val.firstChild&&val.firstChild.nodeType===3)val.firstChild.nodeValue=val.firstChild.nodeValue.replace(/^\s+/,'');
+     li.appendChild(val);ul.appendChild(li);pp.remove();
+   });
+ });
+
+ /* 3c) Single-paragraph meta (spa: Address<br>Phone<br>Email<br>
+    Price/Fees in one p) -> chips, nodes moved intact. */
+ Array.from(article.querySelectorAll('p')).forEach(function(pp){
+   if(pp.closest('.vb-notes,.vb-verdict,table,[class*="poll"],.vb-meta-chips'))return;
+   var strongs=Array.from(pp.querySelectorAll(':scope > strong'));
+   var labs=strongs.map(function(s){return txt(s).replace(/:$/,'');});
+   if(strongs.length<3||labs.filter(function(l){return labelRe.test(l);}).length<3)return;
+   var ul=document.createElement('ul');ul.className='vb-meta-chips';ul.setAttribute('aria-label','Quick facts');
+   pp.insertAdjacentElement('beforebegin',ul);
+   var li=null,val=null;
+   Array.from(pp.childNodes).forEach(function(n){
+     if(n.nodeType===1&&n.tagName==='BR')return;
+     if(n.nodeType===1&&n.tagName==='STRONG'&&labelRe.test(txt(n).replace(/:$/,''))){
+       li=document.createElement('li');li.className='vb-meta-chip';
+       var em=document.createElement('span');em.className='vb-meta-emoji';em.setAttribute('aria-hidden','true');
+       em.textContent=icon(txt(n));li.appendChild(em);
+       n.classList.add('vb-meta-label');n.textContent=txt(n).replace(/:$/,'');li.appendChild(n);
+       val=document.createElement('span');val.className='vb-meta-value';li.appendChild(val);
+       ul.appendChild(li);return;
+     }
+     if(val)val.appendChild(n);
+   });
+   ul.querySelectorAll('.vb-meta-value').forEach(function(v){
+     if(v.firstChild&&v.firstChild.nodeType===3)v.firstChild.nodeValue=v.firstChild.nodeValue.replace(/^\s+/,'');});
+   pp.remove();
+ });
+}catch(e){}})();
+
+/* Pack 787 table fit for ALL >=4-col quick tables (782 only
+   email/website tables; dental/spa kept 737/797px min-width). */
+(function(){try{
+ var BASE={'#':44,'name':176,'company':176,'agency':176,'clinic':176,'spa':168,'brand':160,
+  'best for':152,'location':124,'based in':124,'city':112,'locality':124,'area':124,'hq':124,
+  'address':168,'phone':128,'mobile':128,'email':168,'website':138,'web':138,'rating':84,
+  'price':118,'price/fees':118,'fees':118,'focus':150,'type':120,'strength':160,'watch out':160};
+ function fit787(){
+  document.querySelectorAll('table.vb-quick-table').forEach(function(t){
+   var wrap=t.closest('.vb-quick-wrap');if(!wrap)return;
+   var ths=Array.from(t.querySelectorAll('thead th'));
+   if(ths.length<4)return;
+   var heads=ths.map(function(th){return th.textContent.trim().toLowerCase();});
+   var avail=wrap.clientWidth,top=wrap.previousElementSibling;
+   if(avail<640){wrap.classList.remove('vb-fit787');return;}
+   var widths=heads.map(function(h){return BASE[h]||150;});
+   var total=widths.reduce(function(a,b){return a+b;},0);
+   var scale=Math.min(1,avail/total);
+   var cols=t.querySelectorAll('colgroup col');
+   if(cols.length!==heads.length){
+     var old=t.querySelector('colgroup');if(old)old.remove();
+     var cg=document.createElement('colgroup');
+     heads.forEach(function(){cg.appendChild(document.createElement('col'));});
+     t.insertBefore(cg,t.firstChild);cols=cg.querySelectorAll('col');
+   }
+   widths.forEach(function(w,i){cols[i].style.width=Math.floor(w*scale)+'px';});
+   t.style.setProperty('min-width','0','important');
+   t.style.setProperty('width','100%','important');
+   wrap.classList.add('vb-fit787');wrap.scrollLeft=0;
+   if(top&&top.classList.contains('vb-quick-topscroll'))top.classList.add('vb-fit-hide');
   });
-  /* second pass: unnumbered duplicate that appeared BEFORE its numbered twin */
-  var labels={};
-  rail.querySelectorAll('a').forEach(function(a){labels[txt(a).toLowerCase()]=a;});
-  rail.querySelectorAll('a').forEach(function(a){
-    var m=txt(a).match(/^\d+\.\s*(.+)$/);
-    if(m&&labels[m[1].toLowerCase()]&&labels[m[1].toLowerCase()]!==a)labels[m[1].toLowerCase()].remove();
-  });
-  var poll=document.querySelector('.vb-poll781,.vb-poll');
-  if(poll&&!rail.querySelector('a[href*="open-poll"]')){
-    var ph=poll.closest('section')?poll.closest('section').querySelector('h2'):null;
-    if(ph&&ph.id){
-      var nav=rail.querySelector('nav')||rail;
-      var link=document.createElement('a');
-      link.href='#'+ph.id;link.textContent='Open Poll — audience sentiment only';
-      nav.insertBefore(link,nav.firstChild);
-    }
-  }
-}
-
-/* 4. AC/brands: choose-60s splits the numbered detail list — move after it */
-if(slug==='best-ac-brands-in-india'){
-  var choose=document.querySelector('.vb-choose');
-  var faq=Array.from(document.querySelectorAll('h2')).find(function(h){return /Frequently Asked Questions/.test(txt(h));});
-  if(choose&&faq){
-    var sec=faq.closest('section')||faq;
-    sec.parentElement.insertBefore(choose,sec);
-    var railNav=document.querySelector('.toc-card nav');
-    if(railNav){
-      var chooseLink=Array.from(railNav.querySelectorAll('a')).find(function(a){return txt(a)==='How to choose in 60 seconds';});
-      var faqLink=Array.from(railNav.querySelectorAll('a')).find(function(a){return /Frequently Asked Questions/.test(txt(a));});
-      if(chooseLink&&faqLink)railNav.insertBefore(chooseLink,faqLink);
-    }
-  }
-}
-
-/* 5. Start-3 generic commerce copy -> vertical-correct lines */
-var START3={
- 'canine-species':['The best-known canine — start with its size, habitat and key facts below.',
-   'The closest relative most readers know — compare size and temperament.',
-   'Worth knowing next — see how it differs from the wolf and dog.'],
- 'best-hospitals-in-india':['India\u2019s best-known public hospital — check specialties and beds below.',
-   'The leading private option — compare specialties, beds and city.',
-   'The strongest teaching-hospital alternative — compare beds and specialties.'],
- 'best-ac-brands-in-india':['Our first brand to check — compare cooling, efficiency and service network below.',
-   'The strongest alternative — compare price band, efficiency and service.',
-   'Worth shortlisting if the first two do not fit your budget or room size.']
-};
-if(START3[slug]){
-  var lines=['Our first pick to check','The strongest alternative','Worth shortlisting'];
-  document.querySelectorAll('p').forEach(function(p){
-    lines.forEach(function(prefix,i){
-      if(txt(p).indexOf(prefix)===0)p.textContent=START3[slug][i];
-    });
-  });
-}
-
-/* 6. Cover-alt Top-N sync (canine/home cards: Top 13 alt vs 14 title) */
-document.querySelectorAll('img[alt]').forEach(function(img){
-  var alt=img.getAttribute('alt')||'';
-  if(/Top 13 (Canine Species|Cattle Breeds|Cat Breeds|Black Sand Beaches|Biggest Libraries)/.test(alt))
-    img.setAttribute('alt',alt.replace('Top 13','Top 14'));
-});
-
-/* 7. Software-category singular grammar */
-if(path==='/business-category/software-company/'){
-  document.querySelectorAll('p').forEach(function(p){
-    var t=p.textContent;
-    if(/1 software company business profiles/.test(t))p.textContent=t.replace('1 software company business profiles','1 software company business profile');
-    if(/spread across 1 locations/.test(p.textContent))p.textContent=p.textContent.replace('spread across 1 locations','in 1 location');
-  });
-  var md=document.querySelector('meta[name="description"]');
-  if(md)md.setAttribute('content',(md.getAttribute('content')||'').replace('1 software company business profiles','1 software company business profile'));
-}
-
-/* 8. Guest-post H1: strip duplicated "| VisitBest" suffix */
-if(isGuest){
-  var h1=document.querySelector('h1');
-  if(h1)h1.textContent=txt(h1).replace(/\s*\|\s*VisitBest\s*$/,'');
-}
-
-/* 9. Search relevance ranking + true total (index-order -> scored) */
-if(isSearch&&Array.isArray(window.__VISITBEST_SEARCH__)){
-  var index=window.__VISITBEST_SEARCH__;
-  var input=document.querySelector('#search-query');
-  var results=document.querySelector('#search-results');
-  var countEl=document.querySelector('#search-count');
-  function score(item,tokens,term){
-    var title=(item.title||'').toLowerCase(),href=(item.href||'').toLowerCase(),
-        cat=(item.category||'').toLowerCase(),sum=(item.summary||'').toLowerCase(),s=0;
-    if(title.indexOf(term)>=0)s+=100;
-    tokens.forEach(function(t){
-      if(title.indexOf(t)>=0)s+=30;
-      if(href.indexOf(t)>=0)s+=20;
-      if(cat.indexOf(t)>=0)s+=8;
-      if(sum.indexOf(t)>=0)s+=4;
-    });
-    return s;
-  }
-  function render785(value){
-    var term=(value||'').trim().toLowerCase();
-    if(!term||!results)return;
-    var tokens=term.split(/\s+/).filter(Boolean);
-    var scored=index.map(function(item){return {item:item,s:score(item,tokens,term)};})
-      .filter(function(x){
-        var hay=[x.item.title,x.item.summary,x.item.category,x.item.href].join(' ').toLowerCase();
-        return tokens.every(function(t){return hay.indexOf(t)>=0;});
-      }).sort(function(a,b){return b.s-a.s;});
-    var total=scored.length;
-    if(countEl)countEl.textContent=total>80?('80 of '+total+' results'):(total+' result'+(total===1?'':'s'));
-    results.replaceChildren();
-    if(!total){
-      var empty=document.createElement('p');empty.className='takeaway';
-      empty.textContent='No matching guides yet. Try a broader phrase or browse the categories.';
-      results.appendChild(empty);return;
-    }
-    scored.slice(0,80).forEach(function(x){
-      var article=document.createElement('article');article.className='search-result';
-      var link=document.createElement('a');link.href=x.item.href;
-      var heading=document.createElement('h2');heading.textContent=x.item.title||'VisitBest guide';
-      var meta=document.createElement('p');meta.className='search-result-meta';
-      meta.textContent=x.item.category||'Guide';
-      var summary=document.createElement('p');summary.textContent=x.item.summary||'Explore this VisitBest guide.';
-      link.append(heading,meta,summary);article.appendChild(link);results.appendChild(article);
-    });
-  }
-  if(input){
-    input.addEventListener('input',function(){render785(input.value);});
-    render785(input.value||new URLSearchParams(location.search).get('q')||'');
-  }
-}
+ }
+ fit787();
+ var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fit787,150);});
+ window.addEventListener('load',fit787);
 }catch(e){}})();
