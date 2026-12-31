@@ -1589,3 +1589,24 @@ html body .vb-rail-layout>.breadcrumbs,html body main .breadcrumbs{display:flex!
  html body details.toc-mobile nav{display:block!important}
  html body details.toc-mobile a{display:block!important;text-transform:none!important}
 }
+
+/* Pack790 reality design: poll photo cool + compact, glance chips,
+   Q/A label wrap, Explore Polls saaf. Full-stretch, no sidebar. */
+html body.vb-reality790 main table.vb-poll-table790 td{vertical-align:middle!important;padding:10px 14px!important}
+html body.vb-reality790 main table.vb-poll-table790 td.vb-poll-option790{min-width:230px!important;white-space:normal!important}
+html body.vb-reality790 .vb-poll-photo790{width:96px!important;height:120px!important;object-fit:cover!important;object-position:top center!important;border-radius:14px!important;border:2px solid #07332B!important;box-shadow:0 6px 16px rgba(7,51,43,.18)!important;display:inline-block!important;vertical-align:middle!important;margin-right:14px!important;background:#EAF0E8!important}
+html body.vb-reality790 td.vb-poll-option790 strong{display:inline-block!important;vertical-align:middle!important;max-width:150px!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;font-size:1.02rem!important;line-height:1.35!important}
+html body.vb-reality790 main table.vb-poll-table790 figcaption,html body.vb-reality790 main table.vb-poll-table790 .vb-pictured{display:none!important}
+html body.vb-reality790 .vb-glance790{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:8px!important;background:#FFF6D8!important;border:1.5px solid #E8C93C!important;border-radius:16px!important;padding:12px 16px!important;margin:14px 0!important;min-height:0!important}
+html body.vb-reality790 .vb-glance790-label{font-family:var(--vb-font-mono,monospace)!important;font-size:.75rem!important;font-weight:700!important;letter-spacing:.16em!important;text-transform:uppercase!important;color:#07332B!important;margin-right:4px!important}
+html body.vb-reality790 .vb-glance790-chip{background:#fff!important;border:1px solid rgba(7,51,43,.3)!important;border-radius:999px!important;padding:6px 14px!important;font-size:.92rem!important;line-height:1.4!important;white-space:normal!important}
+html body.vb-reality790 main table.vb-detail-table td:first-child,html body.vb-reality790 main figure.wp-block-table table td:first-child{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:break-word!important;min-width:150px!important}
+html body.vb-reality790 .vb-explore790,html body.vb-reality790 .vb-explore790 *{scrollbar-width:none!important}
+html body.vb-reality790 .vb-explore790::-webkit-scrollbar,html body.vb-reality790 .vb-explore790 *::-webkit-scrollbar{display:none!important}
+html body.vb-reality790 .vb-explore790 nav,html body.vb-reality790 .vb-explore790 ul{display:flex!important;flex-wrap:wrap!important;gap:8px!important;overflow:visible!important;padding:4px 0!important}
+html body.vb-reality790 main p{max-width:72ch}
+@media(max-width:640px){
+ html body.vb-reality790 .vb-poll-photo790{width:72px!important;height:90px!important;margin-right:10px!important}
+ html body.vb-reality790 main table.vb-poll-table790 td.vb-poll-option790{min-width:180px!important}
+ html body.vb-reality790 td.vb-poll-option790 strong{max-width:100px!important}
+}

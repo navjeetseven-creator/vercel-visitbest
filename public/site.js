@@ -1963,3 +1963,96 @@ if(/species|animals|birds|fish|trees|flowers|hospitals/.test(slug)){
    }
  }
 }catch(e){}})();
+
+/* Pack790 reality design (owner Zen Awards screenshots, traffic-first):
+   poll table big framed photo, no Pictured duplicate, At a Glance
+   meaningful compact chips, highlight sirf important, Q/A label wrap,
+   Explore Polls clean. Poll standings/votes/debate untouched,
+   full-stretch no sidebar (784) untouched. */
+(function(){
+ var slug=location.pathname.replace(/^\/|\/$/g,'');
+ var reality=!!document.querySelector('.bb-page')||/(bigg-boss|pinoy-big-brother|indian-idol|big-brother|star-academy|the-traitors|love-island|survivor|masterchef)/i.test(slug);
+ if(!reality)return;
+ document.body.classList.add('vb-reality790');
+ /* 1) Standings/poll tables: unwrap framed figure in option cell,
+    caption hatao, photo badi framed, naam saaf ek jagah */
+ var leader=null,total=0,options=0;
+ document.querySelectorAll('main table').forEach(function(t){
+  var heads=Array.from(t.querySelectorAll('thead th,tr:first-child th')).map(function(x){return x.textContent.trim().toLowerCase()});
+  if(heads.indexOf('option')<0||!heads.some(function(h){return /votes/.test(h)}))return;
+  t.classList.add('vb-poll-table790');
+  var rows=t.querySelectorAll('tbody tr');
+  options=Math.max(options,rows.length);
+  rows.forEach(function(r,i){
+   var cells=r.querySelectorAll('td');if(cells.length<4)return;
+   var opt=cells[1];
+   opt.querySelectorAll('figcaption,.vb-pictured').forEach(function(c){c.remove()});
+   var fig=opt.querySelector('figure');
+   if(fig){while(fig.firstChild)fig.parentNode.insertBefore(fig.firstChild,fig);fig.remove()}
+   var img=opt.querySelector('img');
+   if(img){img.classList.add('vb-poll-photo790');img.removeAttribute('width');img.removeAttribute('height')}
+   var name=(opt.querySelector('strong')||{}).textContent||(img?img.alt:'');
+   name=name.trim();
+   var votes=parseInt((cells[3].textContent||'').replace(/[^\d]/g,''),10)||0;
+   total+=votes;
+   if(i===0&&name)leader={name:name,votes:votes,share:cells[4]?cells[4].textContent.trim():''};
+   opt.classList.add('vb-poll-option790');
+  });
+ });
+ /* 2) Pictured duplicate har jagah reality par: caption text se prefix
+    hatao (CSS ::before pehle se lagata hai), table andar caption gayab */
+ document.querySelectorAll('main figcaption,main .vb-pictured').forEach(function(c){
+  if(c.closest('table')){c.remove();return}
+  c.textContent=c.textContent.replace(/^(Pictured:\s*)+/i,'');
+ });
+ /* 3) At a Glance khaali box: sirf "N OPTIONS COMPARED" pill wala
+    container meaningful chips se bharo, data na ho to hatao */
+ document.querySelectorAll('main *').forEach(function(el){
+  if(el.children.length>6)return;
+  var txt=el.textContent.trim();
+  if(!/^at a glance/i.test(txt))return;
+  if(txt.length>140||!/options compared/i.test(txt))return;
+  if(el.querySelector('table,.vb-poll-table790'))return;
+  if(!leader){el.remove();return}
+  el.classList.add('vb-glance790');
+  var upd=(document.body.textContent.match(/Updated\s+(\d{1,2}\s+\w+\s+\d{4})/)||[])[1]||'';
+  el.innerHTML='<span class="vb-glance790-label">At a glance</span>'
+   +'<span class="vb-glance790-chip">🏆 Leader: <strong></strong></span>'
+   +'<span class="vb-glance790-chip">🗳️ <strong>'+leader.votes.toLocaleString('en-IN')+'</strong> Open Poll votes'+(leader.share?' · '+leader.share:'')+'</span>'
+   +'<span class="vb-glance790-chip">'+options+' options</span>'
+   +'<span class="vb-glance790-chip">Total '+total.toLocaleString('en-IN')+' votes</span>'
+   +(upd?'<span class="vb-glance790-chip">Updated '+upd+'</span>':'');
+  el.querySelector('.vb-glance790-chip strong').textContent=leader.name;
+ });
+ /* 4) Highlight pills: saal / % / housemates-count shabd todte hain,
+    unwrap; sirf votes/price/rating type important rakho */
+ document.querySelectorAll('main .vb-hl').forEach(function(s){
+  var t=s.textContent.trim();
+  if(/^(19|20)\d{2}$/.test(t)||/^\d+(\.\d+)?\s?%$/.test(t)||/housemates|contestants|options|days|years/i.test(t)){
+   s.replaceWith(document.createTextNode(t));
+  }
+ });
+ /* 5) Paragraphs 2-3 lines: reality prose >240 chars sentence split */
+ document.querySelectorAll('main p').forEach(function(p){
+  if(p.closest('.poll,.vb-poll,table,[class*="debate"],.vb-note,figure,nav,header,footer'))return;
+  var txt=p.textContent.trim();if(txt.length<=240)return;
+  var html=p.innerHTML;
+  var parts=html.split(/(?<=[.!?])\s+(?=[A-Z0-9"“'(])/);
+  if(parts.length<2)return;
+  var chunks=[],cur='';
+  parts.forEach(function(s){if(cur&&cur.replace(/<[^>]+>/g,'').length+s.replace(/<[^>]+>/g,'').length>230){chunks.push(cur);cur=s}else{cur=cur?cur+' '+s:s}});
+  if(cur)chunks.push(cur);
+  if(chunks.length<2)return;
+  var frag=document.createDocumentFragment();
+  chunks.forEach(function(c){var np=p.cloneNode(false);np.innerHTML=c;frag.appendChild(np)});
+  p.replaceWith(frag);
+ });
+ /* 6) Explore Polls strip: container mark, scrollbar/cut CSS se saaf */
+ document.querySelectorAll('main h2,main h3,main p,main div').forEach(function(el){
+  if(el.children.length>2)return;
+  if(/^explore polls$/i.test(el.textContent.trim())){
+   var box=el.closest('section,div')||el.parentElement;
+   if(box)box.classList.add('vb-explore790');
+  }
+ });
+})();
