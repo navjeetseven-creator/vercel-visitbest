@@ -1,0 +1,1442 @@
+(function () {
+  const menuButton = document.querySelector('[data-menu-toggle]');
+  const nav = document.querySelector('[data-primary-nav]');
+  if (menuButton && nav) {
+    menuButton.addEventListener('click', function () {
+      const open = nav.classList.toggle('is-open');
+      document.body.classList.toggle('nav-open', open);
+      menuButton.setAttribute('aria-expanded', String(open));
+    });
+  }
+
+// Pack 753: repair server rail when malformed article body HTML (stray
+  // </section>/extra </div> in old posts) closes .article-layout early and
+  // leaves aside.toc-card as a sibling below the article (Kochi event guide).
+  (function repairServerRail() {
+    var layout = document.querySelector('.article-layout');
+    var aside = document.querySelector('aside.toc-card');
+    if (!layout || !aside || layout.contains(aside)) return;
+    var article = layout.querySelector(':scope > article');
+    // Move stray siblings between layout and aside (closing CTA, ad outro,
+    // related guides) back inside the article so they keep article width.
+    if (article) {
+      var node = layout.nextElementSibling;
+      while (node && node !== aside) {
+        var next = node.nextElementSibling;
+        article.appendChild(node);
+        node = next;
+      }
+    }
+    layout.appendChild(aside);
+  })();
+
+  // Pack 755: CounterCrave left contents rail on ALL pages (owner:
+  // "sab pages pe kro sidebar"). Server-TOC pages keep their rail; every
+  // other page (homepage, search, archives, bus, tools, utility) gets an
+  // auto rail from its H2s, falling back to H3s / quick links on thin
+  // pages. Only a genuine 404 is excluded.
+  (function buildAutoRail() {
+    if (document.querySelector('.toc-mobile')) document.body.classList.add('vb-has-toc-mobile');
+    if (document.querySelector('.toc-card')) return;
+    var h1 = document.querySelector('main h1');
+    if (h1 && /\b404\b|page not found|that page moved/i.test(h1.textContent)) return;
+    var main = document.querySelector('main#content') || document.querySelector('main');
+    if (!main) return;
+    function usable(h) {
+      return h.textContent.trim().length > 2 && !h.closest('.toc-card,.vb-notes,footer,.site-footer');
+    }
+    var heads = Array.from(main.querySelectorAll('h2')).filter(usable).slice(0, 18);
+    if (heads.length < 3) {
+      var extra = Array.from(main.querySelectorAll('h3')).filter(usable);
+      heads = heads.concat(extra).slice(0, 18);
+    }
+    var used = {};
+    heads.forEach(function (h, i) {
+      if (!h.id) {
+        var slug = h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60) || ('section-' + i);
+        var base = slug, n = 2;
+        while (used[slug] || document.getElementById(slug)) { slug = base + '-' + n; n += 1; }
+        h.id = slug;
+      }
+      used[h.id] = 1;
+      h.style.scrollMarginTop = '6rem';
+    });
+    var links = heads.map(function (h) { return { href: '#' + h.id, text: h.textContent.trim() }; });
+    if (location.pathname === '/') {
+      var hero = main.querySelector('.hero');
+      if (hero) { if (!hero.id) hero.id = 'explore'; hero.style.scrollMarginTop = '6rem';
+        links.unshift({ href: '#explore', text: 'Explore' }); }
+      links.push({ href: '/guest-post/', text: 'Get Listed' });
+    }
+    if (links.length < 3) {
+      links = links.concat([
+        { href: '/', text: 'Home' },
+        { href: '/guest-post/', text: 'Get Listed' },
+        { href: '/search/', text: 'Search guides' },
+        { href: '/category/business/', text: 'Browse categories' }
+      ]).slice(0, 8);
+    }
+    var aside = document.createElement('aside');
+    aside.className = 'toc-card vb-rail-auto';
+    aside.innerHTML = '<h2>In this guide</h2><nav aria-label="Table of contents">' + links.map(function () {
+      return '<a href="#" data-level="2"></a>';
+    }).join('') + '</nav>';
+    Array.from(aside.querySelectorAll('a')).forEach(function (a, i) {
+      a.setAttribute('href', links[i].href);
+      a.textContent = links[i].text;
+    });
+    // Container: .container child if present; else first real element
+    // child (calculator pages start with <style>, then .calc-page);
+    // else wrap main's children so the grid has something to lay out.
+    var container = main.querySelector(':scope > .container');
+    if (!container) {
+      var first = Array.from(main.children).filter(function (el) {
+        return !/^(STYLE|SCRIPT|LINK)$/.test(el.tagName);
+      })[0];
+      if (first && main.children.length <= 3) {
+        container = first;
+      } else {
+        container = document.createElement('div');
+        container.className = 'container';
+        Array.from(main.childNodes).forEach(function (node) { container.appendChild(node); });
+        main.appendChild(container);
+      }
+    }
+    container.classList.add('vb-rail-layout');
+    container.insertBefore(aside, container.firstChild);
+  })();
+
+
+  // Pack 755: Quick Answer wall-of-bold-names -> framed use-case rows
+  // (label chip + name pills), owner screenshot. Presentation only:
+  // every name/label from the original paragraph is preserved.
+  (function quickAnswerCards() {
+    var heads = Array.from(document.querySelectorAll('main h2')).filter(function (h) {
+      return /quick answer|verdict|which .* should you (pick|choose)/i.test(h.textContent);
+    });
+    heads.forEach(function (h) {
+      var p = h.nextElementSibling;
+      if (!p || p.tagName !== 'P' || p.closest('.vb-quick-card')) return;
+      var html = p.innerHTML;
+      // Split into sentences keeping <strong> names intact.
+      var sentences = html.match(/[^.!?]+[.!?]+/g) || [];
+      sentences = sentences.map(function (s) { return s.trim(); }).filter(function (s) { return s.length > 15; });
+      if (sentences.length < 2) return;
+      var rows = sentences.map(function (s) {
+        var tmp = document.createElement('div'); tmp.innerHTML = s;
+        var names = Array.from(tmp.querySelectorAll('strong')).map(function (b) { return b.textContent.trim(); }).filter(Boolean);
+        var text = tmp.textContent.trim();
+        var label = text;
+        if (names.length) {
+          label = text.slice(0, text.indexOf(names[0])).replace(/\b(start with|use|look at|choose|pick|try|consider|go with|shortlist)\b[:,]?\s*$/i, '').replace(/[:,\s]+$/, '').trim();
+        } else {
+          label = text.replace(/[.!?]$/, '');
+        }
+        if (!label) label = 'Best for';
+        return { label: label, names: names, text: text };
+      });
+      if (!rows.some(function (r) { return r.names.length; })) return;
+      var card = document.createElement('div');
+      card.className = 'vb-quick-card';
+      card.innerHTML = '<p class="vb-quick-eyebrow">Quick answer — pick by need</p>' + rows.map(function (r) {
+        var pills = r.names.map(function (n) {
+          var target = Array.from(document.querySelectorAll('main h3[id], main h2[id]')).find(function (x) {
+            return x.textContent.toLowerCase().indexOf(n.toLowerCase().slice(0, 18)) > -1;
+          });
+          return target
+            ? '<a class="vb-name-pill" href="#' + target.id + '"></a>'
+            : '<span class="vb-name-pill"></span>';
+        }).join('');
+        return '<div class="vb-quick-row"><span class="vb-quick-label"></span><span class="vb-quick-names">' + pills + '</span></div>';
+      }).join('');
+      Array.from(card.querySelectorAll('.vb-quick-row')).forEach(function (row, i) {
+        row.querySelector('.vb-quick-label').textContent = rows[i].label;
+        Array.from(row.querySelectorAll('.vb-name-pill')).forEach(function (pill, j) { pill.textContent = rows[i].names[j]; });
+      });
+      p.replaceWith(card);
+    });
+  })();
+
+  // Pack 755: subtle scroll reveal + hover lift (owner: animation har
+  // section me). JS-gated so no-JS/reduced-motion users see everything.
+  (function reveal() {
+    if (!('IntersectionObserver' in window)) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var targets = document.querySelectorAll('.vb-quick-card,.vb-verdict,.vb-note,.vb-choose-card,.vb-good,.vb-watch,main h2,article figure,.category-card,.post-card');
+    if (!targets.length) return;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('vb-in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    targets.forEach(function (el) { el.classList.add('vb-reveal'); io.observe(el); });
+  })();
+
+  const headings = Array.from(document.querySelectorAll('main h2[id], main h3[id]')).filter(function (h) { return !h.closest('.toc-card'); });
+  const tocLinks = new Map(Array.from(document.querySelectorAll('.toc-card a[href^="#"]')).map(function (link) {
+    return [link.getAttribute('href').slice(1), link];
+  }));
+  if (headings.length && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        tocLinks.forEach(function (link) { link.classList.remove('is-active'); link.removeAttribute('aria-current'); });
+        const active = tocLinks.get(entry.target.id);
+        if (active) { active.classList.add('is-active'); active.setAttribute('aria-current', 'location'); }
+      });
+    }, { rootMargin: '-18% 0px -70% 0px', threshold: 0 });
+    headings.forEach(function (heading) { observer.observe(heading); });
+  }
+
+  document.querySelectorAll('.toc-card a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      const target = document.getElementById(link.getAttribute('href').slice(1));
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  document.querySelectorAll('.toc-mobile a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      const box = link.closest('details.toc-mobile');
+      if (box) box.removeAttribute('open');
+    });
+  });
+
+  const filter = document.querySelector('[data-directory-filter]');
+  if (filter) {
+    const cards = Array.from(document.querySelectorAll('[data-directory-card]'));
+    const count = document.querySelector('[data-directory-count]');
+    filter.addEventListener('input', function () {
+      const term = filter.value.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach(function (card) {
+        const match = !term || card.textContent.toLowerCase().includes(term);
+        card.hidden = !match;
+        if (match) visible += 1;
+      });
+      if (count) count.textContent = visible + ' shown';
+    });
+  }
+
+  const searchForm = document.getElementById('search-form');
+  if (searchForm) {
+    const input = document.getElementById('search-query');
+    const count = document.getElementById('search-count');
+    const results = document.getElementById('search-results');
+    const index = Array.isArray(window.__VISITBEST_SEARCH__) ? window.__VISITBEST_SEARCH__ : [];
+    const params = new URLSearchParams(window.location.search);
+    const renderResults = function (value) {
+      const term = value.trim().toLowerCase();
+      const tokens = term.split(/\s+/).filter(Boolean);
+      const matches = term ? index.filter(function (item) {
+        const haystack = [item.title, item.summary, item.category, item.href].join(' ').toLowerCase();
+        return haystack.includes(term) || tokens.every(function (token) { return haystack.includes(token); });
+      }).slice(0, 80) : index.slice(0, 12);
+      if (count) count.textContent = term ? (matches.length + ' result' + (matches.length === 1 ? '' : 's')) : 'Showing the latest 12 guides';
+      if (!results) return;
+      results.replaceChildren();
+      if (!matches.length) {
+        const empty = document.createElement('p');
+        empty.className = 'takeaway';
+        empty.textContent = 'No matching guides yet. Try a broader phrase or browse the categories.';
+        results.appendChild(empty);
+        return;
+      }
+      matches.forEach(function (item) {
+        const article = document.createElement('article');
+        article.className = 'search-result';
+        const link = document.createElement('a');
+        link.href = item.href;
+        const heading = document.createElement('h2');
+        heading.textContent = item.title || 'VisitBest guide';
+        const meta = document.createElement('p');
+        meta.className = 'search-result-meta';
+        meta.textContent = item.category || 'Guide';
+        const summary = document.createElement('p');
+        summary.textContent = item.summary || 'Explore this VisitBest guide.';
+        link.append(heading, meta, summary);
+        article.appendChild(link);
+        results.appendChild(article);
+      });
+    };
+    if (input) {
+      input.value = params.get('q') || '';
+      input.addEventListener('input', function () { renderResults(input.value); });
+    }
+    searchForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      const value = input ? input.value.trim() : '';
+      const next = value ? '/search/?q=' + encodeURIComponent(value) : '/search/';
+      window.history.replaceState({}, '', next);
+      renderResults(value);
+    });
+    renderResults(input ? input.value : '');
+  }
+
+  const backTop = document.querySelector('[data-back-top]');
+  if (backTop) {
+    window.addEventListener('scroll', function () { backTop.classList.toggle('is-visible', window.scrollY > 520); }, { passive: true });
+    backTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  }
+
+  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    if (link.closest('.toc-card')) return;
+    link.addEventListener('click', function (event) {
+      const target = document.getElementById(link.getAttribute('href').slice(1));
+      if (target) { event.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+})();
+
+/* Pack 746 header mega-menu behaviour (owner-approved 30 Dec 2026).
+   Generated pages carry the menu markup from build.mjs; older static pages
+   with the previous header get the same menu injected here so the header is
+   consistent sitewide. */
+(function () {
+  var MENU_HTML = null; /* filled below for static-page fallback */
+  function buildMenu() {
+    var groups = [
+      ["Reality Shows", "/bigg-boss-20-guide/", [["/bigg-boss-20-guide/","Bigg Boss 20"],["/bigg-boss-20-voting/","BB20 Voting & Polls"],["/bigg-boss-20-contestants/","BB20 Contestants"],["/pinoy-big-brother-collab-3-voting-tally/","Pinoy Big Brother"],["/big-brother-vip-kosova-5-voting-tally/","Big Brother Global"],["/american-idol-25-voting/","American Idol"],["/category/entertainment/","Entertainment"]]],
+      ["Education", "/education/", [["/education/","Education Hub"],["/education/schools/","Top Schools"],["/education/universities/","Universities"],["/education/medical-colleges/","Medical Colleges"],["/category/education/","Education Guides"]]],
+      ["Pharma", "/best-pharma-companies-in-india/", [["/best-pharma-companies-in-india/","Best Pharma Companies"],["/business-category/pharmaceutical-company/","Pharmaceutical Companies"],["/business-category/pharmaceutical-manufacturers/","Manufacturers"],["/business-category/pharmaceutical-dealers/","Dealers & Distributors"],["/business-category/pharmaceutical-consultants/","Consultants"],["/business-category/pharmaceutical-packaging-solutions/","Packaging"],["/business-category/pharmacy-institutes/","Pharmacy Institutes"],["/business-category/ayurvedic-medicine-manufacturers/","Ayurvedic"],["/business-category/biotechnology-companies/","Biotech"],["/business-category/nutraceutical-manufacturing-company/","Nutraceutical"],["/business-category/cosmetic-manufacturer/","Cosmetics"],["/business-category/chemical-dealers/","Chemical Dealers"],["/business-category/lab-instruments-supplies/","Lab Instruments"]], " sub-menu--wide"],
+      ["Technology", "/category/technology/", [["/category/technology/","Technology Guides"],["/business-category/software-company/","Software Companies"],["/business-category/digital-health/","Digital Health"],["/business-category/medical-technology-company/","Medical Technology"],["/category/brands/","Brands"],["/category/corporates/","Corporates"]]],
+      ["Lifestyle", "/category/lifestyle/", [["/category/travel/","Travel"],["/bus-time-table/","Bus Time Table"],["/category/sports/","Sports"],["/category/lifestyle/","Lifestyle"],["/category/actress/","Celebrity & Cinema"],["/category/nature/","Nature"],["/category/science/","Science"]]]
+    ];
+    var megaCols = [
+      ["Digital & IT", [["/best-digital-marketing-and-it-companies/","Digital Marketing"],["/best-seo-companies-in-india/","SEO Companies"],["/best-digital-marketing-agency-in-india/","Digital Agencies in India"],["/business-category/software-company/","Software Companies"]]],
+      ["Events & Wedding", [["/event-management-companies-in-india/","Event Management"],["/wedding-planners-in-delhi/","Wedding Planners Delhi"],["/best-wedding-venues-in-chandigarh/","Wedding Venues"],["/best-wedding-photographers-in-chandigarh/","Wedding Photographers"]]],
+      ["Health & Wellness", [["/best-dental-clinic-in-chandigarh/","Dental Clinics"],["/best-hospitals-in-india/","Hospitals"],["/tag/spa/","Spa & Wellness"],["/astrologers-in-india/","Astrologers"]]],
+      ["Directory", [["/business/","All Businesses"],["/category/business/","Business Categories"],["/guest-post/","Guest Post"],["/advertise-with-us/","Advertise With Us"]]]
+    ];
+    var moreCols = [["VisitBest", [["/about/","About"],["/contact-us/","Contact Us"],["/guest-post/","Guest Post"],["/write-for-us/","Write for Us"],["/advertise-with-us/","Advertise With Us"],["/search/","Search"]]]];
+    function id(label) { return "nav-" + label.toLowerCase().replace(/[^a-z0-9]+/g, "-"); }
+    function links(items) { return items.map(function (i) { return '<li><a href="' + i[0] + '">' + i[1] + "</a></li>"; }).join(""); }
+    function group(label, href, items, cls) {
+      return '<li class="nav-item has-sub"><a class="nav-top" href="' + href + '">' + label + '</a><button class="nav-caret" type="button" data-nav-toggle aria-expanded="false" aria-controls="' + id(label) + '" aria-label="' + label + ' menu"><span class="caret" aria-hidden="true"></span></button><ul class="sub-menu' + (cls || "") + '" id="' + id(label) + '">' + links(items) + "</ul></li>";
+    }
+    function mega(label, href, cols, cls) {
+      return '<li class="nav-item has-sub has-mega"><a class="nav-top" href="' + href + '">' + label + '</a><button class="nav-caret" type="button" data-nav-toggle aria-expanded="false" aria-controls="' + id(label) + '" aria-label="' + label + ' menu"><span class="caret" aria-hidden="true"></span></button><div class="sub-menu' + (cls || " sub-menu--mega") + '" id="' + id(label) + '">' + cols.map(function (c) { return '<div class="mega-col"><span class="mega-heading">' + c[0] + "</span><ul>" + links(c[1]) + "</ul></div>"; }).join("") + "</div></li>";
+    }
+    return group(groups[0][0], groups[0][1], groups[0][2]) +
+      group(groups[1][0], groups[1][1], groups[1][2]) +
+      mega("Businesses", "/business/", megaCols) +
+      group(groups[2][0], groups[2][1], groups[2][2], groups[2][3]) +
+      group(groups[3][0], groups[3][1], groups[3][2]) +
+      group(groups[4][0], groups[4][1], groups[4][2]) +
+      mega("More", "/about/", moreCols, " sub-menu--mega sub-menu--more");
+  }
+
+  var nav = document.querySelector("[data-primary-nav]");
+  if (nav && !nav.querySelector('[data-vb-menu="746"]')) {
+    nav.innerHTML = '<ul class="nav-list" data-vb-menu="746">' + buildMenu() + "</ul>";
+  }
+  var headerInner = document.querySelector(".header-inner");
+  if (headerInner && !headerInner.querySelector("[data-search-toggle]")) {
+    var form = headerInner.querySelector(".header-search");
+    if (form) {
+      form.id = form.id || "header-search";
+      var btn = document.createElement("button");
+      btn.className = "header-search-toggle";
+      btn.type = "button";
+      btn.setAttribute("data-search-toggle", "");
+      btn.setAttribute("aria-expanded", "false");
+      btn.setAttribute("aria-controls", form.id);
+      btn.setAttribute("aria-label", "Search");
+      btn.innerHTML = '<span aria-hidden="true">⌕</span>';
+      form.parentNode.insertBefore(btn, form);
+    }
+    if (!headerInner.querySelector(".header-cta")) {
+      var cta = document.createElement("a");
+      cta.className = "button button-primary header-cta";
+      cta.href = "/guest-post/";
+      cta.textContent = "Get Listed";
+      headerInner.appendChild(cta);
+    }
+  }
+
+  function closeAll(except) {
+    document.querySelectorAll(".nav-item.is-open").forEach(function (item) {
+      if (item === except) return;
+      item.classList.remove("is-open");
+      var t = item.querySelector("[data-nav-toggle]");
+      if (t) t.setAttribute("aria-expanded", "false");
+    });
+  }
+  document.querySelectorAll("[data-nav-toggle]").forEach(function (toggle) {
+    toggle.addEventListener("click", function (event) {
+      event.stopPropagation();
+      var item = toggle.closest(".nav-item");
+      var open = item.classList.contains("is-open");
+      closeAll(item);
+      item.classList.toggle("is-open", !open);
+      toggle.setAttribute("aria-expanded", String(!open));
+    });
+  });
+  document.addEventListener("click", function (event) {
+    if (!event.target.closest(".nav-item")) closeAll(null);
+    var searchForm = document.getElementById("header-search");
+    if (searchForm && searchForm.classList.contains("is-open") &&
+        !event.target.closest("#header-search") && !event.target.closest("[data-search-toggle]")) {
+      searchForm.classList.remove("is-open");
+      var st = document.querySelector("[data-search-toggle]");
+      if (st) st.setAttribute("aria-expanded", "false");
+    }
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key !== "Escape") return;
+    closeAll(null);
+    var searchForm = document.getElementById("header-search");
+    if (searchForm) searchForm.classList.remove("is-open");
+    var st = document.querySelector("[data-search-toggle]");
+    if (st) st.setAttribute("aria-expanded", "false");
+  });
+  var searchToggle = document.querySelector("[data-search-toggle]");
+  if (searchToggle) {
+    searchToggle.addEventListener("click", function () {
+      var searchForm = document.getElementById("header-search");
+      if (!searchForm) return;
+      var open = searchForm.classList.toggle("is-open");
+      searchToggle.setAttribute("aria-expanded", String(open));
+      if (open) {
+        var input = searchForm.querySelector('input[name="q"]');
+        if (input) input.focus();
+      }
+    });
+  }
+})();
+
+/* Pack 754+760: mark 2-column label/value tables as detail tables.
+   760: paid/featured markup (table.vb710-table, plain-text labels, no
+   <strong>) was excluded, so Pack 757's 52px serial rule squeezed its
+   label column and labels overlapped values (Auron Kochi screenshot).
+   Include every 2-col table whose first cells are short labels. */
+(function(){document.querySelectorAll("main table").forEach(function(t){
+  if(t.classList.contains("vb-quick-table"))return;
+  var rows=t.querySelectorAll("tr");if(rows.length<3)return;
+  var ok=0;rows.forEach(function(r){var c=r.querySelectorAll("td,th");
+    if(c.length===2){var lab=c[0].textContent.trim();
+      if(lab&&lab.length<=32&&(c[0].querySelector("strong")||t.classList.contains("vb710-table")||!/\d{4}|@|https?:/.test(lab)))ok++;}});
+  if(ok>=Math.ceil(rows.length*0.7))t.classList.add("vb-detail-table");
+});})();
+
+/* Pack 754: frame listing/section images with caption band (no text over image) */
+(function(){
+  document.querySelectorAll(".prose img, .brand-block img, .article-card img").forEach(function(img){
+    if(img.closest("figure,.vb-frame,.vb-listing-media,.card-media,header,nav,button,[data-vote]"))return;
+    if(img.closest(".poll,.debate,[class*=poll],[class*=debate]"))return;
+    var w=img.getAttribute("width");if(w&&parseInt(w,10)<80)return;
+    var fig=document.createElement("figure");fig.className="vb-frame";
+    img.parentNode.insertBefore(fig,img);fig.appendChild(img);
+    var alt=(img.getAttribute("alt")||"").trim();
+    if(alt&&!/logo/i.test(alt)){var cap=document.createElement("figcaption");cap.className="vb-pictured";cap.textContent="Pictured: "+alt;fig.appendChild(cap);}
+  });
+})();
+
+/* Pack 756: smart meta bulletin — pipe meta lines -> framed emoji chips */
+(function(){
+  var ICONS=[[/localit|location|area|based|address|city/i,'📍'],[/focus|special|best for|known for/i,'🎯'],[/founded|established|since|year/i,'📅'],[/rating|rated|stars|review/i,'⭐'],[/price|fee|cost|budget|₹/i,'💰'],[/phone|call|mobile|contact number/i,'📞'],[/website|web|site/i,'🌐'],[/email|mail/i,'✉️'],[/whatsapp/i,'💬'],[/hours|timing|open/i,'🕐'],[/services|treatments|offer/i,'🛎️'],[/strength/i,'💪'],[/watch out|caution|note/i,'⚠️'],[/category|type/i,'🏷️'],[/updated/i,'🗓️'],[/read/i,'⏱️'],[/company|brand|name/i,'🏢'],[/owner|founder/i,'👤'],[/experience/i,'🏆']];
+  function icon(label){for(var i=0;i<ICONS.length;i++)if(ICONS[i][0].test(label))return ICONS[i][1];return '📌';}
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+  function valueHtml(label,value){
+    var v=esc(value);
+    var email=value.match(/[\w.+-]+@[\w-]+\.[\w.]+/);
+    if(email)return '<a href="mailto:'+email[0]+'">'+v+'</a>';
+    if(/whatsapp/i.test(label)){var d=value.replace(/\D/g,'');if(d.length>=10)return '<a href="https://wa.me/'+(d.length===10?'91'+d:d)+'" target="_blank" rel="noopener">'+v+'</a>';}
+    if(/phone|call|mobile/i.test(label)){var p=value.replace(/[^\d+]/g,'');if(p.replace(/\D/g,'').length>=10)return '<a href="tel:'+p+'">'+v+'</a>';}
+    var url=value.match(/(?:https?:\/\/)?(?:www\.)?[\w-]+\.(?:com|in|co\.in|org|net)(?:\/\S*)?/i);
+    if(/website|web/i.test(label)&&url)return '<a href="'+(/^https?:/.test(url[0])?url[0]:'https://'+url[0])+'" target="_blank" rel="noopener">'+v+'</a>';
+    return v;
+  }
+  function chip(label,value){
+    return '<span class="vb-meta-chip"><span class="vb-meta-emoji" aria-hidden="true">'+icon(label)+'</span><span class="vb-meta-label">'+esc(label)+'</span><span class="vb-meta-value">'+valueHtml(label,value)+'</span></span>';
+  }
+  function parseSegment(seg){
+    seg=seg.trim();if(!seg)return null;
+    var m=seg.match(/^([^:]{2,28}):\s*(.+)$/);
+    if(m)return{label:m[1].trim(),value:m[2].trim()};
+    m=seg.match(/^(Founded|Established|Since)\s+(.+)$/i);
+    if(m)return{label:m[1],value:m[2].trim()};
+    return{label:'Info',value:seg};
+  }
+  /* 1) p.vb-meta + any plain pipe meta paragraph in article */
+  document.querySelectorAll('main p.vb-meta, main .prose p, main article p').forEach(function(p){
+    if(p.closest('.poll,.debate,[class*=poll],[class*=debate],table,nav,footer,.vb-note,.vb-quick-card'))return;
+    var text=p.textContent.trim();
+    var isMeta=p.classList.contains('vb-meta');
+    if(!isMeta&&!(text.indexOf(' | ')>=0&&/^[A-Z][^:]{1,28}:/.test(text)&&text.length<320))return;
+    var segs=text.split(/\s*\|\s*/).map(parseSegment).filter(Boolean);
+    if(segs.length<2&&!isMeta)return;
+    var box=document.createElement('div');box.className='vb-meta-chips';box.setAttribute('aria-label','Quick facts');
+    box.innerHTML=segs.map(function(s){return chip(s.label,s.value);}).join('');
+    p.replaceWith(box);
+  });
+  /* 2) article-meta (Updated / read time) -> chips */
+  document.querySelectorAll('.article-meta').forEach(function(el){
+    var items=Array.from(el.querySelectorAll('span')).map(function(s){return s.textContent.trim();}).filter(Boolean);
+    if(!items.length)return;
+    el.classList.add('vb-meta-chips');
+    el.innerHTML=items.map(function(t){
+      var m=t.match(/^(Updated)\s+(.+)$/i);if(m)return chip(m[1],m[2]);
+      m=t.match(/^(.+?)\s+(min read)$/i);if(m)return chip('Read',m[1]+' '+m[2]);
+      return chip('Info',t);
+    }).join('');
+  });
+  /* 3) Highlights / Full details / GOOD-WATCH label bullets -> emoji + bold label */
+  document.querySelectorAll('.vb-good li, .vb-watch li, main h4 + ul li').forEach(function(li){
+    if(li.querySelector('.vb-meta-emoji'))return;
+    var strong=li.querySelector('strong');
+    var label=strong?strong.textContent.replace(/:$/,'').trim():'';
+    if(!label){var m=li.textContent.trim().match(/^([^:]{2,28}):/);if(m)label=m[1].trim();}
+    if(!label||label.length>28)return;
+    var s=document.createElement('span');s.className='vb-meta-emoji';s.setAttribute('aria-hidden','true');s.textContent=icon(label)+' ';
+    li.insertBefore(s,li.firstChild);li.classList.add('vb-meta-bullet');
+  });
+  /* 4) detail-table label cells -> emoji prefix */
+  document.querySelectorAll('table.vb-detail-table tr').forEach(function(r){
+    var c=r.querySelectorAll('td,th');if(c.length!==2||c[0].querySelector('.vb-meta-emoji'))return;
+    var label=c[0].textContent.trim();if(!label||label.length>32)return;
+    var s=document.createElement('span');s.className='vb-meta-emoji';s.setAttribute('aria-hidden','true');s.textContent=icon(label)+' ';
+    c[0].insertBefore(s,c[0].firstChild);
+  });
+})();
+
+/* Pack 757: strict 2-3 line paragraphs + important highlights, all families.
+   Poll / Live Fan Debate / tables / cards / notes untouched. */
+(function(){
+  var SKIP='.poll,.vb-poll,[class*="debate"],[class*="poll"],table,.vb-note,.vb-verdict,.vb-quick-card,.vb-meta-chips,.toc-card,header,footer,nav,.vb-faq,figure,figcaption';
+  function balanced(h){var t=h.match(/<(\/?)(strong|em|a|b|i|span)\b[^>]*>/gi)||[];var d=0;for(var i=0;i<t.length;i++){d+=t[i][1]==='/'?-1:1;if(d<0)return false}return d===0}
+  function textLen(h){var d=document.createElement('div');d.innerHTML=h;return d.textContent.trim().length}
+  function clauseSplit(s){
+    var out=[s];
+    for(var guard=0;guard<8;guard++){
+      var idx=-1;for(var i=0;i<out.length;i++){if(textLen(out[i])>320){idx=i;break}}
+      if(idx<0)break;
+      var chunk=out[idx],mid=Math.floor(chunk.length/2),best=-1,bestDist=1e9;
+      var re=/[,;:]\s+|\s+—\s+|\s+–\s+|\s+-\s+/g,m;
+      while((m=re.exec(chunk))){var pos=m.index+m[0].length;var dist=Math.abs(pos-mid);if(pos>80&&pos<chunk.length-80&&dist<bestDist){best=pos;bestDist=dist}}
+      if(best<0)break;
+      var a=chunk.slice(0,best).trim(),b=chunk.slice(best).trim();
+      b=b.charAt(0).toUpperCase()+b.slice(1);
+      if(!balanced(a)||!balanced(b))break;
+      out.splice(idx,1,a,b);
+    }
+    return out;
+  }
+  function splitPara(p){
+    var html=p.innerHTML.trim();
+    if(textLen(html)<=320)return 0;
+    var sentences=html.split(/(?<=[.!?])\s+(?=[A-Z0-9"“'(])/);
+    var chunks=[],cur='';
+    sentences.forEach(function(s){
+      if(cur&&textLen(cur+' '+s)>300){chunks.push(cur);cur=s}else{cur=cur?cur+' '+s:s}
+    });
+    if(cur)chunks.push(cur);
+    var final=[];
+    chunks.forEach(function(c){clauseSplit(c).forEach(function(x){final.push(x)})});
+    if(final.length<2)return 0;
+    for(var i=0;i<final.length;i++){if(!balanced(final[i]))return 0}
+    var frag=document.createDocumentFragment();
+    final.forEach(function(c){var np=p.cloneNode(false);np.innerHTML=c;frag.appendChild(np)});
+    p.replaceWith(frag);
+    return final.length-1;
+  }
+  document.querySelectorAll('main p, article p, .prose p').forEach(function(p){
+    if(p.closest(SKIP))return;
+    var links=p.querySelectorAll('a');
+    if(links.length>=4&&p.textContent.trim().length>320){
+      var ul=document.createElement('ul');ul.className='vb-link-bullets';
+      links.forEach(function(a){var li=document.createElement('li');li.appendChild(a.cloneNode(true));ul.appendChild(li)});
+      p.replaceWith(ul);
+    }
+  });
+  var paras=Array.from(document.querySelectorAll('main p, article p, .prose p'));
+  paras.forEach(function(p){if(!p.closest(SKIP))splitPara(p)});
+  /* Bold lead-in "Label:" at paragraph start */
+  document.querySelectorAll('main p, article p, .prose p').forEach(function(p){
+    if(p.closest(SKIP)||p.querySelector('strong'))return;
+    var m=p.innerHTML.match(/^([A-Z][A-Za-z0-9 /&'-]{2,34}):\s+/);
+    if(m)p.innerHTML='<strong class="vb-lead">'+m[1]+':</strong> '+p.innerHTML.slice(m[0].length);
+  });
+  /* Highlight important: prices, %, ratings, years, counts, phone */
+  var PAT=/(₹\s?[\d,]+(?:\.\d+)?(?:\s?(?:lakh|crore|k|L))?|\$\s?[\d,]+|\b\d+(?:\.\d+)?\s?%|\b\d(?:\.\d)?\s?\/\s?5\b|\b\d(?:\.\d)?\s?★|\b(?:19|20)\d{2}\b|\b\d[\d,]*\+?\s(?:companies|listings|options|hotels|clinics|agencies|brands|colleges|schools|contestants|housemates|votes|reviews|years|days|rooms|guests)\b|\+91[\s-]?\d{5}[\s-]?\d{5})/g;
+  var roots=Array.from(document.querySelectorAll('main p, main li, article p, .prose p, .prose li, main table td'));
+  roots.forEach(function(root){
+    if(root.closest(SKIP)&&root.tagName!=='TD')return;
+    var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+      if(!n.nodeValue.trim())return NodeFilter.FILTER_REJECT;
+      var par=n.parentElement;
+      if(!par||par.closest('a,strong,code,.vb-hl,script,style'))return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    }});
+    var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+    var done=0;
+    nodes.forEach(function(node){
+      if(done>=3)return;
+      var text=node.nodeValue;PAT.lastIndex=0;
+      if(!PAT.test(text))return;
+      PAT.lastIndex=0;
+      var frag=document.createDocumentFragment(),last=0,m;
+      while((m=PAT.exec(text))&&done<3){
+        if(m.index>last)frag.appendChild(document.createTextNode(text.slice(last,m.index)));
+        var s=document.createElement('span');s.className='vb-hl';s.textContent=m[0];frag.appendChild(s);
+        last=m.index+m[0].length;done++;
+      }
+      if(last<text.length)frag.appendChild(document.createTextNode(text.slice(last)));
+      node.replaceWith(frag);
+    });
+  });
+})();
+
+/* Pack 757 defect fixes: quick-answer rows, linkify, framed logos,
+   caption dedupe, entity decode, quick-table contact columns restore. */
+(function(){
+  /* 1) Quick Answer: consecutive paragraphs (post-splitter) -> rows+pills */
+  document.querySelectorAll('main h2').forEach(function(h){
+    if(!/quick answer|which .* should you (pick|choose)/i.test(h.textContent))return;
+    if(h.nextElementSibling&&h.nextElementSibling.classList.contains('vb-quick-card'))return;
+    var ps=[],el=h.nextElementSibling;
+    while(el&&el.tagName==='P'){ps.push(el);el=el.nextElementSibling}
+    if(!ps.length)return;
+    var rows=[];
+    ps.forEach(function(p){
+      var sentences=p.innerHTML.match(/[^.!?]+[.!?]+/g)||[p.innerHTML];
+      sentences.forEach(function(s){
+        var tmp=document.createElement('div');tmp.innerHTML=s;
+        var names=Array.from(tmp.querySelectorAll('strong')).map(function(b){return b.textContent.trim()}).filter(Boolean);
+        if(!names.length)return;
+        var text=tmp.textContent.trim();
+        var label=text.slice(0,text.indexOf(names[0])).replace(/\b(start with|use|look at|choose|pick|try|consider|go with|shortlist)\b[:,]?\s*$/i,'').replace(/[:,.\s]+$/,'').trim()||'Best for';
+        rows.push({label:label,names:names});
+      });
+    });
+    if(rows.length<2)return;
+    var card=document.createElement('div');card.className='vb-quick-card';
+    card.innerHTML='<p class="vb-quick-eyebrow">✓ Quick answer — pick by need</p>'+rows.map(function(r){
+      var pills=r.names.map(function(n){
+        var target=Array.from(document.querySelectorAll('main h3[id],main h2[id]')).find(function(x){return x.textContent.toLowerCase().indexOf(n.toLowerCase().slice(0,18))>-1});
+        return target?'<a class="vb-name-pill" href="#'+target.id+'"></a>':'<span class="vb-name-pill"></span>';
+      }).join('');
+      return '<div class="vb-quick-row"><span class="vb-quick-label"></span><span class="vb-quick-names">'+pills+'</span></div>';
+    }).join('');
+    Array.from(card.querySelectorAll('.vb-quick-row')).forEach(function(row,i){
+      row.querySelector('.vb-quick-label').textContent=rows[i].label;
+      Array.from(row.querySelectorAll('.vb-name-pill')).forEach(function(pill,j){pill.textContent=rows[i].names[j]});
+    });
+    ps[0].replaceWith(card);ps.slice(1).forEach(function(p){p.remove()});
+  });
+  /* 2) Linkify plain website/email/phone in detail tables */
+  document.querySelectorAll('main table td').forEach(function(td){
+    if(td.querySelector('a'))return;
+    var t=td.textContent.trim();
+    var href=null;
+    if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(t))href='mailto:'+t;
+    else if(/^(https?:\/\/)?(www\.)?[a-z0-9-]+(\.[a-z0-9-]+)+(\/\S*)?$/i.test(t)&&/\.(com|in|co|org|net|io|ai)(\/|$)/i.test(t))href=/^https?:/.test(t)?t:'https://'+t;
+    else if(/^\+?[\d][\d\s-]{8,}$/.test(t))href='tel:'+t.replace(/[\s-]/g,'');
+    if(href){var a=document.createElement('a');a.href=href;a.textContent=t;if(href.indexOf('http')===0){a.target='_blank';a.rel='noopener'}td.textContent='';td.appendChild(a)}
+  });
+  /* 3) Frame + cap unframed listing/logo images, caption from alt */
+  document.querySelectorAll('main img').forEach(function(img){
+    if(img.closest('figure,.vb-frame,.card-media,.toc-card,header,footer,[class*="poll"],[class*="debate"],.vb-nameband-tile,a'))return;
+    var fig=document.createElement('figure');fig.className='vb-frame vb-logo-frame';
+    img.replaceWith(fig);fig.appendChild(img);
+    var alt=(img.getAttribute('alt')||'').trim().replace(/^Pictured:\s*/i,'');
+    if(alt){var cap=document.createElement('figcaption');cap.className='vb-pictured';cap.textContent='Pictured: '+alt;fig.appendChild(cap)}
+  });
+  /* 4) Caption dedupe + entity decode in captions/headings */
+  document.querySelectorAll('figcaption,.vb-pictured,main h2,main h3').forEach(function(el){
+    if(/Pictured:\s*Pictured:/i.test(el.textContent))el.textContent=el.textContent.replace(/Pictured:\s*Pictured:\s*/gi,'Pictured: ');
+    if(/&#x27;|&#39;|&apos;/.test(el.textContent))el.textContent=el.textContent.replace(/&#x27;|&#39;|&apos;/g,"'");
+  });
+  document.querySelectorAll('main p,main li,main td').forEach(function(el){
+    if(el.children.length===0&&/&#x27;|&#39;/.test(el.textContent))el.textContent=el.textContent.replace(/&#x27;|&#39;/g,"'");
+  });
+  /* 5) Quick table: restore Phone/Email/Website columns from detail tables */
+  document.querySelectorAll('main table').forEach(function(table){
+    var ths=Array.from(table.querySelectorAll('thead th, tr:first-child th'));
+    if(ths.length<3||ths.length>5)return;
+    var heads=ths.map(function(th){return th.textContent.trim().toLowerCase()});
+    if(heads.indexOf('phone')>-1)return;
+    if(!heads.some(function(x){return /company|spa|name|brand|agency|clinic|hotel|school|college/.test(x)}))return;
+    var contacts={};
+    document.querySelectorAll('table.vb-detail-table, figure.wp-block-table table').forEach(function(dt){
+      var name='',c={};
+      dt.querySelectorAll('tr').forEach(function(r){
+        var cells=r.querySelectorAll('td,th');if(cells.length!==2)return;
+        var k=cells[0].textContent.trim().toLowerCase(),v=cells[1];
+        if(/company|name|spa|brand/.test(k))name=v.textContent.trim().toLowerCase();
+        if(/phone|mobile|call/.test(k))c.phone=v;
+        if(/email/.test(k))c.email=v;
+        if(/website|web|url/.test(k))c.website=v;
+      });
+      if(name)contacts[name]=c;
+    });
+    var rows=Array.from(table.querySelectorAll('tbody tr'));
+    if(!rows.length)return;
+    var any=false;
+    var cellData=rows.map(function(r){
+      var cells=r.querySelectorAll('td');if(cells.length<2)return null;
+      var nm=cells[1].textContent.trim().toLowerCase();
+      var key=Object.keys(contacts).find(function(k){return nm.indexOf(k.slice(0,18))>-1||k.indexOf(nm.slice(0,18))>-1});
+      var c=key?contacts[key]:{};
+      if(c.phone||c.email||c.website)any=true;
+      return c;
+    });
+    if(!any)return;
+    var headRow=ths[0].parentElement;
+    ['Phone','Email','Website'].forEach(function(label){var th=document.createElement('th');th.textContent=label;headRow.appendChild(th)});
+    rows.forEach(function(r,i){
+      var c=cellData[i]||{};
+      ['phone','email','website'].forEach(function(k){
+        var td=document.createElement('td');td.className='vb-contact-cell';
+        if(c[k])td.innerHTML=c[k].innerHTML;else td.textContent='—';
+        r.appendChild(td);
+      });
+    });
+    table.classList.add('vb-quick-table');
+  });
+})();
+/* Pack 757: decode stray entities in visible text */
+(function(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var n;while((n=w.nextNode())){if(/&#x27;|&#39;|&apos;/.test(n.nodeValue))n.nodeValue=n.nodeValue.replace(/&#x27;|&#39;|&apos;/g,"'")}})();
+
+/* Pack 759: quick-table normalize (col widths + synced scrollbars)
+   + Quick highlights pills. Runs after Pack 757 contact-column restore. */
+(function(){
+  var W={'#':52,'no':52,'serial':52,'rank':56,'company':230,'spa':220,'brand':200,'name':230,'agency':230,'clinic':230,'hotel':220,'school':230,'college':230,'institution':230,'best for':210,'based in':170,'city':150,'location':170,'locality':170,'phone':155,'mobile':155,'email':235,'website':190,'web':190,'strength':210,'watch out':210,'rating':95,'price':130,'fees':140,'focus':200,'type':150};
+  function widthFor(label){
+    var k=label.trim().toLowerCase().replace(/[^a-z# ]/g,'').trim();
+    if(W[k])return W[k];
+    for(var key in W){if(k.indexOf(key)>-1)return W[key];}
+    return 175;
+  }
+  document.querySelectorAll('main table').forEach(function(table){
+    if(table.classList.contains('vb-detail-table'))return;
+    var ths=Array.from(table.querySelectorAll('thead th, tr:first-child th'));
+    if(ths.length<3)return;
+    var heads=ths.map(function(th){return th.textContent.trim()});
+    var isQuick=table.classList.contains('vb-quick-table')||heads[0]==='#'||/quick/i.test(table.className)||heads.some(function(x){return /best for/i.test(x)});
+    if(!isQuick)return;
+    table.classList.add('vb-quick-table');
+    table.classList.add('vb-cols-'+ths.length);
+    var old=table.querySelector('colgroup');if(old)old.remove();
+    var cg=document.createElement('colgroup'),total=0;
+    heads.forEach(function(h){var w=widthFor(h);total+=w;var c=document.createElement('col');c.style.width=w+'px';cg.appendChild(c);});
+    table.insertBefore(cg,table.firstChild);
+    table.style.minWidth=total+'px';
+    var wrap=table.closest('.vb-quick-wrap');
+    if(!wrap){
+      var scroll=table.closest('.table-scroll');
+      wrap=document.createElement('div');wrap.className='vb-quick-wrap';
+      if(scroll&&scroll.parentElement){scroll.parentElement.insertBefore(wrap,scroll);wrap.appendChild(table);scroll.remove();}
+      else if(table.parentElement){table.parentElement.insertBefore(wrap,table);wrap.appendChild(table);}
+    }
+    var top=wrap.previousElementSibling;
+    if(!top||!top.classList.contains('vb-quick-topscroll')){
+      top=document.createElement('div');top.className='vb-quick-topscroll';top.setAttribute('aria-hidden','true');
+      top.innerHTML='<div></div>';wrap.parentElement.insertBefore(top,wrap);
+    }
+    var inner=top.firstElementChild;
+    function syncSize(){inner.style.width=table.scrollWidth+'px';}
+    syncSize();window.addEventListener('resize',syncSize);
+    var lock=false;
+    top.addEventListener('scroll',function(){if(lock)return;lock=true;wrap.scrollLeft=top.scrollLeft;lock=false;});
+    wrap.addEventListener('scroll',function(){if(lock)return;lock=true;top.scrollLeft=wrap.scrollLeft;lock=false;});
+  });
+  /* Quick highlights -> pill/chip list */
+  document.querySelectorAll('main p').forEach(function(p){
+    if(!/^(quick\s+)?highlights?\s*:?$/i.test(p.textContent.trim()))return;
+    var ul=p.nextElementSibling;
+    if(!ul||ul.tagName!=='UL')return;
+    p.classList.add('vb-highlights-label');
+    ul.classList.add('vb-highlights');
+  });
+})();
+
+/* Pack 760b: quick-table contact fill + email/website overflow guard.
+   Phone column was all "—" on Kochi: Auron phone lives in the paid
+   vb710 detail table (now classified vb-detail-table above) and in
+   tel: links with data-listing. Fill any —/empty Phone/Email/Website
+   cell from detail tables + tel links; published values only. */
+(function(){
+  var contacts={};
+  function norm(x){return (x||'').trim().toLowerCase().replace(/\s+/g,' ')}
+  document.querySelectorAll('table.vb-detail-table, table.vb710-table, figure.wp-block-table table').forEach(function(dt){
+    var name='',c={};
+    dt.querySelectorAll('tr').forEach(function(r){
+      var cells=r.querySelectorAll('td,th');if(cells.length!==2)return;
+      var k=norm(cells[0].textContent),v=cells[1];
+      if(/company|name|spa|brand|agency|clinic/.test(k)&&!name)name=norm(v.textContent);
+      if(/phone|mobile|call/.test(k)&&!/not published|not publicly/.test(norm(v.textContent)))c.phone=v.innerHTML;
+      if(/email/.test(k)&&!/not published|not publicly/.test(norm(v.textContent))){var cf=v.querySelector('[data-cfemail]');if(cf){var hex=cf.getAttribute('data-cfemail'),key=parseInt(hex.slice(0,2),16),dec='';for(var j=2;j<hex.length;j+=2)dec+=String.fromCharCode(parseInt(hex.slice(j,j+2),16)^key);c.email='<a href="mailto:'+dec+'">'+dec+'</a>'}else c.email=v.innerHTML}
+      if(/website|web|url/.test(k)&&!/not published|not publicly/.test(norm(v.textContent)))c.website=v.innerHTML;
+    });
+    if(name)contacts[name]=Object.assign(contacts[name]||{},c);
+  });
+  document.querySelectorAll('main a[href^="tel:"][data-listing]').forEach(function(a){
+    var name=norm(a.getAttribute('data-listing'));if(!name)return;
+    var c=contacts[name]=contacts[name]||{};
+    if(!c.phone)c.phone='<a href="'+a.getAttribute('href')+'">'+a.getAttribute('href').replace('tel:','')+'</a>';
+  });
+  document.querySelectorAll('table.vb-quick-table').forEach(function(table){
+    var ths=Array.from(table.querySelectorAll('thead th, tr:first-child th'));
+    var heads=ths.map(function(th){return norm(th.textContent)});
+    var idx={phone:heads.indexOf('phone'),email:heads.indexOf('email'),website:heads.indexOf('website')};
+    if(idx.phone<0&&idx.email<0&&idx.website<0)return;
+    table.querySelectorAll('tbody tr').forEach(function(r){
+      var cells=r.querySelectorAll('td');if(cells.length<2)return;
+      var nm=norm(cells[1].textContent);
+      var key=Object.keys(contacts).find(function(k){return nm===k||nm.indexOf(k.slice(0,18))>-1||k.indexOf(nm.slice(0,18))>-1});
+      if(!key)return;var c=contacts[key];
+      ['phone','email','website'].forEach(function(k){
+        if(idx[k]<0||!cells[idx[k]]||!c[k])return;
+        var cur=cells[idx[k]].textContent.trim();
+        if(cur==='—'||cur==='-'||cur===''){cells[idx[k]].innerHTML=c[k];cells[idx[k]].classList.add('vb-contact-cell');}
+      });
+    });
+    /* last column flexible: header dark bg reaches table edge */
+    var cols=table.querySelectorAll('colgroup col');
+    if(cols.length)cols[cols.length-1].style.width='auto';
+    table.querySelectorAll('td a[href^="mailto:"],td a[href^="http"]').forEach(function(a){
+      if(!a.title)a.title=a.textContent.trim();
+    });
+  });
+})();
+
+/* Pack 761 render-fix: inline-style lock (beats any cascade/inline
+   <style> in paid blocks) + robust quick contact fill by anchor slug,
+   heading id, data-listing and row order. Runs last. */
+(function(){
+  function norm(x){return (x||'').trim().toLowerCase().replace(/\s+/g,' ')}
+  function slug(x){return norm(x).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+  /* 1) Detail tables: classify + colgroup + inline label width */
+  var detailTables=[];
+  document.querySelectorAll('main table').forEach(function(t){
+    if(t.classList.contains('vb-quick-table'))return;
+    var rows=Array.from(t.querySelectorAll('tr'));if(rows.length<3)return;
+    var two=rows.filter(function(r){return r.querySelectorAll('td,th').length===2}).length;
+    if(two<Math.ceil(rows.length*0.7))return;
+    t.classList.add('vb-detail-table');detailTables.push(t);
+    t.style.setProperty('table-layout','fixed','important');
+    t.style.setProperty('width','100%','important');
+    t.style.setProperty('min-width','0','important');
+    var cg=t.querySelector('colgroup');if(cg)cg.remove();
+    cg=document.createElement('colgroup');
+    var c1=document.createElement('col');c1.style.width='200px';
+    var c2=document.createElement('col');c2.style.width='auto';
+    cg.appendChild(c1);cg.appendChild(c2);t.insertBefore(cg,t.firstChild);
+    rows.forEach(function(r){
+      var cells=r.querySelectorAll('td,th');if(cells.length!==2)return;
+      cells[0].style.setProperty('width','200px','important');
+      cells[0].style.setProperty('min-width','200px','important');
+      cells[0].style.setProperty('max-width','200px','important');
+      cells[1].style.setProperty('min-width','0','important');
+      cells[1].style.setProperty('white-space','normal','important');
+    });
+    var wrap=t.closest('.vb710-tablewrap,.table-scroll,.vb-quick-wrap');
+    if(wrap)wrap.style.setProperty('overflow-x','auto','important');
+  });
+  /* 2) Contacts keyed by name, slug and preceding heading id */
+  var contacts={};
+  function put(key,c){if(!key)return;contacts[key]=Object.assign(contacts[key]||{},c)}
+  detailTables.forEach(function(dt){
+    var name='',c={};
+    dt.querySelectorAll('tr').forEach(function(r){
+      var cells=r.querySelectorAll('td,th');if(cells.length!==2)return;
+      var k=norm(cells[0].textContent).replace(/^[^a-z]+/,''),v=cells[1];
+      if(/^(company|name|spa|brand|agency|clinic)/.test(k)&&!name)name=norm(v.textContent);
+      if(/phone|mobile|call/.test(k)&&!/not published|not publicly/.test(norm(v.textContent)))c.phone=v.innerHTML;
+      if(/email/.test(k)&&!/not published|not publicly/.test(norm(v.textContent))){var cf=v.querySelector('[data-cfemail]');if(cf){var hex=cf.getAttribute('data-cfemail'),key=parseInt(hex.slice(0,2),16),dec='';for(var j=2;j<hex.length;j+=2)dec+=String.fromCharCode(parseInt(hex.slice(j,j+2),16)^key);c.email='<a href="mailto:'+dec+'">'+dec+'</a>'}else c.email=v.innerHTML}
+      if(/website|web|url/.test(k)&&!/not published|not publicly/.test(norm(v.textContent)))c.website=v.innerHTML;
+    });
+    put(name,c);put(slug(name),c);
+    var el=dt,head=null;
+    while(el&&!head){el=el.previousElementSibling;
+      if(el){head=el.matches&&el.matches('h2,h3,h4')?el:el.querySelector&&el.querySelector('h2,h3,h4')}}
+    if(head&&head.id)put(head.id,c);
+    dt.setAttribute('data-vb761-name',name);
+  });
+  document.querySelectorAll('main a[data-listing]').forEach(function(a){
+    var name=norm(a.getAttribute('data-listing')),href=a.getAttribute('href')||'';
+    var c={};
+    if(href.indexOf('tel:')===0)c.phone='<a href="'+href+'">'+href.replace('tel:','')+'</a>';
+    if(href.indexOf('mailto:')===0)c.email='<a href="'+href+'">'+href.replace('mailto:','')+'</a>';
+    if(/website_click/.test(a.getAttribute('data-ga')||''))c.website='<a href="'+href+'" target="_blank" rel="noopener">'+a.textContent.trim()+'</a>';
+    put(name,c);put(slug(name),c);
+  });
+  /* 3) Fill quick rows: anchor slug -> name -> prefix -> order */
+  document.querySelectorAll('table.vb-quick-table').forEach(function(table){
+    var ths=Array.from(table.querySelectorAll('thead th, tr:first-child th'));
+    var heads=ths.map(function(th){return norm(th.textContent)});
+    var idx={phone:heads.indexOf('phone'),email:heads.indexOf('email'),website:heads.indexOf('website')};
+    var cols=table.querySelectorAll('colgroup col');
+    if(cols.length&&cols[cols.length-1].style.width==='auto')cols[cols.length-1].style.width='190px';
+    table.querySelectorAll('tbody tr').forEach(function(r,i){
+      var cells=r.querySelectorAll('td');if(cells.length<2)return;
+      var link=cells[1].querySelector('a[href^="#"]');
+      var anchor=link?(link.getAttribute('href')||'').slice(1):'';
+      var nm=norm(cells[1].textContent);
+      var c=contacts[anchor]||contacts[nm]||contacts[slug(nm)];
+      if(!c){var key=Object.keys(contacts).find(function(k){return k.length>4&&(nm.indexOf(k.slice(0,18))>-1||k.indexOf(nm.slice(0,18))>-1)});c=key?contacts[key]:null}
+      if(!c&&detailTables[i]){var dn=detailTables[i].getAttribute('data-vb761-name');c=contacts[dn]}
+      if(!c)return;
+      ['phone','email','website'].forEach(function(k){
+        if(idx[k]<0||!cells[idx[k]]||!c[k])return;
+        var cur=cells[idx[k]].textContent.trim();
+        if(cur==='—'||cur==='-'||cur===''||/\[email/i.test(cur)||/not published/i.test(cur)&&k!=='email'){
+          cells[idx[k]].innerHTML=c[k];cells[idx[k]].classList.add('vb-contact-cell');
+        }
+      });
+    });
+    table.querySelectorAll('td a').forEach(function(a){if(!a.title)a.title=a.textContent.trim()});
+  });
+})();
+
+/* Pack 765: keep notes in the article column, never a sidebar-width cell. */
+(function(){document.querySelectorAll('.vb-notes').forEach(function(n){
+  var p=n.parentElement;
+  if(p&&(p.classList.contains('article-layout')||p.tagName==='ASIDE'||p.classList.contains('toc-card'))){
+    var art=document.querySelector('.article-layout>article,main article');
+    if(art)art.appendChild(n);
+  }
+});})();
+
+/* Pack 766: article top redesign — list jaldi start ho (owner 31 Dec:
+   long bold intro, list bahut late start hoti ha). Compact above fold:
+   H1/meta -> Quick Answer verdict -> lede chips -> use-case rows ->
+   quick table. Hero figure, notes grid, intro ad, long intro and
+   pre-table "How to choose" move below the quick table (intro inside
+   framed About-this-list details, filler as footnote). Intro lives in
+   article > .prose before first H2/poll/quick section. No verified
+   fact deleted, poll/debate untouched. */
+(function(){
+  var article=document.querySelector('.article-layout>article')||document.querySelector('main article');
+  if(!article||article.querySelector('.vb-lede'))return;
+  var verdict=article.querySelector(':scope > .vb-verdict');
+  var notes=article.querySelector(':scope > .vb-notes');
+  var prose=article.querySelector(':scope > .prose');
+  if((!verdict&&!notes)||!prose)return;
+  var table=prose.querySelector('table.vb-quick-table')||Array.from(prose.querySelectorAll('table')).find(function(t){
+    var th=t.querySelector('th');return th&&th.textContent.trim()==='#';});
+  var listAnchor=null;
+  if(table)listAnchor=table.closest('.vb-quick-wrap,figure')||table;
+  if(!listAnchor){
+    var lh=Array.from(prose.querySelectorAll('h2')).find(function(h){
+      return /quick comparison|shortlist|comparison table/i.test(h.textContent);});
+    if(lh)listAnchor=lh.closest('section')||lh;
+  }
+  if(!listAnchor)return;
+  /* intro: prose children before first H2 / poll / quick-table section */
+  var intro=[];
+  for(var i=0;i<prose.children.length;i++){
+    var node=prose.children[i];
+    if(node===listAnchor||node.contains(listAnchor))break;
+    if(node.tagName==='H2')break;
+    if(node.querySelector&&node.querySelector('.vb-poll,[class*="vb-poll"]'))break;
+    if(/^(STYLE|SCRIPT|LINK)$/.test(node.tagName))continue;
+    if(node.classList&&node.classList.contains('ad-placement'))continue;
+    if(node.textContent.replace(/\s+/g,' ').trim().length>30)intro.push(node);
+  }
+  var introText=intro.map(function(n){return n.textContent.replace(/\s+/g,' ').trim();}).join(' ');
+  if(introText.length<400)return;
+  /* Pack 771: lede duplicate-title fix (owner dental screenshot:
+     "...(2026)18 Best Dental..." bina space, koi matlab nahi).
+     Strip repeated H1/title from intro start, fix missing space,
+     pick a meaningful sentence, never the title again. */
+  introText=introText.replace(/\)(?=\d)/g,') ').replace(/([a-z])([A-Z]\d)/g,'$1 $2');
+  var h1El=document.querySelector('main h1,article h1');
+  var h1Text=h1El?h1El.textContent.replace(/\s+/g,' ').trim():'';
+  function stripTitle(t){
+    if(!h1Text)return t;
+    var core=h1Text.replace(/\s*[—–-]\s*.*/,'').trim();
+    [h1Text,core].forEach(function(x){
+      if(x&&t.toLowerCase().indexOf(x.toLowerCase())===0)t=t.slice(x.length).replace(/^[\s—–\-:.]+/,'');
+    });
+    return t;
+  }
+  introText=stripTitle(stripTitle(introText));
+  var sentences=introText.match(/[^.!?]+[.!?]/g)||[];
+  var first='';
+  for(var si=0;si<sentences.length;si++){
+    var cand=stripTitle(sentences[si].trim());
+    if(cand.length<45)continue;
+    if(/big detailed guide|detailed guide with|detailed, researched guide/i.test(cand))continue;
+    if(h1Text&&cand.toLowerCase().indexOf(h1Text.slice(0,30).toLowerCase())>-1)continue;
+    first=cand;break;
+  }
+  if(!first){
+    var cnt=introText.match(/\b(\d{1,3})\s+(options|companies|spas|brands|colleges|listings|choices|clinics)\b/i);
+    first=cnt?('Compare '+cnt[1]+' '+cnt[2]+' side by side — phone, email, website and key details where publicly listed, plus what to check before you book.')
+             :'Compare the shortlist side by side — contact details where publicly listed, plus what to check before you book.';
+  }
+  if(first.length>240)first=first.slice(0,237).replace(/\s+\S*$/,'')+'…';
+  var chips=[];
+  var count=introText.match(/\b(\d{1,3})\s+(options|companies|spas|brands|colleges|listings|choices)\b/i);
+  if(count)chips.push('📋 '+count[1]+' '+count[2]+' compared');
+  (introText.split(/[.!?]/)[0]||'').split(',').slice(1,6).forEach(function(s){
+    s=s.replace(/^(and|for|with|in)\s+/i,'').trim();
+    if(s.length>3&&s.length<34&&!/^\d+$/.test(s))chips.push('✓ '+s.charAt(0).toUpperCase()+s.slice(1));
+  });
+  var lede=document.createElement('div');lede.className='vb-lede';
+  lede.innerHTML='<p class="vb-lede-text"></p>'+(chips.length?'<div class="vb-lede-chips">'+chips.slice(0,6).map(function(){return '<span class="vb-lede-chip"></span>';}).join('')+'</div>':'');
+  lede.querySelector('.vb-lede-text').textContent=first;
+  Array.from(lede.querySelectorAll('.vb-lede-chip')).forEach(function(c,j){c.textContent=chips[j];});
+  (verdict||notes).insertAdjacentElement('afterend',lede);
+  var move=[];
+  var hero=article.querySelector(':scope > figure.article-figure');
+  if(hero)move.push(hero);
+  if(notes)move.push(notes);
+  var ad=article.querySelector(':scope > .ad-intro');
+  if(ad)move.push(ad);
+  var how=Array.from(prose.querySelectorAll('h2')).find(function(h){
+    return /^how to choose/i.test(h.textContent.trim())&&!/60 seconds/i.test(h.textContent)&&
+      (h.compareDocumentPosition(listAnchor)&Node.DOCUMENT_POSITION_FOLLOWING);});
+  var howNodes=[];
+  if(how){var hn=how;while(hn&&hn!==listAnchor&&!hn.contains(listAnchor)){
+    howNodes.push(hn);hn=hn.nextElementSibling;if(hn&&hn.tagName==='H2')break;}}
+  /* Pack 771: About open fix — native details/summary click was not
+     opening for owner; explicit button toggle, no conflict possible. */
+  var about=document.createElement('div');about.className='vb-about-list';
+  var sum=document.createElement('button');sum.type='button';sum.className='vb-about-toggle';
+  sum.setAttribute('aria-expanded','false');
+  sum.innerHTML='<span class="vb-about-arrow" aria-hidden="true">▶</span> About this list — background &amp; how we checked';
+  var aboutBody=document.createElement('div');aboutBody.className='vb-about-body';aboutBody.hidden=true;
+  sum.addEventListener('click',function(){
+    var open=aboutBody.hidden;
+    aboutBody.hidden=!open;
+    sum.setAttribute('aria-expanded',String(open));
+    var ar=sum.querySelector('.vb-about-arrow');if(ar)ar.textContent=open?'▼':'▶';
+    about.classList.toggle('is-open',open);
+  });
+  about.appendChild(sum);
+  intro.forEach(function(n){
+    if(/official logo|substitute mark|described, never illustrated/i.test(n.textContent))n.classList.add('vb-footnote');
+    aboutBody.appendChild(n);
+  });
+  about.appendChild(aboutBody);
+  var ref=listAnchor;
+  move.concat([about]).concat(howNodes).forEach(function(n){
+    ref.insertAdjacentElement('afterend',n);ref=n;
+  });
+  article.classList.add('vb-compact-top');
+})();
+
+/* Pack 770: normalize EVERY multi-column table (species, reality
+   tally, bus, education, brands, directory) — proper widths per
+   header, wrap, synced scrollbar, first column visible. Detail
+   2-column tables untouched. Runs last. */
+(function(){
+  var W={'#':52,'sr no':60,'serial':52,'rank':56,'week':90,'species':170,'scientific name':185,'weight':100,'height':100,'habitat':195,'key point':225,'contestant':205,'profession':165,'open poll votes':125,'vote share':105,'status':165,'status danger level':175,'direct action':145,'evicted':185,'actually evicted confirmed on air':215,'readers most predicted evictee visitbest open poll':235,'result':130,'what happened':300,'nominated contestants':300,'departure time':130,'route':215,'via':195,'bus type':135,'is this timing correct':150,'company':230,'spa':220,'brand':200,'name':230,'agency':230,'clinic':230,'hotel':220,'school':230,'college':230,'institution':230,'course':200,'duration':120,'eligibility':190,'best for':210,'based in':170,'city':150,'location':170,'locality':170,'phone':155,'mobile':155,'email':235,'website':190,'strength':210,'watch out':210,'rating':95,'price':130,'fees':140,'focus':200,'type':150,'services':220,'area':170,'address':230,'timing':140,'day':110,'date':130,'votes':120,'share':105,'age':80,'country':150,'language':140,'genre':150,'platform':150};
+  function widthFor(label){
+    var k=label.trim().toLowerCase().replace(/[^a-z# ]/g,' ').replace(/\s+/g,' ').trim();
+    if(W[k])return W[k];
+    var best=null;
+    for(var key in W){if(k.indexOf(key)>-1&&(!best||key.length>best.length))best=key;}
+    return best?W[best]:175;
+  }
+  document.querySelectorAll('main table').forEach(function(table){
+    if(table.classList.contains('vb-detail-table')||table.classList.contains('vb710-table'))return;
+    if(table.closest('.poll,.debate,[class*="debate"]'))return;
+    var ths=Array.from(table.querySelectorAll('thead th, tr:first-child th'));
+    if(ths.length<3)return;
+    var heads=ths.map(function(th){return th.textContent.trim()});
+    table.classList.add('vb-quick-table');
+    var old=table.querySelector('colgroup');if(old)old.remove();
+    var cg=document.createElement('colgroup'),total=0;
+    heads.forEach(function(h){var w=widthFor(h);total+=w;var c=document.createElement('col');c.style.width=w+'px';cg.appendChild(c);});
+    table.insertBefore(cg,table.firstChild);
+    table.style.setProperty('min-width',total+'px','important');
+    table.style.setProperty('table-layout','fixed','important');
+    var wrap=table.closest('.vb-quick-wrap');
+    if(!wrap){
+      var scroll=table.closest('.table-scroll,figure');
+      wrap=document.createElement('div');wrap.className='vb-quick-wrap';
+      if(table.parentElement){table.parentElement.insertBefore(wrap,table);wrap.appendChild(table);}
+    }
+    wrap.scrollLeft=0;
+    var top=wrap.previousElementSibling;
+    if(!top||!top.classList.contains('vb-quick-topscroll')){
+      top=document.createElement('div');top.className='vb-quick-topscroll';top.setAttribute('aria-hidden','true');
+      top.innerHTML='<div></div>';
+      if(wrap.parentElement)wrap.parentElement.insertBefore(top,wrap);
+    }
+    var inner=top.firstElementChild;
+    function syncSize(){if(inner)inner.style.width=table.scrollWidth+'px';}
+    syncSize();window.addEventListener('resize',syncSize);
+    if(!top.dataset.vb770){top.dataset.vb770='1';var lock=false;
+      top.addEventListener('scroll',function(){if(lock)return;lock=true;wrap.scrollLeft=top.scrollLeft;lock=false;});
+      wrap.addEventListener('scroll',function(){if(lock)return;lock=true;top.scrollLeft=wrap.scrollLeft;lock=false;});
+    }
+  });
+})();
+
+/* Pack 770 add: one TOC only + breadcrumb chips. Runs last. */
+(function(){
+  var rail=document.querySelector('aside.toc-card,.toc-card');
+  if(rail){
+    document.querySelectorAll('article h2,article h3,article h4,main h2,main h3').forEach(function(h){
+      if(h.closest('.toc-card'))return;
+      if(/^table of contents$/i.test(h.textContent.trim())){
+        h.classList.add('vb-toc-dupe');
+        var n=h.nextElementSibling;
+        while(n&&/^(UL|OL|NAV|DIV|P)$/.test(n.tagName)&&n.querySelector('a[href^="#"]')){
+          n.classList.add('vb-toc-dupe'); n=n.nextElementSibling;
+        }
+      }
+    });
+    document.querySelectorAll('article .toc,article .table-of-contents,article [class*="toc-"],article [id*="toc"]').forEach(function(el){
+      if(!el.closest('.toc-card')&&!el.classList.contains('toc-mobile'))el.classList.add('vb-toc-dupe');
+    });
+  }
+  document.querySelectorAll('nav.breadcrumbs,[aria-label="Breadcrumbs"],[aria-label="Breadcrumb"]').forEach(function(nav){
+    nav.classList.add('vb-crumbs');
+    nav.querySelectorAll('ol,ul').forEach(function(list){
+      Array.from(list.children).forEach(function(li){nav.insertBefore(li.firstElementChild||li,list);});
+      list.remove();
+    });
+    Array.from(nav.childNodes).forEach(function(node){
+      if(node.nodeType===3&&/^\s*\d+[.)]?\s*$/.test(node.textContent))node.remove();
+      if(node.nodeType===1)node.textContent=node.textContent.replace(/^\s*\d+[.)]\s*/,'');
+    });
+    nav.querySelectorAll('.sep').forEach(function(s){s.textContent='›';});
+  });
+})();
+
+
+/* Pack 771: wording sense safety net (build pipeline vbWording771 is
+   primary; this catches cached/legacy templates). Hiring only
+   digital/IT/app/SEO/agency slugs; clinic/dental/spa/event/wedding/
+   services = booking, education = admission, immigration =
+   application, law = engagement, astrologer = consultation. */
+(function(){
+  var slug=location.pathname;
+  if(/seo|digital-marketing|marketing-agenc|advertising|branding-agenc|app-development|software|web-development|website-development|it-staffing|staff-augmentation|chatbot|ar-vr|development-companies|technology-companies|it-companies|recruitment/.test(slug))return;
+  var proc='Booking process',before='Before booking';
+  if(/dental|clinic|lasik|hair-transplant|ivf|hospital|doctor|physiotherap|dermatolog|fertility|eye-care/.test(slug))before='Before booking your appointment';
+  else if(/astrolog/.test(slug)){proc='Consultation process';before='Before booking your consultation';}
+  else if(/coaching|ielts|schools|colleges|institutes|academy|tuition/.test(slug)){proc='Admission process';before='Before admission';}
+  else if(/immigration/.test(slug)){proc='Application process';before='Before applying';}
+  else if(/law-firms|advocates|lawyers|legal/.test(slug)){proc='Engagement process';before='Before engaging';}
+  var main=document.querySelector('main');if(!main)return;
+  var walker=document.createTreeWalker(main,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+    var p=n.parentElement;
+    if(!p||/^(SCRIPT|STYLE|TEXTAREA)$/.test(p.tagName))return NodeFilter.FILTER_REJECT;
+    return /hiring|hire first|before you hire/i.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT;
+  }});
+  var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+  nodes.forEach(function(n){
+    n.nodeValue=n.nodeValue
+      .replace(/Before hiring/g,before)
+      .replace(/before hiring/g,before.charAt(0).toLowerCase()+before.slice(1))
+      .replace(/Hiring process/g,proc)
+      .replace(/hiring process/g,proc.charAt(0).toLowerCase()+proc.slice(1))
+      .replace(/would you hire first/g,'would you book first')
+      .replace(/Would you hire first/g,'Would you book first')
+      .replace(/before you hire/g,'before you book')
+      .replace(/Before you hire/g,'Before you book');
+  });
+})();
+
+/* Pack 771 amend: name-first summary tables (hospitals etc.) — first
+   column is a NAME, not a detail label/serial. Mark + widen to 230px,
+   full wrapped name, no mono/ellipsis (CSS .vb-name-first). Runs last. */
+(function(){
+  document.querySelectorAll('main table').forEach(function(table){
+    if(table.classList.contains('vb-detail-table')||table.classList.contains('vb710-table'))return;
+    if(table.closest('.poll,.debate,[class*="debate"]'))return;
+    var ths=Array.from(table.querySelectorAll('thead th, tr:first-child th'));
+    if(ths.length<3)return;
+    var first=ths[0].textContent.trim().toLowerCase();
+    if(/^(#|no\.?|sr\.?\s*no\.?|serial|rank|week)$/.test(first))return;
+    table.classList.add('vb-quick-table');table.classList.add('vb-name-first');
+    var cols=table.querySelectorAll('colgroup col');
+    if(cols.length===ths.length){
+      var old=parseInt(cols[0].style.width,10)||175;
+      cols[0].style.width='230px';
+      var total=0;cols.forEach(function(c){total+=parseInt(c.style.width,10)||175;});
+      table.style.setProperty('min-width',total+'px','important');
+    }
+  });
+})();
+
+/* Pack 772 QA sweep template fixes */
+(function(){try{
+var slug=location.pathname;
+function walkText(fn){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var n;while(n=w.nextNode()){var v=fn(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v;}}
+walkText(function(t){return t
+ .replace(/Reused from pack[- ]?\d+ data\.?/gi,'')
+ .replace(/L&#x27;OCCITANE/g,"L'OCCITANE").replace(/&amp;/g,'&')
+ .replace(/guaranteed\.;/g,'guaranteed.').replace(/\.\.(?=\s|$)/g,'.').replace(/\.;/g,'.')
+ .replace(/Duniya bhar/g,'Worldwide').replace(/Wolf se pala gaya/g,'Domesticated from wolves')
+ .replace(/Adaptable shikari/g,'Adaptable hunter').replace(/Jhund shikari/g,'Pack hunter')
+ .replace(/Hibernation jaisi neend/g,'Hibernation-like sleep').replace(/Jhund ya akela/g,'Pack or solitary')
+ .replace(/Ghar ka kutta/g,'Domestic dog').replace(/\baadi\b/g,'etc.')
+ .replace(/Star rating ka matlab/g,'What the star rating means')
+ .replace(/3-star ya 5-star — kaun sa lein\?/g,'3-star or 5-star — which should you pick?')
+ .replace(/Cancellation policy pooch lein/g,'Ask about the cancellation policy')
+ .replace(/On medical pages, verify the doctor's registration[^.]*\./g,'')
+ .replace(/Uncategorized guide/g,'Guide').replace(/^Uncategorized$/,'Guide');
+});
+if(/pinoy-big-brother|pbb/.test(slug)){walkText(function(t){return t.replace(/not official Bigg Boss votes/g,'not official Pinoy Big Brother votes').replace(/not an official Bigg Boss vote/g,'not an official Pinoy Big Brother vote');});}
+document.querySelectorAll('h1,h2,h3,h4').forEach(function(h){var tx=h.textContent.trim();
+ if(/^The brands in detail$/i.test(tx))h.textContent='In detail';
+ if(/^Additional Details$/i.test(tx)){var s=h.closest('section')||h.parentElement;if(s)s.classList.add('vb-additional-details');h.style.display='none';}
+});
+/* dedupe repeated Related/Keep Reading/FAQ headings: keep first block */
+var seen={};document.querySelectorAll('h2,h3').forEach(function(h){var tx=h.textContent.trim().toLowerCase();
+ if(/^(related pages|keep reading|related guides)$/.test(tx)){if(seen[tx]){var el=h;while(el&&el.nextElementSibling&&!/^H[23]$/.test(el.nextElementSibling.tagName)){var nx=el.nextElementSibling;nx.style.display='none';el=nx;}h.style.display='none';}seen[tx]=1;}
+});
+/* hide empty headings (no link/content before next heading) */
+document.querySelectorAll('h2,h3').forEach(function(h){var el=h.nextElementSibling,has=false;
+ while(el&&!/^H[123]$/.test(el.tagName)){if(el.textContent.trim().length>2||el.querySelector('a,img')){has=true;break;}el=el.nextElementSibling;}
+ if(!has)h.style.display='none';});
+/* commerce filler off nature/species pages */
+if(/species|animals|birds|fish|trees|flowers/.test(slug)){
+ document.querySelectorAll('section,div,aside').forEach(function(el){
+  if(el.children.length<6&&/Skip the guesswork|verify price and availability|Run a business in this list|shortlist by budget, location/.test(el.textContent)&&el.textContent.length<900)el.style.display='none';});
+}
+/* orphan CTA/full-details tail: blocks after last FAQ heading with no listing heading */
+var faqs=[].slice.call(document.querySelectorAll('h2,h3')).filter(function(h){return /faq|frequently asked/i.test(h.textContent);});
+if(faqs.length){var last=faqs[faqs.length-1];var el=last.nextElementSibling;
+ while(el){var nx=el.nextElementSibling;
+  if(!/^H[123]$/.test(el.tagName)&&/^(Call |Full details|WhatsApp|Phone:)/.test(el.textContent.trim())&&el.textContent.length<600)el.style.display='none';
+  el=nx;}}
+}catch(e){}})();
+
+/* Pack 773 bus layout */
+(function(){try{
+var page=document.querySelector('.bus-page'); if(!page||page.dataset.vb773)return; page.dataset.vb773='1';
+var img=page.querySelector('.bus-hero img');
+if(img){img.src='/assets/bus774/haryana-roadways-bus-ai-774-v2.webp';img.alt='Ordinary Haryana Roadways bus at a bus stand (AI illustration)';img.removeAttribute('loading');}
+var cap=page.querySelector('.bus-hero figcaption');
+if(cap)cap.textContent='Pictured: Ordinary Haryana Roadways bus at a bus stand — AI illustration, not a photograph of a specific departure.';
+document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"]').forEach(function(m){m.setAttribute('content','https://visitbest.in/assets/bus774/haryana-roadways-bus-ai-774-v2-og.jpg');});
+var facts=page.querySelector('.bus-facts dl');
+if(facts){
+ var stats=document.createElement('div');stats.className='vb-bus-stats';var fareRows=[];
+ facts.querySelectorAll(':scope > div').forEach(function(d){
+  var dt=d.querySelector('dt'),dd=d.querySelector('dd');if(!dt||!dd)return;
+  if(/fare/i.test(dt.textContent)){
+   dd.innerHTML.split(/<br\s*\/?>/i).forEach(function(part){
+    var t=part.replace(/<[^>]+>/g,'').trim();var i=t.lastIndexOf(':');
+    if(i>0)fareRows.push([t.slice(0,i).trim(),t.slice(i+1).trim()]);});
+  }else{var c=document.createElement('div');c.className='vb-bus-stat';c.appendChild(dt.cloneNode(true));c.appendChild(dd.cloneNode(true));stats.appendChild(c);}
+ });
+ facts.replaceWith(stats);
+ if(fareRows.length){var tb=document.createElement('table');tb.className='vb-bus-fares';
+  tb.innerHTML='<thead><tr><th>Bus type</th><th>Fare as published</th></tr></thead><tbody>'+fareRows.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>';}).join('')+'</tbody>';
+  stats.after(tb);}
+}
+/* commerce filler off bus pages */
+page.querySelectorAll('.vb-rules,.vb-skip').forEach(function(e){e.remove();});
+}catch(e){}})();
+
+/* Pack 773 bus type departures big number */
+(function(){try{document.querySelectorAll('.bus-page .bus-type-card p').forEach(function(p){
+ var m=p.textContent.match(/^(\d+)\s+departures/);if(m)p.innerHTML='<strong style="font-family:Bricolage Grotesque,sans-serif;font-size:28px;color:#07332B">'+m[1]+'</strong> departures a day';});}catch(e){}})();
+
+/* Pack 776: real header height + education table widths/scroll sync */
+(function(){function setH(){var h=document.querySelector('.site-header');if(h)document.documentElement.style.setProperty('--vb-header-h',Math.ceil(h.getBoundingClientRect().height)+'px');}
+setH();window.addEventListener('resize',setH);window.addEventListener('load',setH);
+function edu(){document.querySelectorAll('table.edu-table,table.edu-quick-table').forEach(function(t){
+ var widths=t.classList.contains('edu-quick-table')?[64,300,150,466]:[64,300,150,140,150,330,110,110,150,150,220,170,150];
+ /* edu-table 12 cols: rank/institution/city/state/type/evidence/students/teachers/campus/facilities/fact/notable/rating -> trim */
+ if(!t.classList.contains('edu-quick-table'))widths=[64,290,145,135,145,320,105,105,145,145,210,160,150];
+ var cg=t.querySelector('colgroup');if(cg)cg.remove();cg=document.createElement('colgroup');
+ widths.slice(0,t.rows[0]?t.rows[0].cells.length:widths.length).forEach(function(w){var c=document.createElement('col');c.style.width=w+'px';cg.appendChild(c);});
+ t.insertBefore(cg,t.firstChild);t.style.minWidth=widths.reduce(function(a,b){return a+b},0)+'px';
+ var wrap=t.parentElement;if(wrap&&!wrap.previousElementSibling?.classList.contains('vb-topscroll')){
+  var top=document.createElement('div');top.className='vb-topscroll';top.style.overflowX='auto';top.style.maxWidth='100%';
+  top.innerHTML='<div style="height:1px;width:'+t.style.minWidth+'"></div>';wrap.parentNode.insertBefore(top,wrap);
+  var syncing=false;top.addEventListener('scroll',function(){if(!syncing){syncing=true;wrap.scrollLeft=top.scrollLeft;syncing=false;}});
+  wrap.addEventListener('scroll',function(){if(!syncing){syncing=true;top.scrollLeft=wrap.scrollLeft;syncing=false;}});}
+});}
+if(document.readyState!=='loading')edu();else document.addEventListener('DOMContentLoaded',edu);setTimeout(edu,600);})();
+
+/* Pack 777 A-to-Z template QA fixes */
+(function(){try{
+ /* header height: ResizeObserver, ignore nav-open growth */
+ var hdr=document.querySelector('.site-header');
+ function setH2(){if(!hdr||document.body.classList.contains('nav-open'))return;
+  var h=Math.ceil(hdr.getBoundingClientRect().height);
+  if(h>40&&h<140)document.documentElement.style.setProperty('--vb-header-h',h+'px');}
+ setH2();if(window.ResizeObserver&&hdr)new ResizeObserver(setH2).observe(hdr);
+ window.addEventListener('load',setH2);
+ /* long tables: real vertical scrollport so sticky thead top:0 works;
+    dedupe edu double topscroll (770 vb-quick-topscroll + 776 vb-topscroll) */
+ document.querySelectorAll('.vb-topscroll').forEach(function(el){
+  var n=el.nextElementSibling;
+  if(n&&n.previousElementSibling&&document.querySelector('.vb-quick-topscroll'))el.remove();});
+ document.querySelectorAll('main table').forEach(function(t){
+  var rows=t.querySelectorAll('tbody tr').length;
+  var wrap=t.closest('.vb-quick-wrap,.table-scroll,.table-wrap,.vb-comp-wrap,.vb710-tablewrap,.edu-table-wrap,.edu-quick-table-wrap,div[class$="-table-wrap"]');
+  if(wrap&&rows>10)wrap.classList.add('vb-long-wrap');});
+ /* search page: auto-rail is noise above the form */
+ if(/^\/search\/?$/.test(location.pathname)){
+  document.querySelectorAll('.vb-rail-layout>.toc-card').forEach(function(el){el.remove();});
+  document.querySelectorAll('.vb-rail-layout').forEach(function(el){el.classList.remove('vb-rail-layout');});}
+ /* Additional Details: only hide its own small block, never article */
+ document.querySelectorAll('.vb-additional-details').forEach(function(el){
+  if(el.textContent.length>4000||el.querySelector('article,table'))el.classList.remove('vb-additional-details');});
+ /* duplicate FAQ headings: keep first */
+ var faqSeen=0;document.querySelectorAll('h2,h3').forEach(function(h){
+  if(/^frequently asked questions$/i.test(h.textContent.trim())){faqSeen++;if(faqSeen>1)h.style.display='none';}});
+ /* empty Related/Popular headings with no links before next heading */
+ document.querySelectorAll('h2,h3').forEach(function(h){
+  if(!/^(related|popular)\b/i.test(h.textContent.trim()))return;
+  var el=h.nextElementSibling,has=false;
+  while(el&&!/^H[123]$/.test(el.tagName)){if(el.querySelector&&el.querySelector('a')){has=true;break;}el=el.nextElementSibling;}
+  if(!has)h.style.display='none';});
+ /* paragraph rule: split long prose paragraphs ~210 chars (2-3 lines) */
+ document.querySelectorAll('main article .prose>p,main .prose>p').forEach(function(p){
+  if(p.closest('.poll,.vb-poll,table,.vb-note,figure,nav,header,footer'))return;
+  var txt=p.textContent.replace(/\s+/g,' ').trim();
+  if(txt.length<=240||p.querySelector('a,img,strong,em,span'))return;
+  var parts=txt.match(/[^.!?]+[.!?]+["']?\s*/g);if(!parts||parts.length<2)return;
+  var chunks=[],cur='';parts.forEach(function(s){if((cur+s).length>210&&cur){chunks.push(cur.trim());cur=s;}else cur+=s;});
+  if(cur.trim())chunks.push(cur.trim());if(chunks.length<2)return;
+  p.textContent=chunks[0];
+  var anchor=p;chunks.slice(1).forEach(function(c){var np=document.createElement('p');np.textContent=c;anchor.after(np);anchor=np;});});
+}catch(e){}})();
+
+/* Pack 778: category pages — clear counts, Guides/Articles section alag,
+   Businesses/Directory section alag, relevant existing guides assign
+   (software-company/digital-health sirf 1 profile the). No duplicate articles. */
+(function(){
+  var m=location.pathname.match(/^\/business-category\/([^/]+)\/?$/);
+  if(!m) return;
+  var slug=m[1];
+  var GUIDES={
+    "software-company":[
+      ["best-software-companies-in-mohali","Best Software Companies in Mohali","Software firms, services and contacts compared"],
+      ["best-digital-marketing-and-it-companies","Best Digital Marketing and IT Companies","IT services and digital teams in one list"],
+      ["best-it-companies-in-chandigarh","Best IT Companies in Chandigarh","Chandigarh IT employers and service firms"],
+      ["it-companies-in-hyderabad","IT Companies in Hyderabad","Hyderabad tech companies guide"],
+      ["best-healthcare-app-development-companies","Best Healthcare App Development Companies","Health-tech app builders compared"],
+      ["best-banking-app-development-companies","Best Banking App Development Companies","Fintech and banking app developers"],
+      ["best-crm-development-companies","Best CRM Development Companies","CRM software builders compared"],
+      ["best-erp-software-companies-in-india","Best ERP Software Companies in India","ERP vendors and implementation partners"],
+      ["best-saas-development-companies","Best SaaS Development Companies","SaaS product development firms"],
+      ["best-ecommerce-app-development-companies","Best Ecommerce App Development Companies","Online-store app developers"],
+      ["best-fintech-app-development-companies","Best Fintech App Development Companies","Payments and finance app builders"],
+      ["guest-post-it-software-companies","Guest Post: IT & Software Companies","Publish on VisitBest technology pages"]
+    ],
+    "digital-health":[
+      ["best-healthcare-app-development-companies","Best Healthcare App Development Companies","Health-tech app builders compared"],
+      ["best-telemedicine-app-development-companies","Best Telemedicine App Development Companies","Teleconsultation platform developers"],
+      ["best-fitness-app-development-companies","Best Fitness App Development Companies","Fitness and wellness app builders"],
+      ["best-hospitals-in-india","Best Hospitals in India","Top hospitals compared with contacts"],
+      ["best-dental-clinic-in-chandigarh","Best Dental Clinic in Chandigarh","Dental clinics, cost and phone compared"]
+    ],
+    "medical-technology-company":[
+      ["best-healthcare-app-development-companies","Best Healthcare App Development Companies","Health-tech builders compared"],
+      ["best-hospitals-in-india","Best Hospitals in India","Top hospitals compared"]
+    ],
+    "cosmetic-manufacturer":[["best-cosmetics-brands-in-india","Best Cosmetics Brands in India","Cosmetic brands compared"]],
+    "cosmetic-dealers":[["best-cosmetics-brands-in-india","Best Cosmetics Brands in India","Cosmetic brands compared"]],
+    "mobile-phone-dealers":[["best-mobile-phone-brands-in-india","Best Mobile Phone Brands in India","Phone brands compared"]],
+    "educational-institutions":[
+      ["education","Education Guides on VisitBest","Schools, universities and coaching guides"],
+      ["best-education-app-development-companies","Best Education App Development Companies","Ed-tech app builders compared"],
+      ["list-of-educational-websites-in-india","List of Educational Websites in India","Learning websites compared"]
+    ],
+    "pharmaceutical-company":[
+      ["best-pharma-companies-in-india","Best Pharma Companies in India","Top pharma companies compared"],
+      ["pharma-companies-in-chennai","Pharma Companies in Chennai","Chennai pharma directory guide"],
+      ["pharma-companies-in-bangalore","Pharma Companies in Bangalore","Bangalore pharma directory guide"],
+      ["pharma-companies-in-hyderabad","Pharma Companies in Hyderabad","Hyderabad pharma directory guide"]
+    ]
+  };
+  function run(){
+    var main=document.querySelector("main")||document.body;
+    var cards=main.querySelectorAll(".card-grid .card, .card-grid > *");
+    var toolbar=main.querySelector(".archive-toolbar");
+    var total=cards.length;
+    var introText=main.textContent||"";
+    var tm=introText.match(/lists\s+(\d+)\s+[^.]*?profiles?\b/i);
+    if(tm) total=parseInt(tm[1],10);
+    var guides=GUIDES[slug]||[];
+    var h1=main.querySelector("h1");
+    if(h1 && !main.querySelector(".vb-cat-counts")){
+      var bar=document.createElement("div");
+      bar.className="vb-cat-counts";
+      bar.innerHTML='<div class="vb-cat-count vb-cat-count--guides"><strong>'+guides.length+'</strong>Guides / Articles</div>'
+        +'<div class="vb-cat-count"><strong>'+total+'</strong>Businesses / Directory listings</div>';
+      var intro=h1.closest("section")||h1.parentNode;
+      intro.appendChild(bar);
+    }
+    var grid=main.querySelector(".card-grid");
+    if(grid && !main.querySelector(".vb-cat-section--businesses")){
+      var bh=document.createElement("div");
+      bh.className="vb-cat-section vb-cat-section--businesses";
+      bh.innerHTML="<h2>Businesses in this category ("+total+")</h2><p>Directory profiles listed under this category. Open any card for address, services and public contact details.</p>";
+      grid.parentNode.insertBefore(bh,grid);
+    }
+    if(guides.length && grid && !main.querySelector(".vb-cat-section--guides")){
+      var gs=document.createElement("section");
+      gs.className="vb-cat-section vb-cat-section--guides";
+      gs.innerHTML="<h2>Guides &amp; articles ("+guides.length+")</h2><p>VisitBest guides related to this category — comparisons, lists and explainers.</p>"
+        +'<div class="vb-guide-grid">'+guides.map(function(g){
+          return '<a class="vb-guide-card" href="/'+g[0]+'/"><span class="vb-guide-eyebrow">Guide</span><strong>'+g[1]+'</strong><span>'+g[2]+'</span></a>';
+        }).join("")+"</div>";
+      var biz=main.querySelector(".vb-cat-section--businesses");
+      if(biz) biz.parentNode.insertBefore(gs,biz); else grid.parentNode.insertBefore(gs,grid);
+    }
+    if(toolbar){
+      toolbar.innerHTML="<span>"+guides.length+" guides · "+total+" businesses in this category</span>";
+    }
+  }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",run); else run();
+})();
+
+/* Pack 780 USA defects: About toggle delegated handler.
+   Root: 771 direct listener works in isolation, but owner click on
+   USA hub did nothing (arrow stayed) — ad overlay / re-render can
+   swallow or orphan the direct handler. Delegated capture handler
+   on document survives both; dedupes double-toggle via timestamp. */
+(function(){
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest?e.target.closest('.vb-about-toggle'):null;
+    if(!btn)return;
+    var now=Date.now();
+    if(btn.dataset.vb780&&now-(+btn.dataset.vb780)<350)return;
+    btn.dataset.vb780=String(now);
+    var box=btn.closest('.vb-about-list');
+    var body=box?box.querySelector('.vb-about-body'):null;
+    if(!body)return;
+    /* direct 771 handler also fires on bubble; it toggles first,
+       so here only sync state if it did not run: check after tick */
+    setTimeout(function(){
+      var open=!body.hidden;
+      btn.setAttribute('aria-expanded',String(open));
+      var ar=btn.querySelector('.vb-about-arrow');
+      if(ar)ar.textContent=open?'▼':'▶';
+      if(box)box.classList.toggle('is-open',open);
+    },0);
+  },true);
+  /* if direct handler was orphaned, capture handler above only
+     syncs; force toggle when aria/body unchanged after click */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest?e.target.closest('.vb-about-toggle'):null;
+    if(!btn||btn.dataset.vb780done)return;
+    var box=btn.closest('.vb-about-list');
+    var body=box?box.querySelector('.vb-about-body'):null;
+    if(!body)return;
+    var before=body.hidden;
+    setTimeout(function(){
+      if(body.hidden===before){
+        body.hidden=!before;
+        btn.setAttribute('aria-expanded',String(!body.hidden));
+        var ar=btn.querySelector('.vb-about-arrow');
+        if(ar)ar.textContent=!body.hidden?'▼':'▶';
+        if(box)box.classList.toggle('is-open',!body.hidden);
+      }
+    },30);
+  },false);
+  /* NY quick table: strip any duplicate header row, single thead */
+  document.querySelectorAll('table.vb-quick-table').forEach(function(t){
+    var heads=t.querySelectorAll('thead tr');
+    for(var i=1;i<heads.length;i++)heads[i].remove();
+    var wrap=t.closest('.vb-quick-wrap');
+    if(wrap&&t.querySelectorAll('tbody tr').length>10)wrap.classList.add('vb-long-wrap');
+    if(wrap)wrap.scrollTop=0;
+  });
+})();
