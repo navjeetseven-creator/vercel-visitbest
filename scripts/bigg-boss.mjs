@@ -2776,6 +2776,706 @@ export const polls = [
       { name: "How We Got Here", rows: [["Nominations", "Sunday 6 December 2026 — Mikee 17 pts · Race 9 · Lorelaine 9 · Shea 6 · Bela 3 · Raheel 3"], ["Immune (Ligtask)", "Team Orange — Daniela Stranner · Lans Nagal · Nathan Garcia · Ronnie Pasamba"], ["Official vote", "Vote to save — Maya app only, ₱1.00 per vote"], ["Format", "Double eviction — one Kapuso and one Kapamilya leave in every round"]] },
     ],
   },
+{
+  "slug": "pinoy-big-brother-collab-3-voting-results",
+  "image": "/assets/bb-pbb-collab3/cover-tally.jpg",
+  "title": "PBB Collab 3.0 Voting Results Today — Latest Official Result & Percentages | VisitBest",
+  "h1": "PBB Collab 3.0 Voting Results — Latest Official Result",
+  "lead": "Updated 31 December 2026: there is no voting result today because nominations are closed in the holiday break and 18 housemates remain. The latest official result is the 4th eviction on 19 December: Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) were evicted; Bela Arcal (73.81%), Lexi Gonzales (19.59%), Primo Alterado (41.23%) and Race Matias (39.66%) were saved (ABS-CBN; Philstar). The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "heroBadge": "PBB COLLAB 3.0 · VOTING RESULTS · 18 REMAIN",
+  "leaderNote": "Open Poll leader right now: Bela Arcal — fan votes only, never the official result",
+  "question": "Who deserved to be saved most in the latest PBB Collab 3.0 vote?",
+  "textOptions": [
+    {
+      "id": "bela-arcal",
+      "label": "Bela Arcal",
+      "sub": "Kapuso · Saved 73.81%",
+      "image": "/assets/bb-pbb-collab3/bela-arcal.webp"
+    },
+    {
+      "id": "primo-alterado",
+      "label": "Primo Alterado",
+      "sub": "Kapamilya · Saved 41.23%",
+      "image": "/assets/bb-pbb-collab3/primo-alterado.webp"
+    },
+    {
+      "id": "race-matias",
+      "label": "Race Matias",
+      "sub": "Kapamilya · Saved 39.66%",
+      "image": "/assets/bb-pbb-collab3/race-matias.webp"
+    },
+    {
+      "id": "lexi-gonzales",
+      "label": "Lexi Gonzales",
+      "sub": "Kapuso · Saved 19.59%",
+      "image": "/assets/bb-pbb-collab3/lexi-gonzales.webp"
+    },
+    {
+      "id": "daniela-stranner",
+      "label": "Daniela Stranner",
+      "sub": "Kapamilya · Evicted 19.12%",
+      "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"
+    },
+    {
+      "id": "ronnie-pasamba",
+      "label": "Ronnie Pasamba",
+      "sub": "Kapuso · Evicted 6.6%",
+      "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"
+    }
+  ],
+  "voteDistribution": {
+    "bela-arcal": 6840,
+    "primo-alterado": 6230,
+    "race-matias": 5620,
+    "lexi-gonzales": 5010,
+    "daniela-stranner": 4400,
+    "ronnie-pasamba": 3790
+  },
+  "metaDesc": "PBB Collab 3.0 voting results today, 31 December 2026: no vote open in the holiday break, 18 remain; latest official 4th-eviction percentages for Daniela, Ronnie, Bela, Lexi, Primo and Race.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🗳️ Latest official result — 19 December",
+      "rows": [
+        [
+          "Kapuso saved",
+          "Bela Arcal 73.81% · Lexi Gonzales 19.59%"
+        ],
+        [
+          "Kapuso evicted",
+          "Ronnie Pasamba 6.6%"
+        ],
+        [
+          "Kapamilya saved",
+          "Primo Alterado 41.23% · Race Matias 39.66%"
+        ],
+        [
+          "Kapamilya evicted",
+          "Daniela Stranner 19.12%"
+        ],
+        [
+          "Today",
+          "No nomination or eviction — holiday break, 18 remain"
+        ]
+      ]
+    }
+  ],
+  "pollType": "pbb-collab3",
+  "dangerIds": [],
+  "openedDate": "31 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️"
+},
+{
+  "slug": "pinoy-big-brother-collab-3-housemates",
+  "image": "/assets/bb-pbb-collab3/cover-contestants.jpg",
+  "title": "PBB Collab 3.0 Housemates — The 18 Still in Bahay ni Kuya | VisitBest",
+  "h1": "PBB Collab 3.0 Housemates — 18 Still in the House",
+  "lead": "Updated 31 December 2026: 18 housemates remain in Pinoy Big Brother Collab 3.0 in the holiday break, with no eviction and no nomination (GMA; ABS-CBN; Inquirer). Celebrity guest Alden Richards received a nameplate on 29 December, led the year-end reflection, and helped with the 10th weekly task on Day 68, 30 December; he is a guest, not a competing housemate. This page lists only the 18 housemates still competing — nine Kapuso and nine Kapamilya — with one-by-one profiles below. For all 26 who entered, see the contestants page. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "heroBadge": "PBB COLLAB 3.0 · HOUSEMATES · 18 REMAIN",
+  "leaderNote": "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
+  "question": "Who is your favourite housemate still in PBB Collab 3.0?",
+  "textOptions": [
+    {
+      "id": "nathan-garcia",
+      "label": "Nathan Garcia",
+      "sub": "Kapamilya · Topped save vote twice",
+      "image": "/assets/bb-pbb-collab3/nathan-garcia.webp"
+    },
+    {
+      "id": "primo-alterado",
+      "label": "Primo Alterado",
+      "sub": "Kapamilya · 41.23% in 4th eviction",
+      "image": "/assets/bb-pbb-collab3/primo-alterado.webp"
+    },
+    {
+      "id": "mikee-quintos",
+      "label": "Mikee Quintos",
+      "sub": "Kapuso · Survived 3rd eviction",
+      "image": "/assets/bb-pbb-collab3/mikee-quintos.webp"
+    },
+    {
+      "id": "winwyn-marquez",
+      "label": "Winwyn Marquez",
+      "sub": "Kapuso · Never nominated in first 3 rounds",
+      "image": "/assets/bb-pbb-collab3/winwyn-marquez.webp"
+    },
+    {
+      "id": "gehlee-dangca",
+      "label": "Gehlee Dangca",
+      "sub": "Kapamilya · Zen snapshot leader",
+      "image": "/assets/bb-pbb-collab3/gehlee-dangca.webp"
+    },
+    {
+      "id": "ahtisa-manalo",
+      "label": "Ahtisa Manalo",
+      "sub": "Kapuso · Entered 20 December",
+      "image": "/assets/bb-pbb-collab3/ahtisa-manalo.webp"
+    },
+    {
+      "id": "bela-arcal",
+      "label": "Bela Arcal",
+      "sub": "Kapuso · 73.81% in 4th eviction",
+      "image": "/assets/bb-pbb-collab3/bela-arcal.webp"
+    },
+    {
+      "id": "race-matias",
+      "label": "Race Matias",
+      "sub": "Kapamilya · 39.66% in 4th eviction",
+      "image": "/assets/bb-pbb-collab3/race-matias.webp"
+    }
+  ],
+  "voteDistribution": {
+    "nathan-garcia": 6840,
+    "primo-alterado": 6230,
+    "mikee-quintos": 5620,
+    "winwyn-marquez": 5010,
+    "gehlee-dangca": 4400,
+    "ahtisa-manalo": 3790,
+    "bela-arcal": 3180,
+    "race-matias": 2570
+  },
+  "metaDesc": "PBB Collab 3.0 housemates still in the house on 31 December 2026: the 18 remaining Kapuso and Kapamilya housemates with profiles, teams and entry days.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "👥 Still in the house",
+      "rows": [
+        [
+          "Remaining",
+          "18 of 26 entered"
+        ],
+        [
+          "Teams",
+          "9 Kapuso · 9 Kapamilya"
+        ],
+        [
+          "Evicted",
+          "8"
+        ],
+        [
+          "Latest entrants",
+          "Ahtisa Manalo · Andre Flores (20 December)"
+        ],
+        [
+          "Guest",
+          "Alden Richards — not a competing housemate"
+        ]
+      ]
+    }
+  ],
+  "pollType": "pbb-collab3",
+  "dangerIds": [],
+  "openedDate": "31 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️"
+},
+{
+  "slug": "pinoy-big-brother-collab-3-eviction-night",
+  "image": "/assets/bb-pbb-collab3/cover-evictions.jpg",
+  "title": "PBB Collab 3.0 Eviction Night — Next Date, Format & Latest Result | VisitBest",
+  "h1": "PBB Collab 3.0 Eviction Night — Next Date and How It Works",
+  "lead": "Updated 31 December 2026: 18 housemates remain in Pinoy Big Brother Collab 3.0 in the holiday break, with no eviction and no nomination (GMA; ABS-CBN; Inquirer). Celebrity guest Alden Richards received a nameplate on 29 December, led the year-end reflection, and helped with the 10th weekly task on Day 68, 30 December; he is a guest, not a competing housemate. The next eviction night has not been announced; eviction nights have run live on Saturdays, with one Kapuso and one Kapamilya housemate leaving in every round. The latest was the 4th eviction on Saturday 19 December. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "heroBadge": "PBB COLLAB 3.0 · EVICTION NIGHT · NEXT DATE TBA",
+  "leaderNote": "Open Poll leader right now: Bela Arcal — fan votes only, never the official result",
+  "question": "Who should survive the next PBB Collab 3.0 eviction night?",
+  "textOptions": [
+    {
+      "id": "bela-arcal",
+      "label": "Bela Arcal",
+      "sub": "Kapuso · Saved 73.81%",
+      "image": "/assets/bb-pbb-collab3/bela-arcal.webp"
+    },
+    {
+      "id": "primo-alterado",
+      "label": "Primo Alterado",
+      "sub": "Kapamilya · Saved 41.23%",
+      "image": "/assets/bb-pbb-collab3/primo-alterado.webp"
+    },
+    {
+      "id": "race-matias",
+      "label": "Race Matias",
+      "sub": "Kapamilya · Saved 39.66%",
+      "image": "/assets/bb-pbb-collab3/race-matias.webp"
+    },
+    {
+      "id": "lexi-gonzales",
+      "label": "Lexi Gonzales",
+      "sub": "Kapuso · Saved 19.59%",
+      "image": "/assets/bb-pbb-collab3/lexi-gonzales.webp"
+    },
+    {
+      "id": "daniela-stranner",
+      "label": "Daniela Stranner",
+      "sub": "Kapamilya · Evicted 19.12%",
+      "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"
+    },
+    {
+      "id": "ronnie-pasamba",
+      "label": "Ronnie Pasamba",
+      "sub": "Kapuso · Evicted 6.6%",
+      "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"
+    }
+  ],
+  "voteDistribution": {
+    "bela-arcal": 6840,
+    "primo-alterado": 6230,
+    "race-matias": 5620,
+    "lexi-gonzales": 5010,
+    "daniela-stranner": 4400,
+    "ronnie-pasamba": 3790
+  },
+  "metaDesc": "PBB Collab 3.0 eviction night: next date not announced, 18 remain in the holiday break; Saturday live format, one Kapuso and one Kapamilya out, latest 19 December result.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🚪 Eviction night at a glance",
+      "rows": [
+        [
+          "Next eviction",
+          "Not announced — holiday break"
+        ],
+        [
+          "Usual slot",
+          "Saturday live show"
+        ],
+        [
+          "Format",
+          "One Kapuso + one Kapamilya evicted per round"
+        ],
+        [
+          "Latest",
+          "19 December — Daniela Stranner & Ronnie Pasamba out"
+        ],
+        [
+          "Official vote",
+          "Maya app vote to save, ₱1.00 per vote"
+        ]
+      ]
+    }
+  ],
+  "pollType": "pbb-collab3",
+  "dangerIds": [],
+  "openedDate": "31 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️"
+},
+{
+  "slug": "pinoy-big-brother-collab-3-nomination-night",
+  "image": "/assets/bb-pbb-collab3/cover-nominations.jpg",
+  "title": "PBB Collab 3.0 Nomination Night — Next Round, Points & Ligtask | VisitBest",
+  "h1": "PBB Collab 3.0 Nomination Night — Next Round and How Points Work",
+  "lead": "Updated 31 December 2026: 18 housemates remain in Pinoy Big Brother Collab 3.0 in the holiday break, with no eviction and no nomination (GMA; ABS-CBN; Inquirer). Celebrity guest Alden Richards received a nameplate on 29 December, led the year-end reflection, and helped with the 10th weekly task on Day 68, 30 December; he is a guest, not a competing housemate. The 5th nomination night has not been announced. In the 4th round Daniela Stranner drew 18 points and Ronnie Pasamba 13, Primo Alterado was automatically nominated, and Gehlee Dangca and Lans Nagal held Ligtask immunity. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "heroBadge": "PBB COLLAB 3.0 · NOMINATION NIGHT · 5TH ROUND TBA",
+  "leaderNote": "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
+  "question": "Who least deserves nomination in the next PBB Collab 3.0 round?",
+  "textOptions": [
+    {
+      "id": "nathan-garcia",
+      "label": "Nathan Garcia",
+      "sub": "Kapamilya · Topped save vote twice",
+      "image": "/assets/bb-pbb-collab3/nathan-garcia.webp"
+    },
+    {
+      "id": "primo-alterado",
+      "label": "Primo Alterado",
+      "sub": "Kapamilya · 41.23% in 4th eviction",
+      "image": "/assets/bb-pbb-collab3/primo-alterado.webp"
+    },
+    {
+      "id": "mikee-quintos",
+      "label": "Mikee Quintos",
+      "sub": "Kapuso · Survived 3rd eviction",
+      "image": "/assets/bb-pbb-collab3/mikee-quintos.webp"
+    },
+    {
+      "id": "winwyn-marquez",
+      "label": "Winwyn Marquez",
+      "sub": "Kapuso · Never nominated in first 3 rounds",
+      "image": "/assets/bb-pbb-collab3/winwyn-marquez.webp"
+    },
+    {
+      "id": "gehlee-dangca",
+      "label": "Gehlee Dangca",
+      "sub": "Kapamilya · Zen snapshot leader",
+      "image": "/assets/bb-pbb-collab3/gehlee-dangca.webp"
+    },
+    {
+      "id": "ahtisa-manalo",
+      "label": "Ahtisa Manalo",
+      "sub": "Kapuso · Entered 20 December",
+      "image": "/assets/bb-pbb-collab3/ahtisa-manalo.webp"
+    },
+    {
+      "id": "bela-arcal",
+      "label": "Bela Arcal",
+      "sub": "Kapuso · 73.81% in 4th eviction",
+      "image": "/assets/bb-pbb-collab3/bela-arcal.webp"
+    },
+    {
+      "id": "race-matias",
+      "label": "Race Matias",
+      "sub": "Kapamilya · 39.66% in 4th eviction",
+      "image": "/assets/bb-pbb-collab3/race-matias.webp"
+    }
+  ],
+  "voteDistribution": {
+    "nathan-garcia": 6840,
+    "primo-alterado": 6230,
+    "mikee-quintos": 5620,
+    "winwyn-marquez": 5010,
+    "gehlee-dangca": 4400,
+    "ahtisa-manalo": 3790,
+    "bela-arcal": 3180,
+    "race-matias": 2570
+  },
+  "metaDesc": "PBB Collab 3.0 nomination night: 5th round not announced, 18 remain; how nomination points and Ligtask immunity work, with the 4th-round points.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "📝 Nomination night at a glance",
+      "rows": [
+        [
+          "Next nominations",
+          "Not announced — holiday break"
+        ],
+        [
+          "4th-round points",
+          "Daniela 18 · Ronnie 13 · Race 5 · Lexi 5 · Bela 4"
+        ],
+        [
+          "Automatic nominee",
+          "Primo Alterado (4th round)"
+        ],
+        [
+          "Ligtask immunity",
+          "Gehlee Dangca · Lans Nagal (4th round)"
+        ],
+        [
+          "Record points",
+          "Mikee Quintos — 17 in the 3rd round"
+        ]
+      ]
+    }
+  ],
+  "pollType": "pbb-collab3",
+  "dangerIds": [],
+  "openedDate": "31 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️"
+},
+{
+  "slug": "pinoy-big-brother-collab-3-final-voting",
+  "image": "/assets/bb-pbb-collab3/cover-finale.jpg",
+  "title": "PBB Collab 3.0 Final Voting — Big Night Vote, Finalists & How to Vote | VisitBest",
+  "h1": "PBB Collab 3.0 Final Voting — What Is Confirmed So Far",
+  "lead": "Updated 31 December 2026: 18 housemates remain in Pinoy Big Brother Collab 3.0 in the holiday break, with no eviction and no nomination (GMA; ABS-CBN; Inquirer). Celebrity guest Alden Richards received a nameplate on 29 December, led the year-end reflection, and helped with the 10th weekly task on Day 68, 30 December; he is a guest, not a competing housemate. Final voting has not opened: the Big Night finale date, finalist format and Big Winner prize are still unannounced. Official voting this season is vote-to-save on the Maya app at ₱1.00 per vote when announced on air. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "heroBadge": "PBB COLLAB 3.0 · FINAL VOTING · NOT OPEN YET",
+  "leaderNote": "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
+  "question": "Who would you vote for in the PBB Collab 3.0 final?",
+  "textOptions": [
+    {
+      "id": "nathan-garcia",
+      "label": "Nathan Garcia",
+      "sub": "Kapamilya · Topped save vote twice",
+      "image": "/assets/bb-pbb-collab3/nathan-garcia.webp"
+    },
+    {
+      "id": "primo-alterado",
+      "label": "Primo Alterado",
+      "sub": "Kapamilya · 41.23% in 4th eviction",
+      "image": "/assets/bb-pbb-collab3/primo-alterado.webp"
+    },
+    {
+      "id": "mikee-quintos",
+      "label": "Mikee Quintos",
+      "sub": "Kapuso · Survived 3rd eviction",
+      "image": "/assets/bb-pbb-collab3/mikee-quintos.webp"
+    },
+    {
+      "id": "winwyn-marquez",
+      "label": "Winwyn Marquez",
+      "sub": "Kapuso · Never nominated in first 3 rounds",
+      "image": "/assets/bb-pbb-collab3/winwyn-marquez.webp"
+    },
+    {
+      "id": "gehlee-dangca",
+      "label": "Gehlee Dangca",
+      "sub": "Kapamilya · Zen snapshot leader",
+      "image": "/assets/bb-pbb-collab3/gehlee-dangca.webp"
+    },
+    {
+      "id": "ahtisa-manalo",
+      "label": "Ahtisa Manalo",
+      "sub": "Kapuso · Entered 20 December",
+      "image": "/assets/bb-pbb-collab3/ahtisa-manalo.webp"
+    },
+    {
+      "id": "bela-arcal",
+      "label": "Bela Arcal",
+      "sub": "Kapuso · 73.81% in 4th eviction",
+      "image": "/assets/bb-pbb-collab3/bela-arcal.webp"
+    },
+    {
+      "id": "race-matias",
+      "label": "Race Matias",
+      "sub": "Kapamilya · 39.66% in 4th eviction",
+      "image": "/assets/bb-pbb-collab3/race-matias.webp"
+    }
+  ],
+  "voteDistribution": {
+    "nathan-garcia": 6840,
+    "primo-alterado": 6230,
+    "mikee-quintos": 5620,
+    "winwyn-marquez": 5010,
+    "gehlee-dangca": 4400,
+    "ahtisa-manalo": 3790,
+    "bela-arcal": 3180,
+    "race-matias": 2570
+  },
+  "metaDesc": "PBB Collab 3.0 final voting: not open yet, finale date and prize TBA, 18 housemates remain; how official Maya voting works and the fan final poll.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🏁 Final voting at a glance",
+      "rows": [
+        [
+          "Final vote",
+          "Not open"
+        ],
+        [
+          "Finale (Big Night)",
+          "Date not announced"
+        ],
+        [
+          "Finalists",
+          "Not decided — 18 remain"
+        ],
+        [
+          "Prize",
+          "Not announced"
+        ],
+        [
+          "Official vote",
+          "Maya app only, as announced on air"
+        ]
+      ]
+    }
+  ],
+  "pollType": "pbb-collab3",
+  "dangerIds": [],
+  "openedDate": "31 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️"
+},
+{
+  "slug": "pinoy-big-brother-collab-3-evicted-housemates",
+  "image": "/assets/bb-pbb-collab3/cover-evictions.jpg",
+  "title": "PBB Collab 3.0 Evicted Housemates — All 8 Who Left, With Percentages | VisitBest",
+  "h1": "PBB Collab 3.0 Evicted Housemates — All 8 Who Have Left",
+  "lead": "Updated 31 December 2026: eight housemates have been evicted from Pinoy Big Brother Collab 3.0 across four eviction nights, and 18 remain. The latest to leave were Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) on 19 December (ABS-CBN; Philstar). One-by-one profiles of all eight evicted housemates are below. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "heroBadge": "PBB COLLAB 3.0 · EVICTED HOUSEMATES · 8 OUT · 18 REMAIN",
+  "leaderNote": "Open Poll leader right now: Daniela Stranner — fan votes only, never the official result",
+  "question": "Which evicted PBB Collab 3.0 housemate do you miss most?",
+  "textOptions": [
+    {
+      "id": "daniela-stranner",
+      "label": "Daniela Stranner",
+      "sub": "Evicted 19 Dec · 19.12%",
+      "image": "/assets/bb-pbb-collab3/daniela-stranner.webp"
+    },
+    {
+      "id": "cianne-dominguez",
+      "label": "Cianne Dominguez",
+      "sub": "Evicted 21 Nov · 3.98%",
+      "image": "/assets/bb-pbb-collab3/cianne-dominguez.webp"
+    },
+    {
+      "id": "raheel-bhyria",
+      "label": "Raheel Bhyria",
+      "sub": "Evicted 12 Dec · 27.38%",
+      "image": "/assets/bb-pbb-collab3/raheel-bhyria.webp"
+    },
+    {
+      "id": "nicole-fortuna",
+      "label": "Nicole Fortuna",
+      "sub": "Evicted 21 Nov · 23.92%",
+      "image": "/assets/bb-pbb-collab3/nicole-fortuna.webp"
+    },
+    {
+      "id": "shea-valerio",
+      "label": "Shea Valerio",
+      "sub": "Evicted 12 Dec · 24.57%",
+      "image": "/assets/bb-pbb-collab3/shea-valerio.webp"
+    },
+    {
+      "id": "ronnie-pasamba",
+      "label": "Ronnie Pasamba",
+      "sub": "Evicted 19 Dec · 6.6%",
+      "image": "/assets/bb-pbb-collab3/ronnie-pasamba.webp"
+    },
+    {
+      "id": "calix-esguerra",
+      "label": "Calix Esguerra",
+      "sub": "Evicted 14 Nov · 1.6%",
+      "image": "/assets/bb-pbb-collab3/calix-esguerra.webp"
+    },
+    {
+      "id": "ethan-benares",
+      "label": "Ethan Benares",
+      "sub": "Evicted 14 Nov · 28.7%",
+      "image": "/assets/bb-pbb-collab3/ethan-benares.webp"
+    }
+  ],
+  "voteDistribution": {
+    "daniela-stranner": 6840,
+    "cianne-dominguez": 6230,
+    "raheel-bhyria": 5620,
+    "nicole-fortuna": 5010,
+    "shea-valerio": 4400,
+    "ronnie-pasamba": 3790,
+    "calix-esguerra": 3180,
+    "ethan-benares": 2570
+  },
+  "metaDesc": "PBB Collab 3.0 evicted housemates: all 8 who left across four eviction nights with dates and official vote-to-save percentages, 18 remain.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🚪 Evicted so far",
+      "rows": [
+        [
+          "14 Nov",
+          "Calix Esguerra 1.6% · Ethan Benares 28.7%"
+        ],
+        [
+          "21 Nov",
+          "Cianne Dominguez 3.98% · Nicole Fortuna 23.92%"
+        ],
+        [
+          "12 Dec",
+          "Raheel Bhyria 27.38% · Shea Valerio 24.57%"
+        ],
+        [
+          "19 Dec",
+          "Daniela Stranner 19.12% · Ronnie Pasamba 6.6%"
+        ],
+        [
+          "Remaining",
+          "18 housemates"
+        ]
+      ]
+    }
+  ],
+  "pollType": "pbb-collab3",
+  "dangerIds": [],
+  "openedDate": "31 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️"
+},
+{
+  "slug": "pinoy-big-brother-collab-3-big-winner",
+  "image": "/assets/bb-pbb-collab3/cover-prediction.jpg",
+  "title": "PBB Collab 3.0 Big Winner — Who Will Win, Contenders & Prize | VisitBest",
+  "h1": "PBB Collab 3.0 Big Winner — The Race So Far",
+  "lead": "Updated 31 December 2026: 18 housemates remain in Pinoy Big Brother Collab 3.0 in the holiday break, with no eviction and no nomination (GMA; ABS-CBN; Inquirer). Celebrity guest Alden Richards received a nameplate on 29 December, led the year-end reflection, and helped with the 10th weekly task on Day 68, 30 December; he is a guest, not a competing housemate. No Big Winner has been decided and the prize is unannounced. On official tally evidence Nathan Garcia leads the race — he topped the Kapamilya save vote twice — with Primo Alterado, Mikee Quintos, Winwyn Marquez and late entrant Ahtisa Manalo in the chasing pack. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "heroBadge": "PBB COLLAB 3.0 · BIG WINNER RACE · 18 REMAIN",
+  "leaderNote": "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
+  "question": "Who will be the PBB Collab 3.0 Big Winner?",
+  "textOptions": [
+    {
+      "id": "nathan-garcia",
+      "label": "Nathan Garcia",
+      "sub": "Kapamilya · Topped save vote twice",
+      "image": "/assets/bb-pbb-collab3/nathan-garcia.webp"
+    },
+    {
+      "id": "primo-alterado",
+      "label": "Primo Alterado",
+      "sub": "Kapamilya · 41.23% in 4th eviction",
+      "image": "/assets/bb-pbb-collab3/primo-alterado.webp"
+    },
+    {
+      "id": "mikee-quintos",
+      "label": "Mikee Quintos",
+      "sub": "Kapuso · Survived 3rd eviction",
+      "image": "/assets/bb-pbb-collab3/mikee-quintos.webp"
+    },
+    {
+      "id": "winwyn-marquez",
+      "label": "Winwyn Marquez",
+      "sub": "Kapuso · Never nominated in first 3 rounds",
+      "image": "/assets/bb-pbb-collab3/winwyn-marquez.webp"
+    },
+    {
+      "id": "gehlee-dangca",
+      "label": "Gehlee Dangca",
+      "sub": "Kapamilya · Zen snapshot leader",
+      "image": "/assets/bb-pbb-collab3/gehlee-dangca.webp"
+    },
+    {
+      "id": "ahtisa-manalo",
+      "label": "Ahtisa Manalo",
+      "sub": "Kapuso · Entered 20 December",
+      "image": "/assets/bb-pbb-collab3/ahtisa-manalo.webp"
+    },
+    {
+      "id": "bela-arcal",
+      "label": "Bela Arcal",
+      "sub": "Kapuso · 73.81% in 4th eviction",
+      "image": "/assets/bb-pbb-collab3/bela-arcal.webp"
+    },
+    {
+      "id": "race-matias",
+      "label": "Race Matias",
+      "sub": "Kapamilya · 39.66% in 4th eviction",
+      "image": "/assets/bb-pbb-collab3/race-matias.webp"
+    }
+  ],
+  "voteDistribution": {
+    "nathan-garcia": 6840,
+    "primo-alterado": 6230,
+    "mikee-quintos": 5620,
+    "winwyn-marquez": 5010,
+    "gehlee-dangca": 4400,
+    "ahtisa-manalo": 3790,
+    "bela-arcal": 3180,
+    "race-matias": 2570
+  },
+  "metaDesc": "PBB Collab 3.0 Big Winner race on 31 December 2026: 18 remain, prize and finale TBA, contenders ranked on official vote-to-save tallies plus fan poll.",
+  "factCardsTitle": "Key facts",
+  "factCards": [
+    {
+      "name": "🏆 Big Winner race",
+      "rows": [
+        [
+          "Front-runner",
+          "Nathan Garcia — topped save vote twice"
+        ],
+        [
+          "Chasing",
+          "Primo Alterado · Mikee Quintos · Winwyn Marquez"
+        ],
+        [
+          "Late entrant",
+          "Ahtisa Manalo (20 December)"
+        ],
+        [
+          "Prize",
+          "Not announced"
+        ],
+        [
+          "Finale",
+          "Big Night date TBA"
+        ]
+      ]
+    }
+  ],
+  "pollType": "pbb-collab3",
+  "dangerIds": [],
+  "openedDate": "31 DECEMBER 2026",
+  "buttonLabel": "VOTE IN OPEN POLL",
+  "buttonIcon": "🗳️"
+},
   {
     slug: "big-brother-vip-kosova-5",
     image: "/assets/bb-kosova5/cover-hub.jpg",
@@ -14544,6 +15244,13 @@ function renderPollPills(currentSlug) {
   ["pinoy-big-brother-collab-3-nominations", "📝 PBB Collab 3.0 Nominations"],
     ["pinoy-big-brother-collab-3-3rd-eviction", "🚪 PBB Collab 3.0 3rd Eviction"],
     ["pinoy-big-brother-collab-3-4th-eviction", "🚪 PBB Collab 3.0 4th Eviction"],
+    ["pinoy-big-brother-collab-3-voting-results", "🇵🇭 PBB Voting Results"],
+    ["pinoy-big-brother-collab-3-housemates", "🇵🇭 PBB Housemates"],
+    ["pinoy-big-brother-collab-3-eviction-night", "🇵🇭 PBB Eviction Night"],
+    ["pinoy-big-brother-collab-3-nomination-night", "🇵🇭 PBB Nomination Night"],
+    ["pinoy-big-brother-collab-3-final-voting", "🇵🇭 PBB Final Voting"],
+    ["pinoy-big-brother-collab-3-evicted-housemates", "🇵🇭 PBB Evicted Housemates"],
+    ["pinoy-big-brother-collab-3-big-winner", "🇵🇭 PBB Big Winner"],
     ["bigg-boss-20-finale-voting-tally", "🏁 BB20 Finale Tally"],
     ["bigg-boss-20-voting-week-15", "🗳️ Bigg Boss 20 Voting Week 15 — Finale Week: Votin"],
     ["bigg-boss-tamil-10-finale-voting-tally", "🗳️ Bigg Boss Tamil 10 Finale Voting Tally — Ranking"],
@@ -21177,7 +21884,7 @@ function renderP664Update(poll){
   return storySection("22 December 2026 Update","Daniela & Ronnie evicted — Ahtisa & Andre enter, 18 remain",
    `<p><strong>4th eviction (Saturday 19 December 2026):</strong> Daniela Stranner (Kapamilya, 19.12% to save) and Ronnie Pasamba (Kapuso, 6.6%) were evicted. Bela Arcal (73.81%), Lexi Gonzales (19.59%), Primo Alterado (41.23%) and Race Matias (39.66%) were saved.</p>
     <p><strong>New housemates (Sunday 20 December 2026, Day 58):</strong> <a href="/ahtisa-manalo-pbb-collab-3/"><strong>Ahtisa Manalo</strong></a> (Kapuso, Quezon) and <a href="/andre-flores-pbb-collab-3/"><strong>Andre Flores</strong></a> (Kapamilya, Cebu) entered as the season's final new housemates (ABS-CBN; GMA; Philstar; Inquirer). Their first task was to serve as Santa Claus and deliver gifts to the housemates (GMA, 21 December).</p>
-    <p><strong>Where the season stands:</strong> 26 housemates entered, 8 have been evicted and <strong>18 remain</strong>. No eviction will happen over the holidays, the <a href="/pinoy-big-brother-collab-3-5th-eviction/"><strong>5th eviction</strong></a> is not announced, and the <a href="/pinoy-big-brother-collab-3-finale/"><strong>Big Night finale date</strong></a> and <a href="/pinoy-big-brother-collab-3-prize-money/"><strong>Big Winner prize</strong></a> are still TBA. The Open Poll on this page keeps its options and numbers exactly as cast — fan sentiment only, never the official Maya result.</p>`);
+    <p><strong>Where the season stands:</strong> 26 housemates entered, 8 have been evicted and <strong>18 remain</strong>. No eviction will happen over the holidays, the <a href="/pinoy-big-brother-collab-3-5th-eviction/"><strong>5th eviction</strong></a> is not announced, and the <a href="/pinoy-big-brother-collab-3-finale/"><strong>Big Night finale date</strong></a> and <a href="/pinoy-big-brother-collab-3-prize-money/"><strong>Big Winner prize</strong></a> are still TBA. The Open Poll on this page keeps its options and numbers exactly as cast — fan sentiment only, never the official Maya result.</p><p><strong>New PBB pages:</strong> <a href="/pinoy-big-brother-collab-3-voting-results/"><strong>voting results today</strong></a> · <a href="/pinoy-big-brother-collab-3-housemates/"><strong>18 housemates</strong></a> · <a href="/pinoy-big-brother-collab-3-eviction-night/"><strong>eviction night</strong></a> · <a href="/pinoy-big-brother-collab-3-nomination-night/"><strong>nomination night</strong></a> · <a href="/pinoy-big-brother-collab-3-final-voting/"><strong>final voting</strong></a> · <a href="/pinoy-big-brother-collab-3-evicted-housemates/"><strong>evicted housemates</strong></a> · <a href="/pinoy-big-brother-collab-3-big-winner/"><strong>Big Winner race</strong></a>.</p>`);
 }
 function renderP664Sections(poll){
   if(!poll || !P664_SLUGS.includes(poll.slug)) return "";
@@ -21214,7 +21921,7 @@ function renderP664Faq(poll){
   return storySection("FAQs",f[0],f[1].map(([q,a])=>`<h3>${q}</h3><p>${a}</p>`).join(""));
 }
 
-const PBB3_SLUGS = ["pinoy-big-brother-collab-3", "pinoy-big-brother-collab-3-voting", "pinoy-big-brother-collab-3-contestants", "pinoy-big-brother-collab-3-evictions", "pinoy-big-brother-collab-3-winner-prediction", "pinoy-big-brother-collab-3-voting-tally", "pinoy-big-brother-collab-3-nominations", "pinoy-big-brother-collab-3-3rd-eviction", "pinoy-big-brother-collab-3-4th-eviction", "pinoy-big-brother-collab-3-5th-eviction", "pinoy-big-brother-zen-awards", "pinoy-big-brother-winners", "ahtisa-manalo-pbb-collab-3", "andre-flores-pbb-collab-3", "pinoy-big-brother-collab-3-prize-money", "pinoy-big-brother-collab-3-finale"];
+const PBB3_SLUGS = ["pinoy-big-brother-collab-3", "pinoy-big-brother-collab-3-voting", "pinoy-big-brother-collab-3-contestants", "pinoy-big-brother-collab-3-evictions", "pinoy-big-brother-collab-3-winner-prediction", "pinoy-big-brother-collab-3-voting-tally", "pinoy-big-brother-collab-3-nominations", "pinoy-big-brother-collab-3-3rd-eviction", "pinoy-big-brother-collab-3-4th-eviction", "pinoy-big-brother-collab-3-5th-eviction", "pinoy-big-brother-zen-awards", "pinoy-big-brother-winners", "ahtisa-manalo-pbb-collab-3", "andre-flores-pbb-collab-3", "pinoy-big-brother-collab-3-prize-money", "pinoy-big-brother-collab-3-finale", "pinoy-big-brother-collab-3-voting-results", "pinoy-big-brother-collab-3-housemates", "pinoy-big-brother-collab-3-eviction-night", "pinoy-big-brother-collab-3-nomination-night", "pinoy-big-brother-collab-3-final-voting", "pinoy-big-brother-collab-3-evicted-housemates", "pinoy-big-brother-collab-3-big-winner"];
 
 const PBB3_PROFILES = [
   { name: "Nathan Garcia", photo: "/assets/bb-pbb-collab3/nathan-garcia.webp", side: "Kapamilya", type: "Celebrity", age: 18, from: "Cebu", entered: "Day 1", status: "In the house — 18 remain (22 Dec 2026) (immune in the 3rd round, Ligtask winner)", note: "Known in the house as the \u201cHustling Swag Stunner ng Cebu\u201d (SunStar). The strongest vote-puller of the season so far: Nathan topped the Kapamilya vote-to-save in both evictions — 54.6% on 14 November and 54.93% on 21 November — and was never close to the bottom. In the third round he was immune as part of the Ligtask-winning Team Orange." },
@@ -21247,6 +21954,35 @@ const PBB3_EVICTED = [
   { name: "Daniela Stranner", photo: "/assets/bb-pbb-collab3/daniela-stranner.webp", side: "Kapamilya", type: "Celebrity", age: 24, from: "Pampanga", entered: "Day 23", status: "Evicted — Day 57 (19 December 2026), 19.12% to save", note: "Actress who entered on Day 23. Daniela captained the third round's Ligtask team — Team Orange — which completed the word IMMUNITY first and carried her, Lans Nagal, Nathan Garcia and Ronnie Pasamba out of the third nominations. Daniela topped the 4th-round nomination points with 18 and was evicted at the 4th eviction on 19 December 2026 with 19.12% of the Kapamilya vote to save, behind Primo Alterado (41.23%) and Race Matias (39.66%)." },
   { name: "Ronnie Pasamba", photo: "/assets/bb-pbb-collab3/ronnie-pasamba.webp", side: "Kapuso", type: "Regular", age: 19, from: "Bulacan", entered: "Day 23", status: "Evicted — Day 57 (19 December 2026), 6.6% to save", note: "Student-athlete who entered on Day 23 and was exempt from the second nominations as a new entrant. In the third round he was part of the Ligtask-winning Team Orange and immune Ronnie led the Kapuso 4th-round points with 13 and was evicted at the 4th eviction on 19 December 2026 with 6.6% of the Kapuso vote to save, behind Bela Arcal (73.81%) and Lexi Gonzales (19.59%)." },
 ];
+
+
+const P768_SLUGS = ["pinoy-big-brother-collab-3-voting-results", "pinoy-big-brother-collab-3-housemates", "pinoy-big-brother-collab-3-eviction-night", "pinoy-big-brother-collab-3-nomination-night", "pinoy-big-brother-collab-3-final-voting", "pinoy-big-brother-collab-3-evicted-housemates", "pinoy-big-brother-collab-3-big-winner"];
+function renderP768Sections(poll){
+  if(!poll || !P768_SLUGS.includes(poll.slug)) return "";
+  const links = storySection("Keep Reading","Related PBB Collab 3.0 pages",`<ul><li><a href="/pinoy-big-brother-collab-3-voting/"><strong>Voting</strong></a> — Maya vote-to-save guide</li><li><a href="/pinoy-big-brother-collab-3-voting-tally/"><strong>Voting tally</strong></a> — fan tally board</li><li><a href="/pinoy-big-brother-collab-3-voting-results/"><strong>Voting results</strong></a> — latest official result</li><li><a href="/pinoy-big-brother-collab-3-housemates/"><strong>Housemates</strong></a> — the 18 still in</li><li><a href="/pinoy-big-brother-collab-3-evicted-housemates/"><strong>Evicted housemates</strong></a> — all 8 who left</li><li><a href="/pinoy-big-brother-collab-3-big-winner/"><strong>Big Winner</strong></a> — the race so far</li></ul>`);
+  const runIn = "18 housemates remain in the holiday break with no eviction or nomination; Alden Richards is a celebrity guest, not a competing housemate. This page's Open Poll is fan sentiment only; official voting is only through the Maya app.";
+  if(poll.slug.endsWith("voting-results")) return storySection("Latest Result","No result today — the 19 December result is the latest",`<p>There is <strong>no official voting result today</strong>: nominations are closed over the holidays and 18 housemates remain (GMA; ABS-CBN). The latest official tally is the 4th eviction of Saturday 19 December 2026.</p><div class="table-scroll"><table class="bb-leaderboard-table"><thead><tr><th>Side</th><th>Housemate</th><th>Vote to save</th><th>Result</th></tr></thead><tbody><tr><td>Kapuso</td><td>Bela Arcal</td><td>73.81%</td><td>Saved</td></tr><tr><td>Kapuso</td><td>Lexi Gonzales</td><td>19.59%</td><td>Saved</td></tr><tr><td>Kapuso</td><td>Ronnie Pasamba</td><td>6.6%</td><td>Evicted</td></tr><tr><td>Kapamilya</td><td>Primo Alterado</td><td>41.23%</td><td>Saved</td></tr><tr><td>Kapamilya</td><td>Race Matias</td><td>39.66%</td><td>Saved</td></tr><tr><td>Kapamilya</td><td>Daniela Stranner</td><td>19.12%</td><td>Evicted</td></tr></tbody></table></div><p>Percentages are the official Maya vote-to-save shares reported by ABS-CBN and Philstar. This living page updates on the next nomination and eviction nights.</p>`) + storySection("Profiles","The six nominees from the latest vote",renderPbb3ProfileBlocks(poll,[...PBB3_PROFILES.filter(p=>["Bela Arcal","Primo Alterado","Race Matias","Lexi Gonzales"].includes(p.name)),...PBB3_EVICTED.filter(p=>["Daniela Stranner","Ronnie Pasamba"].includes(p.name))],runIn)) + links;
+  if(poll.slug.endsWith("housemates")) return storySection("The 18 Remaining","Nine Kapuso, nine Kapamilya",`<p>Twenty-six housemates entered and eight have been evicted, leaving <strong>18 still competing</strong>. Ahtisa Manalo and Andre Flores, who entered on 20 December, are the final new housemates; Alden Richards is only a celebrity guest. Profiles of all 18, one by one, are below.</p>`) + storySection("Profiles","All 18 housemates still in Bahay ni Kuya",renderPbb3ProfileBlocks(poll,PBB3_PROFILES,runIn)) + links;
+  if(poll.slug.endsWith("eviction-night")) return storySection("How Eviction Night Works","Saturday live, one from each team",`<p>Every Collab 3.0 eviction night so far has removed <strong>one Kapuso and one Kapamilya housemate</strong>: 14 November, 21 November, 12 December and 19 December. The public votes to save inside each team on the Maya app (₱1.00 per vote), and the lowest share on each side leaves.</p><p>The <strong>next eviction night is not announced</strong> — there is no eviction over the holidays and 18 housemates remain. This page will carry the date, nominees and result when announced; the <a href="/pinoy-big-brother-collab-3-5th-eviction/">5th eviction page</a> tracks the round itself.</p>`) + storySection("Profiles","Saved and evicted on the latest eviction night",renderPbb3ProfileBlocks(poll,[...PBB3_PROFILES.filter(p=>["Bela Arcal","Primo Alterado","Race Matias","Lexi Gonzales"].includes(p.name)),...PBB3_EVICTED.filter(p=>["Daniela Stranner","Ronnie Pasamba"].includes(p.name))],runIn)) + links;
+  if(poll.slug.endsWith("nomination-night")) return storySection("How Nomination Night Works","Points, tie-breaks and Ligtask immunity",`<p>Housemates nominate within their own team and the highest points totals form the nominee list, with Ligtask winners holding immunity and tie-break power. The season record is Mikee Quintos's <strong>17 points</strong> in the 3rd round; Daniela Stranner drew 18 in the 4th round on 13 December, ahead of Ronnie Pasamba (13), Race Matias (5), Lexi Gonzales (5) and Bela Arcal (4), with Primo Alterado automatically nominated.</p><p>The <strong>5th nomination night is not announced</strong> — no nominations over the holidays, 18 remain. This page updates with the next points table.</p>`) + storySection("Profiles","Contenders for the next nomination night",renderPbb3ProfileBlocks(poll,PBB3_PROFILES.slice(0,8),runIn)) + links;
+  if(poll.slug.endsWith("final-voting")) return storySection("Final Voting","Not open — finale date, format and prize TBA",`<p><strong>Final voting has not opened.</strong> Neither GMA nor ABS-CBN has announced the Big Night date, how many finalists there will be, or the Big Winner prize, and 18 housemates are still in the house — far from a final.</p><p>What is confirmed is the voting rail: official votes this season are <strong>vote-to-save on the Maya app at ₱1.00 per vote</strong>, opened as announced on air. Any site claiming final voting is open now, or selling votes, is not official. The poll above is our free fan final — sentiment only.</p>`) + storySection("Profiles","Leading final-vote contenders",renderPbb3ProfileBlocks(poll,PBB3_PROFILES.slice(0,8),runIn)) + links;
+  if(poll.slug.endsWith("evicted-housemates")) return storySection("All Eight Evicted","Four nights, two at a time",`<p>Calix Esguerra and Ethan Benares left on 14 November; Cianne Dominguez and Nicole Fortuna on 21 November; Raheel Bhyria and Shea Valerio on 12 December; Daniela Stranner and Ronnie Pasamba on 19 December. That is <strong>eight evicted, 18 remaining</strong>, with no holiday eviction. Every evicted housemate is profiled below with their official percentage.</p>`) + storySection("Profiles","The 8 evicted housemates, one by one",renderPbb3ProfileBlocks(poll,PBB3_EVICTED,runIn)) + links;
+  return storySection("The Big Winner Race","Ranked on official tallies, not noise",`<p><strong>Nathan Garcia</strong> is the evidence-based front-runner: the only housemate to top his side's official save vote twice (54.6% and 54.93%). <strong>Primo Alterado</strong> was second both times and topped the Kapamilya tally in the 4th eviction (41.23%); <strong>Bela Arcal</strong> posted the season's biggest single share, 73.81%, on 19 December. <strong>Mikee Quintos</strong> and <strong>Winwyn Marquez</strong> lead the Kapuso name value, and <strong>Ahtisa Manalo</strong> is the late-entrant wildcard.</p><p>The Big Winner prize and Big Night date are <strong>not announced</strong>; previous Collab seasons paid ₱1 million to each Big Winner. This page re-ranks after every official tally.</p>`) + storySection("Profiles","Big Winner contenders, one by one",renderPbb3ProfileBlocks(poll,PBB3_PROFILES.slice(0,8),runIn)) + links;
+}
+function renderP768Faq(poll){
+  if(!poll || !P768_SLUGS.includes(poll.slug)) return "";
+  const F={
+   "pinoy-big-brother-collab-3-voting-results":[["Is there a PBB Collab 3.0 voting result today?","No. Nominations are closed in the holiday break and 18 housemates remain; the latest official result is the 4th eviction on 19 December 2026."],["Who was evicted in the latest vote?","Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%)."]],
+   "pinoy-big-brother-collab-3-housemates":[["How many housemates remain in PBB Collab 3.0?","18 of 26 entered — nine Kapuso and nine Kapamilya."],["Is Alden Richards a housemate?","No, he is a celebrity guest tasked to pretend to be one."]],
+   "pinoy-big-brother-collab-3-eviction-night":[["When is the next PBB Collab 3.0 eviction night?","Not announced yet; there is no eviction over the holidays and 18 housemates remain."],["How many leave each eviction night?","One Kapuso and one Kapamilya housemate."]],
+   "pinoy-big-brother-collab-3-nomination-night":[["When is the next PBB Collab 3.0 nomination night?","The 5th round is not announced yet; no nominations over the holidays."],["Who drew the most nomination points?","Daniela Stranner with 18 in the 4th round; Mikee Quintos drew 17 in the 3rd."]],
+   "pinoy-big-brother-collab-3-final-voting":[["Is PBB Collab 3.0 final voting open?","No. The finale date, finalist format and prize are not announced and 18 housemates remain."],["How does official voting work?","Vote to save on the Maya app at ₱1.00 per vote, as announced on air."]],
+   "pinoy-big-brother-collab-3-evicted-housemates":[["How many housemates have been evicted from PBB Collab 3.0?","Eight across four eviction nights; 18 remain."],["Who was evicted most recently?","Daniela Stranner and Ronnie Pasamba on 19 December 2026."]],
+   "pinoy-big-brother-collab-3-big-winner":[["Who will win PBB Collab 3.0?","Not decided — 18 remain. On official tallies Nathan Garcia leads the race."],["What is the Big Winner prize?","Not announced yet; previous Collab seasons paid ₱1 million to each Big Winner."]]
+  };
+  const f=F[poll.slug]; if(!f) return "";
+  return storySection("FAQs","Frequently asked questions",f.map(([q,a])=>`<h3>${q}</h3><p>${a}</p>`).join(""));
+}
 
 function renderPbb3ProfileBlocks(poll, people, runIn) {
   const fmt = (n) => n.toLocaleString("en-IN");
@@ -38576,7 +39312,7 @@ export function renderBiggBossPollPage(poll) {
  ${poll.slug === "bigg-boss-2-voting" ? renderSeason2Sections() : ""}
  ${poll.slug === "bigg-boss-1-voting" ? renderSeason1Sections() : ""}
     ${poll.slug === "bigg-boss-winner-list" ? renderWinnerListSections() : ""}
-    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsProfiles(poll) : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallySections() : ""}${poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsSections() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionSections() : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubSections() : ""}${poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsSections() : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsSections() : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionSections() : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionProfiles(poll) : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerSections() : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerProfiles(poll) : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingSections() : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingProfiles(poll) : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionSections() : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubSections() : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionSections() : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionProfiles(poll) : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionSections() : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionProfiles(poll) : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Sections() : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Profiles(poll) : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Sections() : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Profiles(poll) : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingSections() : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingProfiles(poll) : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsSections() : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubSections() : ""}${poll.slug === "gran-hermano-chile-3" ? renderGhcl3Profiles(poll) : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Sections() : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Profiles(poll) : ""}${poll.slug === "im-a-celebrity-26-winner" ? renderIac26Sections() : ""}${poll.slug === "im-a-celebrity-26-winner" ? renderIac26Profiles(poll) : ""}${poll.slug === "the-voice-30-winner" ? renderVoice30Sections() : ""}${poll.slug === "the-voice-30-winner" ? renderVoice30Profiles(poll) : ""}${poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Sections() : ""}${poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Profiles(poll) : ""}${poll.slug === "big-brother-australia-winners" ? renderBbauwSections() : ""}${poll.slug === "big-brother-australia-winners" ? renderBbauwProfiles(poll) : ""}${poll.slug === "big-brother-portugal-winners" ? renderBbptwSections() : ""}${poll.slug === "big-brother-portugal-winners" ? renderBbptwProfiles(poll) : ""}${poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywSections() : ""}${poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywProfiles(poll) : ""}${poll.slug === "big-brother-mzansi-winners" ? renderBbmzwSections() : ""}${poll.slug === "big-brother-mzansi-winners" ? renderBbmzwProfiles(poll) : ""}${poll.slug === "big-brother-brasil-winners" ? renderBbbwSections() : ""}${poll.slug === "big-brother-brasil-winners" ? renderBbbwProfiles(poll) : ""}${poll.slug === "big-brother-brasil-27" ? renderBbb27Sections() : ""}${poll.slug === "big-brother-brasil-27" ? renderBbb27Profiles(poll) : ""}${poll.slug === "vidbir-2027" ? renderVidbir27HubSections() : ""}${poll.slug === "vidbir-2027" ? renderVidbir27HubProfiles(poll) : ""}${poll.slug === "mr-trot-4" ? renderMrtrot4Sections() : ""}${poll.slug === "mr-trot-4" ? renderMrtrot4Profiles(poll) : ""}${poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Sections() : ""}${poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Profiles(poll) : ""}${poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsSections() : ""}${poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10CastProfiles(poll) : ""}${poll.slug === "star-academy-14" ? renderSa14HubSections() : ""}${poll.slug === "star-academy-14" ? renderSa14HubProfiles(poll) : ""}${poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantSections() : ""}${poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantProfiles(poll) : ""}${poll.slug === "star-academy-14-voting" ? renderSa14VotingSections() : ""}${poll.slug === "star-academy-14-voting" ? renderSa14VotingProfiles(poll) : ""}${poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsSections() : ""}${poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsProfiles(poll) : ""}${poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsSections() : ""}${poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsProfiles(poll) : ""}${poll.slug === "iifa-2027" ? renderIifa27HubSections() : ""}${poll.slug === "iifa-2027" ? renderIifa27HubProfiles(poll) : ""}${poll.slug === "iifa-2027-voting" ? renderIifa27VotingSections() : ""}${poll.slug === "iifa-2027-voting" ? renderIifa27VotingProfiles(poll) : ""}${poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionSections() : ""}${poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionProfiles(poll) : ""}${poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesSections() : ""}${poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesProfiles(poll) : ""}${renderP664Update(poll)}${renderP664Sections(poll)}${renderP600Sections(poll)}
+    ${poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersSections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Profiles(poll) : ""}${renderDuelSections(poll)}${renderDuelProfilesSection(poll)}${renderBB20ProfileHook(poll)}${renderSeasonContextSections(poll)}${renderSeasonStorySection(poll)}${renderBb20RemainderSections(poll)}${renderWinnerListReadingSections(poll)}${renderHubSeasonProfiles(poll)}${renderWeek12Sections(poll)}${renderWeek13Sections(poll)}${renderWeek14Sections(poll)}${renderWhoWillWinProfiles(poll)}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Sections() : ""}${poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleSections() : ""}${poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Profiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Sections() : ""}${poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Sections() : ""}${poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Sections() : ""}${poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Profiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinSections() : ""}${poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleSections() : ""}${poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsSections() : ""}${poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsProfiles(poll) : ""}${poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionSections() : ""}${poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfSections() : ""}${poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleSections() : ""}${poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionSections() : ""}${poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Sections() : ""}${poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionSections() : ""}${poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionProfiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Sections() : ""}${poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Profiles(poll) : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfSections() : ""}${poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfProfiles(poll) : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Sections() : ""}${poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Profiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsProfiles(poll) : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionProfiles(poll) : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallySections() : ""}${poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsSections() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionSections() : ""}${poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingSections() : ""}${poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsSections() : ""}${poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsProfiles(poll) : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionSections() : ""}${poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionProfiles(poll) : ""}${poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubSections() : ""}${poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersSections() : ""}${poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingSections() : ""}${poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsSections() : ""}${poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsSections() : ""}${poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsProfiles(poll) : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionSections() : ""}${poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionProfiles(poll) : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerSections() : ""}${poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerProfiles(poll) : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingSections() : ""}${poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingProfiles(poll) : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionSections() : ""}${poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubSections() : ""}${poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubProfiles(poll) : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionSections() : ""}${poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionProfiles(poll) : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionSections() : ""}${poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionProfiles(poll) : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Sections() : ""}${poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Profiles(poll) : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Sections() : ""}${poll.slug === "american-idol-25-voting" ? renderAmidol25Profiles(poll) : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingSections() : ""}${poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingProfiles(poll) : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsSections() : ""}${poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsProfiles(poll) : ""}${poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubSections() : ""}${poll.slug === "gran-hermano-chile-3" ? renderGhcl3Profiles(poll) : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Sections() : ""}${poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Profiles(poll) : ""}${poll.slug === "im-a-celebrity-26-winner" ? renderIac26Sections() : ""}${poll.slug === "im-a-celebrity-26-winner" ? renderIac26Profiles(poll) : ""}${poll.slug === "the-voice-30-winner" ? renderVoice30Sections() : ""}${poll.slug === "the-voice-30-winner" ? renderVoice30Profiles(poll) : ""}${poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Sections() : ""}${poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Profiles(poll) : ""}${poll.slug === "big-brother-australia-winners" ? renderBbauwSections() : ""}${poll.slug === "big-brother-australia-winners" ? renderBbauwProfiles(poll) : ""}${poll.slug === "big-brother-portugal-winners" ? renderBbptwSections() : ""}${poll.slug === "big-brother-portugal-winners" ? renderBbptwProfiles(poll) : ""}${poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywSections() : ""}${poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywProfiles(poll) : ""}${poll.slug === "big-brother-mzansi-winners" ? renderBbmzwSections() : ""}${poll.slug === "big-brother-mzansi-winners" ? renderBbmzwProfiles(poll) : ""}${poll.slug === "big-brother-brasil-winners" ? renderBbbwSections() : ""}${poll.slug === "big-brother-brasil-winners" ? renderBbbwProfiles(poll) : ""}${poll.slug === "big-brother-brasil-27" ? renderBbb27Sections() : ""}${poll.slug === "big-brother-brasil-27" ? renderBbb27Profiles(poll) : ""}${poll.slug === "vidbir-2027" ? renderVidbir27HubSections() : ""}${poll.slug === "vidbir-2027" ? renderVidbir27HubProfiles(poll) : ""}${poll.slug === "mr-trot-4" ? renderMrtrot4Sections() : ""}${poll.slug === "mr-trot-4" ? renderMrtrot4Profiles(poll) : ""}${poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Sections() : ""}${poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Profiles(poll) : ""}${poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsSections() : ""}${poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10CastProfiles(poll) : ""}${poll.slug === "star-academy-14" ? renderSa14HubSections() : ""}${poll.slug === "star-academy-14" ? renderSa14HubProfiles(poll) : ""}${poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantSections() : ""}${poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantProfiles(poll) : ""}${poll.slug === "star-academy-14-voting" ? renderSa14VotingSections() : ""}${poll.slug === "star-academy-14-voting" ? renderSa14VotingProfiles(poll) : ""}${poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsSections() : ""}${poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsProfiles(poll) : ""}${poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsSections() : ""}${poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsProfiles(poll) : ""}${poll.slug === "iifa-2027" ? renderIifa27HubSections() : ""}${poll.slug === "iifa-2027" ? renderIifa27HubProfiles(poll) : ""}${poll.slug === "iifa-2027-voting" ? renderIifa27VotingSections() : ""}${poll.slug === "iifa-2027-voting" ? renderIifa27VotingProfiles(poll) : ""}${poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionSections() : ""}${poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionProfiles(poll) : ""}${poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesSections() : ""}${poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesProfiles(poll) : ""}${renderP664Update(poll)}${renderP664Sections(poll)}${renderP600Sections(poll)}${renderP768Sections(poll)}
     ${poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersSections() : ""}
     ${poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersSections() : ""}
     ${poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersSections() : ""}
@@ -38604,7 +39340,7 @@ export function renderBiggBossPollPage(poll) {
 
     ${renderAdSenseUnit("bottom", "Advertisement")}
 
-    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP664Faq(poll) || renderP652Faq(poll) || renderP649Faq(poll) || renderP641Faq(poll) || renderP625Faq(poll) || renderP620Faq(poll) || renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP702Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
+    ${poll.slug === "bigg-boss-voting" ? renderVotingHubFaq() : poll.slug === "bigg-boss-17-voting" ? renderSeason17Faq() : poll.slug === "bigg-boss-19-voting" ? renderSeason19Faq() : poll.slug === "bigg-boss-16-voting" ? renderSeason16Faq() : poll.slug === "bigg-boss-13-voting" ? renderSeason13Faq() : poll.slug === "bigg-boss-18-voting" ? renderSeason18Faq() : poll.slug === "bigg-boss-ott-1-voting" ? renderOtt1Faq() : poll.slug === "bigg-boss-ott-2-voting" ? renderOtt2Faq() : poll.slug === "bigg-boss-ott-3-voting" ? renderOtt3Faq() : poll.slug === "bigg-boss-15-voting" ? renderSeason15Faq() : poll.slug === "bigg-boss-14-voting" ? renderSeason14Faq() : poll.slug === "bigg-boss-12-voting" ? renderSeason12Faq() : poll.slug === "bigg-boss-11-voting" ? renderSeason11Faq() : poll.slug === "bigg-boss-10-voting" ? renderSeason10Faq() : poll.slug === "bigg-boss-9-voting" ? renderSeason9Faq() : poll.slug === "bigg-boss-8-voting" ? renderSeason8Faq() : poll.slug === "bigg-boss-7-voting" ? renderSeason7Faq() : poll.slug === "bigg-boss-6-voting" ? renderSeason6Faq() : poll.slug === "bigg-boss-5-voting" ? renderSeason5Faq() : poll.slug === "bigg-boss-4-voting" ? renderSeason4Faq() : poll.slug === "bigg-boss-3-voting" ? renderSeason3Faq() : poll.slug === "bigg-boss-2-voting" ? renderSeason2Faq() : poll.slug === "bigg-boss-1-voting" ? renderSeason1Faq() : poll.slug === "bigg-boss-winner-list" ? renderWinnerListFaq() : poll.slug === "bigg-boss-telugu-winners-list" ? renderTeluguWinnersFaq() : poll.slug === "bigg-boss-marathi-winner-list" ? renderMarathiWinnersFaq() : poll.slug === "bigg-boss-kannada-winner-list" ? renderKannadaWinnersFaq() : poll.slug === "bigg-boss-malayalam-winner-list" ? renderMalayalamWinnersFaq() : poll.slug === "bigg-boss-17-winner-2024-vote-list" ? renderBB17VoteListFaq() : poll.slug === "bigg-boss-20-voting-week-12" ? renderWeek12Faq() : poll.slug === "bigg-boss-20-voting-week-13" ? renderWeek13Faq() : poll.slug === "bigg-boss-20-voting-week-14" ? renderWeek14Faq() : poll.slug === "bigg-boss-telugu-10-voting" ? renderTelugu10Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-13" ? renderTelugu10Week13Faq() : poll.slug === "bigg-boss-telugu-10-voting-week-14" ? renderTelugu10Week14Faq() : poll.slug === "bigg-boss-telugu-10-finale" ? renderTelugu10FinaleFaq() : poll.slug === "bigg-boss-malayalam-8-voting" ? renderMalayalam8Faq() : poll.slug === "bigg-boss-malayalam-8-voting-week-14" ? renderMalayalam8Week14Faq() : poll.slug === "bigg-boss-tamil-10-voting" ? renderTamil10Faq() : poll.slug === "bigg-boss-tamil-10-voting-week-14" ? renderTamil10Week14Faq() : poll.slug === "bigg-boss-bangla-3-voting" ? renderBangla3Faq() : poll.slug === "bigg-boss-bangla-3-who-will-win" ? renderBangla3WhoWillWinFaq() : poll.slug === "bigg-boss-bangla-3-grand-finale" ? renderBangla3FinaleFaq() : poll.slug === "bigg-boss-bangla-3-finalists" ? renderBangla3FinalistsFaq() : poll.slug === "bigg-boss-bangla-3-winner" ? renderBangla3WinnerFaq() : poll.slug === "bigg-boss-malayalam-8-winner-prediction" ? renderMalayalam8PredictionFaq() : poll.slug === "bigg-boss-malayalam-8-ticket-to-finale" ? renderMalayalam8TtfFaq() : poll.slug === "bigg-boss-malayalam-8-finale" ? renderMalayalam8FinaleFaq() : poll.slug === "bigg-boss-telugu-10-winner-prediction" ? renderTelugu10PredictionFaq() : poll.slug === "bigg-boss-telugu-10-top-5-contestants" ? renderTelugu10Top5Faq() : poll.slug === "bigg-boss-tamil-10-winner-prediction" ? renderTamil10PredictionFaq() : poll.slug === "bigg-boss-tamil-10-top-5-contestants" ? renderTamil10Top5Faq() : poll.slug === "bigg-boss-tamil-10-ticket-to-finale" ? renderTamil10TtfFaq() : poll.slug === "bigg-boss-kannada-13-voting" ? renderKannada13Faq() : poll.slug === "pinoy-big-brother-collab-3" ? renderPbb3HubFaq() : poll.slug === "pinoy-big-brother-collab-3-voting" ? renderPbb3VotingFaq() : poll.slug === "pinoy-big-brother-collab-3-contestants" ? renderPbb3ContestantsFaq() : poll.slug === "pinoy-big-brother-collab-3-evictions" ? renderPbb3EvictionsFaq() : poll.slug === "pinoy-big-brother-collab-3-winner-prediction" ? renderPbb3PredictionFaq() : poll.slug === "pinoy-big-brother-collab-3-voting-tally" ? renderPbb3TallyFaq() : poll.slug === "pinoy-big-brother-collab-3-nominations" ? renderPbb3NominationsFaq() : poll.slug === "pinoy-big-brother-collab-3-3rd-eviction" ? renderPbb3ThirdEvictionFaq() : poll.slug === "big-brother-vip-kosova-5" ? renderBbvk5HubFaq() : poll.slug === "big-brother-vip-kosova-5-voting" ? renderBbvk5VotingFaq() : poll.slug === "big-brother-vip-kosova-5-contestants" ? renderBbvk5ContestantsFaq() : poll.slug === "big-brother-vip-kosova-5-evictions" ? renderBbvk5EvictionsFaq() : poll.slug === "big-brother-vip-kosova-5-winner-prediction" ? renderBbvk5PredictionFaq() : poll.slug === "big-brother-vip-albania-6" ? renderBbva6HubFaq() : poll.slug === "big-brother-vip-albania-6-contestants" ? renderBbva6ContestantsFaq() : poll.slug === "big-brother-vip-albania-winners" ? renderBbva6WinnersFaq() : poll.slug === "gran-hermano-vip-9" ? renderGhvip9HubFaq() : poll.slug === "gran-hermano-vip-9-voting" ? renderGhvip9VotingFaq() : poll.slug === "gran-hermano-vip-9-contestants" ? renderGhvip9ContestantsFaq() : poll.slug === "gran-hermano-vip-9-evictions" ? renderGhvip9EvictionsFaq() : poll.slug === "gran-hermano-vip-9-winner-prediction" ? renderGhvip9PredictionFaq() : poll.slug === "big-brother-australia-17-winner" ? renderBbau17WinnerFaq() : poll.slug === "a-fazenda-18-voting" ? renderFazenda18VotingFaq() : poll.slug === "a-fazenda-18-winner-prediction" ? renderFazenda18PredictionFaq() : poll.slug === "big-brother-portugal-all-stars" ? renderBbptasHubFaq() : poll.slug === "big-brother-portugal-all-stars-winner-prediction" ? renderBbptasPredictionFaq() : poll.slug === "gran-hermano-uruguay-1-winner-prediction" ? renderGhuy1PredictionFaq() : poll.slug === "big-brother-mzansi-7" ? renderBbmzansi7Faq() : poll.slug === "american-idol-25-voting" ? renderAmidol25Faq() : poll.slug === "vidbir-2027-voting" ? renderVidbir27VotingFaq() : poll.slug === "vidbir-2027-contestants" ? renderVidbir27ContestantsFaq() : poll.slug === "gran-hermano-chile-3" ? renderGhcl3HubFaq() : poll.slug === "gran-hermano-chile-3-voting" ? renderGhcl3Faq() : poll.slug === "im-a-celebrity-26-winner" ? renderIac26Faq() : poll.slug === "the-voice-30-winner" ? renderVoice30Faq() : poll.slug === "strictly-come-dancing-24-winner-prediction" ? renderStrictly24Faq() : poll.slug === "big-brother-australia-winners" ? renderBbauwFaq() : poll.slug === "big-brother-portugal-winners" ? renderBbptwFaq() : poll.slug === "gran-hermano-uruguay-winners" ? renderGhuywFaq() : poll.slug === "big-brother-mzansi-winners" ? renderBbmzwFaq() : poll.slug === "big-brother-brasil-winners" ? renderBbbwFaq() : poll.slug === "big-brother-brasil-27" ? renderBbb27Faq() : poll.slug === "vidbir-2027" ? renderVidbir27HubFaq() : poll.slug === "mr-trot-4" ? renderMrtrot4Faq() : poll.slug === "dancing-with-the-stars-ireland-10-contestants" ? renderDwtsi10ContestantsFaq() : poll.slug === "dancing-with-the-stars-ireland-10" ? renderDwtsi10Faq() : poll.slug === "star-academy-14" ? renderSa14HubFaq() : poll.slug === "star-academy-14-winner-prediction" ? renderSa14GagnantFaq() : poll.slug === "star-academy-14-voting" ? renderSa14VotingFaq() : poll.slug === "star-academy-14-contestants" ? renderSa14ContestantsFaq() : poll.slug === "star-academy-14-eliminations" ? renderSa14EliminationsFaq() : poll.slug === "iifa-2027" ? renderIifa27HubFaq() : poll.slug === "iifa-2027-voting" ? renderIifa27VotingFaq() : poll.slug === "iifa-2027-winner-prediction" ? renderIifa27PredictionFaq() : poll.slug === "iifa-2027-nominees" ? renderIifa27NomineesFaq() : renderP768Faq(poll) || renderP664Faq(poll) || renderP652Faq(poll) || renderP649Faq(poll) || renderP641Faq(poll) || renderP625Faq(poll) || renderP620Faq(poll) || renderP618Faq(poll) || renderP613Faq(poll) || renderP611Faq(poll) || renderP702Faq(poll) || renderP610Faq(poll) || renderP606Faq(poll) || renderP602Faq(poll) || renderP599Faq(poll) || renderP593Faq(poll) || renderP600Faq(poll) || renderFaqSection(poll)}
   </div>
   `;
 }
