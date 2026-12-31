@@ -1707,3 +1707,13 @@ if(/species|animals|birds|fish|trees|flowers|hospitals/.test(slug)){
   var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fit,150);});
   window.addEventListener('load',fit);
 })();
+
+/* Pack784 reality pages pehle jaisa full stretch, no IN THIS GUIDE rail */
+(function(){try{
+ var slug=location.pathname;
+ var reality=!!document.querySelector('.bb-page')||/(bigg-boss|pinoy-big-brother|indian-idol|big-brother|reality-show|star-academy|the-traitors|love-island|survivor|masterchef|indian-idol)/i.test(slug);
+ if(!reality)return;
+ document.body.classList.add('vb-reality-full');
+ document.querySelectorAll('.toc-card,details.toc-mobile').forEach(function(el){el.remove();});
+ document.querySelectorAll('.vb-rail-layout').forEach(function(el){el.classList.remove('vb-rail-layout');});
+}catch(e){}})();
