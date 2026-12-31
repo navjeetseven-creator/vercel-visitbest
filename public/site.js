@@ -889,3 +889,12 @@
     table.querySelectorAll('td a').forEach(function(a){if(!a.title)a.title=a.textContent.trim()});
   });
 })();
+
+/* Pack 765: keep notes in the article column, never a sidebar-width cell. */
+(function(){document.querySelectorAll('.vb-notes').forEach(function(n){
+  var p=n.parentElement;
+  if(p&&(p.classList.contains('article-layout')||p.tagName==='ASIDE'||p.classList.contains('toc-card'))){
+    var art=document.querySelector('.article-layout>article,main article');
+    if(art)art.appendChild(n);
+  }
+});})();
