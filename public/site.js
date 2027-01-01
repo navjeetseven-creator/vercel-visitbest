@@ -2264,7 +2264,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
  document.querySelectorAll('td').forEach(function(td){if(td.children.length)return;var t=(td.textContent||'').trim().replace(/\s+/g,' ');var w=t.split(' ');if(w.length>=2&&w.length%2===0){var h=w.length/2;if(w.slice(0,h).join(' ')===w.slice(h).join(' '))td.textContent=w.slice(0,h).join(' ')}});
  // generic compare box context fix
  var slug=location.pathname;
- if(/actresses|women|youtubers|anime|cartoon|contestants/.test(slug)){document.querySelectorAll('p,div,section,aside').forEach(function(el){if(el.children.length<3&&/Compare .*phone, email/.test(el.textContent||'')){el.textContent=slug.includes('anime')?'Compare the shortlist side by side — official websites, library, price and subtitles, plus what to check before you subscribe.':'Compare the shortlist side by side — key details and photos, plus what to check before you choose.'}})}
+ if(/actresses|women|youtubers|anime|cartoon|contestants/.test(slug)){document.querySelectorAll('p,div,section,aside').forEach(function(el){if(el.children.length<3&&(el.textContent||'').trim().length<420&&/Compare .*phone, email/.test(el.textContent||'')){el.textContent=slug.includes('anime')?'Compare the shortlist side by side — official websites, library, price and subtitles, plus what to check before you subscribe.':'Compare the shortlist side by side — key details and photos, plus what to check before you choose.'}})}
  // Event India chips: real phone/email from card text, booking wording
  if(slug.includes('event-management-companies-in-india')){
   document.querySelectorAll('.vb798-card').forEach(function(card){var txt=card.textContent;var ph=txt.match(/(\+91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}/)||txt.match(/0\d{2,4}[\s-]?\d{6,8}/);var em=txt.match(/[\w.+-]+@[\w-]+\.[\w.]+/);var chips=card.querySelector('.vb798-chips');if(!chips)return;chips.querySelectorAll('span').forEach(function(s){if(ph&&/Phone: Not publicly listed/.test(s.textContent)){var a=document.createElement('a');a.href='tel:'+ph[0].replace(/[\s-]/g,'');a.textContent='📞 '+ph[0];s.replaceWith(a)}if(em&&/Email: Not publicly listed/.test(s.textContent)){var a2=document.createElement('a');a2.href='mailto:'+em[0];a2.textContent='✉️ '+em[0];s.replaceWith(a2)}})});
@@ -2314,3 +2314,37 @@ var last=cards[cards.length-1];before.forEach(function(e){last.after(e);last=e})
 main.querySelectorAll('section,div').forEach(function(e){if(!e.closest('.vb798-card')&&!e.textContent.trim()&&!e.querySelector('img,table'))e.remove()});
 console.log('vb801 removed outside images',removed,'company images under heading',kept,'name-bands',bands,'blocks moved below list',before.length)}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(run,60)});else setTimeout(run,60)})();
+
+/*802*/(function(){function run(){
+ var slug=location.pathname;
+ // compare/hero box: ONLY small elements, never containers
+ if(/actresses|women|youtubers|anime|cartoon|contestants/.test(slug)){
+  document.querySelectorAll('p,li,span,div').forEach(function(el){
+   var t=(el.textContent||'').trim();
+   if(t.length>20&&t.length<420&&el.children.length<4&&/phone, email/.test(t)){
+    el.textContent=slug.includes('anime')?'Compare the shortlist side by side — official websites, library, price and subtitles, plus what to check before you subscribe.':'Compare the shortlist side by side — key details and photos, plus what to check before you choose.';
+   }});
+ }
+ // blank ad gap: unfilled/empty ad containers, small text only
+ document.querySelectorAll('ins.adsbygoogle,.google-auto-placed,[class*="ad-slot"],[id*="ad-slot"]').forEach(function(el){
+  var r=el.getBoundingClientRect();
+  if(r.height>60&&!el.querySelector('iframe,img')&&(el.textContent||'').trim().length<80){el.style.display='none';el.style.minHeight='0';el.style.margin='0';el.style.padding='0'}
+ });
+ // Event India chips: landline/mobile + cfemail decode + mailto
+ if(slug.includes('event-management-companies-in-india')){
+  function cfDecode(hex){try{var k=parseInt(hex.substr(0,2),16),out='';for(var i=2;i<hex.length;i+=2)out+=String.fromCharCode(parseInt(hex.substr(i,2),16)^k);return out}catch(e){return ''}}
+  document.querySelectorAll('.vb798-card').forEach(function(card){
+   var txt=card.textContent;
+   var ph=txt.match(/\+91[\s-]?\d{2,5}[\s-]?\d{3,5}[\s-]?\d{4}/)||txt.match(/\+91[\s-]?[6-9]\d{4}[\s-]?\d{5}/)||txt.match(/0\d{2,4}[\s-]?\d{6,8}/);
+   var em=txt.match(/[\w.+-]+@[\w-]+\.[\w.]+/);
+   if(!em){var cf=card.querySelector('[data-cfemail]');if(cf){var d=cfDecode(cf.getAttribute('data-cfemail'));if(d.includes('@'))em=[d]}}
+   if(!em){var ml=card.querySelector('a[href^="mailto:"]');if(ml)em=[ml.getAttribute('href').slice(7)]}
+   var chips=card.querySelector('.vb798-chips');if(!chips)return;
+   chips.querySelectorAll('span').forEach(function(s){
+    if(ph&&/Phone: Not publicly listed/.test(s.textContent)){var a=document.createElement('a');a.href='tel:'+ph[0].replace(/[\s-]/g,'');a.textContent='📞 '+ph[0];s.replaceWith(a)}
+    if(em&&/Email: Not publicly listed/.test(s.textContent)){var a2=document.createElement('a');a2.href='mailto:'+em[0];a2.textContent='✉️ '+em[0];s.replaceWith(a2)}
+   });
+  });
+ }
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(run,500)});else setTimeout(run,500);setTimeout(run,2400)})();

@@ -1787,3 +1787,12 @@ body.vb801 article{padding-top:8px!important}body.vb801 article h1{margin:4px 0 
 body.vb801 .vb801-jump{display:flex;gap:8px;overflow-x:auto;padding:6px 0 10px}body.vb801 .vb801-jump a{flex:0 0 auto;background:#F2C230;color:#111512;padding:9px 12px;border-radius:999px;font-weight:700;text-decoration:none}
 body.vb801 .vb798-card{margin-top:12px!important}
 @media(max-width:768px){body.vb801 article{padding:8px 0!important}body.vb801 .vb801-band{font-size:18px;padding:15px 14px}body.vb801 .vb801-company-img{aspect-ratio:4/3}}
+
+/* Pack802 fix799 */
+html body main table.vb-quick-table{min-width:1280px!important}
+html body main table.vb-quick-table td.vb-c-phone,html body main table.vb-quick-table td.vb-c-phone a{white-space:nowrap!important;overflow-wrap:normal!important;overflow:visible!important;text-overflow:clip!important}
+html body main table.vb-quick-table td.vb-c-email,html body main table.vb-quick-table td.vb-c-website,html body main table.vb-quick-table td.vb-c-email a,html body main table.vb-quick-table td.vb-c-website a{white-space:normal!important;overflow-wrap:anywhere!important;word-break:break-all!important;overflow:visible!important;text-overflow:clip!important;max-width:none!important;display:block!important}
+html body main table.vb-quick-table td,html body main table.vb-quick-table th{padding:10px 12px!important}
+html body main aside a,html body main #vb-guide-rail a,html body main .vb-rail-proper a{display:block!important;padding:10px 14px!important;line-height:1.45!important}
+html body main article h1,html body main .vb-hero h1,html body main .hero h1{background:#07332B!important;color:#fff!important;padding:14px 18px!important;border-radius:14px!important}
+html body .vb-poll-card img,html body .poll-card img,html body table.vb-poll-table img{object-fit:contain!important;object-position:top center!important;background:#F3EFE2!important;max-height:280px!important;width:100%!important}
