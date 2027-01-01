@@ -2391,3 +2391,20 @@ console.log('vb804 outside images removed',removed,'company images under heading
 /* late + repeat: 766/787/794/799 ke setTimeout blocks ke baad bhi order qaim rahe */
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){run();[300,900,1800,3000].forEach(function(ms){setTimeout(run,ms)})});
 else{run();[300,900,1800,3000].forEach(function(ms){setTimeout(run,ms)})}})();
+
+/*806 Event India: intro/ad kabhi #1 se pehle nahi — server order ke upar
+  MutationObserver guard (auto-ad/poll/notes late ghuse to list ke neeche)*/
+(function(){if(!location.pathname.includes('event-management-companies-in-india'))return;
+document.body.classList.add('vb806');
+var SEL='.ad-placement,.vb798-poll,.vb798-notes,.vb-lede,.vb-about-list,.article-dek,.article-meta,.toc-mobile,.eyebrow,.vb-rich-top,.vb-design-notes,ins.adsbygoogle';
+function guard(){var main=document.querySelector('article')||document.querySelector('main');if(!main)return;
+var cards=[].slice.call(main.querySelectorAll('.vb798-card'));if(cards.length<10)return;
+var first=cards[0],last=cards[cards.length-1],moved=0;
+document.querySelectorAll(SEL).forEach(function(e){
+ if(e.closest('.vb798-card'))return;
+ var node=e.classList&&e.classList.contains('adsbygoogle')?(e.closest('.ad-placement')||e):e;
+ if(node===first||cards.indexOf(node)>-1)return;
+ if(node.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_FOLLOWING){last.after(node);last=node;moved++}});
+if(moved)console.log('vb806 intro/ad blocks below list',moved)}
+guard();[300,900,1800,3000,5000,8000].forEach(function(ms){setTimeout(guard,ms)});
+if('MutationObserver' in window){var t=null;new MutationObserver(function(){clearTimeout(t);t=setTimeout(guard,120)}).observe(document.body,{childList:true,subtree:true})}})();
