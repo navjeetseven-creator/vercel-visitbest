@@ -2279,3 +2279,38 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 document.querySelectorAll('img').forEach(function(i){for(var k in m)if(i.src.indexOf(k)>-1)i.src=i.src.replace(k,m[k])});
 var og={'pinoy-big-brother-zen-awards':'pinoy-big-brother-zen-awards-cover-v2.jpg','pinoy-big-brother-collab-3-voting-tally':'pinoy-big-brother-collab-3-voting-tally-cover-v2.jpg'};
 for(var s in og)if(location.pathname.indexOf(s)>-1)document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"]').forEach(function(x){x.content='https://visitbest.in/assets/bb-pbb-collab3/'+og[s]});})();
+/*801 amend: images ONLY under company heading; sab other blocks list ke baad; featured og v2*/
+(function(){if(!location.pathname.includes('event-management-companies-in-india'))return;
+document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"]').forEach(function(x){x.content='https://visitbest.in/assets/event801/event-management-companies-in-india-cover-v2.jpg'});
+function run(){document.body.classList.add('vb801');var main=document.querySelector('article')||document.querySelector('main');if(!main)return;
+var cards=[].slice.call(main.querySelectorAll('.vb798-card'));if(!cards.length)return;
+/* 1) card ke bahar ki SAARI images/figures/infographics delete (hero, Figure 1-5 visuals) */
+var removed=0;main.querySelectorAll('img,figure,picture').forEach(function(e){if(!e.closest('.vb798-card')){removed++;e.remove()}});
+main.querySelectorAll('figcaption').forEach(function(e){if(!e.closest('.vb798-card'))e.remove()});
+main.querySelectorAll('p').forEach(function(e){if(!e.closest('.vb798-card')&&/^\s*Figure\s+\d+\s*:/i.test(e.textContent))e.remove()});
+/* 2) har card: sirf EK image, seedha company heading (h3) ke niche; extra images delete; photo nahi to name-band heading ke niche */
+var kept=0,bands=0;
+cards.forEach(function(c,i){var h=c.querySelector('h3');if(!h)return;
+var figs=[].slice.call(c.querySelectorAll('figure'));var imgs=[].slice.call(c.querySelectorAll('img'));
+imgs.slice(1).forEach(function(e){var f=e.closest('figure');(f||e).remove()});
+var img=c.querySelector('img');
+if(img){var fig=img.closest('figure');var node=fig||img;node.classList.add('vb801-company-fig');img.classList.add('vb801-company-img');img.loading='lazy';h.after(node);kept++;
+var stale=c.querySelector('.vb801-band');if(stale)stale.remove();}
+else{if(!c.querySelector('.vb801-band')){var name=h.textContent.replace(/^#\d+ of 20/,'').trim();var b=document.createElement('div');b.className='vb801-band';b.innerHTML='<small>#'+(i+1)+' of 20 · Event management</small>'+name;h.after(b)}bands++}});
+/* 3) list immediate: H1 -> jump chips -> cards; baaki sab blocks (intro/poll/notes/tables/sections) list ke BAAD */
+var h1=main.querySelector('h1');
+var jump=main.querySelector('.vb801-jump');if(!jump){jump=document.createElement('nav');jump.className='vb801-jump';
+jump.innerHTML=cards.slice(0,8).map(function(c,i){var h=c.querySelector('h3');return '<a href="#vb801-'+i+'">#'+(i+1)+' '+(h?h.textContent.replace(/^#\d+ of 20/,'').split(' ').slice(0,2).join(' '):'')+'</a>'}).join('')}
+cards.forEach(function(c,i){c.id='vb801-'+i});
+if(h1){h1.after(jump);var anchor=jump;cards.forEach(function(c){anchor.after(c);anchor=c});
+/* list se pehle bacha har block uthakar list ke baad rakho (h1/jump/cards chhodkar) */
+var before=[];var n=main.firstChild;var seenH1=false;
+[].slice.call(main.childNodes).forEach(function(node){if(node===h1){seenH1=true;return}if(node===jump||cards.indexOf(node)>-1)return;
+if(node.nodeType===1&&!seenH1)before.push(node)});
+/* poll/notes jo main ke bahar prepend hue hon */
+['.vb798-poll','.vb798-notes'].forEach(function(sel){var e=document.querySelector(sel);if(e&&before.indexOf(e)<0&&cards.indexOf(e)<0)before.push(e)});
+var last=cards[cards.length-1];before.forEach(function(e){last.after(e);last=e});
+/* khaali sections saaf */
+main.querySelectorAll('section,div').forEach(function(e){if(!e.closest('.vb798-card')&&!e.textContent.trim()&&!e.querySelector('img,table'))e.remove()});
+console.log('vb801 removed outside images',removed,'company images under heading',kept,'name-bands',bands,'blocks moved below list',before.length)}}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(run,60)});else setTimeout(run,60)})();
