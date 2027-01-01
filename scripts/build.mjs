@@ -751,7 +751,7 @@ function renderPage({ title, description, canonical = "/", body, currentPath = "
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="${escapeHtml(robots)}"><meta property="og:type" content="website"><meta property="og:site_name" content="VisitBest"><meta property="og:url" content="${canonicalUrl}"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"><link rel="stylesheet" href="/site.css?v=804">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=804" defer></script></body></html>`;
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"><link rel="stylesheet" href="/site.css?v=806">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=806" defer></script></body></html>`;
 }
 
 function breadcrumbs(items) {
@@ -1142,6 +1142,27 @@ function vb788Category(slug) {
 }
 const VB788_NEW_CATEGORIES = ["Reality Shows","Bus Time Table","Event Management","Wedding","Astrologers","Spa & Wellness","Healthcare","Pharma","Digital Marketing","Home Services","Guest Post"];
 
+// Pack 806 (1 Jan 2027): Event India 804 rendered fail — intro+ad still
+// before #1. JS reorder akela kaafi nahi (server template dek/meta/figure/
+// notes/ad-intro prose se pehle rakhta tha, auto-ad baad me ghusta hai).
+// Server order: company segment (Rank #1 label + Wizcraft h3 .. Platinum
+// World section) sabse pehle, usse pehle ka intro/tables list ke neeche.
+function vb806EventOrder(html){
+  const out=String(html||"");
+  const first=out.search(/<h3\b[^>]*>[\s\S]{0,120}?Wizcraft/i);
+  if(first===-1)return out;
+  let start=first;
+  const rankP=out.slice(Math.max(0,first-400),first).search(/<p\b[^>]*>(?:(?!<\/p>)[\s\S])*?Rank\s*#1\b/i);
+  if(rankP!==-1)start=Math.max(0,first-400)+rankP;
+  const lastHeads=[...out.matchAll(/<h3\b[^>]*>[\s\S]{0,120}?Platinum World[\s\S]{0,80}?<\/h3>/gi)];
+  if(!lastHeads.length)return out;
+  const lastEnd=lastHeads[lastHeads.length-1].index+lastHeads[lastHeads.length-1][0].length;
+  const nextH2=out.slice(lastEnd).search(/<h2\b/i);
+  const segEnd=nextH2===-1?out.length:lastEnd+nextH2;
+  const head=out.slice(0,start), list=out.slice(start,segEnd), tail=out.slice(segEnd);
+  if(!head.trim())return out;
+  return list+'<section class="vb806-intro-below"><h2>About this list</h2>'+head+'</section>'+tail;
+}
 function renderArticle({ slug, title, summary, html, datePublished, dateModified, category, image, ogImage = null, canonical = urlFor(slug), type = "article" }) {
   category = vb788Category(slug) || category; // Pack 788 breadcrumb/pill family category
   const rich = vbRichBoxes(html, category, slug);
@@ -1154,7 +1175,13 @@ function renderArticle({ slug, title, summary, html, datePublished, dateModified
   const figureImage = image ? (typeof image === "string" ? { src: image } : image) : null;
   const figure = figureImage && figureImage.src ? `<figure class="article-figure"><img src="${figureImage.src}" alt="${escapeHtml(figureImage.alt || titleText)}" loading="eager" decoding="async">${figureImage.credit ? `<figcaption>${escapeHtml(figureImage.credit)}${figureImage.sourcePage ? ` · <a href="${figureImage.sourcePage}" rel="nofollow noopener" target="_blank">Image source</a>` : ""}</figcaption>` : ""}</figure>` : "";
   const related = renderRelated(relatedEntries(slug, category));
-  const body = `${breadcrumbs([{ href: categoryHref, label: category || "Guide" }, { label: titleText }])}<div class="article-layout vb794-layout">${renderToc(prepared.headings)}<article class="article-card"><p class="eyebrow">${escapeHtml(category || "VisitBest")} guide</p><h1 class="article-title">${escapeHtml(titleText)}</h1><p class="article-dek">${escapeHtml(description)}</p>${meta}${renderMobileToc(prepared.headings)}${figure}${rich.top}${vbDesignNotes(prepared.html, category, slug)}${renderAdBanner("intro")}<div class="prose">${prepared.html}</div>${rich.bottom}${vbClosingCta()}${renderAdBanner("outro")}${renderAuthor()}${related}</article></div>`;
+  // Pack 806: Event India server order — H1 ke turant baad list (#1 first
+  // screen), intro/dek/meta/toc/notes/ad sab list ke neeche, body figure
+  // nahi (featured sirf og cover-v2, 801 rule).
+  const isEventIndia806 = slug === "event-management-companies-in-india";
+  const body = isEventIndia806
+    ? `${breadcrumbs([{ href: categoryHref, label: category || "Guide" }, { label: titleText }])}<div class="article-layout vb794-layout">${renderToc(prepared.headings)}<article class="article-card vb806-article"><h1 class="article-title">${escapeHtml(titleText)}</h1><div class="prose">${vb806EventOrder(prepared.html)}</div><p class="article-dek">${escapeHtml(description)}</p>${meta}${renderMobileToc(prepared.headings)}${rich.top}${vbDesignNotes(prepared.html, category, slug)}${renderAdBanner("intro")}${rich.bottom}${vbClosingCta()}${renderAdBanner("outro")}${renderAuthor()}${related}</article></div>`
+    : `${breadcrumbs([{ href: categoryHref, label: category || "Guide" }, { label: titleText }])}<div class="article-layout vb794-layout">${renderToc(prepared.headings)}<article class="article-card"><p class="eyebrow">${escapeHtml(category || "VisitBest")} guide</p><h1 class="article-title">${escapeHtml(titleText)}</h1><p class="article-dek">${escapeHtml(description)}</p>${meta}${renderMobileToc(prepared.headings)}${figure}${rich.top}${vbDesignNotes(prepared.html, category, slug)}${renderAdBanner("intro")}<div class="prose">${prepared.html}</div>${rich.bottom}${vbClosingCta()}${renderAdBanner("outro")}${renderAuthor()}${related}</article></div>`;
   return renderPage({ title: titleText, description, canonical, currentPath: canonical, body, schema: articleSchema, image, ogImage });
 }
 
@@ -2446,7 +2473,7 @@ for (const slug of ["construction-companies-in-chandigarh","construction-compani
   const f = path.join(distDir, slug, "index.html");
   try {
     let h = await fs.readFile(f, "utf8");
-    h = h.replaceAll('href="/site.css"', 'href="/site.css?v=804"').replaceAll('src="/site.js"', 'src="/site.js?v=804"');
+    h = h.replaceAll('href="/site.css"', 'href="/site.css?v=806"').replaceAll('src="/site.js"', 'src="/site.js?v=806"');
     h = h.replace('<div class="article-layout">', '<div class="article-layout vb794-layout vb795-static">');
     h = h.replace('<aside class="article-sidebar">', '<aside id="vb-guide-rail" class="article-sidebar toc-card vb794-rail vb795-rail">');
     await fs.writeFile(f, h);
