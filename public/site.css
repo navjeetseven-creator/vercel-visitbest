@@ -1689,3 +1689,53 @@ table td a[href^="mailto:"],table td a[href^="http"]{word-break:break-all;text-o
 .bb-table-avatar{width:72px!important;height:90px!important;min-width:72px;overflow:hidden;border-radius:10px}
 html,body{overflow-x:hidden}
 img{max-width:100%}
+
+/* Pack797 mobile full-screen (owner 1 Jan: mobile right side bahut space).
+   Root: base .article-layout/.vb-rail-layout 272px+1fr unconditional rules
+   (977/990/1112) + vb792/vb794/vb795 variants; mobile overrides missed
+   some families (vb795-static no reset, article grid-column:2 retained),
+   content squeezed ek column me, right side khaali. Fix: <=1099 sab
+   layouts single column full width, koi reserved sidebar column nahi. */
+@media(max-width:1099px){
+ html,body{overflow-x:hidden!important;max-width:100%!important}
+ html body .container,html body .header-inner,html body .footer-inner,html body main>.container{width:100%!important;max-width:100%!important;margin-left:0!important;margin-right:0!important;padding-left:16px!important;padding-right:16px!important;box-sizing:border-box!important}
+ html body main{width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+ html body .article-layout,html body .vb-rail-layout,html body .container.vb-rail-layout,html body .vb792-layout,html body .vb794-layout,html body .vb795-static,html body.vb-reality-full .article-layout,html body .prose .article-layout{display:block!important;grid-template-columns:minmax(0,1fr)!important;column-gap:0!important;gap:0!important;width:100%!important;max-width:100%!important;margin-left:0!important;margin-right:0!important;padding-left:0!important;padding-right:0!important;box-sizing:border-box!important}
+ html body .article-layout>*,html body .vb-rail-layout>*,html body .vb792-layout>*,html body .vb794-layout>*,html body .vb795-static>*{grid-column:1!important;grid-row:auto!important;width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important}
+ html body .article-layout>article,html body article,html body .article-card,html body .prose{width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important}
+ html body .prose p,html body main p{max-width:100%!important}
+ html body .toc-card,html body #vb-guide-rail,html body .vb795-rail,html body .article-sidebar{display:none!important}
+ html body details.toc-mobile{display:block!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+ html body .page-intro,html body .hero,html body .section{width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+ html body img,html body iframe,html body video,html body ins{max-width:100%!important}
+ html body .vb-quick-wrap,html body .vb-quick-topscroll,html body .edu-table-wrap,html body .edu-quick-table-wrap,html body figure.wp-block-table,html body .table-wrap,html body .vb-table-wrap{overflow-x:auto!important;overflow-y:hidden!important;max-width:100%!important;width:100%!important;box-sizing:border-box!important;-webkit-overflow-scrolling:touch}
+ html body table{max-width:100%!important}
+}
+
+/* Pack797b full mobile optimization all families (owner: fix mobile
+   optimize overall site). <=768 phone rules on top of <=1099 full-width. */
+@media(max-width:768px){
+ html body{font-size:16px!important;line-height:1.55!important}
+ html body h1,html body .article-title,html body .hero h1,html body .page-intro h1{font-size:clamp(1.7rem,7.5vw,2.3rem)!important;line-height:1.12!important;max-width:100%!important}
+ html body h2{font-size:clamp(1.35rem,6vw,1.8rem)!important;line-height:1.2!important}
+ html body h3{font-size:1.15rem!important}
+ html body .hero,html body .page-intro,html body .section,html body .article-card{padding:18px 16px!important;margin-left:0!important;margin-right:0!important;border-radius:14px!important}
+ html body .header-inner{min-height:56px!important;gap:.5rem!important}
+ html body .primary-nav a,html body .menu-toggle,html body button,html body .button,html body input[type=submit]{min-height:44px!important}
+ html body .button,html body button{padding:.65rem 1rem!important}
+ html body a{min-height:0}
+ html body .card-grid,html body .category-grid,html body .vb-guide-grid,html body .directory-strip,html body .vb-notes,html body .vb-choose-grid,html body .bus-type-grid,html body .vb-bus-stats{grid-template-columns:minmax(0,1fr)!important;gap:.8rem!important}
+ html body .vb-notes>.vb-note,html body .card,html body .category-card{width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+ html body .vb-poll-options,html body .poll-options,html body .bb-poll-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:.8rem!important}
+ html body .vb-poll-card,html body .poll-card{width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+ html body .vb-poll-card img,html body .poll-card img{width:100%!important;height:auto!important;object-fit:cover!important}
+ html body .vb-quick-card{padding:16px!important}
+ html body .vb-meta-chips{gap:6px!important;padding:10px!important}
+ html body figure,html body .vb-frame,html body .article-figure{width:100%!important;max-width:100%!important;margin-left:0!important;margin-right:0!important;box-sizing:border-box!important}
+ html body img{height:auto!important}
+ html body .breadcrumbs{flex-wrap:wrap!important;row-gap:6px!important}
+ html body .archive-toolbar{flex-direction:column!important;align-items:stretch!important}
+ html body .archive-toolbar form,html body .archive-toolbar input{width:100%!important;box-sizing:border-box!important}
+ html body input,html body select,html body textarea{font-size:16px!important;max-width:100%!important;box-sizing:border-box!important}
+ html body .pagination a,html body .pagination span{min-width:44px!important;min-height:44px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
+}
