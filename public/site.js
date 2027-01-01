@@ -2408,3 +2408,65 @@ document.querySelectorAll(SEL).forEach(function(e){
 if(moved)console.log('vb806 intro/ad blocks below list',moved)}
 guard();[300,900,1800,3000,5000,8000].forEach(function(ms){setTimeout(guard,ms)});
 if('MutationObserver' in window){var t=null;new MutationObserver(function(){clearTimeout(t);t=setTimeout(guard,120)}).observe(document.body,{childList:true,subtree:true})}})();
+
+/* Pack 809 shayari redo (owner order: purani images hatao, Instagram high-liked
+   shayari ki own 9:16 text posters). Slug-gated sirf 2 pages. Poll/debate touch nahi. */
+(function(){
+var DATA={
+"punjabi-motivational-shayari-on-life":{title:"Punjabi Motivational Shayari on Life: Most-Liked Instagram Shayari with Meaning",cards:[
+{img:"motivational-markus-9x16.jpg",handle:"@markus1991316",likes:"16,756",url:"https://www.instagram.com/reel/DbVXKl4NZWI/",alt:"ਦੋਗਲੇ ਬਣ ਕੇ ਕਿਸੇ ਨੂੰ ਖੁਸ਼ ਕਰਨ ਦਾ ਸ਼ੌਕ ਨਹੀਂ",text:"ਦੋਗਲੇ ਬਣ ਕੇ ਕਿਸੇ ਨੂੰ\nਖੁਸ਼ ਕਰਨ ਦਾ ਸ਼ੌਕ ਨਹੀਂ...\n\nਨਾ ਡਰਾਮੇ ਕਰਦੇ ਹਾਂ,\nਨਾ ਚਿਹਰੇ ਬਦਲਦੇ ਹਾਂ...\n\nਜੋ ਵੀ ਹਾਂ,\nਸ਼ਰੇਆਮ ਹਾਂ।",meaning:"The writer refuses to be two-faced just to please people. No drama, no changing faces for anyone — whatever I am, I am openly and honestly."},
+{img:"motivational-kajal-9x16.jpg",handle:"@shayaribykajal",likes:"5,189",url:"https://www.instagram.com/reel/DbWDX5nPctv/",alt:"ਕਦੇ-ਕਦੇ ਇੰਨੀ ਥੱਕ ਜਾਂਦੀ ਹਾਂ",text:"ਕਦੇ-ਕਦੇ ਇੰਨੀ ਥੱਕ ਜਾਂਦੀ ਹਾਂ ਕਿ ਲੱਗਦਾ ਹੈ ਹੁਣ ਹੋਰ ਨਹੀਂ ਹੋ ਪਾਵੇਗਾ।\nਪਰ ਫਿਰ ਯਾਦ ਆਉਂਦਾ ਹੈ ਕਿ ਜੇ ਅੱਜ ਹਾਰ ਮੰਨ ਲਈ, ਤਾਂ ਸ਼ਾਇਦ ਜ਼ਿੰਦਗੀ ਭਰ ਪਛਤਾਉਣਾ ਪਵੇਗਾ।\nਇਸ ਲਈ ਅੱਥਰੂ ਪੂੰਝ ਕੇ ਫਿਰ ਤੋਂ ਚੱਲ ਪੈਂਦੀ ਹਾਂ...\nਕਿਉਂਕਿ ਅਜੇ ਮੈਨੂੰ ਬਹੁਤ ਦੂਰ ਜਾਣਾ ਹੈ, ਅਤੇ ਇੱਕ ਦਿਨ ਆਪਣੀ ਮਾਂ ਨੂੰ ਉਹ ਜ਼ਿੰਦਗੀ ਦੇਣੀ ਹੈ, ਜਿਸਦਾ ਉਹਨਾਂ ਨੇ ਹਮੇਸ਼ਾ ਸੁਪਨਾ ਦੇਖਿਆ ਸੀ।",meaning:"Exhaustion makes her feel she cannot go on, but giving up today could mean a lifetime of regret. So she wipes her tears and walks again — she still has far to go, and one day she wants to give her mother the life she always dreamed of."},
+{img:"motivational-mallwa-9x16.jpg",handle:"@mallwabeltt",likes:"4,079",url:"https://www.instagram.com/reel/DdlbRSSKJam/",alt:"ਬੜੇ ਰੋਸੇ ਰੱਖੇ ਜ਼ਿੰਦਗੀ ਨਾਲ",text:"ਬੜੇ ਰੋਸੇ ਰੱਖੇ ਜ਼ਿੰਦਗੀ ਨਾਲ\nਆਖਿਰ ਸਬਰ ਨਾਲ ਵਾਹ ਪਿਆ\nਹੁਣ ਸਕੂਨ ਨਾਲ ਦਿਨ ਲੰਘਦੇ\nਪਰਾਂ ਕੱਲਾ-ਕੱਲਾ ਉਹ ਚਾਅ ਪਿਆ\nਠੀਕ ਆ ਚੰਗਾ ਰੋਟੀ-ਪਾਣੀ ਵੇ\nਹੱਥ-ਪੈਰ ਵੀ ਕੋਈ ਟੁੱਟਿਆ ਨਹੀਂ\nਇਹਦੇ ਵਿੱਚ ਲੇਖਾਂ ਦਾ ਦੋਸ਼ ਕੀ\nਜੇ ਮੈਂ ਹੀ ਟੈਮ ਨਾਲ ਉੱਠਿਆ ਨਹੀਂ\nਮੇਰਾ ਨਰਮ ਸੁਭਾਅ ਤੇ ਭੋਲਾਪਣ\nਚੜ੍ਹ ਦੁਨੀਆਦਾਰੀ ਦੀ ਭੇਟ ਗਿਆ\nਬੜੇ ਖ਼ਾਬ ਸੀ ਉੱਚਾ ਉੱਡਣ ਦੇ\nਹੁਣ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਨੇ ਲਪੇਟ ਲਿਆ",meaning:"After long complaints against life, patience finally brought peace, though old joys now feel distant. Food, health and limbs are fine — fate is not to blame if he himself did not rise in time. His soft, innocent nature was sacrificed to worldliness, and responsibilities have wrapped up his dreams of flying high."},
+{img:"motivational-sony-9x16.jpg",handle:"@sonypabllo_6",likes:"2,892",url:"https://www.instagram.com/reel/DOs7grFAVuF/",alt:"ਖੁਸ਼ੀਆਂ ਭਾਵੇਂ ਨਿੱਕੀਆਂ ਨੇ",text:"ਖੁਸ਼ੀਆਂ ਭਾਵੇਂ ਨਿੱਕੀਆਂ ਨੇ\nਪਰ ਅਸੀਂ ਏਹ ਆਪ ਕਮਾਈਆਂ ਨੇ\nਕਿੰਜ ਜੀਣਾ ਇਸ ਜੱਗ ਤੇ ਸੱਜਣਾ\nਇਹ ਅਕਲਾਂ ਸਾਨੂੰ ਠੋਕਰਾਂ ਖਾ ਕੇ ਆਈਆਂ ਨੇ",meaning:"Our happiness may be small, but we earned it ourselves. And how to live in this world, friend — that wisdom came to us only after taking hard knocks."}
+]},
+"punjabi-sad-shayari":{title:"Punjabi Sad Shayari: Most-Liked Instagram Shayari with Meaning",cards:[
+{img:"sad-kaurjatti-9x16.jpg",handle:"@official_kaurjatti__786",likes:"12,292",url:"https://www.instagram.com/reel/DJ3DagWzEmq/",alt:"ਬੇਗਾਨਿਆਂ ਦੀ ਦਿੱਤੀ ਅਕਲ ਤੇ ਆਪਣਿਆਂ ਦੇ ਦਿੱਤੇ ਦੁੱਖ",text:"ਬੇਗਾਨਿਆਂ ਦੀ ਦਿੱਤੀ ਅਕਲ ਤੇ\nਆਪਣਿਆਂ ਦੇ ਦਿੱਤੇ ਦੁੱਖ\nਬੰਦੇ ਨੂੰ ਸਾਰੀ ਜ਼ਿੰਦਗੀ\nਯਾਦ ਰਹਿੰਦੇ ਨੇ",meaning:"The wisdom given by strangers and the pain given by one's own people — a person remembers both for the whole of life."},
+{img:"sad-teri-rooh-9x16.jpg",handle:"@teri_rooh_.11",likes:"5,463",url:"https://www.instagram.com/reel/DbhhobOT-Av/",alt:"ਨਰਮ ਜਿਹਾ ਸੁਭਾਅ ਸੀ ਮੇਰਾ",text:"ਨਰਮ ਜਿਹਾ ਸੁਭਾਅ ਸੀ ਮੇਰਾ\nਤੇ ਰੱਬ ਨੇ ਪੱਥਰ ਬਣਾਉਣ ਚ\nਕੋਈ ਕਸਰ ਨੀ ਛੱਡੀ\n\nਜਿਸ ਹਿਸਾਬ ਨਾਲ ਮੇਰੇ ਦਿਨ\nਚਲ ਰਹੇ ਨੇ\n\nਮੈਨੂੰ ਲੱਗਦਾ ਰੱਬ ਦਾ ਏਹੋ ਕਹਿਣਾ\nਆਵਦਾ ਆਪੇ ਦੇਖ ਮੇਰੇ ਅੱਗੇ\nਝੋਲੀ ਨਾ ਅੱਡੀ",meaning:"My nature was soft, and God left no stone unturned in making me hard as stone. The way my days are going, it feels like God is saying: look after yourself, do not spread your begging bowl before me."},
+{img:"sad-sandeep-9x16.jpg",handle:"@_its_sandeep12",likes:"4,375",url:"https://www.instagram.com/reel/Dbfe8LhTzQf/",alt:"ਜੇ ਕਰਾਂ ਉਸਦੇ ਮੁਖੜੇ ਦੀ ਤਾਰੀਫ਼",text:"ਜੇ ਕਰਾਂ ਉਸਦੇ ਮੁਖੜੇ ਦੀ ਤਾਰੀਫ਼,\nਤਾਂ ਸਮੁੰਦਰ ਵੀ ਸਮੁੰਦਰ 'ਚ ਡੁੱਬ ਜਾਵੇ...\nਜੇ ਕਰਾਂ ਉਸਦੇ ਬੁੱਲ੍ਹਾਂ ਦੀ ਤਾਰੀਫ਼,\nਤਾਂ ਸ਼ਿਵ ਵੀ ਸ਼ਾਇਰੀ ਲਿਖਣਾ ਭੁੱਲ ਜਾਵੇ...\nਜੇ ਕਰਾਂ ਤਾਰੀਫ਼ ਉਸਦੀ ਸਾਦਗੀ ਦੀ,\nਤਾਂ ਖੁਦ ਇਸ਼ਕ ਵੀ ਉਸਦਾ ਹੋ ਜਾਵੇ...\nਕੁਝ ਅਜਿਹੀ ਹੈ ਹੀਰ ਮੇਰੀ,\nਦੱਸੋ ਕੋਈ ਉਸਨੂੰ ਕਿੱਦਾਂ ਭੁੱਲ ਜਾਵੇ!",meaning:"If I praise her face, even the ocean would drown in itself; if I praise her lips, even Shiv would forget how to write poetry. If I praise her simplicity, love itself would become hers — such is my Heer, tell me, how could anyone forget her?"}
+]}};
+var slug=null;for(var k in DATA){if(location.pathname.indexOf(k)>-1)slug=k}
+if(!slug)return;
+var page=DATA[slug],busy=false;
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+function cardsHtml(){
+ return '<h2>Most-liked Punjabi shayari from Instagram</h2><p>Each shayari is credited to its Instagram creator with a link to the original post. The poster carries the same exact lines given below in copyable text.</p><div class="vb809-grid">'+page.cards.map(function(c){
+  return '<article class="vb809-card"><figure class="vb809-frame"><img class="vb809-poster" src="/assets/shayari-809/'+c.img+'" alt="'+esc(c.alt)+'" width="1080" height="1920" loading="lazy" decoding="async"></figure>'
+  +'<p class="vb809-text" lang="pa">'+esc(c.text)+'</p>'
+  +'<p class="vb809-meaning"><strong>Meaning:</strong> '+esc(c.meaning)+'</p>'
+  +'<p class="vb809-source">Via Instagram '+esc(c.handle)+' · '+esc(c.likes)+' likes · <a href="'+c.url+'" target="_blank" rel="noopener nofollow">Original post</a></p></article>';
+ }).join("")+'</div>';
+}
+function clean(){
+ if(busy)return;busy=true;
+ try{
+  document.body.classList.add("vb809");
+  if(document.title!==page.title)document.title=page.title;
+  var h1=document.querySelector("h1.article-title")||document.querySelector("h1");
+  if(h1&&h1.textContent.trim()!==page.title)h1.textContent=page.title;
+  ["og:title","twitter:title"].forEach(function(p){
+   var m=document.querySelector('meta[property="'+p+'"],meta[name="'+p+'"]');
+   if(m&&m.getAttribute("content")!==page.title)m.setAttribute("content",page.title);});
+  /* listing/detail (brand-guide) ki jagah naye cards, sirf ek baar */
+  if(!document.querySelector(".vb809-section")){
+   var host=document.querySelector("section.brand-guide")||document.querySelector(".brand-guide");
+   if(host){host.classList.add("vb809-section");host.innerHTML=cardsHtml();}
+  }
+  /* purane theme table sections (At a glance / Shortlist) hatao */
+  document.querySelectorAll("section.content-section").forEach(function(s){
+   if(s.classList.contains("vb809-section")||s.classList.contains("faq"))return;
+   var h=s.querySelector("h2");if(!h)return;
+   var t=h.textContent.trim();
+   if(t==="At a glance"||t.indexOf("Shortlist and comparison")===0)s.remove();
+  });
+  /* purani saari images hatao — logo aur naye posters chhodkar */
+  document.querySelectorAll("img").forEach(function(im){
+   if(im.classList.contains("brand-logo")||im.classList.contains("vb809-poster"))return;
+   var wrap=im.closest("figure,.card-media");
+   if(wrap)wrap.remove();else im.remove();
+  });
+ }finally{busy=false}
+}
+clean();
+[300,900,1800,3000,5000,8000].forEach(function(ms){setTimeout(clean,ms)});
+if("MutationObserver" in window){var t=null;new MutationObserver(function(){clearTimeout(t);t=setTimeout(clean,120)}).observe(document.body,{childList:true,subtree:true})}
+})();

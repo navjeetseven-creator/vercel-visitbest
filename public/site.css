@@ -1813,3 +1813,16 @@ body.vb806 article.article-card>.prose{order:-2}
 body.vb806 article.article-card>.vb798-card{order:-1}
 body.vb806 .vb806-intro-below{margin-top:28px}
 body.vb806 .vb798-card:first-of-type{margin-top:0!important}
+
+/* Pack 809 shayari redo: 9:16 poster cards, slug-gated by JS body.vb809 */
+body.vb809 .vb809-section{width:100%;max-width:none;padding:clamp(16px,3vw,40px);box-sizing:border-box}
+body.vb809 .vb809-grid{display:grid;grid-template-columns:1fr;gap:28px;width:100%}
+@media(min-width:900px){body.vb809 .vb809-grid{grid-template-columns:1fr 1fr}}
+body.vb809 .vb809-card{background:var(--surface,#fff);border:1px solid rgba(0,0,0,.12);border-radius:20px;padding:clamp(14px,2vw,24px);box-sizing:border-box;overflow:hidden}
+body.vb809 .vb809-frame{margin:0 auto 16px;max-width:520px;border-radius:16px;overflow:hidden;border:3px solid #14532d;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+body.vb809 .vb809-frame img.vb809-poster{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+body.vb809 .vb809-text{white-space:pre-line;font-size:1.12rem;line-height:1.75;text-align:center;margin:0 0 14px;user-select:text}
+body.vb809 .vb809-meaning{font-size:.98rem;line-height:1.65;margin:0 0 12px}
+body.vb809 .vb809-meaning strong{color:#14532d}
+body.vb809 .vb809-source{font-size:.9rem;margin:0;text-align:center}
+body.vb809 .vb809-source a{color:#14532d;font-weight:600}
