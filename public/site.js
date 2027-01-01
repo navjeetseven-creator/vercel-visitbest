@@ -2409,6 +2409,43 @@ if(moved)console.log('vb806 intro/ad blocks below list',moved)}
 guard();[300,900,1800,3000,5000,8000].forEach(function(ms){setTimeout(guard,ms)});
 if('MutationObserver' in window){var t=null;new MutationObserver(function(){clearTimeout(t);t=setTimeout(guard,120)}).observe(document.body,{childList:true,subtree:true})}})();
 
+/* Pack807 (805 table delta rebase on main b9d1220): har wide table ke upar visible synced scrollbar (desktop+mobile).
+   Existing vb-quick-topscroll/vb-topscroll wali tables skip (duplicate nahi). */
+(function(){try{
+ function init(){
+  document.querySelectorAll('main table').forEach(function(t){
+   if(t.closest('.vb-poll,.poll-options,.bb-poll'))return;
+   var cols=t.rows[0]?t.rows[0].cells.length:0;
+   if(cols>=4)t.classList.add('vb807-wide');
+   var wrap=t.closest('.vb-quick-wrap,.table-scroll,.table-wrap,.vb-comp-wrap,.vb710-tablewrap,.edu-table-wrap,.edu-quick-table-wrap,.vb807-wrap,div[class$="-table-wrap"]');
+   if(!wrap){
+     if(cols<3)return;
+     wrap=document.createElement('div');wrap.className='vb807-wrap';
+     t.parentNode.insertBefore(wrap,t);wrap.appendChild(t);
+   }
+   if(wrap.classList.contains('vb-quick-wrap')||wrap.classList.contains('edu-table-wrap')||wrap.classList.contains('edu-quick-table-wrap'))return; /* inpar existing topscroll hai, duplicate nahi */
+   var prev=wrap.previousElementSibling;
+   if(prev&&(prev.classList.contains('vb-quick-topscroll')||prev.classList.contains('vb-topscroll')||prev.classList.contains('vb807-topscroll')))return;
+   var top=document.createElement('div');top.className='vb807-topscroll';top.setAttribute('aria-hidden','true');
+   top.innerHTML='<div style="height:1px"></div>';
+   wrap.parentNode.insertBefore(top,wrap);
+   function size(){
+     var w=Math.max(t.scrollWidth,wrap.scrollWidth);
+     top.firstChild.style.width=w+'px';
+     top.style.display=(w>wrap.clientWidth+4)?'block':'none';
+   }
+   var lock=false;
+   top.addEventListener('scroll',function(){if(lock)return;lock=true;wrap.scrollLeft=top.scrollLeft;lock=false;});
+   wrap.addEventListener('scroll',function(){if(lock)return;lock=true;top.scrollLeft=wrap.scrollLeft;lock=false;});
+   size();setTimeout(size,400);setTimeout(size,1200);
+   window.addEventListener('resize',size);
+  });
+ }
+ if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
+ setTimeout(init,800);
+}catch(e){}})();
+
+/* Pack 809 shayari (live main retain) */
 /* Pack 809 shayari redo (owner order: purani images hatao, Instagram high-liked
    shayari ki own 9:16 text posters). Slug-gated sirf 2 pages. Poll/debate touch nahi. */
 (function(){

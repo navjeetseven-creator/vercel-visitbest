@@ -1814,6 +1814,67 @@ body.vb806 article.article-card>.vb798-card{order:-1}
 body.vb806 .vb806-intro-below{margin-top:28px}
 body.vb806 .vb798-card:first-of-type{margin-top:0!important}
 
+/* Pack807 (805 table delta rebase on main b9d1220) universal table top scrollbar + column width (owner 1 Jan:
+   har wide table ke upar visible scroll, left-right scroll se saare
+   columns dikhen, desktop+mobile dono). Pehle topscroll sirf
+   vb-quick-wrap + edu tables par tha; .table-scroll/.table-wrap/
+   .vb-comp-wrap/.vb710-tablewrap/figure/bare tables par missing tha. */
+html body .vb807-topscroll{display:block;height:18px!important;overflow-x:auto!important;overflow-y:hidden!important;max-width:100%!important;width:100%!important;box-sizing:border-box!important;margin:1.25rem 0 0!important;border:2px solid #07332B!important;border-bottom:0!important;border-radius:16px 16px 0 0!important;background:#EAF0E8!important;-webkit-overflow-scrolling:touch;scrollbar-width:auto;scrollbar-color:#07332B #EAF0E8}
+html body .vb807-topscroll::-webkit-scrollbar{height:14px}
+html body .vb807-topscroll::-webkit-scrollbar-track{background:#EAF0E8;border-radius:8px}
+html body .vb807-topscroll::-webkit-scrollbar-thumb{background:#07332B;border-radius:8px;border:2px solid #EAF0E8}
+html body .vb807-topscroll>div{height:1px}
+html body .vb807-wrap{overflow-x:auto!important;overflow-y:hidden!important;max-width:100%!important;width:100%!important;box-sizing:border-box!important;-webkit-overflow-scrolling:touch;scrollbar-width:auto;scrollbar-color:#07332B #EAF0E8}
+html body .vb807-wrap::-webkit-scrollbar,html body .table-scroll::-webkit-scrollbar,html body .table-wrap::-webkit-scrollbar,html body .vb-comp-wrap::-webkit-scrollbar,html body .vb710-tablewrap::-webkit-scrollbar{height:14px}
+html body .vb807-wrap::-webkit-scrollbar-thumb,html body .table-scroll::-webkit-scrollbar-thumb,html body .table-wrap::-webkit-scrollbar-thumb,html body .vb-comp-wrap::-webkit-scrollbar-thumb,html body .vb710-tablewrap::-webkit-scrollbar-thumb{background:#07332B;border-radius:8px;border:2px solid #EAF0E8}
+html body .vb807-wrap::-webkit-scrollbar-track,html body .table-scroll::-webkit-scrollbar-track,html body .table-wrap::-webkit-scrollbar-track,html body .vb-comp-wrap::-webkit-scrollbar-track,html body .vb710-tablewrap::-webkit-scrollbar-track{background:#EAF0E8}
+/* wrapped wide table mobile par crush na ho: wrapper scroll kare, page nahi */
+html body .vb807-wrap>table,html body .table-scroll>table,html body .table-wrap>table,html body .vb-comp-wrap>table,html body .vb710-tablewrap>table,html body figure.wp-block-table table{max-width:none!important}
+html body table.vb807-wide td,html body table.vb807-wide th{min-width:118px;word-break:normal!important;overflow-wrap:break-word!important}
+html body table.vb807-wide td:first-child,html body table.vb807-wide th:first-child{min-width:52px}
+html body main table td a[href^="tel:"]{white-space:nowrap!important;word-break:keep-all!important;overflow-wrap:normal!important}
+@media(max-width:1099px){
+ html body .vb807-topscroll{height:20px!important}
+ html body table.vb807-wide td,html body table.vb807-wide th{min-width:112px;padding:9px 10px!important}
+}
+
+/* Pack808 full stretch all content desktop+mobile, no side empty (owner 1 Jan).
+   Root: --max:1280 container/header + article-layout min(1280) + prose 1120
+   bade desktop par dono side khaali chhodte the. Ab har family edge-to-edge
+   sirf chhota gutter; directory rail retained, reality no-sidebar retained. */
+:root{--max:none!important}
+html,body{width:100%!important;max-width:100%!important;overflow-x:clip!important}
+html body .container,html body .header-inner,html body main,html body .site-footer .container,html body footer .container{width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;padding-left:clamp(14px,2vw,32px)!important;padding-right:clamp(14px,2vw,32px)!important;box-sizing:border-box!important}
+html body main .article-layout,html body main .article-layout:has(.vb-quick-wrap),html body main .container.vb-rail-layout{width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;padding-left:0!important;padding-right:0!important;box-sizing:border-box!important}
+html body main article,html body main article.prose,html body main .article-body,html body main .article-card,html body main .prose,html body main .bb-page,html body main .hero,html body main .page-intro,html body main .section{width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;box-sizing:border-box!important}
+html body main .article-title,html body main .article-dek,html body main .hero h1,html body main .hero p,html body main .page-intro h1,html body main .page-intro p,html body main .section-heading p{max-width:none!important}
+html body main .vb-quick-wrap,html body main .vb807-wrap,html body main .table-scroll,html body main .table-wrap,html body main table{max-width:100%!important}
+html body main img,html body main figure{max-width:100%!important}
+@media(max-width:1099px){
+ html body .container,html body .header-inner,html body main{padding-left:14px!important;padding-right:14px!important}
+ html body main .article-layout,html body main .container.vb-rail-layout{grid-template-columns:minmax(0,1fr)!important}
+ html body main article{grid-column:1!important}
+}
+
+/* Pack808 amend: full stretch WITH proper left/right padding (owner 1 Jan).
+   Container full width rahega, lekin content edge se chipka nahi hoga.
+   Ek hi gutter system: main/header/footer par gutter, main ke andar
+   .container par dobara padding nahi (double gutter band). Card/hero/
+   section ke andar bhi proper inner padding. */
+:root{--vb-gutter:clamp(24px,3vw,48px)}
+html body .container,html body .header-inner,html body main,html body .site-footer .container,html body footer .container{width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;padding-left:var(--vb-gutter)!important;padding-right:var(--vb-gutter)!important;box-sizing:border-box!important}
+html body main>.container,html body main .container.vb-rail-layout,html body main .article-layout{width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;padding-left:0!important;padding-right:0!important;box-sizing:border-box!important}
+html body main .article-layout,html body main .container.vb-rail-layout{column-gap:clamp(20px,2vw,32px)!important}
+html body main .article-card,html body main .hero,html body main .section,html body main .page-intro{padding-left:clamp(20px,2.5vw,40px)!important;padding-right:clamp(20px,2.5vw,40px)!important;box-sizing:border-box!important}
+@media(max-width:1099px){
+ :root{--vb-gutter:18px}
+ html body main .article-card,html body main .hero,html body main .section,html body main .page-intro{padding-left:16px!important;padding-right:16px!important}
+}
+@media(max-width:480px){
+ :root{--vb-gutter:16px}
+}
+
+/* Pack 809 shayari (already live main 2763e71, rebase retain) */
 /* Pack 809 shayari redo: 9:16 poster cards, slug-gated by JS body.vb809 */
 body.vb809 .vb809-section{width:100%;max-width:none;padding:clamp(16px,3vw,40px);box-sizing:border-box}
 body.vb809 .vb809-grid{display:grid;grid-template-columns:1fr;gap:28px;width:100%}
@@ -1826,3 +1887,36 @@ body.vb809 .vb809-meaning{font-size:.98rem;line-height:1.65;margin:0 0 12px}
 body.vb809 .vb809-meaning strong{color:#14532d}
 body.vb809 .vb809-source{font-size:.9rem;margin:0;text-align:center}
 body.vb809 .vb809-source a{color:#14532d;font-weight:600}
+
+/* Pack813 combined table polish (807+808+803 on main 2763e71, staged not live):
+   serial/first-col + email nowrap (letter-stacking band), names full visible */
+html body table.vb807-wide td:first-child,html body table.vb807-wide th:first-child{white-space:nowrap!important}
+html body main table td a[href^="mailto:"],html body main table td:has(>a[href^="mailto:"]){white-space:nowrap!important;word-break:keep-all!important;overflow-wrap:normal!important}
+html body main table td,html body main table th{text-overflow:clip}
+@media(max-width:1099px){html body .vb807-wrap,html body .table-scroll,html body .table-wrap,html body .vb-comp-wrap,html body .vb710-tablewrap{max-width:100%!important}}
+
+/* Pack814 mobile390 guard (staged bundle 813 inspect 1 Jan, NO DEPLOY):
+   812 A-Z guard bundle me nahi tha + 390 defects: ad blank gap, long-link
+   overflow, USA vb-table-wrap, double gutter, poll/header wrap. */
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:clip;max-width:100%}
+img,video,iframe,embed,object,svg,canvas{max-width:100%}
+img,video{height:auto}
+pre,code{white-space:pre-wrap;overflow-wrap:anywhere}
+main,article,section,aside,header,footer,nav,div{min-width:0}
+p,li,td,th,h1,h2,h3,h4,span{overflow-wrap:break-word}
+a{overflow-wrap:anywhere}
+.vb-table-wrap,.vb807-wrap,.table-scroll,.table-wrap,.vb-comp-wrap,.vb710-tablewrap,.vb-quick-wrap,figure.wp-block-table{max-width:100%!important;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.vb807-topscroll,.vb-quick-topscroll,.vb-topscroll{max-width:100%!important;overflow-x:auto}
+.vb-poll,.vb-poll-card,.poll-card,.listing-card,.vb-card,.note-card,.category-card{max-width:100%;min-width:0}
+.breadcrumbs,.vb-breadcrumbs,.meta-chips,.vb-meta-chips{display:flex;flex-wrap:wrap;gap:8px;max-width:100%}
+header nav,.site-header nav{flex-wrap:wrap;max-width:100%}
+ins.adsbygoogle,.ad-slot,.vb-ad{max-width:100%!important;overflow:hidden}
+@media(max-width:1099px){.article-layout,.vb-rail-layout{grid-template-columns:minmax(0,1fr)!important}article,.article-card{grid-column:1!important;width:100%}}
+@media(max-width:640px){
+ html body .bb-ad-wrapper,html body .ad-slot,html body .vb-ad{min-height:0!important;max-width:100%!important;margin:16px auto!important;padding:8px!important}
+ html body main .article-card,html body main .hero,html body main .section,html body main .page-intro{padding-left:12px!important;padding-right:12px!important}
+ h1{font-size:clamp(26px,7vw,36px);line-height:1.15}
+ h2{font-size:clamp(21px,5.5vw,28px)}
+ .vb-poll-grid,.poll-grid,.cards-grid,.category-grid{grid-template-columns:1fr!important}
+}
