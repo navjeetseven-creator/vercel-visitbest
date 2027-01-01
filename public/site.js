@@ -2251,3 +2251,7 @@ if(/species|animals|birds|fish|trees|flowers|hospitals/.test(slug)){
  window.addEventListener('resize',fix794);
  [300,1000,2500].forEach(function(ms){setTimeout(fix794,ms);});
 }catch(e){}})();
+
+/* Pack 796: strip duplicate Pictured prefixes everywhere, poll/debate untouched */
+(function(){function fix(){document.querySelectorAll('figcaption,.vb-pictured').forEach(function(c){var t=c.textContent.replace(/^(\s*Pictured:\s*)+/i,'Pictured: ').replace(/Pictured:\s*Photo:\s*/i,'Pictured: ');if(t!==c.textContent)c.textContent=t;});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fix);else fix();setTimeout(fix,800);})();
