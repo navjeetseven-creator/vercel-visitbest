@@ -2507,3 +2507,321 @@ clean();
 [300,900,1800,3000,5000,8000].forEach(function(ms){setTimeout(clean,ms)});
 if("MutationObserver" in window){var t=null;new MutationObserver(function(){clearTimeout(t);t=setTimeout(clean,120)}).observe(document.body,{childList:true,subtree:true})}
 })();
+
+/* Pack810 staged: PBB wrong-slug links -> real collab-3 slugs (link fix,
+   no redirect), Zen broken wp-content v2 jpg -> Pack800 v2 webp,
+   quick-table hidden rows unhide. Poll votes/standings untouched. */
+(function(){var M={"pinoy-big-brother-voting-tally":"pinoy-big-brother-collab-3-voting-tally","pinoy-big-brother-nominations":"pinoy-big-brother-collab-3-nominations","pinoy-big-brother-evictions":"pinoy-big-brother-collab-3-evictions","pinoy-big-brother-housemates":"pinoy-big-brother-collab-3-housemates","pinoy-big-brother-celebrity-collab-3-0":"pinoy-big-brother-collab-3","pinoy-big-brother-voting":"pinoy-big-brother-collab-3-voting","pinoy-big-brother-contestants":"pinoy-big-brother-collab-3-contestants","pinoy-big-brother-big-winner-prediction":"pinoy-big-brother-collab-3-winner-prediction","pinoy-big-brother-3rd-eviction":"pinoy-big-brother-collab-3-3rd-eviction","pinoy-big-brother-4th-eviction":"pinoy-big-brother-collab-3-4th-eviction","pinoy-big-brother-5th-eviction":"pinoy-big-brother-collab-3-5th-eviction","pinoy-big-brother-voting-results":"pinoy-big-brother-collab-3-voting-results","pinoy-big-brother-eviction-night":"pinoy-big-brother-collab-3-eviction-night","pinoy-big-brother-nomination-night":"pinoy-big-brother-collab-3-nomination-night","pinoy-big-brother-final-voting":"pinoy-big-brother-collab-3-final-voting","pinoy-big-brother-evicted-housemates":"pinoy-big-brother-collab-3-evicted-housemates","pinoy-big-brother-big-winner":"pinoy-big-brother-collab-3-big-winner","pinoy-big-brother-big-night-finale":"pinoy-big-brother-collab-3-finale","pinoy-big-brother-big-winner-prize":"pinoy-big-brother-collab-3-prize-money"};
+function fix(){document.querySelectorAll('a[href*="pinoy-big-brother-"]').forEach(function(a){var h=a.getAttribute("href")||"";Object.keys(M).forEach(function(k){if(h.indexOf("/"+k+"/")>-1)a.setAttribute("href",h.replace("/"+k+"/","/"+M[k]+"/"))})});
+document.querySelectorAll("img").forEach(function(im){var s=im.getAttribute("src")||"";var m=s.match(/(gehlee-dangca|nathan-garcia|mikee-quintos|daniela-stranner)-pbb-collab-3-v2\.jpg/);if(m)im.setAttribute("src","/assets/bb-pbb-collab3/"+m[1]+"-v2.webp")});
+document.querySelectorAll(".vb-quick-wrap tbody tr,table.vb-quick-table tbody tr").forEach(function(r){r.style.display="table-row";r.removeAttribute("hidden")});}
+fix();[400,1200,3000].forEach(function(ms){setTimeout(fix,ms)});})();
+/* Pack810 amend: directory/USA listicle early — by-city / How-to-choose /
+   verdict sections before listicle move below listicle (before FAQ/Get listed).
+   Poll votes/standings untouched. */
+(function(){function move(){var main=document.querySelector("main")||document.body;if(!main)return;
+var heads=[].slice.call(main.querySelectorAll("h3"));var first=heads.filter(function(h){return /^\s*\d+[.)]\s+/.test(h.textContent)})[0];if(!first)return;
+var secs=[].slice.call(main.querySelectorAll("section,.vb-choose,.vb-verdict,.vb-keep"));
+var targets=secs.filter(function(sec){if(sec.dataset.vb810moved)return false;var h=sec.querySelector("h2");var t=h?h.textContent.trim():"";var cls=sec.className||"";
+var match=/by city$/i.test(t)||/how to choose/i.test(t)||/start with these/i.test(t)||/at a glance/i.test(t)||/\bvb-choose\b|\bvb-verdict\b|\bvb-keep\b/.test(cls);
+return match && (sec.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_FOLLOWING);});
+if(!targets.length)return;
+var faq=[].slice.call(main.querySelectorAll("h2")).filter(function(h){return /faq|frequently asked|get listed/i.test(h.textContent)})[0];
+var anchor=faq?(faq.closest("section")||faq):null;
+targets.forEach(function(sec){sec.dataset.vb810moved="1";if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(sec,anchor);else main.appendChild(sec);});}
+move();[400,1200,3000,6000].forEach(function(ms){setTimeout(move,ms)});})();
+/* Pack810 amend: Location only Full Details (remove Highlights);
+   Services/Best-for only Highlights (remove Full Details dup). */
+(function(){function dedupe(){var heads=[].slice.call(document.querySelectorAll("main h3"));heads.forEach(function(h,i){var seg=[],n=h.nextElementSibling;while(n&&n.tagName!=="H3"){seg.push(n);n=n.nextElementSibling;}
+var hi=null,fd=null;seg.forEach(function(el){if(el.tagName==="H4"&&/highlight/i.test(el.textContent))hi=el.nextElementSibling;if(el.tagName==="H4"&&/full details/i.test(el.textContent))fd=el.nextElementSibling;});
+if(!hi||!fd)return;var labels={};[].slice.call(hi.querySelectorAll("li")).forEach(function(li){var s=li.querySelector("strong");var l=s?s.textContent.replace(/:$/,"").trim().toLowerCase():"";if(/services|best for/.test(l))labels[l]=1;if(l==="location")li.remove();});
+[].slice.call(fd.querySelectorAll("li")).forEach(function(li){var s=li.querySelector("strong");var l=s?s.textContent.replace(/:$/,"").trim().toLowerCase():"";if(labels[l])li.remove();});});}
+dedupe();[400,1200,3000,6000].forEach(function(ms){setTimeout(dedupe,ms)});})();
+/* Pack810 final: Good Highlights = Services, Best for, existing third
+   point (never Location; Location only Full Details). Three separate
+   bold-heading blocks with bullets below. */
+(function(){function fmt(){var heads=[].slice.call(document.querySelectorAll("main h4"));heads.forEach(function(h){if(!/highlight/i.test(h.textContent))return;var ul=h.nextElementSibling;if(!ul||ul.tagName!=="UL")return;ul.classList.add("vb810-highlights");
+var lis=[].slice.call(ul.querySelectorAll(":scope > li"));var kept=0;
+lis.forEach(function(li){var s=li.querySelector("strong");var label=s?s.textContent.replace(/:$/,"").trim():"";if(!label){var m=li.textContent.trim().match(/^[^:]{2,28}:/);label=m?m[0].replace(/:$/,"").trim():"Highlight";}
+if(/^location$/i.test(label)){li.remove();return;}
+if(kept>=3){li.remove();return;}
+kept++;
+if(li.dataset.vb810hl)return;
+var txt=li.textContent.replace(/^\s*[^\w]*\s*/,"").replace(new RegExp("^"+label.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"\\s*:?\\s*","i"),"").trim();if(!txt)txt=label;
+var items=txt.split(/\s*[,;•]\s*/).map(function(x){return x.trim()}).filter(Boolean);li.dataset.vb810hl="1";li.className+=" vb810-hl-block";li.innerHTML="";var hd=document.createElement("strong");hd.className="vb810-hl-heading";hd.textContent=label;li.appendChild(hd);var bl=document.createElement("ul");bl.className="vb810-hl-bullets";items.forEach(function(it){var b=document.createElement("li");b.textContent=it;bl.appendChild(b)});li.appendChild(bl);});});}
+fmt();[400,1200,3000,6000].forEach(function(ms){setTimeout(fmt,ms)});})();
+/* Pack810 Boston order final: TOC/intro/Open Poll -> Quick table/listicle;
+   Moving by City immediately after listicle, then How to Choose. */
+(function(){function order(){var main=document.querySelector("main")||document.body;if(!main||main.dataset.vb810order)return;
+var h2=[].slice.call(main.querySelectorAll("h2"));function sec(re){var h=h2.filter(function(x){return re.test(x.textContent)})[0];return h?(h.closest("section")||h):null}
+var by=sec(/by city$/i),how=sec(/how to choose/i);if(!by&&!how)return;
+var heads=[].slice.call(main.querySelectorAll("h3")).filter(function(h){return /^\s*\d+[.)]\s+/.test(h.textContent)});if(!heads.length)return;
+var last=heads[heads.length-1],anchor=null,n=last.nextElementSibling;
+while(n){if(n.tagName==="H2"&&!/faq|get listed/i.test(n.textContent)){anchor=n.closest("section")||n;break}if(n.tagName==="H2")break;n=n.nextElementSibling}
+var faq=h2.filter(function(h){return /faq|frequently asked|get listed/i.test(h.textContent)})[0];if(!anchor&&faq)anchor=faq.closest("section")||faq;
+[by,how].forEach(function(s){if(s&&anchor&&s!==anchor){s.dataset.vb810moved="1";anchor.parentNode.insertBefore(s,anchor)}});
+main.dataset.vb810order="1";}
+order();[500,1500,3500,6500].forEach(function(ms){setTimeout(order,ms)});})();
+/* Pack810 amend 17:47: Did You Know/Quick Tip/note cards before listicle
+   move below listicle (after by-city/how-to-choose, before FAQ/Get Listed).
+   Featured -> listicle direct, no note crowd on top. Poll untouched. */
+(function(){function moveNotes(){var main=document.querySelector("main")||document.body;if(!main)return;
+var heads=[].slice.call(main.querySelectorAll("h3"));var first=heads.filter(function(h){return /^\s*\d+[.)]\s+/.test(h.textContent)})[0];if(!first)return;
+var cand=[].slice.call(main.querySelectorAll("section.vb-notes,.vb-notes,.note-card,aside[class*='note'],div[class*='vb-note']"));
+var targets=cand.filter(function(el){if(el.dataset.vb810notes)return false;
+if(el.closest&&el.closest("li"))return false;
+var parentNote=el.parentElement&&el.parentElement.closest?el.parentElement.closest(".vb-notes"):null;if(parentNote)return false;
+return (el.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_FOLLOWING);});
+/* heading-text fallback for unclassed cards */
+[].slice.call(main.querySelectorAll("section,aside")).forEach(function(el){if(el.dataset.vb810notes||targets.indexOf(el)>-1)return;
+var h=el.querySelector("h2,h3,h4");var t=h?h.textContent.trim():"";
+if(/^(did you know|quick tip|editor'?s note|good watch|watch out|quick fact)/i.test(t)&&(el.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_FOLLOWING))targets.push(el);});
+if(!targets.length)return;
+var faq=[].slice.call(main.querySelectorAll("h2")).filter(function(h){return /faq|frequently asked|get listed/i.test(h.textContent)})[0];
+var anchor=faq?(faq.closest("section")||faq):null;
+targets.forEach(function(el){el.dataset.vb810notes="1";
+var moved=[].slice.call(main.querySelectorAll("[data-vb810moved]"));
+if(moved.length&&moved[moved.length-1].parentNode){var last=moved[moved.length-1];last.parentNode.insertBefore(el,last.nextSibling);}
+else if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(el,anchor);
+else main.appendChild(el);});}
+moveNotes();[400,1200,3000,6000].forEach(function(ms){setTimeout(moveNotes,ms)});})();
+/* Pack810 final 17:48: website mention -> featured image -> listicle direct.
+   Note cards (Did You Know/Quick Tip/Watch Out/Editor Note) bottom only,
+   never before listicle. Open Poll retained untouched. */
+(function(){function fix(){var main=document.querySelector("main")||document.body;if(!main)return;
+var heads=[].slice.call(main.querySelectorAll("h3")).filter(function(h){return /^\s*\d+[.)]\s+/.test(h.textContent)});
+if(heads.length){var first=heads[0];
+/* featured image directly before listicle start (quick table if present) */
+var qt=main.querySelector("table.vb-quick-table,.vb-quick-wrap,figure.wp-block-table");
+var start=(qt&&qt.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_FOLLOWING)?(qt.closest("section")||qt):first;
+var feat=main.querySelector("figure.vb-featured,.vb-featured,figure[class*='featured'],.featured-image,img[class*='featured']");
+if(feat){var fsec=feat.closest("section")||feat;if(fsec!==start&&start.parentNode&&!(fsec.compareDocumentPosition(start)&Node.DOCUMENT_POSITION_FOLLOWING&&fsec.nextElementSibling===start)){start.parentNode.insertBefore(fsec,start);}}
+/* note cards bottom: after listicle/by-city/how, before FAQ */
+var faq=[].slice.call(main.querySelectorAll("h2")).filter(function(h){return /faq|frequently asked|get listed/i.test(h.textContent)})[0];
+var anchor=faq?(faq.closest("section")||faq):null;
+[].slice.call(main.querySelectorAll("section,aside,div")).forEach(function(el){
+if(el.dataset.vb810bottom||el.closest("li"))return;
+var h=el.querySelector(":scope > h2,:scope > h3,:scope > h4,:scope > strong,:scope > p > strong");
+var t=h?h.textContent.trim():"";
+var isNote=/^(did you know|quick tip|watch out|editor'?s note|good watch|quick fact)/i.test(t)||el.classList.contains("vb-notes")||el.classList.contains("note-card");
+if(!isNote)return;
+if(el.parentElement&&el.parentElement.closest&&el.parentElement.closest(".vb-notes"))return;
+if(el.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_FOLLOWING){el.dataset.vb810bottom="1";if(anchor&&anchor.parentNode)anchor.parentNode.insertBefore(el,anchor);else main.appendChild(el);}});}
+/* website mention visible per listing: surface existing website link under heading */
+heads.forEach(function(h){if(h.dataset.vb810web)return;var seg=[],n=h.nextElementSibling;while(n&&n.tagName!=="H3"){seg.push(n);n=n.nextElementSibling;}
+var link=null;seg.forEach(function(el){if(link)return;var as=el.querySelectorAll?el.querySelectorAll("a[href^='http']"):[];[].slice.call(as).forEach(function(a){if(!link&&/website|visit/i.test(a.textContent+" "+(a.getAttribute("aria-label")||"")))link=a;});});
+if(link){h.dataset.vb810web="1";var p=document.createElement("p");p.className="vb810-website";p.innerHTML="🌐 <strong>Website:</strong> ";var c=link.cloneNode(true);c.textContent=link.href.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,"");p.appendChild(c);h.parentNode.insertBefore(p,h.nextSibling);}});}
+fix();[400,1200,3000,6000].forEach(function(ms){setTimeout(fix,ms)});})();
+/* Pack810 HOLD amend 17:52 owner: "How to Choose in 60 Seconds" bilkul
+   END me — poori listicle khatam hone ke baad, beech me/before kabhi nahi.
+   Earlier 810 moves (before FAQ, after by-city) superseded: ye final
+   block sabse late chalta hai aur section ko main/article ke bilkul
+   end me append karta hai. Poll/ads untouched. NO DEPLOY (hold). */
+(function(){function toEnd(){var main=document.querySelector("article")||document.querySelector("main")||document.body;if(!main)return;
+var heads=[].slice.call(main.querySelectorAll("h3")).filter(function(h){return /^\s*\d+[.)]\s+/.test(h.textContent)});
+if(heads.length<2)return; /* sirf listicle pages */
+var secs=[];
+[].slice.call(main.querySelectorAll("section,.vb-choose")).forEach(function(sec){
+var h=sec.querySelector("h2");var t=h?h.textContent.trim():"";
+if(/how to choose in 60 seconds/i.test(t)||(/how to choose/i.test(t)&&sec.classList.contains("vb-choose")))secs.push(sec);});
+/* heading bina section wrapper ke ho to heading+following siblings (next H2 tak) */
+if(!secs.length){[].slice.call(main.querySelectorAll("h2")).forEach(function(h){
+if(!/how to choose in 60 seconds/i.test(h.textContent))return;
+var wrap=document.createElement("section");wrap.className="vb-choose vb810-how-end";
+h.parentNode.insertBefore(wrap,h);var n=h;
+while(n&&!(n!==h&&n.tagName==="H2")){var nx=n.nextSibling;wrap.appendChild(n);n=nx;}
+secs.push(wrap);});}
+secs.forEach(function(sec){sec.dataset.vb810howend="1";main.appendChild(sec);});}
+toEnd();[700,2000,4000,7000,10000].forEach(function(ms){setTimeout(toEnd,ms)});})();
+/* Pack810 HOLD amend 17:52: ads gayab root-cause guard. Pack799/802
+   blank-ad collapse 400ms/2200-2400ms par ins.adsbygoogle ko
+   display:none kar deta hai agar us waqt iframe/img nahi (slow
+   AdSense = reserved 90px slot, text empty) — phir kabhi unhide
+   nahi hota, baad me fill ho bhi jaye to hidden rehta hai.
+   Ye guard sirf asli AdSense slots (data-ad-client/slot, status
+   unfilled nahi) ko restore karta hai; sach me unfilled CSS
+   (data-ad-status="unfilled") se collapse hi rahega, blank gap
+   wapas nahi aayega. Ads band nahi kiye gaye. */
+(function(){function restore(){document.querySelectorAll("ins.adsbygoogle").forEach(function(el){
+var st=el.getAttribute("data-ad-status");
+if(st==="unfilled")return;
+if(!el.getAttribute("data-ad-client")&&!el.getAttribute("data-ad-slot")&&!el.querySelector("iframe"))return;
+if(el.style.display==="none"){el.style.display="";el.style.minHeight="";el.style.margin="";el.style.padding="";}
+var p=el.closest(".ad-placement,.google-auto-placed,[class*='ad-slot']");
+if(p&&p.style.display==="none"&&st!=="unfilled"){p.style.display="";p.style.minHeight="";p.style.margin="";}});}
+restore();[900,2600,4500,8000,12000].forEach(function(ms){setTimeout(restore,ms)});})();
+/* Pack810 HOLD 17:59 owner dictation: Open Poll -> Quick Answer table
+   (full A-to-Z) -> featured image -> About this... Note cards
+   Did You Know/Quick Tip/Watch Out/Editor Note REMOVE entirely
+   (not bottom). Supersedes earlier note-move blocks. NO DEPLOY. */
+(function(){function fix(){var main=document.querySelector("article")||document.querySelector("main")||document.body;if(!main)return;
+[].slice.call(main.querySelectorAll("section.vb-notes,.vb-notes,.note-card,aside[class*='note'],div[class*='vb-note']")).forEach(function(el){if(!el.closest("li"))el.remove();});
+[].slice.call(main.querySelectorAll("section,aside,div")).forEach(function(el){if(!el.isConnected||el.closest("li"))return;var h=el.querySelector(":scope > h2,:scope > h3,:scope > h4,:scope > strong");var t=h?h.textContent.trim():"";if(/^(did you know|quick tip|watch out|editor'?s note|good watch|quick fact)/i.test(t))el.remove();});
+var heads=[].slice.call(main.querySelectorAll("h3")).filter(function(h){return /^\s*\d+[.)]\s+/.test(h.textContent)});if(!heads.length)return;var first=heads[0];
+function secOf(el){return el?(el.closest("section")||el):null}
+var poll=secOf(main.querySelector("[class*='poll']"));
+var qt=secOf(main.querySelector("table.vb-quick-table,.vb-quick-wrap,figure.wp-block-table"));
+var feat=secOf(main.querySelector("figure.vb-featured,.vb-featured,figure[class*='featured'],.featured-image,img[class*='featured']"));
+var about=null;[].slice.call(main.querySelectorAll("h2")).forEach(function(h){if(!about&&/^about this/i.test(h.textContent.trim()))about=secOf(h);});
+var seq=[poll,qt,feat,about].filter(Boolean).filter(function(el,i,a){return a.indexOf(el)===i});
+var parent=first.parentNode;seq.forEach(function(el){if(el!==first&&parent)parent.insertBefore(el,first);});
+if(qt){qt.style.maxHeight="none";qt.style.overflowY="visible";}}
+fix();[500,1500,3500,6500,10000].forEach(function(ms){setTimeout(fix,ms)});})();
+/* Pack810 final top order: title, breadcrumb, In this guide once, Poll. Quick Answer retained pending owner decision. */
+(function(){function top(){var main=document.querySelector("main")||document.body;if(!main)return;
+var guides=[].slice.call(main.querySelectorAll("aside,details,nav,section,div")).filter(function(el){return /^\s*In this guide\b/i.test((el.textContent||"").trim())&&el.querySelector("a")});
+/* keep first/topmost, remove duplicates below */
+guides.slice(1).forEach(function(el){el.remove()});
+var h1=main.querySelector("h1"),crumb=main.querySelector(".breadcrumbs,.vb-breadcrumbs,[class*=breadcrumb]"),guide=guides[0],poll=main.querySelector(".astro-poll,.vb-poll781,.vb-poll,.bb-poll,[id*=open-poll]");
+if(h1&&crumb&&crumb.compareDocumentPosition(h1)&Node.DOCUMENT_POSITION_FOLLOWING)h1.parentNode.insertBefore(crumb,h1.nextSibling);
+if(guide&&poll&&poll.compareDocumentPosition(guide)&Node.DOCUMENT_POSITION_FOLLOWING)poll.parentNode.insertBefore(guide,poll);
+}
+[400,1200,3000,6000].forEach(function(t){setTimeout(top,t)});document.addEventListener("DOMContentLoaded",top);})();
+/* Pack810 HOLD final 18:02 owner: featured image body se REMOVE (OG meta
+   head me rahega, untouched), notes REMOVE, About this list REMOVE A-Z.
+   Order: Title -> Breadcrumb -> In this guide once -> Open Poll ->
+   Quick Answer table -> seedha listicle; How to Choose bilkul END.
+   Supersedes 17:59 featured/About sequence. NO DEPLOY. */
+(function(){function fix(){var main=document.querySelector("article")||document.querySelector("main")||document.body;if(!main)return;
+[].slice.call(main.querySelectorAll("figure.article-figure,.vb-featured,figure[class*='featured'],.featured-image")).forEach(function(el){el.remove()});
+[].slice.call(main.querySelectorAll("section.vb-notes,.vb-notes,.note-card,aside[class*='note'],div[class*='vb-note']")).forEach(function(el){if(!el.closest("li"))el.remove()});
+[].slice.call(main.querySelectorAll("section,aside,div,details")).forEach(function(el){if(!el.isConnected||el.closest("li"))return;var h=el.querySelector(":scope > h2,:scope > h3,:scope > h4,:scope > summary,:scope > strong");var t=h?h.textContent.trim():"";if(/^(did you know|quick tip|watch out|editor'?s note|good watch|quick fact|about this (list|guide|article))\b/i.test(t))el.remove()});
+[].slice.call(main.querySelectorAll("h2,h3")).forEach(function(h){if(/^about this (list|guide|article)\b/i.test(h.textContent.trim())){var sec=h.closest("section,details");if(sec)sec.remove();else h.remove()}});
+var heads=[].slice.call(main.querySelectorAll("h3")).filter(function(h){return /^\s*\d+[.)]\s+/.test(h.textContent)});if(!heads.length)return;var first=heads[0];
+function secOf(el){return el?(el.closest("section")||el):null}
+var poll=secOf(main.querySelector("[class*='poll']"));
+var qt=secOf(main.querySelector("table.vb-quick-table,.vb-quick-wrap,figure.wp-block-table"));
+var seq=[poll,qt].filter(Boolean).filter(function(el,i,a){return a.indexOf(el)===i});
+var parent=first.parentNode;seq.forEach(function(el){if(el!==first&&parent)parent.insertBefore(el,first)});
+if(qt){qt.style.maxHeight="none";qt.style.overflowY="visible"}
+/* How to Choose bilkul end re-assert */
+[].slice.call(main.querySelectorAll("section.vb-choose,section")).forEach(function(sec){var h=sec.querySelector("h2");if(h&&/how to choose/i.test(h.textContent))main.appendChild(sec)});}
+fix();[600,1600,3600,6600,10100].forEach(function(ms){setTimeout(fix,ms)});})();
+/* Pack810 PBB voting results fix, votes untouched */
+(function(){function run(){try{
+ if(!/pinoy-big-brother|bigg-boss/.test(location.pathname))return;
+ document.querySelectorAll('a').forEach(function(a){var p=a.parentElement;if(p&&/EXPLORE POLLS/i.test(p.textContent||'')&&(p.textContent||'').length<1200)p.classList.add('vb810-explore-polls')});
+ var counts={};document.querySelectorAll('table tr').forEach(function(tr){var t=tr.textContent||'';var m=t.match(/([\d,]{3,})\s*(?:votes)?/i);var name=(tr.cells&&tr.cells[0]?tr.cells[0].textContent:'').replace(/[^A-Za-z ]/g,' ').trim();if(m&&name)counts[name.split(/\s+/).slice(-2).join(' ')]=m[1]});
+ document.querySelectorAll('li,p,div').forEach(function(el){if(el.dataset.vb810graph)return;var t=(el.textContent||'').trim();var m=t.match(/^#?\d+\s+.+?(\d+(?:\.\d+)?)%/);if(!m||t.length>180||el.children.length>4)return;el.dataset.vb810graph='1';
+   if(/^\s*votes\s*·/.test(t)||/\b votes ·/.test(t)){Object.keys(counts).forEach(function(k){if(t.indexOf(k.split(' ')[0])>-1&&el.innerHTML.indexOf(counts[k])<0)el.innerHTML=el.innerHTML.replace(/votes\s*·/,counts[k]+' votes ·')})}
+   var bar=document.createElement('div');bar.className='vb810-graph-bar';bar.innerHTML='<span style="width:'+Math.min(100,parseFloat(m[1]))+'%"></span>';el.appendChild(bar)});
+ document.querySelectorAll('*').forEach(function(el){if(el.children.length===0&&/POLL CLOSES IN:\s*Calculating/i.test(el.textContent||''))el.textContent='Open Poll — audience sentiment only'});
+ document.querySelectorAll('.ad-placement,.google-auto-placed,ins.adsbygoogle').forEach(function(el){if(!el.querySelector('iframe,img')&&!(el.textContent||'').trim()){el.style.minHeight='0';el.style.margin='0'}});
+}catch(e){}}
+[400,1500,3500,7000].forEach(function(ms){setTimeout(run,ms)});})();
+/* Pack810 Lexi verified IG photo */
+(function(){function f(){document.querySelectorAll('img').forEach(function(im){var a=(im.alt||'')+' '+(im.getAttribute('src')||'');if(/lexi[- ]gonzales/i.test(a)&&!/lexi-gonzales-v2/.test(a))im.setAttribute('src','/assets/bb-pbb-collab3/lexi-gonzales-v2.webp')})}f();setTimeout(f,800);setTimeout(f,2500)})();
+/* Pack810 double scroller dedupe: one top scroller only if overflow */
+(function(){function run(){
+ document.querySelectorAll('main table').forEach(function(t){
+  var wrap=t.closest('.vb-quick-wrap,.table-scroll,.table-wrap,.vb-comp-wrap,.vb710-tablewrap,.edu-table-wrap,.edu-quick-table-wrap,.vb807-wrap,div[class$="-table-wrap"]');
+  if(!wrap||!wrap.parentNode)return;
+  var sibs=[],n=wrap.previousElementSibling;
+  while(n&&/topscroll/.test(n.className||'')){sibs.push(n);n=n.previousElementSibling}
+  sibs.forEach(function(s){s.classList.add('vb810-dup-scroll')});
+  var top=wrap.previousElementSibling;
+  if(!top||!top.classList.contains('vb810-topscroll')){
+   top=document.createElement('div');top.className='vb810-topscroll';top.setAttribute('aria-hidden','true');top.innerHTML='<div style="height:1px"></div>';
+   wrap.parentNode.insertBefore(top,wrap);
+   var lock=false;
+   top.addEventListener('scroll',function(){if(lock)return;lock=true;wrap.scrollLeft=top.scrollLeft;lock=false});
+   wrap.addEventListener('scroll',function(){if(lock)return;lock=true;top.scrollLeft=wrap.scrollLeft;lock=false});
+  }
+  var w=Math.max(t.scrollWidth,wrap.scrollWidth);
+  top.firstChild.style.width=w+'px';
+  top.classList.toggle('vb810-show',w>wrap.clientWidth+4);
+ });
+}
+run();[400,1200,3000,6000].forEach(function(ms){setTimeout(run,ms)});window.addEventListener('resize',run);})();
+/* Pack810 HOLD Pharma India structure: glance HQ/Best known mobile visible,
+   How to Choose end, profiles logo/name-band + key-facts table bullets milestones. */
+(function(){function run(){if(location.pathname.indexOf('/best-pharma-companies-in-india')<0)return;
+var main=document.querySelector('article')||document.querySelector('main');if(!main)return;
+main.querySelectorAll('h2').forEach(function(h){if(/at a glance/i.test(h.textContent)){var n=h.nextElementSibling;while(n&&n.tagName!=='TABLE'&&n.tagName!=='H2')n=n.nextElementSibling;if(n&&n.tagName==='TABLE'){n.classList.add('vb810-pharma-glance');var w=n.closest('div,figure');if(w)w.classList.add('vb810-pharma-glance-wrap')}}});
+/* How to Choose (with its 3 picks) bilkul end */
+main.querySelectorAll('h2').forEach(function(h){if(!/how to choose/i.test(h.textContent))return;var wrap=h.closest('section');if(!wrap||wrap.querySelector('h3')&&main.querySelectorAll('h3').length>10&&wrap.textContent.length>3000){wrap=document.createElement('section');wrap.className='vb810-how-end';h.parentNode.insertBefore(wrap,h);var n=h;while(n&&!(n!==h&&n.tagName==='H2')){var nx=n.nextSibling;wrap.appendChild(n);n=nx}}main.appendChild(wrap)});
+var heads=[].slice.call(main.querySelectorAll('h3')).filter(function(h){return /^\s*\d+[.)]\s+/.test(h.textContent)});
+heads.forEach(function(h){if(h.dataset.vb810pharma)return;h.dataset.vb810pharma='1';h.classList.add('vb810-profile-head');
+var seg=[],n=h.nextElementSibling;while(n&&n.tagName!=='H3'&&n.tagName!=='H2'){seg.push(n);n=n.nextElementSibling}
+var hasImg=seg.some(function(el){return el.tagName==='IMG'||(el.querySelector&&el.querySelector('img'))});
+seg.forEach(function(el){if(el.tagName==='IMG'||(el.querySelector&&el.querySelector('img')))el.classList.add('vb810-profile-logo')});
+if(!hasImg){var band=document.createElement('div');band.className='vb810-profile-nameband';band.textContent=h.textContent.replace(/^\s*\d+[.)]\s+/,'');h.parentNode.insertBefore(band,h.nextSibling)}
+seg.forEach(function(el){if(el.tagName!=='UL')return;el.classList.add('vb810-keyfacts');
+if(!el.previousElementSibling||!/key facts/i.test(el.previousElementSibling.textContent)){var t=document.createElement('p');t.className='vb810-keyfacts-title';t.innerHTML='<strong>Key facts &amp; milestones</strong>';el.parentNode.insertBefore(t,el)}
+el.querySelectorAll('li').forEach(function(li){var txt=li.textContent;var i=txt.indexOf(':');if(i>0&&i<45&&!li.querySelector('strong')){li.innerHTML='<strong>'+txt.slice(0,i+1)+'</strong>'+txt.slice(i+1)}})});});}
+run();[500,1500,3500,7000,11000].forEach(function(ms){setTimeout(run,ms)});})();
+/* Pack810 HOLD 19:03 hottest-chinese-actors + A-Z people lists:
+   Methodology/How We Ranked/Tier Classification/What Defines sections
+   listicle se pehle hon to poori ranking ke BAAD (FAQ se pehle).
+   Quick Facts & Vital Statistics table overlap fix class. NO DEPLOY. */
+(function(){function run(){var main=document.querySelector('article')||document.querySelector('main');if(!main)return;
+var heads=[].slice.call(main.querySelectorAll('h2,h3'));
+var rankHeads=heads.filter(function(h){return /^\s*(rank\s*)?#?\d+[.)]?\s+\S/i.test(h.textContent.trim())||/^\s*rank\s*#\d+/i.test(h.textContent.trim())});
+/* quick facts tables har haal me tag karo */
+heads.forEach(function(h){if(!/quick facts|vital statistics/i.test(h.textContent))return;var n=h.nextElementSibling;while(n&&n.tagName!=='TABLE'&&!/^H[23]$/.test(n.tagName))n=n.nextElementSibling;if(n&&n.tagName==='TABLE'){n.classList.add('vb810-quickfacts');var w=n.closest('div,figure');if(w)w.classList.add('vb810-quickfacts-wrap')}});
+if(rankHeads.length<3)return;var first=rankHeads[0];
+var faq=null;heads.forEach(function(h){if(!faq&&/^(frequently asked|faq\b)/i.test(h.textContent.trim()))faq=h});
+var moved=[];
+heads.forEach(function(h){if(h.tagName!=='H2'||h.dataset.vb810meth)return;if(!/(methodology|how we ranked|how we rank|tiered classification|tier classification|top tier|what defines|core dimensions|ranking criteria|how (this|the) (list|ranking) (was|is) (made|ranked|compiled))/i.test(h.textContent))return;
+if(!(h.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_FOLLOWING))return;
+var wrap=document.createElement('section');wrap.className='vb810-methodology-end';h.parentNode.insertBefore(wrap,h);
+var n=h;while(n&&!(n!==h&&n.tagName==='H2')){var nx=n.nextSibling;wrap.appendChild(n);n=nx}
+h.dataset.vb810meth='1';moved.push(wrap)});
+moved.forEach(function(sec){if(faq&&faq.parentNode)faq.parentNode.insertBefore(sec,faq);else main.appendChild(sec)});}
+run();[500,1500,3500,7000,11000].forEach(function(ms){setTimeout(run,ms)});})();
+/* Pack810 HOLD people-list family A-Z: layout/table/sidebar separation.
+   Hollywood/Bollywood actress, hottest actors etc same layout set. NO DEPLOY. */
+(function(){function run(){var main=document.querySelector('article')||document.querySelector('main');if(!main)return;
+var path=location.pathname.toLowerCase();
+var heads=[].slice.call(main.querySelectorAll('h2,h3'));
+var rankHeads=heads.filter(function(h){return /^\s*(rank\s*)?#?\d+[.)]?\s+\S/i.test(h.textContent.trim())});
+var peoplePath=/(actress|actresses|actor|actors|beautiful|hottest|handsome|celebrit|people|stars)/.test(path);
+var quickFacts=heads.some(function(h){return /quick facts|vital statistics/i.test(h.textContent)});
+if(!(peoplePath||quickFacts)||rankHeads.length<3)return;
+document.body.classList.add('vb810-people-list');
+main.querySelectorAll('table').forEach(function(t){t.classList.add('vb810-people-table');
+var w=t.parentElement;if(w&&!/^(ARTICLE|MAIN|BODY)$/.test(w.tagName))w.classList.add('vb810-people-table-wrap')});
+var layout=main.closest('.article-layout,.vb-rail-layout,.vb792-layout,.vb794-layout,.vb795-static');
+if(layout)layout.classList.add('vb810-people-layout');
+document.querySelectorAll('.toc-card,#vb-guide-rail,.vb795-rail,.article-sidebar').forEach(function(s){s.classList.add('vb810-people-rail')});}
+run();[500,1500,3500,7000,11000].forEach(function(ms){setTimeout(run,ms)});})();
+/* Pack816 quick-facts/methodology tagging fix: 810 JS heading ke baad seedha
+   TABLE dhoondhta tha, lekin table div.table-scroll ke ANDAR hai isliye
+   vb810-quickfacts class lagti hi nahi thi (overlap bacha raha). Ab wrapper
+   ke andar bhi table dhoondho. 2-3 col comparison tables vb816-narrow
+   (methodology samajh aaye, 740px floor nahi). Poll/debate untouched. */
+(function(){function run(){var main=document.querySelector('main')||document.body;if(!main)return;
+[].slice.call(main.querySelectorAll('h2,h3,h4')).forEach(function(h){
+ if(!/quick facts|vital statistics/i.test(h.textContent))return;
+ var n=h.nextElementSibling,guard=0;
+ while(n&&guard++<4&&!/^H[23]$/.test(n.tagName)){
+  var t=n.tagName==='TABLE'?n:(n.querySelector?n.querySelector(':scope > table, table'):null);
+  if(t){t.classList.add('vb816-quickfacts');t.classList.remove('vb807-wide');
+   var w=t.closest('.table-scroll,.table-wrap,.vb807-wrap,div,figure');if(w)w.classList.add('vb816-quickfacts-wrap');break}
+  n=n.nextElementSibling}});
+[].slice.call(main.querySelectorAll('table.comparison-table')).forEach(function(t){
+ if(t.closest('[class*="poll"],[class*="debate"]'))return;
+ var cols=0;[].slice.call(t.rows).forEach(function(r){cols=Math.max(cols,r.cells.length)});
+ if(cols>0&&cols<=3&&!t.classList.contains('vb816-quickfacts')){t.classList.add('vb816-narrow');t.classList.remove('vb807-wide')}});
+}
+run();[500,1500,3500,7000].forEach(function(ms){setTimeout(run,ms)});})();
+/* Pack817 pharma About-table defect (owner 1 Jan 19:10): 810/816 About
+   removal .vb-about-list ko miss karta tha (heading button hai, h2/summary
+   nahi, arrow prefix) — box 9/11 pharma pages par ab bhi banta tha.
+   Final template: About this list REMOVE A-Z. Andar koi table ho to
+   delete nahi — rescue karke box se pehle rakho, columns same, 816
+   lining milegi. Poll/debate untouched. NO DEPLOY. */
+(function(){function fix(){try{
+ document.querySelectorAll('.vb-about-list').forEach(function(box){
+  if(box.closest('[class*="poll"],[class*="debate"]'))return;
+  box.querySelectorAll('table').forEach(function(t){
+   if(t.closest('[class*="poll"],[class*="debate"]'))return;
+   var wrap=t.closest('.vb-quick-wrap,.table-scroll,figure')||t;
+   if(box.parentNode)box.parentNode.insertBefore(wrap,box);
+   t.classList.add('vb817-rescued-table');
+  });
+  box.remove();
+ });
+}catch(e){}}
+fix();[400,1200,3000,6000,10100].forEach(function(ms){setTimeout(fix,ms)});
+document.addEventListener('DOMContentLoaded',fix);})();

@@ -1920,3 +1920,137 @@ ins.adsbygoogle,.ad-slot,.vb-ad{max-width:100%!important;overflow:hidden}
  h2{font-size:clamp(21px,5.5vw,28px)}
  .vb-poll-grid,.poll-grid,.cards-grid,.category-grid{grid-template-columns:1fr!important}
 }
+
+/* Pack810 staged (base 02a8f74, NO DEPLOY): poll logo-size fit-screen,
+   breadcrumb/eyebrow wrap, quick-table all rows, table header no mid-word */
+html body .vb-poll,html body .bb-poll,html body [class*="poll"]{max-width:100%!important;box-sizing:border-box!important;overflow-x:clip}
+html body .vb-poll-card img,html body .poll-card img,html body .bb-poll img,html body .vb-poll img{width:56px!important;height:56px!important;max-width:56px!important;max-height:56px!important;aspect-ratio:1!important;object-fit:cover!important;object-position:top center!important;border-radius:12px!important;flex:0 0 56px!important}
+html body table.vb-poll-table790 img,html body .vb-poll-photo790{width:56px!important;height:56px!important;max-width:56px!important;max-height:56px!important}
+html body .breadcrumbs,html body .vb-breadcrumbs,html body [class*="breadcrumb"]{flex-wrap:wrap!important;max-width:100%!important;white-space:normal!important}
+html body [class*="eyebrow"],html body .vb-quick-eyebrow{white-space:normal!important;overflow-wrap:break-word;max-width:100%}
+html body .vb-quick-wrap,html body figure.wp-block-table{max-height:none!important;overflow-y:visible!important}
+html body table.vb-quick-table tbody tr,html body .vb-quick-wrap tbody tr{display:table-row!important;visibility:visible!important}
+html body main table th{word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+@media(max-width:640px){html body .vb-poll-card img,html body .poll-card img,html body .bb-poll img{width:48px!important;height:48px!important;max-width:48px!important;max-height:48px!important;flex-basis:48px!important}}
+/* Pack810 amend: Boston/directory poll family (astro-poll + poll781) logo-size fit */
+html body .astro-poll,html body .vb-poll781,html body .vb-poll781-card{max-width:100%!important;box-sizing:border-box!important;overflow-x:clip!important;min-width:0!important}
+html body .astro-poll li,html body .vb-poll781 .vb-poll-row{max-width:100%!important;min-width:0!important;flex-wrap:wrap!important;box-sizing:border-box!important}
+html body .astro-poll img,html body .vb-poll781-img,html body .vb-poll-avatar{width:48px!important;height:48px!important;max-width:48px!important;max-height:48px!important;flex:0 0 48px!important;object-fit:cover!important;object-position:top center!important;border-radius:12px!important}
+@media(max-width:640px){html body .astro-poll img,html body .vb-poll781-img,html body .vb-poll-avatar{width:40px!important;height:40px!important;max-width:40px!important;max-height:40px!important;flex-basis:40px!important}}
+/* Pack810 amend: Full Details box padding/spacing proper */
+html body .vb-meta-chips{padding:16px 18px!important;margin:12px 0 20px!important;gap:10px!important;line-height:1.55!important}
+html body .vb-meta-chip{padding:10px 12px!important}
+/* Pack810 universal poll: every family reality/directory/list/species */
+html body [class*="poll"] img{width:48px!important;height:48px!important;max-width:48px!important;max-height:48px!important;aspect-ratio:1!important;object-fit:cover!important;object-position:top center!important;flex:0 0 48px!important}
+html body [class*="poll"]{max-width:100%!important;min-width:0!important;box-sizing:border-box!important;overflow-x:clip!important}
+@media(max-width:640px){html body [class*="poll"] img{width:40px!important;height:40px!important;max-width:40px!important;max-height:40px!important;flex-basis:40px!important}}
+/* Pack810 Good Highlights blocks */
+html body ul.vb810-highlights{display:grid!important;gap:12px!important;list-style:none!important;padding:0!important}
+html body li.vb810-hl-block{display:block!important;background:#fff!important;border:1px solid #D8DDD6!important;border-radius:14px!important;padding:14px 16px!important}
+html body .vb810-hl-heading{display:block!important;font-weight:800!important;font-size:1rem!important;color:#07332B!important;margin:0 0 8px!important}
+html body ul.vb810-hl-bullets{list-style:disc!important;margin:0!important;padding-left:20px!important;display:block!important}
+html body ul.vb810-hl-bullets li{display:list-item!important;padding:2px 0!important}
+
+/* Pack810 HOLD 17:53 homepage: More guides removed server-side;
+   Latest posts same 3-column desktop format; Browse by category unchanged. */
+#vb-restored-posts{display:none!important}
+@media(min-width:1100px){html body #vb-latest-posts .vb810-latest-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:1rem!important}}
+/* Pack810 PBB voting results: logo-size poll, pills, graph, table fit */
+html body .bb-page img,html body [class*="bb-"] img{max-width:100%!important;height:auto}
+html body .bb-poll img,html body [class*="poll"] img{width:48px!important;height:48px!important;max-width:48px!important;max-height:48px!important;object-fit:cover!important;object-position:top center!important}
+.vb810-explore-polls{display:flex!important;flex-wrap:wrap!important;gap:8px!important;max-width:100%!important;overflow-x:clip!important}
+.vb810-explore-polls a{display:inline-flex!important;padding:8px 12px!important;border:1px solid #07332B!important;border-radius:999px!important;background:#EAF0E8!important;white-space:normal!important}
+.vb810-graph-bar{height:10px;background:#EAF0E8;border-radius:99px;overflow:hidden;margin:6px 0 12px;max-width:100%}
+.vb810-graph-bar span{display:block;height:100%;background:#07332B;border-radius:99px}
+html body .bb-page table{max-width:100%!important;width:100%!important;box-sizing:border-box!important}
+@media(max-width:640px){html body [class*="poll"] img{width:40px!important;height:40px!important;max-width:40px!important;max-height:40px!important}}
+/* Pack810 education mobile: sticky best-for/filterbar screen cover band */
+@media(max-width:1099px){html body .edu-filterbar,html body [class*="best-for"],html body [class*="bestfor"]{position:static!important;top:auto!important;max-height:none!important}}
+/* Pack810 education/quick double-scroller: At-a-Glance single style */
+html body .vb810-topscroll{display:none;height:18px;overflow-x:auto;overflow-y:hidden;max-width:100%;box-sizing:border-box;margin:0;border:2px solid #07332B;border-bottom:0;border-radius:16px 16px 0 0;background:#EAF0E8;scrollbar-color:#07332B #EAF0E8}
+html body .vb810-topscroll.vb810-show{display:block}
+html body .vb810-topscroll::-webkit-scrollbar{height:14px}
+html body .vb810-topscroll::-webkit-scrollbar-track{background:#EAF0E8}
+html body .vb810-topscroll::-webkit-scrollbar-thumb{background:#07332B;border-radius:8px;border:2px solid #EAF0E8}
+html body .vb810-dup-scroll{display:none!important}
+/* Pack810 Pharma */
+.vb810-pharma-glance-wrap{overflow-x:visible!important;max-width:100%}
+table.vb810-pharma-glance{width:100%!important;max-width:100%!important;table-layout:fixed;border-collapse:collapse}
+table.vb810-pharma-glance th,table.vb810-pharma-glance td{white-space:normal!important;overflow-wrap:anywhere;word-break:normal;min-width:0!important;padding:10px 8px;vertical-align:top}
+table.vb810-pharma-glance th:nth-child(1),table.vb810-pharma-glance td:nth-child(1){width:34%}
+table.vb810-pharma-glance th:nth-child(2),table.vb810-pharma-glance td:nth-child(2){width:22%}
+table.vb810-pharma-glance th:nth-child(3),table.vb810-pharma-glance td:nth-child(3){width:44%}
+.vb810-profile-logo img,.vb810-profile-logo{max-width:220px!important;max-height:110px;object-fit:contain}
+.vb810-profile-nameband{background:#07332B;color:#fff;font-weight:800;padding:18px;border-radius:14px;margin:10px 0 16px}
+.vb810-keyfacts-title{margin:16px 0 8px}
+ul.vb810-keyfacts{border:2px solid #07332B;border-radius:14px;padding:14px 18px 14px 34px;background:#F7F6F1}
+ul.vb810-keyfacts li{margin:7px 0;line-height:1.5}
+@media(max-width:640px){table.vb810-pharma-glance{font-size:13px}table.vb810-pharma-glance th,table.vb810-pharma-glance td{padding:8px 5px}}
+/*810 pharma logo center*/html body img[src*="logo"],html body .vb-logo,html body [class*="logo"] img{display:block!important;margin-left:auto!important;margin-right:auto!important}
+/* Pack810 Quick Facts & Vital Statistics overlap fix A-Z */
+html body .vb810-quickfacts-wrap{max-width:100%!important;overflow-x:visible!important}
+html body table.vb810-quickfacts{width:100%!important;max-width:100%!important;table-layout:fixed!important;border-collapse:collapse!important}
+html body table.vb810-quickfacts th,html body table.vb810-quickfacts td{white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;hyphens:auto;min-width:0!important;max-width:none!important;padding:10px 12px!important;line-height:1.5!important;vertical-align:top!important;position:static!important}
+html body table.vb810-quickfacts th:nth-child(odd),html body table.vb810-quickfacts td:nth-child(odd){width:18%}
+html body table.vb810-quickfacts th:nth-child(even),html body table.vb810-quickfacts td:nth-child(even){width:32%}
+@media(max-width:640px){html body table.vb810-quickfacts{font-size:13px}html body table.vb810-quickfacts th,html body table.vb810-quickfacts td{padding:8px 6px!important}}
+/* Pack810 people-list family: sidebar + article ek hi grid, table article
+   column ke andar, sidebar se alag/overlap nahi, screen se bahar nahi */
+html body.vb810-people-list .vb810-people-layout{box-sizing:border-box!important;max-width:100%!important;min-width:0!important;align-items:start!important}
+@media(min-width:1100px){
+html body.vb810-people-list .vb810-people-layout{display:grid!important;grid-template-columns:272px minmax(0,1fr)!important;column-gap:clamp(20px,2vw,32px)!important;width:100%!important}
+html body.vb810-people-list .vb810-people-layout>.vb810-people-rail{grid-column:1!important;grid-row:1!important;position:sticky!important;top:96px!important;align-self:start!important;width:auto!important;max-width:272px!important;min-width:0!important;margin:0!important;max-height:calc(100vh - 120px)!important;overflow-y:auto!important;overflow-x:hidden!important}
+html body.vb810-people-list .vb810-people-layout>article,html body.vb810-people-list .vb810-people-layout>.article-card{grid-column:2!important;grid-row:1!important;min-width:0!important;width:auto!important;max-width:100%!important;margin:0!important}
+}
+html body.vb810-people-list article,html body.vb810-people-list .prose{min-width:0!important;max-width:100%!important;box-sizing:border-box!important}
+html body.vb810-people-list .vb810-people-table-wrap{max-width:100%!important;min-width:0!important;overflow-x:auto!important;overflow-y:visible!important;margin-left:0!important;margin-right:0!important;box-sizing:border-box!important}
+html body.vb810-people-list table.vb810-people-table{width:100%!important;max-width:100%!important;margin-left:0!important;margin-right:0!important;box-sizing:border-box!important;border-collapse:collapse!important}
+html body.vb810-people-list table.vb810-people-table th,html body.vb810-people-list table.vb810-people-table td{min-width:0!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;vertical-align:top!important}
+html body.vb810-people-list table.vb810-people-table img{max-width:100%!important;height:auto!important}
+@media(max-width:1099px){
+html body.vb810-people-list .vb810-people-layout{display:block!important;width:100%!important}
+html body.vb810-people-list .vb810-people-rail{display:none!important}
+html body.vb810-people-list .vb810-people-layout>article{width:100%!important;max-width:100%!important}
+}
+
+/* Pack816 hottest-chinese-actors table lining/border + overlap (owner 1 Jan
+   19:03: quick facts/vital overlap, methodology samajh nahi aa raha, columns
+   ke andar lining/border kuch nahi). Root: .comparison-table cells par sirf
+   halki border-bottom #e8eaed thi, vertical lining bilkul nahi, outer border
+   nahi; har comparison-table min-width:740px (2-col methodology + 4-col
+   quick-facts bhi) mobile par crush/scroll; th nowrap. 810 quickfacts class
+   div.table-scroll wrapper ki wajah se lagti hi nahi thi (JS fix saath me).
+   A-Z crawl 1 Jan: comparison-table 821/1711 pages, QuickFacts+Vital exact
+   pattern 1 page (yehi), near-pattern Bollywood actresses 34 tables.
+   Poll/Live Fan Debate tables excluded, no column delete. */
+html body main table.comparison-table,html body main .prose table,html body main .table-scroll>table,html body main .table-wrap table,html body main .vb-comp-wrap table,html body main .vb710-tablewrap table,html body main figure.wp-block-table table{border:1.5px solid #9db8a6!important;border-collapse:collapse!important;background:#fff}
+html body main table.comparison-table th,html body main table.comparison-table td,html body main .prose table th,html body main .prose table td,html body main .table-scroll>table th,html body main .table-scroll>table td,html body main .table-wrap table th,html body main .table-wrap table td,html body main .vb-comp-wrap table th,html body main .vb-comp-wrap table td,html body main .vb710-tablewrap table th,html body main .vb710-tablewrap table td,html body main figure.wp-block-table table th,html body main figure.wp-block-table table td{border:1px solid #b9cdc0!important;padding:10px 12px!important;vertical-align:top!important;line-height:1.5!important}
+html body main table.comparison-table thead th,html body main .prose table thead th,html body main .table-scroll>table thead th{border-bottom:2.5px solid #07332B!important;white-space:normal!important}
+html body main table.comparison-table tbody tr:nth-child(even)>td,html body main .table-scroll>table tbody tr:nth-child(even)>td{background:#f3f7f3!important}
+/* poll/debate andar lining force nahi */
+html body main [class*="poll"] table,html body main [class*="debate"] table{border:0!important}
+html body main [class*="poll"] table th,html body main [class*="poll"] table td,html body main [class*="debate"] table th,html body main [class*="debate"] table td{border:0!important}
+/* Quick Facts & Vital Statistics: label/value/label/value, screen ke andar fit,
+   740px floor nahi, label column shaded + bold, value wrap, overlap nahi */
+html body .vb816-quickfacts-wrap{max-width:100%!important;overflow-x:visible!important}
+html body table.vb816-quickfacts{width:100%!important;max-width:100%!important;min-width:0!important;table-layout:fixed!important;border-collapse:collapse!important;font-size:.92rem!important}
+html body table.vb816-quickfacts td,html body table.vb816-quickfacts th{min-width:0!important;white-space:normal!important;overflow-wrap:break-word!important;word-break:normal!important;padding:10px 12px!important;line-height:1.5!important;position:static!important}
+html body table.vb816-quickfacts td:nth-child(odd),html body table.vb816-quickfacts th:nth-child(odd){width:19%;background:#eaf0e8!important;font-weight:700;color:#07332B}
+html body table.vb816-quickfacts td:nth-child(even),html body table.vb816-quickfacts th:nth-child(even){width:31%}
+html body table.vb816-quickfacts td[colspan]{width:auto;background:#fff!important;font-weight:400;color:inherit}
+/* Methodology / 2-3 col tables: 740 floor hataya, pehla column label jaisa,
+   doosra column poora padhne layak, mobile par bhi screen ke andar */
+html body table.vb816-narrow{width:100%!important;max-width:100%!important;min-width:0!important;table-layout:auto!important}
+html body table.vb816-narrow th,html body table.vb816-narrow td{min-width:0!important;white-space:normal!important;overflow-wrap:break-word!important}
+html body table.vb816-narrow td:first-child{font-weight:700;background:#f3f7f3!important;width:28%}
+@media(max-width:640px){
+ html body table.vb816-quickfacts{font-size:13px!important}
+ html body table.vb816-quickfacts td,html body table.vb816-quickfacts th{padding:8px 7px!important}
+ html body table.vb816-quickfacts td:nth-child(odd){width:22%}
+ html body table.vb816-quickfacts td:nth-child(even){width:28%}
+ html body table.vb816-narrow td:first-child{width:34%}
+ html body main table.comparison-table th,html body main table.comparison-table td{padding:8px 9px!important}
+}
+/* Pack817: About box final template me nahi — JS removal se pehle flash bhi nahi */
+html body .vb-about-list{display:none!important}
+html body table.vb817-rescued-table{width:100%}
