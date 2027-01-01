@@ -2348,3 +2348,46 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
  }
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(run,500)});else setTimeout(run,500);setTimeout(run,2400)})();
+
+/*804 Event India first-screen: list immediate, images ONLY under company heading, featured og only*/
+(function(){if(!location.pathname.includes('event-management-companies-in-india'))return;
+var COVER='https://visitbest.in/assets/event801/event-management-companies-in-india-cover-v2.jpg';
+function run(){document.body.classList.add('vb804');
+document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"]').forEach(function(x){x.content=COVER});
+var main=document.querySelector('article')||document.querySelector('main');if(!main)return;
+var cards=[].slice.call(main.querySelectorAll('.vb798-card'));if(cards.length<10)return;
+var h1=main.querySelector('h1');
+/* featured/hero/extra images: card ke bahar article/main me koi image nahi (featured sirf og) */
+var removed=0;
+main.querySelectorAll('img,figure,picture,video').forEach(function(e){if(!e.closest('.vb798-card')){removed++;e.remove()}});
+main.querySelectorAll('figcaption').forEach(function(e){if(!e.closest('.vb798-card'))e.remove()});
+main.querySelectorAll('p,div').forEach(function(e){if(!e.closest('.vb798-card')&&e.children.length===0&&/^\s*Figure\s+\d+\s*:/i.test(e.textContent))e.remove()});
+/* har card: exactly 1 image seedha h3 ke niche, chips uske baad; photo nahi to name-band */
+var kept=0,bands=0;
+cards.forEach(function(c,i){var h=c.querySelector('h3');if(!h)return;
+[].slice.call(c.querySelectorAll('img')).slice(1).forEach(function(e){var f=e.closest('figure');(f||e).remove()});
+var img=c.querySelector('img');
+if(img){var node=img.closest('figure')||img;node.classList.add('vb801-company-fig');img.classList.add('vb801-company-img');img.loading=i<2?'eager':'lazy';h.after(node);kept++;
+var stale=c.querySelector('.vb801-band');if(stale)stale.remove();}
+else{if(!c.querySelector('.vb801-band')){var name=h.textContent.replace(/^#\d+ of 20/,'').trim();var b=document.createElement('div');b.className='vb801-band';b.innerHTML='<small>#'+(i+1)+' of 20 · Event management</small>'+name;h.after(b)}bands++}
+var chips=c.querySelector('.vb798-chips');var media=c.querySelector('.vb801-company-fig,.vb801-band');
+if(chips&&media&&chips.previousElementSibling!==media)media.after(chips);});
+/* list immediate: H1 -> #1..20 cards. Jump chips bhi hatao (first screen list ki hai).
+   801 bug: sirf H1-se-pehle blocks move hue the; ab first card se pehle ka HAR
+   non-card block (intro/hero/poll/notes/tables/lede/about/ads) list ke baad. */
+var jump=main.querySelector('.vb801-jump');if(jump)jump.remove();
+cards.forEach(function(c,i){c.id='vb801-'+i});
+if(h1){var anchor=h1;cards.forEach(function(c){anchor.after(c);anchor=c});}
+var first=cards[0],last=cards[cards.length-1],before=[];
+[].slice.call(main.children).forEach(function(node){
+ if(node===h1||cards.indexOf(node)>-1)return;
+ if(node.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_FOLLOWING)before.push(node);});
+['.vb798-poll','.vb798-notes','.vb-lede','.vb-about-list'].forEach(function(sel){
+ document.querySelectorAll(sel).forEach(function(e){if(!e.closest('.vb798-card')&&before.indexOf(e)<0&&
+ (e.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_FOLLOWING))before.push(e)});});
+before.forEach(function(e){if(e===h1||cards.indexOf(e)>-1)return;last.after(e);last=e});
+main.querySelectorAll('section,div').forEach(function(e){if(!e.closest('.vb798-card')&&!e.textContent.trim()&&!e.querySelector('img,table'))e.remove()});
+console.log('vb804 outside images removed',removed,'company images under heading',kept,'name-bands',bands,'blocks below list',before.length)}
+/* late + repeat: 766/787/794/799 ke setTimeout blocks ke baad bhi order qaim rahe */
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){run();[300,900,1800,3000].forEach(function(ms){setTimeout(run,ms)})});
+else{run();[300,900,1800,3000].forEach(function(ms){setTimeout(run,ms)})}})();
