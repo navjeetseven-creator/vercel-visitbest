@@ -1771,3 +1771,8 @@ html body .eyebrow,html body .vb-eyebrow{white-space:nowrap!important;display:in
  html body main article.prose,html body main .article-body{max-width:1120px!important;margin-left:auto!important;margin-right:auto!important}
  html body .guide-grid,html body .vb-guide-grid,html body .card-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:1rem!important}
 }
+/*800 zen/poll images faces whole framed*/
+.bb-page .bb-poll img,.bb-page table img,.bb-page figure img{object-fit:cover;object-position:center 18%;border-radius:14px}
+.bb-page .bb-poll img{width:100%;aspect-ratio:4/5;height:auto}
+.bb-page table img{width:96px;height:120px;min-width:96px}
+@media(max-width:640px){.bb-page table img{width:72px;height:90px;min-width:72px}}
