@@ -2604,7 +2604,7 @@ export const polls = [
     image: "/assets/bb-pbb-collab3/cover-hub.jpg",
     title: "Pinoy Big Brother Collab 3.0 — Holiday Break, 18 Remain | VisitBest",
     h1: "Pinoy Big Brother: Collab 3.0 — 18 Remain in the Holiday Break",
-    lead: "Updated 1 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. Celebrity guest Alden Richards spent a guest stint in the house during the holiday break — he received a nameplate on 29 December and was tasked to pretend to be an official housemate — but he is a guest, not a competing housemate. The next nomination round and the finale have not been announced. Pinoy Big Brother: Collab 3.0 premiered on 24 October 2026 on GMA Network, in collaboration with ABS-CBN Studios, split into Kapuso and Kapamilya teams.",
+    lead: "Updated 2 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. The housemates welcomed 2027 together inside Bahay ni Kuya: Friday's episode showed a surprise Media Noche feast in the dining area, Mikee Quintos led the prayer before the toast, Kuya gave every housemate photographs of their family, and the group was handed cameras to capture their own New Year memories. Celebrity guest Alden Richards has now ended his holiday guest stint: he entered as Dr. Greyson Lazaro, received a nameplate on 29 December, helped the housemates pass the year-end weekly task, was given a surprise birthday celebration by the housemates, and bid them an emotional farewell in Thursday's episode — he was a guest throughout, never a competing housemate, so the count stays at 18. The next nomination round, the next eviction and the finale have not been announced. Pinoy Big Brother: Collab 3.0 premiered on 24 October 2026 on GMA Network, in collaboration with ABS-CBN Studios, split into Kapuso and Kapamilya teams.",
     heroBadge: "PINOY BIG BROTHER · COLLAB 3.0 · HOLIDAY BREAK · 18 REMAIN",
     leaderNote: "Open Poll leader right now: Team Kapamilya — fan votes only, never the official result",
     pollType: "pbb-collab3",
@@ -2615,16 +2615,16 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Pinoy Big Brother Collab 3.0 hub, updated 1 January 2027: 18 housemates remain in the holiday break with no nomination or eviction; Daniela and Ronnie out 19 December, Ahtisa and Andre in 20 December.",
+    metaDesc: "Pinoy Big Brother Collab 3.0 hub, updated 2 January 2027: 18 housemates remain in the holiday break with no nomination or eviction; Media Noche feast in the 1 January episode, next round unannounced.",
     factCardsTitle: "Collab 3.0 — key facts",
-    factCards: [{ name: "🗳️ Right now — 1 January 2027", rows: [["Housemates left", "18 — holiday break, no nomination and no eviction"], ["Last evicted", "Daniela Stranner and Ronnie Pasamba — 4th eviction, 19 December"], ["Latest entrants", "Ahtisa Manalo · Andre Flores — entered 20 December"], ["Celebrity guest", "Alden Richards — guest stint during the holiday break, nameplate task on 29 December; not a competing housemate"], ["Next nomination / finale", "Not announced"]] }, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"], ["House", "New Bahay ni Kuya, ELJ Communications Center, Quezon City"], ["Format", "Merged collab — celebrities and regulars together, Kapuso vs Kapamilya teams"]]}],
+    factCards: [{ name: "🗳️ Right now — 2 January 2027", rows: [["Housemates left", "18 — holiday break, no nomination and no eviction"], ["Last evicted", "Daniela Stranner and Ronnie Pasamba — 4th eviction, 19 December"], ["Latest entrants", "Ahtisa Manalo · Andre Flores — entered 20 December"], ["New Year episode", "Media Noche feast, family-photo surprise and cameras — shown in Friday episode"], ["Celebrity guest", "Alden Richards — holiday guest stint ended, farewell shown in Thursday episode; never a competing housemate"], ["Next episode", "Saturday 2 January 2027, 6:15 PM PHT on GMA (Mon–Fri 9:35 PM, Sun 7:15 PM)"], ["Next nomination / eviction / finale", "Not announced"]] }, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"], ["House", "New Bahay ni Kuya, ELJ Communications Center, Quezon City"], ["Format", "Merged collab — celebrities and regulars together, Kapuso vs Kapamilya teams"]]}],
   },
   {
     slug: "pinoy-big-brother-collab-3-voting",
     image: "/assets/bb-pbb-collab3/cover-voting.jpg",
     title: "PBB Collab 3.0 Voting — Holiday Break, 18 Housemates Remain",
     h1: "PBB Collab 3.0 Fan Vote — No Nomination in the Holiday Break, 18 Remain",
-    lead: "Updated 1 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. Celebrity guest Alden Richards spent a guest stint in the house during the holiday break — he received a nameplate on 29 December and was tasked to pretend to be an official housemate — but he is a guest, not a competing housemate. The next nomination round and the finale have not been announced. The official vote to save runs on Maya as announced on air when nominations are open; the fan vote below is the VisitBest Open Poll — audience sentiment only, never the official result.",
+    lead: "Updated 2 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. The housemates welcomed 2027 together inside Bahay ni Kuya: Friday's episode showed a surprise Media Noche feast in the dining area, Mikee Quintos led the prayer before the toast, Kuya gave every housemate photographs of their family, and the group was handed cameras to capture their own New Year memories. Celebrity guest Alden Richards has now ended his holiday guest stint: he entered as Dr. Greyson Lazaro, received a nameplate on 29 December, helped the housemates pass the year-end weekly task, was given a surprise birthday celebration by the housemates, and bid them an emotional farewell in Thursday's episode — he was a guest throughout, never a competing housemate, so the count stays at 18. The next nomination round, the next eviction and the finale have not been announced. The official vote to save runs on Maya as announced on air when nominations are open; the fan vote below is the VisitBest Open Poll — audience sentiment only, never the official result.",
     heroBadge: "PBB COLLAB 3.0 · FAN VOTE · HOLIDAY BREAK · 18 REMAIN",
     leaderNote: "Open Poll leader right now: Daniela Stranner \u2014 fan votes only, never the official result. Raheel Bhyria and Shea Valerio were evicted on 12 December and have been removed from this poll.",
     pollType: "pbb-collab3",
@@ -2635,16 +2635,16 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 fan vote, updated 1 January 2027: 18 housemates remain with no holiday nomination or eviction and the next round unannounced — how the official Maya vote to save works and the Open Poll.",
+    metaDesc: "PBB Collab 3.0 fan vote, updated 2 January 2027: 18 housemates remain with no holiday nomination or eviction and the next round unannounced — how the official Maya vote to save works and the Open Poll.",
     factCardsTitle: "Latest — key facts",
-    factCards: [{ name: "🗳️ Right now — 1 January 2027", rows: [["Housemates left", "18 — holiday break, no nomination and no eviction"], ["Last evicted", "Daniela Stranner and Ronnie Pasamba — 4th eviction, 19 December"], ["Latest entrants", "Ahtisa Manalo · Andre Flores — entered 20 December"], ["Celebrity guest", "Alden Richards — guest stint during the holiday break, nameplate task on 29 December; not a competing housemate"], ["Next nomination / finale", "Not announced"]] }, {"name": "🗳️ The 3rd eviction at a glance", "rows": [["Nomination night", "Sunday 6 December 2026 (Day 44), live"], ["Kapamilya nominees", "Lorelaine Sañosa (9 pts) · Race Matias (9) · Shea Valerio (6)"], ["Kapuso nominees", "Mikee Quintos (17 pts) · Bela Arcal (3) · Raheel Bhyria (3)"], ["Immune (Ligtask winners)", "Daniela Stranner · Lans Nagal · Nathan Garcia · Ronnie Pasamba"], ["Eviction night", "Saturday 12 December 2026 (Day 50) — Raheel Bhyria (Kapuso, 27.38%) and Shea Valerio (Kapamilya, 24.57%) evicted"], ["Survived", "Mikee Quintos · Bela Arcal · Race Matias · Lorelaine Sañosa"], ["Next nominations", "Not announced — no holiday eviction; 18 remain"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Housemates left", "18 of 26 entered"], ["Official vote", "Vote to save — Maya app only, ₱1.00 per vote"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"]]}],
+    factCards: [{ name: "🗳️ Right now — 2 January 2027", rows: [["Housemates left", "18 — holiday break, no nomination and no eviction"], ["Last evicted", "Daniela Stranner and Ronnie Pasamba — 4th eviction, 19 December"], ["Latest entrants", "Ahtisa Manalo · Andre Flores — entered 20 December"], ["New Year episode", "Media Noche feast, family-photo surprise and cameras — shown in Friday episode"], ["Celebrity guest", "Alden Richards — holiday guest stint ended, farewell shown in Thursday episode; never a competing housemate"], ["Next episode", "Saturday 2 January 2027, 6:15 PM PHT on GMA (Mon–Fri 9:35 PM, Sun 7:15 PM)"], ["Next nomination / eviction / finale", "Not announced"]] }, {"name": "🗳️ The 3rd eviction at a glance", "rows": [["Nomination night", "Sunday 6 December 2026 (Day 44), live"], ["Kapamilya nominees", "Lorelaine Sañosa (9 pts) · Race Matias (9) · Shea Valerio (6)"], ["Kapuso nominees", "Mikee Quintos (17 pts) · Bela Arcal (3) · Raheel Bhyria (3)"], ["Immune (Ligtask winners)", "Daniela Stranner · Lans Nagal · Nathan Garcia · Ronnie Pasamba"], ["Eviction night", "Saturday 12 December 2026 (Day 50) — Raheel Bhyria (Kapuso, 27.38%) and Shea Valerio (Kapamilya, 24.57%) evicted"], ["Survived", "Mikee Quintos · Bela Arcal · Race Matias · Lorelaine Sañosa"], ["Next nominations", "Not announced — no holiday eviction; 18 remain"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Housemates left", "18 of 26 entered"], ["Official vote", "Vote to save — Maya app only, ₱1.00 per vote"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"]]}],
   },
   {
     slug: "pinoy-big-brother-collab-3-contestants",
     image: "/assets/bb-pbb-collab3/cover-contestants.jpg",
     title: "PBB Collab 3.0 Contestants — All 26 Housemates, Ahtisa & Andre Enter, 18 Remain | VisitBest",
     h1: "Pinoy Big Brother Collab 3.0 Contestants — All 26 Housemates, 18 Remain",
-    lead: "Twenty-six housemates have entered Bahay ni Kuya for Pinoy Big Brother: Collab 3.0 — thirteen for Team Kapuso (GMA) and thirteen for Team Kapamilya (ABS-CBN), celebrities and regulars competing together as individuals. Updated 25 December 2026: Daniela Stranner (19.12% to save) and Ronnie Pasamba (6.6%) were evicted at the 4th eviction on Saturday 19 December 2026. On Sunday 20 December (Day 58) two new housemates entered — Ahtisa Manalo (Kapuso, Quezon) and Andre Flores (Kapamilya, Cebu) — taking the house back to 18 housemates from 26 entered, with 8 evicted. No eviction will happen over the holidays, and the finale (Big Night) date and Big Winner prize have not been announced yet. The full list, with ages, hometowns, entry days and current status, is on this page.",
+    lead: "Twenty-six housemates have entered Bahay ni Kuya for Pinoy Big Brother: Collab 3.0 — thirteen for Team Kapuso (GMA) and thirteen for Team Kapamilya (ABS-CBN), celebrities and regulars competing together as individuals. Updated 2 January 2027: 18 housemates remain — nine Kapuso and nine Kapamilya — after Daniela Stranner (19.12% to save) and Ronnie Pasamba (6.6%) were evicted at the 4th eviction on Saturday 19 December 2026 and Ahtisa Manalo (Kapuso, Quezon) and Andre Flores (Kapamilya, Cebu) entered on Sunday 20 December (Day 58), taking the house back to 18 from 26 entered, with 8 evicted. There was no nomination and no eviction over Christmas and New Year: the housemates passed the year-end weekly task with celebrity guest Alden Richards, who has since ended his guest stint, and welcomed 2027 with a Media Noche feast, a family-photo surprise from Kuya and cameras to record the night. The next nomination round, the next eviction and the finale (Big Night) date and Big Winner prize have not been announced. The next episode airs Saturday 2 January 2027 at 6:15 PM PHT on GMA. The full list, with ages, hometowns, entry days and current status, is on this page.",
     heroBadge: "PBB COLLAB 3.0 · 26 HOUSEMATES · 18 REMAIN",
     leaderNote: "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
     pollType: "pbb-collab3",
@@ -2655,7 +2655,7 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 contestants updated 25 December 2026: all 26 housemates listed including Ahtisa Manalo and Andre Flores (entered 20 December), 18 remain, 8 evicted — ages, hometowns, entry days and status.",
+    metaDesc: "PBB Collab 3.0 contestants updated 2 January 2027: all 26 housemates listed including Ahtisa Manalo and Andre Flores (entered 20 December), 18 remain, 8 evicted — ages, hometowns, entry days and status.",
     factCardsTitle: "The cast — key facts",
     factCards: [{"name": "👥 The cast at a glance", "rows": [["Entered", "26 housemates — 13 Kapuso, 13 Kapamilya"], ["Mix", "Celebrities · regulars, competing as individuals"], ["Entry waves", "Day 1 (24 Oct) · Day 23 (15 Nov) · Day 30 (22 Nov) · Day 58 (20 Dec: Ahtisa Manalo, Andre Flores)"], ["Houseguest", "Robbie Jaworski — non-competing, Days 1–29"], ["Evicted so far (8)", "Calix Esguerra · Ethan Benares · Cianne Dominguez · Nicole Fortuna · Raheel Bhyria · Shea Valerio · Daniela Stranner · Ronnie Pasamba"], ["Still in the house", "18"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"], ["House", "New Bahay ni Kuya, ELJ Communications Center, Quezon City"], ["Official vote", "Vote to save — Maya app only"]]}],
   },
@@ -2664,7 +2664,7 @@ export const polls = [
     image: "/assets/bb-pbb-collab3/cover-evictions.jpg",
     title: "PBB Collab 3.0 Evictions — 4th Eviction Result: Daniela & Ronnie Out, 18 Remain | VisitBest",
     h1: "PBB Collab 3.0 Evictions — Every Result So Far",
-    lead: "Updated 25 December 2026: Daniela Stranner (19.12% to save) and Ronnie Pasamba (6.6%) were evicted at the 4th eviction on Saturday 19 December 2026. On Sunday 20 December (Day 58) two new housemates entered — Ahtisa Manalo (Kapuso, Quezon) and Andre Flores (Kapamilya, Cebu) — taking the house back to 18 housemates from 26 entered, with 8 evicted. No eviction will happen over the holidays, and the finale (Big Night) date and Big Winner prize have not been announced yet. This page carries every eviction result so far with its vote percentages, from Calix and Ethan in November to Daniela and Ronnie on 19 December.",
+    lead: "Updated 2 January 2027: 18 housemates remain — nine Kapuso and nine Kapamilya — after Daniela Stranner (19.12% to save) and Ronnie Pasamba (6.6%) were evicted at the 4th eviction on Saturday 19 December 2026 and Ahtisa Manalo (Kapuso, Quezon) and Andre Flores (Kapamilya, Cebu) entered on Sunday 20 December (Day 58), taking the house back to 18 from 26 entered, with 8 evicted. There was no nomination and no eviction over Christmas and New Year: the housemates passed the year-end weekly task with celebrity guest Alden Richards, who has since ended his guest stint, and welcomed 2027 with a Media Noche feast, a family-photo surprise from Kuya and cameras to record the night. The next nomination round, the next eviction and the finale (Big Night) date and Big Winner prize have not been announced. The next episode airs Saturday 2 January 2027 at 6:15 PM PHT on GMA. This page carries every eviction result so far with its vote percentages, from Calix and Ethan in November to Daniela and Ronnie on 19 December.",
     heroBadge: "PBB COLLAB 3.0 · EVICTIONS · 8 HOUSEMATES OUT · 18 REMAIN",
     leaderNote: "Open Poll leader right now: Cianne Dominguez — fan votes only, never the official result",
     pollType: "pbb-collab3",
@@ -2675,17 +2675,17 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 evictions updated 25 December 2026: 4th eviction — Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) out on 19 December; Ahtisa Manalo and Andre Flores entered 20 December; every result with percentages.",
+    metaDesc: "PBB Collab 3.0 evictions updated 2 January 2027: 4th eviction — Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) out on 19 December; Ahtisa Manalo and Andre Flores entered 20 December; every result with percentages.",
     factCardsTitle: "Evictions — key facts",
-    factCards: [{"name": "🚪 Evictions at a glance", "rows": [["Eviction 1 — 14 Nov (Day 22)", "Calix Esguerra (Kapamilya, 1.6%) · Ethan Benares (Kapuso, 28.7%)"], ["Eviction 2 — 21 Nov (Day 29)", "Cianne Dominguez (Kapamilya, 3.98%) · Nicole Fortuna (Kapuso, 23.92%)"], ["Eviction 3 — 12 Dec (Day 50)", "Raheel Bhyria (Kapuso, 27.38%) · Shea Valerio (Kapamilya, 24.57%)"], ["Next nominations", "Sunday 13 December 2026"], ["Rule", "One Kapuso and one Kapamilya housemate leave in every eviction round"], ["Housemates left", "18"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Eviction nights", "Saturdays, live"], ["Official vote", "Vote to save — Maya app only"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"]]}],
+    factCards: [{"name": "🚪 Evictions at a glance", "rows": [["Eviction 1 — 14 Nov (Day 22)", "Calix Esguerra (Kapamilya, 1.6%) · Ethan Benares (Kapuso, 28.7%)"], ["Eviction 2 — 21 Nov (Day 29)", "Cianne Dominguez (Kapamilya, 3.98%) · Nicole Fortuna (Kapuso, 23.92%)"], ["Eviction 3 — 12 Dec (Day 50)", "Raheel Bhyria (Kapuso, 27.38%) · Shea Valerio (Kapamilya, 24.57%)"], ["Eviction 4 — 19 Dec", "Daniela Stranner (Kapamilya, 19.12%) · Ronnie Pasamba (Kapuso, 6.6%)"], ["Next nominations / eviction", "Not announced — no holiday nomination or eviction; 18 remain"], ["Rule", "One Kapuso and one Kapamilya housemate leave in every eviction round"], ["Housemates left", "18"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Pinoy Big Brother: Collab 3.0 (Season 12)"], ["Premiered", "24 October 2026"], ["Watch on", "GMA Network · iWant"], ["Eviction nights", "Saturdays, live"], ["Official vote", "Vote to save — Maya app only"], ["Hosts", "Bianca Gonzalez · Robi Domingo · Gabbi Garcia · Melai Cantiveros · Enchong Dee · Alexa Ilacad · Michael Sager"]]}],
   },
   {
     slug: "pinoy-big-brother-collab-3-winner-prediction",
     image: "/assets/bb-pbb-collab3/cover-prediction.jpg",
     title: "PBB Collab 3.0 Winner Prediction — Top 5 Big Winner Contenders | VisitBest",
     h1: "Pinoy Big Brother Collab 3.0 Winner Prediction — The Top 5 Contenders",
-    lead: "No finale date — and no Big Winner prize — has been announced for Pinoy Big Brother: Collab 3.0 yet, so any winner prediction this early has to be built on evidence, not noise. The hardest evidence available is the show's own official vote-to-save tallies from the eviction nights: Nathan Garcia is the only housemate to top his side's public vote twice (54.6% on 14 November and 54.93% on 21 November), with Primo Alterado second both times (43.8% and 41.08%). On the Kapuso side the vote is split — Mikee Quintos topped the first tally (40.7%) and survived the third eviction on 12 December, while Raheel Bhyria, who topped the second Kapuso tally (39.65%), was evicted that night with 27.38%. VisitBest's original Top 5 on that evidence was Nathan Garcia, Primo Alterado, Mikee Quintos, Raheel Bhyria and Winwyn Marquez; after 12 December, four of the five remained and Raheel was out. Updated 25 December 2026: Daniela Stranner and Ronnie Pasamba were evicted on 19 December and Ahtisa Manalo and Andre Flores entered on 20 December — 18 housemates remain, no eviction over Christmas and New Year, and the finale date is still TBA, so late entrants Ahtisa and Andre join the watchlist below the proven vote-pullers. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
-    heroBadge: "PBB COLLAB 3.0 · WINNER PREDICTION · UPDATED 25 DEC 2026",
+    lead: "No finale date — and no Big Winner prize — has been announced for Pinoy Big Brother: Collab 3.0 yet, so any winner prediction this early has to be built on evidence, not noise. The hardest evidence available is the show's own official vote-to-save tallies from the eviction nights: Nathan Garcia is the only housemate to top his side's public vote twice (54.6% on 14 November and 54.93% on 21 November), with Primo Alterado second both times (43.8% and 41.08%). On the Kapuso side the vote is split — Mikee Quintos topped the first tally (40.7%) and survived the third eviction on 12 December, while Raheel Bhyria, who topped the second Kapuso tally (39.65%), was evicted that night with 27.38%. VisitBest's original Top 5 on that evidence was Nathan Garcia, Primo Alterado, Mikee Quintos, Raheel Bhyria and Winwyn Marquez; after 12 December, four of the five remained and Raheel was out. Updated 2 January 2027: 18 housemates remain after a holiday break with no nomination and no eviction — Daniela Stranner and Ronnie Pasamba were evicted on 19 December, Ahtisa Manalo and Andre Flores entered on 20 December, celebrity guest Alden Richards has come and gone, and the finale date is still TBA, so late entrants Ahtisa and Andre stay on the watchlist below the proven vote-pullers until the 5th nomination round tests them in a public vote. The Open Poll below is VisitBest's own fan poll — audience sentiment only, never the official result.",
+    heroBadge: "PBB COLLAB 3.0 · WINNER PREDICTION · UPDATED 2 JAN 2027",
     leaderNote: "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
     pollType: "pbb-collab3",
     question: "Who will win Pinoy Big Brother: Collab 3.0?",
@@ -2704,7 +2704,7 @@ export const polls = [
     image: "/assets/bb-pbb-collab3/cover-tally.jpg",
     title: "PBB Collab 3.0 Voting Tally — Holiday Break, 18 Remain | VisitBest",
     h1: "PBB Collab 3.0 Voting Tally — 18 Remain in the Holiday Break",
-    lead: "Updated 1 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. Celebrity guest Alden Richards spent a guest stint in the house during the holiday break — he received a nameplate on 29 December and was tasked to pretend to be an official housemate — but he is a guest, not a competing housemate. The next nomination round and the finale have not been announced. Daniela Stranner received 19.12% of the Kapamilya vote to save and Ronnie Pasamba 6.6% of the Kapuso vote at the 4th eviction. The fan vote tally board below is the VisitBest Open Poll ranking exactly as readers voted — fan sentiment only, never the official Maya result.",
+    lead: "Updated 2 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. The housemates welcomed 2027 together inside Bahay ni Kuya: Friday's episode showed a surprise Media Noche feast in the dining area, Mikee Quintos led the prayer before the toast, Kuya gave every housemate photographs of their family, and the group was handed cameras to capture their own New Year memories. Celebrity guest Alden Richards has now ended his holiday guest stint: he entered as Dr. Greyson Lazaro, received a nameplate on 29 December, helped the housemates pass the year-end weekly task, was given a surprise birthday celebration by the housemates, and bid them an emotional farewell in Thursday's episode — he was a guest throughout, never a competing housemate, so the count stays at 18. The next nomination round, the next eviction and the finale have not been announced. Daniela Stranner received 19.12% of the Kapamilya vote to save and Ronnie Pasamba 6.6% of the Kapuso vote at the 4th eviction. The fan vote tally board below is the VisitBest Open Poll ranking exactly as readers voted — fan sentiment only, never the official Maya result.",
     heroBadge: "PBB COLLAB 3.0 · VOTING TALLY · HOLIDAY BREAK · 18 REMAIN",
     leaderNote: "Result: Daniela Stranner (19.12%) and Ronnie Pasamba (6.6%) were evicted on 19 December — the Open Poll board below stays exactly as readers voted, fan sentiment only, never the official result.",
     pollType: "pbb-collab3",
@@ -2715,12 +2715,12 @@ export const polls = [
     openedDate: "9 DECEMBER 2026",
     buttonLabel: "Vote to Save",
     buttonIcon: "🗳️",
-    metaDesc: "PBB Collab 3.0 voting tally, updated 1 January 2027: 18 housemates remain after Daniela and Ronnie were evicted on 19 December, with no holiday nomination or eviction, plus the Open Poll fan tally.",
+    metaDesc: "PBB Collab 3.0 voting tally, updated 2 January 2027: 18 housemates remain after Daniela and Ronnie were evicted on 19 December, with no holiday nomination or eviction, plus the Open Poll fan tally.",
     factCardsTitle: "📊 The Result Board at a Glance",
     factCards: [
-      { name: "🗳️ Right now — 1 January 2027", rows: [["Housemates left", "18 — holiday break, no nomination and no eviction"], ["Last evicted", "Daniela Stranner and Ronnie Pasamba — 4th eviction, 19 December"], ["Latest entrants", "Ahtisa Manalo · Andre Flores — entered 20 December"], ["Celebrity guest", "Alden Richards — guest stint during the holiday break, nameplate task on 29 December; not a competing housemate"], ["Next nomination / finale", "Not announced"]] },
+      { name: "🗳️ Right now — 2 January 2027", rows: [["Housemates left", "18 — holiday break, no nomination and no eviction"], ["Last evicted", "Daniela Stranner and Ronnie Pasamba — 4th eviction, 19 December"], ["Latest entrants", "Ahtisa Manalo · Andre Flores — entered 20 December"], ["New Year episode", "Media Noche feast, family-photo surprise and cameras — shown in Friday episode"], ["Celebrity guest", "Alden Richards — holiday guest stint ended, farewell shown in Thursday episode; never a competing housemate"], ["Next episode", "Saturday 2 January 2027, 6:15 PM PHT on GMA (Mon–Fri 9:35 PM, Sun 7:15 PM)"], ["Next nomination / eviction / finale", "Not announced"]] },
       { name: "The Result — 12 December 2026", rows: [["Evicted (Kapuso)", "Raheel Bhyria — 27.38% of the vote to save"], ["Evicted (Kapamilya)", "Shea Valerio — 24.57% of the vote to save"], ["Survived", "Mikee Quintos · Bela Arcal · Race Matias · Lorelaine Sañosa"], ["Housemates left", "18 of 24"], ["Last updated", "Saturday, 12 December 2026"], ["Next nominations", "Not announced — no holiday eviction; 18 remain"]] },
-      { name: "What This Tally Is (and Is Not)", rows: [["This tally", "The VisitBest Open Poll board from the 3rd-eviction voting week — free fan votes on this page"], ["The official vote", "Vote-to-save on the Maya app, ₱1.00 per vote"], ["Official result", "Raheel Bhyria 27.38% · Shea Valerio 24.57% — the safe nominees' percentages were not published in the result reports"], ["Nomination points", "Mikee 17 · Race 9 · Lorelaine 9 · Shea 6 · Bela 3 · Raheel 3"]] },
+      { name: "What This Tally Is (and Is Not)", rows: [["This tally", "The VisitBest Open Poll board from the 3rd-eviction voting week — free fan votes on this page"], ["The official vote", "Vote-to-save on the Maya app, ₱1.00 per vote"], ["Official result (4th eviction)", "Kapamilya: Primo 41.23% · Race 39.66% · Daniela 19.12% evicted. Kapuso: Bela 73.81% · Lexi 19.59% · Ronnie 6.6% evicted"], ["Nomination points", "Mikee 17 · Race 9 · Lorelaine 9 · Shea 6 · Bela 3 · Raheel 3"]] },
     ],
   },
   {
@@ -2728,8 +2728,8 @@ export const polls = [
     image: "/assets/bb-pbb-collab3/cover-nominations.jpg",
     title: "PBB Collab 3.0 Nominations — 5th Round Pending, 4th Result: Daniela & Ronnie Out",
     h1: "PBB Collab 3.0 Nominations — 4th Round: Daniela, Race, Primo, Ronnie, Lexi & Bela",
-    lead: "Latest, 25 December 2026: the 5th PBB Collab 3.0 nominations are not yet announced — Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, Ahtisa Manalo and Andre Flores entered on 20 December, and 18 housemates remain with no eviction over the holidays. Below: the full 4th nomination round (Daniela 18 points, Ronnie 13, Primo auto-nominated) and every round so far.",
-    heroBadge: "PBB COLLAB 3.0 · NOMINATIONS · UPDATED 25 DEC 2026",
+    lead: "Latest, 2 January 2027: the 5th PBB Collab 3.0 nomination round has still not been announced — there was no nomination and no eviction over Christmas and New Year, celebrity guest Alden Richards has ended his holiday guest stint, and the 18 remaining housemates (nine Kapuso, nine Kapamilya) welcomed 2027 with a Media Noche feast inside the house. Daniela Stranner and Ronnie Pasamba were the last evictees, on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. When the 5th round is announced it will follow the same pattern as the rounds below: housemates give nomination points in the confession room, the Ligtask winners earn immunity, and the highest scorers on each side face the Maya vote to save. Below: the full 4th nomination round (Daniela 18 points, Ronnie 13, Primo auto-nominated) and every round so far.",
+    heroBadge: "PBB COLLAB 3.0 · NOMINATIONS · 5TH ROUND PENDING · UPDATED 2 JAN 2027",
     leaderNote: "Open Poll leader right now: Lexi Gonzales \u2014 fan votes only, never the official result. This poll now covers the 4th nominations; Raheel Bhyria and Shea Valerio were evicted on 12 December.",
     pollType: "pbb-collab3",
     question: "Who least deserved to be nominated in the 4th round of PBB Collab 3.0?",
@@ -2743,7 +2743,7 @@ export const polls = [
     factCardsTitle: "📝 Nominations at a Glance",
     factCards: [
       { name: "The 3rd Nominations (6 December 2026) — Outcome", rows: [["Kapamilya nominees", "Lorelaine Sañosa (9) · Race Matias (9) · Shea Valerio (6)"], ["Kapuso nominees", "Mikee Quintos (17) · Bela Arcal (3) · Raheel Bhyria (3)"], ["Immune this round", "Team Orange — Daniela, Lans, Nathan, Ronnie (Ligtask winners)"], ["Highest single-round points", "Mikee Quintos — 17 (a season record)"], ["Eviction from this round", "Saturday, 12 December 2026 — Raheel Bhyria (27.38%) and Shea Valerio (24.57%) evicted"], ["Next nominations", "Sunday, 13 December 2026"]] },
-      { name: "The Season So Far", rows: [["Rounds completed", "3 — 8 November, 15 November, 6 December"], ["Most-nominated housemates", "Primo, Nathan, Nicole, Mikee, Bela, Raheel — nominated twice each"], ["Never nominated", "Anthony, Gehlee, Winwyn, Jeo, Lans and most later entrants (so far)"], ["Evicted from rounds 1–3", "Calix, Ethan (14 Nov) · Cianne, Nicole (21 Nov) · Raheel, Shea (12 Dec)"], ["Housemates left", "18"]] },
+      { name: "The Season So Far", rows: [["Rounds completed", "4 — 8 November, 15 November, 6 December, 13 December; 5th round not announced"], ["Most-nominated housemates", "Primo, Nathan, Nicole, Mikee, Bela, Raheel — nominated twice each"], ["Never nominated", "Anthony, Gehlee, Winwyn, Jeo, Lans and most later entrants (so far)"], ["Evicted from rounds 1–4", "Calix, Ethan (14 Nov) · Cianne, Nicole (21 Nov) · Raheel, Shea (12 Dec) · Daniela, Ronnie (19 Dec)"], ["Housemates left", "18"]] },
     ],
   },
   {
@@ -2781,7 +2781,7 @@ export const polls = [
   "image": "/assets/bb-pbb-collab3/cover-tally.jpg",
   "title": "PBB Collab 3.0 Voting Results Today — Latest Official Result & Percentages | VisitBest",
   "h1": "PBB Collab 3.0 Voting Results — Latest Official Result",
-  "lead": "Updated 1 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. Celebrity guest Alden Richards spent a guest stint in the house during the holiday break — he received a nameplate on 29 December and was tasked to pretend to be an official housemate — but he is a guest, not a competing housemate. The next nomination round and the finale have not been announced. There is no new voting result today because nominations are closed in the holiday break. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "lead": "Updated 2 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. The housemates welcomed 2027 together inside Bahay ni Kuya: Friday's episode showed a surprise Media Noche feast in the dining area, Mikee Quintos led the prayer before the toast, Kuya gave every housemate photographs of their family, and the group was handed cameras to capture their own New Year memories. Celebrity guest Alden Richards has now ended his holiday guest stint: he entered as Dr. Greyson Lazaro, received a nameplate on 29 December, helped the housemates pass the year-end weekly task, was given a surprise birthday celebration by the housemates, and bid them an emotional farewell in Thursday's episode — he was a guest throughout, never a competing housemate, so the count stays at 18. The next nomination round, the next eviction and the finale have not been announced. There is no new voting result today because nominations are closed in the holiday break. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
   "heroBadge": "PBB COLLAB 3.0 · VOTING RESULTS · 18 REMAIN",
   "leaderNote": "Open Poll leader right now: Bela Arcal — fan votes only, never the official result",
   "question": "Who deserved to be saved most in the latest PBB Collab 3.0 vote?",
@@ -2831,11 +2831,11 @@ export const polls = [
     "daniela-stranner": 4400,
     "ronnie-pasamba": 3790
   },
-  "metaDesc": "PBB Collab 3.0 voting results, updated 1 January 2027: no vote open in the holiday break, 18 remain; latest official 4th-eviction percentages from 19 December.",
+  "metaDesc": "PBB Collab 3.0 voting results, updated 2 January 2027: no vote open in the holiday break, 18 remain; latest official 4th-eviction percentages from 19 December.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
-      "name": "🗳️ Right now — 1 January 2027",
+      "name": "🗳️ Right now — 2 January 2027",
       "rows": [
         [
           "Housemates left",
@@ -2850,11 +2850,15 @@ export const polls = [
           "Ahtisa Manalo · Andre Flores — entered 20 December"
         ],
         [
+          "New Year episode",
+          "Media Noche feast shown in the 1 January episode"
+        ],
+        [
           "Celebrity guest",
           "Alden Richards — guest stint during the holiday break, nameplate task on 29 December; not a competing housemate"
         ],
         [
-          "Next nomination / finale",
+          "Next nomination / eviction / finale",
           "Not announced"
         ]
       ]
@@ -2895,7 +2899,7 @@ export const polls = [
   "image": "/assets/bb-pbb-collab3/cover-contestants.jpg",
   "title": "PBB Collab 3.0 Housemates — The 18 Still in Bahay ni Kuya | VisitBest",
   "h1": "PBB Collab 3.0 Housemates — 18 Still in the House",
-  "lead": "Updated 1 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. Celebrity guest Alden Richards spent a guest stint in the house during the holiday break — he received a nameplate on 29 December and was tasked to pretend to be an official housemate — but he is a guest, not a competing housemate. The next nomination round and the finale have not been announced. This page lists only the 18 housemates still competing — nine Kapuso and nine Kapamilya — with one-by-one profiles below. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "lead": "Updated 2 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. The housemates welcomed 2027 together inside Bahay ni Kuya: Friday's episode showed a surprise Media Noche feast in the dining area, Mikee Quintos led the prayer before the toast, Kuya gave every housemate photographs of their family, and the group was handed cameras to capture their own New Year memories. Celebrity guest Alden Richards has now ended his holiday guest stint: he entered as Dr. Greyson Lazaro, received a nameplate on 29 December, helped the housemates pass the year-end weekly task, was given a surprise birthday celebration by the housemates, and bid them an emotional farewell in Thursday's episode — he was a guest throughout, never a competing housemate, so the count stays at 18. The next nomination round, the next eviction and the finale have not been announced. This page lists only the 18 housemates still competing — nine Kapuso and nine Kapamilya — with one-by-one profiles below. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
   "heroBadge": "PBB COLLAB 3.0 · HOUSEMATES · 18 REMAIN",
   "leaderNote": "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
   "question": "Who is your favourite housemate still in PBB Collab 3.0?",
@@ -2959,11 +2963,11 @@ export const polls = [
     "bela-arcal": 3180,
     "race-matias": 2570
   },
-  "metaDesc": "PBB Collab 3.0 housemates, updated 1 January 2027: the 18 remaining Kapuso and Kapamilya housemates with profiles, teams and entry days, in the holiday break with no nomination or eviction.",
+  "metaDesc": "PBB Collab 3.0 housemates, updated 2 January 2027: the 18 remaining Kapuso and Kapamilya housemates with profiles, teams and entry days, in the holiday break with no nomination or eviction.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
-      "name": "🗳️ Right now — 1 January 2027",
+      "name": "🗳️ Right now — 2 January 2027",
       "rows": [
         [
           "Housemates left",
@@ -2978,11 +2982,15 @@ export const polls = [
           "Ahtisa Manalo · Andre Flores — entered 20 December"
         ],
         [
+          "New Year episode",
+          "Media Noche feast shown in the 1 January episode"
+        ],
+        [
           "Celebrity guest",
           "Alden Richards — guest stint during the holiday break, nameplate task on 29 December; not a competing housemate"
         ],
         [
-          "Next nomination / finale",
+          "Next nomination / eviction / finale",
           "Not announced"
         ]
       ]
@@ -3023,7 +3031,7 @@ export const polls = [
   "image": "/assets/bb-pbb-collab3/cover-evictions.jpg",
   "title": "PBB Collab 3.0 Eviction Night — Next Date, Format & Latest Result | VisitBest",
   "h1": "PBB Collab 3.0 Eviction Night — Next Date and How It Works",
-  "lead": "Updated 1 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. Celebrity guest Alden Richards spent a guest stint in the house during the holiday break — he received a nameplate on 29 December and was tasked to pretend to be an official housemate — but he is a guest, not a competing housemate. The next nomination round and the finale have not been announced. The next eviction night has not been announced. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "lead": "Updated 2 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. The housemates welcomed 2027 together inside Bahay ni Kuya: Friday's episode showed a surprise Media Noche feast in the dining area, Mikee Quintos led the prayer before the toast, Kuya gave every housemate photographs of their family, and the group was handed cameras to capture their own New Year memories. Celebrity guest Alden Richards has now ended his holiday guest stint: he entered as Dr. Greyson Lazaro, received a nameplate on 29 December, helped the housemates pass the year-end weekly task, was given a surprise birthday celebration by the housemates, and bid them an emotional farewell in Thursday's episode — he was a guest throughout, never a competing housemate, so the count stays at 18. The next nomination round, the next eviction and the finale have not been announced. The next eviction night has not been announced. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
   "heroBadge": "PBB COLLAB 3.0 · EVICTION NIGHT · NEXT DATE TBA",
   "leaderNote": "Open Poll leader right now: Bela Arcal — fan votes only, never the official result",
   "question": "Who should survive the next PBB Collab 3.0 eviction night?",
@@ -3073,11 +3081,11 @@ export const polls = [
     "daniela-stranner": 4400,
     "ronnie-pasamba": 3790
   },
-  "metaDesc": "PBB Collab 3.0 eviction night, updated 1 January 2027: next date not announced, 18 remain in the holiday break; latest result was the 19 December 4th eviction.",
+  "metaDesc": "PBB Collab 3.0 eviction night, updated 2 January 2027: next date not announced, 18 remain in the holiday break; latest result was the 19 December 4th eviction.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
-      "name": "🗳️ Right now — 1 January 2027",
+      "name": "🗳️ Right now — 2 January 2027",
       "rows": [
         [
           "Housemates left",
@@ -3092,11 +3100,15 @@ export const polls = [
           "Ahtisa Manalo · Andre Flores — entered 20 December"
         ],
         [
+          "New Year episode",
+          "Media Noche feast shown in the 1 January episode"
+        ],
+        [
           "Celebrity guest",
           "Alden Richards — guest stint during the holiday break, nameplate task on 29 December; not a competing housemate"
         ],
         [
-          "Next nomination / finale",
+          "Next nomination / eviction / finale",
           "Not announced"
         ]
       ]
@@ -3137,7 +3149,7 @@ export const polls = [
   "image": "/assets/bb-pbb-collab3/cover-nominations.jpg",
   "title": "PBB Collab 3.0 Nomination Night — Next Round, Points & Ligtask | VisitBest",
   "h1": "PBB Collab 3.0 Nomination Night — Next Round and How Points Work",
-  "lead": "Updated 1 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. Celebrity guest Alden Richards spent a guest stint in the house during the holiday break — he received a nameplate on 29 December and was tasked to pretend to be an official housemate — but he is a guest, not a competing housemate. The next nomination round and the finale have not been announced. The next nomination night has not been announced. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "lead": "Updated 2 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. The housemates welcomed 2027 together inside Bahay ni Kuya: Friday's episode showed a surprise Media Noche feast in the dining area, Mikee Quintos led the prayer before the toast, Kuya gave every housemate photographs of their family, and the group was handed cameras to capture their own New Year memories. Celebrity guest Alden Richards has now ended his holiday guest stint: he entered as Dr. Greyson Lazaro, received a nameplate on 29 December, helped the housemates pass the year-end weekly task, was given a surprise birthday celebration by the housemates, and bid them an emotional farewell in Thursday's episode — he was a guest throughout, never a competing housemate, so the count stays at 18. The next nomination round, the next eviction and the finale have not been announced. The next nomination night has not been announced. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
   "heroBadge": "PBB COLLAB 3.0 · NOMINATION NIGHT · NEXT ROUND TBA",
   "leaderNote": "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
   "question": "Who least deserves nomination in the next PBB Collab 3.0 round?",
@@ -3201,11 +3213,11 @@ export const polls = [
     "bela-arcal": 3180,
     "race-matias": 2570
   },
-  "metaDesc": "PBB Collab 3.0 nomination night, updated 1 January 2027: next round not announced, 18 remain in the holiday break; how nomination points and Ligtask immunity work.",
+  "metaDesc": "PBB Collab 3.0 nomination night, updated 2 January 2027: next round not announced, 18 remain in the holiday break; how nomination points and Ligtask immunity work.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
-      "name": "🗳️ Right now — 1 January 2027",
+      "name": "🗳️ Right now — 2 January 2027",
       "rows": [
         [
           "Housemates left",
@@ -3220,11 +3232,15 @@ export const polls = [
           "Ahtisa Manalo · Andre Flores — entered 20 December"
         ],
         [
+          "New Year episode",
+          "Media Noche feast shown in the 1 January episode"
+        ],
+        [
           "Celebrity guest",
           "Alden Richards — guest stint during the holiday break, nameplate task on 29 December; not a competing housemate"
         ],
         [
-          "Next nomination / finale",
+          "Next nomination / eviction / finale",
           "Not announced"
         ]
       ]
@@ -3265,7 +3281,7 @@ export const polls = [
   "image": "/assets/bb-pbb-collab3/cover-finale.jpg",
   "title": "PBB Collab 3.0 Final Voting — Big Night Vote, Finalists & How to Vote | VisitBest",
   "h1": "PBB Collab 3.0 Final Voting — What Is Confirmed So Far",
-  "lead": "Updated 1 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. Celebrity guest Alden Richards spent a guest stint in the house during the holiday break — he received a nameplate on 29 December and was tasked to pretend to be an official housemate — but he is a guest, not a competing housemate. The next nomination round and the finale have not been announced. Final voting has not opened and the Big Night finale date is still unannounced. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "lead": "Updated 2 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. The housemates welcomed 2027 together inside Bahay ni Kuya: Friday's episode showed a surprise Media Noche feast in the dining area, Mikee Quintos led the prayer before the toast, Kuya gave every housemate photographs of their family, and the group was handed cameras to capture their own New Year memories. Celebrity guest Alden Richards has now ended his holiday guest stint: he entered as Dr. Greyson Lazaro, received a nameplate on 29 December, helped the housemates pass the year-end weekly task, was given a surprise birthday celebration by the housemates, and bid them an emotional farewell in Thursday's episode — he was a guest throughout, never a competing housemate, so the count stays at 18. The next nomination round, the next eviction and the finale have not been announced. Final voting has not opened and the Big Night finale date is still unannounced. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
   "heroBadge": "PBB COLLAB 3.0 · FINAL VOTING · NOT OPEN YET",
   "leaderNote": "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
   "question": "Who would you vote for in the PBB Collab 3.0 final?",
@@ -3329,11 +3345,11 @@ export const polls = [
     "bela-arcal": 3180,
     "race-matias": 2570
   },
-  "metaDesc": "PBB Collab 3.0 final voting, updated 1 January 2027: not open yet, finale date unannounced, 18 housemates remain; how official Maya voting works and the fan final poll.",
+  "metaDesc": "PBB Collab 3.0 final voting, updated 2 January 2027: not open yet, finale date unannounced, 18 housemates remain; how official Maya voting works and the fan final poll.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
-      "name": "🗳️ Right now — 1 January 2027",
+      "name": "🗳️ Right now — 2 January 2027",
       "rows": [
         [
           "Housemates left",
@@ -3348,11 +3364,15 @@ export const polls = [
           "Ahtisa Manalo · Andre Flores — entered 20 December"
         ],
         [
+          "New Year episode",
+          "Media Noche feast shown in the 1 January episode"
+        ],
+        [
           "Celebrity guest",
           "Alden Richards — guest stint during the holiday break, nameplate task on 29 December; not a competing housemate"
         ],
         [
-          "Next nomination / finale",
+          "Next nomination / eviction / finale",
           "Not announced"
         ]
       ]
@@ -3393,7 +3413,7 @@ export const polls = [
   "image": "/assets/bb-pbb-collab3/cover-evictions.jpg",
   "title": "PBB Collab 3.0 Evicted Housemates — All 8 Who Left, With Percentages | VisitBest",
   "h1": "PBB Collab 3.0 Evicted Housemates — All 8 Who Have Left",
-  "lead": "Updated 1 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. Celebrity guest Alden Richards spent a guest stint in the house during the holiday break — he received a nameplate on 29 December and was tasked to pretend to be an official housemate — but he is a guest, not a competing housemate. The next nomination round and the finale have not been announced. Eight housemates have been evicted across four eviction nights. One-by-one profiles of all eight are below. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "lead": "Updated 2 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. The housemates welcomed 2027 together inside Bahay ni Kuya: Friday's episode showed a surprise Media Noche feast in the dining area, Mikee Quintos led the prayer before the toast, Kuya gave every housemate photographs of their family, and the group was handed cameras to capture their own New Year memories. Celebrity guest Alden Richards has now ended his holiday guest stint: he entered as Dr. Greyson Lazaro, received a nameplate on 29 December, helped the housemates pass the year-end weekly task, was given a surprise birthday celebration by the housemates, and bid them an emotional farewell in Thursday's episode — he was a guest throughout, never a competing housemate, so the count stays at 18. The next nomination round, the next eviction and the finale have not been announced. Eight housemates have been evicted across four eviction nights. One-by-one profiles of all eight are below. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
   "heroBadge": "PBB COLLAB 3.0 · EVICTED HOUSEMATES · 8 OUT · 18 REMAIN",
   "leaderNote": "Open Poll leader right now: Daniela Stranner — fan votes only, never the official result",
   "question": "Which evicted PBB Collab 3.0 housemate do you miss most?",
@@ -3457,11 +3477,11 @@ export const polls = [
     "calix-esguerra": 3180,
     "ethan-benares": 2570
   },
-  "metaDesc": "PBB Collab 3.0 evicted housemates, updated 1 January 2027: all 8 who left across four eviction nights with dates and official percentages, most recently Daniela and Ronnie on 19 December; 18 remain.",
+  "metaDesc": "PBB Collab 3.0 evicted housemates, updated 2 January 2027: all 8 who left across four eviction nights with dates and official percentages, most recently Daniela and Ronnie on 19 December; 18 remain.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
-      "name": "🗳️ Right now — 1 January 2027",
+      "name": "🗳️ Right now — 2 January 2027",
       "rows": [
         [
           "Housemates left",
@@ -3476,11 +3496,15 @@ export const polls = [
           "Ahtisa Manalo · Andre Flores — entered 20 December"
         ],
         [
+          "New Year episode",
+          "Media Noche feast shown in the 1 January episode"
+        ],
+        [
           "Celebrity guest",
           "Alden Richards — guest stint during the holiday break, nameplate task on 29 December; not a competing housemate"
         ],
         [
-          "Next nomination / finale",
+          "Next nomination / eviction / finale",
           "Not announced"
         ]
       ]
@@ -3521,7 +3545,7 @@ export const polls = [
   "image": "/assets/bb-pbb-collab3/cover-prediction.jpg",
   "title": "PBB Collab 3.0 Big Winner — Who Will Win, Contenders & Prize | VisitBest",
   "h1": "PBB Collab 3.0 Big Winner — The Race So Far",
-  "lead": "Updated 1 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. Celebrity guest Alden Richards spent a guest stint in the house during the holiday break — he received a nameplate on 29 December and was tasked to pretend to be an official housemate — but he is a guest, not a competing housemate. The next nomination round and the finale have not been announced. No Big Winner has been decided and the finale date is unannounced. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
+  "lead": "Updated 2 January 2027: 18 housemates remain in Pinoy Big Brother Collab 3.0 during the holiday break, with no nomination and no eviction. Daniela Stranner and Ronnie Pasamba were evicted at the 4th eviction on 19 December, and Ahtisa Manalo and Andre Flores entered on 20 December. The housemates welcomed 2027 together inside Bahay ni Kuya: Friday's episode showed a surprise Media Noche feast in the dining area, Mikee Quintos led the prayer before the toast, Kuya gave every housemate photographs of their family, and the group was handed cameras to capture their own New Year memories. Celebrity guest Alden Richards has now ended his holiday guest stint: he entered as Dr. Greyson Lazaro, received a nameplate on 29 December, helped the housemates pass the year-end weekly task, was given a surprise birthday celebration by the housemates, and bid them an emotional farewell in Thursday's episode — he was a guest throughout, never a competing housemate, so the count stays at 18. The next nomination round, the next eviction and the finale have not been announced. No Big Winner has been decided and the finale date is unannounced. The Open Poll below is VisitBest fan sentiment only, never the official Maya result.",
   "heroBadge": "PBB COLLAB 3.0 · BIG WINNER RACE · 18 REMAIN",
   "leaderNote": "Open Poll leader right now: Nathan Garcia — fan votes only, never the official result",
   "question": "Who will be the PBB Collab 3.0 Big Winner?",
@@ -3585,11 +3609,11 @@ export const polls = [
     "bela-arcal": 3180,
     "race-matias": 2570
   },
-  "metaDesc": "PBB Collab 3.0 Big Winner race, updated 1 January 2027: 18 remain in the holiday break, finale unannounced, contenders ranked on official vote-to-save tallies plus the fan poll.",
+  "metaDesc": "PBB Collab 3.0 Big Winner race, updated 2 January 2027: 18 remain in the holiday break, finale unannounced, contenders ranked on official vote-to-save tallies plus the fan poll.",
   "factCardsTitle": "Key facts",
   "factCards": [
     {
-      "name": "🗳️ Right now — 1 January 2027",
+      "name": "🗳️ Right now — 2 January 2027",
       "rows": [
         [
           "Housemates left",
@@ -3604,11 +3628,15 @@ export const polls = [
           "Ahtisa Manalo · Andre Flores — entered 20 December"
         ],
         [
+          "New Year episode",
+          "Media Noche feast shown in the 1 January episode"
+        ],
+        [
           "Celebrity guest",
           "Alden Richards — guest stint during the holiday break, nameplate task on 29 December; not a competing housemate"
         ],
         [
-          "Next nomination / finale",
+          "Next nomination / eviction / finale",
           "Not announced"
         ]
       ]
@@ -3647,9 +3675,9 @@ export const polls = [
   {
     slug: "big-brother-vip-kosova-5",
     image: "/assets/bb-kosova5/cover-hub.jpg",
-    title: "Big Brother VIP Kosova 5 — 16 Remain, Swap Set for 8 January | VisitBest",
-    h1: "Big Brother VIP Kosova 5 — 16 Housemates Remain, Favourite-of-Week Vote Open",
-    lead: "Updated 1 January 2027: 16 housemates remain in Big Brother VIP Kosova 5. Donika was evicted at the Friday 25 December Prime with the fewest save votes, and Prime 18 on Monday 28 December had no eviction. At that Prime a favourite-of-the-week televote opened: the least-voted housemate is automatically nominated. Emra has asked to leave but is still in the house, so the count is unchanged. An international swap with a European Big Brother is announced for 8 January 2027; the partner country has not been confirmed.",
+    title: "Big Brother VIP Kosova 5 — 16 Remain, Festive 1 Jan Prime, Swap 8 January | VisitBest",
+    h1: "Big Brother VIP Kosova 5 — 16 Housemates Remain, European Swap on 8 January",
+    lead: "Updated 2 January 2027: 16 housemates remain in Big Brother VIP Kosova 5. Donika was evicted at the Friday 25 December Prime with the fewest save votes. A festive Prime aired on Friday 1 January 2027 with personal confession clips for the housemates and no eviction reported, so the count stands at 16. An international swap with a European Big Brother is set for Friday 8 January 2027; the partner country and the housemate involved have not been announced. No current nominee list is confirmed.",
     heroBadge: "BIG BROTHER VIP KOSOVA 5 · 16 REMAIN · SWAP 8 JANUARY",
     leaderNote: "Open Poll leader right now: Nichi — fan votes only, never the official result",
     pollType: "bbvk5",
@@ -3660,17 +3688,17 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Kosova 5 hub, updated 1 January 2027: 16 housemates remain, favourite-of-week televote open with the least-voted auto-nominated, Emra still in the house, European swap on 8 January.",
+    metaDesc: "Big Brother VIP Kosova 5 hub, updated 2 January 2027: 16 housemates remain after the festive 1 January Prime with no eviction reported; European swap on 8 January, country not announced.",
     factCardsTitle: "Kosova 5 — key facts",
-    factCards: [{ name: "🗳️ Right now — 1 January 2027", rows: [["Housemates left", "16"], ["Last evicted", "Donika — Friday 25 December Prime, fewest save votes"], ["Favourite-of-week televote", "Opened at Prime 18 on 28 December — least-voted housemate automatically nominated"], ["Emra", "Has asked to leave but is still in the house — count unchanged at 16"], ["Coming up", "International swap with a European Big Brother announced for 8 January 2027 — partner country not confirmed"]] }, {"name": "🗳️ The season right now", "rows": [["Housemates left", "16 of 30"], ["Prime 14 (14 Dec)", "Esmeralda Avdo evicted"], ["Prime 15 (18 Dec)", "DJ Luckborn walked — elimination postponed; Emra entered as full housemate"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko · Esmeralda Avdo · Sharr Braina · Donika"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri · Edita Abazi · DJ Luckborn"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Finale", "Not announced — expected early–mid February 2027 on past seasons' length"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "Friday 30 October 2026, 21:00 (house opened 29 October)"], ["Watch on", "Klan Kosova · live feed on Artmotion, NimiTV and TVALB"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Companion show", "Big Talk Kosova"], ["Prize", "€200,000 at launch — reported down to €160,000 after in-house reductions"]]}],
+    factCards: [{ name: "🗳️ Right now — 2 January 2027", rows: [["Housemates left", "16"], ["Last evicted", "Donika — Friday 25 December Prime, fewest save votes"], ["Latest Prime", "Festive Prime on Friday 1 January 2027 — confession clips, no eviction reported"], ["Coming up", "International swap with a European Big Brother on Friday 8 January 2027 — country and housemate not announced"], ["Nominees", "No current nominee list confirmed"]] }, {"name": "🗳️ The season right now", "rows": [["Housemates left", "16 of 30"], ["Prime 14 (14 Dec)", "Esmeralda Avdo evicted"], ["Prime 15 (18 Dec)", "DJ Luckborn walked — elimination postponed; Emra entered as full housemate"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko · Esmeralda Avdo · Sharr Braina · Donika"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri · Edita Abazi · DJ Luckborn"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Finale", "Not announced — expected early–mid February 2027 on past seasons' length"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "Friday 30 October 2026, 21:00 (house opened 29 October)"], ["Watch on", "Klan Kosova · live feed on Artmotion, NimiTV and TVALB"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Companion show", "Big Talk Kosova"], ["Prize", "€200,000 at launch — reported down to €160,000 after in-house reductions"]]}],
   },
   {
     slug: "big-brother-vip-kosova-5-voting",
     image: "/assets/bb-kosova5/cover-voting.jpg",
-    title: "Big Brother VIP Kosova 5 Voting — Favourite-of-Week Televote Open, 16 Remain | VisitBest",
-    h1: "Big Brother VIP Kosova 5 Voting — Favourite-of-Week Televote Open",
-    lead: "Updated 1 January 2027: 16 housemates remain in Big Brother VIP Kosova 5. Donika was evicted at the Friday 25 December Prime with the fewest save votes, and Prime 18 on Monday 28 December had no eviction. At that Prime a favourite-of-the-week televote opened: the least-voted housemate is automatically nominated. Emra has asked to leave but is still in the house, so the count is unchanged. An international swap with a European Big Brother is announced for 8 January 2027; the partner country has not been confirmed.",
-    heroBadge: "BBVK 5 · FAVOURITE-OF-WEEK VOTE OPEN · 16 REMAIN · SWAP 8 JANUARY",
+    title: "Big Brother VIP Kosova 5 Voting — 16 Remain, Swap Set for 8 January | VisitBest",
+    h1: "Big Brother VIP Kosova 5 Voting — How Official Voting Works, 16 Remain",
+    lead: "Updated 2 January 2027: 16 housemates remain in Big Brother VIP Kosova 5. Donika was evicted at the Friday 25 December Prime with the fewest save votes. A festive Prime aired on Friday 1 January 2027 with personal confession clips for the housemates and no eviction reported, so the count stands at 16. An international swap with a European Big Brother is set for Friday 8 January 2027; the partner country and the housemate involved have not been announced. No current nominee list is confirmed.",
+    heroBadge: "BBVK 5 · VOTING · 16 REMAIN · SWAP 8 JANUARY",
     leaderNote: "Open Poll leader right now: Nichi — fan votes only, never the official result",
     pollType: "bbvk5",
     question: "Who do you want to SAVE in Big Brother VIP Kosova 5 — Prime 13, Friday 11 December?",
@@ -3680,16 +3708,16 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Kosova 5 voting, updated 1 January 2027: favourite-of-week televote opened 28 December, least-voted housemate auto-nominated, 16 remain. How official voting works.",
+    metaDesc: "Big Brother VIP Kosova 5 voting, updated 2 January 2027: 16 remain, no current nominee list confirmed, European swap on 8 January. How official voting works.",
     factCardsTitle: "Kosova 5 voting — key facts",
-    factCards: [{ name: "🗳️ Right now — 1 January 2027", rows: [["Housemates left", "16"], ["Last evicted", "Donika — Friday 25 December Prime, fewest save votes"], ["Favourite-of-week televote", "Opened at Prime 18 on 28 December — least-voted housemate automatically nominated"], ["Emra", "Has asked to leave but is still in the house — count unchanged at 16"], ["Coming up", "International swap with a European Big Brother announced for 8 January 2027 — partner country not confirmed"]] }, {"name": "🗳️ The latest Primes at a glance", "rows": [["Prime", "Friday 11 December 2026, 21:00 on Klan Kosova (Prime 13) — voting closed"], ["Result", "Sharr Braina fewest votes to save — evicted, then saved by Antoneta Koçi's card; nobody left, 18 remain"], ["Nominees", "Akil Varfi · Anjeza Gubetini · Ensar “Fuego” Elshani · Bleon “Nichi” Krasniqi · Sharr Braina · Shqiponja Mustafaj"], ["Sharr", "Automatically nominated — fewest votes in the captain public vote (Days 33–36)"], ["Akil · Fuego · Nichi · Shqiponja", "Automatically nominated for rule-breaking"], ["Prime 12 (7 Dec)", "No eviction — Edita Abazi walked"], ["Prime 14 (14 Dec)", "Esmeralda Avdo evicted"], ["Prime 15 (18 Dec)", "DJ Luckborn walked; elimination postponed to next live show; Emra entered"], ["Next Prime", "Prime 18 aired Monday 28 December, 21:00 — no eviction or nomination result"], ["Official vote", "Vote to save — SMS or vote.klankosova.tv"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Housemates left", "16 of 30"], ["Primes", "Mondays and Fridays at 21:00"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
+    factCards: [{ name: "🗳️ Right now — 2 January 2027", rows: [["Housemates left", "16"], ["Last evicted", "Donika — Friday 25 December Prime, fewest save votes"], ["Latest Prime", "Festive Prime on Friday 1 January 2027 — confession clips, no eviction reported"], ["Coming up", "International swap with a European Big Brother on Friday 8 January 2027 — country and housemate not announced"], ["Nominees", "No current nominee list confirmed"]] }, {"name": "🗳️ The latest Primes at a glance", "rows": [["Prime", "Friday 11 December 2026, 21:00 on Klan Kosova (Prime 13) — voting closed"], ["Result", "Sharr Braina fewest votes to save — evicted, then saved by Antoneta Koçi's card; nobody left, 18 remain"], ["Nominees", "Akil Varfi · Anjeza Gubetini · Ensar “Fuego” Elshani · Bleon “Nichi” Krasniqi · Sharr Braina · Shqiponja Mustafaj"], ["Sharr", "Automatically nominated — fewest votes in the captain public vote (Days 33–36)"], ["Akil · Fuego · Nichi · Shqiponja", "Automatically nominated for rule-breaking"], ["Prime 12 (7 Dec)", "No eviction — Edita Abazi walked"], ["Prime 14 (14 Dec)", "Esmeralda Avdo evicted"], ["Prime 15 (18 Dec)", "DJ Luckborn walked; elimination postponed to next live show; Emra entered"], ["Latest Prime", "Festive Prime aired Friday 1 January 2027 — no eviction reported; 16 remain"], ["Official vote", "Vote to save — SMS or vote.klankosova.tv"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Housemates left", "16 of 30"], ["Primes", "Mondays and Fridays at 21:00"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
   },
   {
     slug: "big-brother-vip-kosova-5-contestants",
     image: "/assets/bb-kosova5/cover-contestants.jpg",
     title: "Big Brother VIP Kosova 5 Contestants — All 30 Housemates, 16 Remain | VisitBest",
     h1: "Big Brother VIP Kosova 5 Contestants — 16 Housemates Remain",
-    lead: "Updated 1 January 2027: 16 housemates remain in Big Brother VIP Kosova 5. Donika was evicted at the Friday 25 December Prime with the fewest save votes, and Prime 18 on Monday 28 December had no eviction. At that Prime a favourite-of-the-week televote opened: the least-voted housemate is automatically nominated. Emra has asked to leave but is still in the house, so the count is unchanged. An international swap with a European Big Brother is announced for 8 January 2027; the partner country has not been confirmed.",
+    lead: "Updated 2 January 2027: 16 housemates remain in Big Brother VIP Kosova 5. Donika was evicted at the Friday 25 December Prime with the fewest save votes. A festive Prime aired on Friday 1 January 2027 with personal confession clips for the housemates and no eviction reported, so the count stands at 16. An international swap with a European Big Brother is set for Friday 8 January 2027; the partner country and the housemate involved have not been announced. No current nominee list is confirmed.",
     heroBadge: "BBVK 5 · 30 HOUSEMATES · 16 REMAIN",
     leaderNote: "Open Poll leader right now: Nichi — fan votes only, never the official result",
     pollType: "bbvk5",
@@ -3700,16 +3728,16 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Kosova 5 contestants, updated 1 January 2027: all 30 housemates listed, 16 still in the house including Emra, who has asked to leave but remains in the house.",
+    metaDesc: "Big Brother VIP Kosova 5 contestants, updated 2 January 2027: all 30 housemates listed, 16 still in the house after the festive 1 January Prime.",
     factCardsTitle: "The cast — key facts",
-    factCards: [{ name: "🗳️ Right now — 1 January 2027", rows: [["Housemates left", "16"], ["Last evicted", "Donika — Friday 25 December Prime, fewest save votes"], ["Favourite-of-week televote", "Opened at Prime 18 on 28 December — least-voted housemate automatically nominated"], ["Emra", "Has asked to leave but is still in the house — count unchanged at 16"], ["Coming up", "International swap with a European Big Brother announced for 8 January 2027 — partner country not confirmed"]] }, {"name": "👥 The cast at a glance", "rows": [["Entered in total", "30 housemates"], ["Launch", "21 housemates — 3 on Day 1 (29 Oct), the rest on Day 2"], ["Late entries", "Edita Abazi & Erik Birko (Day 16) · Valdrina Haziri (Day 26) · Esmeralda Avdo, Gjergj Krasniqi & Shkurta Rrusta (Day 33) · Donika (Day 38) · DJ Luckborn (Prime 13, 11 Dec) · Emra (Prime 15, 18 Dec)"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko · Esmeralda Avdo · Sharr Braina · Donika"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri · Edita Abazi · DJ Luckborn"], ["Still in the house", "16"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"]]}],
+    factCards: [{ name: "🗳️ Right now — 2 January 2027", rows: [["Housemates left", "16"], ["Last evicted", "Donika — Friday 25 December Prime, fewest save votes"], ["Latest Prime", "Festive Prime on Friday 1 January 2027 — confession clips, no eviction reported"], ["Coming up", "International swap with a European Big Brother on Friday 8 January 2027 — country and housemate not announced"], ["Nominees", "No current nominee list confirmed"]] }, {"name": "👥 The cast at a glance", "rows": [["Entered in total", "30 housemates"], ["Launch", "21 housemates — 3 on Day 1 (29 Oct), the rest on Day 2"], ["Late entries", "Edita Abazi & Erik Birko (Day 16) · Valdrina Haziri (Day 26) · Esmeralda Avdo, Gjergj Krasniqi & Shkurta Rrusta (Day 33) · Donika (Day 38) · DJ Luckborn (Prime 13, 11 Dec) · Emra (Prime 15, 18 Dec)"], ["Evicted so far", "Dion Mala · Rron Isufi · Olga Grigorieva · Adrian Kalanderi · Fatjona Krasniqi · Erik Birko · Esmeralda Avdo · Sharr Braina · Donika"], ["Walked", "Behare Maksutaj · Valdrina Haziri · Valdet Haziri · Edita Abazi · DJ Luckborn"], ["Still in the house", "16"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"], ["Primes", "Mondays and Fridays at 21:00"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"]]}],
   },
   {
     slug: "big-brother-vip-kosova-5-evictions",
     image: "/assets/bb-kosova5/cover-evictions.jpg",
     title: "Big Brother VIP Kosova 5 Evictions — Donika Out on 25 Dec, 16 Remain | VisitBest",
     h1: "Big Brother VIP Kosova 5 Evictions — Donika Out, Full Exit Record With Walks",
-    lead: "Updated 1 January 2027: 16 housemates remain in Big Brother VIP Kosova 5. Donika was evicted at the Friday 25 December Prime with the fewest save votes, and Prime 18 on Monday 28 December had no eviction. At that Prime a favourite-of-the-week televote opened: the least-voted housemate is automatically nominated. Emra has asked to leave but is still in the house, so the count is unchanged. An international swap with a European Big Brother is announced for 8 January 2027; the partner country has not been confirmed.",
+    lead: "Updated 2 January 2027: 16 housemates remain in Big Brother VIP Kosova 5. Donika was evicted at the Friday 25 December Prime with the fewest save votes. A festive Prime aired on Friday 1 January 2027 with personal confession clips for the housemates and no eviction reported, so the count stands at 16. An international swap with a European Big Brother is set for Friday 8 January 2027; the partner country and the housemate involved have not been announced. No current nominee list is confirmed.",
     heroBadge: "BBVK 5 · EVICTIONS · 16 REMAIN",
     leaderNote: "Open Poll leader right now: Erik Birko — fan votes only, never the official result",
     pollType: "bbvk5",
@@ -3720,16 +3748,16 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Kosova 5 evictions, updated 1 January 2027: full exit record, most recently Donika at the 25 December Prime; 16 housemates remain and no new eviction has taken place.",
+    metaDesc: "Big Brother VIP Kosova 5 evictions, updated 2 January 2027: full exit record, most recently Donika at the 25 December Prime; 16 housemates remain and the 1 January festive Prime had no eviction reported.",
     factCardsTitle: "Evictions — key facts",
-    factCards: [{ name: "🗳️ Right now — 1 January 2027", rows: [["Housemates left", "16"], ["Last evicted", "Donika — Friday 25 December Prime, fewest save votes"], ["Favourite-of-week televote", "Opened at Prime 18 on 28 December — least-voted housemate automatically nominated"], ["Emra", "Has asked to leave but is still in the house — count unchanged at 16"], ["Coming up", "International swap with a European Big Brother announced for 8 January 2027 — partner country not confirmed"]] }, {"name": "🚪 Exits at a glance", "rows": [["Evicted — 6 Nov (Day 9)", "Dion Mala — fewest save votes of 9 nominees"], ["Walked — 10 Nov (Day 13)", "Behare Maksutaj — family emergency"], ["Evicted — 13 Nov (Day 16)", "Rron Isufi — all housemates faced the vote"], ["Evicted — 16 Nov (Day 19)", "Olga Grigorieva — open televote, fewest favourite votes"], ["Evicted — 20 Nov (Day 23)", "Adrian Kalanderi"], ["Evicted — 23 Nov (Day 26)", "Fatjona Krasniqi"], ["Evicted — 27 Nov (Day 30)", "Erik Birko — six nominees"], ["Walked — 30 Nov / 3 Dec", "Valdrina Haziri (Day 33) · Valdet Haziri (Day 36, health reasons)"], ["Walked — 7 Dec (Day 40)", "Edita Abazi — left at Prime 12 after meeting her son"], ["Prime 13 — 11 Dec (Day 44)", "No exit — Sharr Braina evicted on the vote, then saved by Antoneta Koçi's card"], ["Evicted — 14 Dec (Prime 14)", "Esmeralda Avdo"], ["Walked — 18 Dec (Prime 15)", "DJ Luckborn — elimination postponed; Emra entered"], ["Next eviction", "Not announced — Prime 18 on 28 December brought no eviction; 16 remain"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Eviction nights", "Prime shows — Mondays and Fridays, 21:00"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
+    factCards: [{ name: "🗳️ Right now — 2 January 2027", rows: [["Housemates left", "16"], ["Last evicted", "Donika — Friday 25 December Prime, fewest save votes"], ["Latest Prime", "Festive Prime on Friday 1 January 2027 — confession clips, no eviction reported"], ["Coming up", "International swap with a European Big Brother on Friday 8 January 2027 — country and housemate not announced"], ["Nominees", "No current nominee list confirmed"]] }, {"name": "🚪 Exits at a glance", "rows": [["Evicted — 6 Nov (Day 9)", "Dion Mala — fewest save votes of 9 nominees"], ["Walked — 10 Nov (Day 13)", "Behare Maksutaj — family emergency"], ["Evicted — 13 Nov (Day 16)", "Rron Isufi — all housemates faced the vote"], ["Evicted — 16 Nov (Day 19)", "Olga Grigorieva — open televote, fewest favourite votes"], ["Evicted — 20 Nov (Day 23)", "Adrian Kalanderi"], ["Evicted — 23 Nov (Day 26)", "Fatjona Krasniqi"], ["Evicted — 27 Nov (Day 30)", "Erik Birko — six nominees"], ["Walked — 30 Nov / 3 Dec", "Valdrina Haziri (Day 33) · Valdet Haziri (Day 36, health reasons)"], ["Walked — 7 Dec (Day 40)", "Edita Abazi — left at Prime 12 after meeting her son"], ["Prime 13 — 11 Dec (Day 44)", "No exit — Sharr Braina evicted on the vote, then saved by Antoneta Koçi's card"], ["Evicted — 14 Dec (Prime 14)", "Esmeralda Avdo"], ["Walked — 18 Dec (Prime 15)", "DJ Luckborn — elimination postponed; Emra entered"], ["Next eviction", "Not announced — the festive 1 January Prime brought no eviction reported; 16 remain"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Eviction nights", "Prime shows — Mondays and Fridays, 21:00"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
   },
   {
     slug: "big-brother-vip-kosova-5-winner-prediction",
     image: "/assets/bb-kosova5/cover-prediction.jpg",
     title: "Big Brother VIP Kosova 5 Winner Prediction — 16 Remain, Top 5 Contenders | VisitBest",
     h1: "Big Brother VIP Kosova 5 Winner Prediction — 16 Remain, The Top 5 Contenders",
-    lead: "Updated 1 January 2027: 16 housemates remain in Big Brother VIP Kosova 5. Donika was evicted at the Friday 25 December Prime with the fewest save votes, and Prime 18 on Monday 28 December had no eviction. At that Prime a favourite-of-the-week televote opened: the least-voted housemate is automatically nominated. Emra has asked to leave but is still in the house, so the count is unchanged. An international swap with a European Big Brother is announced for 8 January 2027; the partner country has not been confirmed.",
+    lead: "Updated 2 January 2027: 16 housemates remain in Big Brother VIP Kosova 5. Donika was evicted at the Friday 25 December Prime with the fewest save votes. A festive Prime aired on Friday 1 January 2027 with personal confession clips for the housemates and no eviction reported, so the count stands at 16. An international swap with a European Big Brother is set for Friday 8 January 2027; the partner country and the housemate involved have not been announced. No current nominee list is confirmed.",
     heroBadge: "BBVK 5 · WINNER PREDICTION · 16 REMAIN · TOP 5",
     leaderNote: "Open Poll leader right now: Nichi — fan votes only, never the official result",
     pollType: "bbvk5",
@@ -3740,17 +3768,17 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Kosova 5 winner prediction, updated 1 January 2027: 16 housemates remain. The Top 5 contenders ranked on Viewers' Favourite votes and survival record, plus the Open Poll.",
+    metaDesc: "Big Brother VIP Kosova 5 winner prediction, updated 2 January 2027: 16 housemates remain. The Top 5 contenders ranked on Viewers' Favourite votes and survival record, plus the Open Poll.",
     factCardsTitle: "Winner race — key facts",
-    factCards: [{ name: "🗳️ Right now — 1 January 2027", rows: [["Housemates left", "16"], ["Last evicted", "Donika — Friday 25 December Prime, fewest save votes"], ["Favourite-of-week televote", "Opened at Prime 18 on 28 December — least-voted housemate automatically nominated"], ["Emra", "Has asked to leave but is still in the house — count unchanged at 16"], ["Coming up", "International swap with a European Big Brother announced for 8 January 2027 — partner country not confirmed"]] }, {"name": "🏆 The Top 5 at a glance", "rows": [["1. Bleon “Nichi” Krasniqi", "Viewers' Favourite twice — Day 12 and Day 19"], ["2. Arlinda Morina", "Viewers' Favourite on Day 26; won her solo stay-or-go public vote"], ["3. Vjollca Haxhiu", "Most votes in the captain public vote (Days 33–36)"], ["4. Anjeza Gubetini", "Voted to face every regular eviction — and still in the house"], ["5. Akil Varfi", "Survived the public votes of Week 1, Day 23 and Day 26"], ["Finale / prize", "Finale date not announced; prize €200,000 at launch, reported at €160,000 after reductions"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Housemates left", "16 of 30"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
+    factCards: [{ name: "🗳️ Right now — 2 January 2027", rows: [["Housemates left", "16"], ["Last evicted", "Donika — Friday 25 December Prime, fewest save votes"], ["Latest Prime", "Festive Prime on Friday 1 January 2027 — confession clips, no eviction reported"], ["Coming up", "International swap with a European Big Brother on Friday 8 January 2027 — country and housemate not announced"], ["Nominees", "No current nominee list confirmed"]] }, {"name": "🏆 The Top 5 at a glance", "rows": [["1. Bleon “Nichi” Krasniqi", "Viewers' Favourite twice — Day 12 and Day 19"], ["2. Arlinda Morina", "Viewers' Favourite on Day 26; won her solo stay-or-go public vote"], ["3. Vjollca Haxhiu", "Most votes in the captain public vote (Days 33–36)"], ["4. Anjeza Gubetini", "Voted to face every regular eviction — and still in the house"], ["5. Akil Varfi", "Survived the public votes of Week 1, Day 23 and Day 26"], ["Finale / prize", "Finale date not announced; prize €200,000 at launch, reported at €160,000 after reductions"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Big Brother VIP Kosova 5 (Season 5)"], ["Premiered", "30 October 2026"], ["Watch on", "Klan Kosova"], ["Housemates left", "16 of 30"], ["Official vote", "Vote to save — SMS 55556 (Kosovo) and vote.klankosova.tv"], ["Hosts", "Alaudin Hamiti · Jonida Vokshi"]]}],
   },
   {
     slug: "big-brother-vip-albania-6",
     image: "/assets/bb-albania6/cover-hub.jpg",
-    title: "Big Brother VIP Albania 6 — Kejsi vs Renée, One Leaves Tomorrow, 16 Remain | VisitBest",
-    h1: "Big Brother VIP Albania 6 — Kejsi vs Renée Head-to-Head, One Leaves Tomorrow",
-    lead: "Updated 1 January 2027: 16 housemates remain in Big Brother VIP Albania 6. Benard was evicted at the Tuesday 29 December Prime, and Dylan Reka was the first evicted, on 26 December. Kejsi Borri and Renée Refo are head-to-head in the black-envelope televote after rule breaks, and one of the two leaves tomorrow, Saturday 2 January 2027. Dita Bej Shala is no longer house leader after the cigarette-sharing rule was broken. The housemates marked New Year with an in-house year-end show. The prize is €200,000.",
-    heroBadge: "BBVA 6 · KEJSI vs RENÉE · ONE LEAVES TOMORROW · 16 REMAIN",
+    title: "Big Brother VIP Albania 6 — Kejsi vs Renée, One Leaves Tonight, 16 Remain | VisitBest",
+    h1: "Big Brother VIP Albania 6 — Kejsi vs Renée Head-to-Head, One Leaves Tonight",
+    lead: "Updated 2 January 2027: 16 housemates remain in Big Brother VIP Albania 6. Dylan Reka was evicted at the 26 December Prime and Benard at the Tuesday 29 December Prime. Kejsi Borri and Renée Refo are head-to-head in the black-envelope televote after rule breaks, and one of the two leaves tonight, Saturday 2 January 2027, at the 21:00 CET Prime on Top Channel. No current house leader is confirmed. The prize is €200,000.",
+    heroBadge: "BBVA 6 · KEJSI vs RENÉE · ONE LEAVES TONIGHT · 16 REMAIN",
     leaderNote: "Open Poll leader right now: Season 2 — Luiz Ejlli's season — fan votes only, never the official result. This poll still asks about past seasons; its options are unchanged after the premiere.",
     pollType: "bbva6",
     question: "Which past Big Brother VIP Albania season was the best so far?",
@@ -3760,17 +3788,17 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Albania 6, updated 1 January 2027: 16 housemates remain, Kejsi Borri and Renée Refo are head-to-head with one out tomorrow 2 January, Dita Bej Shala is no longer leader, prize €200,000.",
+    metaDesc: "Big Brother VIP Albania 6, updated 2 January 2027: 16 housemates remain, Kejsi Borri and Renée Refo head-to-head with one out tonight at the 21:00 CET Prime, prize €200,000.",
     factCardsTitle: "Albania 6 — key facts",
-    factCards: [{ name: "✉️ Right now — 1 January 2027", rows: [["Housemates left", "16"], ["Black envelope", "Kejsi Borri vs Renée Refo head-to-head — one leaves tomorrow, Saturday 2 January 2027"], ["Evicted so far", "Dylan Reka (26 December) · Benard (29 December)"], ["House leader", "Dita Bej Shala is no longer leader after the cigarette-sharing rule was broken"], ["New Year", "Housemates performed an in-house year-end show"], ["Prize", "€200,000"]] }, {"name": "📺 Confirmed for Season 6", "rows": [["Premiere", "Sunday 20 December 2026, 21:00 — Top Channel"], ["Host", "Ledion Liço — appears in the official promo"], ["Live shows", "Tuesdays and Saturdays after the Sunday premiere"], ["Prize", "€200,000"], ["Live channels", "Big Brother VIP 1 and Big Brother VIP 2 on DigitAlb"], ["Special date", "The premiere also marks Top Channel's 25th anniversary"], ["Cast", "16 remain — 15 entered premiere night 20 Dec, Kevin Bogdo, Dita and Benardi entered 22 Dec; Dylan Reka evicted 26 Dec, Benard evicted 29 Dec"], ["First televote", "Vote to save — Albano, Kevin, Dylan, Dita, Blerta and Anastasia; Dylan Reka left at the Saturday 26 December Prime; Benardi was safe in that vote"], ["Opinionists", "Arbër Hajdari + Monika Kryemadhi"], ["Fan Club", "Sundays 12:45 — Rozana Radi + Olti Curri"]]}, {"name": "🏆 The franchise so far", "rows": [["Seasons completed", "5 — from October 2021 to April 2026"], ["Winners", "Ilir Shaqiri · Luiz Ejlli · Egla Ceno · Besart “Gjesti” Kelmendi · Selin Bollati"], ["Hosts so far", "Arbana Osmani (Seasons 1–2) · Ledion Liço (Seasons 3–5)"], ["Season length", "120–137 days"], ["Housemates per season", "30–39"]]}],
+    factCards: [{ name: "✉️ Right now — 2 January 2027", rows: [["Housemates left", "16"], ["Black envelope", "Kejsi Borri vs Renée Refo head-to-head — one leaves tonight, Saturday 2 January 2027, Prime 21:00 CET on Top Channel"], ["Evicted so far", "Dylan Reka (26 December) · Benard (29 December)"], ["House leader", "No current leader confirmed"], ["Prize", "€200,000"]] }, {"name": "📺 Confirmed for Season 6", "rows": [["Premiere", "Sunday 20 December 2026, 21:00 — Top Channel"], ["Host", "Ledion Liço — appears in the official promo"], ["Live shows", "Tuesdays and Saturdays after the Sunday premiere"], ["Prize", "€200,000"], ["Live channels", "Big Brother VIP 1 and Big Brother VIP 2 on DigitAlb"], ["Special date", "The premiere also marks Top Channel's 25th anniversary"], ["Cast", "16 remain — 15 entered premiere night 20 Dec, Kevin Bogdo, Dita and Benardi entered 22 Dec; Dylan Reka evicted 26 Dec, Benard evicted 29 Dec"], ["First televote", "Vote to save — Albano, Kevin, Dylan, Dita, Blerta and Anastasia; Dylan Reka left at the Saturday 26 December Prime; Benardi was safe in that vote"], ["Opinionists", "Arbër Hajdari + Monika Kryemadhi"], ["Fan Club", "Sundays 12:45 — Rozana Radi + Olti Curri"]]}, {"name": "🏆 The franchise so far", "rows": [["Seasons completed", "5 — from October 2021 to April 2026"], ["Winners", "Ilir Shaqiri · Luiz Ejlli · Egla Ceno · Besart “Gjesti” Kelmendi · Selin Bollati"], ["Hosts so far", "Arbana Osmani (Seasons 1–2) · Ledion Liço (Seasons 3–5)"], ["Season length", "120–137 days"], ["Housemates per season", "30–39"]]}],
   },
   {
     slug: "big-brother-vip-albania-6-contestants",
     image: "/assets/bb-albania6/cover-contestants.jpg",
     title: "Big Brother VIP Albania 6 Contestants — All 18 Housemates, 16 Remain | VisitBest",
-    h1: "Big Brother VIP Albania 6 Contestants — 16 Remain, Kejsi vs Renée Next",
-    lead: "Updated 1 January 2027: 16 housemates remain in Big Brother VIP Albania 6. Benard was evicted at the Tuesday 29 December Prime, and Dylan Reka was the first evicted, on 26 December. Kejsi Borri and Renée Refo are head-to-head in the black-envelope televote after rule breaks, and one of the two leaves tomorrow, Saturday 2 January 2027. Dita Bej Shala is no longer house leader after the cigarette-sharing rule was broken. The housemates marked New Year with an in-house year-end show. The prize is €200,000.",
-    heroBadge: "BBVA 6 · 16 REMAIN · KEJSI vs RENÉE · ONE LEAVES TOMORROW",
+    h1: "Big Brother VIP Albania 6 Contestants — 16 Remain, Kejsi vs Renée Tonight",
+    lead: "Updated 2 January 2027: 16 housemates remain in Big Brother VIP Albania 6. Dylan Reka was evicted at the 26 December Prime and Benard at the Tuesday 29 December Prime. Kejsi Borri and Renée Refo are head-to-head in the black-envelope televote after rule breaks, and one of the two leaves tonight, Saturday 2 January 2027, at the 21:00 CET Prime on Top Channel. No current house leader is confirmed. The prize is €200,000.",
+    heroBadge: "BBVA 6 · 16 REMAIN · KEJSI vs RENÉE · ONE LEAVES TONIGHT",
     leaderNote: "Open Poll leader right now: Luiz Ejlli — fan votes only, never the official result. This poll still asks about past winners; its options are unchanged after the premiere.",
     pollType: "bbva6",
     question: "Which past winner would you want back in the Big Brother VIP Albania house?",
@@ -3780,16 +3808,16 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Albania 6 contestants, updated 1 January 2027: all 18 housemates, 16 remaining, Kejsi Borri and Renée Refo head-to-head with one out tomorrow 2 January.",
+    metaDesc: "Big Brother VIP Albania 6 contestants, updated 2 January 2027: all 18 housemates, 16 remaining, Kejsi Borri and Renée Refo head-to-head with one out tonight.",
     factCardsTitle: "The cast — key facts",
-    factCards: [{ name: "✉️ Right now — 1 January 2027", rows: [["Housemates left", "16"], ["Black envelope", "Kejsi Borri vs Renée Refo head-to-head — one leaves tomorrow, Saturday 2 January 2027"], ["Evicted so far", "Dylan Reka (26 December) · Benard (29 December)"], ["House leader", "Dita Bej Shala is no longer leader after the cigarette-sharing rule was broken"], ["New Year", "Housemates performed an in-house year-end show"], ["Prize", "€200,000"]] }, {"name": "👥 The cast — 18 housemates, updated 1 January 2027", "rows": [["Entered premiere night", "15 housemates — Albano Bogdo first, Fero last for the night"], ["Premiere", "Sunday 20 December 2026, 21:00 — Top Channel"], ["Host", "Ledion Liço"], ["Opinionists", "Arbër Hajdari + Monika Kryemadhi — both took their seats on premiere night"], ["Entered 22 December", "Kevin Bogdo, Dita and Benardi — house reached 18; 16 remain after Dylan Reka (26 Dec) and Benard (29 Dec) were evicted"], ["First televote", "Vote to save: Albano, Kevin, Dylan, Dita, Blerta and Anastasia — Dylan Reka left at the Saturday 26 December Prime"], ["First leader", "Renée Refo — found the rabbit in Anastasia's gift box; on 22 Dec she added Anastasia to the first televote"]]}, {"name": "📺 What past casts looked like", "rows": [["Season 1 (2021–22)", "30 housemates"], ["Season 2 (2022–23)", "37 housemates"], ["Season 3 (2024)", "36 housemates"], ["Season 4 (2024–25)", "38 housemates"], ["Season 5 (2025–26)", "39 housemates"], ["Cast mix", "Celebrities — singers, actors, presenters and other public figures"]]}],
+    factCards: [{ name: "✉️ Right now — 2 January 2027", rows: [["Housemates left", "16"], ["Black envelope", "Kejsi Borri vs Renée Refo head-to-head — one leaves tonight, Saturday 2 January 2027, Prime 21:00 CET on Top Channel"], ["Evicted so far", "Dylan Reka (26 December) · Benard (29 December)"], ["House leader", "No current leader confirmed"], ["Prize", "€200,000"]] }, {"name": "👥 The cast — 18 housemates, updated 2 January 2027", "rows": [["Entered premiere night", "15 housemates — Albano Bogdo first, Fero last for the night"], ["Premiere", "Sunday 20 December 2026, 21:00 — Top Channel"], ["Host", "Ledion Liço"], ["Opinionists", "Arbër Hajdari + Monika Kryemadhi — both took their seats on premiere night"], ["Entered 22 December", "Kevin Bogdo, Dita and Benardi — house reached 18; 16 remain after Dylan Reka (26 Dec) and Benard (29 Dec) were evicted"], ["First televote", "Vote to save: Albano, Kevin, Dylan, Dita, Blerta and Anastasia — Dylan Reka left at the Saturday 26 December Prime"], ["First leader", "Renée Refo — found the rabbit in Anastasia's gift box; on 22 Dec she added Anastasia to the first televote"]]}, {"name": "📺 What past casts looked like", "rows": [["Season 1 (2021–22)", "30 housemates"], ["Season 2 (2022–23)", "37 housemates"], ["Season 3 (2024)", "36 housemates"], ["Season 4 (2024–25)", "38 housemates"], ["Season 5 (2025–26)", "39 housemates"], ["Cast mix", "Celebrities — singers, actors, presenters and other public figures"]]}],
   },
   {
     slug: "big-brother-vip-albania-winners",
     image: "/assets/bb-albania6/cover-winners.jpg",
     title: "Big Brother VIP Albania Winners — All 5 Winners, Runners-Up & Prizes | VisitBest",
     h1: "Big Brother VIP Albania Winners — Every Season, S1 to S5",
-    lead: "Updated 1 January 2027: in the current Season 6, Dylan Reka was evicted on 26 December and Benard at the Tuesday 29 December Prime, so 16 housemates remain; Kejsi Borri and Renée Refo are head-to-head in the black-envelope televote, with one of them to leave tomorrow, Saturday 2 January 2027, and the Season 6 prize is €200,000. Five seasons of Big Brother VIP Albania have produced five winners: Ilir Shaqiri (Season 1), Luiz Ejlli (Season 2), Egla Ceno (Season 3), Besart “Gjesti” Kelmendi (Season 4) and Selin Bollati (Season 5).",
+    lead: "Updated 2 January 2027: in the current Season 6, Dylan Reka was evicted on 26 December and Benard at the Tuesday 29 December Prime, so 16 housemates remain; Kejsi Borri and Renée Refo are head-to-head in the black-envelope televote, with one of them to leave tonight, Saturday 2 January 2027, and the Season 6 prize is €200,000. Five seasons of Big Brother VIP Albania have produced five winners: Ilir Shaqiri (Season 1), Luiz Ejlli (Season 2), Egla Ceno (Season 3), Besart “Gjesti” Kelmendi (Season 4) and Selin Bollati (Season 5).",
     heroBadge: "BBVA · WINNERS · 5 SEASONS · SEASON 6 PRIZE €200,000",
     leaderNote: "Open Poll leader right now: Luiz Ejlli — fan votes only, never the official result",
     pollType: "bbva6",
@@ -3800,17 +3828,17 @@ export const polls = [
     openedDate: "7 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother VIP Albania winners, updated 1 January 2027: the full S1–S5 table — Ilir Shaqiri, Luiz Ejlli, Egla Ceno, Besart “Gjesti” Kelmendi and Selin Bollati — plus Season 6 at 16 remaining for €200,000.",
+    metaDesc: "Big Brother VIP Albania winners, updated 2 January 2027: the full S1–S5 table — Ilir Shaqiri, Luiz Ejlli, Egla Ceno, Besart “Gjesti” Kelmendi and Selin Bollati — plus Season 6 at 16 remaining for €200,000.",
     factCardsTitle: "Winners — key facts",
-    factCards: [{ name: "🏆 Right now — 1 January 2027", rows: [["Season 6 housemates left", "16 — Dylan Reka evicted 26 December, Benard evicted 29 December"], ["Black envelope", "Kejsi Borri vs Renée Refo head-to-head — one leaves tomorrow, Saturday 2 January 2027"], ["Season 6 prize", "€200,000"], ["Past winners", "Ilir Shaqiri (S1) · Luiz Ejlli (S2) · Egla Ceno (S3) · Besart “Gjesti” Kelmendi (S4) · Selin Bollati (S5)"]] }, {"name": "📺 The record at a glance", "rows": [["Prize — every season", "€100,000"], ["Longest seasons", "Season 1 — 137 days; Seasons 2 and 3 — 134 days"], ["Biggest cast", "Season 5 — 39 housemates"], ["Hosts", "Arbana Osmani (S1–S2) · Ledion Liço (S3–S5, and S6)"], ["Network", "Top Channel · live on DigitAlb"]]}],
+    factCards: [{ name: "🏆 Right now — 2 January 2027", rows: [["Season 6 housemates left", "16 — Dylan Reka evicted 26 December, Benard evicted 29 December"], ["Black envelope", "Kejsi Borri vs Renée Refo head-to-head — one leaves tonight, Saturday 2 January 2027"], ["Season 6 prize", "€200,000"], ["Past winners", "Ilir Shaqiri (S1) · Luiz Ejlli (S2) · Egla Ceno (S3) · Besart “Gjesti” Kelmendi (S4) · Selin Bollati (S5)"]] }, {"name": "📺 The record at a glance", "rows": [["Prize — every season", "€100,000"], ["Longest seasons", "Season 1 — 137 days; Seasons 2 and 3 — 134 days"], ["Biggest cast", "Season 5 — 39 housemates"], ["Hosts", "Arbana Osmani (S1–S2) · Ledion Liço (S3–S5, and S6)"], ["Network", "Top Channel · live on DigitAlb"]]}],
   },
   {
     slug: "gran-hermano-vip-9",
     image: "/assets/bb-ghvip9/cover-hub.jpg",
-    title: "Gran Hermano VIP 9 — Arturo Requejo Fifth Evicted, 8 Remain | VisitBest",
-    h1: "Gran Hermano VIP 9 — Arturo Requejo Evicted Fifth, Four Nominados Named",
-    lead: "Updated 1 January 2027: Arturo Requejo was evicted at the Especial Etiqueta gala on Tuesday 29 December, the fifth evictee of Gran Hermano VIP 9, losing the final duel to Náyades Lospitao with 51.9% of the vote to evict against her 48.1%; Lía Romero was saved first in the gala. The nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. There was no gala on Thursday 31 December (New Year's Eve): the show returns on Sunday 3 January, the next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Maica Benedicto, Claudia Chacón and Gerard Arias are Hotel Navidad guests until 3 January, not contestants, so they cannot win or be evicted. Gran Hermano VIP 9 is the ninth celebrity season of Gran Hermano on Telecinco, hosted by Jorge Javier Vázquez (galas) and Ion Aramendi (Sunday debates).",
-    heroBadge: "GRAN HERMANO VIP 9 · ARTURO EVICTED 29 DEC · 8 REMAIN",
+    title: "Gran Hermano VIP 9 — Arturo Requejo Fifth Evicted, 8 Remain, Salvations 3 January | VisitBest",
+    h1: "Gran Hermano VIP 9 — Arturo Requejo Evicted Fifth, Four Nominados, Salvations Sunday",
+    lead: "Updated 2 January 2027: Arturo Requejo was evicted at the gala on Tuesday 29 December, the fifth evictee of Gran Hermano VIP 9, with 51.9% of the vote to evict against Náyades Lospitao's 48.1%; Lía Romero was saved first in that gala. The nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. Tomorrow, Sunday 3 January at 22:00 CET, the Hotel Navidad guest stay ends and the first salvations save the least-voted nominees — there is no evicted-contestant return or repesca announced for 3 January. The next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Maica Benedicto, Claudia Chacón and Gerard Arias are Hotel Navidad guests, not contestants, so they cannot win or be evicted. Gran Hermano VIP 9 is the ninth celebrity season of Gran Hermano on Telecinco, hosted by Jorge Javier Vázquez (galas) and Ion Aramendi (Sunday debates).",
+    heroBadge: "GRAN HERMANO VIP 9 · ARTURO EVICTED 29 DEC · 8 REMAIN · SALVATIONS 3 JAN",
     leaderNote: "Open Poll leader right now: Gianmarco Onestini — Paloma González walked out on 8 December and has been removed from this poll; 9 housemates remain — Gianmarco himself was evicted on 17 December. Fan votes only, never the official result",
     pollType: "ghvip9",
     question: "Who is your favourite to win Gran Hermano VIP 9?",
@@ -3820,16 +3848,16 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano VIP 9 hub, updated 1 January 2027: Arturo Requejo evicted fifth on 29 December with 51.9% against Náyades Lospitao's 48.1%; nominados Pipi, Robert, Lía and Nacho, Náyades immune, 8 remain, return 3 January.",
+    metaDesc: "Gran Hermano VIP 9 hub, updated 2 January 2027: Arturo Requejo evicted fifth on 29 December with 51.9% against Náyades Lospitao's 48.1%; nominados Pipi, Robert, Lía and Nacho, 8 remain, Hotel Navidad ends with first salvations on 3 January and no evicted return announced.",
     factCardsTitle: "GH VIP 9 — key facts",
-    factCards: [{ name: "🗳️ Right now — 1 January 2027", rows: [["Fifth evicted", "Arturo Requejo — 29 December Especial Etiqueta gala, 51.9% of the vote to evict against Náyades Lospitao's 48.1%"], ["Nominados", "Pipi Estrada · Robert Mendoza · Lía Romero · Nacho de Borbón"], ["Immune", "Náyades Lospitao"], ["Housemates left", "8 of 14 official contestants"], ["Schedule", "Return Sunday 3 January · eviction Tuesday 5 January · Jorge Javier Vázquez back Thursday 7 January"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests until 3 January, not contestants"]] }, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "Wednesday 18 November 2026, 21:45"], ["Watch on", "Telecinco · 24h live feed on Mediaset Infinity"], ["Hosts", "Jorge Javier Vázquez (galas) · Ion Aramendi (Sunday debates)"], ["House", "Tres Cantos, Madrid — the GH 20 / GH Dúo 4 house"], ["Prize", "€100,000"]]}],
+    factCards: [{ name: "🗳️ Right now — 2 January 2027", rows: [["Fifth evicted", "Arturo Requejo — 29 December gala, 51.9% of the vote to evict against Náyades Lospitao's 48.1%"], ["Nominados", "Pipi Estrada · Robert Mendoza · Lía Romero · Nacho de Borbón"], ["Immune", "Náyades Lospitao"], ["Housemates left", "8"], ["Sunday 3 January, 22:00 CET", "Hotel Navidad guest stay ends + first salvations — no evicted-contestant return or repesca announced"], ["Next eviction", "Tuesday 5 January 2027"], ["Thursday 7 January", "Jorge Javier Vázquez returns to the Thursday galas"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants"]] }, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "Wednesday 18 November 2026, 21:45"], ["Watch on", "Telecinco · 24h live feed on Mediaset Infinity"], ["Hosts", "Jorge Javier Vázquez (galas) · Ion Aramendi (Sunday debates)"], ["House", "Tres Cantos, Madrid — the GH 20 / GH Dúo 4 house"], ["Prize", "€100,000"]]}],
   },
   {
     slug: "gran-hermano-vip-9-voting",
     image: "/assets/bb-ghvip9/cover-voting.jpg",
     title: "Gran Hermano VIP 9 Voting — Pipi, Robert, Lía & Nacho Nominated | VisitBest",
     h1: "Gran Hermano VIP 9 Voting — Four Nominados Face the Vote",
-    lead: "Updated 1 January 2027: Arturo Requejo was evicted at the Especial Etiqueta gala on Tuesday 29 December, the fifth evictee of Gran Hermano VIP 9, losing the final duel to Náyades Lospitao with 51.9% of the vote to evict against her 48.1%; Lía Romero was saved first in the gala. The nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. There was no gala on Thursday 31 December (New Year's Eve): the show returns on Sunday 3 January, the next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Maica Benedicto, Claudia Chacón and Gerard Arias are Hotel Navidad guests until 3 January, not contestants, so they cannot win or be evicted. Official voting is free and vote-to-evict in the Mediaset Infinity app.",
+    lead: "Updated 2 January 2027: Arturo Requejo was evicted at the gala on Tuesday 29 December, the fifth evictee of Gran Hermano VIP 9, with 51.9% of the vote to evict against Náyades Lospitao's 48.1%; Lía Romero was saved first in that gala. The nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. Tomorrow, Sunday 3 January at 22:00 CET, the Hotel Navidad guest stay ends and the first salvations save the least-voted nominees — there is no evicted-contestant return or repesca announced for 3 January. The next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Maica Benedicto, Claudia Chacón and Gerard Arias are Hotel Navidad guests, not contestants, so they cannot win or be evicted. Official voting is free and vote-to-evict in the Mediaset Infinity app.",
     heroBadge: "GH VIP 9 · VOTING · FOUR NOMINADOS · 8 REMAIN",
     leaderNote: "Open Poll leader right now: Pipi Estrada — the nominado fans most want evicted; Carlos Corbacho was the expulsado on 10 December and the current nominados are Arturo Requejo, Lía Romero and Náyades Lospitao, facing tonight’s fifth eviction. Fan votes only, never the official result",
     pollType: "ghvip9",
@@ -3840,16 +3868,16 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano VIP 9 voting, updated 1 January 2027: Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón are nominated with Náyades Lospitao immune; eviction Tuesday 5 January. How the free Mediaset Infinity vote works.",
+    metaDesc: "Gran Hermano VIP 9 voting, updated 2 January 2027: Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón nominated with Náyades Lospitao immune; first salvations 3 January, eviction 5 January. How the free Mediaset Infinity vote works.",
     factCardsTitle: "GH VIP 9 voting — key facts",
-    factCards: [{ name: "🗳️ Right now — 1 January 2027", rows: [["Fifth evicted", "Arturo Requejo — 29 December Especial Etiqueta gala, 51.9% of the vote to evict against Náyades Lospitao's 48.1%"], ["Nominados", "Pipi Estrada · Robert Mendoza · Lía Romero · Nacho de Borbón"], ["Immune", "Náyades Lospitao"], ["Housemates left", "8 of 14 official contestants"], ["Schedule", "Return Sunday 3 January · eviction Tuesday 5 January · Jorge Javier Vázquez back Thursday 7 January"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests until 3 January, not contestants"]] }, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco"], ["Housemates left", "8 of 14 official contestants"], ["Galas", "Expanding to Tuesdays + Thursdays · Sunday Noche de confesiones continues"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
+    factCards: [{ name: "🗳️ Right now — 2 January 2027", rows: [["Fifth evicted", "Arturo Requejo — 29 December gala, 51.9% of the vote to evict against Náyades Lospitao's 48.1%"], ["Nominados", "Pipi Estrada · Robert Mendoza · Lía Romero · Nacho de Borbón"], ["Immune", "Náyades Lospitao"], ["Housemates left", "8"], ["Sunday 3 January, 22:00 CET", "Hotel Navidad guest stay ends + first salvations — no evicted-contestant return or repesca announced"], ["Next eviction", "Tuesday 5 January 2027"], ["Thursday 7 January", "Jorge Javier Vázquez returns to the Thursday galas"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants"]] }, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco"], ["Housemates left", "8 of 14 official contestants"], ["Galas", "Expanding to Tuesdays + Thursdays · Sunday Noche de confesiones continues"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
   },
   {
     slug: "gran-hermano-vip-9-contestants",
     image: "/assets/bb-ghvip9/cover-contestants.jpg",
     title: "Gran Hermano VIP 9 Contestants — All 14 Housemates, 8 Remain | VisitBest",
     h1: "Gran Hermano VIP 9 Contestants — All 14 Housemates and the Hotel Navidad Guests",
-    lead: "Updated 1 January 2027: Arturo Requejo was evicted at the Especial Etiqueta gala on Tuesday 29 December, the fifth evictee of Gran Hermano VIP 9, losing the final duel to Náyades Lospitao with 51.9% of the vote to evict against her 48.1%; Lía Romero was saved first in the gala. The nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. There was no gala on Thursday 31 December (New Year's Eve): the show returns on Sunday 3 January, the next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Maica Benedicto, Claudia Chacón and Gerard Arias are Hotel Navidad guests until 3 January, not contestants, so they cannot win or be evicted.",
+    lead: "Updated 2 January 2027: Arturo Requejo was evicted at the gala on Tuesday 29 December, the fifth evictee of Gran Hermano VIP 9, with 51.9% of the vote to evict against Náyades Lospitao's 48.1%; Lía Romero was saved first in that gala. The nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. Tomorrow, Sunday 3 January at 22:00 CET, the Hotel Navidad guest stay ends and the first salvations save the least-voted nominees — there is no evicted-contestant return or repesca announced for 3 January. The next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Maica Benedicto, Claudia Chacón and Gerard Arias are Hotel Navidad guests, not contestants, so they cannot win or be evicted.",
     heroBadge: "GH VIP 9 · 14 CONTESTANTS · 8 REMAIN · 3 HOTEL NAVIDAD GUESTS",
     leaderNote: "Open Poll leader right now: Gianmarco Onestini — Paloma González (walked 8 December) and Carlos Corbacho (expulsado 10 December) have been removed; the 9 remaining housemates are listed. Fan votes only, never the official result",
     pollType: "ghvip9",
@@ -3860,16 +3888,16 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano VIP 9 contestants, updated 1 January 2027: all 14 official housemates listed, 8 still in the house, and Hotel Navidad guests Maica Benedicto, Claudia Chacón and Gerard Arias as guests until 3 January.",
+    metaDesc: "Gran Hermano VIP 9 contestants, updated 2 January 2027: all 14 official housemates listed, 8 still in the house, and Hotel Navidad guests Maica Benedicto, Claudia Chacón and Gerard Arias as guests whose stay ends 3 January.",
     factCardsTitle: "The cast — key facts",
-    factCards: [{ name: "🗳️ Right now — 1 January 2027", rows: [["Fifth evicted", "Arturo Requejo — 29 December Especial Etiqueta gala, 51.9% of the vote to evict against Náyades Lospitao's 48.1%"], ["Nominados", "Pipi Estrada · Robert Mendoza · Lía Romero · Nacho de Borbón"], ["Immune", "Náyades Lospitao"], ["Housemates left", "8 of 14 official contestants"], ["Schedule", "Return Sunday 3 January · eviction Tuesday 5 January · Jorge Javier Vázquez back Thursday 7 January"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests until 3 January, not contestants"]] }, {"name": "👥 The cast at a glance", "rows": [["Official contestants", "14 — twelve pre-confirmed, two surprise launch-night entries"], ["The +1", "Belén Esteban — infiltrada on a secret mission, NOT a contestant"], ["Out so far", "Cristina Porta — evicted 3 December 2026 · Paloma González — walked out 8 December 2026 · Carlos Corbacho — evicted 10 December 2026 · Gianmarco Onestini — evicted 17 December 2026 · Karmele Marchante — evicted 22 December 2026 · Arturo Requejo — evicted 29 December 2026"], ["Still in the house", "8 — Arturo Requejo evicted fifth on 29 December"], ["Oldest / youngest", "Karmele Marchante, 80 · Náyades Lospitao, 22"], ["Returning players", "Arturo Requejo (GH 11) · Gianmarco Onestini (GH VIP 7)"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco · Mediaset Infinity"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Prize", "€100,000"]]}],
+    factCards: [{ name: "🗳️ Right now — 2 January 2027", rows: [["Fifth evicted", "Arturo Requejo — 29 December gala, 51.9% of the vote to evict against Náyades Lospitao's 48.1%"], ["Nominados", "Pipi Estrada · Robert Mendoza · Lía Romero · Nacho de Borbón"], ["Immune", "Náyades Lospitao"], ["Housemates left", "8"], ["Sunday 3 January, 22:00 CET", "Hotel Navidad guest stay ends + first salvations — no evicted-contestant return or repesca announced"], ["Next eviction", "Tuesday 5 January 2027"], ["Thursday 7 January", "Jorge Javier Vázquez returns to the Thursday galas"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants"]] }, {"name": "👥 The cast at a glance", "rows": [["Official contestants", "14 — twelve pre-confirmed, two surprise launch-night entries"], ["The +1", "Belén Esteban — infiltrada on a secret mission, NOT a contestant"], ["Out so far", "Cristina Porta — evicted 3 December 2026 · Paloma González — walked out 8 December 2026 · Carlos Corbacho — evicted 10 December 2026 · Gianmarco Onestini — evicted 17 December 2026 · Karmele Marchante — evicted 22 December 2026 · Arturo Requejo — evicted 29 December 2026"], ["Still in the house", "8 — Arturo Requejo evicted fifth on 29 December"], ["Oldest / youngest", "Karmele Marchante, 80 · Náyades Lospitao, 22"], ["Returning players", "Arturo Requejo (GH 11) · Gianmarco Onestini (GH VIP 7)"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco · Mediaset Infinity"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Prize", "€100,000"]]}],
   },
   {
     slug: "gran-hermano-vip-9-evictions",
     image: "/assets/bb-ghvip9/cover-evictions.jpg",
     title: "Gran Hermano VIP 9 Evictions — Arturo Requejo Fifth Evicted, 8 Remain | VisitBest",
     h1: "Gran Hermano VIP 9 Evictions — Arturo Out Fifth, Full Exit Record",
-    lead: "Updated 1 January 2027: Arturo Requejo was evicted at the Especial Etiqueta gala on Tuesday 29 December, the fifth evictee of Gran Hermano VIP 9, losing the final duel to Náyades Lospitao with 51.9% of the vote to evict against her 48.1%; Lía Romero was saved first in the gala. The nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. There was no gala on Thursday 31 December (New Year's Eve): the show returns on Sunday 3 January, the next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Maica Benedicto, Claudia Chacón and Gerard Arias are Hotel Navidad guests until 3 January, not contestants, so they cannot win or be evicted.",
+    lead: "Updated 2 January 2027: Arturo Requejo was evicted at the gala on Tuesday 29 December, the fifth evictee of Gran Hermano VIP 9, with 51.9% of the vote to evict against Náyades Lospitao's 48.1%; Lía Romero was saved first in that gala. The nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. Tomorrow, Sunday 3 January at 22:00 CET, the Hotel Navidad guest stay ends and the first salvations save the least-voted nominees — there is no evicted-contestant return or repesca announced for 3 January. The next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Maica Benedicto, Claudia Chacón and Gerard Arias are Hotel Navidad guests, not contestants, so they cannot win or be evicted.",
     heroBadge: "GH VIP 9 · EVICTIONS · 5 EVICTED · 8 REMAIN",
     leaderNote: "Open Poll leader right now: Cristina Porta's eviction — fan votes only, never the official result",
     pollType: "ghvip9",
@@ -3880,16 +3908,16 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano VIP 9 evictions, updated 1 January 2027: Arturo Requejo fifth evicted on 29 December (51.9% vs Náyades 48.1%), next eviction Tuesday 5 January, 8 remain.",
+    metaDesc: "Gran Hermano VIP 9 evictions, updated 2 January 2027: Arturo Requejo fifth evicted on 29 December (51.9% vs Náyades 48.1%), first salvations 3 January with no evicted return announced, next eviction 5 January, 8 remain.",
     factCardsTitle: "Evictions — key facts",
-    factCards: [{ name: "🗳️ Right now — 1 January 2027", rows: [["Fifth evicted", "Arturo Requejo — 29 December Especial Etiqueta gala, 51.9% of the vote to evict against Náyades Lospitao's 48.1%"], ["Nominados", "Pipi Estrada · Robert Mendoza · Lía Romero · Nacho de Borbón"], ["Immune", "Náyades Lospitao"], ["Housemates left", "8 of 14 official contestants"], ["Schedule", "Return Sunday 3 January · eviction Tuesday 5 January · Jorge Javier Vázquez back Thursday 7 January"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests until 3 January, not contestants"]] }, {"name": "🚪 Exits at a glance", "rows": [["Walked — 8 December 2026 (Day 21)", "Paloma González — voluntary walk-out after rows in the house"], ["Left — 25 November 2026 (Day 8)", "Belén Esteban — infiltrada mission ended; declined to become a contestant"], ["Evicted — 3 December 2026 (Day 16)", "Cristina Porta — 55.1% of the vote to evict, against Gianmarco Onestini 44.9%"], ["Saved — 6 December 2026 (Day 19)", "Karmele Marchante — only 7.1% of the evict vote"], ["Evicted — 10 December 2026 (Day 23)", "Carlos Corbacho — second expulsado; Náyades Lospitao and Robert Mendoza survived (no verified vote % published)"], ["Reported nominados", "Arturo Requejo · Lía Romero · Náyades Lospitao — fifth eviction at the gala held Tuesday 29 December; Arturo Requejo evicted fifth, 51.9% vs Náyades Lospitao 48.1%"], ["Show nights", "Extraordinary gala Especial Etiqueta held Tuesday 29 December — fifth eviction; no gala Thursday 31 December (New Year's Eve)"], ["Official vote", "Free vote to evict — Mediaset Infinity app"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco"], ["Housemates left", "8 of 14 official contestants"], ["Galas", "Expanding to Tuesdays + Thursdays · Sunday Noche de confesiones"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
+    factCards: [{ name: "🗳️ Right now — 2 January 2027", rows: [["Fifth evicted", "Arturo Requejo — 29 December gala, 51.9% of the vote to evict against Náyades Lospitao's 48.1%"], ["Nominados", "Pipi Estrada · Robert Mendoza · Lía Romero · Nacho de Borbón"], ["Immune", "Náyades Lospitao"], ["Housemates left", "8"], ["Sunday 3 January, 22:00 CET", "Hotel Navidad guest stay ends + first salvations — no evicted-contestant return or repesca announced"], ["Next eviction", "Tuesday 5 January 2027"], ["Thursday 7 January", "Jorge Javier Vázquez returns to the Thursday galas"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants"]] }, {"name": "🚪 Exits at a glance", "rows": [["Walked — 8 December 2026 (Day 21)", "Paloma González — voluntary walk-out after rows in the house"], ["Left — 25 November 2026 (Day 8)", "Belén Esteban — infiltrada mission ended; declined to become a contestant"], ["Evicted — 3 December 2026 (Day 16)", "Cristina Porta — 55.1% of the vote to evict, against Gianmarco Onestini 44.9%"], ["Saved — 6 December 2026 (Day 19)", "Karmele Marchante — only 7.1% of the evict vote"], ["Evicted — 10 December 2026 (Day 23)", "Carlos Corbacho — second expulsado; Náyades Lospitao and Robert Mendoza survived (no verified vote % published)"], ["Reported nominados", "Arturo Requejo · Lía Romero · Náyades Lospitao — fifth eviction at the gala held Tuesday 29 December; Arturo Requejo evicted fifth, 51.9% vs Náyades Lospitao 48.1%"], ["Show nights", "Extraordinary gala Especial Etiqueta held Tuesday 29 December — fifth eviction; no gala Thursday 31 December (New Year's Eve)"], ["Official vote", "Free vote to evict — Mediaset Infinity app"]]}, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco"], ["Housemates left", "8 of 14 official contestants"], ["Galas", "Expanding to Tuesdays + Thursdays · Sunday Noche de confesiones"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
   },
   {
     slug: "gran-hermano-vip-9-winner-prediction",
     image: "/assets/bb-ghvip9/cover-prediction.jpg",
     title: "Gran Hermano VIP 9 Winner Prediction — 8 Remain, Four Nominados | VisitBest",
     h1: "Gran Hermano VIP 9 Winner Prediction — Eight Remain After Arturo's Exit",
-    lead: "Updated 1 January 2027: Arturo Requejo was evicted at the Especial Etiqueta gala on Tuesday 29 December, the fifth evictee of Gran Hermano VIP 9, losing the final duel to Náyades Lospitao with 51.9% of the vote to evict against her 48.1%; Lía Romero was saved first in the gala. The nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. There was no gala on Thursday 31 December (New Year's Eve): the show returns on Sunday 3 January, the next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Maica Benedicto, Claudia Chacón and Gerard Arias are Hotel Navidad guests until 3 January, not contestants, so they cannot win or be evicted.",
+    lead: "Updated 2 January 2027: Arturo Requejo was evicted at the gala on Tuesday 29 December, the fifth evictee of Gran Hermano VIP 9, with 51.9% of the vote to evict against Náyades Lospitao's 48.1%; Lía Romero was saved first in that gala. The nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. Tomorrow, Sunday 3 January at 22:00 CET, the Hotel Navidad guest stay ends and the first salvations save the least-voted nominees — there is no evicted-contestant return or repesca announced for 3 January. The next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Maica Benedicto, Claudia Chacón and Gerard Arias are Hotel Navidad guests, not contestants, so they cannot win or be evicted.",
     heroBadge: "GH VIP 9 · WINNER PREDICTION · 8 REMAIN",
     leaderNote: "Open Poll leader right now: Gianmarco Onestini — Paloma González walked out on 8 December and has been removed from the Top 5; 9 housemates remain — Gianmarco himself was evicted on 17 December. Fan votes only, never the official result",
     pollType: "ghvip9",
@@ -3900,9 +3928,9 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano VIP 9 winner prediction, updated 1 January 2027: 8 housemates remain, Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón nominated with Náyades Lospitao immune, plus the VisitBest Open Poll.",
+    metaDesc: "Gran Hermano VIP 9 winner prediction, updated 2 January 2027: 8 housemates remain, Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón nominated with Náyades Lospitao immune, plus the VisitBest Open Poll.",
     factCardsTitle: "Winner race — key facts",
-    factCards: [{ name: "🗳️ Right now — 1 January 2027", rows: [["Fifth evicted", "Arturo Requejo — 29 December Especial Etiqueta gala, 51.9% of the vote to evict against Náyades Lospitao's 48.1%"], ["Nominados", "Pipi Estrada · Robert Mendoza · Lía Romero · Nacho de Borbón"], ["Immune", "Náyades Lospitao"], ["Housemates left", "8 of 14 official contestants"], ["Schedule", "Return Sunday 3 January · eviction Tuesday 5 January · Jorge Javier Vázquez back Thursday 7 January"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests until 3 January, not contestants"]] }, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco · Mediaset Infinity"], ["Housemates left", "8 of 14 official contestants"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
+    factCards: [{ name: "🗳️ Right now — 2 January 2027", rows: [["Fifth evicted", "Arturo Requejo — 29 December gala, 51.9% of the vote to evict against Náyades Lospitao's 48.1%"], ["Nominados", "Pipi Estrada · Robert Mendoza · Lía Romero · Nacho de Borbón"], ["Immune", "Náyades Lospitao"], ["Housemates left", "8"], ["Sunday 3 January, 22:00 CET", "Hotel Navidad guest stay ends + first salvations — no evicted-contestant return or repesca announced"], ["Next eviction", "Tuesday 5 January 2027"], ["Thursday 7 January", "Jorge Javier Vázquez returns to the Thursday galas"], ["Hotel Navidad guests", "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants"]] }, {"name": "📺 The season at a glance", "rows": [["Season", "Gran Hermano VIP 9 (Season 9)"], ["Premiered", "18 November 2026"], ["Watch on", "Telecinco · Mediaset Infinity"], ["Housemates left", "8 of 14 official contestants"], ["Official vote", "Free vote to evict — Mediaset Infinity app"], ["Hosts", "Jorge Javier Vázquez · Ion Aramendi"]]}],
   },
 {
     slug: "big-brother-australia-17-winner",
@@ -3953,8 +3981,8 @@ export const polls = [
     discoverImage: "/assets/bb-dwtsi10/cover-contestants-discover.jpg",
     title: "Dancing with the Stars Ireland 10 Contestants — All 12 Couples & Pairings | VisitBest",
     h1: "Dancing with the Stars Ireland 10 Contestants — All 12 Couples",
-    lead: "Updated 1 January 2027: Dancing with the Stars Ireland Series 10 starts on Sunday 3 January 2027 at 18:30 on RTÉ One and RTÉ Player, with 12 couples: Ruth Codd & Stephen Vincent, Dana & Maciej Zięba, Lystus Ebosele & Ervinas Merfeldas, Seán Fitzgerald & Alex Vladimirov, Nico Reynolds & Laura Nolan, Carla Geary & Rebecca Scott, Jimmy Buckley & Arianna Favaro, Claudia Buckley & Domenico Romagnolo, PJ Kirby & Salome Chachua, Risteárd Cooper & Daniela Roze, Lauren Whelan & Leonardo Lini and Aidan Walsh & Kylee Vincent. There is no elimination in the premiere show; the first couple leaves on Sunday 10 January, when scores and votes are combined. Every couple is profiled below, one by one.",
-    heroBadge: "12 COUPLES · STARTS SUNDAY 3 JANUARY 2027 · RTÉ ONE",
+    lead: "Updated 2 January 2027: Dancing with the Stars Ireland Series 10 starts tomorrow, Sunday 3 January 2027 at 18:30 GMT on RTÉ One and RTÉ Player, with 12 couples: Ruth Codd & Stephen Vincent, Dana & Maciej Zięba, Lystus Ebosele & Ervinas Merfeldas, Seán Fitzgerald & Alex Vladimirov, Nico Reynolds & Laura Nolan, Carla Geary & Rebecca Scott, Jimmy Buckley & Arianna Favaro, Claudia Buckley & Domenico Romagnolo, PJ Kirby & Salome Chachua, Risteárd Cooper & Daniela Roze, Lauren Whelan & Leonardo Lini and Aidan Walsh & Kylee Vincent. Jennifer Zamparelli and Doireann Garrihy present, with Oti Mabuse, Brian Redmond, Arthur Gourounlian and Karen Byrne judging. There is no elimination in the premiere show; the first couple leaves on Sunday 10 January, when scores and votes are combined. Every couple is profiled below, one by one.",
+    heroBadge: "12 COUPLES · STARTS TOMORROW SUNDAY 3 JANUARY 2027 · RTÉ ONE",
     leaderNote: "Open Poll leader right now: Lauren Whelan — fan votes only, never the official result. Pairings revealed 16 December 2026: Whelan dances with reigning champion pro Leonardo Lini.",
     pollType: "dwtsi10",
     question: "Who is your early favourite to win Dancing with the Stars Ireland 10?",
@@ -3977,10 +4005,10 @@ export const polls = [
     openedDate: "15 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Dancing with the Stars Ireland 10 contestants, updated 1 January 2027: all 12 couples and pairings ahead of the Sunday 3 January 18:30 RTÉ One start, with no premiere elimination.",
+    metaDesc: "Dancing with the Stars Ireland 10 contestants, updated 2 January 2027: all 12 couples and pairings ahead of tomorrow's Sunday 3 January 18:30 GMT RTÉ One start, with no premiere elimination.",
     factCardsTitle: "DWTS Ireland 10 Cast — At a Glance",
     factCards: [
-      { name: "💃 Right now — 1 January 2027", rows: [["Starts", "Sunday 3 January 2027, 18:30 — RTÉ One and RTÉ Player"], ["Couples", "12 — Ruth Codd & Stephen Vincent, Dana & Maciej Zięba, Lystus Ebosele & Ervinas Merfeldas, Seán Fitzgerald & Alex Vladimirov, Nico Reynolds & Laura Nolan, Carla Geary & Rebecca Scott, Jimmy Buckley & Arianna Favaro, Claudia Buckley & Domenico Romagnolo, PJ Kirby & Salome Chachua, Risteárd Cooper & Daniela Roze, Lauren Whelan & Leonardo Lini and Aidan Walsh & Kylee Vincent"], ["Premiere elimination", "None — no couple leaves in the first show"], ["First elimination", "Sunday 10 January 2027, scores and votes combined"]] }, { name: "The cast of 12", rows: [["Announced first (9 Dec)", "Ruth Codd · Dana · Lystus Ebosele"], ["Announced 10–11 Dec", "Carla Geary · Seán 'Fitzy' Fitzgerald · Nico Reynolds · Jimmy Buckley · Claudia Buckley"], ["Announced 12–13 Dec", "Aidan Walsh · PJ Kirby"], ["Final two (14 Dec)", "Risteárd Cooper · Lauren Whelan — cast complete, 12 of 12"], ["Professional pairings", "Revealed Wednesday 16 December 2026 — all 12 couples confirmed; see the couples table below"]] },
+      { name: "💃 Right now — 2 January 2027", rows: [["Starts", "Tomorrow, Sunday 3 January 2027, 18:30 GMT — RTÉ One and RTÉ Player"], ["Couples", "12 — Ruth Codd & Stephen Vincent, Dana & Maciej Zięba, Lystus Ebosele & Ervinas Merfeldas, Seán Fitzgerald & Alex Vladimirov, Nico Reynolds & Laura Nolan, Carla Geary & Rebecca Scott, Jimmy Buckley & Arianna Favaro, Claudia Buckley & Domenico Romagnolo, PJ Kirby & Salome Chachua, Risteárd Cooper & Daniela Roze, Lauren Whelan & Leonardo Lini and Aidan Walsh & Kylee Vincent"], ["Hosts", "Jennifer Zamparelli · Doireann Garrihy"], ["Judges", "Oti Mabuse · Brian Redmond · Arthur Gourounlian · Karen Byrne"], ["Premiere elimination", "None — no couple leaves in the first show"], ["First elimination", "Sunday 10 January 2027, scores and votes combined"]] }, { name: "The cast of 12", rows: [["Announced first (9 Dec)", "Ruth Codd · Dana · Lystus Ebosele"], ["Announced 10–11 Dec", "Carla Geary · Seán 'Fitzy' Fitzgerald · Nico Reynolds · Jimmy Buckley · Claudia Buckley"], ["Announced 12–13 Dec", "Aidan Walsh · PJ Kirby"], ["Final two (14 Dec)", "Risteárd Cooper · Lauren Whelan — cast complete, 12 of 12"], ["Professional pairings", "Revealed Wednesday 16 December 2026 — all 12 couples confirmed; see the couples table below"]] },
       { name: "The season", rows: [["Premieres", "Sunday 3 January 2027, 6:30 PM, RTÉ One and RTÉ Player"], ["Presenters", "Jennifer Zamparelli and Doireann Garrihy"], ["Judges", "Head Judge Oti Mabuse, with Brian Redmond, Arthur Gourounlian and Karen Byrne"], ["Official voting", "By phone, text and online during the live shows, as announced by RTÉ"]] }
     ]
   },
@@ -3993,7 +4021,7 @@ export const polls = [
     discoverImage: "/assets/bb-dwtsi10/cover-voting-discover.jpg",
     title: "Dancing with the Stars Ireland 10 Voting Tally — Fan Vote Ranking, All 12 Couples | VisitBest",
     h1: "Dancing with the Stars Ireland 10 Voting Tally — Fan Ranking Today",
-    lead: "Updated 1 January 2027: Dancing with the Stars Ireland Series 10 starts on Sunday 3 January 2027 at 18:30 on RTÉ One and RTÉ Player, with 12 couples: Ruth Codd & Stephen Vincent, Dana & Maciej Zięba, Lystus Ebosele & Ervinas Merfeldas, Seán Fitzgerald & Alex Vladimirov, Nico Reynolds & Laura Nolan, Carla Geary & Rebecca Scott, Jimmy Buckley & Arianna Favaro, Claudia Buckley & Domenico Romagnolo, PJ Kirby & Salome Chachua, Risteárd Cooper & Daniela Roze, Lauren Whelan & Leonardo Lini and Aidan Walsh & Kylee Vincent. There is no elimination in the premiere show; the first couple leaves on Sunday 10 January, when scores and votes are combined. The tally below is the VisitBest Open Poll — audience sentiment only, never the official result.",
+    lead: "Updated 2 January 2027: Dancing with the Stars Ireland Series 10 starts tomorrow, Sunday 3 January 2027 at 18:30 GMT on RTÉ One and RTÉ Player, with 12 couples: Ruth Codd & Stephen Vincent, Dana & Maciej Zięba, Lystus Ebosele & Ervinas Merfeldas, Seán Fitzgerald & Alex Vladimirov, Nico Reynolds & Laura Nolan, Carla Geary & Rebecca Scott, Jimmy Buckley & Arianna Favaro, Claudia Buckley & Domenico Romagnolo, PJ Kirby & Salome Chachua, Risteárd Cooper & Daniela Roze, Lauren Whelan & Leonardo Lini and Aidan Walsh & Kylee Vincent. Jennifer Zamparelli and Doireann Garrihy present, with Oti Mabuse, Brian Redmond, Arthur Gourounlian and Karen Byrne judging. There is no elimination in the premiere show; the first couple leaves on Sunday 10 January, when scores and votes are combined. The tally below is the VisitBest Open Poll — audience sentiment only, never the official result.",
     heroBadge: "VOTING TALLY · 12 COUPLES · FIRST ELIMINATION 10 JANUARY",
     leaderNote: "Open Poll leader right now: Lauren Whelan — fan votes only, never the official result. No live show has aired yet; official voting opens with the series on 3 January 2027.",
     pollType: "dwtsi10",
@@ -4017,10 +4045,10 @@ export const polls = [
     openedDate: "15 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Dancing with the Stars Ireland 10 voting tally, updated 1 January 2027: fan ranking of all 12 couples before the 3 January start; no premiere elimination, first couple out 10 January.",
+    metaDesc: "Dancing with the Stars Ireland 10 voting tally, updated 2 January 2027: fan ranking of all 12 couples before tomorrow's 3 January start; no premiere elimination, first couple out 10 January.",
     factCardsTitle: "DWTS Ireland 10 Tally — At a Glance",
     factCards: [
-      { name: "💃 Right now — 1 January 2027", rows: [["Starts", "Sunday 3 January 2027, 18:30 — RTÉ One and RTÉ Player"], ["Couples", "12 — Ruth Codd & Stephen Vincent, Dana & Maciej Zięba, Lystus Ebosele & Ervinas Merfeldas, Seán Fitzgerald & Alex Vladimirov, Nico Reynolds & Laura Nolan, Carla Geary & Rebecca Scott, Jimmy Buckley & Arianna Favaro, Claudia Buckley & Domenico Romagnolo, PJ Kirby & Salome Chachua, Risteárd Cooper & Daniela Roze, Lauren Whelan & Leonardo Lini and Aidan Walsh & Kylee Vincent"], ["Premiere elimination", "None — no couple leaves in the first show"], ["First elimination", "Sunday 10 January 2027, scores and votes combined"]] }, { name: "The tally", rows: [["Leader (fan votes)", "Lauren Whelan"], ["Contestants ranked", "All 12 announced celebrities"], ["Pairings", "Revealed Wednesday 16 December 2026 — all 12 couples confirmed"], ["First live show", "Sunday 3 January 2027, 6:30 PM, RTÉ One and RTÉ Player"]] },
+      { name: "💃 Right now — 2 January 2027", rows: [["Starts", "Tomorrow, Sunday 3 January 2027, 18:30 GMT — RTÉ One and RTÉ Player"], ["Couples", "12 — Ruth Codd & Stephen Vincent, Dana & Maciej Zięba, Lystus Ebosele & Ervinas Merfeldas, Seán Fitzgerald & Alex Vladimirov, Nico Reynolds & Laura Nolan, Carla Geary & Rebecca Scott, Jimmy Buckley & Arianna Favaro, Claudia Buckley & Domenico Romagnolo, PJ Kirby & Salome Chachua, Risteárd Cooper & Daniela Roze, Lauren Whelan & Leonardo Lini and Aidan Walsh & Kylee Vincent"], ["Hosts", "Jennifer Zamparelli · Doireann Garrihy"], ["Judges", "Oti Mabuse · Brian Redmond · Arthur Gourounlian · Karen Byrne"], ["Premiere elimination", "None — no couple leaves in the first show"], ["First elimination", "Sunday 10 January 2027, scores and votes combined"]] }, { name: "The tally", rows: [["Leader (fan votes)", "Lauren Whelan"], ["Contestants ranked", "All 12 announced celebrities"], ["Pairings", "Revealed Wednesday 16 December 2026 — all 12 couples confirmed"], ["First live show", "Sunday 3 January 2027, 6:30 PM, RTÉ One and RTÉ Player"]] },
       { name: "Official voting", rows: [["Channels", "Phone, text and online during the live shows, as announced by RTÉ"], ["Weekly result", "Judges' scores and public vote count evenly; bottom two dance off"], ["Final", "Public vote alone decides the champion"], ["This page", "VisitBest Open Poll — audience sentiment only, not official votes"]] }
     ]
   },
@@ -4122,8 +4150,8 @@ export const polls = [
     discoverImage: "/assets/bb-traitorsus5/cover-discover.jpg",
     title: "The Traitors US Season 5 — Premiere 14 January 2027, All 23 Cast, Alan Cumming Returns | VisitBest",
     h1: "The Traitors US Season 5 — 23 Celebrity Players, Premieres 14 January 2027 on Peacock",
-    lead: "The Traitors US returns for season 5 on Thursday 14 January 2027 on Peacock, launching with two episodes at 9 PM ET, then weekly on Thursdays to the finale and reunion on 18 March. Alan Cumming hosts 23 celebrity players at Castle Ardross in the Scottish Highlands — Kristin Chenoweth, Chloe Kim, Bianca Del Rio, Dominic Monaghan, Taylor Hale, Michele Fitzgerald, Jag Bains and sixteen more — playing for a prize fund of up to $250,000. Peacock announced the cast on 18 September 2026; who the Traitors are has not been revealed. There is no public vote: murders and banishments are decided inside the castle. Vote for your favourite player in the Open Poll below — audience sentiment only.",
-    heroBadge: "THE TRAITORS US 5 · PREMIERES THURSDAY 14 JANUARY 2027 · PEACOCK · 23 PLAYERS · ALAN CUMMING HOSTS",
+    lead: "Updated 2 January 2027: The Traitors US season 5 premieres on Thursday 14 January 2027 on Peacock, launching with two episodes at 21:00 ET, then weekly on Thursdays to the finale and reunion on 18 March 2027. Alan Cumming hosts 23 celebrity players at Castle Ardross in the Scottish Highlands, playing for a prize of up to $300,000. Who the Traitors are has not been revealed, and there is no public vote: murders and banishments are decided inside the castle. Vote for your favourite player in the Open Poll below — audience sentiment only.",
+    heroBadge: "THE TRAITORS US 5 · PREMIERES THURSDAY 14 JANUARY 2027 · PEACOCK · 23 PLAYERS · UP TO $300,000",
     leaderNote: "Open Poll leader right now: Kristin Chenoweth — fan votes only. The Traitors has no public vote; the castle decides everything.",
     pollType: "traitorsus5",
     question: "Who is your favourite player in The Traitors US Season 5?",
@@ -4157,10 +4185,10 @@ export const polls = [
     openedDate: "15 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "The Traitors US Season 5 premieres 14 January 2027 on Peacock with two episodes: Alan Cumming hosts 23 celebrity players including Kristin Chenoweth, Chloe Kim, Bianca Del Rio and Dominic Monaghan at Castle Ardross for up to $250,000. Full cast, schedule and Open Poll.",
+    metaDesc: "The Traitors US Season 5, updated 2 January 2027: premieres 14 January 2027 on Peacock with two episodes at 21:00 ET; Alan Cumming hosts 23 celebrity players at Castle Ardross for up to $300,000, finale and reunion 18 March.",
     factCardsTitle: "The Traitors US 5 — At a Glance",
     factCards: [
-      { name: "The season", rows: [["Premiere", "Thursday 14 January 2027, 9 PM ET on Peacock — two episodes"], ["Schedule", "Weekly Thursdays to the finale and reunion on 18 March 2027"], ["Host", "Alan Cumming"], ["Castle", "Castle Ardross, Scottish Highlands"], ["Prize fund", "Up to $250,000"]] },
+      { name: "🗡️ Right now — 2 January 2027", rows: [["Premiere", "Thursday 14 January 2027, 21:00 ET on Peacock — two episodes"], ["Host", "Alan Cumming"], ["Players", "23 celebrity players"], ["Prize", "Up to $300,000"], ["Finale and reunion", "18 March 2027"], ["Traitors", "Not revealed before the premiere"]] }, { name: "The season", rows: [["Premiere", "Thursday 14 January 2027, 9 PM ET on Peacock — two episodes"], ["Schedule", "Weekly Thursdays to the finale and reunion on 18 March 2027"], ["Host", "Alan Cumming"], ["Castle", "Castle Ardross, Scottish Highlands"], ["Prize fund", "Up to $300,000"]] },
       { name: "The game", rows: [["Players", "23 celebrities — cast announced 18 September 2026"], ["Traitors", "Secretly chosen by the host — identities not revealed"], ["Public vote", "None — murders and banishments are decided in the castle"], ["This page", "VisitBest Open Poll — audience sentiment only"]] }
     ]
   },
@@ -4172,7 +4200,7 @@ export const polls = [
     discoverImage: "/assets/bb-traitorsus5/cover-contestants-discover.jpg",
     title: "The Traitors US Season 5 Contestants — All 23 Players Profiled | VisitBest",
     h1: "The Traitors US Season 5 Contestants — Meet All 23 Players",
-    lead: "All 23 contestants for The Traitors US Season 5, announced by Peacock on 18 September 2026 and profiled in full below: Bianca Del Rio, Boman Martinez-Reid, Bronwyn Newport, Casey Wilson, Chloe Kim, Cody Simpson, Craig Conover, Cynthia Bailey, Dominic Monaghan, Emira D'Spain, Gizelle Bryant, Iain Stirling, Jag Bains, JaNa Craig, Joey Graziadei, Johnny Sibilly, Kristin Chenoweth, Michele Fitzgerald, Q Burdette, Rachel Robinson, Rashad Jennings, Taylor Hale and Whitney Leavitt. They enter Castle Ardross when the season premieres on Thursday 14 January 2027 on Peacock, hosted by Alan Cumming, playing for up to $250,000. Back your player in the Open Poll — audience sentiment only; there is no public vote in the show.",
+    lead: "Updated 2 January 2027: The Traitors US season 5 premieres on Thursday 14 January 2027 on Peacock, launching with two episodes at 21:00 ET, then weekly on Thursdays to the finale and reunion on 18 March 2027. Alan Cumming hosts 23 celebrity players at Castle Ardross in the Scottish Highlands, playing for a prize of up to $300,000. Who the Traitors are has not been revealed, and there is no public vote: murders and banishments are decided inside the castle. The 23 players are Bianca Del Rio, Boman Martinez-Reid, Bronwyn Newport, Casey Wilson, Chloe Kim, Cody Simpson, Craig Conover, Cynthia Bailey, Dominic Monaghan, Emira D'Spain, Gizelle Bryant, Iain Stirling, Jag Bains, JaNa Craig, Joey Graziadei, Johnny Sibilly, Kristin Chenoweth, Michele Fitzgerald, Q Burdette, Rachel Robinson, Rashad Jennings, Taylor Hale and Whitney Leavitt. Back your player in the Open Poll — audience sentiment only.",
     heroBadge: "THE TRAITORS US 5 CONTESTANTS · ALL 23 PLAYERS · PREMIERES 14 JANUARY 2027 · PEACOCK",
     leaderNote: "Open Poll leader right now: Chloe Kim — fan votes only. Who is a Traitor is not revealed before the premiere.",
     pollType: "traitorsus5",
@@ -4207,11 +4235,11 @@ export const polls = [
     openedDate: "15 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "The Traitors US Season 5 contestants: all 23 players profiled — Kristin Chenoweth, Chloe Kim, Bianca Del Rio, Dominic Monaghan, Taylor Hale, Michele Fitzgerald, Jag Bains and more — premiering 14 January 2027 on Peacock with Alan Cumming.",
+    metaDesc: "The Traitors US Season 5 contestants, updated 2 January 2027: all 23 players profiled — Kristin Chenoweth, Chloe Kim, Bianca Del Rio, Dominic Monaghan, Taylor Hale, Michele Fitzgerald, Jag Bains and more — premiering 14 January 2027 on Peacock with Alan Cumming for up to $300,000.",
     factCardsTitle: "The Traitors US 5 Cast — At a Glance",
     factCards: [
-      { name: "The cast of 23", rows: [["Announced", "18 September 2026 by Peacock"], ["Reality winners", "Taylor Hale and Jag Bains (Big Brother), Michele Fitzgerald (Survivor), Rachel Robinson (The Challenge), Bianca Del Rio (Drag Race)"], ["Screen stars", "Kristin Chenoweth, Dominic Monaghan, Casey Wilson, Johnny Sibilly"], ["Athletes", "Chloe Kim, Rashad Jennings, Cody Simpson"]] },
-      { name: "The season", rows: [["Premiere", "Thursday 14 January 2027, 9 PM ET, Peacock — two episodes"], ["Finale and reunion", "18 March 2027"], ["Host", "Alan Cumming"], ["Prize fund", "Up to $250,000"]] }
+      { name: "🗡️ Right now — 2 January 2027", rows: [["Premiere", "Thursday 14 January 2027, 21:00 ET on Peacock — two episodes"], ["Host", "Alan Cumming"], ["Players", "23 celebrity players"], ["Prize", "Up to $300,000"], ["Finale and reunion", "18 March 2027"], ["Traitors", "Not revealed before the premiere"]] }, { name: "The cast of 23", rows: [["Announced", "18 September 2026 by Peacock"], ["Reality winners", "Taylor Hale and Jag Bains (Big Brother), Michele Fitzgerald (Survivor), Rachel Robinson (The Challenge), Bianca Del Rio (Drag Race)"], ["Screen stars", "Kristin Chenoweth, Dominic Monaghan, Casey Wilson, Johnny Sibilly"], ["Athletes", "Chloe Kim, Rashad Jennings, Cody Simpson"]] },
+      { name: "The season", rows: [["Premiere", "Thursday 14 January 2027, 9 PM ET, Peacock — two episodes"], ["Finale and reunion", "18 March 2027"], ["Host", "Alan Cumming"], ["Prize fund", "Up to $300,000"]] }
     ]
   },
   {
@@ -4222,7 +4250,7 @@ export const polls = [
     discoverImage: "/assets/bb-traitorsus5/cover-prediction-discover.jpg",
     title: "The Traitors US Season 5 Winner Prediction — Who Will Win? Fan Forecast | VisitBest",
     h1: "The Traitors US Season 5 Winner Prediction — Who Will Win the Castle?",
-    lead: "Who will win The Traitors US Season 5? Our pre-premiere prediction ranks all 23 players before the Thursday 14 January 2027 Peacock premiere: proven strategists Michele Fitzgerald, Taylor Hale and Jag Bains start as the players to beat, with Challenge champion Rachel Robinson and star power Kristin Chenoweth and Bianca Del Rio close behind — but in this game the favourite's curse is real, because the Traitors murder the strongest Faithful first and the Round Table banishes the most suspected. Alan Cumming hosts at Castle Ardross for a prize fund of up to $250,000, with the finale and reunion on 18 March. There is no public vote; the Open Poll below is the fan forecast only.",
+    lead: "Updated 2 January 2027: The Traitors US season 5 premieres on Thursday 14 January 2027 on Peacock, launching with two episodes at 21:00 ET, then weekly on Thursdays to the finale and reunion on 18 March 2027. Alan Cumming hosts 23 celebrity players at Castle Ardross in the Scottish Highlands, playing for a prize of up to $300,000. Who the Traitors are has not been revealed, and there is no public vote: murders and banishments are decided inside the castle. Our pre-premiere prediction ranks all 23 players: proven strategists Michele Fitzgerald, Taylor Hale and Jag Bains start as the players to beat, with Rachel Robinson, Kristin Chenoweth and Bianca Del Rio close behind. The Open Poll below is the fan forecast only.",
     heroBadge: "THE TRAITORS US 5 · WINNER PREDICTION · PREMIERES 14 JANUARY 2027 · FINALE 18 MARCH · PEACOCK",
     leaderNote: "Prediction leader right now: Michele Fitzgerald — fan forecast only, never the official result. The Traitors are not yet revealed.",
     pollType: "traitorsus5",
@@ -4257,11 +4285,11 @@ export const polls = [
     openedDate: "15 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "The Traitors US Season 5 winner prediction: Michele Fitzgerald, Taylor Hale and Jag Bains lead the fan forecast of all 23 players before the 14 January 2027 Peacock premiere, finale 18 March, Alan Cumming hosting for up to $250,000.",
+    metaDesc: "The Traitors US Season 5 winner prediction, updated 2 January 2027: Michele Fitzgerald, Taylor Hale and Jag Bains lead the fan forecast of all 23 players before the 14 January 2027 Peacock premiere, finale 18 March, Alan Cumming hosting for up to $300,000.",
     factCardsTitle: "Winner Prediction — At a Glance",
     factCards: [
-      { name: "The forecast", rows: [["Prediction leader", "Michele Fitzgerald (Survivor winner)"], ["Strategists' triangle", "Michele Fitzgerald · Taylor Hale · Jag Bains"], ["Star-power threats", "Kristin Chenoweth · Bianca Del Rio · Dominic Monaghan"], ["Chaos factor", "Q Burdette — unpredictability as a strategy"]] },
-      { name: "The season", rows: [["Premiere", "Thursday 14 January 2027, 9 PM ET, Peacock — two episodes"], ["Finale and reunion", "18 March 2027"], ["Prize fund", "Up to $250,000"], ["Public vote", "None — this poll is a fan forecast only"]] }
+      { name: "🗡️ Right now — 2 January 2027", rows: [["Premiere", "Thursday 14 January 2027, 21:00 ET on Peacock — two episodes"], ["Host", "Alan Cumming"], ["Players", "23 celebrity players"], ["Prize", "Up to $300,000"], ["Finale and reunion", "18 March 2027"], ["Traitors", "Not revealed before the premiere"]] }, { name: "The forecast", rows: [["Prediction leader", "Michele Fitzgerald (Survivor winner)"], ["Strategists' triangle", "Michele Fitzgerald · Taylor Hale · Jag Bains"], ["Star-power threats", "Kristin Chenoweth · Bianca Del Rio · Dominic Monaghan"], ["Chaos factor", "Q Burdette — unpredictability as a strategy"]] },
+      { name: "The season", rows: [["Premiere", "Thursday 14 January 2027, 9 PM ET, Peacock — two episodes"], ["Finale and reunion", "18 March 2027"], ["Prize fund", "Up to $300,000"], ["Public vote", "None — this poll is a fan forecast only"]] }
     ]
   },
   {
@@ -4377,7 +4405,7 @@ export const polls = [
     image: "/assets/bb-bbmzansi7/cover-hub.jpg",
     title: "Big Brother Mzansi 7 Versus — Premiere 24 January 2027, Winners, Voting & News",
     h1: "Big Brother Mzansi 7 — Versus, Premieres 24 January 2027",
-    lead: "Updated 1 January 2027: Big Brother Mzansi Season 7, titled Versus, premieres on Sunday 24 January 2027 at 18:00 on Mzansi Magic (DStv 161), Wethu+ (DStv 163) and DStv Stream. The host and the housemates have not been announced yet — no cast names are confirmed, and this page invents none. Every past winner and how voting worked in earlier seasons is covered below.",
+    lead: "Updated 2 January 2027: Big Brother Mzansi Season 7, titled Versus, premieres on Sunday 24 January 2027 at 18:00 on Mzansi Magic (DStv 161), Wethu+ (DStv 163) and DStv Stream. The host, the housemates and the prize have not been announced yet — no cast names are confirmed, and this page invents none. Every past winner and how voting worked in earlier seasons is covered below.",
     heroBadge: "SEASON 7 VERSUS · PREMIERES SUN 24 JAN 2027 18:00 · MZANSI MAGIC",
     leaderNote: "Season 7 has no announced housemates yet, so this Open Poll is a champions' poll: six winning acts, six verified champions. Liema Pantsi leads on the strength of her record-breaking Season 6 win. When Mzansi Magic announces the Season 7 cast, this hub becomes the home of the Season 7 voting pages.",
     pollType: "bbmzansi7",
@@ -4395,10 +4423,10 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother Mzansi 7, updated 1 January 2027: titled Versus, premieres Sunday 24 January 2027 at 18:00 on Mzansi Magic (DStv 161), Wethu+ (163) and DStv Stream. Host and cast not announced.",
+    metaDesc: "Big Brother Mzansi 7, updated 2 January 2027: titled Versus, premieres Sunday 24 January 2027 at 18:00 on Mzansi Magic (DStv 161), Wethu+ (163) and DStv Stream. Host, cast and prize not announced.",
     factCardsTitle: "Big Brother Mzansi 7 — At a Glance",
     factCards: [
-      { name: "🏠 Right now — 1 January 2027", rows: [["Premiere", "Sunday 24 January 2027, 18:00"], ["Channels", "Mzansi Magic (DStv 161) · Wethu+ (DStv 163) · DStv Stream"], ["Season title", "Versus"], ["Host", "Not announced"], ["Housemates", "Not announced — no confirmed cast names"]] }, { name: "Season 7 status", rows: [["Season", "7 — titled Versus"], ["Confirmed", "By Mzansi Magic / MultiChoice, 16 September 2026"], ["Premiere date", "Sunday 24 January 2027, 18:00 — Mzansi Magic (DStv 161), Wethu+ (163) and DStv Stream"], ["Channel", "Mzansi Magic (DStv 161)"]] },
+      { name: "🏠 Right now — 2 January 2027", rows: [["Premiere", "Sunday 24 January 2027, 18:00"], ["Channels", "Mzansi Magic (DStv 161) · Wethu+ (DStv 163) · DStv Stream"], ["Season title", "Versus"], ["Host", "Not announced"], ["Housemates", "Not announced — no confirmed cast names"], ["Prize", "Not announced"]] }, { name: "Season 7 status", rows: [["Season", "7 — titled Versus"], ["Confirmed", "By Mzansi Magic / MultiChoice, 16 September 2026"], ["Premiere date", "Sunday 24 January 2027, 18:00 — Mzansi Magic (DStv 161), Wethu+ (163) and DStv Stream"], ["Channel", "Mzansi Magic (DStv 161)"]] },
       { name: "Auditions", rows: [["Opened", "20 October 2026"], ["Close", "Entries were via the official entry platform; Season 7 premieres 24 January 2027"], ["How", "Two-minute video via the official entry platform"], ["Who", "South African citizens aged 21+ (entry terms also cover permanent residents)"]] },
       { name: "Not announced yet", rows: [["Cast", "No housemate confirmed"], ["Host", "To be announced — Smash Afrika hosted Seasons 5–6"], ["Prize", "Not announced — R2 million in Seasons 2–6"]] },
       { name: "The last champion", rows: [["Winner, Season 6", "Liema Pantsi — 33.84% of the final vote"], ["Prize", "R2 million"], ["Finale", "22 March 2026"]] }
@@ -4506,10 +4534,10 @@ export const polls = [
 {
     slug: "gran-hermano-chile-3",
     image: "/assets/bb-ghcl3/cover-voting.jpg",
-    title: "Gran Hermano Chile 3 — Third Placa Set, Rodolfo Leader, 19 Remain | VisitBest",
-    h1: "Gran Hermano Chile 3 — Third Placa Set, Rodolfo Schythe Leader",
-    lead: "Updated 1 January 2027: Ignacio Lema was the second eliminado of Gran Hermano Chile 3, eliminated at the Monday 28 December gala with 86% of the public vote against Rodolfo Schythe, who stayed and then won the leader test on Tuesday 29 December, so Rodolfo is leader with immunity. 19 jugadores remain. The third placa is set: Francis Soto, Arturo Franco, Gerard, Bastián Galaz, Teo Rivera, Maca Vial and Vania Cornejo face the public vote — leader Rodolfo saved Jeremmy and put Teo Rivera in his place. Francis Soto is on the placa as a sanction after receiving outside information through a coded Christmas family greeting. The date of the next elimination has not been announced. The Open Poll on this page keeps its original options and standings exactly as readers voted — fan sentiment only, never an official result. VisitBest is not affiliated with Chilevisión.",
-    heroBadge: "GRAN HERMANO CHILE 3 · THIRD PLACA SET · 19 REMAIN · CHILEVISIÓN",
+    title: "Gran Hermano Chile 3 — Third Placa Confirmed, Rodolfo Leader, 19 Remain | VisitBest",
+    h1: "Gran Hermano Chile 3 — Third Placa Confirmed, Rodolfo Schythe Leader",
+    lead: "Updated 2 January 2027: Ignacio Lema was the second eliminado of Gran Hermano Chile 3, eliminated at the Monday 28 December gala with 86% of the public vote against Rodolfo Schythe, who stayed and then won the leader test on Tuesday 29 December, so Rodolfo is leader with immunity. 19 jugadores remain. The third placa is confirmed: Francis Soto, Arturo Franco, Gerard, Bastián Galaz, Teo Rivera, Maca Vial and Vania Cornejo face the public vote — leader Rodolfo saved Jeremmy and put Teo Rivera in his place. The date of the next elimination has not been announced. The Open Poll on this page keeps its original options and standings exactly as readers voted — fan sentiment only, never an official result. VisitBest is not affiliated with Chilevisión.",
+    heroBadge: "GRAN HERMANO CHILE 3 · THIRD PLACA CONFIRMED · 19 REMAIN · CHILEVISIÓN",
     leaderNote: "Constanza Rey still leads this Open Poll as voted — but she was eliminated from the Casa de Cristal on 13 December and never entered the main house. The poll keeps its original Casa de Cristal options and standings; it does not include most of the current 19 jugadores. Fan votes only, not any official vote.",
     pollType: "ghcl3",
     question: "Who is your early favourite to win Gran Hermano Chile 3?",
@@ -4524,10 +4552,10 @@ export const polls = [
     openedDate: "11 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano Chile 3 hub, updated 1 January 2027: third placa of Francis Soto, Arturo Franco, Gerard, Bastián Galaz, Teo Rivera, Maca Vial and Vania Cornejo; Rodolfo leader and immune, 19 remain, next elimination date not announced.",
+    metaDesc: "Gran Hermano Chile 3 hub, updated 2 January 2027: third placa of Francis Soto, Arturo Franco, Gerard, Bastián Galaz, Teo Rivera, Maca Vial and Vania Cornejo; Rodolfo leader and immune, 19 remain, next elimination date not announced.",
     factCardsTitle: "Gran Hermano Chile 3 — At a Glance",
     factCards: [
-      { name: "🗳️ Right now — 1 January 2027", rows: [["Second eliminado", "Ignacio Lema — 28 December gala, 86% of the public vote against Rodolfo Schythe"], ["Leader / immune", "Rodolfo Schythe — won the leader test on Tuesday 29 December"], ["Third placa", "Francis Soto · Arturo Franco · Gerard · Bastián Galaz · Teo Rivera · Maca Vial · Vania Cornejo"], ["Leader's move", "Rodolfo saved Jeremmy and put Teo Rivera on the placa in his place"], ["Sanction", "Francis Soto — coded outside information via a Christmas family greeting; straight onto the placa"], ["Remaining", "19 jugadores"], ["Next elimination", "Date not announced"]] },
+      { name: "🗳️ Right now — 2 January 2027", rows: [["Second eliminado", "Ignacio Lema — 28 December gala, 86% of the public vote against Rodolfo Schythe"], ["Leader / immune", "Rodolfo Schythe — won the leader test on Tuesday 29 December"], ["Third placa", "Francis Soto · Arturo Franco · Gerard · Bastián Galaz · Teo Rivera · Maca Vial · Vania Cornejo"], ["Leader's move", "Rodolfo saved Jeremmy and put Teo Rivera on the placa in his place"], ["Remaining", "19 jugadores"], ["Next elimination", "Date not announced"]] },
       { name: "The season", rows: [["Premiere", "Tuesday 15 December 2026, 22:30 on Chilevisión — galas reported Sunday to Thursday, open signal"], ["Host", "José Miguel Viñuela — takes over from Diana Bolocco"], ["Panel", "Constanza Capelli, Jennifer Galvarini (Pincoya), Gala Caldirola, Michelle Carvalho, Hugo Valencia and Vasco Moulian"], ["Cast", "19 remain of 22 entered — Maitte Olate walked 17 Dec, Frank Low eliminado 21 Dec, Ignacio Lema eliminado 28–29 Dec, Rodolfo Schythe entered 17 Dec"]] },
       { name: "The Casa de Cristal", rows: [["Ran", "Wednesday 9 – Monday 14 December, Mall Arauco Maipú, Santiago"], ["Winner", "Anitta Verdugo — 50.87% in the final against Rodolfo Schythe (14 December)"], ["Also remained", "Cristóbal García — did not take the place"], ["First eliminated", "Constanza Rey — Sunday 13 December"]] },
       { name: "How to watch", rows: [["24/7 live", "DirecTV + DGO; Chilevisión YouTube + MiCHV app"], ["Daily react", "Claudio Michaux from Arauco Maipú, 18:00–19:00 on CHV digital"], ["Digital shows", "La Papita, Reacciona y Exagera, Modo Reality and more"], ["House", "The main Gran Hermano house in Argentina"]] },
@@ -4537,8 +4565,8 @@ export const polls = [
     slug: "gran-hermano-chile-3-voting",
     image: "/assets/bb-ghcl3/cover-voting.jpg",
     title: "Gran Hermano Chile 3 Voting — Third Placa: Seven Face the Vote, 19 Remain | VisitBest",
-    h1: "Gran Hermano Chile 3 Voting — Negative Vote: Third Placa Set",
-    lead: "Updated 1 January 2027: Ignacio Lema was the second eliminado of Gran Hermano Chile 3, eliminated at the Monday 28 December gala with 86% of the public vote against Rodolfo Schythe, who stayed and then won the leader test on Tuesday 29 December, so Rodolfo is leader with immunity. 19 jugadores remain. The third placa is set: Francis Soto, Arturo Franco, Gerard, Bastián Galaz, Teo Rivera, Maca Vial and Vania Cornejo face the public vote — leader Rodolfo saved Jeremmy and put Teo Rivera in his place. Francis Soto is on the placa as a sanction after receiving outside information through a coded Christmas family greeting. The date of the next elimination has not been announced. Officially, the eviction vote is a negative vote: viewers vote to eliminate. The Open Poll on this page is fan sentiment only, never an official result. VisitBest is not affiliated with Chilevisión.",
+    h1: "Gran Hermano Chile 3 Voting — Negative Vote: Third Placa Confirmed",
+    lead: "Updated 2 January 2027: Ignacio Lema was the second eliminado of Gran Hermano Chile 3, eliminated at the Monday 28 December gala with 86% of the public vote against Rodolfo Schythe, who stayed and then won the leader test on Tuesday 29 December, so Rodolfo is leader with immunity. 19 jugadores remain. The third placa is confirmed: Francis Soto, Arturo Franco, Gerard, Bastián Galaz, Teo Rivera, Maca Vial and Vania Cornejo face the public vote — leader Rodolfo saved Jeremmy and put Teo Rivera in his place. The date of the next elimination has not been announced. Officially, the eviction vote is a negative vote: viewers vote to eliminate. The Open Poll on this page is fan sentiment only, never an official result. VisitBest is not affiliated with Chilevisión.",
     heroBadge: "VOTING · NEGATIVE VOTE · THIRD PLACA · 19 REMAIN",
     leaderNote: "Open Poll leader as voted: Constanza Rey — but she was eliminated from the Casa de Cristal on 13 December and never entered the main house. The poll keeps its original Casa de Cristal options and standings and does not include Frank Low, Ignacio Lema or most of the current 19. Fan votes only, never an official result.",
     pollType: "ghcl3",
@@ -4554,10 +4582,10 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Gran Hermano Chile 3 voting, updated 1 January 2027: seven jugadores on the third placa, Rodolfo Schythe leader and immune, 19 remain. Negative SMS vote explained.",
+    metaDesc: "Gran Hermano Chile 3 voting, updated 2 January 2027: seven jugadores on the confirmed third placa, Rodolfo Schythe leader and immune, 19 remain. Negative SMS vote explained.",
     factCardsTitle: "Gran Hermano Chile 3 Voting — At a Glance",
     factCards: [
-      { name: "🗳️ Right now — 1 January 2027", rows: [["Second eliminado", "Ignacio Lema — 28 December gala, 86% of the public vote against Rodolfo Schythe"], ["Leader / immune", "Rodolfo Schythe — won the leader test on Tuesday 29 December"], ["Third placa", "Francis Soto · Arturo Franco · Gerard · Bastián Galaz · Teo Rivera · Maca Vial · Vania Cornejo"], ["Leader's move", "Rodolfo saved Jeremmy and put Teo Rivera on the placa in his place"], ["Sanction", "Francis Soto — coded outside information via a Christmas family greeting; straight onto the placa"], ["Remaining", "19 jugadores"], ["Next elimination", "Date not announced"]] },
+      { name: "🗳️ Right now — 2 January 2027", rows: [["Second eliminado", "Ignacio Lema — 28 December gala, 86% of the public vote against Rodolfo Schythe"], ["Leader / immune", "Rodolfo Schythe — won the leader test on Tuesday 29 December"], ["Third placa", "Francis Soto · Arturo Franco · Gerard · Bastián Galaz · Teo Rivera · Maca Vial · Vania Cornejo"], ["Leader's move", "Rodolfo saved Jeremmy and put Teo Rivera on the placa in his place"], ["Remaining", "19 jugadores"], ["Next elimination", "Date not announced"]] },
       { name: "The Casa de Cristal result", rows: [["Ran", "Wednesday 9 – Monday 14 December 2026, Mall Arauco Maipú, Santiago"], ["Winner", "Anitta Verdugo (31) — 50.87% in the final against Rodolfo Schythe (35)"], ["Also remained", "Cristóbal García (32) — did not take the place"], ["First eliminated", "Constanza Rey (26) — Sunday 13 December"]] },
       { name: "The official vote", rows: [["Where it ran", "Free, in the MiCHV app — open from the first minute of the broadcast"], ["Type", "Positive: vote FOR who should enter"], ["Result", "Anitta Verdugo 50.87% in the final against Rodolfo Schythe"], ["Eviction vote", "Negative vote — SMS the jugador's name to 5567 for the first placa; Frank Low eliminado 21 Dec"]] },
       { name: "The main season", rows: [["Host", "José Miguel Viñuela — takes over for season 3"], ["Panel", "Constanza Capelli, Jennifer Galvarini (Pincoya), Gala Caldirola, Michelle Carvalho, Hugo Valencia and Vasco Moulian"], ["Cast", "19 remain of 22 entered — Maitte Olate walked 17 Dec, Frank Low eliminado 21 Dec, Ignacio Lema eliminado 28–29 Dec, Rodolfo Schythe entered 17 Dec"], ["Premiere", "Tuesday 15 December 2026, 22:30 on Chilevisión — galas reported Sunday to Thursday"]] },
@@ -4693,10 +4721,10 @@ export const polls = [
 {
     slug: "big-brother-portugal-winners",
     image: "/assets/bb-bbptw/cover-winners.jpg",
-    title: "Big Brother Portugal Winners — Every Winner Since 2000",
+    title: "Big Brother Portugal Winners — Every Winner Since 2000, Catarina Miranda Wins All Stars | VisitBest",
     h1: "Big Brother Portugal Winners: The Complete Roll of Honour",
-    lead: "Portugal was one of the first countries on Earth to fall for Big Brother — Zé Maria Seleiro won the very first edition in 2000 — and a quarter of a century later the format is bigger there than anywhere else in Europe: 22 Big Brother-branded editions, from the classic series to Famosos, VIP, Duplo Impacto, Desafio Final, Verão and the All Stars edition that ends on New Year's Eve 2026. This page lists every winner of every edition — the regular champions from Zé Maria to Luís Gonçalves, the celebrity winners, and the special-edition winners — with prizes, hosts and the stories behind the names. One trap to avoid: Secret Story (Casa dos Segredos) is a separate sister format on TVI, not Big Brother — its winners are listed separately at the bottom so the two never get mixed up. Then vote at the top: who is Portugal's greatest winner?",
-    heroBadge: "FRANCHISE ROLL OF HONOUR — 22 EDITIONS · TVI · 2000–2026",
+    lead: "Updated 2 January 2027: Catarina Miranda won the Big Brother All Stars final on TVI on New Year's Eve, 31 December 2026 into 1 January 2027, beating Miguel Vicente by 52% to 48% in the final head-to-head for the €50,000 prize, announced by host Maria Botelho Moniz. Portugal was one of the first countries on Earth to fall for Big Brother — Zé Maria Seleiro won the very first edition in 2000 — and a quarter of a century later the format is bigger there than anywhere else in Europe, with 22 Big Brother-branded editions from the classic series to Famosos, VIP, Duplo Impacto, Desafio Final, Verão and All Stars. This page lists every winner of every edition, with prizes, hosts and the stories behind the names. One trap to avoid: Secret Story (Casa dos Segredos) is a separate sister format on TVI, not Big Brother — its winners are listed separately at the bottom so the two never get mixed up. Then vote at the top: who is Portugal's greatest winner?",
+    heroBadge: "FRANCHISE ROLL OF HONOUR — 22 EDITIONS · TVI · CATARINA MIRANDA WINS ALL STARS 52–48",
     leaderNote: "Miguel Vicente — the most talked-about winner of the modern era — leads this greatest-winner poll, with Inês Morais, the two-format champion, close behind.",
     pollType: "bbptw",
     question: "Who is the greatest Big Brother Portugal winner?",
@@ -4717,10 +4745,10 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Every Big Brother Portugal winner since 2000: all 22 editions — regular, Famosos, VIP, Duplo Impacto, Desafio Final and Verão — with prizes and hosts, plus the Secret Story appendix and the greatest-winner poll.",
+    metaDesc: "Big Brother Portugal winners, updated 2 January 2027: Catarina Miranda won the All Stars New Year's Eve final 52% to 48% against Miguel Vicente for €50,000 — every winner of all 22 editions since 2000, with prizes and hosts, plus the greatest-winner poll.",
     factCardsTitle: "Big Brother Portugal — At a Glance",
     factCards: [
-      { name: "The franchise", rows: [["First edition", "Big Brother 1 — 2000, won by Zé Maria Seleiro"], ["Editions", "22 Big Brother-branded: 11 regular, 5 celebrity, 6 special"], ["Broadcaster", "TVI"], ["Current edition", "Big Brother All Stars — final 31 December 2026, €50,000, hosted by Maria Botelho Moniz"]] },
+      { name: "🏆 Right now — 2 January 2027", rows: [["Latest winner", "Catarina Miranda — Big Brother All Stars, New Year's Eve final on TVI"], ["Final vote", "Catarina Miranda 52% vs Miguel Vicente 48% in the final head-to-head"], ["Prize", "€50,000"], ["Host", "Maria Botelho Moniz"], ["Editions", "22 Big Brother-branded editions since 2000"]] }, { name: "The franchise", rows: [["First edition", "Big Brother 1 — 2000, won by Zé Maria Seleiro"], ["Editions", "22 Big Brother-branded: 11 regular, 5 celebrity, 6 special"], ["Broadcaster", "TVI"], ["Latest edition", "Big Brother All Stars — Catarina Miranda won the New Year's Eve final 52% to 48% against Miguel Vicente, €50,000, hosted by Maria Botelho Moniz"]] },
       { name: "The hosts", rows: [["Teresa Guilherme", "The original — BB1–4, Famosos 1–2, VIP (2013), A Revolução, Duplo Impacto"], ["Cláudio Ramos", "BB2020, BB2021 (co-host), Desafio Final 2, BB2024, BB2025"], ["Cristina Ferreira", "Famosos 2022 ×2, Desafio Final 1, BB2022, BB2023"], ["Maria Botelho Moniz", "Verão 1 & 2, All Stars (2025– )"]] },
       { name: "The records", rows: [["Biggest regular prize", "€100,000 — Francisco Monteiro (2023), Inês Morais (2024), Luís Gonçalves (2025)"], ["Smallest winning prize", "€10,000 — Kasha (Famosos 2022), Bernardo Sousa (Famosos 2022 2ª), Bruna Gomes (Desafio Final 1)"], ["Two-format champion", "Inês Morais — Big Brother 2024 and Secret Story: Desafio Final 5, within a year"]] }
     ]
@@ -4820,10 +4848,10 @@ export const polls = [
 {
     slug: "big-brother-brasil-27",
     image: "/assets/bb-bbb27/cover-hub.jpg",
-    title: "Big Brother Brasil 27 — Sixth Glass House Announced, Premiere 11 January 2027",
-    h1: "Big Brother Brasil 27: Sixth Glass House at Estúdios Globo, 22 Candidates for 11 Pipoca Places",
-    lead: "Updated 1 January 2027: Big Brother Brasil 27 premieres on Monday 11 January 2027 on Globo, with Tadeu Schmidt hosting. The Seleção BBB Glass Houses run from 8 to 10 January 2027 in five cities — Manaus, Fortaleza, Brasília, Rio de Janeiro and Curitiba — and a sixth Glass House at Estúdios Globo was announced on 30 December. In total, 22 candidates compete for 11 Pipoca places, decided by gshow voting. No official cast has been announced — every celebrity name circulating is unconfirmed until Globo announces it. Here is everything that is actually known, and one very Brazilian question to argue about in the poll.",
-    heroBadge: "BBB 27 · SIXTH GLASS HOUSE ANNOUNCED 30 DEC · PREMIERES 11 JANUARY 2027 · GLOBO",
+    title: "Big Brother Brasil 27 — Six Glass Houses, 22 Candidates for 11 Pipoca Places, Premiere 11 January 2027",
+    h1: "Big Brother Brasil 27: Six Glass Houses, 22 Candidates for 11 Pipoca Places",
+    lead: "Updated 2 January 2027: Big Brother Brasil 27 premieres on Monday 11 January 2027 on Globo, with Tadeu Schmidt hosting. The Seleção BBB Glass Houses run from 8 to 10 January 2027: six Glass Houses in total — five regional houses plus a sixth house inside Estúdios Globo — with 22 candidates competing for 11 Pipoca places, decided by gshow voting. No official cast has been announced — every celebrity name circulating is unconfirmed until Globo announces it. Here is everything that is actually known, and one very Brazilian question to argue about in the poll.",
+    heroBadge: "BBB 27 · SIX GLASS HOUSES · PREMIERES 11 JANUARY 2027 · GLOBO",
     leaderNote: "Juliette Freire tops this Veteranos wish-list poll — the BBB 21 phenomenon is the champion fans most want back in the house. Globo has announced no returning names; this poll is pure fan sentiment.",
     pollType: "bbb27",
     question: "BBB 27 brings back a Veteranos group — which past champion should return?",
@@ -4840,10 +4868,10 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Big Brother Brasil 27, updated 1 January 2027: Glass Houses 8–10 January in five cities plus a sixth at Estúdios Globo announced 30 December — 22 candidates for 11 Pipoca places. Premiere 11 January 2027; no official cast.",
+    metaDesc: "Big Brother Brasil 27, updated 2 January 2027: six Glass Houses 8–10 January — five regional houses plus a sixth inside Estúdios Globo — 22 candidates for 11 Pipoca places. Premiere 11 January 2027; no official cast announced.",
     factCardsTitle: "BBB 27 — At a Glance",
     factCards: [
-      { name: "🏠 Right now — 1 January 2027", rows: [["Premiere", "Monday 11 January 2027, Globo — Tadeu Schmidt hosts"], ["Glass Houses", "8–10 January 2027 — Manaus · Fortaleza · Brasília · Rio de Janeiro · Curitiba, plus a sixth house at Estúdios Globo announced 30 December"], ["Seleção BBB", "22 candidates for 11 Pipoca places, decided by gshow voting"], ["Official cast", "None announced"]] },
+      { name: "🏠 Right now — 2 January 2027", rows: [["Premiere", "Monday 11 January 2027, Globo — Tadeu Schmidt hosts"], ["Glass Houses", "8–10 January 2027 — six houses: five regional houses plus a sixth inside Estúdios Globo"], ["Seleção BBB", "22 candidates for 11 Pipoca places, decided by gshow voting"], ["Official cast", "None announced"]] },
       { name: "Seleção BBB — the glass houses", rows: [["When", "8–10 January 2027"], ["What", "5 glass houses, one per region of Brazil"], ["Cities", "Manaus (Sumaúma Park) · Fortaleza (Iguatemi Bosque) · Brasília (Conjunto Nacional) · Rio de Janeiro (Nova América) · Curitiba (Jockey Plaza)"], ["Who", "22 candidates in total — quartets of 2 men + 2 women in each of five regional houses, plus 2 in the sixth house at Estúdios Globo"], ["The vote", "Gshow public vote sends the top man and top woman per region in, plus one from the sixth house — 11 Pipoca places"], ["New", "Glass-house candidates also compete in challenges for in-game advantages"]] },
       { name: "More new mechanics", rows: [["Você no BBB", "A QR-code entry route: 10 drawn entrants face a panel, 2 finalists go to a public vote, 1 takes a house place"], ["Sunday Paredão", "The nomination block is split across two programmes"], ["Tuesday", "A live eviction chat on open TV"], ["Sincerão", "Reformulated for Season 27"]] },
       { name: "How BBB voting works", rows: [["Voto da Torcida", "Free, unlimited, on Gshow"], ["CPF vote", "One verified vote per person"], ["The mix", "50/50, as since BBB 24"]] }
@@ -4918,10 +4946,10 @@ export const polls = [
 {
     slug: "dancing-with-the-stars-ireland-10",
     image: "/assets/bb-dwtsi10/cover-hub.jpg",
-    title: "Dancing with the Stars Ireland 10 — All 12 Couples, Starts 3 January 2027",
-    h1: "Dancing with the Stars Ireland 10: The Glitterball Returns on 3 January",
-    lead: "Updated 1 January 2027: Dancing with the Stars Ireland Series 10 starts on Sunday 3 January 2027 at 18:30 on RTÉ One and RTÉ Player, with 12 couples: Ruth Codd & Stephen Vincent, Dana & Maciej Zięba, Lystus Ebosele & Ervinas Merfeldas, Seán Fitzgerald & Alex Vladimirov, Nico Reynolds & Laura Nolan, Carla Geary & Rebecca Scott, Jimmy Buckley & Arianna Favaro, Claudia Buckley & Domenico Romagnolo, PJ Kirby & Salome Chachua, Risteárd Cooper & Daniela Roze, Lauren Whelan & Leonardo Lini and Aidan Walsh & Kylee Vincent. There is no elimination in the premiere show; the first couple leaves on Sunday 10 January, when scores and votes are combined. Jennifer Zamparelli and Doireann Garrihy present, with Oti Mabuse, Brian Redmond, Arthur Gourounlian and Karen Byrne judging.",
-    heroBadge: "HUB — STARTS SUNDAY 3 JANUARY 2027 · 18:30 · RTÉ ONE · 12 COUPLES",
+    title: "Dancing with the Stars Ireland 10 — All 12 Couples, Starts Tomorrow 3 January 2027",
+    h1: "Dancing with the Stars Ireland 10: The Glitterball Returns Tomorrow",
+    lead: "Updated 2 January 2027: Dancing with the Stars Ireland Series 10 starts tomorrow, Sunday 3 January 2027 at 18:30 GMT on RTÉ One and RTÉ Player, with 12 couples: Ruth Codd & Stephen Vincent, Dana & Maciej Zięba, Lystus Ebosele & Ervinas Merfeldas, Seán Fitzgerald & Alex Vladimirov, Nico Reynolds & Laura Nolan, Carla Geary & Rebecca Scott, Jimmy Buckley & Arianna Favaro, Claudia Buckley & Domenico Romagnolo, PJ Kirby & Salome Chachua, Risteárd Cooper & Daniela Roze, Lauren Whelan & Leonardo Lini and Aidan Walsh & Kylee Vincent. Jennifer Zamparelli and Doireann Garrihy present, with Oti Mabuse, Brian Redmond, Arthur Gourounlian and Karen Byrne judging. There is no elimination in the premiere show; the first couple leaves on Sunday 10 January, when scores and votes are combined.",
+    heroBadge: "HUB — STARTS TOMORROW SUNDAY 3 JANUARY 2027 · 18:30 GMT · RTÉ ONE · 12 COUPLES",
     leaderNote: "Rhys McClenaghan — the Olympic champion who danced to the Series 8 title — leads this greatest-champion poll. Nine champions, one glitterball legacy.",
     pollType: "dwtsi10",
     question: "Who is the greatest Dancing with the Stars Ireland champion?",
@@ -4941,10 +4969,10 @@ export const polls = [
     openedDate: "8 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Dancing with the Stars Ireland Series 10, updated 1 January 2027: starts Sunday 3 January 2027 at 18:30 on RTÉ One and RTÉ Player with 12 couples, no premiere elimination, first couple out 10 January.",
+    metaDesc: "Dancing with the Stars Ireland Series 10, updated 2 January 2027: starts tomorrow Sunday 3 January at 18:30 GMT on RTÉ One and RTÉ Player with 12 couples, no premiere elimination, first couple out 10 January.",
     factCardsTitle: "DWTS Ireland 10 — At a Glance",
     factCards: [
-      { name: "💃 Right now — 1 January 2027", rows: [["Starts", "Sunday 3 January 2027, 18:30 — RTÉ One and RTÉ Player"], ["Couples", "12 — Ruth Codd & Stephen Vincent, Dana & Maciej Zięba, Lystus Ebosele & Ervinas Merfeldas, Seán Fitzgerald & Alex Vladimirov, Nico Reynolds & Laura Nolan, Carla Geary & Rebecca Scott, Jimmy Buckley & Arianna Favaro, Claudia Buckley & Domenico Romagnolo, PJ Kirby & Salome Chachua, Risteárd Cooper & Daniela Roze, Lauren Whelan & Leonardo Lini and Aidan Walsh & Kylee Vincent"], ["Premiere elimination", "None — no couple leaves in the first show"], ["First elimination", "Sunday 10 January 2027, scores and votes combined"]] }, { name: "The season", rows: [["Premieres", "Sunday 3 January 2027, 6:30 PM, RTÉ One"], ["Series length and final date", "Not yet announced"], ["Celebrity cast", "All 12 announced (complete 14 December 2026) — Ruth Codd, Dana, Lystus Ebosele, Carla Geary, Seán Fitzgerald, Nico Reynolds, Jimmy and Claudia Buckley, Aidan Walsh, PJ Kirby, Risteárd Cooper and Lauren Whelan; all 12 pairings revealed 16 December 2026"], ["Professional dancers", "12, all paired 16 December 2026 — including returning Salome Chachua (with PJ Kirby) and newcomer Domenico Romagnolo (with Claudia Buckley)"]] },
+      { name: "💃 Right now — 2 January 2027", rows: [["Starts", "Tomorrow, Sunday 3 January 2027, 18:30 GMT — RTÉ One and RTÉ Player"], ["Couples", "12 — Ruth Codd & Stephen Vincent, Dana & Maciej Zięba, Lystus Ebosele & Ervinas Merfeldas, Seán Fitzgerald & Alex Vladimirov, Nico Reynolds & Laura Nolan, Carla Geary & Rebecca Scott, Jimmy Buckley & Arianna Favaro, Claudia Buckley & Domenico Romagnolo, PJ Kirby & Salome Chachua, Risteárd Cooper & Daniela Roze, Lauren Whelan & Leonardo Lini and Aidan Walsh & Kylee Vincent"], ["Hosts", "Jennifer Zamparelli · Doireann Garrihy"], ["Judges", "Oti Mabuse · Brian Redmond · Arthur Gourounlian · Karen Byrne"], ["Premiere elimination", "None — no couple leaves in the first show"], ["First elimination", "Sunday 10 January 2027, scores and votes combined"]] }, { name: "The season", rows: [["Premieres", "Sunday 3 January 2027, 6:30 PM, RTÉ One"], ["Series length and final date", "Not yet announced"], ["Celebrity cast", "All 12 announced (complete 14 December 2026) — Ruth Codd, Dana, Lystus Ebosele, Carla Geary, Seán Fitzgerald, Nico Reynolds, Jimmy and Claudia Buckley, Aidan Walsh, PJ Kirby, Risteárd Cooper and Lauren Whelan; all 12 pairings revealed 16 December 2026"], ["Professional dancers", "12, all paired 16 December 2026 — including returning Salome Chachua (with PJ Kirby) and newcomer Domenico Romagnolo (with Claudia Buckley)"]] },
       { name: "The team", rows: [["Presenters", "Jennifer Zamparelli (8th series) and Doireann Garrihy (4th series, back from maternity leave)"], ["Head Judge", "Oti Mabuse — new in the head role"], ["Judges", "Brian Redmond, Arthur Gourounlian, Karen Byrne"], ["Note", "Loraine Barry left the panel in September 2025 and is not part of Series 10"]] },
       { name: "The format", rows: [["Weekly", "Judges' scores and the public vote count evenly; the bottom two dance off and the judges save one"], ["The final", "Judges score, but the points do not count — the public vote alone decides the champion (the rule since at least Series 8)"]] },
       { name: "The champions", rows: [["First", "Aidan O'Mahony & Valeria Milova (2017)"], ["Latest", "Katelyn Cummins & Leonardo Lini (2026)"], ["Repeat pro winners", "Karen Byrne (2 titles as a pro) and Pasquale La Rocca (2)"]] }
@@ -4953,10 +4981,10 @@ export const polls = [
 {
     slug: "star-academy-14",
     image: "/assets/bb-staracademy14/cover-hub.jpg",
-    title: "Star Academy 14 (2026) — Anniversary Prime Tomorrow, 6 Élèves Restants | VisitBest",
-    h1: "Star Academy 14 — Anniversary Prime Tomorrow, No Elimination, Six Élèves Remain",
-    lead: "Updated 1 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on 26 December. Tomorrow, Saturday 2 January 2027 at 21:10 on TF1, the anniversary prime celebrating 25 years of Star Academy airs live with Nikos Aliagas, with no elimination of the six. At the end of that prime the tour repechage vote result is announced: the public vote chooses a ninth tour member from eight eliminated students — Antoine, Elija, Tracy, Amel, Brieuc, Morgan, Ydriss and Kylian. The repechage is for the 2027 tour only, not a return to the title competition. Star Academy 14 began on Saturday 10 October 2026 on TF1 with 17 élèves entering the Château des Vives-Eaux in Dammarie-les-Lys.",
-    heroBadge: "STAR ACADEMY 2026 · ANNIVERSARY PRIME TOMORROW 2 JAN · 6 ÉLÈVES RESTANTS",
+    title: "Star Academy 14 (2026) — Anniversary Prime Tonight, 6 Élèves Restants | VisitBest",
+    h1: "Star Academy 14 — Anniversary Prime Tonight, No Elimination, Six Élèves Remain",
+    lead: "Updated 2 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Tonight, Saturday 2 January 2027 at 21:10 CET on TF1, the 25th-anniversary prime airs live with Nikos Aliagas, with no elimination of the six. At the end of tonight's prime the tour repêchage result is announced: the public vote chooses a ninth tour member from eight eliminated students — Elija, Antoine, Morgan, Tracy, Amel, Ydriss, Brieuc and Kylian. The repêchage winner joins the tour only and does not re-enter the title competition. The next elimination date is not confirmed. Star Academy 14 began on Saturday 10 October 2026 on TF1 with 17 élèves entering the Château des Vives-Eaux in Dammarie-les-Lys.",
+    heroBadge: "STAR ACADEMY 2026 · ANNIVERSARY PRIME TONIGHT 2 JAN · 6 ÉLÈVES RESTANTS",
     leaderNote: "Open Poll leader right now: Cameron — he topped both December sondages of the nommés. Fan votes only; the official vote is a paid SMS to 71500, France métropolitaine only.",
     pollType: "sa14",
     question: "Sondage — who is your favourite to win Star Academy 2026?",
@@ -4975,10 +5003,10 @@ export const polls = [
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Star Academy 14 hub, updated 1 January 2027: anniversary prime tomorrow 2 January at 21:10 on TF1 with no elimination, tour repechage result at the end of the prime, six élèves remain.",
+    metaDesc: "Star Academy 14 hub, updated 2 January 2027: 25th-anniversary prime tonight at 21:10 CET on TF1 with no elimination, tour repêchage result at the end of the prime, six élèves remain.",
     factCardsTitle: "Star Academy 14 — At a Glance",
     factCards: [
-      { name: "🎤 Right now — 1 January 2027", rows: [["Élèves left", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Anniversary prime", "Tomorrow, Saturday 2 January 2027, 21:10 on TF1 — 25 years of Star Academy, no elimination"], ["Tour repechage", "Result at the end of tomorrow's prime — public vote chooses a 9th tour member"], ["Repechage candidates", "Antoine · Elija · Tracy · Amel · Brieuc · Morgan · Ydriss · Kylian"], ["Last eliminated", "Maud — Prime 12, 26 December"]] },
+      { name: "🎤 Right now — 2 January 2027", rows: [["Élèves left", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Anniversary prime", "Tonight, Saturday 2 January 2027, 21:10 CET on TF1 — 25 years of Star Academy, no elimination"], ["Tour repêchage", "Result at the end of tonight's prime — public vote chooses a 9th tour member; winner does not re-enter the competition"], ["Repêchage candidates", "Elija · Antoine · Morgan · Tracy · Amel · Ydriss · Brieuc · Kylian"], ["Next elimination", "Date not confirmed"]] },
       { name: "The season", rows: [["Premiere", "Saturday 10 October 2026, TF1 — the format's 25th anniversary season"], ["Host / Director", "Nikos Aliagas hosts the primes; Quentin Mosimann (season 7 winner) directs"], ["Parrain", "Vianney; hymn: Céline Dion, Dans un autre monde"], ["Château", "Château des Vives-Eaux, Dammarie-les-Lys; primes from Studio 217"]] },
       { name: "Where it stands", rows: [["Remaining", "6 élèves — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Latest éliminé", "Maud, prime 12, Saturday 26 December 2026"], ["Next prime", "25th-anniversary Prime, Saturday 2 January 2027, TF1 — no elimination"], ["Finale", "Date not yet announced by TF1"]] },
       { name: "The prize", rows: [["Winner receives", "€100,000 advance + Sony Music recording contract"], ["Tournée", "Eight élèves tour in 2027; the ninth tour place is decided by the repechage vote, result 2 January"], ["Official vote", "Paid SMS to 71500 or call 3480 — €0.99 + SMS/call price, France only"]] },
@@ -4987,10 +5015,10 @@ export const polls = [
 {
     slug: "star-academy-14-winner-prediction",
     image: "/assets/bb-staracademy14/cover-gagnant.jpg",
-    title: "Star Academy 2026 Gagnant — Sondage : 6 Élèves Restants, Prime Anniversaire Demain | VisitBest",
-    h1: "Qui Sera le Gagnant de Star Academy 2026 ? — Six Remain, Anniversary Prime Tomorrow",
-    lead: "Updated 1 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on 26 December. Tomorrow, Saturday 2 January 2027 at 21:10 on TF1, the anniversary prime celebrating 25 years of Star Academy airs live with Nikos Aliagas, with no elimination of the six. At the end of that prime the tour repechage vote result is announced: the public vote chooses a ninth tour member from eight eliminated students — Antoine, Elija, Tracy, Amel, Brieuc, Morgan, Ydriss and Kylian. The repechage is for the 2027 tour only, not a return to the title competition. Maud keeps her place on the 2027 tour, and the repechage decides the ninth tour place.",
-    heroBadge: "SONDAGE GAGNANT · PRIME ANNIVERSAIRE DEMAIN · 6 ÉLÈVES RESTANTS",
+    title: "Star Academy 2026 Gagnant — Sondage : 6 Élèves Restants, Prime Anniversaire Ce Soir | VisitBest",
+    h1: "Qui Sera le Gagnant de Star Academy 2026 ? — Six Remain, Anniversary Prime Tonight",
+    lead: "Updated 2 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Tonight, Saturday 2 January 2027 at 21:10 CET on TF1, the 25th-anniversary prime airs live with Nikos Aliagas, with no elimination of the six. At the end of tonight's prime the tour repêchage result is announced: the public vote chooses a ninth tour member from eight eliminated students — Elija, Antoine, Morgan, Tracy, Amel, Ydriss, Brieuc and Kylian. The repêchage winner joins the tour only and does not re-enter the title competition. The next elimination date is not confirmed. The repêchage decides the ninth tour place only — its winner does not re-enter the title competition.",
+    heroBadge: "SONDAGE GAGNANT · PRIME ANNIVERSAIRE CE SOIR · 6 ÉLÈVES RESTANTS",
     leaderNote: "Cameron leads this prediction poll, as he led both December sondages — fan votes only. TF1 publishes no official percentages; the official vote is a paid SMS to 71500, France only.",
     pollType: "sa14",
     question: "Qui sera le gagnant — who will win Star Academy 2026?",
@@ -5009,10 +5037,10 @@ export const polls = [
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Star Academy 2026 gagnant sondage, updated 1 January 2027: six élèves remain after Maud's Prime 12 elimination; anniversary prime tomorrow with no elimination. Evidence and the winner prediction Open Poll.",
+    metaDesc: "Star Academy 2026 gagnant sondage, updated 2 January 2027: six élèves remain; anniversary prime tonight with no elimination. Evidence and the winner prediction Open Poll.",
     factCardsTitle: "The Gagnant Race — At a Glance",
     factCards: [
-      { name: "🎤 Right now — 1 January 2027", rows: [["Élèves left", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Anniversary prime", "Tomorrow, Saturday 2 January 2027, 21:10 on TF1 — 25 years of Star Academy, no elimination"], ["Tour repechage", "Result at the end of tomorrow's prime — public vote chooses a 9th tour member"], ["Repechage candidates", "Antoine · Elija · Tracy · Amel · Brieuc · Morgan · Ydriss · Kylian"], ["Last eliminated", "Maud — Prime 12, 26 December"]] },
+      { name: "🎤 Right now — 2 January 2027", rows: [["Élèves left", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Anniversary prime", "Tonight, Saturday 2 January 2027, 21:10 CET on TF1 — 25 years of Star Academy, no elimination"], ["Tour repêchage", "Result at the end of tonight's prime — public vote chooses a 9th tour member; winner does not re-enter the competition"], ["Repêchage candidates", "Elija · Antoine · Morgan · Tracy · Amel · Ydriss · Brieuc · Kylian"], ["Next elimination", "Date not confirmed"]] },
       { name: "Sondage evidence", rows: [["Stars-Actu, 11 Dec", "Cameron 20.04% · Zoé 19.14% · Maud 15.64% · Félix 15.51% · Kylian 15.15% · Mélina 14.52% (nommés only)"], ["EstimationsTV, 10 Dec", "Cameron 26.16% · Zoé 16.63% · Félix 15.74% · Maud 15.22%"], ["Figaro critics' ranking", "Isabella 18/20 · Leeloo 17.5 · Zoé 15.75 · Mélina 15 · Noémie 15"], ["Official percentages", "TF1 publishes none — every % in circulation is a sondage"]] },
       { name: "The records", rows: [["Most immunités", "Isabella (primes 1 and 3) and Zoé (primes 5 and 7)"], ["Best tableau chanté-dansé", "Isabella, 17.2/20 on Carmen — season record"], ["First 20/20", "Mélina, from director Mosimann in late October"], ["Tour places", "Eight places decided; ninth place by repechage vote, result 2 January 2027"]] },
       { name: "Who can vote", rows: [["Official vote", "SMS to 71500 / call 3480 — €0.99 + SMS/call price"], ["Where", "France métropolitaine only — Belgium, Switzerland and Québec cannot vote"], ["Finale", "Date not yet announced by TF1"]] },
@@ -5021,10 +5049,10 @@ export const polls = [
 {
     slug: "star-academy-14-voting",
     image: "/assets/bb-staracademy14/cover-voting.jpg",
-    title: "Star Academy Vote — Repechage Tournée Verdict Demain, Vote SMS au 71500 | VisitBest",
-    h1: "Star Academy Vote — Tour Repechage Result Tomorrow, Six Remain, SMS Guide",
-    lead: "Updated 1 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on 26 December. Tomorrow, Saturday 2 January 2027 at 21:10 on TF1, the anniversary prime celebrating 25 years of Star Academy airs live with Nikos Aliagas, with no elimination of the six. At the end of that prime the tour repechage vote result is announced: the public vote chooses a ninth tour member from eight eliminated students — Antoine, Elija, Tracy, Amel, Brieuc, Morgan, Ydriss and Kylian. The repechage is for the 2027 tour only, not a return to the title competition. The official Star Academy vote is by SMS to 71500 from a French line in France métropolitaine.",
-    heroBadge: "SONDAGE · REPECHAGE RESULT TOMORROW · VOTE SMS 71500 · 6 RESTANTS",
+    title: "Star Academy Vote — Repêchage Tournée Verdict Ce Soir, Vote SMS au 71500 | VisitBest",
+    h1: "Star Academy Vote — Tour Repêchage Result Tonight, Six Remain, SMS Guide",
+    lead: "Updated 2 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Tonight, Saturday 2 January 2027 at 21:10 CET on TF1, the 25th-anniversary prime airs live with Nikos Aliagas, with no elimination of the six. At the end of tonight's prime the tour repêchage result is announced: the public vote chooses a ninth tour member from eight eliminated students — Elija, Antoine, Morgan, Tracy, Amel, Ydriss, Brieuc and Kylian. The repêchage winner joins the tour only and does not re-enter the title competition. The next elimination date is not confirmed. The official Star Academy vote is by SMS to 71500 from a French line in France métropolitaine.",
+    heroBadge: "SONDAGE · REPÊCHAGE RESULT TONIGHT · VOTE SMS 71500 · 6 RESTANTS",
     leaderNote: "Cameron leads this sondage of the six remaining élèves — fan votes only, free and worldwide. The official vote is a paid SMS to 71500, France métropolitaine only.",
     pollType: "sa14",
     question: "Sondage — which of the 8 remaining élèves is your favourite?",
@@ -5043,10 +5071,10 @@ export const polls = [
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Star Academy vote guide, updated 1 January 2027: tour repechage result at the end of tomorrow's anniversary prime, plus how to vote officially by SMS to 71500 and the free Open Poll.",
+    metaDesc: "Star Academy vote guide, updated 2 January 2027: tour repêchage result at the end of tonight's anniversary prime, plus how to vote officially by SMS to 71500 and the free Open Poll.",
     factCardsTitle: "The Official Vote — At a Glance",
     factCards: [
-      { name: "🎤 Right now — 1 January 2027", rows: [["Élèves left", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Anniversary prime", "Tomorrow, Saturday 2 January 2027, 21:10 on TF1 — 25 years of Star Academy, no elimination"], ["Tour repechage", "Result at the end of tomorrow's prime — public vote chooses a 9th tour member"], ["Repechage candidates", "Antoine · Elija · Tracy · Amel · Brieuc · Morgan · Ydriss · Kylian"], ["Last eliminated", "Maud — Prime 12, 26 December"]] },
+      { name: "🎤 Right now — 2 January 2027", rows: [["Élèves left", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Anniversary prime", "Tonight, Saturday 2 January 2027, 21:10 CET on TF1 — 25 years of Star Academy, no elimination"], ["Tour repêchage", "Result at the end of tonight's prime — public vote chooses a 9th tour member; winner does not re-enter the competition"], ["Repêchage candidates", "Elija · Antoine · Morgan · Tracy · Amel · Ydriss · Brieuc · Kylian"], ["Next elimination", "Date not confirmed"]] },
       { name: "How to vote", rows: [["By SMS", "Text the nommé's number (1, 2, 3…) to 71500"], ["By phone", "Call 3480 and follow the prompts"], ["TF1+ app", "The vote button prepares the same premium SMS — there is no free vote"], ["Cost", "€0.99 per vote + price of the SMS/call"]] },
       { name: "The rules", rows: [["Who can vote", "France métropolitaine only — Belgium, Switzerland, Québec excluded"], ["Caps (reported)", "49 votes/day per line, 199 per voting round"], ["Vote type", "Vote to SAVE your favourite nommé — public alone decides since prime 9"], ["When", "Opens at the nommés announcement in the quotidienne, closes live in the prime"]] },
       { name: "Next vote", rows: [["Repechage", "Vote opened 28 December, open until 2 January — result at the anniversary Prime, Saturday 2 January 2027, no elimination; no official standings published"], ["Nommés", "No nommés for the 2 January anniversary Prime — repechage result instead"], ["Official percentages", "TF1 publishes none — sondages are estimations only"]] },
@@ -5056,9 +5084,9 @@ export const polls = [
     slug: "star-academy-14-contestants",
     image: "/assets/bb-staracademy14/cover-candidats.jpg",
     title: "Star Academy 2026 Candidats — Les 17 Élèves, 6 Restants | VisitBest",
-    h1: "Les Candidats de Star Academy 2026 — Six Élèves Remain, Anniversary Prime Tomorrow",
-    lead: "Updated 1 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on 26 December. Tomorrow, Saturday 2 January 2027 at 21:10 on TF1, the anniversary prime celebrating 25 years of Star Academy airs live with Nikos Aliagas, with no elimination of the six. At the end of that prime the tour repechage vote result is announced: the public vote chooses a ninth tour member from eight eliminated students — Antoine, Elija, Tracy, Amel, Brieuc, Morgan, Ydriss and Kylian. The repechage is for the 2027 tour only, not a return to the title competition. Seventeen élèves entered the Château des Vives-Eaux on 10 October 2026, aged 18 to 26.",
-    heroBadge: "LES 17 CANDIDATS · 6 RESTANTS · PRIME ANNIVERSAIRE DEMAIN",
+    h1: "Les Candidats de Star Academy 2026 — Six Élèves Remain, Anniversary Prime Tonight",
+    lead: "Updated 2 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Tonight, Saturday 2 January 2027 at 21:10 CET on TF1, the 25th-anniversary prime airs live with Nikos Aliagas, with no elimination of the six. At the end of tonight's prime the tour repêchage result is announced: the public vote chooses a ninth tour member from eight eliminated students — Elija, Antoine, Morgan, Tracy, Amel, Ydriss, Brieuc and Kylian. The repêchage winner joins the tour only and does not re-enter the title competition. The next elimination date is not confirmed. Seventeen élèves entered the Château des Vives-Eaux on 10 October 2026, aged 18 to 26.",
+    heroBadge: "LES 17 CANDIDATS · 6 RESTANTS · PRIME ANNIVERSAIRE CE SOIR",
     leaderNote: "Cameron leads this favourite-élève poll — fan votes only. All 17 candidats are profiled below, remaining and éliminés alike.",
     pollType: "sa14",
     question: "Who is your favourite candidat of Star Academy 2026?",
@@ -5077,10 +5105,10 @@ export const polls = [
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Star Academy 2026 candidats, updated 1 January 2027: all 17 élèves profiled, the 6 remaining, anniversary prime tomorrow 2 January with no elimination and the tour repechage result.",
+    metaDesc: "Star Academy 2026 candidats, updated 2 January 2027: all 17 élèves profiled, the 6 remaining, anniversary prime tonight with no elimination and the tour repêchage result.",
     factCardsTitle: "The Promo 2026 — At a Glance",
     factCards: [
-      { name: "🎤 Right now — 1 January 2027", rows: [["Élèves left", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Anniversary prime", "Tomorrow, Saturday 2 January 2027, 21:10 on TF1 — 25 years of Star Academy, no elimination"], ["Tour repechage", "Result at the end of tomorrow's prime — public vote chooses a 9th tour member"], ["Repechage candidates", "Antoine · Elija · Tracy · Amel · Brieuc · Morgan · Ydriss · Kylian"], ["Last eliminated", "Maud — Prime 12, 26 December"]] },
+      { name: "🎤 Right now — 2 January 2027", rows: [["Élèves left", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Anniversary prime", "Tonight, Saturday 2 January 2027, 21:10 CET on TF1 — 25 years of Star Academy, no elimination"], ["Tour repêchage", "Result at the end of tonight's prime — public vote chooses a 9th tour member; winner does not re-enter the competition"], ["Repêchage candidates", "Elija · Antoine · Morgan · Tracy · Amel · Ydriss · Brieuc · Kylian"], ["Next elimination", "Date not confirmed"]] },
       { name: "The cast", rows: [["Entered", "17 élèves, 10 October 2026, aged 18–26"], ["Still in", "6 élèves — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Already out", "11 — 1 abandon (Khalil) + 10 éliminés, Maud most recently"], ["Firsts", "Félix, first Québécois ever; Brieuc from Belgium, Leeloo Franco-Belgian"]] },
       { name: "The château team", rows: [["Director", "Quentin Mosimann — season 7 winner, first ex-winner to direct"], ["Host", "Nikos Aliagas (primes), Karima Charni (after)"], ["Parrain", "Vianney"], ["Teachers", "Sofia Morgavi (chant), Jonathan Jenvrin (danse), Alain Degois (théâtre), Ladji Doucouré (sport)"]] },
       { name: "The season", rows: [["Château", "Château des Vives-Eaux, Dammarie-les-Lys"], ["Next prime", "25th-anniversary Prime, Saturday 2 January 2027, TF1 — no elimination"], ["Prize", "€100,000 + Sony Music contract"]] },
@@ -5089,10 +5117,10 @@ export const polls = [
 {
     slug: "star-academy-14-eliminations",
     image: "/assets/bb-staracademy14/cover-elimines.jpg",
-    title: "Star Academy 2026 Éliminés — Maud Éliminée au Prime 12, Aucune Élimination Demain | VisitBest",
-    h1: "Les Éliminés de Star Academy 2026 — Maud Out at Prime 12, No Elimination Tomorrow",
-    lead: "Updated 1 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on 26 December. Tomorrow, Saturday 2 January 2027 at 21:10 on TF1, the anniversary prime celebrating 25 years of Star Academy airs live with Nikos Aliagas, with no elimination of the six. At the end of that prime the tour repechage vote result is announced: the public vote chooses a ninth tour member from eight eliminated students — Antoine, Elija, Tracy, Amel, Brieuc, Morgan, Ydriss and Kylian. The repechage is for the 2027 tour only, not a return to the title competition. The elimination order runs prime by prime from the first departures to Maud at Prime 12.",
-    heroBadge: "11 DÉPARTS · MAUD 26 DÉCEMBRE · PRIME ANNIVERSAIRE DEMAIN · 6 RESTANTS",
+    title: "Star Academy 2026 Éliminés — Aucune Élimination au Prime Anniversaire | VisitBest",
+    h1: "Les Éliminés de Star Academy 2026 — No Elimination at Tonight's Anniversary Prime",
+    lead: "Updated 2 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Tonight, Saturday 2 January 2027 at 21:10 CET on TF1, the 25th-anniversary prime airs live with Nikos Aliagas, with no elimination of the six. At the end of tonight's prime the tour repêchage result is announced: the public vote chooses a ninth tour member from eight eliminated students — Elija, Antoine, Morgan, Tracy, Amel, Ydriss, Brieuc and Kylian. The repêchage winner joins the tour only and does not re-enter the title competition. The next elimination date is not confirmed. The elimination order runs prime by prime from the first departures to the latest elimination.",
+    heroBadge: "ÉLIMINÉS · PRIME ANNIVERSAIRE CE SOIR · AUCUNE ÉLIMINATION · 6 RESTANTS",
     leaderNote: "Kylian leads this most-unlucky-éliminé poll — out at the doors of the tour while the sondages had Mélina last. Fan votes only.",
     pollType: "sa14",
     question: "Who was the most unlucky éliminé of Star Academy 2026?",
@@ -5111,10 +5139,10 @@ export const polls = [
     openedDate: "12 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Star Academy 2026 éliminés, updated 1 January 2027: full elimination order prime by prime, Maud most recently at Prime 12, no elimination at tomorrow's anniversary prime. Six élèves remain.",
+    metaDesc: "Star Academy 2026 éliminés, updated 2 January 2027: full elimination order prime by prime, no elimination at tonight's anniversary prime. Six élèves remain.",
     factCardsTitle: "The Éliminations — At a Glance",
     factCards: [
-      { name: "🎤 Right now — 1 January 2027", rows: [["Élèves left", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Anniversary prime", "Tomorrow, Saturday 2 January 2027, 21:10 on TF1 — 25 years of Star Academy, no elimination"], ["Tour repechage", "Result at the end of tomorrow's prime — public vote chooses a 9th tour member"], ["Repechage candidates", "Antoine · Elija · Tracy · Amel · Brieuc · Morgan · Ydriss · Kylian"], ["Last eliminated", "Maud — Prime 12, 26 December"]] },
+      { name: "🎤 Right now — 2 January 2027", rows: [["Élèves left", "6 — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Anniversary prime", "Tonight, Saturday 2 January 2027, 21:10 CET on TF1 — 25 years of Star Academy, no elimination"], ["Tour repêchage", "Result at the end of tonight's prime — public vote chooses a 9th tour member; winner does not re-enter the competition"], ["Repêchage candidates", "Elija · Antoine · Morgan · Tracy · Amel · Ydriss · Brieuc · Kylian"], ["Next elimination", "Date not confirmed"]] },
       { name: "The order", rows: [["Abandon", "Khalil — walked out 14 October, nominations cancelled"], ["Primes 3–5", "Elija (24 Oct) · Antoine (31 Oct) · Morgan (6 Nov)"], ["Primes 6–8", "Tracy (14 Nov) · Amel (20 Nov) · Ydriss (28 Nov)"], ["Primes 9–10", "Brieuc (5 Dec) · Kylian (11 Dec)"]] },
       { name: "How éliminations work", rows: [["Nommés", "Usually 3, from the weekday évaluations"], ["Until prime 8", "Public saved one, élèves saved a second, third éliminé"], ["From prime 9", "Élèves' save removed — public vote alone decides"], ["Percentages", "TF1 publishes none"]] },
       { name: "Still standing", rows: [["6 élèves", "6 élèves — Cameron, Félix, Isabella, Leeloo, Noémie, Zoé"], ["Next prime", "25th-anniversary Prime, Saturday 2 January 2027, TF1 — no elimination"]] },
@@ -5248,9 +5276,9 @@ export const polls = [
   "slug": "big-brother-vip-albania-6-voting",
   "image": "/assets/bb-albania6/cover-voting.jpg",
   "title": "Big Brother VIP Albania 6 Voting — Votimi: Kejsi vs Renée Head-to-Head | VisitBest",
-  "h1": "Big Brother VIP Albania 6 Voting (Votimi) — Kejsi vs Renée, One Leaves Tomorrow",
-  "lead": "Updated 1 January 2027: 16 housemates remain in Big Brother VIP Albania 6. Benard was evicted at the Tuesday 29 December Prime, and Dylan Reka was the first evicted, on 26 December. Kejsi Borri and Renée Refo are head-to-head in the black-envelope televote after rule breaks, and one of the two leaves tomorrow, Saturday 2 January 2027. Dita Bej Shala is no longer house leader after the cigarette-sharing rule was broken. The housemates marked New Year with an in-house year-end show. The prize is €200,000.",
-  "heroBadge": "VOTIMI · KEJSI vs RENÉE · ONE LEAVES TOMORROW · 16 REMAIN",
+  "h1": "Big Brother VIP Albania 6 Voting (Votimi) — Kejsi vs Renée, One Leaves Tonight",
+  "lead": "Updated 2 January 2027: 16 housemates remain in Big Brother VIP Albania 6. Dylan Reka was evicted at the 26 December Prime and Benard at the Tuesday 29 December Prime. Kejsi Borri and Renée Refo are head-to-head in the black-envelope televote after rule breaks, and one of the two leaves tonight, Saturday 2 January 2027, at the 21:00 CET Prime on Top Channel. No current house leader is confirmed. The prize is €200,000.",
+  "heroBadge": "VOTIMI · KEJSI vs RENÉE · ONE LEAVES TONIGHT · 16 REMAIN",
   "leaderNote": "Luiz Ejlli leads this Open Poll, which still asks about past winners. It measures VisitBest audience sentiment only and is not the official Big Brother VIP Albania televote.",
   "pollType": "bbva6",
   "question": "Which past Big Brother VIP Albania winner had the strongest public support?",
@@ -5297,11 +5325,11 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Big Brother VIP Albania 6 votimi guide, updated 1 January 2027: Kejsi Borri and Renée Refo head-to-head after the black envelope, one leaves tomorrow 2 January, 16 remain.",
+  "metaDesc": "Big Brother VIP Albania 6 votimi guide, updated 2 January 2027: Kejsi Borri and Renée Refo head-to-head after the black envelope, one leaves tonight, 16 remain.",
   "factCardsTitle": "Big Brother VIP Albania 6 Voting (Votimi) — At a Glance",
   "factCards": [
     {
-      "name": "✉️ Right now — 1 January 2027",
+      "name": "✉️ Right now — 2 January 2027",
       "rows": [
         [
           "Housemates left",
@@ -5309,7 +5337,7 @@ export const polls = [
         ],
         [
           "Black envelope",
-          "Kejsi Borri vs Renée Refo head-to-head — one leaves tomorrow, Saturday 2 January 2027"
+          "Kejsi Borri vs Renée Refo head-to-head — one leaves tonight, Saturday 2 January 2027, Prime 21:00 CET on Top Channel"
         ],
         [
           "Evicted so far",
@@ -5317,11 +5345,7 @@ export const polls = [
         ],
         [
           "House leader",
-          "Dita Bej Shala is no longer leader after the cigarette-sharing rule was broken"
-        ],
-        [
-          "New Year",
-          "Housemates performed an in-house year-end show"
+          "No current leader confirmed"
         ],
         [
           "Prize",
@@ -5374,8 +5398,8 @@ export const polls = [
   "slug": "big-brother-vip-albania-6-winner-prediction",
   "image": "/assets/bb-albania6/cover-winner-prediction.jpg",
   "title": "Big Brother VIP Albania 6 Winner Prediction — Kush Fiton? 16 Remain | VisitBest",
-  "h1": "Big Brother VIP Albania 6 Winner Prediction: Kush Fiton? — 16 Remain, Kejsi vs Renée Next",
-  "lead": "Updated 1 January 2027: 16 housemates remain in Big Brother VIP Albania 6. Benard was evicted at the Tuesday 29 December Prime, and Dylan Reka was the first evicted, on 26 December. Kejsi Borri and Renée Refo are head-to-head in the black-envelope televote after rule breaks, and one of the two leaves tomorrow, Saturday 2 January 2027. Dita Bej Shala is no longer house leader after the cigarette-sharing rule was broken. The housemates marked New Year with an in-house year-end show. The prize is €200,000.",
+  "h1": "Big Brother VIP Albania 6 Winner Prediction: Kush Fiton? — 16 Remain, Kejsi vs Renée Tonight",
+  "lead": "Updated 2 January 2027: 16 housemates remain in Big Brother VIP Albania 6. Dylan Reka was evicted at the 26 December Prime and Benard at the Tuesday 29 December Prime. Kejsi Borri and Renée Refo are head-to-head in the black-envelope televote after rule breaks, and one of the two leaves tonight, Saturday 2 January 2027, at the 21:00 CET Prime on Top Channel. No current house leader is confirmed. The prize is €200,000.",
   "heroBadge": "KUSH FITON? · WINNER PREDICTION · 16 REMAIN · €200,000",
   "leaderNote": "Gjesti Kelmendi narrowly leads Luiz Ejlli in this Open Poll, which still asks about past winners. It is audience sentiment only, not an official result.",
   "pollType": "bbva6",
@@ -5423,11 +5447,11 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Kush fiton Big Brother VIP Albania 6? Winner prediction updated 1 January 2027: 16 housemates remain for the €200,000 prize, Kejsi Borri and Renée Refo head-to-head with one out tomorrow.",
+  "metaDesc": "Kush fiton Big Brother VIP Albania 6? Winner prediction updated 2 January 2027: 16 housemates remain for the €200,000 prize, Kejsi Borri and Renée Refo head-to-head with one out tonight.",
   "factCardsTitle": "Big Brother VIP Albania 6 Winner Prediction — At a Glance",
   "factCards": [
     {
-      "name": "✉️ Right now — 1 January 2027",
+      "name": "✉️ Right now — 2 January 2027",
       "rows": [
         [
           "Housemates left",
@@ -5435,7 +5459,7 @@ export const polls = [
         ],
         [
           "Black envelope",
-          "Kejsi Borri vs Renée Refo head-to-head — one leaves tomorrow, Saturday 2 January 2027"
+          "Kejsi Borri vs Renée Refo head-to-head — one leaves tonight, Saturday 2 January 2027, Prime 21:00 CET on Top Channel"
         ],
         [
           "Evicted so far",
@@ -5443,11 +5467,7 @@ export const polls = [
         ],
         [
           "House leader",
-          "Dita Bej Shala is no longer leader after the cigarette-sharing rule was broken"
-        ],
-        [
-          "New Year",
-          "Housemates performed an in-house year-end show"
+          "No current leader confirmed"
         ],
         [
           "Prize",
@@ -5499,10 +5519,10 @@ export const polls = [
 {
   "slug": "big-brother-vip-albania-6-evictions",
   "image": "/assets/bb-albania6/cover-evictions.jpg",
-  "title": "Big Brother VIP Albania 6 Evictions — Kush Del? Kejsi or Renée Leaves Tomorrow | VisitBest",
-  "h1": "Big Brother VIP Albania 6 Evictions (Kush Del?) — One of Kejsi or Renée Leaves Tomorrow",
-  "lead": "Updated 1 January 2027: 16 housemates remain in Big Brother VIP Albania 6. Benard was evicted at the Tuesday 29 December Prime, and Dylan Reka was the first evicted, on 26 December. Kejsi Borri and Renée Refo are head-to-head in the black-envelope televote after rule breaks, and one of the two leaves tomorrow, Saturday 2 January 2027. Dita Bej Shala is no longer house leader after the cigarette-sharing rule was broken. The housemates marked New Year with an in-house year-end show. The prize is €200,000.",
-  "heroBadge": "KUSH DEL? · KEJSI vs RENÉE · ONE LEAVES TOMORROW · 16 REMAIN",
+  "title": "Big Brother VIP Albania 6 Evictions — Kush Del? Kejsi or Renée Leaves Tonight | VisitBest",
+  "h1": "Big Brother VIP Albania 6 Evictions (Kush Del?) — One of Kejsi or Renée Leaves Tonight",
+  "lead": "Updated 2 January 2027: 16 housemates remain in Big Brother VIP Albania 6. Dylan Reka was evicted at the 26 December Prime and Benard at the Tuesday 29 December Prime. Kejsi Borri and Renée Refo are head-to-head in the black-envelope televote after rule breaks, and one of the two leaves tonight, Saturday 2 January 2027, at the 21:00 CET Prime on Top Channel. No current house leader is confirmed. The prize is €200,000.",
+  "heroBadge": "KUSH DEL? · KEJSI vs RENÉE · ONE LEAVES TONIGHT · 16 REMAIN",
   "leaderNote": "Luiz Ejlli leads the survival poll, which still asks about past winners. It is VisitBest audience sentiment only and does not predict an official eviction.",
   "pollType": "bbva6",
   "question": "Which past winner would survive a first Big Brother VIP Albania nomination?",
@@ -5549,11 +5569,11 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Kush del from Big Brother VIP Albania 6? Updated 1 January 2027: Dylan Reka and Benard evicted, 16 remain, and one of Kejsi Borri or Renée Refo leaves tomorrow 2 January.",
+  "metaDesc": "Kush del from Big Brother VIP Albania 6? Updated 2 January 2027: Dylan Reka and Benard evicted, 16 remain, and one of Kejsi Borri or Renée Refo leaves tonight.",
   "factCardsTitle": "Big Brother VIP Albania 6 Evictions (Kush Del?) — At a Glance",
   "factCards": [
     {
-      "name": "✉️ Right now — 1 January 2027",
+      "name": "✉️ Right now — 2 January 2027",
       "rows": [
         [
           "Housemates left",
@@ -5561,7 +5581,7 @@ export const polls = [
         ],
         [
           "Black envelope",
-          "Kejsi Borri vs Renée Refo head-to-head — one leaves tomorrow, Saturday 2 January 2027"
+          "Kejsi Borri vs Renée Refo head-to-head — one leaves tonight, Saturday 2 January 2027, Prime 21:00 CET on Top Channel"
         ],
         [
           "Evicted so far",
@@ -5569,11 +5589,7 @@ export const polls = [
         ],
         [
           "House leader",
-          "Dita Bej Shala is no longer leader after the cigarette-sharing rule was broken"
-        ],
-        [
-          "New Year",
-          "Housemates performed an in-house year-end show"
+          "No current leader confirmed"
         ],
         [
           "Prize",
@@ -5627,7 +5643,7 @@ export const polls = [
   "image": "/assets/bb-bbmzansi7/cover-voting.jpg",
   "title": "Big Brother Mzansi 7 Voting Poll Results & How to Vote | VisitBest",
   "h1": "Big Brother Mzansi 7 Voting — How to Vote When the Season Starts",
-  "lead": "Updated 1 January 2027: Big Brother Mzansi Season 7, titled Versus, premieres on Sunday 24 January 2027 at 18:00 on Mzansi Magic (DStv 161), Wethu+ (DStv 163) and DStv Stream. The host and the housemates have not been announced yet — no cast names are confirmed, and this page invents none. The Open Poll below is VisitBest fan sentiment only, never the official result.",
+  "lead": "Updated 2 January 2027: Big Brother Mzansi Season 7, titled Versus, premieres on Sunday 24 January 2027 at 18:00 on Mzansi Magic (DStv 161), Wethu+ (DStv 163) and DStv Stream. The host, the housemates and the prize have not been announced yet — no cast names are confirmed, and this page invents none. The Open Poll below is VisitBest fan sentiment only, never the official result.",
   "heroBadge": "MZANSI 7 · VOTING · PREMIERE 24 JAN 2027",
   "leaderNote": "Liema Pantsi leads this pre-season voting poll. It is VisitBest audience sentiment only; Season 7 official voting has not been announced.",
   "pollType": "bbmzansi7",
@@ -5684,11 +5700,11 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Big Brother Mzansi 7 voting, updated 1 January 2027: premiere 24 January 2027 at 18:00 on Mzansi Magic, Wethu+ and DStv Stream; Season 7 voting rules not announced yet.",
+  "metaDesc": "Big Brother Mzansi 7 voting, updated 2 January 2027: premiere 24 January 2027 at 18:00 on Mzansi Magic, Wethu+ and DStv Stream; Season 7 voting rules not announced yet.",
   "factCardsTitle": "Big Brother Mzansi 7 Voting — At a Glance",
   "factCards": [
     {
-      "name": "🏠 Right now — 1 January 2027",
+      "name": "🏠 Right now — 2 January 2027",
       "rows": [
         [
           "Premiere",
@@ -5709,6 +5725,10 @@ export const polls = [
         [
           "Housemates",
           "Not announced — no confirmed cast names"
+        ],
+        [
+          "Prize",
+          "Not announced"
         ]
       ]
     }, {
@@ -5716,7 +5736,7 @@ export const polls = [
       "rows": [
         [
           "Season 7",
-          "Uphethen'? — Confirmed for Mzansi Magic, DStv Channel 161"
+          "Versus — Mzansi Magic (DStv 161), Wethu+ (163) and DStv Stream"
         ],
         [
           "Premiere",
@@ -5729,7 +5749,7 @@ export const polls = [
       "rows": [
         [
           "Official vote",
-          "Not open yet — Season 7 voting rules had not been announced at the 12 Dec check"
+          "Not open yet — Season 7 voting rules not announced as of 2 January 2027"
         ],
         [
           "Web + mobile",
@@ -5757,7 +5777,7 @@ export const polls = [
   "image": "/assets/bb-bbmzansi7/cover-winner-prediction.jpg",
   "title": "Big Brother Mzansi 7 Winner Prediction & Open Poll | VisitBest",
   "h1": "Big Brother Mzansi 7 Winner Prediction — Who Wins Versus?",
-  "lead": "Updated 1 January 2027: Big Brother Mzansi Season 7, titled Versus, premieres on Sunday 24 January 2027 at 18:00 on Mzansi Magic (DStv 161), Wethu+ (DStv 163) and DStv Stream. The host and the housemates have not been announced yet — no cast names are confirmed, and this page invents none. The Open Poll below is VisitBest fan sentiment only, never the official result.",
+  "lead": "Updated 2 January 2027: Big Brother Mzansi Season 7, titled Versus, premieres on Sunday 24 January 2027 at 18:00 on Mzansi Magic (DStv 161), Wethu+ (DStv 163) and DStv Stream. The host, the housemates and the prize have not been announced yet — no cast names are confirmed, and this page invents none. The Open Poll below is VisitBest fan sentiment only, never the official result.",
   "heroBadge": "MZANSI 7 · WINNER PREDICTION · PREMIERE 24 JAN 2027",
   "leaderNote": "Sweet Guluva narrowly leads Liema Pantsi in this pre-season prediction poll. It is audience sentiment only and no Season 7 cast has been announced.",
   "pollType": "bbmzansi7",
@@ -5814,11 +5834,11 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Big Brother Mzansi 7 winner prediction, updated 1 January 2027: Versus premieres 24 January 2027, host and cast not announced — past champions, final vote shares and the Open Poll.",
+  "metaDesc": "Big Brother Mzansi 7 winner prediction, updated 2 January 2027: Versus premieres 24 January 2027, host, cast and prize not announced — past champions, final vote shares and the Open Poll.",
   "factCardsTitle": "Big Brother Mzansi 7 Winner Prediction — At a Glance",
   "factCards": [
     {
-      "name": "🏠 Right now — 1 January 2027",
+      "name": "🏠 Right now — 2 January 2027",
       "rows": [
         [
           "Premiere",
@@ -5839,6 +5859,10 @@ export const polls = [
         [
           "Housemates",
           "Not announced — no confirmed cast names"
+        ],
+        [
+          "Prize",
+          "Not announced"
         ]
       ]
     }, {
@@ -5887,7 +5911,7 @@ export const polls = [
   "image": "/assets/bb-bbmzansi7/cover-contestants.jpg",
   "title": "Big Brother Mzansi 7 Contestants & Housemates So Far | VisitBest",
   "h1": "Big Brother Mzansi 7 Contestants — Cast Not Announced Yet",
-  "lead": "Updated 1 January 2027: Big Brother Mzansi Season 7, titled Versus, premieres on Sunday 24 January 2027 at 18:00 on Mzansi Magic (DStv 161), Wethu+ (DStv 163) and DStv Stream. The host and the housemates have not been announced yet — no cast names are confirmed, and this page invents none. When Mzansi Magic reveals the cast, every housemate will be profiled here one by one.",
+  "lead": "Updated 2 January 2027: Big Brother Mzansi Season 7, titled Versus, premieres on Sunday 24 January 2027 at 18:00 on Mzansi Magic (DStv 161), Wethu+ (DStv 163) and DStv Stream. The host, the housemates and the prize have not been announced yet — no cast names are confirmed, and this page invents none. When Mzansi Magic reveals the cast, every housemate will be profiled here one by one.",
   "heroBadge": "MZANSI 7 · CONTESTANTS NOT ANNOUNCED · PREMIERE 24 JAN 2027",
   "leaderNote": "Liema Pantsi leads the benchmark poll before the Season 7 cast reveal. It is VisitBest audience sentiment only.",
   "pollType": "bbmzansi7",
@@ -5944,11 +5968,11 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Big Brother Mzansi 7 contestants, updated 1 January 2027: no housemates announced yet ahead of the 24 January 2027 premiere on Mzansi Magic, Wethu+ and DStv Stream.",
+  "metaDesc": "Big Brother Mzansi 7 contestants, updated 2 January 2027: no housemates announced yet ahead of the 24 January 2027 premiere on Mzansi Magic, Wethu+ and DStv Stream.",
   "factCardsTitle": "Big Brother Mzansi 7 Contestants — At a Glance",
   "factCards": [
     {
-      "name": "🏠 Right now — 1 January 2027",
+      "name": "🏠 Right now — 2 January 2027",
       "rows": [
         [
           "Premiere",
@@ -5969,6 +5993,10 @@ export const polls = [
         [
           "Housemates",
           "Not announced — no confirmed cast names"
+        ],
+        [
+          "Prize",
+          "Not announced"
         ]
       ]
     }, {
@@ -5976,7 +6004,7 @@ export const polls = [
       "rows": [
         [
           "Cast status",
-          "Not announced — no Season 7 housemate names published as of 1 January 2027"
+          "Not announced — no Season 7 housemate names published as of 2 January 2027"
         ],
         [
           "Auditions",
@@ -5992,8 +6020,8 @@ export const polls = [
           "SA citizens 21+ — Per the Mzansi Magic audition announcement"
         ],
         [
-          "Reported close",
-          "1 Jan 2027 — Reported by IOL; check the official entry platform"
+          "Applications",
+          "Closed — Season 7 premieres 24 January 2027; host, cast and prize not announced"
         ]
       ]
     },
@@ -6015,10 +6043,10 @@ export const polls = [
 {
   "slug": "gran-hermano-chile-3-contestants",
   "image": "/assets/bb-ghcl3/cover-contestants.jpg",
-  "title": "Gran Hermano Chile 3 Contestants — Participantes: 19 Remain, Third Placa Set | VisitBest",
-  "h1": "Gran Hermano Chile 3 Contestants (Participantes): 19 Remain, Third Placa Set",
-  "lead": "Updated 1 January 2027: Ignacio Lema was the second eliminado of Gran Hermano Chile 3, eliminated at the Monday 28 December gala with 86% of the public vote against Rodolfo Schythe, who stayed and then won the leader test on Tuesday 29 December, so Rodolfo is leader with immunity. 19 jugadores remain. The third placa is set: Francis Soto, Arturo Franco, Gerard, Bastián Galaz, Teo Rivera, Maca Vial and Vania Cornejo face the public vote — leader Rodolfo saved Jeremmy and put Teo Rivera in his place. Francis Soto is on the placa as a sanction after receiving outside information through a coded Christmas family greeting. The date of the next elimination has not been announced. The Open Poll on this page is fan sentiment only, never an official result. VisitBest is not affiliated with Chilevisión.",
-  "heroBadge": "PARTICIPANTES · 19 REMAIN · THIRD PLACA SET",
+  "title": "Gran Hermano Chile 3 Contestants — Participantes: 19 Remain, Third Placa Confirmed | VisitBest",
+  "h1": "Gran Hermano Chile 3 Contestants (Participantes): 19 Remain, Third Placa Confirmed",
+  "lead": "Updated 2 January 2027: Ignacio Lema was the second eliminado of Gran Hermano Chile 3, eliminated at the Monday 28 December gala with 86% of the public vote against Rodolfo Schythe, who stayed and then won the leader test on Tuesday 29 December, so Rodolfo is leader with immunity. 19 jugadores remain. The third placa is confirmed: Francis Soto, Arturo Franco, Gerard, Bastián Galaz, Teo Rivera, Maca Vial and Vania Cornejo face the public vote — leader Rodolfo saved Jeremmy and put Teo Rivera in his place. The date of the next elimination has not been announced. The Open Poll on this page is fan sentiment only, never an official result. VisitBest is not affiliated with Chilevisión.",
+  "heroBadge": "PARTICIPANTES · 19 REMAIN · THIRD PLACA CONFIRMED",
   "leaderNote": "Constanza Rey still leads the early-favourite Open Poll as voted, but she was eliminated from the Casa de Cristal on 13 December and never entered the main house. This poll keeps its original Casa de Cristal options and standings; fan sentiment only.",
   "pollType": "ghcl3",
   "question": "Who is your early favourite among the Casa de Cristal participantes?",
@@ -6060,11 +6088,11 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Gran Hermano Chile 3 participantes, updated 1 January 2027: 19 jugadores remain, third placa set, Rodolfo Schythe leader and immune. Full cast table, ages and status.",
+  "metaDesc": "Gran Hermano Chile 3 participantes, updated 2 January 2027: 19 jugadores remain, third placa confirmed, Rodolfo Schythe leader and immune. Full cast table, ages and status.",
   "factCardsTitle": "Gran Hermano Chile 3 Contestants (Participantes) — At a Glance",
   "factCards": [
     {
-      "name": "🗳️ Right now — 1 January 2027",
+      "name": "🗳️ Right now — 2 January 2027",
       "rows": [
         [
           "Second eliminado",
@@ -6081,10 +6109,6 @@ export const polls = [
         [
           "Leader's move",
           "Rodolfo saved Jeremmy and put Teo Rivera on the placa in his place"
-        ],
-        [
-          "Sanction",
-          "Francis Soto — coded outside information via a Christmas family greeting; straight onto the placa"
         ],
         [
           "Remaining",
@@ -6140,10 +6164,10 @@ export const polls = [
 {
   "slug": "gran-hermano-chile-3-evictions",
   "image": "/assets/bb-ghcl3/cover-evictions.jpg",
-  "title": "Gran Hermano Chile 3 Evictions — Ignacio Second Eliminado, Third Placa Set | VisitBest",
-  "h1": "Gran Hermano Chile 3 Evictions (Eliminado): Ignacio Out Second, Third Placa Set",
-  "lead": "Updated 1 January 2027: Ignacio Lema was the second eliminado of Gran Hermano Chile 3, eliminated at the Monday 28 December gala with 86% of the public vote against Rodolfo Schythe, who stayed and then won the leader test on Tuesday 29 December, so Rodolfo is leader with immunity. 19 jugadores remain. The third placa is set: Francis Soto, Arturo Franco, Gerard, Bastián Galaz, Teo Rivera, Maca Vial and Vania Cornejo face the public vote — leader Rodolfo saved Jeremmy and put Teo Rivera in his place. Francis Soto is on the placa as a sanction after receiving outside information through a coded Christmas family greeting. The date of the next elimination has not been announced. This page is the live exit record. The Open Poll on this page is fan sentiment only, never an official result. VisitBest is not affiliated with Chilevisión.",
-  "heroBadge": "ELIMINADO · IGNACIO OUT SECOND · THIRD PLACA SET · 19 REMAIN",
+  "title": "Gran Hermano Chile 3 Evictions — Ignacio Second Eliminado, Third Placa Confirmed | VisitBest",
+  "h1": "Gran Hermano Chile 3 Evictions (Eliminado): Ignacio Out Second, Third Placa Confirmed",
+  "lead": "Updated 2 January 2027: Ignacio Lema was the second eliminado of Gran Hermano Chile 3, eliminated at the Monday 28 December gala with 86% of the public vote against Rodolfo Schythe, who stayed and then won the leader test on Tuesday 29 December, so Rodolfo is leader with immunity. 19 jugadores remain. The third placa is confirmed: Francis Soto, Arturo Franco, Gerard, Bastián Galaz, Teo Rivera, Maca Vial and Vania Cornejo face the public vote — leader Rodolfo saved Jeremmy and put Teo Rivera in his place. The date of the next elimination has not been announced. This page is the live exit record. The Open Poll on this page is fan sentiment only, never an official result. VisitBest is not affiliated with Chilevisión.",
+  "heroBadge": "ELIMINADO · IGNACIO OUT SECOND · THIRD PLACA CONFIRMED · 19 REMAIN",
   "leaderNote": "Cristóbal García leads the survival Open Poll as voted, but he did not enter the main house. The poll keeps its original Casa de Cristal options and standings and does not include Frank Low or Maitte Olate. Fan sentiment only.",
   "pollType": "ghcl3",
   "question": "The Casa is decided — who deserved to survive it?",
@@ -6185,11 +6209,11 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Gran Hermano Chile 3 eliminado guide, updated 1 January 2027: Ignacio Lema second eliminado with 86%, third placa of seven set, next elimination date not announced, 19 remain.",
+  "metaDesc": "Gran Hermano Chile 3 eliminado guide, updated 2 January 2027: Ignacio Lema second eliminado with 86%, confirmed third placa of seven, next elimination date not announced, 19 remain.",
   "factCardsTitle": "Gran Hermano Chile 3 Evictions (Eliminado) — At a Glance",
   "factCards": [
     {
-      "name": "🗳️ Right now — 1 January 2027",
+      "name": "🗳️ Right now — 2 January 2027",
       "rows": [
         [
           "Second eliminado",
@@ -6206,10 +6230,6 @@ export const polls = [
         [
           "Leader's move",
           "Rodolfo saved Jeremmy and put Teo Rivera on the placa in his place"
-        ],
-        [
-          "Sanction",
-          "Francis Soto — coded outside information via a Christmas family greeting; straight onto the placa"
         ],
         [
           "Remaining",
@@ -6266,9 +6286,9 @@ export const polls = [
   "slug": "gran-hermano-chile-3-winner-prediction",
   "image": "/assets/bb-ghcl3/cover-winner-prediction.jpg",
   "title": "Gran Hermano Chile 3 Winner Prediction: 19 Remain — Who Wins? | VisitBest",
-  "h1": "Gran Hermano Chile 3 Winner Prediction: 19 Remain, Third Placa Set",
-  "lead": "Updated 1 January 2027: Ignacio Lema was the second eliminado of Gran Hermano Chile 3, eliminated at the Monday 28 December gala with 86% of the public vote against Rodolfo Schythe, who stayed and then won the leader test on Tuesday 29 December, so Rodolfo is leader with immunity. 19 jugadores remain. The third placa is set: Francis Soto, Arturo Franco, Gerard, Bastián Galaz, Teo Rivera, Maca Vial and Vania Cornejo face the public vote — leader Rodolfo saved Jeremmy and put Teo Rivera in his place. Francis Soto is on the placa as a sanction after receiving outside information through a coded Christmas family greeting. The date of the next elimination has not been announced. The Open Poll on this page is fan sentiment only, never an official result. VisitBest is not affiliated with Chilevisión.",
-  "heroBadge": "WINNER PREDICTION · 19 REMAIN · THIRD PLACA SET",
+  "h1": "Gran Hermano Chile 3 Winner Prediction: 19 Remain, Third Placa Confirmed",
+  "lead": "Updated 2 January 2027: Ignacio Lema was the second eliminado of Gran Hermano Chile 3, eliminated at the Monday 28 December gala with 86% of the public vote against Rodolfo Schythe, who stayed and then won the leader test on Tuesday 29 December, so Rodolfo is leader with immunity. 19 jugadores remain. The third placa is confirmed: Francis Soto, Arturo Franco, Gerard, Bastián Galaz, Teo Rivera, Maca Vial and Vania Cornejo face the public vote — leader Rodolfo saved Jeremmy and put Teo Rivera in his place. The date of the next elimination has not been announced. The Open Poll on this page is fan sentiment only, never an official result. VisitBest is not affiliated with Chilevisión.",
+  "heroBadge": "WINNER PREDICTION · 19 REMAIN · THIRD PLACA CONFIRMED",
   "leaderNote": "Constanza Rey still leads the winner-prediction Open Poll as voted, but she was eliminated from the Casa de Cristal on 13 December and never entered the main house. The poll keeps its original Casa de Cristal options and standings; audience sentiment only.",
   "pollType": "ghcl3",
   "question": "Which Casa de Cristal aspirante is most likely to win Gran Hermano Chile 3?",
@@ -6310,11 +6330,11 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Gran Hermano Chile 3 winner prediction, updated 1 January 2027: 19 jugadores remain, Rodolfo Schythe leader and immune, seven on the third placa. Past winners and what wins the Chilean house.",
+  "metaDesc": "Gran Hermano Chile 3 winner prediction, updated 2 January 2027: 19 jugadores remain, Rodolfo Schythe leader and immune, seven on the confirmed third placa. Past winners and what wins the Chilean house.",
   "factCardsTitle": "Gran Hermano Chile 3 Winner Prediction — At a Glance",
   "factCards": [
     {
-      "name": "🗳️ Right now — 1 January 2027",
+      "name": "🗳️ Right now — 2 January 2027",
       "rows": [
         [
           "Second eliminado",
@@ -6331,10 +6351,6 @@ export const polls = [
         [
           "Leader's move",
           "Rodolfo saved Jeremmy and put Teo Rivera on the placa in his place"
-        ],
-        [
-          "Sanction",
-          "Francis Soto — coded outside information via a Christmas family greeting; straight onto the placa"
         ],
         [
           "Remaining",
@@ -6582,10 +6598,10 @@ export const polls = [
 {
   "slug": "star-academy-14-voting-tally",
   "image": "/assets/bb-staracademy14/cover-voting.jpg",
-  "title": "Star Academy 14 Voting Tally — Repechage Tournée, Sondage et Classement | VisitBest",
-  "h1": "Star Academy 14 Voting Tally — Repechage Result Tomorrow, Classement du Jour",
-  "lead": "Updated 1 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on 26 December. Tomorrow, Saturday 2 January 2027 at 21:10 on TF1, the anniversary prime celebrating 25 years of Star Academy airs live with Nikos Aliagas, with no elimination of the six. At the end of that prime the tour repechage vote result is announced: the public vote chooses a ninth tour member from eight eliminated students — Antoine, Elija, Tracy, Amel, Brieuc, Morgan, Ydriss and Kylian. The repechage is for the 2027 tour only, not a return to the title competition. The tally board below is the VisitBest Open Poll sondage exactly as readers voted. TF1 publishes no official percentages, so this classement is fan sentiment.",
-  "heroBadge": "STAR ACADEMY 14 · SONDAGE · REPECHAGE RESULT TOMORROW · 6 RESTANTS",
+  "title": "Star Academy 14 Voting Tally — Repêchage Tournée, Sondage et Classement | VisitBest",
+  "h1": "Star Academy 14 Voting Tally — Repêchage Result Tonight, Classement du Jour",
+  "lead": "Updated 2 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Tonight, Saturday 2 January 2027 at 21:10 CET on TF1, the 25th-anniversary prime airs live with Nikos Aliagas, with no elimination of the six. At the end of tonight's prime the tour repêchage result is announced: the public vote chooses a ninth tour member from eight eliminated students — Elija, Antoine, Morgan, Tracy, Amel, Ydriss, Brieuc and Kylian. The repêchage winner joins the tour only and does not re-enter the title competition. The next elimination date is not confirmed. The tally board below is the VisitBest Open Poll sondage exactly as readers voted. TF1 publishes no official percentages, so this classement is fan sentiment.",
+  "heroBadge": "STAR ACADEMY 14 · SONDAGE · REPÊCHAGE RESULT TONIGHT · 6 RESTANTS",
   "leaderNote": "Cameron leads the tally — fan votes only. TF1 publishes no official percentages; the official vote is a paid SMS to 71500, France only.",
   "pollType": "sa14",
   "question": "Sondage — who is leading the Star Academy 14 tally today?",
@@ -6656,11 +6672,11 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Star Academy 14 voting tally and sondage classement, updated 1 January 2027: tour repechage result tomorrow with no official standings, six élèves remain. TF1 publishes no official percentages.",
+  "metaDesc": "Star Academy 14 voting tally and sondage classement, updated 2 January 2027: tour repêchage result tonight with no official standings, six élèves remain. TF1 publishes no official percentages.",
   "factCardsTitle": "📊 The Tally at a Glance",
   "factCards": [
     {
-      "name": "🎤 Right now — 1 January 2027",
+      "name": "🎤 Right now — 2 January 2027",
       "rows": [
         [
           "Élèves left",
@@ -6668,19 +6684,19 @@ export const polls = [
         ],
         [
           "Anniversary prime",
-          "Tomorrow, Saturday 2 January 2027, 21:10 on TF1 — 25 years of Star Academy, no elimination"
+          "Tonight, Saturday 2 January 2027, 21:10 CET on TF1 — 25 years of Star Academy, no elimination"
         ],
         [
-          "Tour repechage",
-          "Result at the end of tomorrow's prime — public vote chooses a 9th tour member"
+          "Tour repêchage",
+          "Result at the end of tonight's prime — public vote chooses a 9th tour member; winner does not re-enter the competition"
         ],
         [
-          "Repechage candidates",
-          "Antoine · Elija · Tracy · Amel · Brieuc · Morgan · Ydriss · Kylian"
+          "Repêchage candidates",
+          "Elija · Antoine · Morgan · Tracy · Amel · Ydriss · Brieuc · Kylian"
         ],
         [
-          "Last eliminated",
-          "Maud — Prime 12, 26 December"
+          "Next elimination",
+          "Date not confirmed"
         ]
       ]
     },
@@ -6710,10 +6726,10 @@ export const polls = [
 {
   "slug": "star-academy-14-nominations",
   "image": "/assets/bb-staracademy14/cover-voting.jpg",
-  "title": "Star Academy 14 Nominations — No Elimination Tomorrow, Repechage Tournée | VisitBest",
-  "h1": "Star Academy 14 Nominations — Anniversary Prime Tomorrow, Repechage Result",
-  "lead": "Updated 1 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé — after Maud was eliminated at Prime 12 on 26 December. Tomorrow, Saturday 2 January 2027 at 21:10 on TF1, the anniversary prime celebrating 25 years of Star Academy airs live with Nikos Aliagas, with no elimination of the six. At the end of that prime the tour repechage vote result is announced: the public vote chooses a ninth tour member from eight eliminated students — Antoine, Elija, Tracy, Amel, Brieuc, Morgan, Ydriss and Kylian. The repechage is for the 2027 tour only, not a return to the title competition. This page carries the full nomination history of the season.",
-  "heroBadge": "STAR ACADEMY 14 · NO ELIMINATION TOMORROW · REPECHAGE RESULT · 6 RESTANTS",
+  "title": "Star Academy 14 Nominations — No Elimination Tonight, Repêchage Tournée | VisitBest",
+  "h1": "Star Academy 14 Nominations — Anniversary Prime Tonight, Repêchage Result",
+  "lead": "Updated 2 January 2027: six élèves remain in Star Academy 14 — Cameron, Félix, Isabella, Leeloo, Noémie and Zoé. Tonight, Saturday 2 January 2027 at 21:10 CET on TF1, the 25th-anniversary prime airs live with Nikos Aliagas, with no elimination of the six. At the end of tonight's prime the tour repêchage result is announced: the public vote chooses a ninth tour member from eight eliminated students — Elija, Antoine, Morgan, Tracy, Amel, Ydriss, Brieuc and Kylian. The repêchage winner joins the tour only and does not re-enter the title competition. The next elimination date is not confirmed. This page carries the full nomination history of the season.",
+  "heroBadge": "STAR ACADEMY 14 · NO ELIMINATION TONIGHT · REPÊCHAGE RESULT · 6 RESTANTS",
   "leaderNote": "Mélina was eliminated at prime 11 and Félix was saved by the public; six élèves remain, Maud went out at prime 12 on 26 December, and the repechage for the ninth tour place is decided at the anniversary Prime on 2 January 2027 with no elimination. The Open Poll below is unchanged — fan votes only; the official vote is a paid SMS to 71500, France only.",
   "pollType": "sa14",
   "question": "Qui ne mérite pas d'être nommé — who least deserves nomination this week?",
@@ -6781,11 +6797,11 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Star Academy 14 nominations, updated 1 January 2027: no elimination at tomorrow's anniversary prime; the tour repechage result comes at the end of the prime and six élèves remain.",
+  "metaDesc": "Star Academy 14 nominations, updated 2 January 2027: no elimination at tonight's anniversary prime; the tour repêchage result comes at the end of the prime and six élèves remain.",
   "factCardsTitle": "📊 The Tally at a Glance",
   "factCards": [
     {
-      "name": "🎤 Right now — 1 January 2027",
+      "name": "🎤 Right now — 2 January 2027",
       "rows": [
         [
           "Élèves left",
@@ -6793,19 +6809,19 @@ export const polls = [
         ],
         [
           "Anniversary prime",
-          "Tomorrow, Saturday 2 January 2027, 21:10 on TF1 — 25 years of Star Academy, no elimination"
+          "Tonight, Saturday 2 January 2027, 21:10 CET on TF1 — 25 years of Star Academy, no elimination"
         ],
         [
-          "Tour repechage",
-          "Result at the end of tomorrow's prime — public vote chooses a 9th tour member"
+          "Tour repêchage",
+          "Result at the end of tonight's prime — public vote chooses a 9th tour member; winner does not re-enter the competition"
         ],
         [
-          "Repechage candidates",
-          "Antoine · Elija · Tracy · Amel · Brieuc · Morgan · Ydriss · Kylian"
+          "Repêchage candidates",
+          "Elija · Antoine · Morgan · Tracy · Amel · Ydriss · Brieuc · Kylian"
         ],
         [
-          "Last eliminated",
-          "Maud — Prime 12, 26 December"
+          "Next elimination",
+          "Date not confirmed"
         ]
       ]
     },
@@ -6836,8 +6852,8 @@ export const polls = [
   "slug": "gran-hermano-vip-9-voting-tally",
   "image": "/assets/bb-ghvip9/cover-voting.jpg",
   "title": "Gran Hermano VIP 9 Voting Tally — Clasificación Hoy, 8 Remain | VisitBest",
-  "h1": "Gran Hermano VIP 9 Voting Tally — La Clasificación de Hoy, 1 January",
-  "lead": "Updated 1 January 2027: Arturo Requejo was evicted at the Especial Etiqueta gala on Tuesday 29 December, the fifth evictee of Gran Hermano VIP 9, losing the final duel to Náyades Lospitao with 51.9% of the vote to evict against her 48.1%; Lía Romero was saved first in the gala. The nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. There was no gala on Thursday 31 December (New Year's Eve): the show returns on Sunday 3 January, the next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Maica Benedicto, Claudia Chacón and Gerard Arias are Hotel Navidad guests until 3 January, not contestants, so they cannot win or be evicted. The tally board below is the VisitBest Open Poll ranking exactly as readers voted — fan sentiment only, never the official result.",
+  "h1": "Gran Hermano VIP 9 Voting Tally — La Clasificación de Hoy, 2 January",
+  "lead": "Updated 2 January 2027: Arturo Requejo was evicted at the gala on Tuesday 29 December, the fifth evictee of Gran Hermano VIP 9, with 51.9% of the vote to evict against Náyades Lospitao's 48.1%; Lía Romero was saved first in that gala. The nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. Tomorrow, Sunday 3 January at 22:00 CET, the Hotel Navidad guest stay ends and the first salvations save the least-voted nominees — there is no evicted-contestant return or repesca announced for 3 January. The next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Maica Benedicto, Claudia Chacón and Gerard Arias are Hotel Navidad guests, not contestants, so they cannot win or be evicted. The tally board below is the VisitBest Open Poll ranking exactly as readers voted — fan sentiment only, never the official result.",
   "heroBadge": "GH VIP 9 · CLASIFICACIÓN · 8 REMAIN · VOTO PARA EXPULSAR",
   "leaderNote": "Pipi Estrada leads the evict tally — the name fans most want out in this poll; tonight’s nominados are Arturo Requejo, Lía Romero and Náyades Lospitao. Fan votes only, never the official Mediaset result.",
   "pollType": "ghvip9",
@@ -6878,15 +6894,15 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Gran Hermano VIP 9 voting tally and clasificación, updated 1 January 2027: nominados Pipi, Robert, Lía and Nacho with Náyades immune, eviction 5 January. Open Poll standings unchanged.",
+  "metaDesc": "Gran Hermano VIP 9 voting tally and clasificación, updated 2 January 2027: nominados Pipi, Robert, Lía and Nacho with Náyades immune, first salvations 3 January, eviction 5 January. Open Poll standings unchanged.",
   "factCardsTitle": "📊 The Tally at a Glance",
   "factCards": [
     {
-      "name": "🗳️ Right now — 1 January 2027",
+      "name": "🗳️ Right now — 2 January 2027",
       "rows": [
         [
           "Fifth evicted",
-          "Arturo Requejo — 29 December Especial Etiqueta gala, 51.9% of the vote to evict against Náyades Lospitao's 48.1%"
+          "Arturo Requejo — 29 December gala, 51.9% of the vote to evict against Náyades Lospitao's 48.1%"
         ],
         [
           "Nominados",
@@ -6898,15 +6914,23 @@ export const polls = [
         ],
         [
           "Housemates left",
-          "8 of 14 official contestants"
+          "8"
         ],
         [
-          "Schedule",
-          "Return Sunday 3 January · eviction Tuesday 5 January · Jorge Javier Vázquez back Thursday 7 January"
+          "Sunday 3 January, 22:00 CET",
+          "Hotel Navidad guest stay ends + first salvations — no evicted-contestant return or repesca announced"
+        ],
+        [
+          "Next eviction",
+          "Tuesday 5 January 2027"
+        ],
+        [
+          "Thursday 7 January",
+          "Jorge Javier Vázquez returns to the Thursday galas"
         ],
         [
           "Hotel Navidad guests",
-          "Maica Benedicto · Claudia Chacón · Gerard Arias — guests until 3 January, not contestants"
+          "Maica Benedicto · Claudia Chacón · Gerard Arias — guests, not contestants"
         ]
       ]
     },
@@ -6938,7 +6962,7 @@ export const polls = [
   "image": "/assets/bb-kosova5/cover-voting.jpg",
   "title": "Big Brother VIP Kosova 5 Voting Tally — 16 Remain, Klasifikimi Sot | VisitBest",
   "h1": "Big Brother VIP Kosova 5 Voting Tally — 16 Remain, Klasifikimi i Votimit Sot",
-  "lead": "Updated 1 January 2027: 16 housemates remain in Big Brother VIP Kosova 5. Donika was evicted at the Friday 25 December Prime with the fewest save votes, and Prime 18 on Monday 28 December had no eviction. At that Prime a favourite-of-the-week televote opened: the least-voted housemate is automatically nominated. Emra has asked to leave but is still in the house, so the count is unchanged. An international swap with a European Big Brother is announced for 8 January 2027; the partner country has not been confirmed. The tally board below is the VisitBest Open Poll ranking exactly as readers voted — fan sentiment only, never the official result.",
+  "lead": "Updated 2 January 2027: 16 housemates remain in Big Brother VIP Kosova 5. Donika was evicted at the Friday 25 December Prime with the fewest save votes. A festive Prime aired on Friday 1 January 2027 with personal confession clips for the housemates and no eviction reported, so the count stands at 16. An international swap with a European Big Brother is set for Friday 8 January 2027; the partner country and the housemate involved have not been announced. No current nominee list is confirmed. The tally board below is the VisitBest Open Poll ranking exactly as readers voted — fan sentiment only, never the official result.",
   "heroBadge": "BBVK 5 · KLASIFIKIMI · 16 REMAIN · SWAP 8 JANUARY",
   "leaderNote": "Nichi leads the tally — fan votes only, never the official Klan Kosova result. Sharr was last here and last in the official Prime 13 vote, saved by Antoneta's card that night, then evicted at Prime 16 on 21 December.",
   "pollType": "bbvk5",
@@ -6995,11 +7019,11 @@ export const polls = [
   "openedDate": "12 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Big Brother VIP Kosova 5 voting tally and klasifikimi, updated 1 January 2027: 16 housemates remain, favourite-of-week televote open, European swap announced for 8 January 2027, plus the Open Poll fan tally.",
+  "metaDesc": "Big Brother VIP Kosova 5 voting tally and klasifikimi, updated 2 January 2027: 16 housemates remain, European swap set for 8 January 2027, plus the Open Poll fan tally.",
   "factCardsTitle": "📊 The Tally at a Glance",
   "factCards": [
     {
-      "name": "🗳️ Right now — 1 January 2027",
+      "name": "🗳️ Right now — 2 January 2027",
       "rows": [
         [
           "Housemates left",
@@ -7010,16 +7034,16 @@ export const polls = [
           "Donika — Friday 25 December Prime, fewest save votes"
         ],
         [
-          "Favourite-of-week televote",
-          "Opened at Prime 18 on 28 December — least-voted housemate automatically nominated"
-        ],
-        [
-          "Emra",
-          "Has asked to leave but is still in the house — count unchanged at 16"
+          "Latest Prime",
+          "Festive Prime on Friday 1 January 2027 — confession clips, no eviction reported"
         ],
         [
           "Coming up",
-          "International swap with a European Big Brother announced for 8 January 2027 — partner country not confirmed"
+          "International swap with a European Big Brother on Friday 8 January 2027 — country and housemate not announced"
+        ],
+        [
+          "Nominees",
+          "No current nominee list confirmed"
         ]
       ]
     },
@@ -7663,10 +7687,10 @@ export const polls = [
     slug: "the-traitors-uk-series-5",
     image: "/assets/bb-traitorsuk5/cover-hub.jpg",
     discoverImage: "/assets/bb-traitorsuk5/cover-hub-discover.jpg",
-    title: "The Traitors UK Series 5 — Launches Tonight 1 January 2027, 23 Contestants Revealed | VisitBest",
-    h1: "The Traitors UK Series 5 — Launches Tonight on BBC One, 23 Contestants Revealed",
-    lead: "Updated 1 January 2027: The Traitors UK series 5 launches tonight, Friday 1 January 2027 at 20:00 GMT on BBC One and BBC iPlayer, hosted by Claudia Winkleman at Ardross Castle, with a prize pot of up to £120,000. The 23 contestants were revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha. Which of them Claudia picks as Traitors has not been revealed — that happens in tonight's first episode. Episode 2 follows tomorrow, Saturday 2 January, then episodes on Wednesday 6, Thursday 7 and Friday 8 January, all at 20:00. No final date has been announced.",
-    heroBadge: "THE TRAITORS SERIES 5 · LAUNCHES TONIGHT · BBC ONE · 1 JANUARY 2027 · 20:00 GMT",
+    title: "The Traitors UK Series 5 — Traitors Revealed: Curtis, Jack & Josh, Episode 2 Tonight | VisitBest",
+    h1: "The Traitors UK Series 5 — Curtis, Jack and Josh Are the Traitors, Episode 2 Tonight",
+    lead: "Updated 2 January 2027: episode 1 of The Traitors UK series 5 aired on BBC One on Friday 1 January 2027, hosted by Claudia Winkleman, with 23 contestants at Ardross Castle. The three Traitors chosen in episode 1 are Curtis Walker, Jack Holland and Josh; the other 20 players are Faithfuls at this stage. There was no murder and no banishment in episode 1: instead each Traitor had to shortlist one Faithful for a murder in plain sight, and the episode ended on that cliffhanger with the shortlisted names not revealed. The first mission put £15,000 in the prize pot. Episode 2 airs tonight, Saturday 2 January 2027 at 20:00 GMT on BBC One and BBC iPlayer.",
+    heroBadge: "THE TRAITORS SERIES 5 · TRAITORS: CURTIS, JACK, JOSH · EPISODE 2 TONIGHT 20:00 GMT",
     leaderNote: "Open Poll leader right now: the Faithfuls — fan votes only. The Traitors has no public vote; the result is decided at the castle.",
     pollType: "traitorsuk5",
     question: "Who wins The Traitors series 5 — Traitors or Faithfuls?",
@@ -7681,10 +7705,10 @@ export const polls = [
     openedDate: "14 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "The Traitors UK series 5, updated 1 January 2027: launches tonight at 20:00 GMT on BBC One and iPlayer with Claudia Winkleman, 23 contestants revealed, prize up to £120,000, episode 2 on 2 January then 6–8 January.",
+    metaDesc: "The Traitors UK series 5, updated 2 January 2027: episode 1 aired 1 January with Curtis Walker, Jack Holland and Josh chosen as Traitors, no murder or banishment yet, £15,000 in the pot, episode 2 tonight at 20:00 GMT.",
     factCardsTitle: "Series 5 — At a Glance",
     factCards: [
-      { name: "🗡️ Right now — 1 January 2027", rows: [["Launch", "Tonight, Friday 1 January 2027, 20:00 GMT — BBC One and BBC iPlayer"], ["Contestants", "23 revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha"], ["Traitors", "Not yet revealed — Claudia Winkleman picks them in episode 1 tonight"], ["Prize pot", "Up to £120,000"], ["Location", "Ardross Castle, Scottish Highlands"], ["Next episodes", "Episode 2 Saturday 2 January; then Wednesday 6, Thursday 7 and Friday 8 January, all 20:00"], ["Final date", "Not announced"]] },
+      { name: "🗡️ Right now — 2 January 2027", rows: [["Episode 1", "Aired Friday 1 January 2027 on BBC One — 23 contestants, hosted by Claudia Winkleman"], ["Traitors chosen", "Curtis Walker · Jack Holland · Josh"], ["Faithfuls", "The other 20 players at this stage"], ["Murder / banishment", "None in episode 1 — each Traitor shortlisted one Faithful for a murder in plain sight; names not revealed"], ["Prize pot", "£15,000 won in the first mission"], ["Episode 2", "Tonight, Saturday 2 January 2027, 20:00 GMT — BBC One and BBC iPlayer"]] },
       { name: "The game", rows: [["Prize pot", "Up to £120,000, built in missions"], ["Murders", "Traitors choose a Faithful most nights"], ["Banishments", "Round Table vote each day"], ["Public vote", "None — decided at the castle"]] },
       { name: "The score so far", rows: [["Faithfuls", "2 wins — series 1 and 3"], ["Traitors", "2 wins — series 2 and 4"], ["Latest winners", "Rachel Duffy & Stephen Libby (series 4, £95,750)"], ["Series 4 finale", "9.4m average audience, 9.6m peak"]] }
     ]
@@ -7693,10 +7717,10 @@ export const polls = [
     slug: "the-traitors-uk-series-5-contestants",
     image: "/assets/bb-traitorsuk5/cover-contestants.jpg",
     discoverImage: "/assets/bb-traitorsuk5/cover-contestants-discover.jpg",
-    title: "The Traitors Series 5 Contestants — All 23 Players Revealed | VisitBest",
-    h1: "The Traitors Series 5 Contestants — All 23 Players, Launch Tonight",
-    lead: "Updated 1 January 2027: The Traitors UK series 5 launches tonight, Friday 1 January 2027 at 20:00 GMT on BBC One and BBC iPlayer, hosted by Claudia Winkleman at Ardross Castle, with a prize pot of up to £120,000. The 23 contestants were revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha. Which of them Claudia picks as Traitors has not been revealed — that happens in tonight's first episode. Episode 2 follows tomorrow, Saturday 2 January, then episodes on Wednesday 6, Thursday 7 and Friday 8 January, all at 20:00. No final date has been announced. The full cast list with ages and occupations is profiled below; any Traitor identity you see claimed before tonight's episode is speculation, and this page labels it that way.",
-    heroBadge: "SERIES 5 CAST · 23 CONTESTANTS REVEALED · BBC ONE TONIGHT 1 JAN 2027",
+    title: "The Traitors Series 5 Contestants — All 23 Players, Traitors Revealed | VisitBest",
+    h1: "The Traitors Series 5 Contestants — All 23 Players, Three Traitors Chosen",
+    lead: "Updated 2 January 2027: episode 1 of The Traitors UK series 5 aired on BBC One on Friday 1 January 2027, hosted by Claudia Winkleman, with 23 contestants at Ardross Castle. The three Traitors chosen in episode 1 are Curtis Walker, Jack Holland and Josh; the other 20 players are Faithfuls at this stage. There was no murder and no banishment in episode 1: instead each Traitor had to shortlist one Faithful for a murder in plain sight, and the episode ended on that cliffhanger with the shortlisted names not revealed. The first mission put £15,000 in the prize pot. Episode 2 airs tonight, Saturday 2 January 2027 at 20:00 GMT on BBC One and BBC iPlayer. The full cast list with ages and occupations is profiled below.",
+    heroBadge: "SERIES 5 CAST · 23 CONTESTANTS · TRAITORS CURTIS, JACK, JOSH",
     leaderNote: "Harry Clark leads the favourite-winner poll — fan votes only. The series 5 cast is not yet revealed; nobody on this poll is a series 5 contestant.",
     pollType: "traitorsuk5",
     question: "Favourite past winner — who is the greatest Traitors champion?",
@@ -7713,10 +7737,10 @@ export const polls = [
     openedDate: "14 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "The Traitors series 5 contestants, updated 1 January 2027: all 23 players revealed at midnight ahead of tonight's 20:00 BBC One launch — names, ages and occupations, with Traitor identities still secret.",
+    metaDesc: "The Traitors series 5 contestants, updated 2 January 2027: all 23 players profiled, with Curtis Walker, Jack Holland and Josh chosen as the Traitors in episode 1 and episode 2 tonight on BBC One.",
     factCardsTitle: "The Cast Question — At a Glance",
     factCards: [
-      { name: "🗡️ Right now — 1 January 2027", rows: [["Launch", "Tonight, Friday 1 January 2027, 20:00 GMT — BBC One and BBC iPlayer"], ["Contestants", "23 revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha"], ["Traitors", "Not yet revealed — Claudia Winkleman picks them in episode 1 tonight"], ["Prize pot", "Up to £120,000"], ["Location", "Ardross Castle, Scottish Highlands"], ["Next episodes", "Episode 2 Saturday 2 January; then Wednesday 6, Thursday 7 and Friday 8 January, all 20:00"], ["Final date", "Not announced"]] },
+      { name: "🗡️ Right now — 2 January 2027", rows: [["Episode 1", "Aired Friday 1 January 2027 on BBC One — 23 contestants, hosted by Claudia Winkleman"], ["Traitors chosen", "Curtis Walker · Jack Holland · Josh"], ["Faithfuls", "The other 20 players at this stage"], ["Murder / banishment", "None in episode 1 — each Traitor shortlisted one Faithful for a murder in plain sight; names not revealed"], ["Prize pot", "£15,000 won in the first mission"], ["Episode 2", "Tonight, Saturday 2 January 2027, 20:00 GMT — BBC One and BBC iPlayer"]] },
       { name: "Past civilian winners", rows: [["Series 1", "Aaron Evans, Hannah Byczkowski, Meryl Williams"], ["Series 2", "Harry Clark (Traitor)"], ["Series 3", "Jake Brown, Leanne Quigley"], ["Series 4", "Rachel Duffy, Stephen Libby (Traitors)"]] },
       { name: "Celebrity champions", rows: [["Celebrity 1", "Alan Carr (Traitor) — £87,500 to charity"], ["Celebrity 2", "Sebastian Croft & Romesh Ranganathan — £83,000 to charity"]] }
     ]
@@ -7726,9 +7750,9 @@ export const polls = [
     image: "/assets/bb-traitorsuk5/cover-winner-prediction.jpg",
     discoverImage: "/assets/bb-traitorsuk5/cover-winner-prediction-discover.jpg",
     title: "The Traitors Series 5 Winner Prediction — Traitors or Faithfuls? Open Poll | VisitBest",
-    h1: "Who Wins The Traitors Series 5? — Winner Prediction, Launch Tonight",
-    lead: "Updated 1 January 2027: The Traitors UK series 5 launches tonight, Friday 1 January 2027 at 20:00 GMT on BBC One and BBC iPlayer, hosted by Claudia Winkleman at Ardross Castle, with a prize pot of up to £120,000. The 23 contestants were revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha. Which of them Claudia picks as Traitors has not been revealed — that happens in tonight's first episode. Episode 2 follows tomorrow, Saturday 2 January, then episodes on Wednesday 6, Thursday 7 and Friday 8 January, all at 20:00. No final date has been announced. Two Faithful wins, two Traitor wins: series 5 is the decider, and tonight the 23 new players meet the Round Table for the first time.",
-    heroBadge: "WINNER PREDICTION · FAITHFULS 2 — TRAITORS 2 · SERIES 5 LAUNCHES TONIGHT",
+    h1: "Who Wins The Traitors Series 5? — Winner Prediction After Episode 1",
+    lead: "Updated 2 January 2027: episode 1 of The Traitors UK series 5 aired on BBC One on Friday 1 January 2027, hosted by Claudia Winkleman, with 23 contestants at Ardross Castle. The three Traitors chosen in episode 1 are Curtis Walker, Jack Holland and Josh; the other 20 players are Faithfuls at this stage. There was no murder and no banishment in episode 1: instead each Traitor had to shortlist one Faithful for a murder in plain sight, and the episode ended on that cliffhanger with the shortlisted names not revealed. The first mission put £15,000 in the prize pot. Episode 2 airs tonight, Saturday 2 January 2027 at 20:00 GMT on BBC One and BBC iPlayer. Two Faithful wins, two Traitor wins: series 5 is the decider.",
+    heroBadge: "WINNER PREDICTION · TRAITORS CURTIS, JACK, JOSH · EPISODE 2 TONIGHT",
     leaderNote: "A Traitor pair leads this prediction poll — fan votes only. The cast is unrevealed and there is no public vote in the show.",
     pollType: "traitorsuk5",
     question: "How does series 5 end — which winner story do you predict?",
@@ -7744,10 +7768,10 @@ export const polls = [
     openedDate: "14 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "The Traitors series 5 winner prediction, updated 1 January 2027: Faithfuls 2, Traitors 2, launch tonight 1 January 2027 with 23 contestants revealed — endgame history, winner archetypes and the prediction Open Poll.",
+    metaDesc: "The Traitors series 5 winner prediction, updated 2 January 2027: Curtis Walker, Jack Holland and Josh are the Traitors, no one is out yet and £15,000 is in the pot — endgame history and the prediction Open Poll.",
     factCardsTitle: "The Prediction — At a Glance",
     factCards: [
-      { name: "🗡️ Right now — 1 January 2027", rows: [["Launch", "Tonight, Friday 1 January 2027, 20:00 GMT — BBC One and BBC iPlayer"], ["Contestants", "23 revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha"], ["Traitors", "Not yet revealed — Claudia Winkleman picks them in episode 1 tonight"], ["Prize pot", "Up to £120,000"], ["Location", "Ardross Castle, Scottish Highlands"], ["Next episodes", "Episode 2 Saturday 2 January; then Wednesday 6, Thursday 7 and Friday 8 January, all 20:00"], ["Final date", "Not announced"]] },
+      { name: "🗡️ Right now — 2 January 2027", rows: [["Episode 1", "Aired Friday 1 January 2027 on BBC One — 23 contestants, hosted by Claudia Winkleman"], ["Traitors chosen", "Curtis Walker · Jack Holland · Josh"], ["Faithfuls", "The other 20 players at this stage"], ["Murder / banishment", "None in episode 1 — each Traitor shortlisted one Faithful for a murder in plain sight; names not revealed"], ["Prize pot", "£15,000 won in the first mission"], ["Episode 2", "Tonight, Saturday 2 January 2027, 20:00 GMT — BBC One and BBC iPlayer"]] },
       { name: "The endgame", rows: [["Final Round Table", "Banished players stop revealing their role late on"], ["Fire pit vote", "End the game unanimously, or banish again"], ["If a Traitor remains", "The Traitor takes the money"]] },
       { name: "Our read", rows: [["Most likely", "A Traitor win — the recent momentum"], ["Best Faithful route", "A trusted pair reaching the fire together"]] }
     ]
@@ -7757,9 +7781,9 @@ export const polls = [
     image: "/assets/bb-traitorsuk5/cover-banishments.jpg",
     discoverImage: "/assets/bb-traitorsuk5/cover-banishments-discover.jpg",
     title: "The Traitors Series 5 Banishments & Murders — Round Table Tracker | VisitBest",
-    h1: "The Traitors Series 5 Banishments — Round Table Tracker, Starts Tonight",
-    lead: "Updated 1 January 2027: The Traitors UK series 5 launches tonight, Friday 1 January 2027 at 20:00 GMT on BBC One and BBC iPlayer, hosted by Claudia Winkleman at Ardross Castle, with a prize pot of up to £120,000. The 23 contestants were revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha. Which of them Claudia picks as Traitors has not been revealed — that happens in tonight's first episode. Episode 2 follows tomorrow, Saturday 2 January, then episodes on Wednesday 6, Thursday 7 and Friday 8 January, all at 20:00. No final date has been announced. Every series of The Traitors is written at the Round Table: who is banished, who is murdered, and who is recruited decides everything. This tracker starts empty tonight and will record every banishment and murder episode by episode.",
-    heroBadge: "BANISHMENT TRACKER · SERIES 5 STARTS TONIGHT 1 JANUARY 2027",
+    h1: "The Traitors Series 5 Banishments — Round Table Tracker, No One Out Yet",
+    lead: "Updated 2 January 2027: episode 1 of The Traitors UK series 5 aired on BBC One on Friday 1 January 2027, hosted by Claudia Winkleman, with 23 contestants at Ardross Castle. The three Traitors chosen in episode 1 are Curtis Walker, Jack Holland and Josh; the other 20 players are Faithfuls at this stage. There was no murder and no banishment in episode 1: instead each Traitor had to shortlist one Faithful for a murder in plain sight, and the episode ended on that cliffhanger with the shortlisted names not revealed. The first mission put £15,000 in the prize pot. Episode 2 airs tonight, Saturday 2 January 2027 at 20:00 GMT on BBC One and BBC iPlayer. Every series of The Traitors is written at the Round Table: who is banished, who is murdered, and who is recruited decides everything. This tracker records every banishment and murder episode by episode.",
+    heroBadge: "BANISHMENT TRACKER · NO MURDER OR BANISHMENT YET · EPISODE 2 TONIGHT",
     leaderNote: "Most readers expect a Faithful banished first — fan votes only. No series 5 banishment has happened yet; the tracker fills from episode 1.",
     pollType: "traitorsuk5",
     question: "First Round Table of series 5 — who gets banished?",
@@ -7774,11 +7798,11 @@ export const polls = [
     openedDate: "14 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "The Traitors series 5 banishments and murders tracker, updated 1 January 2027: Round Table rules, tied votes, shields, recruitment, and the episode-by-episode record from tonight's launch with 23 contestants.",
+    metaDesc: "The Traitors series 5 banishments and murders tracker, updated 2 January 2027: no murder or banishment in episode 1, a plain-sight murder shortlist cliffhanger, and the episode-by-episode record from tonight.",
     factCardsTitle: "Banishments — At a Glance",
     factCards: [
-      { name: "🗡️ Right now — 1 January 2027", rows: [["Launch", "Tonight, Friday 1 January 2027, 20:00 GMT — BBC One and BBC iPlayer"], ["Contestants", "23 revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha"], ["Traitors", "Not yet revealed — Claudia Winkleman picks them in episode 1 tonight"], ["Prize pot", "Up to £120,000"], ["Location", "Ardross Castle, Scottish Highlands"], ["Next episodes", "Episode 2 Saturday 2 January; then Wednesday 6, Thursday 7 and Friday 8 January, all 20:00"], ["Final date", "Not announced"]] },
-      { name: "The tracker", rows: [["Series 5 banishments", "None yet — series starts 1 January 2027"], ["Series 5 murders", "None yet"], ["Cast", "23 contestants revealed at midnight — Traitor identities secret until episode 1 tonight"]] },
+      { name: "🗡️ Right now — 2 January 2027", rows: [["Episode 1", "Aired Friday 1 January 2027 on BBC One — 23 contestants, hosted by Claudia Winkleman"], ["Traitors chosen", "Curtis Walker · Jack Holland · Josh"], ["Faithfuls", "The other 20 players at this stage"], ["Murder / banishment", "None in episode 1 — each Traitor shortlisted one Faithful for a murder in plain sight; names not revealed"], ["Prize pot", "£15,000 won in the first mission"], ["Episode 2", "Tonight, Saturday 2 January 2027, 20:00 GMT — BBC One and BBC iPlayer"]] },
+      { name: "The tracker", rows: [["Series 5 banishments", "None yet — episode 1 aired 1 January 2027 with no banishment"], ["Series 5 murders", "None yet"], ["Cast", "23 contestants — Traitors Curtis Walker, Jack Holland and Josh chosen in episode 1"]] },
       { name: "Why it matters", rows: [["Public vote", "None — the Round Table is the vote"], ["Endgame", "Final banishments happen at the fire pit"]] }
     ]
   },
@@ -7913,9 +7937,9 @@ export const polls = [
     image: "/assets/bb-widm27/cover-hub.jpg",
     discoverImage: "/assets/bb-widm27/cover-hub-discover.jpg",
     title: "Wie is de Mol 2027 — Kandidaten, Verdenking & Wie Is de Mol? | VisitBest",
-    h1: "Wie is de Mol? 27 — Starts Tomorrow, De 10 Kandidaten in Engeland",
-    lead: "Updated 1 January 2027: Wie is de Mol? Season 27 starts tomorrow, Saturday 2 January 2027 at 20:30 CET on NPO 1 (AVROTROS), hosted by Rik van de Westelaken and filmed in England. The ten candidates are Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde. One of them is the Mol, secretly sabotaging the assignments while the group earns money for the pot. Wie verdenk jij? The Open Poll below is audience suspicion only, never an official result.",
-    heroBadge: "WIE IS DE MOL 27 · STARTS TOMORROW 2 JANUARY 2027 · NPO 1 · 20:30 CET",
+    h1: "Wie is de Mol? 27 — Starts Tonight, De 10 Kandidaten in Engeland",
+    lead: "Updated 2 January 2027: Wie is de Mol? Season 27 starts tonight, Saturday 2 January 2027 at 20:30 CET on NPO 1 (AVROTROS), hosted by Rik van de Westelaken and filmed in England. The ten candidates are Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde. One of them is the Mol, secretly sabotaging the assignments while the group earns money for the pot. The episode count and finale date have not been announced. Wie verdenk jij? The Open Poll below is audience suspicion only, never an official result.",
+    heroBadge: "WIE IS DE MOL 27 · STARTS TONIGHT 2 JANUARY 2027 · NPO 1 · 20:30 CET",
     leaderNote: "Open Poll verdenking leader right now: Margôt Ros — fan suspicion only. Wie is de Mol? has no public vote; the kandidaten's test decides every afvaller.",
     pollType: "widm27",
     question: "Verdenking — wie is de Mol? Who do you suspect?",
@@ -7936,10 +7960,10 @@ export const polls = [
     openedDate: "14 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Wie is de Mol 2027 hub, updated 1 January 2027: season 27 starts tomorrow 2 January 2027 at 20:30 CET on NPO 1, Rik van de Westelaken hosts in England, 10 candidates, plus the verdenking Open Poll.",
+    metaDesc: "Wie is de Mol 2027 hub, updated 2 January 2027: season 27 starts tonight at 20:30 CET on NPO 1, Rik van de Westelaken hosts in England, 10 candidates, plus the verdenking Open Poll.",
     factCardsTitle: "Wie is de Mol 27 — At a Glance",
     factCards: [
-      { name: "🕵️ Right now — 1 January 2027", rows: [["Starts", "Tomorrow, Saturday 2 January 2027, 20:30 CET — NPO 1 (AVROTROS)"], ["Host", "Rik van de Westelaken"], ["Location", "England"], ["Candidates", "10 — Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde"]] }, { name: "The season", rows: [["Start", "Saturday 2 January 2027, 20:30, AVROTROS on NPO 1"], ["Host", "Rik van de Westelaken — host since season 19, winner of season 15"], ["Location", "England — London, Brighton, south coast, Cornwall; closest to home ever"], ["Kandidaten", "10 bekende Nederlanders, announced 23 November 2026"]] },
+      { name: "🕵️ Right now — 2 January 2027", rows: [["Starts", "Tonight, Saturday 2 January 2027, 20:30 CET — NPO 1 (AVROTROS)"], ["Host", "Rik van de Westelaken"], ["Location", "England"], ["Candidates", "10 — Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde"], ["Episodes / finale", "Not announced"]] }, { name: "The season", rows: [["Start", "Saturday 2 January 2027, 20:30, AVROTROS on NPO 1"], ["Host", "Rik van de Westelaken — host since season 19, winner of season 15"], ["Location", "England — London, Brighton, south coast, Cornwall; closest to home ever"], ["Kandidaten", "10 bekende Nederlanders, announced 23 November 2026"]] },
       { name: "The game", rows: [["Opdrachten", "Assignments earn money for the pot — the Mol sabotages in secret"], ["Test & eliminatie", "20 questions about the Mol; lowest score sees a rood scherm and leaves"], ["Public vote", "None — viewers verdenk for points in the official WIDM app pool"]] },
       { name: "Last season", rows: [["Season 26 (Tanzania)", "Mol: Daan Boom · Winner: Bram Krikke · Pot: €13,280"], ["MolTalk 2027", "Geraldine Kemper & Quinty Misiedjan, straight after the episode at 21:30"]] }
     ]
@@ -7951,9 +7975,9 @@ export const polls = [
     image: "/assets/bb-widm27/cover-contestants.jpg",
     discoverImage: "/assets/bb-widm27/cover-contestants-discover.jpg",
     title: "Wie is de Mol 2027 Kandidaten — Alle 10 Deelnemers & Verdenking | VisitBest",
-    h1: "Wie is de Mol 2027 Kandidaten — Alle 10 Deelnemers, Start Tomorrow",
-    lead: "Updated 1 January 2027: Wie is de Mol? Season 27 starts tomorrow, Saturday 2 January 2027 at 20:30 CET on NPO 1 (AVROTROS), hosted by Rik van de Westelaken and filmed in England. The ten candidates are Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde. One of them is the Mol, secretly sabotaging the assignments while the group earns money for the pot. Every candidate is profiled below, one by one.",
-    heroBadge: "10 KANDIDATEN · STARTS TOMORROW 2 JANUARY · NPO 1",
+    h1: "Wie is de Mol 2027 Kandidaten — Alle 10 Deelnemers, Start Tonight",
+    lead: "Updated 2 January 2027: Wie is de Mol? Season 27 starts tonight, Saturday 2 January 2027 at 20:30 CET on NPO 1 (AVROTROS), hosted by Rik van de Westelaken and filmed in England. The ten candidates are Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde. One of them is the Mol, secretly sabotaging the assignments while the group earns money for the pot. The episode count and finale date have not been announced. Every candidate is profiled below, one by one.",
+    heroBadge: "10 KANDIDATEN · STARTS TONIGHT 2 JANUARY · NPO 1",
     leaderNote: "Margôt Ros leads the verdenking poll — fan suspicion only. No kandidaat has been eliminated yet; the season starts 2 January 2027.",
     pollType: "widm27",
     question: "Wie verdenk jij — which kandidaat is the Mol?",
@@ -7974,10 +7998,10 @@ export const polls = [
     openedDate: "14 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Wie is de Mol 2027 kandidaten, updated 1 January 2027: all 10 deelnemers profiled ahead of tomorrow's 2 January 20:30 CET start on NPO 1, filmed in England with Rik van de Westelaken.",
+    metaDesc: "Wie is de Mol 2027 kandidaten, updated 2 January 2027: all 10 deelnemers profiled ahead of tonight's 20:30 CET start on NPO 1, filmed in England with Rik van de Westelaken.",
     factCardsTitle: "De Kandidaten — At a Glance",
     factCards: [
-      { name: "🕵️ Right now — 1 January 2027", rows: [["Starts", "Tomorrow, Saturday 2 January 2027, 20:30 CET — NPO 1 (AVROTROS)"], ["Host", "Rik van de Westelaken"], ["Location", "England"], ["Candidates", "10 — Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde"]] }, { name: "The mix", rows: [["Acteurs", "Alkan Çöklü, Eva Laurenssen, Isabelle Kafando, Jade Olieberg, Margôt Ros"], ["Journalisten", "Frank van Leeuwen (presentator), Tom van 't Einde (Amerika-correspondent)"], ["Entertainers", "René van Meurs (cabaretier), Stefan de Vries (content creator)"], ["Ondernemer", "Kim Kötter — Miss Universe Nederland 2002, Miss Nederland organiser"]] },
+      { name: "🕵️ Right now — 2 January 2027", rows: [["Starts", "Tonight, Saturday 2 January 2027, 20:30 CET — NPO 1 (AVROTROS)"], ["Host", "Rik van de Westelaken"], ["Location", "England"], ["Candidates", "10 — Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde"], ["Episodes / finale", "Not announced"]] }, { name: "The mix", rows: [["Acteurs", "Alkan Çöklü, Eva Laurenssen, Isabelle Kafando, Jade Olieberg, Margôt Ros"], ["Journalisten", "Frank van Leeuwen (presentator), Tom van 't Einde (Amerika-correspondent)"], ["Entertainers", "René van Meurs (cabaretier), Stefan de Vries (content creator)"], ["Ondernemer", "Kim Kötter — Miss Universe Nederland 2002, Miss Nederland organiser"]] },
       { name: "Age range", rows: [["Oldest", "Margôt Ros, 61"], ["Youngest", "Isabelle Kafando, 27"], ["Announced", "23 November 2026 by AVROTROS"]] },
       { name: "The prize", rows: [["De pot", "Whatever the group earns in opdrachten — recent pots €8,055–€13,280"], ["Public vote", "None — the test decides; viewers play the app pool"]] }
     ]
@@ -7990,8 +8014,8 @@ export const polls = [
     discoverImage: "/assets/bb-widm27/cover-tally-discover.jpg",
     title: "Wie is de Mol 2027 Verdenking Tally — Wie Is de Mol? Poll Ranking | VisitBest",
     h1: "Wie is de Mol? Verdenking Tally — Who Is the Mol? Ranking Today",
-    lead: "Updated 1 January 2027: Wie is de Mol? Season 27 starts tomorrow, Saturday 2 January 2027 at 20:30 CET on NPO 1 (AVROTROS), hosted by Rik van de Westelaken and filmed in England. The ten candidates are Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde. One of them is the Mol, secretly sabotaging the assignments while the group earns money for the pot. AVROTROS publishes no official suspicion percentages; this tally is pure molloten sentiment.",
-    heroBadge: "VERDENKING TALLY · OPEN POLL · STARTS TOMORROW",
+    lead: "Updated 2 January 2027: Wie is de Mol? Season 27 starts tonight, Saturday 2 January 2027 at 20:30 CET on NPO 1 (AVROTROS), hosted by Rik van de Westelaken and filmed in England. The ten candidates are Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde. One of them is the Mol, secretly sabotaging the assignments while the group earns money for the pot. The episode count and finale date have not been announced. AVROTROS publishes no official suspicion percentages; this tally is pure molloten sentiment.",
+    heroBadge: "VERDENKING TALLY · OPEN POLL · STARTS TONIGHT",
     leaderNote: "Margôt Ros is the most-suspected kandidaat in the tally — fan verdenking only. The official game is points in the WIDM app pool; there is no public vote.",
     pollType: "widm27",
     question: "Verdenking tally — who is your Mol right now?",
@@ -8012,10 +8036,10 @@ export const polls = [
     openedDate: "14 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Wie is de Mol 2027 verdenking tally, updated 1 January 2027: the 10 kandidaten ranked by reader suspicion before tomorrow's start on NPO 1 — audience sentiment only, no official stemming.",
+    metaDesc: "Wie is de Mol 2027 verdenking tally, updated 2 January 2027: the 10 kandidaten ranked by reader suspicion before tonight's start on NPO 1 — audience sentiment only, no official stemming.",
     factCardsTitle: "The Verdenking Tally — At a Glance",
     factCards: [
-      { name: "🕵️ Right now — 1 January 2027", rows: [["Starts", "Tomorrow, Saturday 2 January 2027, 20:30 CET — NPO 1 (AVROTROS)"], ["Host", "Rik van de Westelaken"], ["Location", "England"], ["Candidates", "10 — Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde"]] }, { name: "How verdenking works", rows: [["This tally", "VisitBest Open Poll — audience suspicion, updated as readers vote"], ["Official app pool", "Stake points on your Mol weekly; survive the eliminatie and points double"], ["Official percentages", "None published by AVROTROS — anyone quoting them is inventing"]] },
+      { name: "🕵️ Right now — 2 January 2027", rows: [["Starts", "Tonight, Saturday 2 January 2027, 20:30 CET — NPO 1 (AVROTROS)"], ["Host", "Rik van de Westelaken"], ["Location", "England"], ["Candidates", "10 — Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde"], ["Episodes / finale", "Not announced"]] }, { name: "How verdenking works", rows: [["This tally", "VisitBest Open Poll — audience suspicion, updated as readers vote"], ["Official app pool", "Stake points on your Mol weekly; survive the eliminatie and points double"], ["Official percentages", "None published by AVROTROS — anyone quoting them is inventing"]] },
       { name: "The leaders", rows: [["1. Margôt Ros", "Toren C maker — narrative control is the suspicion"], ["2. Frank van Leeuwen", "Quiz champion and presenter — too observant?"], ["3. Eva Laurenssen", "Chaos profile — the classic Mol disguise"]] },
       { name: "Key dates", rows: [["Episode 1", "Saturday 2 January 2027, 20:30, NPO 1"], ["MolTalk", "21:30, Geraldine Kemper & Quinty Misiedjan, with the afvaller"]] }
     ]
@@ -8027,9 +8051,9 @@ export const polls = [
     image: "/assets/bb-widm27/cover-eliminations.jpg",
     discoverImage: "/assets/bb-widm27/cover-eliminations-discover.jpg",
     title: "Wie is de Mol 2027 Afvallers — Eliminations, Rood Scherm & Test | VisitBest",
-    h1: "Wie is de Mol 2027 Afvallers — Elimination Tracker, Starts Tomorrow",
-    lead: "Updated 1 January 2027: Wie is de Mol? Season 27 starts tomorrow, Saturday 2 January 2027 at 20:30 CET on NPO 1 (AVROTROS), hosted by Rik van de Westelaken and filmed in England. The ten candidates are Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde. One of them is the Mol, secretly sabotaging the assignments while the group earns money for the pot. This tracker records every afvaller episode by episode once the season airs.",
-    heroBadge: "AFVALLERS · STARTS TOMORROW 2 JANUARY 2027 · NPO 1",
+    h1: "Wie is de Mol 2027 Afvallers — Elimination Tracker, Starts Tonight",
+    lead: "Updated 2 January 2027: Wie is de Mol? Season 27 starts tonight, Saturday 2 January 2027 at 20:30 CET on NPO 1 (AVROTROS), hosted by Rik van de Westelaken and filmed in England. The ten candidates are Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde. One of them is the Mol, secretly sabotaging the assignments while the group earns money for the pot. The episode count and finale date have not been announced. This tracker records every afvaller episode by episode once the season airs.",
+    heroBadge: "AFVALLERS · STARTS TONIGHT 2 JANUARY 2027 · NPO 1",
     leaderNote: "No afvaller yet — all 10 kandidaten start 2 January 2027. Margôt Ros leads the verdenking poll; fan suspicion only, there is no public vote.",
     pollType: "widm27",
     question: "Who survives longest — no, who is the Mol? Cast your verdenking:",
@@ -8050,10 +8074,10 @@ export const polls = [
     openedDate: "14 DECEMBER 2026",
     buttonLabel: "VOTE IN OPEN POLL",
     buttonIcon: "🗳️",
-    metaDesc: "Wie is de Mol 2027 afvallers tracker, updated 1 January 2027: no eliminations yet — season 27 starts tomorrow 2 January at 20:30 CET on NPO 1 with 10 candidates in England.",
+    metaDesc: "Wie is de Mol 2027 afvallers tracker, updated 2 January 2027: no eliminations yet — season 27 starts tonight at 20:30 CET on NPO 1 with 10 candidates in England.",
     factCardsTitle: "Afvallers Tracker — At a Glance",
     factCards: [
-      { name: "🕵️ Right now — 1 January 2027", rows: [["Starts", "Tomorrow, Saturday 2 January 2027, 20:30 CET — NPO 1 (AVROTROS)"], ["Host", "Rik van de Westelaken"], ["Location", "England"], ["Candidates", "10 — Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde"]] }, { name: "Status", rows: [["Afvallers", "None yet — season starts Saturday 2 January 2027"], ["Still in", "All 10 kandidaten"], ["De pot", "€0 — opdrachten in England start in episode 1"]] },
+      { name: "🕵️ Right now — 2 January 2027", rows: [["Starts", "Tonight, Saturday 2 January 2027, 20:30 CET — NPO 1 (AVROTROS)"], ["Host", "Rik van de Westelaken"], ["Location", "England"], ["Candidates", "10 — Alkan Çöklü, Eva Laurenssen, Frank van Leeuwen, Isabelle Kafando, Jade Olieberg, Kim Kötter, Margôt Ros, René van Meurs, Stefan de Vries and Tom van 't Einde"], ["Episodes / finale", "Not announced"]] }, { name: "Status", rows: [["Afvallers", "None yet — season starts Saturday 2 January 2027"], ["Still in", "All 10 kandidaten"], ["De pot", "€0 — opdrachten in England start in episode 1"]] },
       { name: "How elimination works", rows: [["De test", "20 multiple-choice questions about the Mol after the opdrachten"], ["Rood scherm", "Lowest score leaves; tie broken by slowest test time"], ["Joker", "Repairs one wrong test answer"], ["Vrijstelling", "Green: safe whatever the test says. Black: cancels all advantages played"]] },
       { name: "The endgame", rows: [["Finale", "Last kandidaten + the Mol; 40-question finaletest"], ["Winner", "Highest finaletest score takes the whole pot"]] }
     ]
@@ -10096,7 +10120,7 @@ export const polls = [
   "discoverImage": "/assets/bb-mmff2026/mmff-2026-best-movie-poll-discover.webp",
   "title": "MMFF 2026 Best Movie Poll: Los Salvajes Bravos Wins Best Picture, Vote Your Magic 8 Favourite",
   "h1": "MMFF 2026 Best Movie Poll — Los Salvajes Bravos Wins Best Picture, Which Film Wins Your Vote?",
-  "lead": "Updated 1 January 2027: the eight MMFF 2026 films are showing in cinemas until 7 January 2027. Los Salvajes Bravos won Best Picture at the Gabi ng Parangal awards night on Sunday 27 December 2026, with Amir second and A Perfect Marriage third — those winners are unchanged. On box office, the MMDA has released official percentages only — opening-day earnings up 25% versus 2025 and second-day earnings up 69% versus the same day in 2025 — and no official peso total has been released, so no gross figure is published here as fact. Our Open Poll below is audience sentiment only — vote for your favourite of the eight Magic 8 entries.",
+  "lead": "Updated 2 January 2027: the eight MMFF 2026 films are showing in cinemas until 7 January 2027. Los Salvajes Bravos won Best Picture at the Gabi ng Parangal awards night on Sunday 27 December 2026, with Amir second and A Perfect Marriage third — those winners stand. A Perfect Marriage also took the PlayTime Fan Favorite recognition, a fan vote, not a jury award. On box office, there is still no official peso total: the MMDA has released official percentages only — opening-day earnings up 25% versus 2025 and second-day earnings up 69% versus the same day in 2025 — so no gross figure is published here as official. Our Open Poll below is audience sentiment only — vote for your favourite of the eight Magic 8 entries.",
   "heroBadge": "Open Poll • Best Picture: Los Salvajes Bravos • Showing to 7 Jan",
   "leaderNote": "The Greatest Showdown leads the seeded Open Poll on star power alone — Vice Ganda plus Vic Sotto is the pairing to beat. Real audiences are now watching from Christmas Day, testing whether anticipation survives contact with the film. Unofficial sentiment only.",
   "question": "Which MMFF 2026 film is your Best Movie pick?",
@@ -10148,11 +10172,11 @@ export const polls = [
   "openedDate": "2026-12-14",
   "buttonLabel": "Vote in the Open Poll",
   "buttonIcon": "🎬",
-  "metaDesc": "MMFF 2026 Best Movie Open Poll, updated 1 January 2027: Los Salvajes Bravos won Best Picture at the 27 December Gabi ng Parangal, Amir second, A Perfect Marriage third. Eight films showing to 7 January 2027; official figures are percentages only.",
+  "metaDesc": "MMFF 2026 Best Movie Open Poll, updated 2 January 2027: Los Salvajes Bravos won Best Picture at the 27 December Gabi ng Parangal, Amir second, A Perfect Marriage third and PlayTime Fan Favorite. Eight films showing to 7 January 2027; still no official peso total.",
   "factCardsTitle": "MMFF 2026 at a glance",
   "factCards": [
     {
-      "name": "🎬 Right now — 1 January 2027",
+      "name": "🎬 Right now — 2 January 2027",
       "rows": [
         [
           "Showing until",
@@ -10161,6 +10185,10 @@ export const polls = [
         [
           "Best Picture (jury)",
           "Los Salvajes Bravos — Gabi ng Parangal, 27 December 2026; Amir second, A Perfect Marriage third"
+        ],
+        [
+          "PlayTime Fan Favorite",
+          "A Perfect Marriage — fan vote, not a jury award"
         ],
         [
           "Opening day (official)",
@@ -10172,7 +10200,7 @@ export const polls = [
         ],
         [
           "Official peso total",
-          "None released"
+          "Still none released"
         ],
         [
           "Ticket cap",
@@ -10187,10 +10215,10 @@ export const polls = [
   "slug": "mmff-2026-box-office-prediction",
   "image": "/assets/bb-mmff2026/mmff-2026-box-office-prediction-cover.webp",
   "discoverImage": "/assets/bb-mmff2026/mmff-2026-box-office-prediction-discover.webp",
-  "title": "MMFF 2026 Box Office Prediction Poll: Second Day Up 69%, Opening Day Up 25%",
-  "h1": "MMFF 2026 Box Office Prediction — Second Day Up 69%, Best Picture to Los Salvajes Bravos",
-  "lead": "Updated 1 January 2027: the eight MMFF 2026 films are showing in cinemas until 7 January 2027. Los Salvajes Bravos won Best Picture at the Gabi ng Parangal awards night on Sunday 27 December 2026, with Amir second and A Perfect Marriage third — those winners are unchanged. On box office, the MMDA has released official percentages only — opening-day earnings up 25% versus 2025 and second-day earnings up 69% versus the same day in 2025 — and no official peso total has been released, so no gross figure is published here as fact.",
-  "heroBadge": "Prediction Poll • Second Day +69% • Opening Day +25% • Best Picture: Los Salvajes Bravos",
+  "title": "MMFF 2026 Box Office Prediction Poll: Still No Official Peso Total, Films Show to 7 January",
+  "h1": "MMFF 2026 Box Office Prediction — No Official Peso Total Yet, Best Picture to Los Salvajes Bravos",
+  "lead": "Updated 2 January 2027: the eight MMFF 2026 films are showing in cinemas until 7 January 2027. Los Salvajes Bravos won Best Picture at the Gabi ng Parangal awards night on Sunday 27 December 2026, with Amir second and A Perfect Marriage third — those winners stand. A Perfect Marriage also took the PlayTime Fan Favorite recognition, a fan vote, not a jury award. On box office, there is still no official peso total: the MMDA has released official percentages only — opening-day earnings up 25% versus 2025 and second-day earnings up 69% versus the same day in 2025 — so no gross figure is published here as official.",
+  "heroBadge": "Prediction Poll • No Official Peso Total • Best Picture: Los Salvajes Bravos",
   "leaderNote": "Readers lean recovery: the ₱500–650M bracket leads the seeded prediction poll, backing the ₱299 cap plus the Vice–Vic pairing restores the second-film habit. Sentiment only — ticket sales decide.",
   "question": "How much will MMFF 2026 gross in total?",
   "textOptions": [
@@ -10231,11 +10259,11 @@ export const polls = [
   "openedDate": "2026-12-14",
   "buttonLabel": "Vote Your Bracket",
   "buttonIcon": "🎟️",
-  "metaDesc": "MMFF 2026 box office prediction poll, updated 1 January 2027: MMDA official figures are percentages only — second day up 69%, opening day up 25% — with no official peso total released; eight films showing to 7 January 2027.",
+  "metaDesc": "MMFF 2026 box office prediction poll, updated 2 January 2027: still no official peso total released — MMDA official figures are percentages only, second day up 69% and opening day up 25%; eight films showing to 7 January 2027.",
   "factCardsTitle": "The box-office story in numbers",
   "factCards": [
     {
-      "name": "🎬 Right now — 1 January 2027",
+      "name": "🎬 Right now — 2 January 2027",
       "rows": [
         [
           "Showing until",
@@ -10244,6 +10272,10 @@ export const polls = [
         [
           "Best Picture (jury)",
           "Los Salvajes Bravos — Gabi ng Parangal, 27 December 2026; Amir second, A Perfect Marriage third"
+        ],
+        [
+          "PlayTime Fan Favorite",
+          "A Perfect Marriage — fan vote, not a jury award"
         ],
         [
           "Opening day (official)",
@@ -10255,7 +10287,7 @@ export const polls = [
         ],
         [
           "Official peso total",
-          "None released"
+          "Still none released"
         ],
         [
           "Ticket cap",
@@ -12593,11 +12625,11 @@ export const polls = [
   "slug": "pinoy-big-brother-zen-awards",
   "postId": 11771,
   "mediaId": 11772,
-  "image": "/assets/bb-pbb-collab3/cover-zen-awards.jpg",
-  "discoverImage": "/assets/bb-pbb-collab3/cover-zen-awards.jpg",
+  "image": "/assets/bb-pbb-collab3/pinoy-big-brother-zen-awards-cover-v3.jpg",
+  "discoverImage": "/assets/bb-pbb-collab3/pinoy-big-brother-zen-awards-cover-v3.jpg",
   "title": "PBB Zen Awards — Best Housemate & Best Duo Fan Poll, Collab 3.0 Standings | VisitBest",
   "h1": "PBB Zen Awards — Best Housemate and Best Duo Fan Poll",
-  "lead": "Updated 25 December 2026: Daniela Stranner and Ronnie Pasamba were evicted on 19 December and Ahtisa Manalo and Andre Flores entered on 20 December (18 remain, finale TBA) — the Zen snapshot below is still the dated 9 December one, with no newer standings published. The PBB Zen Awards polls are an unofficial fan vote, not an official Pinoy Big Brother award. The Zen Awards website (zenawards.com, registered in May 2026) runs two Collab 3.0 polls — Best Housemate and Best Duo — and in the 9 December 2026 snapshot Gehlee Dangca led Best Housemate with the Jeo Ong race close behind, while JeoShea led Best Duo. No winner has been announced and no closing date has been published. Official PBB voting is only on the Maya app, vote to save at ₱1.00 per vote. Vote in our free Open Poll below — audience sentiment only, never an official result.",
+  "lead": "Updated 2 January 2027: 18 housemates remain in the holiday break with no nomination and no eviction, celebrity guest Alden Richards has ended his guest stint, and the housemates welcomed 2027 with a Media Noche feast — but the Zen Awards snapshot below is still the dated 9 December one, with no newer standings and no winner published, so treat every Zen number on this page as a 9 December snapshot, not a live tally. The PBB Zen Awards polls are an unofficial fan vote, not an official Pinoy Big Brother award. The Zen Awards website (zenawards.com, registered in May 2026) runs two Collab 3.0 polls — Best Housemate and Best Duo — and in the 9 December 2026 snapshot Gehlee Dangca led Best Housemate with the Jeo Ong race close behind, while JeoShea led Best Duo. No winner has been announced and no closing date has been published. Official PBB voting is only on the Maya app, vote to save at ₱1.00 per vote. Vote in our free Open Poll below — audience sentiment only, never an official result.",
   "heroBadge": "PBB COLLAB 3.0 · ZEN AWARDS FAN POLL · UNOFFICIAL · NO WINNER ANNOUNCED",
   "leaderNote": "Open Poll leader right now: Gehlee Dangca — fan votes only, never the official result",
   "pollType": "pbb-collab3",
@@ -13992,10 +14024,10 @@ export const polls = [
   "slug": "grammy-awards-2027-winners",
   "image": "/assets/cpc702/cover-grammy-awards-2027-winners.jpg",
   "discoverImage": "/assets/cpc702/cover-grammy-awards-2027-winners.jpg",
-  "title": "Grammy Awards 2027 Winners — Full List, Updated Live 7 February | VisitBest",
+  "title": "Grammy Awards 2027 Winners — Full List, Alicia Keys Hosts, Live 7 February | VisitBest",
   "h1": "Grammy Awards 2027 Winners — Full List (Updated Live)",
-  "lead": "The 69th Grammy Awards take place on Sunday 7 February 2027 at Crypto.com Arena in Los Angeles, live on ABC and streaming on Disney+ and Hulu — the Grammys' first return to ABC since 1972. Nominations were announced on 16 November 2026: Raye leads with 11 nominations, Rosalía has nine, and Ella Langley, Miranda Lambert, Olivia Rodrigo and Phoebe Bridgers have seven each. Winners are not announced yet; this page flips to the full winners list live on the night. Updated 26 December 2026.",
-  "heroBadge": "WINNERS LIST · CEREMONY 7 FEBRUARY 2027 · CRYPTO.COM ARENA",
+  "lead": "Updated 2 January 2027: Alicia Keys will host the 69th Grammy Awards, announced on 1 January 2027 — her third time hosting, after 2019 and 2020. The ceremony is on Sunday 7 February 2027 at Crypto.com Arena in Los Angeles, live on ABC and streaming on Disney+ and Hulu, the Grammys' first return to ABC since 1972. Nominations were announced on 16 November 2026: Raye leads with 11 nominations and Rosalía has nine. Performers and presenters have not been announced yet, and no winners are known before the night. This page flips to the full winners list live on the night.",
+  "heroBadge": "WINNERS LIST · ALICIA KEYS HOSTS · CEREMONY 7 FEBRUARY 2027 · CRYPTO.COM ARENA",
   "leaderNote": "Readers expect Rosalía or Taylor Swift to take Album of the Year — sentiment only. Grammy winners are chosen by Recording Academy members, not fans.",
   "question": "Who will win Album of the Year at the Grammys 2027?",
   "textOptions": [
@@ -14041,10 +14073,38 @@ export const polls = [
   "openedDate": "26 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Grammy Awards 2027 winners full list updated live 7 February 2027: Album, Record and Song of the Year, Best New Artist, Raye 11 nominations, Rosalía 9, and Open Poll.",
+  "metaDesc": "Grammy Awards 2027 winners full list, updated 2 January 2027: Alicia Keys announced as host on 1 January for the 7 February 2027 ceremony; Album, Record and Song of the Year, Best New Artist, Raye 11 nominations, Rosalía 9, and Open Poll.",
   "factCardsTitle": "Grammy Awards 2027 Winners — At a Glance",
   "factCards": [
     {
+      "name": "🏆 Right now — 2 January 2027",
+      "rows": [
+        [
+          "Host",
+          "Alicia Keys — announced 1 January 2027, her third time hosting"
+        ],
+        [
+          "Ceremony",
+          "Sunday 7 February 2027 — Crypto.com Arena, Los Angeles"
+        ],
+        [
+          "Watch (US)",
+          "ABC · Disney+ · Hulu"
+        ],
+        [
+          "Nominations leader",
+          "Raye — 11; Rosalía — 9"
+        ],
+        [
+          "Performers / presenters",
+          "Not announced yet"
+        ],
+        [
+          "Winners",
+          "None yet — decided on the night"
+        ]
+      ]
+    }, {
       "name": "Ceremony",
       "rows": [
         [
@@ -14061,7 +14121,7 @@ export const polls = [
         ],
         [
           "Host",
-          "Not announced yet"
+          "Alicia Keys — announced 1 January 2027"
         ],
         [
           "India",
@@ -14102,8 +14162,8 @@ export const polls = [
   "discoverImage": "/assets/cpc702/cover-grammy-awards-2027-winner-prediction.jpg",
   "title": "Grammy Awards 2027 Winner Prediction — Album, Record & Song of the Year | VisitBest",
   "h1": "Grammy Awards 2027 Winner Prediction — Who Will Win?",
-  "lead": "Our Grammy Awards 2027 winner prediction covers the General Field before the 7 February 2027 ceremony at Crypto.com Arena, Los Angeles. Raye leads nominations with 11, Rosalía follows with nine, and Album of the Year pits seven women — Phoebe Bridgers, Olivia Dean, Ella Langley, Raye, Olivia Rodrigo, Rosalía and Taylor Swift — against Bruno Mars. Final-round Academy voting runs until 7 January 2027, so predictions lock after that date. Updated 26 December 2026.",
-  "heroBadge": "PREDICTION · ALBUM / RECORD / SONG OF THE YEAR · 7 FEBRUARY 2027",
+  "lead": "Updated 2 January 2027: Alicia Keys will host the 69th Grammy Awards, announced on 1 January 2027 — her third time hosting, after 2019 and 2020. The ceremony is on Sunday 7 February 2027 at Crypto.com Arena in Los Angeles, live on ABC and streaming on Disney+ and Hulu, the Grammys' first return to ABC since 1972. Nominations were announced on 16 November 2026: Raye leads with 11 nominations and Rosalía has nine. Performers and presenters have not been announced yet, and no winners are known before the night. Our winner prediction covers the General Field: Album of the Year pits seven women — Phoebe Bridgers, Olivia Dean, Ella Langley, Raye, Olivia Rodrigo, Rosalía and Taylor Swift — against Bruno Mars. Final-round Academy voting runs until 7 January 2027, so predictions lock after that date.",
+  "heroBadge": "PREDICTION · ALICIA KEYS HOSTS · ALBUM / RECORD / SONG OF THE YEAR · 7 FEBRUARY 2027",
   "leaderNote": "Prediction is editorial sentiment, not a result. Grammy winners are chosen by Recording Academy members.",
   "question": "Who SHOULD win Album of the Year at the Grammys 2027?",
   "textOptions": [
@@ -14149,10 +14209,38 @@ export const polls = [
   "openedDate": "26 DECEMBER 2026",
   "buttonLabel": "VOTE IN OPEN POLL",
   "buttonIcon": "🗳️",
-  "metaDesc": "Grammy Awards 2027 winner prediction: Album, Record and Song of the Year and Best New Artist picks before 7 February 2027, Raye 11 nominations, Rosalía 9, Open Poll.",
+  "metaDesc": "Grammy Awards 2027 winner prediction, updated 2 January 2027: Alicia Keys announced as host on 1 January; Album, Record and Song of the Year and Best New Artist picks before 7 February 2027, Raye 11 nominations, Rosalía 9, Open Poll.",
   "factCardsTitle": "Grammy Awards 2027 Winner Prediction — At a Glance",
   "factCards": [
     {
+      "name": "🏆 Right now — 2 January 2027",
+      "rows": [
+        [
+          "Host",
+          "Alicia Keys — announced 1 January 2027, her third time hosting"
+        ],
+        [
+          "Ceremony",
+          "Sunday 7 February 2027 — Crypto.com Arena, Los Angeles"
+        ],
+        [
+          "Watch (US)",
+          "ABC · Disney+ · Hulu"
+        ],
+        [
+          "Nominations leader",
+          "Raye — 11; Rosalía — 9"
+        ],
+        [
+          "Performers / presenters",
+          "Not announced yet"
+        ],
+        [
+          "Winners",
+          "None yet — decided on the night"
+        ]
+      ]
+    }, {
       "name": "General Field",
       "rows": [
         [
@@ -14627,18 +14715,18 @@ polls.push(
 {
   slug: "indian-idol-17",
   image: "/assets/bb-indianidol17/cover-hub.jpg",
-  title: "Indian Idol 17 (2027) — Premiere Tomorrow 2 January, Judges & Voting | VisitBest",
-  h1: "Indian Idol 17 — Premieres Tomorrow, Judges, Top 12 & Voting",
-  lead: "Updated 1 January 2027: Indian Idol Season 17 premieres tomorrow, Saturday 2 January 2027 at 8:00 PM IST on Sony Entertainment Television, streaming on Sony LIV, airing every Saturday and Sunday. Shreya Ghoshal and Himesh Reshammiya are the confirmed judges. Aditya Narayan is reported as host, though Sony's launch reports had not formally named a host. No contestant names have been announced as fact: the auditions air first and the Theatre Round will select the Top 12 for the gala rounds.",
-  heroBadge: "INDIAN IDOL 17 · PREMIERE TOMORROW 2 JAN 2027 · SONY TV & SONY LIV",
+  title: "Indian Idol 17 (2027) — Premiere Tonight 2 January, Judges & Voting | VisitBest",
+  h1: "Indian Idol 17 — Premieres Tonight, Judges, Top 12 & Voting",
+  lead: "Updated 2 January 2027: Indian Idol Season 17 premieres tonight, Saturday 2 January 2027 at 8:00 PM IST on Sony Entertainment Television, streaming on Sony LIV, airing every Saturday and Sunday. Shreya Ghoshal and Himesh Reshammiya are the confirmed judges, and the season theme is \"Kyunki Dil Abhi Bhara Nahi\". Aditya Narayan is reported as host, though Sony's launch announcement named only the judges. No contestant names have been announced as fact: the auditions air first, then the Theatre Round will select the Top 12 for the gala rounds.",
+  heroBadge: "INDIAN IDOL 17 · PREMIERE TONIGHT 2 JAN 2027 · SONY TV & SONY LIV",
   leaderNote: "Open Poll leader right now: Shreya Ghoshal — fan votes only, never the official result",
   question: "Who are you most excited to see on Indian Idol 17?",
   textOptions: II17_PEOPLE,
   voteDistribution: { "shreya-ghoshal": 6840, "himesh-reshammiya": 5910, "aditya-narayan": 4230 },
-  metaDesc: "Indian Idol 17, updated 1 January 2027: premieres tomorrow 2 January 2027 at 8 PM IST on Sony TV and Sony LIV, Saturdays and Sundays, with judges Shreya Ghoshal and Himesh Reshammiya; host reported, contestants not announced.",
+  metaDesc: "Indian Idol 17, updated 2 January 2027: premieres tonight at 8 PM IST on Sony TV and Sony LIV, Saturdays and Sundays, with judges Shreya Ghoshal and Himesh Reshammiya; host reported, contestants not announced.",
   factCardsTitle: "🎤 Indian Idol 17 at a Glance",
   factCards: [
-    { name: "🎤 Right now — 1 January 2027", rows: [["Premiere", "Tomorrow, Saturday 2 January 2027, 8:00 PM IST — Sony TV and Sony LIV"], ["Schedule", "Every Saturday and Sunday, 8:00 PM IST"], ["Judges", "Shreya Ghoshal · Himesh Reshammiya (confirmed)"], ["Host", "Aditya Narayan reported — not formally named in Sony's launch reports"], ["Contestants", "No names announced as fact — auditions first, Theatre Round selects the Top 12"]] }, { name: "Season 17 — confirmed facts", rows: [["Premiere", "Saturday 2 January 2027, 8:00 PM IST"], ["Channel / streaming", "Sony Entertainment Television · Sony LIV"], ["Schedule", "Every Saturday and Sunday, 8:00 PM IST"], ["Judges", "Shreya Ghoshal · Himesh Reshammiya (confirmed)"], ["Host", "Aditya Narayan reported; formal Sony confirmation awaited in launch reports"], ["Theme", "Kyunki Dil Abhi Bhara Nahi — tribute to Rafi, Lata Mangeshkar and Kishore Kumar"], ["Contestants", "Not announced — Theatre Round selects the Top 12"], ["Producer", "Fremantle India"]] },
+    { name: "🎤 Right now — 2 January 2027", rows: [["Premiere", "Tonight, Saturday 2 January 2027, 8:00 PM IST — Sony TV and Sony LIV"], ["Schedule", "Every Saturday and Sunday, 8:00 PM IST"], ["Judges", "Shreya Ghoshal · Himesh Reshammiya (confirmed)"], ["Theme", "Kyunki Dil Abhi Bhara Nahi"], ["Host", "Aditya Narayan reported — not named in Sony's launch announcement"], ["Contestants", "No names announced as fact — auditions first, Theatre Round selects the Top 12"]] }, { name: "Season 17 — confirmed facts", rows: [["Premiere", "Saturday 2 January 2027, 8:00 PM IST"], ["Channel / streaming", "Sony Entertainment Television · Sony LIV"], ["Schedule", "Every Saturday and Sunday, 8:00 PM IST"], ["Judges", "Shreya Ghoshal · Himesh Reshammiya (confirmed)"], ["Host", "Aditya Narayan reported; formal Sony confirmation awaited in launch reports"], ["Theme", "Kyunki Dil Abhi Bhara Nahi — tribute to Rafi, Lata Mangeshkar and Kishore Kumar"], ["Contestants", "Not announced — Theatre Round selects the Top 12"], ["Producer", "Fremantle India"]] },
     { name: "How the Top 12 is chosen", rows: [["Online registration", "15 November – 7 December 2026 on the Sony LIV app (closed)"], ["Ground auditions", "Kolkata 15 Nov · New Delhi 22 Nov · Mumbai 29 Nov 2026"], ["Level 3 auditions", "Mumbai, 30 November – 10 December 2026"], ["Judges' auditions", "Filmed at Film City, Mumbai — shown from the 2 January premiere"], ["Theatre Round", "Shortlisted singers compete for the Top 12 gala places (number subject to makers' revision)"], ["Official voting", "Sony LIV only, once live rounds open — not open yet"]] },
   ],
   pollType: "indianidol17", dangerIds: [], openedDate: "31 DECEMBER 2026", buttonLabel: "VOTE IN OPEN POLL", buttonIcon: "🎤",
@@ -14648,16 +14736,16 @@ polls.push(
   image: "/assets/bb-indianidol17/cover-judges.jpg",
   title: "Indian Idol 17 Judges — Shreya Ghoshal & Himesh Reshammiya, Host | VisitBest",
   h1: "Indian Idol 17 Judges — Shreya Ghoshal & Himesh Reshammiya",
-  lead: "Updated 1 January 2027: Indian Idol Season 17 premieres tomorrow, Saturday 2 January 2027 at 8:00 PM IST on Sony Entertainment Television, streaming on Sony LIV, airing every Saturday and Sunday. Shreya Ghoshal and Himesh Reshammiya are the confirmed judges. Aditya Narayan is reported as host, though Sony's launch reports had not formally named a host. No contestant names have been announced as fact: the auditions air first and the Theatre Round will select the Top 12 for the gala rounds.",
-  heroBadge: "INDIAN IDOL 17 · JUDGES · SHREYA & HIMESH · PREMIERE TOMORROW",
+  lead: "Updated 2 January 2027: Indian Idol Season 17 premieres tonight, Saturday 2 January 2027 at 8:00 PM IST on Sony Entertainment Television, streaming on Sony LIV, airing every Saturday and Sunday. Shreya Ghoshal and Himesh Reshammiya are the confirmed judges, and the season theme is \"Kyunki Dil Abhi Bhara Nahi\". Aditya Narayan is reported as host, though Sony's launch announcement named only the judges. No contestant names have been announced as fact: the auditions air first, then the Theatre Round will select the Top 12 for the gala rounds.",
+  heroBadge: "INDIAN IDOL 17 · JUDGES · SHREYA & HIMESH · PREMIERE TONIGHT",
   leaderNote: "Open Poll leader right now: Shreya Ghoshal — fan votes only, never the official result",
   question: "Who is your favourite Indian Idol 17 judge?",
   textOptions: II17_PEOPLE.slice(0, 2),
   voteDistribution: { "shreya-ghoshal": 7120, "himesh-reshammiya": 5980 },
-  metaDesc: "Indian Idol 17 judges, updated 1 January 2027: Shreya Ghoshal and Himesh Reshammiya confirmed for tomorrow's 2 January Sony TV premiere; Aditya Narayan reported as host, no third judge announced.",
+  metaDesc: "Indian Idol 17 judges, updated 2 January 2027: Shreya Ghoshal and Himesh Reshammiya confirmed for tonight's Sony TV premiere; Aditya Narayan reported as host, no third judge announced.",
   factCardsTitle: "⚖️ The Season 17 Panel",
   factCards: [
-    { name: "🎤 Right now — 1 January 2027", rows: [["Premiere", "Tomorrow, Saturday 2 January 2027, 8:00 PM IST — Sony TV and Sony LIV"], ["Schedule", "Every Saturday and Sunday, 8:00 PM IST"], ["Judges", "Shreya Ghoshal · Himesh Reshammiya (confirmed)"], ["Host", "Aditya Narayan reported — not formally named in Sony's launch reports"], ["Contestants", "No names announced as fact — auditions first, Theatre Round selects the Top 12"]] }, { name: "Confirmed panel", rows: [["Judge 1", "Shreya Ghoshal — playback singer, Idol judge Seasons 14–16"], ["Judge 2", "Himesh Reshammiya — composer-singer, Idol judge Seasons 11–13"], ["Third judge", "Not announced by Sony"], ["Not judging", "Vishal Dadlani — confirmed by him on 26 December 2026"], ["Host", "Aditya Narayan reported; formal confirmation awaited"], ["Premiere", "2 January 2027, 8:00 PM IST, Sony TV & Sony LIV"]] },
+    { name: "🎤 Right now — 2 January 2027", rows: [["Premiere", "Tonight, Saturday 2 January 2027, 8:00 PM IST — Sony TV and Sony LIV"], ["Schedule", "Every Saturday and Sunday, 8:00 PM IST"], ["Judges", "Shreya Ghoshal · Himesh Reshammiya (confirmed)"], ["Theme", "Kyunki Dil Abhi Bhara Nahi"], ["Host", "Aditya Narayan reported — not named in Sony's launch announcement"], ["Contestants", "No names announced as fact — auditions first, Theatre Round selects the Top 12"]] }, { name: "Confirmed panel", rows: [["Judge 1", "Shreya Ghoshal — playback singer, Idol judge Seasons 14–16"], ["Judge 2", "Himesh Reshammiya — composer-singer, Idol judge Seasons 11–13"], ["Third judge", "Not announced by Sony"], ["Not judging", "Vishal Dadlani — confirmed by him on 26 December 2026"], ["Host", "Aditya Narayan reported; formal confirmation awaited"], ["Premiere", "2 January 2027, 8:00 PM IST, Sony TV & Sony LIV"]] },
   ],
   pollType: "indianidol17", dangerIds: [], openedDate: "31 DECEMBER 2026", buttonLabel: "VOTE IN OPEN POLL", buttonIcon: "🎤",
 },
@@ -14666,16 +14754,16 @@ polls.push(
   image: "/assets/bb-indianidol17/cover-voting.jpg",
   title: "Indian Idol 17 Voting — How to Vote on Sony LIV, Vote Open? | VisitBest",
   h1: "Indian Idol 17 Voting — How to Vote on Sony LIV",
-  lead: "Updated 1 January 2027: Indian Idol Season 17 premieres tomorrow, Saturday 2 January 2027 at 8:00 PM IST on Sony Entertainment Television, streaming on Sony LIV, airing every Saturday and Sunday. Shreya Ghoshal and Himesh Reshammiya are the confirmed judges. Aditya Narayan is reported as host, though Sony's launch reports had not formally named a host. No contestant names have been announced as fact: the auditions air first and the Theatre Round will select the Top 12 for the gala rounds. Official voting is not open yet: public voting only begins once the live gala rounds open, through Sony LIV as announced on air.",
+  lead: "Updated 2 January 2027: Indian Idol Season 17 premieres tonight, Saturday 2 January 2027 at 8:00 PM IST on Sony Entertainment Television, streaming on Sony LIV, airing every Saturday and Sunday. Shreya Ghoshal and Himesh Reshammiya are the confirmed judges, and the season theme is \"Kyunki Dil Abhi Bhara Nahi\". Aditya Narayan is reported as host, though Sony's launch announcement named only the judges. No contestant names have been announced as fact: the auditions air first, then the Theatre Round will select the Top 12 for the gala rounds. Official voting is not open yet: public voting only begins once the live gala rounds open, through Sony LIV as announced on air.",
   heroBadge: "INDIAN IDOL 17 · VOTING · SONY LIV ONLY · NOT OPEN YET",
   leaderNote: "Open Poll leader right now: Shreya Ghoshal — fan votes only, never the official result",
   question: "Whose judgement will you trust most when voting opens?",
   textOptions: II17_PEOPLE.slice(0, 2),
   voteDistribution: { "shreya-ghoshal": 5340, "himesh-reshammiya": 4610 },
-  metaDesc: "Indian Idol 17 voting, updated 1 January 2027: not open yet — the season premieres tomorrow 2 January and the Top 12 is not announced. Official voting will be on Sony LIV only, as announced on air.",
+  metaDesc: "Indian Idol 17 voting, updated 2 January 2027: not open yet — the season premieres tonight and the Top 12 is not announced. Official voting will be on Sony LIV only, as announced on air.",
   factCardsTitle: "🗳️ Voting — What Is Confirmed",
   factCards: [
-    { name: "🎤 Right now — 1 January 2027", rows: [["Premiere", "Tomorrow, Saturday 2 January 2027, 8:00 PM IST — Sony TV and Sony LIV"], ["Schedule", "Every Saturday and Sunday, 8:00 PM IST"], ["Judges", "Shreya Ghoshal · Himesh Reshammiya (confirmed)"], ["Host", "Aditya Narayan reported — not formally named in Sony's launch reports"], ["Contestants", "No names announced as fact — auditions first, Theatre Round selects the Top 12"]] }, { name: "Official voting status", rows: [["Voting open?", "No — auditions air first from 2 January 2027"], ["Contestants", "Not announced; Theatre Round selects the Top 12"], ["Official platform", "Sony LIV app / site, as announced on air"], ["Missed-call / SMS", "None announced — treat circulating numbers as unofficial"], ["When it opens", "With the live gala rounds, after the Top 12 is set"], ["This page", "Updates with exact steps and windows on Sony's announcement"]] },
+    { name: "🎤 Right now — 2 January 2027", rows: [["Premiere", "Tonight, Saturday 2 January 2027, 8:00 PM IST — Sony TV and Sony LIV"], ["Schedule", "Every Saturday and Sunday, 8:00 PM IST"], ["Judges", "Shreya Ghoshal · Himesh Reshammiya (confirmed)"], ["Theme", "Kyunki Dil Abhi Bhara Nahi"], ["Host", "Aditya Narayan reported — not named in Sony's launch announcement"], ["Contestants", "No names announced as fact — auditions first, Theatre Round selects the Top 12"]] }, { name: "Official voting status", rows: [["Voting open?", "No — auditions air first from 2 January 2027"], ["Contestants", "Not announced; Theatre Round selects the Top 12"], ["Official platform", "Sony LIV app / site, as announced on air"], ["Missed-call / SMS", "None announced — treat circulating numbers as unofficial"], ["When it opens", "With the live gala rounds, after the Top 12 is set"], ["This page", "Updates with exact steps and windows on Sony's announcement"]] },
   ],
   pollType: "indianidol17", dangerIds: [], openedDate: "31 DECEMBER 2026", buttonLabel: "VOTE IN OPEN POLL", buttonIcon: "🎤",
 },
@@ -14684,8 +14772,8 @@ polls.push(
   image: "/assets/bb-indianidol17/cover-winner.jpg",
   title: "Indian Idol 17 Winner Prediction — Who Will Win Season 17? | VisitBest",
   h1: "Indian Idol 17 Winner Prediction — Who Will Win?",
-  lead: "Updated 1 January 2027: Indian Idol Season 17 premieres tomorrow, Saturday 2 January 2027 at 8:00 PM IST on Sony Entertainment Television, streaming on Sony LIV, airing every Saturday and Sunday. Shreya Ghoshal and Himesh Reshammiya are the confirmed judges. Aditya Narayan is reported as host, though Sony's launch reports had not formally named a host. No contestant names have been announced as fact: the auditions air first and the Theatre Round will select the Top 12 for the gala rounds. Nobody can honestly name the winner before the premiere, so this pre-season prediction poll asks what kind of singer wins Season 17.",
-  heroBadge: "INDIAN IDOL 17 · WINNER PREDICTION · PREMIERE TOMORROW · TOP 12 PENDING",
+  lead: "Updated 2 January 2027: Indian Idol Season 17 premieres tonight, Saturday 2 January 2027 at 8:00 PM IST on Sony Entertainment Television, streaming on Sony LIV, airing every Saturday and Sunday. Shreya Ghoshal and Himesh Reshammiya are the confirmed judges, and the season theme is \"Kyunki Dil Abhi Bhara Nahi\". Aditya Narayan is reported as host, though Sony's launch announcement named only the judges. No contestant names have been announced as fact: the auditions air first, then the Theatre Round will select the Top 12 for the gala rounds. Nobody can honestly name the winner before the premiere, so this pre-season prediction poll asks what kind of singer wins Season 17.",
+  heroBadge: "INDIAN IDOL 17 · WINNER PREDICTION · PREMIERE TONIGHT · TOP 12 PENDING",
   leaderNote: "Open Poll leader right now: a classical-trained voice — fan votes only, never the official result",
   question: "What kind of singer will win Indian Idol 17?",
   textOptions: [
@@ -14695,10 +14783,10 @@ polls.push(
     { id: "youngest-finalist", label: "The youngest finalist", sub: "A teenage breakout the whole country adopts" },
   ],
   voteDistribution: { "classical-trained": 4980, "playback-ready": 4420, "folk-regional": 3610, "youngest-finalist": 2980 },
-  metaDesc: "Indian Idol 17 winner prediction, updated 1 January 2027: premiere tomorrow 2 January, contestants and Top 12 not announced yet — fans predict what kind of singer wins Season 17.",
+  metaDesc: "Indian Idol 17 winner prediction, updated 2 January 2027: premiere tonight, contestants and Top 12 not announced yet — fans predict what kind of singer wins Season 17.",
   factCardsTitle: "🏆 The Winner Race — Pre-Season",
   factCards: [
-    { name: "🎤 Right now — 1 January 2027", rows: [["Premiere", "Tomorrow, Saturday 2 January 2027, 8:00 PM IST — Sony TV and Sony LIV"], ["Schedule", "Every Saturday and Sunday, 8:00 PM IST"], ["Judges", "Shreya Ghoshal · Himesh Reshammiya (confirmed)"], ["Host", "Aditya Narayan reported — not formally named in Sony's launch reports"], ["Contestants", "No names announced as fact — auditions first, Theatre Round selects the Top 12"]] }, { name: "What decides Season 17", rows: [["Contestants", "Not announced — no names invented here"], ["Top 12", "Selected in the Theatre Round for the gala rounds"], ["Judges", "Shreya Ghoshal · Himesh Reshammiya"], ["Theme edge", "Rafi / Lata / Kishore repertoire rewards classical control + versatility"], ["Official vote", "Sony LIV, once live rounds open"], ["This page", "Named profiles + prediction added when Top 12 is announced"]] },
+    { name: "🎤 Right now — 2 January 2027", rows: [["Premiere", "Tonight, Saturday 2 January 2027, 8:00 PM IST — Sony TV and Sony LIV"], ["Schedule", "Every Saturday and Sunday, 8:00 PM IST"], ["Judges", "Shreya Ghoshal · Himesh Reshammiya (confirmed)"], ["Theme", "Kyunki Dil Abhi Bhara Nahi"], ["Host", "Aditya Narayan reported — not named in Sony's launch announcement"], ["Contestants", "No names announced as fact — auditions first, Theatre Round selects the Top 12"]] }, { name: "What decides Season 17", rows: [["Contestants", "Not announced — no names invented here"], ["Top 12", "Selected in the Theatre Round for the gala rounds"], ["Judges", "Shreya Ghoshal · Himesh Reshammiya"], ["Theme edge", "Rafi / Lata / Kishore repertoire rewards classical control + versatility"], ["Official vote", "Sony LIV, once live rounds open"], ["This page", "Named profiles + prediction added when Top 12 is announced"]] },
   ],
   pollType: "indianidol17", dangerIds: [], openedDate: "31 DECEMBER 2026", buttonLabel: "VOTE IN OPEN POLL", buttonIcon: "🎤",
 }
@@ -23354,8 +23442,8 @@ function renderBbvk5HubSections() {
       `<div class="bb-steps-grid">
         <a class="bb-step-card" href="/big-brother-vip-kosova-5-voting/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">🗳️</div>
-          <h3>Voting — Prime 18, 16 Remain</h3>
-          <p>Prime 18 aired on 28 December with no eviction result; Donika was evicted on 25 December and 16 remain — plus how the official vote-to-save works.</p>
+          <h3>Voting — Festive 1 January Prime, 16 Remain</h3>
+          <p>The festive Prime aired on 1 January with no eviction reported; Donika was evicted on 25 December and 16 remain — plus how the official vote-to-save works.</p>
           <p style="margin-top:0.5rem;"><strong>Open the voting page →</strong></p>
         </a>
         <a class="bb-step-card" href="/big-brother-vip-kosova-5-contestants/" style="display:block;text-decoration:none;color:inherit;">
@@ -23404,7 +23492,7 @@ function renderBbvk5HubSections() {
     storySection(
       "Season in Numbers",
       "Past Day 50 of a season built to run past Day 100",
-      `<p><strong>The shape of the season:</strong> the latest show was <strong>Prime 18</strong> (Monday 28 December 2026 at 21:00, no eviction or nomination result; Zana Avdiu debuted as opinionist), after Sharr Braina was evicted at Prime 16 on 21 December and Donika on 25 December of a season whose past editions ran 99 to 106 days, so well over half the season still lies ahead on the usual pattern. The house has taken in <strong>30 housemates</strong> across its entry moments (the Day 1 early trio, the Day 2 launch, Day 16, Day 26, Day 33, Day 38, Prime 13 and Prime 15), and has lost fourteen: <strong>nine evictions and five walks</strong>. <strong>Sixteen housemates remain</strong>, and an international swap is announced for 8 January 2027.</p>
+      `<p><strong>The shape of the season:</strong> the latest show was the <strong>festive Prime on Friday 1 January 2027</strong> (confession clips, no eviction reported), after Prime 18 on Monday 28 December 2026 (no eviction or nomination result; Zana Avdiu debuted as opinionist), after Sharr Braina was evicted at Prime 16 on 21 December and Donika on 25 December of a season whose past editions ran 99 to 106 days, so well over half the season still lies ahead on the usual pattern. The house has taken in <strong>30 housemates</strong> across its entry moments (the Day 1 early trio, the Day 2 launch, Day 16, Day 26, Day 33, Day 38, Prime 13 and Prime 15), and has lost fourteen: <strong>nine evictions and five walks</strong>. <strong>Sixteen housemates remain</strong>, and an international swap is announced for 8 January 2027.</p>
     <p><strong>The people:</strong> the cast spans 32 years of ages — Vjollca Haxhiu is the oldest housemate at 52, Rron Isufi was the youngest at 20 — and the average age across the 25 housemates whose ages are published is 29.5. The studio team is hosts Alaudin Hamiti and Jonida Vokshi with opinionists Rudina Dembacaj and Resul Sinani, joined by Zana Avdiu, who debuted as opinionist on 28 December, and the companion show Big Talk Kosova. Beyond Kosovo, the season is carried for the diaspora on NimiTV in Europe and TVALB in North America, with the 24/7 feed on Artmotion.</p>`
     ) +
     storySection(
@@ -23452,8 +23540,8 @@ function renderBbvk5VotingSections() {
   return (
     storySection(
       "Quick Answer",
-      "Prime 18 aired 28 December — no result; Donika evicted 25 December, 16 remain",
-      `<p><strong>Latest: Prime 18 aired on Monday 28 December 2026 at 21:00 with no eviction or nomination result, and Zana Avdiu debuted as opinionist. Donika was evicted at the Friday 25 December Prime with the fewest save votes among Akil, Anjeza, Zoja, Donika, Kledja and Shkurta (Fuego stayed), after Sharr Braina was evicted at Prime 16 on 21 December. Sixteen housemates remain of 30 entered, and an international swap is announced for 8 January 2027. The table below records the Prime 13 nominee round.</strong></p>
+      "Festive Prime aired 1 January — no eviction reported; Donika evicted 25 December, 16 remain",
+      `<p><strong>Latest: a festive Prime aired on Friday 1 January 2027 with personal confession clips and no eviction reported, so 16 housemates remain. Prime 18 on Monday 28 December 2026 had no eviction or nomination result, and Zana Avdiu debuted as opinionist. Donika was evicted at the Friday 25 December Prime with the fewest save votes among Akil, Anjeza, Zoja, Donika, Kledja and Shkurta (Fuego stayed), after Sharr Braina was evicted at Prime 16 on 21 December. Sixteen housemates remain of 30 entered, and an international swap is announced for 8 January 2027. The table below records the Prime 13 nominee round.</strong></p>
     <div class="table-scroll">
       <table class="bb-leaderboard-table">
         <thead>
@@ -23621,7 +23709,7 @@ ${rows}
       "Keep Reading",
       "More Kosova 5 on VisitBest",
       `<ul>
-      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — the Prime 18 result and the vote-to-save guide by SMS and online.</li>
+      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — the latest Prime and the vote-to-save guide by SMS and online.</li>
       <li><a href="/big-brother-vip-kosova-5-evictions/"><strong>BBVK 5 evictions</strong></a> — every eviction and walk, with dates and days.</li>
       <li><a href="/big-brother-vip-kosova-5-winner-prediction/"><strong>BBVK 5 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
@@ -23741,7 +23829,7 @@ function renderBbvk5EvictionsSections() {
       "Keep Reading",
       "More Kosova 5 on VisitBest",
       `<ul>
-      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — the Prime 18 result and the vote-to-save guide.</li>
+      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — the latest Prime and the vote-to-save guide.</li>
       <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 30 housemates, with entry days, exit days and status.</li>
       <li><a href="/big-brother-vip-kosova-5-winner-prediction/"><strong>BBVK 5 winner prediction</strong></a> — the Top 5 winner contenders on published evidence.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
@@ -23834,7 +23922,7 @@ function renderBbvk5PredictionSections() {
       "Keep Reading",
       "More Kosova 5 on VisitBest",
       `<ul>
-      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — the Prime 18 result and the vote-to-save guide.</li>
+      <li><a href="/big-brother-vip-kosova-5-voting/"><strong>BBVK 5 voting</strong></a> — the latest Prime and the vote-to-save guide.</li>
       <li><a href="/big-brother-vip-kosova-5-evictions/"><strong>BBVK 5 evictions</strong></a> — every eviction and walk, with dates and days.</li>
       <li><a href="/big-brother-vip-kosova-5-contestants/"><strong>BBVK 5 contestants</strong></a> — all 30 housemates, with entry days, exit days and status.</li>
       <li><a href="/big-brother-vip-kosova-5/"><strong>BBVK 5 hub</strong></a> — the season overview, glossary and all four coverage pages.</li>
@@ -24060,7 +24148,7 @@ function renderBbva6HubSections() {
         <a class="bb-step-card" href="/big-brother-vip-kosova-5/" style="display:block;text-decoration:none;color:inherit;">
           <div class="bb-step-num">BBVK</div>
           <h3>Big Brother VIP Kosova 5</h3>
-          <p>The Albanian-language season already running in Kosovo: 30 housemates have entered and 16 remain after Prime 18 on 28 December; Donika was evicted on 25 December.</p>
+          <p>The Albanian-language season already running in Kosovo: 30 housemates have entered and 16 remain after the festive 1 January Prime; Donika was evicted on 25 December.</p>
           <p style="margin-top:0.5rem;"><strong>Open the Kosova 5 hub →</strong></p>
         </a>
       </div>`
@@ -24096,7 +24184,7 @@ function renderBbva6HubSections() {
       `<ul>
       <li><a href="/big-brother-vip-albania-6-contestants/"><strong>BBVA 6 contestants</strong></a> — 18 entered, 16 remain after Dylan Reka’s eviction on 26 December and Benard’s at the 29 December Prime.</li>
       <li><a href="/big-brother-vip-albania-winners/"><strong>BBVA winners</strong></a> — all five past winners, runners-up, prizes and hosts.</li>
-      <li><a href="/big-brother-vip-kosova-5/"><strong>Big Brother VIP Kosova 5</strong></a> — the Kosova season hub: 30 entered, 16 remain after Prime 18.</li>
+      <li><a href="/big-brother-vip-kosova-5/"><strong>Big Brother VIP Kosova 5</strong></a> — the Kosova season hub: 30 entered, 16 remain after the festive 1 January Prime.</li>
       <li><a href="/bigg-boss-voting/"><strong>Bigg Boss voting hub</strong></a> — every VisitBest Open Poll across the Bigg Boss and Big Brother editions, in one place.</li>
     </ul>`
     )
@@ -24349,7 +24437,7 @@ function renderGhvip9HubSections() {
     storySection(
       "The Format — How GH VIP 9 Runs Each Week",
       "Galas expanding to Tuesdays and Thursdays, Sunday Noche de confesiones, and the house watched around the clock",
-      `<p><strong>The weekly rhythm is expanding:</strong> Telecinco is expanding the <strong>galas to Tuesdays and Thursdays</strong>, hosted by Jorge Javier Vázquez, while the Sunday <strong>Noche de confesiones</strong> with Ion Aramendi continues. The extraordinary gala Especial Etiqueta was held on Tuesday 29 December — moved because Thursday is New Year’s Eve, so there is no gala on Thursday 31 December — with Arturo Requejo, Lía Romero and Náyades Lospitao as the nominados, after the audience saved Nacho de Borbón first and Robert Mendoza second at the Sunday 27 December Noche de confesiones; Arturo Requejo was evicted fifth with 51.9% of the vote to evict against Náyades Lospitao's 48.1% (Lía Romero was saved first in the gala); the new nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. The Hotel Navidad guests Maica Benedicto, Claudia Chacón and Gerard Arias (entered 27 December) are guests, not contestants, and they stay as guests until 3 January. There is no gala on Thursday 31 December; the show returns on Sunday 3 January, the next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Between shows, the house runs on the <strong>24-hour live feed</strong> — two signals on Mediaset Infinity — and the companion show <strong>GH: Al otro lado de la casa</strong>, with Adara Molinero, covers the house from the other side.</p>
+      `<p><strong>The weekly rhythm is expanding:</strong> Telecinco is expanding the <strong>galas to Tuesdays and Thursdays</strong>, hosted by Jorge Javier Vázquez, while the Sunday <strong>Noche de confesiones</strong> with Ion Aramendi continues. The extraordinary gala Especial Etiqueta was held on Tuesday 29 December — moved because Thursday is New Year’s Eve, so there is no gala on Thursday 31 December — with Arturo Requejo, Lía Romero and Náyades Lospitao as the nominados, after the audience saved Nacho de Borbón first and Robert Mendoza second at the Sunday 27 December Noche de confesiones; Arturo Requejo was evicted fifth with 51.9% of the vote to evict against Náyades Lospitao's 48.1% (Lía Romero was saved first in the gala); the new nominados are Pipi Estrada, Robert Mendoza, Lía Romero and Nacho de Borbón, with Náyades Lospitao immune, and 8 housemates remain. The Hotel Navidad guests Maica Benedicto, Claudia Chacón and Gerard Arias (entered 27 December) are guests, not contestants, and their guest stay ends on Sunday 3 January at 22:00 CET, when the first salvations save the least-voted nominees — there is no evicted-contestant return or repesca announced for 3 January. The next eviction is on Tuesday 5 January, and Jorge Javier Vázquez returns to the Thursday galas on Thursday 7 January. Between shows, the house runs on the <strong>24-hour live feed</strong> — two signals on Mediaset Infinity — and the companion show <strong>GH: Al otro lado de la casa</strong>, with Adara Molinero, covers the house from the other side.</p>
     <p><strong>The house:</strong> the contestants live in the Gran Hermano house at Tres Cantos, Madrid — the same house built for Gran Hermano 20 and used for GH Dúo 4, redistributed for this edition. Its novelties this season include a <strong>spa and therma area with a jacuzzi</strong> — and a <strong>robotic dog</strong> wandering the house, the edition's most talked-about piece of set dressing. The season is produced by Mediaset España with Zeppelin TV.</p>
     <p><strong>The nominations twist:</strong> this edition has already rung the changes on how nominados are made — round 1 used a direct maletín nomination alongside the regular vote, and round 2 replaced the classic confesionario round with the group-platform mechanic (agree a name in 90 seconds, or the whole group is nominated). Expect the format to keep moving: Gran Hermano's producers rarely run the same mechanic twice in a row.</p>`
     ) +
@@ -25718,7 +25806,7 @@ function renderBbmzansi7Sections() {
     storySection(
       "Confirmed vs Not Announced",
       "What is confirmed — and what is not",
-      `<p><strong>Confirmed by Mzansi Magic / MultiChoice:</strong> Season 7 is happening — the return was confirmed on 16 September 2026 at the DStv Expect More showcase, with Season 6 winner Liema Pantsi helping to share the news. The season's theme is <strong>"Uphethen'?"</strong> — the challenge Biggie is putting to every applicant: what do you have that the house needs? The show returns to <strong>Mzansi Magic on DStv channel 161</strong>. Auditions opened on 20 October 2026 and run online: a two-minute video, submitted through the official entry platform. Applications close on <strong>1 January 2027</strong>, as reported by IOL from the official announcement — Mzansi Magic's announcement itself confirms that entries are open, so if you are entering, double-check the deadline on the official entry platform before you submit. Applicants must be 21 or older and South African citizens (the entry terms also cover permanent residents).</p>
+      `<p><strong>Confirmed by Mzansi Magic / MultiChoice:</strong> Season 7 is happening — the return was confirmed on 16 September 2026 at the DStv Expect More showcase, with Season 6 winner Liema Pantsi helping to share the news. The season is titled <strong>Versus</strong>; "Uphethen'?" was the audition tagline — the challenge Biggie put to every applicant: what do you have that the house needs? The show returns to <strong>Mzansi Magic on DStv channel 161</strong>. Auditions opened on 20 October 2026 and run online: a two-minute video, submitted through the official entry platform. Applications close on <strong>1 January 2027</strong>, as reported by IOL from the official announcement — Mzansi Magic's announcement itself confirms that entries are open, so if you are entering, double-check the deadline on the official entry platform before you submit. Applicants must be 21 or older and South African citizens (the entry terms also cover permanent residents).</p>
     <p><strong>Confirmed:</strong> Season 7, titled Versus, premieres on Sunday 24 January 2027 at 18:00 on Mzansi Magic (DStv 161), Wethu+ (163) and DStv Stream. <strong>Not announced yet — anyone telling you otherwise is guessing:</strong> the housemates (no name is confirmed); the host (Smash Afrika hosted Seasons 5 and 6 and was at the Season 7 confirmation event, but Mzansi Magic has not named the Season 7 host); the prize (it was R2 million in every season from Season 2 to Season 6, but the Season 7 prize has not been published); and the voting rules (Season 7 voting will be announced with the season — the section below explains how it worked in Seasons 5 and 6 so you know the shape of it).</p>`
     ) +
     storySection(
@@ -25746,7 +25834,7 @@ function renderBbmzansi7Sections() {
         <tr><td>4</td><td>2024</td><td>S'ya Mosha</td><td><strong>McJunior Zondi</strong></td><td>Makhekhe</td><td>R2 million</td></tr>
         <tr><td>5</td><td>2025</td><td>Umlilo</td><td><strong>Sweet Guluva</strong></td><td>Uyanda</td><td>R2 million</td></tr>
         <tr><td>6</td><td>2026</td><td>Bazozwa</td><td><strong>Liema Pantsi</strong></td><td>Thandeka</td><td>R2 million</td></tr>
-        <tr><td>7</td><td>TBA</td><td>Uphethen'?</td><td>To be decided</td><td>—</td><td>Not announced</td></tr>
+        <tr><td>7</td><td>2027</td><td>Versus</td><td>To be decided — premieres 24 January 2027</td><td>—</td><td>Not announced</td></tr>
       </tbody>
     </table></div>
     <p><strong>The two most recent finales, in numbers:</strong> Season 5's final five (23 March 2025) ran Sweet Guluva, Uyanda, Nsuku, Nate and Jojo, from a 24-housemate, 71-day season. Season 6's final six (22 March 2026, official DStv vote shares) ran Liema 33.84%, Thandeka 29.97%, Bravo B 14.90%, Que 13.50%, Didi 4.69% and Trixie 3.11% — from a 23-housemate, 71-day season that DStv called record-breaking.</p>`
@@ -25759,7 +25847,7 @@ function renderBbmzansi7Sections() {
     storySection(
       "What to Expect",
       "What Season 7 will probably look like — labelled as expectation",
-      `<p>Based on how the last three seasons were built — and only on that basis — Season 7 will most likely bring: a launch on Mzansi Magic (DStv 161) with a 24/7 live channel on DStv 198; a season of roughly ten weeks with a large cast (23–24 housemates in each of the last two seasons); weekly Head of House contests, nominations, public voting and Sunday eviction shows; at least one format twist (pairs, disruptors and a redemption vote-in have all featured recently); and a winner-takes-all prize that has stood at R2 million for five straight seasons. The theme, "Uphethen'?", suggests casting built around big personalities with something to prove. Every one of those points is a pattern from Seasons 4–6, not a Season 7 announcement — the confirmed facts are only the ones in the first section of this page, and this page separates the two on purpose. Bookmark this hub: the moment Mzansi Magic announces the premiere date, the host, the housemates or the voting rules, this page changes.</p>`
+      `<p>Based on how the last three seasons were built — and only on that basis — Season 7 will most likely bring: a launch on Mzansi Magic (DStv 161) with a 24/7 live channel on DStv 198; a season of roughly ten weeks with a large cast (23–24 housemates in each of the last two seasons); weekly Head of House contests, nominations, public voting and Sunday eviction shows; at least one format twist (pairs, disruptors and a redemption vote-in have all featured recently); and a winner-takes-all prize that has stood at R2 million for five straight seasons. The theme, "Uphethen'?", suggests casting built around big personalities with something to prove. Every one of those points is a pattern from Seasons 4–6, not a Season 7 announcement — the confirmed facts are only the ones in the first section of this page, and this page separates the two on purpose. Bookmark this hub: the moment Mzansi Magic announces the host, the housemates or the voting rules, this page changes.</p>`
     ) +
     storySection(
       "Franchise Highlights",
@@ -25788,7 +25876,7 @@ function renderBbmzansi7Profiles(poll) {
 
 function renderBbmzansi7Faq() {
   const items = [
-    ["When does Big Brother Mzansi 7 start?", "Mzansi Magic has not announced the Season 7 premiere date yet. The season is confirmed and auditions opened on 20 October 2026. The last three seasons all launched in January (2024, 2025 and 2026), which makes an early-2027 start plausible — but no date is official until Mzansi Magic announces it."],
+    ["When does Big Brother Mzansi 7 start?", "Season 7, titled Versus, premieres on Sunday 24 January 2027 at 18:00 on Mzansi Magic (DStv 161), Wethu+ (163) and DStv Stream. The host, housemates and prize have not been announced yet. The season is confirmed and auditions opened on 20 October 2026. The last three seasons all launched in January (2024, 2025 and 2026), which makes an early-2027 start plausible — but no date is official until Mzansi Magic announces it."],
     ["Are Big Brother Mzansi 7 auditions open?", "Yes. Auditions opened on 20 October 2026 and are fully online: record a two-minute video and submit it through the official Big Brother Mzansi entry platform."],
     ["When do Season 7 auditions close?", "Season 7 premieres on Sunday 24 January 2027; the host and housemates have not been announced yet. Entry was via the official platform only — never pay anyone who claims they can guarantee a place."],
     ["Who can audition for Big Brother Mzansi 7?", "South African citizens aged 21 or older (the entry platform phrases the age rule as 21+ as of 1 January 2027, and the entry terms also cover permanent residents), with a valid South African ID."],
@@ -26890,8 +26978,8 @@ function renderBbptwSections() {
   return (
     storySection(
       "The All Stars Slot",
-      "One line of this table is still blank",
-      `<p>The current edition — <strong>Big Brother All Stars</strong>, hosted by Maria Botelho Moniz — ends on <strong>31 December 2026</strong> with a €50,000 prize, and its winner will be added to this roll the moment the final ends. Follow the season live on our <a href="/big-brother-portugal-all-stars/"><strong>Big Brother All Stars Portugal hub</strong></a> and the <a href="/big-brother-portugal-all-stars-winner-prediction/"><strong>winner prediction page</strong></a>. Early press speculation named the wrong host for All Stars (Cristina Ferreira); the gala host is Maria Botelho Moniz, as the season itself has shown.</p>`
+      "The All Stars line is filled: Catarina Miranda",
+      `<p>The latest edition — <strong>Big Brother All Stars</strong>, hosted by Maria Botelho Moniz — finished on <strong>New Year's Eve, 31 December 2026 into 1 January 2027</strong>, and <strong>Catarina Miranda won the final 52% to 48% against Miguel Vicente</strong> for the €50,000 prize. Read the full final record on our <a href="/big-brother-portugal-all-stars/"><strong>Big Brother All Stars Portugal hub</strong></a> and the <a href="/big-brother-portugal-all-stars-winner-prediction/"><strong>winner prediction page</strong></a>. Early press speculation named the wrong host for All Stars (Cristina Ferreira); the gala host is Maria Botelho Moniz, as the season itself has shown.</p>`
     ) +
     storySection(
       "Appendix — Secret Story",
@@ -26927,7 +27015,7 @@ function bbptwFaqShell(title, items) {
 function renderBbptwFaq() {
   return bbptwFaqShell("Big Brother Portugal Winners — FAQs", [
     ["Who was the first Big Brother Portugal winner?", "Zé Maria Seleiro, who won Big Brother 1 in 2000 — taking €100,000 and a car — in the first of Teresa Guilherme's seasons as host."],
-    ["Who won the most recent Big Brother Portugal?", "Luís Gonçalves won the most recent regular edition, Big Brother 2025 (€100,000). The current All Stars edition ends on 31 December 2026; its winner will be added to this page."],
+    ["Who won the most recent Big Brother Portugal?", "Luís Gonçalves won the most recent regular edition, Big Brother 2025 (€100,000). Catarina Miranda won the All Stars final on New Year's Eve, beating Miguel Vicente 52% to 48% for €50,000."],
     ["How many Big Brother editions has Portugal had?", "22 Big Brother-branded editions: 11 regular (2000–2025, counting BB2020 and A Revolução separately), 5 celebrity (Famosos 1–2, VIP, Famosos 2022 ×2) and 6 specials (Duplo Impacto, Desafio Final 1–2, Verão 1–2, All Stars)."],
     ["Is Secret Story the same as Big Brother Portugal?", "No. Secret Story (Casa dos Segredos) is a separate TVI format with its own winners. This page lists them in a clearly-marked appendix so the two rolls of honour are never mixed."],
     ["Why did Miguel Vicente win only €37,645?", "Big Brother 2022's prize pool was reduced by in-game mechanics, leaving €37,645 — the same mechanic that cut Ana Barbosa's announced €100,000 prize to €52,000 in 2021."],
@@ -27316,7 +27404,7 @@ function renderBbb27Faq() {
     ["When does BBB 27 start?", "Monday 11 January 2027 on Globo. The season runs 100 days, with the finale on 20 April 2027."],
     ["Who hosts BBB 27?", "Tadeu Schmidt — his sixth season as host, having taken over at BBB 22 in 2022."],
     ["Who is in the BBB 27 cast?", "Nobody has been announced. Globo has not published the cast, the Camarotes or the Veteranos; names circulating online are rumours. The 22 Glass House candidates for the 11 Pipoca places have also not been named yet."],
-    ["What is the Seleção BBB?", "From 8–10 January 2027, candidates live in Glass Houses in five cities — Manaus, Fortaleza, Brasília, Rio de Janeiro and Curitiba — plus a sixth house at Estúdios Globo announced on 30 December. In total 22 candidates compete for 11 Pipoca places, decided by gshow public voting before the 11 January premiere."],
+    ["What is the Seleção BBB?", "From 8–10 January 2027, candidates live in six Glass Houses — five regional houses (Manaus, Fortaleza, Brasília, Rio de Janeiro and Curitiba) plus a sixth house inside Estúdios Globo. In total 22 candidates compete for 11 Pipoca places, decided by gshow public voting before the 11 January premiere."],
     ["What is the BBB 27 prize?", "It has not been announced. BBB 26's prize reached R$5,708,712, the biggest in the show's history; this page will carry the BBB 27 figure when Globo states it."],
     ["How does BBB voting work?", "On Gshow: the Voto da Torcida (free, unlimited) and the CPF single vote (one per verified person) count 50/50 — the system in place since BBB 24. The Seleção BBB vote on 8–10 January uses the same Gshow platform."],
     ["Is the VisitBest poll an official vote?", "No. It is a Veteranos wish-list Open Poll for audience sentiment only — Globo has announced no returning housemates. Official BBB voting happens only on Gshow."]
@@ -27887,13 +27975,13 @@ function renderP618BenidormVoting(poll) {
 }
 function renderP618TraitorsHub(poll) {
   return storySection("Season Update · 15 December 2026", "Cast known, Traitors secret — premiere 14 January 2027",
-    `<p>Peacock announced the 23 players on <strong>18 September 2026</strong> and confirmed the premiere in November: <strong>Thursday 14 January 2027 at 9 PM ET, two episodes</strong>, then weekly Thursdays to the <strong>finale and reunion on 18 March 2027</strong>. Alan Cumming — a three-time consecutive Emmy winner as host — returns to Castle Ardross in the Scottish Highlands, where a secretly chosen group of Traitors will murder Faithful players while the Faithful try to banish them at the Round Table, building a prize fund of <strong>up to $250,000</strong> through missions.</p>
+    `<p>Peacock announced the 23 players on <strong>18 September 2026</strong> and confirmed the premiere in November: <strong>Thursday 14 January 2027 at 9 PM ET, two episodes</strong>, then weekly Thursdays to the <strong>finale and reunion on 18 March 2027</strong>. Alan Cumming — a three-time consecutive Emmy winner as host — returns to Castle Ardross in the Scottish Highlands, where a secretly chosen group of Traitors will murder Faithful players while the Faithful try to banish them at the Round Table, building a prize fund of <strong>up to $300,000</strong> through missions.</p>
     <p><strong>Who the Traitors are has not been revealed</strong> and will not be before the premiere. Any list claiming otherwise is speculation; this page will record affiliations only as episodes confirm them.</p>`)
   + storySection("The 23 Players", "The full Season 5 cast",
     p618Table(["Player", "Known for", "Affiliation"], P618_TRA.map((p) => [p.name, p.rows[0][1], "To be revealed"]))
     + `<p>Full profiles are on the <a href="/the-traitors-us-season-5-contestants/"><strong>contestants page</strong></a>; our ranked forecast is on the <a href="/the-traitors-us-season-5-winner-prediction/"><strong>winner prediction page</strong></a>. Watching the British version too? See <a href="/the-traitors-uk-series-5/"><strong>The Traitors UK Series 5</strong></a>, which starts 1 January 2027.</p>`)
   + storySection("How the Game Works", "Murders, banishments and the prize fund",
-    `<p>Each night the Traitors secretly choose a Faithful to <strong>murder</strong>; each day the whole castle debates and votes at the <strong>Round Table</strong> to <strong>banish</strong> a suspected Traitor. Missions through the castle grounds build the prize fund towards $250,000. If the Faithful banish every Traitor, they share the fund; if any Traitor survives to the end, the Traitors take it. <strong>There is no public vote at any stage</strong> — the poll on this page is a VisitBest Open Poll for audience sentiment only.</p>`)
+    `<p>Each night the Traitors secretly choose a Faithful to <strong>murder</strong>; each day the whole castle debates and votes at the <strong>Round Table</strong> to <strong>banish</strong> a suspected Traitor. Missions through the castle grounds build the prize fund towards $300,000. If the Faithful banish every Traitor, they share the fund; if any Traitor survives to the end, the Traitors take it. <strong>There is no public vote at any stage</strong> — the poll on this page is a VisitBest Open Poll for audience sentiment only.</p>`)
   + storySection("Schedule and Cast Mix", "Two episodes to launch, then Thursdays to 18 March",
     p618Table(["Date", "What streams"], [["Thursday 14 January 2027", "Episodes 1 and 2 — premiere, 9 PM ET on Peacock"], ["Thursdays, January–March 2027", "New episodes weekly at 9 PM ET"], ["18 March 2027", "Finale and reunion"]])
     + `<p>The cast is built in layers. <strong>Strategy winners</strong> Michele Fitzgerald, Taylor Hale and Jag Bains have all closed out voting games before. <strong>Housewives</strong> Cynthia Bailey, Gizelle Bryant and Bronwyn Newport bring reunion-couch combat experience from three franchises. <strong>Actors</strong> Kristin Chenoweth, Dominic Monaghan, Casey Wilson and Johnny Sibilly can perform sincerity on demand. <strong>Athletes</strong> Chloe Kim, Rashad Jennings and Cody Simpson bring competitive discipline. And the <strong>creator and dating-show wing</strong> — Boman Martinez-Reid, Emira D'Spain, JaNa Craig, Joey Graziadei and Whitney Leavitt — brings the youngest, most online social games in the castle.</p>
@@ -27938,7 +28026,7 @@ function renderP618TraitorsPrediction(poll) {
   + storySection("The Top Five, Player by Player", "Why the forecast starts where it starts",
     `<p><strong>Michele Fitzgerald</strong> has won Survivor and survived The Challenge: she reads voting blocs instinctively and never looks like the threat she is. <strong>Taylor Hale</strong> won Big Brother from the block, building loyalty while underestimated — the exact arc this castle rewards. <strong>Jag Bains</strong> was evicted from Big Brother, voted back and won anyway; nobody here recovers from a bad week better. <strong>Rachel Robinson</strong> brings two decades of Challenge pattern recognition and mission value that protects her early. <strong>Kristin Chenoweth</strong> is the star-power outlier: if the castle treats her as a national treasure she cruises, and if the Traitors treat her as the Faithfuls' natural leader she is gone by episode three. The forecast is a bet that at least two of those five are still standing when the game gets small.</p><p>Below them, the value picks are the players nobody is pricing: Casey Wilson and Iain Stirling, whose comedy buys them weeks; Cody Simpson, liked by everyone and suspected by no one; and Q Burdette, whose chaos makes him impossible to model and therefore, paradoxically, hard to banish with confidence. If the strategists' triangle cannibalises itself early, the winner is probably standing in that second row, smiling, having said very little.</p><p>That is the honest shape of a pre-premiere forecast in this format: the best players are the most likely winners and the most likely early murders, the quiet players are underpriced, and one casting decision in the turret — who Alan Cumming taps on the shoulder on the first night — can invalidate every tier above. Readers voting in the poll are making the same bet with the same information, which is why the fan ranking and this forecast will be compared, episode by episode, until the final fire on 18 March 2027 decides which of us read the castle better.</p><p>Until then, the most useful thing a reader can do is vote in the poll, note the date, and hold this page to its revisions: a prediction that moves with evidence is worth more than a lucky guess that never had to explain itself, and every update here will say plainly what changed, which episode changed it, and why the new ranking follows from what the castle actually did rather than what anyone hoped it would do, so readers can check the forecast against the broadcast and judge the judgement for themselves every single week of the whole long castle season.</p>`)
   + storySection("The Host, the Castle and the Revision Plan", "How this prediction will change",
-    `<p>Alan Cumming hosts from Castle Ardross, and his Round Table manner — theatrical, amused, merciless — is part of the game's machinery: he frames suspicion, times the reveals and lets silences do the accusing. Players who perform for him instead of for each other rarely last. The castle itself matters too: missions build the prize fund towards <strong>$250,000</strong>, and a player who is visibly valuable in missions buys protection no alliance can match, because banishing them literally costs the group money.</p>
+    `<p>Alan Cumming hosts from Castle Ardross, and his Round Table manner — theatrical, amused, merciless — is part of the game's machinery: he frames suspicion, times the reveals and lets silences do the accusing. Players who perform for him instead of for each other rarely last. The castle itself matters too: missions build the prize fund towards <strong>$300,000</strong>, and a player who is visibly valuable in missions buys protection no alliance can match, because banishing them literally costs the group money.</p>
     <p>This prediction will be revised on a fixed rhythm: <strong>after the two-episode premiere on 14 January 2027</strong>, when affiliations and the first murder are known; <strong>after the first banishment</strong>, which reveals the castle's voting blocs; and <strong>weekly</strong> after each episode, with players removed as they are murdered or banished and the tiers re-ranked on evidence rather than reputation. A pre-season forecast that never changes is astrology; this one is built to be corrected in public.</p>
     <p>One honest caveat: the single biggest unknown is the Traitor draw. If two of the strategists' triangle are Traitors together, they could run the castle for weeks; if all three are Faithful, at least one is likely murdered before the midpoint. The ranking above prices that uncertainty in — it does not pretend to remove it.</p>`)
 
@@ -28435,7 +28523,7 @@ function renderP618Faq(poll) {
       ["Who hosts Season 5?", "Alan Cumming returns as host at Castle Ardross in the Scottish Highlands."],
       ["How many players are there?", "23 celebrity players, announced by Peacock on 18 September 2026."],
       ["Who are the Traitors?", "Not revealed before the premiere. Affiliations will be recorded here only as episodes confirm them."],
-      ["What is the prize?", "A prize fund of up to $250,000, built through missions; Faithful share it if they banish every Traitor, otherwise surviving Traitors take it."],
+      ["What is the prize?", "A prize fund of up to $300,000, built through missions; Faithful share it if they banish every Traitor, otherwise surviving Traitors take it."],
       ["Can the public vote?", "No. The Traitors has no public vote — murders and banishments are decided inside the castle. The poll here is a VisitBest Open Poll for audience sentiment only."]]],
     "the-traitors-us-season-5-contestants": ["The Traitors US Season 5 Contestants — FAQs", [
       ["Who is in The Traitors US Season 5 cast?", "Bianca Del Rio, Boman Martinez-Reid, Bronwyn Newport, Casey Wilson, Chloe Kim, Cody Simpson, Craig Conover, Cynthia Bailey, Dominic Monaghan, Emira D'Spain, Gizelle Bryant, Iain Stirling, Jag Bains, JaNa Craig, Joey Graziadei, Johnny Sibilly, Kristin Chenoweth, Michele Fitzgerald, Q Burdette, Rachel Robinson, Rashad Jennings, Taylor Hale and Whitney Leavitt."],
@@ -28446,7 +28534,7 @@ function renderP618Faq(poll) {
     "the-traitors-us-season-5-winner-prediction": ["The Traitors US Season 5 Winner Prediction — FAQs", [
       ["Who is predicted to win The Traitors US Season 5?", "Michele Fitzgerald leads the pre-premiere fan prediction, ahead of Taylor Hale and Jag Bains — the three proven strategy-game winners. It is a forecast, revised after the 14 January 2027 premiere."],
       ["When is the finale?", "The finale and reunion stream on 18 March 2027 on Peacock."],
-      ["How is the winner decided?", "If the Faithful banish every Traitor, they share the prize fund of up to $250,000; if a Traitor survives to the end, the Traitors take it. There is no public vote."],
+      ["How is the winner decided?", "If the Faithful banish every Traitor, they share the prize fund of up to $300,000; if a Traitor survives to the end, the Traitors take it. There is no public vote."],
       ["Does the prediction change during the season?", "Yes — it is revised after the two-episode launch, the first banishment, and weekly thereafter."],
       ["Is this poll an official vote?", "No. It is a VisitBest Open Poll fan forecast for audience sentiment only."]]]
   };
@@ -36958,7 +37046,7 @@ function renderP593AlbaniaEvictionsSections(poll) {
 
 function renderP593MzansiVotingSections(poll) {
   return (
-    storySection("Quick Answer — Voting Poll Results", "Can you vote in Big Brother Mzansi 7 today?", `<p><strong>Not officially — yet.</strong> Season 7, <strong>Uphethen'?</strong>, is confirmed for <strong>Mzansi Magic (DStv 161)</strong> and auditions opened on 20 October 2026, but at the 12 December check Mzansi Magic had not announced the premiere date, cast, host, prize or Season 7 voting rules. A circulating <strong>17 January 2027</strong> launch date is <strong>unconfirmed</strong>: recent seasons launched on January Sundays, which makes mid-January plausible, but plausibility is not an announcement. The Open Poll above is VisitBest sentiment only. Below is the verified Season 5–6 voting system — the shape Season 7 voters should learn, labelled as previous-season practice.</p>
+    storySection("Quick Answer — Voting Poll Results", "Can you vote in Big Brother Mzansi 7 today?", `<p><strong>Not officially — yet.</strong> Season 7, titled <strong>Versus</strong>, premieres Sunday 24 January 2027 at 18:00 on <strong>Mzansi Magic (DStv 161), Wethu+ (163) and DStv Stream</strong> and auditions opened on 20 October 2026, but at the 12 December check Mzansi Magic had not announced the premiere date, cast, host, prize or Season 7 voting rules. A circulating <strong>17 January 2027</strong> launch date is <strong>unconfirmed</strong>: recent seasons launched on January Sundays, which makes mid-January plausible, but plausibility is not an announcement. The Open Poll above is VisitBest sentiment only. Below is the verified Season 5–6 voting system — the shape Season 7 voters should learn, labelled as previous-season practice.</p>
     ${p593Table(["Platform", "Season 5–6 rule", "Cost", "Season 7 status"], [
       ["<strong>Mzansi Magic website</strong>", "100 votes per user per voting round", "Free; data costs apply", "<strong>Not announced</strong>"],
       ["<strong>Mobile site</strong>", "Another 100 votes per user per round", "Free; data costs apply", "<strong>Not announced</strong>"],
@@ -37025,9 +37113,9 @@ function renderP593MzansiPredictionSections(poll) {
 
 function renderP593MzansiContestantsSections(poll) {
   return (
-    storySection("Quick Answer — Housemates So Far", "No Season 7 contestants have been announced", `<p><strong>That is the confirmed position at 12 December 2026.</strong> Big Brother Mzansi 7 is confirmed, themed <strong>Uphethen'?</strong> and headed to <strong>Mzansi Magic (DStv 161)</strong>. Auditions opened online on <strong>20 October 2026</strong>. But Mzansi Magic has not named a single housemate, and any list circulating before casting closes should be treated as unconfirmed. This page will become the full contestants guide — names, ages, hometowns, occupations and verified photos — when the cast is officially revealed.</p>
+    storySection("Quick Answer — Housemates So Far", "No Season 7 contestants have been announced", `<p><strong>That is the confirmed position at 12 December 2026.</strong> Big Brother Mzansi 7, titled <strong>Versus</strong>, premieres Sunday 24 January 2027 at 18:00 on <strong>Mzansi Magic (DStv 161), Wethu+ (163) and DStv Stream</strong>; the host, housemates and prize are not announced yet. Auditions opened online on <strong>20 October 2026</strong>. But Mzansi Magic has not named a single housemate, and any list circulating before casting closes should be treated as unconfirmed. This page will become the full contestants guide — names, ages, hometowns, occupations and verified photos — when the cast is officially revealed.</p>
     ${p593Table(["Item", "Status", "Detail"], [
-      ["<strong>Season</strong>", "<strong>Confirmed</strong>", "Season 7, Uphethen'?, Mzansi Magic DStv 161"],
+      ["<strong>Season</strong>", "<strong>Confirmed</strong>", "Season 7, Versus — premieres 24 January 2027, Mzansi Magic DStv 161"],
       ["<strong>Auditions</strong>", "<strong>Opened 20 Oct 2026</strong>", "Online two-minute video; no venue travel"],
       ["<strong>Eligibility</strong>", "<strong>Confirmed in announcement</strong>", "South African citizens aged 21 or older"],
       ["<strong>Application close</strong>", "<strong>Reported</strong>", "1 January 2027 reported by IOL; check official entry platform"],
@@ -37175,7 +37263,7 @@ function renderP593ChilePredictionSections(poll) {
 
 function renderP593ExistingUpdates(poll) {
   if (poll.slug === "big-brother-vip-albania-6" || poll.slug === "big-brother-vip-albania-6-contestants" || poll.slug === "big-brother-vip-albania-winners") {
-    return storySection("1 January Update", "16 remain — Kejsi vs Renée, one leaves tomorrow", `<p><strong>Updated 1 January 2027:</strong> the housemates marked New Year with an in-house year-end show and there has been no eviction change — <strong>16 housemates remain</strong>, with Kejsi Borri and Renée Refo head-to-head and one of them to leave tomorrow, Saturday 2 January. Dita Bej Shala is no longer house leader. The prize is €200,000. <strong>Benard was evicted at the Tuesday 29 December Prime</strong> from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin) after facing Kevin in the studio; he did not return, and <strong>16 housemates remain</strong>. Dylan Reka had been evicted on 26 December. The black envelope was opened at the same Prime: <strong>Kejsi Borri and Renee Refo are head-to-head in a televote</strong> after rule breaks, and one of them leaves on <strong>Saturday 2 January 2027</strong>. <strong>Dita Bej Shala is no longer leader</strong>, having lost the role after the cigarette-sharing rule was broken. Season 6 voting method remains unannounced in the sources checked; past-season SMS/app routes stay labelled past-season only.</p>${p593AlbaniaCards("/" + poll.slug + "/")}`);
+    return storySection("2 January Update", "16 remain — Kejsi vs Renée, one leaves tonight", `<p><strong>Updated 2 January 2027:</strong> there has been no eviction change since the New Year in-house show — <strong>16 housemates remain</strong>, with Kejsi Borri and Renée Refo head-to-head in the black-envelope televote and one of them to leave tonight, Saturday 2 January, at the 21:00 CET Prime on Top Channel. No current house leader is confirmed. The prize is €200,000. <strong>Benard was evicted at the Tuesday 29 December Prime</strong> from the seven-person televote (Arsid, Samo, Fero, Diana, Benard, Blerta and Kevin) after facing Kevin in the studio; he did not return, and <strong>16 housemates remain</strong>. Dylan Reka had been evicted on 26 December. The black envelope was opened at the same Prime: <strong>Kejsi Borri and Renee Refo are head-to-head in a televote</strong> after rule breaks, and one of them leaves on <strong>Saturday 2 January 2027</strong>. <strong>Dita Bej Shala is no longer leader</strong>, having lost the role after the cigarette-sharing rule was broken. Season 6 voting method remains unannounced in the sources checked; past-season SMS/app routes stay labelled past-season only.</p>${p593AlbaniaCards("/" + poll.slug + "/")}`);
   }
   if (poll.slug === "big-brother-mzansi-7" || poll.slug === "big-brother-mzansi-winners") {
     return storySection("12 December Update", "Premiere date still unannounced — 17 January is unconfirmed", `<p><strong>Checked 12 December 2026:</strong> Big Brother Mzansi 7 is confirmed for Mzansi Magic (DStv 161), auditions opened on 20 October for South African citizens aged 21+, and applications are reported to close on 1 January 2027. Premiere date, host, prize, cast and voting rules have not been announced. A 17 January 2027 launch date is <strong>unconfirmed</strong>; recent January launches make it plausible, not official. The Bazozwa reunion special arrives first, on 13 December, with a Liema Pantsi bonus special reported for late January.</p>${p593MzansiCards("/" + poll.slug + "/")}`);
@@ -38425,7 +38513,7 @@ const TRAITORSUK5_WINNERS_TABLE = `<div class="table-scroll"><table class="bb-le
 <tr><td><strong>Series 4 (2026)</strong></td><td>Rachel Duffy, Stephen Libby</td><td>Traitors</td><td>£95,750 shared</td></tr>
 <tr><td><strong>Celebrity 1 (2025)</strong></td><td>Alan Carr</td><td>Traitor</td><td>£87,500 to charity</td></tr>
 <tr><td><strong>Celebrity 2 (2026)</strong></td><td>Sebastian Croft, Romesh Ranganathan</td><td>Faithfuls</td><td>£83,000 to charity</td></tr>
-<tr><td><strong>Series 5 (2027)</strong></td><td>To be decided — 23 contestants revealed, launches tonight</td><td>TBC</td><td>Up to £120,000</td></tr>
+<tr><td><strong>Series 5 (2027)</strong></td><td>To be decided — episode 1 aired 1 January; Traitors Curtis Walker, Jack Holland and Josh; episode 2 tonight</td><td>TBC</td><td>Up to £120,000</td></tr>
 </tbody></table></div>`;
 const TRAITORSUK5_SCHEDULE_TABLE = `<div class="table-scroll"><table class="bb-leaderboard-table">
 <thead><tr><th>Episode</th><th>Date</th><th>Time</th><th>Channel</th></tr></thead>
@@ -38491,7 +38579,7 @@ const TRAITORSUK5_PAST_WINNERS = [
 function renderTraitorsUk5ContestantsSections() {
   return (
     storySection("The Cast", "All 23 contestants revealed at midnight",
-      `<p>The 23 series 5 contestants were revealed at midnight on 1 January 2027: <strong>Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha</strong>. Which of them are Traitors stays secret until tonight's first episode. Its announcements confirm the essentials — BBC One and iPlayer, 8pm on Friday 1 January 2027, Claudia Winkleman hosting, a fresh group of players in the Scottish Highlands, up to £120,000 to play for — and then stop, deliberately, at the castle door. The December trailer used actors rather than the real cast. The new launch-night iPlayer show, <strong>The Traitors: The Recruitment Tapes</strong>, exists precisely to introduce the players in their own words: why they think they would make great competitors, how they intend to handle trust and treachery, and the moment they found out they had been invited. A format that confident about its reveal does not need to leak its cast early, and so far it hasn't.</p>
+      `<p>The 23 series 5 contestants were revealed at midnight on 1 January 2027: <strong>Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha</strong>. The Traitors chosen in episode 1 are Curtis Walker, Jack Holland and Josh. Its announcements confirm the essentials — BBC One and iPlayer, 8pm on Friday 1 January 2027, Claudia Winkleman hosting, a fresh group of players in the Scottish Highlands, up to £120,000 to play for — and then stop, deliberately, at the castle door. The December trailer used actors rather than the real cast. The new launch-night iPlayer show, <strong>The Traitors: The Recruitment Tapes</strong>, exists precisely to introduce the players in their own words: why they think they would make great competitors, how they intend to handle trust and treachery, and the moment they found out they had been invited. A format that confident about its reveal does not need to leak its cast early, and so far it hasn't.</p>
       <p>That means any series 5 cast list circulating before the BBC speaks should be treated as speculation. This page takes the opposite approach to the rumour mill: it records what is confirmed, explains what the reveal will look like when it comes, and profiles the standard the new players must meet — the past winners below. The moment the BBC publishes the line-up, this page becomes the full contestant guide: every player profiled, with the Open Poll switching from favourite past winner to favourite series 5 contestant. Until then, nobody named on this page is a series 5 contestant, and the poll options say so explicitly.</p>
       <div class="table-scroll"><table class="bb-leaderboard-table">
       <thead><tr><th>Question</th><th>Confirmed answer</th><th>Status</th></tr></thead>
@@ -38560,7 +38648,7 @@ function renderTraitorsUk5PredictionSections() {
 function renderTraitorsUk5BanishmentsSections() {
   return (
     storySection("The Tracker", "Empty for now — series 5 starts 1 January 2027",
-      `<p>This is the episode-by-episode record of series 5's eliminations: every <strong>banishment</strong> at the Round Table, every <strong>murder</strong> by the Traitors, every recruitment and every shield that mattered. Right now it is honestly empty. The series starts at <strong>8pm on Friday 1 January 2027 on BBC One and BBC iPlayer</strong>, Claudia Winkleman hosts, and the 23 contestants were revealed at midnight — so there is nobody banished yet and no result to report until episode 1 airs tonight. The table below is the tracker in its starting state; it fills after each episode, in broadcast order, with the manner of each exit recorded because in this format <em>how</em> someone leaves is the story.</p>
+      `<p>This is the episode-by-episode record of series 5's eliminations: every <strong>banishment</strong> at the Round Table, every <strong>murder</strong> by the Traitors, every recruitment and every shield that mattered. Right now it is honestly empty. The series starts at <strong>8pm on Friday 1 January 2027 on BBC One and BBC iPlayer</strong>, Claudia Winkleman hosts, and the 23 contestants were revealed at midnight — so there is nobody banished yet; episode 1 ended on the plain-sight murder shortlist cliffhanger, with episode 2 tonight. The table below is the tracker in its starting state; it fills after each episode, in broadcast order, with the manner of each exit recorded because in this format <em>how</em> someone leaves is the story.</p>
       <div class="table-scroll"><table class="bb-leaderboard-table">
       <thead><tr><th>Episode</th><th>Date</th><th>Murdered</th><th>Banished</th><th>Role revealed</th></tr></thead>
       <tbody>
@@ -38625,7 +38713,7 @@ function renderTraitorsUk5Faq(poll) {
     ["Where is series 5 filmed?", "The BBC places it in the Scottish Highlands. Previous UK series were filmed at Ardross Castle near Alness."]
   ]);
   if (poll.slug === "the-traitors-uk-series-5-winner-prediction") return p600FaqHtml("Winner Prediction — FAQs", [
-    ["Who will win The Traitors series 5?", "The 23 contestants were revealed at midnight, but nobody can name a winner before tonight's launch — and the Traitor identities stay secret until episode 1. Our prediction is about the ending: a Traitor win is marginally more likely, with a Traitor pair sharing the pot the single most probable outcome, repeating Rachel Duffy and Stephen Libby's series 4 template. It is a prediction, not a result."],
+    ["Who will win The Traitors series 5?", "Episode 1 aired on 1 January with Curtis Walker, Jack Holland and Josh chosen as the Traitors and nobody out yet, so nobody can name a winner this early. Our prediction is about the ending: a Traitor win is marginally more likely, with a Traitor pair sharing the pot the single most probable outcome, repeating Rachel Duffy and Stephen Libby's series 4 template. It is a prediction, not a result."],
     ["Do Traitors or Faithfuls win more often?", "Neither. Civilian series are split 2–2: Faithfuls won series 1 and 3, Traitors won series 2 and 4. Including the celebrity editions it is 3–3. Series 5 breaks the tie."],
     ["How does the endgame work?", "After the final Round Table, the remaining players vote at the fire to end the game or banish again. Ending requires a unanimous vote. If any Traitor is still in the game when it ends, the Traitors take the money; if only Faithfuls remain, they share the pot. Late banished players no longer reveal their role."],
     ["How much do winners get?", "The pot can reach £120,000. Winners have taken between £94,600 and £101,050 in total — about £47,875 each when split two ways in series 4, or £95,150 alone for Harry Clark in series 2."],
@@ -38650,14 +38738,14 @@ function renderTraitorsUk5Faq(poll) {
 //   ["the-traitors-uk-series-5-winner-prediction", "🏆 Traitors Winner Prediction"],
 //   ["the-traitors-uk-series-5-banishments", "🚪 Traitors Banishments"],
 // Hero meta (add to the P606_UPDATES-style hero-meta map; keys are slugs):
-//   "the-traitors-uk-series-5": ["Launch tonight · 1 January 2027", "BBC One tonight 8pm — 23 contestants revealed",
-//     "<p>The BBC has confirmed the series 5 launch schedule: episode 1 on Friday 1 January 2027 at 8pm on BBC One and iPlayer, episode 2 on 2 January, then 6, 7 and 8 January. Claudia Winkleman hosts; the 23 contestants were revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha. Which of them are Traitors is not revealed until tonight's episode. This poll keeps its options and standings as voted.</p>"],
+//   "the-traitors-uk-series-5": ["Episode 1 aired · 1 January 2027", "Traitors chosen: Curtis Walker, Jack Holland and Josh — episode 2 tonight 8pm",
+//     "<p>The BBC has confirmed the series 5 launch schedule: episode 1 on Friday 1 January 2027 at 8pm on BBC One and iPlayer, episode 2 on 2 January, then 6, 7 and 8 January. Claudia Winkleman hosts; the 23 contestants were revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha. The Traitors chosen in episode 1 are Curtis Walker, Jack Holland and Josh. This poll keeps its options and standings as voted.</p>"],
 //   "the-traitors-uk-series-5-contestants": ["Cast revealed · 1 January 2027", "All 23 contestants named — Traitors still secret",
-//     "<p>The 23 series 5 players were revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha. Which of them Claudia Winkleman picks as Traitors is revealed in tonight's first episode.</p>"],
-//   "the-traitors-uk-series-5-winner-prediction": ["Prediction · 1 January 2027", "Faithfuls 2 — Traitors 2, series 5 launches tonight",
-//     "<p>The 23 contestants were revealed at midnight and the series launches tonight; a Traitor-pair ending leads the Open Poll. The forecast revises after Claudia picks the Traitors in episode 1.</p>"],
-//   "the-traitors-uk-series-5-banishments": ["Tracker · 1 January 2027", "No banishments yet — series starts tonight",
-//     "<p>The Round Table tracker is empty until episode 1 airs. Every murder and banishment will be recorded here after broadcast.</p>"],
+//     "<p>The 23 series 5 players were revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha. Claudia Winkleman chose Curtis Walker, Jack Holland and Josh as the Traitors in episode 1.</p>"],
+//   "the-traitors-uk-series-5-winner-prediction": ["Prediction · 2 January 2027", "Faithfuls 2 — Traitors 2, Traitors Curtis, Jack and Josh chosen",
+//     "<p>Episode 1 aired on 1 January and Claudia Winkleman chose Curtis Walker, Jack Holland and Josh as the Traitors, with no murder or banishment yet; a Traitor-pair ending leads the Open Poll. The forecast revises after episode 2 tonight.</p>"],
+//   "the-traitors-uk-series-5-banishments": ["Tracker · 2 January 2027", "No banishments yet — episode 2 tonight",
+//     "<p>The Round Table tracker is still empty after episode 1: no murder and no banishment yet, with a plain-sight murder shortlist cliffhanger into episode 2 tonight. Every murder and banishment will be recorded here after broadcast.</p>"],
 // Case entries / dispatch: add renderTraitorsUk5Sections(poll) and renderTraitorsUk5Faq(poll) to the
 // section and FAQ dispatch chains beside renderP600Sections/renderP600Faq, e.g.
 //   renderTraitorsUk5Sections(poll) || renderP606Sections(poll) || ...
@@ -39410,14 +39498,14 @@ function renderP610DubaiFaq(poll) {
 
 // ── Pack 610 hero-meta (UPDATES-style lead section per page) ────────────────
 const P610_HERO_META = {
-  "the-traitors-uk-series-5": ["Launch tonight · 1 January 2027", "BBC One tonight 8pm — 23 contestants revealed",
-    `<p>The BBC has confirmed the series 5 launch schedule: episode 1 on Friday 1 January 2027 at 8pm on BBC One and iPlayer, episode 2 on 2 January, then 6, 7 and 8 January. Claudia Winkleman hosts; the 23 contestants were revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha. Which of them are Traitors is not revealed until tonight's episode. This poll keeps its options and standings as voted.</p>`],
+  "the-traitors-uk-series-5": ["Episode 1 aired · 1 January 2027", "Traitors chosen: Curtis Walker, Jack Holland and Josh — episode 2 tonight 8pm",
+    `<p>The BBC has confirmed the series 5 launch schedule: episode 1 on Friday 1 January 2027 at 8pm on BBC One and iPlayer, episode 2 on 2 January, then 6, 7 and 8 January. Claudia Winkleman hosts; the 23 contestants were revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha. The Traitors chosen in episode 1 are Curtis Walker, Jack Holland and Josh. This poll keeps its options and standings as voted.</p>`],
   "the-traitors-uk-series-5-contestants": ["Cast revealed · 1 January 2027", "All 23 contestants named — Traitors still secret",
-    `<p>The 23 series 5 players were revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha. Which of them Claudia Winkleman picks as Traitors is revealed in tonight's first episode.</p>`],
-  "the-traitors-uk-series-5-winner-prediction": ["Prediction · 1 January 2027", "Faithfuls 2 — Traitors 2, series 5 launches tonight",
-    `<p>The 23 contestants were revealed at midnight and the series launches tonight; a Traitor-pair ending leads the Open Poll. The forecast revises after Claudia picks the Traitors in episode 1.</p>`],
-  "the-traitors-uk-series-5-banishments": ["Tracker · 1 January 2027", "No banishments yet — series starts tonight",
-    `<p>The Round Table tracker is empty until episode 1 airs. Every murder and banishment will be recorded here after broadcast.</p>`],
+    `<p>The 23 series 5 players were revealed at midnight: Amiel, Amiyna, Andrew, Caroline, Chloe, Clare, Courtney, Curtis, Foyzer, Henry, Jack, JJ, Josh, Kamala, Maddy, Neil, Pippa, Rebecca, Sharon, Shay, Sue, Taylor and Trisha. Claudia Winkleman chose Curtis Walker, Jack Holland and Josh as the Traitors in episode 1.</p>`],
+  "the-traitors-uk-series-5-winner-prediction": ["Prediction · 2 January 2027", "Faithfuls 2 — Traitors 2, Traitors Curtis, Jack and Josh chosen",
+    `<p>Episode 1 aired on 1 January and Claudia Winkleman chose Curtis Walker, Jack Holland and Josh as the Traitors, with no murder or banishment yet; a Traitor-pair ending leads the Open Poll. The forecast revises after episode 2 tonight.</p>`],
+  "the-traitors-uk-series-5-banishments": ["Tracker · 2 January 2027", "No banishments yet — episode 2 tonight",
+    `<p>The Round Table tracker is still empty after episode 1: no murder and no banishment yet, with a plain-sight murder shortlist cliffhanger into episode 2 tonight. Every murder and banishment will be recorded here after broadcast.</p>`],
   "wie-is-de-mol-27": ["Season 27 · 14 December 2026", "10 kandidaten in Engeland — start 2 januari 2027",
     `<p>AVROTROS announced the ten kandidaten on 23 November 2026. Season 27 starts Saturday 2 January 2027 at 20:30 on NPO 1, filmed in England, with Rik van de Westelaken hosting and MolTalk straight after. The verdenking Open Poll below is audience suspicion only — there is no public vote.</p>`],
   "wie-is-de-mol-27-contestants": ["De kandidaten · 14 December 2026", "Alle 10 deelnemers bekend",

@@ -2054,3 +2054,190 @@ html body table.vb816-narrow td:first-child{font-weight:700;background:#f3f7f3!i
 /* Pack817: About box final template me nahi — JS removal se pehle flash bhi nahi */
 html body .vb-about-list{display:none!important}
 html body table.vb817-rescued-table{width:100%}
+
+/* Pack 822: Email/Website alag column (Boston mix fix). Purani rule
+   td.vb-c-email/website ko display:block karti thi, cell table se bahar
+   stack hota tha. Ab table-cell, dono ko apni min-width, lining border,
+   wrap ke andar top+bottom synced scrollbar, page overflow nahi. */
+html body main table.vb-quick-table td.vb-c-email,html body main table.vb-quick-table td.vb-c-website{display:table-cell!important;vertical-align:top!important;border-left:1px solid #d9dee4!important}
+html body main table.vb-quick-table td.vb-c-email{min-width:240px!important}
+html body main table.vb-quick-table td.vb-c-website{min-width:180px!important}
+/* 822 delta (owner screenshot 2 Jan): overflow-wrap:anywhere email/website ko
+   mid-word tod raha tha (stairh/oppers.com, gentlegiant.c/om). Ab keep-all:
+   break sirf JS ke <wbr> par (@ aur . ke baad), shabd ke beech kabhi nahi. */
+html body main table.vb-quick-table td.vb-c-email,html body main table.vb-quick-table td.vb-c-website,html body main table.vb-quick-table td.vb-c-email a,html body main table.vb-quick-table td.vb-c-website a{white-space:normal!important;overflow-wrap:normal!important;word-break:keep-all!important;hyphens:none!important;overflow:visible!important;text-overflow:clip!important}
+html body main table.vb-quick-table td.vb-c-email a,html body main table.vb-quick-table td.vb-c-website a{display:block!important}
+html body main table.vb-quick-table td.vb-c-phone,html body main table.vb-quick-table td.vb-c-phone a{white-space:nowrap!important;word-break:keep-all!important;overflow-wrap:normal!important}
+html body main .vb-quick-wrap:has(td.vb-c-email):has(td.vb-c-website){overflow-x:auto!important;max-width:100%!important}
+html body main .vb-quick-wrap:has(td.vb-c-email):has(td.vb-c-website) table.vb-quick-table{min-width:1340px!important;width:100%!important;table-layout:fixed!important}
+@media(max-width:640px){html body main .vb-quick-wrap:has(td.vb-c-email):has(td.vb-c-website) table.vb-quick-table{min-width:1240px!important}html body main table.vb-quick-table td.vb-c-email{min-width:220px!important}html body main table.vb-quick-table td.vb-c-website{min-width:165px!important}}
+
+/* Pack822 delta2 2 Jan owner: "table hamesha sahi se bane" all over site.
+   Event India table-full 6-col mobile par narrow stack + right khaali +
+   management mid-word (body.vb798 td overflow-wrap:anywhere, table
+   display:block). Ab har >=4-col table (poll/debate/bb/bus/edu/detail
+   chhodkar) JS vb822-wide: proper horizontal scroll, saare columns,
+   aadha+khali nahi, mid-word band. */
+html body main .vb822-scroll{overflow-x:auto!important;overflow-y:hidden!important;max-width:100%!important;width:100%!important;box-sizing:border-box!important;-webkit-overflow-scrolling:touch;border:2px solid #07332B;border-radius:0 0 16px 16px;background:#fff;margin:0 0 1.25rem}
+html body main .vb822-topscroll{display:block;height:18px;overflow-x:auto;overflow-y:hidden;max-width:100%;width:100%;box-sizing:border-box;margin:1.25rem 0 0;border:2px solid #07332B;border-bottom:0;border-radius:16px 16px 0 0;background:#EAF0E8}
+html body main .vb822-topscroll>div{height:1px}
+html body main table.vb822-wide{display:table!important;width:100%!important;max-width:none!important;table-layout:fixed!important;border-collapse:separate!important;border-spacing:0!important;margin:0!important}
+html body main table.vb822-wide thead{display:table-header-group!important}
+html body main table.vb822-wide tbody{display:table-row-group!important}
+html body main table.vb822-wide tr{display:table-row!important}
+html body main table.vb822-wide th,html body main table.vb822-wide td{display:table-cell!important;width:auto;min-width:112px;vertical-align:top!important;padding:10px 12px!important;border:1px solid #b9cdc0!important;line-height:1.5!important;white-space:normal!important;overflow-wrap:break-word!important;word-break:normal!important;hyphens:none!important}
+html body main table.vb822-wide th:first-child,html body main table.vb822-wide td:first-child{min-width:52px}
+html body main table.vb822-wide td a{overflow-wrap:normal!important;word-break:keep-all!important;hyphens:none!important}
+html body main table.vb822-wide td.vb-c-email,html body main table.vb822-wide td.vb-c-website{min-width:220px!important}
+html body main table.vb822-wide td.vb-c-phone,html body main table.vb822-wide td.vb-c-phone a{white-space:nowrap!important;word-break:keep-all!important}
+body.vb798 table.vb822-wide{display:table!important;overflow:visible!important;max-width:none!important}
+body.vb798 table.vb822-wide td,body.vb798 table.vb822-wide th{overflow-wrap:break-word!important;word-break:normal!important}
+/* Full Details/fields box: aadhi width + right khaali band, full-width
+   proper padding/lining, mobile+desktop */
+html body main .vb822-fulldetails,html body main .vb-meta-chips,html body main .vb710-tablewrap{width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+html body main ul.vb822-fulldetails{list-style:none!important;padding:8px 18px!important;margin:12px 0 20px!important;border:1.5px solid #b9cdc0!important;border-radius:14px!important;background:#fff}
+html body main ul.vb822-fulldetails>li{display:block!important;width:100%!important;box-sizing:border-box!important;padding:10px 4px!important;border-bottom:1px solid #D8DDD6!important;line-height:1.55!important;overflow-wrap:break-word!important;word-break:normal!important}
+html body main ul.vb822-fulldetails>li:last-child{border-bottom:0!important}
+html body main table.vb822-fulldetails{width:100%!important;max-width:100%!important;table-layout:fixed!important}
+html body main table.vb-detail-table,html body main table.vb710-table{width:100%!important;max-width:100%!important}
+@media(max-width:640px){
+ html body main table.vb822-wide th,html body main table.vb822-wide td{min-width:104px;padding:9px 10px!important}
+ html body main ul.vb822-fulldetails{padding:6px 14px!important}
+ html body main table.vb-detail-table,html body main table.vb710-table,html body main figure.wp-block-table table.vb-detail-table{width:100%!important;max-width:100%!important}
+ html body main table.vb-detail-table td,html body main table.vb710-table td{width:100%!important;box-sizing:border-box!important;padding:8px 14px!important}
+}
+
+/* Pack 826 (2 Jan 2027): USA listing card new mobile style.
+   Good Highlights = bold heading blocks with bullets; Full Details =
+   clean full-width label/value rows (no oval pill, no Services repeat).
+   Scoped to .vb826-* so no other family changes. */
+.vb826-good{padding:1rem 1.1rem;border-radius:14px}
+.vb826-good>h3{margin:0 0 .7rem}
+.vb826-hl{display:grid;grid-template-columns:1fr;gap:.85rem}
+.vb826-hl-block h4{margin:0 0 .35rem;font-size:.95rem;font-weight:700;letter-spacing:.01em}
+.vb826-hl-block ul{margin:0;padding-left:1.15rem}
+.vb826-hl-block li{margin:.18rem 0;line-height:1.45;overflow-wrap:break-word}
+.vb826-details{border:1px solid var(--border,#dfe5ea);border-radius:14px;overflow:hidden;margin:.5rem 0 1rem;background:var(--white,#fff)}
+.vb826-row{display:grid;grid-template-columns:1fr;gap:.1rem;padding:.65rem .9rem;border-top:1px solid var(--border,#e6ebef)}
+.vb826-row:first-child{border-top:0}
+.vb826-label{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#637087)}
+.vb826-value{line-height:1.45;overflow-wrap:break-word;min-width:0}
+.vb826-phone .vb826-value,.vb826-phone a{white-space:nowrap}
+.vb826-email a,.vb826-website a{overflow-wrap:anywhere;word-break:normal;text-decoration-thickness:1px;text-underline-offset:2px}
+@media (min-width:720px){
+  .vb826-hl{grid-template-columns:1.4fr 1fr .8fr;gap:1.1rem}
+  .vb826-row{grid-template-columns:150px 1fr;gap:1rem;align-items:baseline;padding:.7rem 1rem}
+  .vb826-label{padding-top:.15rem}
+}
+/* Pack819 Zen-type: big profile full, logo-size ONLY poll options + table */
+html body .bb-profile img,html body .bb-profile-cols img,html body figure img:not(table img),html body main img.vb819-profile-full{width:100%!important;height:auto!important;max-width:640px!important;max-height:none!important;aspect-ratio:4/5!important;object-fit:cover!important;object-position:top center!important;flex:none!important;display:block!important;margin:12px auto!important;border-radius:16px!important}
+html body table img,html body .bb-poll-container table img{width:48px!important;height:48px!important;max-width:48px!important;max-height:48px!important;aspect-ratio:1!important;object-fit:cover!important;object-position:top center!important}
+@media(max-width:640px){html body .bb-profile img,html body main img.vb819-profile-full{max-width:100%!important}html body table img{width:40px!important;height:40px!important;max-width:40px!important;max-height:40px!important}}
+/* Pack819 reality Zen template: AtGlance > Explore > Title > OpenPoll */
+html body.vb819-reality .bb-pill-nav,html body.vb819-reality .vb-explore790{display:flex!important;flex-wrap:wrap!important;gap:8px!important;align-items:center!important;max-width:100%!important;overflow:visible!important;padding:12px 16px!important;background:#EAF0E8!important;border:2px solid #07332B!important;border-radius:16px!important;margin:14px 0!important}
+html body.vb819-reality .bb-pill-scroll{display:flex!important;flex-wrap:wrap!important;gap:8px!important;overflow:visible!important;max-width:100%!important}
+html body.vb819-reality .bb-nav-pill{display:inline-flex!important;padding:8px 13px!important;border:1.5px solid #07332B!important;border-radius:999px!important;background:#fff!important;color:#07332B!important;font-weight:700!important;white-space:normal!important;text-decoration:none!important}
+html body.vb819-reality .bb-nav-pill.active{background:#F2C230!important}
+html body.vb819-reality .vb-glance790{display:flex!important;flex-wrap:wrap!important;gap:8px!important;align-items:center!important;background:#07332B!important;color:#fff!important;border-radius:16px!important;padding:14px 16px!important;margin:14px 0!important;max-width:100%!important;box-sizing:border-box!important}
+html body.vb819-reality .vb-glance790-chip{background:rgba(255,255,255,.14)!important;border-radius:999px!important;padding:6px 11px!important}
+html body.vb819-reality .bb-poll-container,html body.vb819-reality [class*="poll-container"]{max-width:100%!important;overflow-x:clip!important;box-sizing:border-box!important}
+html body.vb819-reality [class*="poll-option"],html body.vb819-reality .bb-poll-card{background:#fff!important;border:2px solid #07332B!important;border-radius:16px!important;padding:14px!important;min-width:0!important;max-width:100%!important;box-sizing:border-box!important}
+html body.vb819-reality [class*="poll-option"] img,html body.vb819-reality .bb-poll-card img{width:48px!important;height:48px!important;max-width:48px!important;max-height:48px!important;object-fit:cover!important;object-position:top center!important;border-radius:12px!important}
+@media(max-width:640px){html body.vb819-reality [class*="poll-option"] img{width:40px!important;height:40px!important;max-width:40px!important;max-height:40px!important}html body.vb819-reality .bb-nav-pill{padding:7px 10px!important;font-size:.9rem!important}}
+/* Pack819 amend: compact glance chips, no big empty box; profile info below */
+html body.vb819-reality .vb819-glance{display:flex!important;flex-wrap:wrap!important;gap:8px!important;align-items:center!important;min-height:0!important;height:auto!important;padding:12px 14px!important;margin:12px 0!important;background:#07332B!important;color:#fff!important;border-radius:16px!important;box-sizing:border-box!important;max-width:100%!important}
+html body.vb819-reality .vb819-glance .vb-glance790-label{font-family:var(--vb-font-mono,monospace)!important;font-size:.75rem!important;font-weight:700!important;letter-spacing:.14em!important;text-transform:uppercase!important;color:#F2C230!important}
+html body.vb819-reality .vb819-glance .vb-glance790-chip{display:inline-flex!important;align-items:center!important;gap:4px!important;background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:999px!important;padding:6px 11px!important;font-size:.92rem!important;line-height:1.35!important;white-space:normal!important;max-width:100%!important;box-sizing:border-box!important}
+html body.vb819-reality .bb-profile{min-height:0!important;height:auto!important}
+html body.vb819-reality .bb-fact-card{min-height:0!important;height:auto!important;padding:14px 16px!important;box-sizing:border-box!important;max-width:100%!important}
+html body.vb819-reality .bb-fact-row{display:flex!important;flex-wrap:wrap!important;gap:4px 10px!important;padding:7px 0!important}
+html body.vb819-reality .vb819-profile-note{margin:12px 0 0!important;padding:12px 14px!important;background:#EAF0E8!important;border-left:4px solid #07332B!important;border-radius:10px!important;line-height:1.55!important;max-width:100%!important;box-sizing:border-box!important}
+@media(max-width:640px){html body.vb819-reality .vb819-glance{padding:10px 12px!important}html body.vb819-reality .vb819-glance .vb-glance790-chip{font-size:.88rem!important;padding:5px 9px!important}}
+/* Pack819 breadcrumb visibility reality Zen template; table/buttons/votes retained */
+html body.vb819-reality .bb-breadcrumbs,html body.vb819-reality .bb-breadcrumb,html body.vb819-reality nav.breadcrumbs{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:8px!important;opacity:1!important;visibility:visible!important;color:#07332B!important;font-size:.95rem!important;font-weight:700!important;line-height:1.5!important;margin:14px 0 18px!important;padding:10px 14px!important;background:#EAF0E8!important;border:1.5px solid #07332B!important;border-radius:12px!important;max-width:100%!important;box-sizing:border-box!important}
+html body.vb819-reality .bb-breadcrumbs a,html body.vb819-reality .bb-breadcrumb a,html body.vb819-reality nav.breadcrumbs a{color:#07332B!important;font-weight:800!important;text-decoration:underline!important;text-underline-offset:3px!important;opacity:1!important}
+html body.vb819-reality .bb-breadcrumbs span,html body.vb819-reality .bb-breadcrumb span{color:#111512!important;opacity:1!important}
+/*819 votes uniform + QA accordion*/
+html body.vb819-reality .bb-vgraph-row{display:grid!important;grid-template-columns:34px minmax(0,1fr)!important;gap:4px 10px!important;align-items:start!important;padding:10px 0!important}
+html body.vb819-reality .bb-vgraph-rank{grid-row:1/span 3}
+html body.vb819-reality .bb-vgraph-name{display:block!important;font-weight:800!important;white-space:normal!important}
+html body.vb819-reality .bb-vgraph-nums{display:block!important;white-space:normal!important}
+html body.vb819-reality .bb-vgraph-track{display:block!important;width:100%!important;max-width:100%!important}
+html body.vb819-reality .vb819-qa details{background:#fff;border:1.5px solid #07332B;border-radius:14px;padding:12px 16px;margin:8px 0}
+html body.vb819-reality .vb819-qa summary{cursor:pointer;font-weight:800;list-style:none}
+html body.vb819-reality .vb819-qa summary::-webkit-details-marker{display:none}
+html body.vb819-reality .vb819-qa summary::after{content:"+";float:right;color:#D93A2B;font-weight:900}
+html body.vb819-reality .vb819-qa details[open] summary::after{content:"−"}
+html body.vb819-reality .vb819-qa p{margin:8px 0 0;line-height:1.6}
+/*819 not-to-confuse cards*/
+html body.vb819-reality .vb819-nc-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;margin:14px 0}
+html body.vb819-reality .vb819-nc-card{background:#fff;border:1.5px solid #07332B;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+html body.vb819-reality .vb819-nc-card strong{color:#07332B}
+/* Pack819 directory highlights bold headings + bullets */
+html body ul.vb819-highlights{display:grid!important;gap:12px!important;list-style:none!important;padding:0!important}
+html body li.vb819-hl-block{display:block!important;background:#fff!important;border:1px solid #D8DDD6!important;border-radius:14px!important;padding:14px 16px!important}
+html body .vb819-hl-heading{display:block!important;font-weight:800!important;font-size:1rem!important;color:#07332B!important;margin:0 0 8px!important}
+html body ul.vb819-hl-bullets{list-style:disc!important;margin:0!important;padding-left:20px!important;display:block!important}
+html body ul.vb819-hl-bullets li{display:list-item!important;padding:2px 0!important}
+html body ul.vb819-full-details{padding:16px 18px 16px 36px!important}
+/* Pack819 Event India priority: no out-of-screen, poll logo images, tables contained */
+html body.vb819-event,html body.vb819-event main,html body.vb819-event article{max-width:100%!important;overflow-x:clip!important;box-sizing:border-box!important}
+html body.vb819-event main *,html body.vb819-event article *{box-sizing:border-box!important;min-width:0!important;max-width:100%!important}
+html body.vb819-event main p,html body.vb819-event main li,html body.vb819-event main td,html body.vb819-event main th,html body.vb819-event main a,html body.vb819-event main span,html body.vb819-event main h1,html body.vb819-event main h2,html body.vb819-event main h3{overflow-wrap:anywhere!important;word-break:normal!important;white-space:normal!important}
+html body.vb819-event main img{width:auto;height:auto;max-width:100%!important}
+html body.vb819-event .vb798-card,html body.vb819-event .vb798-poll{width:100%!important;overflow:hidden!important;padding:16px!important}
+html body.vb819-event .vb798-chips{display:flex!important;flex-wrap:wrap!important;gap:8px!important}
+html body.vb819-event .vb798-chips>*{flex:0 1 auto!important}
+html body.vb819-event .vb798-poll button{display:flex!important;align-items:center!important;gap:10px!important;width:100%!important;text-align:left!important;white-space:normal!important;margin:8px 0!important;padding:10px 12px!important}
+html body.vb819-event .vb798-poll button img{width:48px!important;height:48px!important;max-width:48px!important;max-height:48px!important;object-fit:cover!important;object-position:top center!important;border-radius:12px!important;flex:0 0 48px!important}
+html body.vb819-event .vb819-event-tablewrap{display:block!important;width:100%!important;max-width:100%!important;overflow-x:auto!important;overflow-y:visible!important;-webkit-overflow-scrolling:touch!important}
+html body.vb819-event .vb819-event-tablewrap>table{width:max-content!important;min-width:100%!important;max-width:none!important}
+html body.vb819-event .vb-quick-topscroll,html body.vb819-event .vb807-topscroll{display:none!important}
+@media(max-width:640px){html body.vb819-event .vb798-poll button img{width:40px!important;height:40px!important;max-width:40px!important;max-height:40px!important;flex-basis:40px!important}html body.vb819-event .vb798-card,html body.vb819-event .vb798-poll{padding:12px!important}}
+/*819 event logo rows*/.vb819-stack{display:block!important}.vb819-fullrow{display:block!important;width:100%!important;max-width:100%!important;float:none!important;clear:both!important;padding:14px 16px!important;margin:12px 0!important;background:#EAF0E8!important;border-left:4px solid #07332B!important;border-radius:10px!important;box-sizing:border-box!important;overflow-wrap:anywhere!important}.vb819-company-logo{display:block!important;margin:14px auto!important;max-width:min(100%,640px)!important;height:auto!important;object-fit:contain!important}.vb819-nameband{display:block;margin:14px auto;padding:28px 16px;max-width:640px;text-align:center;background:#07332B;color:#fff;font-weight:800;border-radius:14px}
+/*819 event final template*/
+html body.vb819-eventfamily .vb819-event-poll,html body.vb819-eventfamily .vb798-poll{width:100%!important;max-width:100%!important;overflow:hidden!important;padding:16px!important;box-sizing:border-box!important}
+html body.vb819-eventfamily .vb819-event-poll button,html body.vb819-eventfamily .vb798-poll button{display:flex!important;align-items:center!important;gap:10px!important;width:100%!important;text-align:left!important;white-space:normal!important;margin:8px 0!important;padding:10px 12px!important}
+html body.vb819-eventfamily .vb819-event-poll button img,html body.vb819-eventfamily .vb798-poll button img{width:48px!important;height:48px!important;max-width:48px!important;max-height:48px!important;object-fit:cover!important;object-position:top center!important;border-radius:12px!important;flex:0 0 48px!important}
+@media(max-width:640px){html body.vb819-eventfamily .vb819-event-poll button img,html body.vb819-eventfamily .vb798-poll button img{width:40px!important;height:40px!important;max-width:40px!important;max-height:40px!important;flex-basis:40px!important}}
+/*819 event FAQ accordion*/html body.vb819-eventfamily .vb819-faq details,html body.vb819-eventfamily details.vb819-faq-item{background:#fff;border:1.5px solid #07332B;border-radius:14px;padding:12px 16px;margin:8px 0;max-width:100%;box-sizing:border-box}html body.vb819-eventfamily .vb819-faq summary,html body.vb819-eventfamily details.vb819-faq-item summary{cursor:pointer;font-weight:800;list-style:none;overflow-wrap:anywhere}html body.vb819-eventfamily .vb819-faq summary::-webkit-details-marker,html body.vb819-eventfamily details.vb819-faq-item summary::-webkit-details-marker{display:none}html body.vb819-eventfamily .vb819-faq summary::after,html body.vb819-eventfamily details.vb819-faq-item summary::after{content:"+";float:right;color:#D93A2B;font-weight:900}html body.vb819-eventfamily .vb819-faq details[open] summary::after,html body.vb819-eventfamily details.vb819-faq-item[open] summary::after{content:"−"}html body.vb819-eventfamily .vb819-faq details>div,html body.vb819-eventfamily details.vb819-faq-item>div{margin:8px 0 0;line-height:1.6;overflow-wrap:anywhere}
+/*819 uniform header/logo + event fields*/
+html body header.site-header .vb819-brand{display:inline-flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;flex:0 0 auto!important}
+html body header.site-header .vb819-brand img.brand-logo{width:172px!important;height:48px!important;max-width:172px!important;margin:0!important;object-fit:contain!important;display:block!important}
+html body header.site-header .vb819-brand span{font-size:.65rem!important;letter-spacing:.13em!important;text-transform:uppercase!important;font-weight:700!important;white-space:nowrap!important}
+@media(max-width:768px){html body header.site-header .vb819-brand img.brand-logo{width:138px!important;height:38px!important;max-width:138px!important}html body header.site-header .vb819-brand span{display:none!important}}
+.vb819-event-fields{display:block!important;width:100%!important;max-width:100%!important;margin:14px 0!important;border:2px solid #07332B!important;border-radius:16px!important;overflow:hidden!important;background:#fff!important}
+.vb819-field-row{display:grid!important;grid-template-columns:minmax(150px,220px) minmax(0,1fr)!important;gap:12px!important;padding:12px 16px!important;border-top:1px solid #d8e2d8!important;overflow-wrap:anywhere!important}
+.vb819-field-row:first-child{border-top:0!important}.vb819-field-row strong{font-weight:800!important;color:#07332B!important}
+@media(max-width:640px){.vb819-field-row{grid-template-columns:1fr!important;gap:4px!important;padding:10px 12px!important}}
+.vb819-cat-photo{display:block;width:100%;max-width:640px;aspect-ratio:4/3;object-fit:cover;object-position:top center;border-radius:16px;margin:12px 0}
+.vb819-choose-end{margin-top:32px}
+/*819b simple bullets: Highlights + Full Details, no heavy pills/cards*/
+html body li.vb819-hl-block{background:transparent!important;border:0!important;border-radius:0!important;padding:2px 0!important;box-shadow:none!important}
+html body ul.vb819-highlights{gap:8px!important}
+html body .vb819-hl-heading{font-weight:800!important;margin:0 0 4px!important}
+html body ul.vb819-hl-bullets{list-style:disc!important;padding-left:22px!important}
+html body ul.vb819-hl-bullets li{background:transparent!important;border:0!important;border-radius:0!important;padding:2px 0!important;box-shadow:none!important;display:list-item!important}
+html body .vb819-fd-simple,html body ul.vb819-full-details{list-style:disc!important;padding-left:22px!important;background:transparent!important;border:0!important;box-shadow:none!important}
+html body .vb819-fd-simple li,html body ul.vb819-full-details li{display:list-item!important;background:transparent!important;border:0!important;border-radius:0!important;padding:2px 0!important;margin:0!important;box-shadow:none!important;white-space:normal!important;overflow-wrap:anywhere!important}
+html body .vb819-fd-simple li *,html body ul.vb819-full-details li *{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+@media(max-width:640px){html body ul.vb819-hl-bullets,html body .vb819-fd-simple,html body ul.vb819-full-details{padding-left:20px!important}}
+/*819c all templates simple bullets*/
+main .vb819-simple-li{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:2px 0!important;margin:0!important;list-style:disc!important;overflow-wrap:anywhere!important}
+main ul:has(>.vb819-simple-li){list-style:disc!important;padding-left:22px!important}
+/*819d company-specific info*/
+.vb819-company-info{line-height:1.65;margin:8px 0 14px;max-width:100%}
+/*819e chip/pill blob fix: flex stretch + radius999 giant oval band, A-Z*/
+html body .pill,html body .vb-pill,html body .vb-chip,html body .spec-chip,html body .tag,html body .vb-name-pill,html body .vb-meta-chip,html body .vb-lede-chip,html body .vb-trust-chip,html body .result-pill,html body .vb-deal-pill,html body .vb798-chips>*,html body .vb798-rank,html body .bb-nav-pill,html body .vb-glance790-chip,html body [class*="-chip"],html body [class*="-pill"]{align-self:flex-start!important;height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;width:auto!important;max-width:100%!important;flex:0 1 auto!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;text-align:center!important;padding:6px 12px!important;line-height:1.35!important;white-space:normal!important;overflow-wrap:anywhere!important;box-sizing:border-box!important}
+html body .pill-row,html body .vb-chips,html body .vb-meta-chips,html body .vb-lede-chips,html body .vb798-chips,html body .bb-pill-scroll{align-items:flex-start!important;align-content:flex-start!important}
+/*819f mobile390 guard: FullDetails full-width, table cells no vertical stack, no overflow*/
+@media(max-width:768px){
+html body main,html body article,html body .prose{max-width:100%!important;box-sizing:border-box!important}
+html body ul.vb819-full-details,html body .vb819-fd-simple,html body [class*="full-details"],html body [class*="full_details"]{width:100%!important;max-width:100%!important;box-sizing:border-box!important;float:none!important}
+html body main table th,html body main table td{min-width:88px;word-break:normal!important;overflow-wrap:break-word!important}
+html body main table th:first-child,html body main table td:first-child{min-width:44px}
+html body main .table-scroll,html body main .table-wrap,html body main .vb-table-wrap,html body main figure.wp-block-table{overflow-x:auto!important;max-width:100%!important;-webkit-overflow-scrolling:touch}
+html body img,html body video,html body iframe{max-width:100%!important;height:auto}
+html body [class*="poll"]{max-width:100%!important;box-sizing:border-box!important;overflow-x:clip!important}
+}
+html,body{overflow-x:clip}
