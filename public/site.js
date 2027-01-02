@@ -823,6 +823,20 @@
     var c1=document.createElement('col');c1.style.width='200px';
     var c2=document.createElement('col');c2.style.width='auto';
     cg.appendChild(c1);cg.appendChild(c2);t.insertBefore(cg,t.firstChild);
+    /* 822 delta: email/website text me sirf @ aur . ke baad <wbr> — line
+       tootegi to wahi, mid-word kabhi nahi (CSS keep-all ke saath). */
+    t.querySelectorAll('td.vb-c-email a,td.vb-c-website a').forEach(function(a){
+      if(a.dataset.vb822wbr)return;a.dataset.vb822wbr='1';
+      Array.from(a.childNodes).forEach(function(n){
+        if(n.nodeType!==3||!/[@.]/.test(n.nodeValue))return;
+        var frag=document.createDocumentFragment();
+        n.nodeValue.split(/(?<=[@.])/).forEach(function(part,i,arr){
+          frag.appendChild(document.createTextNode(part));
+          if(i<arr.length-1)frag.appendChild(document.createElement('wbr'));
+        });
+        a.replaceChild(frag,n);
+      });
+    });
     rows.forEach(function(r){
       var cells=r.querySelectorAll('td,th');if(cells.length!==2)return;
       cells[0].style.setProperty('width','200px','important');
@@ -2618,8 +2632,8 @@ fix();[400,1200,3000,6000].forEach(function(ms){setTimeout(fix,ms)});})();
    block sabse late chalta hai aur section ko main/article ke bilkul
    end me append karta hai. Poll/ads untouched. NO DEPLOY (hold). */
 (function(){function toEnd(){var main=document.querySelector("article")||document.querySelector("main")||document.body;if(!main)return;
-var heads=[].slice.call(main.querySelectorAll("h3")).filter(function(h){return /^\s*\d+[.)]\s+/.test(h.textContent)});
-if(heads.length<2)return; /* sirf listicle pages */
+var heads=[].slice.call(main.querySelectorAll("h2,h3")).filter(function(h){return /^\s*\d+[.)]\s+/.test(h.textContent)});
+if(heads.length<2)return; /* sirf listicle pages; Pack824 H2+H3 gate */
 var secs=[];
 [].slice.call(main.querySelectorAll("section,.vb-choose")).forEach(function(sec){
 var h=sec.querySelector("h2");var t=h?h.textContent.trim():"";
@@ -2825,3 +2839,679 @@ run();[500,1500,3500,7000].forEach(function(ms){setTimeout(run,ms)});})();
 }catch(e){}}
 fix();[400,1200,3000,6000,10100].forEach(function(ms){setTimeout(fix,ms)});
 document.addEventListener('DOMContentLoaded',fix);})();
+
+/* Pack 822: Email+Website dono wali quick table ka colgroup dobara banao
+   (server purana 6-col colgroup 7-col table par), fit-shrink hatao taaki
+   dono column alag dikhen, top/bottom scrollbar synced rakho. */
+(function(){try{
+ var W={'#':4,'name':16,'company':16,'agency':16,'clinic':16,'best for':19,'location':10,'based in':10,'city':10,'hq':10,'phone':12,'mobile':12,'email':20,'website':14,'web':14,'rating':8};
+ function fix822(){
+  document.querySelectorAll('table.vb-quick-table').forEach(function(t){
+   var ths=Array.from(t.querySelectorAll('thead th'));
+   var heads=ths.map(function(th){return th.textContent.trim().toLowerCase();});
+   if(heads.indexOf('email')<0||(heads.indexOf('website')<0&&heads.indexOf('web')<0))return;
+   var wrap=t.closest('.vb-quick-wrap');if(wrap){wrap.classList.remove('vb-fit','vb-fit787');}
+   var widths=heads.map(function(h){return W[h]||14;});
+   var sum=widths.reduce(function(a,b){return a+b;},0);
+   var old=t.querySelector('colgroup');if(old)old.remove();
+   var cg=document.createElement('colgroup');
+   widths.forEach(function(w){var c=document.createElement('col');c.style.width=(w/sum*100)+'%';cg.appendChild(c);});
+   t.insertBefore(cg,t.firstChild);
+   t.style.setProperty('min-width',(window.innerWidth<=640?'1240px':'1340px'),'important');
+   t.style.setProperty('width','100%','important');
+   var top=wrap&&wrap.previousElementSibling;
+   if(top&&top.classList.contains('vb-quick-topscroll')){top.classList.remove('vb-fit-hide');top.style.display='block';if(top.firstChild)top.firstChild.style.width=t.scrollWidth+'px';}
+  });
+ }
+ fix822();window.addEventListener('load',fix822);
+ var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fix822,200);});
+}catch(e){}})();
+
+/* Pack822 delta2: table hamesha sahi se bane (owner standing rule).
+   >=4-col table mobile stack/crush band: scroll wrap + topscroll synced,
+   header widths, email/website wbr sirf @/. baad, phone ek line.
+   Full Details full-width tag. Address research-note public se saaf.
+   Poll/Live Fan Debate untouched, no column delete. */
+(function(){try{
+ var BASE={'#':52,'rank':64,'rank & company':200,'name':190,'company':190,'agency':190,'clinic':190,'best for':170,'specialization':190,'headquarters':140,'location':130,'city':120,'hq':130,'est.':80,'established':100,'pricing model':150,'price':120,'phone':140,'mobile':140,'email':240,'website':190,'verified official link':190,'rating':90,'focus':160,'type':130,'address':210};
+ function cleanNotes(root){
+  var pat=/\s*\([^)]*(?:corroborates|own site|site footer|website footer|own about page|indiamart|justdial|per its own|per the company|listing addresses conflict|place listing)[^)]*\)/gi;
+  var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);var n,nodes=[];
+  while(n=w.nextNode()){if(n.parentElement&&n.parentElement.closest('[class*="poll"],[class*="debate"],script,style'))continue;if(pat.test(n.nodeValue))nodes.push(n);pat.lastIndex=0;}
+  nodes.forEach(function(t){t.nodeValue=t.nodeValue.replace(pat,'').replace(/\s+([,;.])/g,'$1').replace(/;\s*$/,'').trimEnd();});
+ }
+ function run(){
+  var main=document.querySelector('main')||document.body;if(!main)return;
+  cleanNotes(main);
+  main.querySelectorAll('h2,h3,h4,h5').forEach(function(h){
+   if(!/^\s*full details\s*:?\s*$/i.test(h.textContent))return;
+   var n=h.nextElementSibling;if(n&&(n.tagName==='UL'||n.tagName==='TABLE'||n.tagName==='DIV'))n.classList.add('vb822-fulldetails');
+  });
+  main.querySelectorAll('table').forEach(function(t){
+   if(t.closest('[class*="poll"],[class*="debate"]'))return;
+   if(/bb-|bus-table|edu-table|edu-quick|vb-detail-table|vb710-table|vb816-quickfacts|vb816-narrow/.test(t.className))return;
+   var rows=Array.from(t.rows);if(!rows.length)return;
+   var cols=Math.max.apply(null,rows.map(function(r){return r.cells.length;}));
+   if(cols<4)return;
+   t.classList.add('vb822-wide');
+   var ths=Array.from(t.querySelectorAll('thead th'));
+   var heads=ths.map(function(th){return th.textContent.trim().toLowerCase();});
+   var widths=[];for(var i=0;i<cols;i++)widths.push(BASE[heads[i]]||150);
+   var total=widths.reduce(function(a,b){return a+b;},0);
+   var old=t.querySelector('colgroup');if(old)old.remove();
+   var cg=document.createElement('colgroup');
+   widths.forEach(function(wd){var c=document.createElement('col');c.style.width=wd+'px';cg.appendChild(c);});
+   t.insertBefore(cg,t.firstChild);
+   t.style.setProperty('min-width',total+'px','important');
+   t.style.setProperty('width','100%','important');
+   t.style.setProperty('max-width','none','important');
+   rows.forEach(function(r){Array.from(r.cells).forEach(function(td,idx){
+    var h=heads[idx]||'';
+    if(h==='email'||h==='website'||h==='verified official link'||h==='phone'){
+     td.classList.add(h==='phone'?'vb-c-phone':(h==='email'?'vb-c-email':'vb-c-website'));
+     td.querySelectorAll('a').forEach(function(a){
+      if(h!=='phone'&&!a.querySelector('wbr'))a.innerHTML=a.textContent.replace(/@/g,'@<wbr>').replace(/\./g,'.<wbr>');
+     });
+    }
+   });});
+   var wrap=t.closest('.vb-quick-wrap,.table-scroll,.table-wrap,.vb-comp-wrap,.vb710-tablewrap,.vb807-wrap,.vb822-scroll,figure.wp-block-table');
+   if(!wrap){wrap=document.createElement('div');wrap.className='vb822-scroll';t.parentNode.insertBefore(wrap,t);wrap.appendChild(t);}
+   else wrap.classList.add('vb822-scroll');
+   wrap.classList.remove('vb-fit','vb-fit787');
+   var top=wrap.previousElementSibling;
+   if(!top||!(top.classList.contains('vb822-topscroll')||top.classList.contains('vb-quick-topscroll')||top.classList.contains('vb807-topscroll'))){
+    top=document.createElement('div');top.className='vb822-topscroll';top.innerHTML='<div></div>';wrap.parentNode.insertBefore(top,wrap);
+   }
+   top.classList.remove('vb-fit-hide');top.style.display='block';
+   if(top.firstChild)top.firstChild.style.width=total+'px';
+   if(!wrap.dataset.vb822sync){wrap.dataset.vb822sync='1';
+    wrap.addEventListener('scroll',function(){top.scrollLeft=wrap.scrollLeft;});
+    top.addEventListener('scroll',function(){wrap.scrollLeft=top.scrollLeft;});
+   }
+  });
+ }
+ run();[600,1800,4000].forEach(function(ms){setTimeout(run,ms);});
+ window.addEventListener('load',run);
+}catch(e){}})();
+(function(){function f(){document.querySelectorAll('main img').forEach(function(i){if(!i.closest('table')&&!i.closest('[class*="poll-option"],.vb-poll-card,.poll-card,.astro-poll,.vb-poll781')){var h=i.closest('section,article,div');if(h&&/contender|profile|housemate|contestant/i.test(h.className+' '+h.textContent.slice(0,80)))i.classList.add('vb819-profile-full')}})}[400,1500,3500].forEach(function(t){setTimeout(f,t)})})();
+/* Pack819 reality order Zen template, votes untouched */
+(function(){function f(){var slug=location.pathname;if(!/(bigg-boss|pinoy-big-brother|indian-idol|big-brother|star-academy|the-traitors|love-island|survivor|masterchef|gran-hermano|oscars|grammy)/i.test(slug)&&!document.querySelector('.bb-page,.bb-pill-nav'))return;document.body.classList.add('vb819-reality');var h1=document.querySelector('main h1');if(!h1||h1.dataset.vb819)return;var parent=h1.parentElement;var glance=document.querySelector('.vb-glance790');var explore=document.querySelector('.bb-pill-nav,.vb-explore790,.vb810-explore-polls');var poll=document.querySelector('.bb-poll-container,[class*="poll-container"]');if(!poll){var heads=Array.from(document.querySelectorAll('main h2'));var ph=heads.find(function(h){return /^open poll$/i.test(h.textContent.trim())});if(ph)poll=ph.closest('section,div')||ph}var seq=[glance,explore,h1,poll].filter(Boolean);var anchor=parent.firstElementChild;seq.forEach(function(el){if(el!==anchor)parent.insertBefore(el,anchor);anchor=el.nextElementSibling});h1.dataset.vb819='1'}[500,1800,4000].forEach(function(t){setTimeout(f,t)})})();
+/* Pack819 amend: compact At a Glance chips + profile-below content.
+   Data only from rendered poll/profile already on page; votes untouched. */
+(function(){
+ function clean(t){return (t||'').replace(/\s+/g,' ').trim()}
+ function reality(){return !!document.querySelector('.bb-page,.bb-pill-nav,.bb-profile')||/(bigg-boss|pinoy-big-brother|indian-idol|big-brother|star-academy|the-traitors|love-island|survivor|masterchef|gran-hermano|oscars|grammy)/i.test(location.pathname)}
+ function pollData(){
+  var rows=[],total=0;
+  document.querySelectorAll('main table').forEach(function(t){
+   var heads=Array.from(t.querySelectorAll('th')).map(function(x){return clean(x.textContent).toLowerCase()});
+   if(heads.indexOf('option')<0||!heads.some(function(h){return /votes/.test(h)}))return;
+   t.querySelectorAll('tbody tr').forEach(function(r){
+    var c=r.querySelectorAll('td');if(c.length<4)return;
+    var name=clean((c[1].querySelector('strong')||c[1]).textContent).replace(/^Pictured:\s*/i,'');
+    var votes=parseInt((c[3].textContent||'').replace(/[^\d]/g,''),10)||0;
+    var share=c[4]?clean(c[4].textContent):'';
+    if(name){rows.push({name:name,votes:votes,share:share});total+=votes}
+   });
+  });
+  if(!rows.length){
+   document.querySelectorAll('[class*="poll-option"],.bb-poll-card,.vb-poll-card,.poll-card').forEach(function(card){
+    var t=clean(card.textContent);var m=t.match(/([\d,]+)\s+votes/i);var p=t.match(/(\d+(?:\.\d+)?%)/);
+    var name=clean((card.querySelector('strong,h3,h4')||{}).textContent||'');
+    if(name&&m){var v=parseInt(m[1].replace(/,/g,''),10)||0;rows.push({name:name,votes:v,share:p?p[1]:''});total+=v}
+   });
+  }
+  rows.sort(function(a,b){return b.votes-a.votes});
+  return {leader:rows[0]||null,total:total,options:rows.length};
+ }
+ function glance(){
+  if(!reality())return;
+  document.body.classList.add('vb819-reality');
+  var d=pollData();if(!d.leader)return;
+  var upd=(document.body.textContent.match(/Updated\s+(\d{1,2}\s+\w+\s+\d{4})/)||[])[1]||'';
+  var box=document.querySelector('.vb-glance790,.vb819-glance');
+  if(!box){
+   var cands=Array.from(document.querySelectorAll('main section,main div,main aside')).filter(function(el){
+    var t=clean(el.textContent);return /^at a glance\b/i.test(t)&&t.length<500&&!el.querySelector('table,.bb-profile');
+   }).sort(function(a,b){return clean(a.textContent).length-clean(b.textContent).length});
+   box=cands[0]||null;
+  }
+  if(!box){
+   var h1=document.querySelector('main h1');if(!h1||!h1.parentElement)return;
+   box=document.createElement('div');h1.parentElement.insertBefore(box,h1);
+  }
+  if(box.dataset.vb819glance==='1')return;
+  box.classList.add('vb-glance790','vb819-glance');box.dataset.vb819glance='1';
+  box.innerHTML='<span class="vb-glance790-label">At a glance</span>'
+   +'<span class="vb-glance790-chip">🏆 Leader: <strong></strong></span>'
+   +'<span class="vb-glance790-chip">🗳️ <strong>'+d.leader.votes.toLocaleString('en-IN')+'</strong> Open Poll votes'+(d.leader.share?' · '+d.leader.share:'')+'</span>'
+   +'<span class="vb-glance790-chip">'+d.options+' options</span>'
+   +'<span class="vb-glance790-chip">Total '+d.total.toLocaleString('en-IN')+' votes</span>'
+   +(upd?'<span class="vb-glance790-chip">Updated '+upd+'</span>':'');
+  var strong=box.querySelector('.vb-glance790-chip strong');if(strong)strong.textContent=d.leader.name;
+ }
+ function profiles(){
+  if(!reality())return;
+  document.querySelectorAll('.bb-profile').forEach(function(profile){
+   profile.classList.add('vb819-profile');
+   var cols=profile.querySelector('.bb-profile-cols');
+   var below=Array.from(profile.children).filter(function(el){return el!==cols&&!/^H3$/.test(el.tagName)&&!el.classList.contains('bb-placing')});
+   var belowText=clean(below.map(function(el){return el.textContent}).join(' '));
+   if(belowText.length>=80||profile.querySelector('.vb819-profile-note'))return;
+   var name=clean((profile.querySelector('h3')||{}).textContent).replace(/^\d+\.\s*/,'');
+   var placing=clean((profile.querySelector('.bb-placing')||{}).textContent);
+   var facts=Array.from(profile.querySelectorAll('.bb-fact-row')).slice(0,3).map(function(r){
+    var k=clean((r.querySelector('.bb-fact-k')||{}).textContent),v=clean((r.querySelector('.bb-fact-v')||{}).textContent);
+    return k&&v?k+': '+v:'';
+   }).filter(Boolean);
+   var bits=[placing].concat(facts).filter(Boolean);
+   if(!name||!bits.length)return;
+   var p=document.createElement('p');p.className='vb819-profile-note';
+   p.textContent=name+' — '+bits.join(' · ')+'.';
+   profile.appendChild(p);
+  });
+ }
+ function fix(){try{glance();profiles()}catch(e){}}
+ fix();[500,1800,4000,8000].forEach(function(ms){setTimeout(fix,ms)});
+ document.addEventListener('DOMContentLoaded',fix);
+})();
+/*819 votes uniform name above votes below; QA table -> FAQ accordion*/
+(function(){function run(){if(!document.body.classList.contains('vb819-reality'))return;
+document.querySelectorAll('.bb-vgraph-row').forEach(function(r){if(r.dataset.vb819v)return;r.dataset.vb819v=1;var rank=r.querySelector('.bb-vgraph-rank'),name=r.querySelector('.bb-vgraph-name'),nums=r.querySelector('.bb-vgraph-nums'),track=r.querySelector('.bb-vgraph-track');if(rank&&name&&nums){r.append(rank,name,nums);if(track)r.append(track);}});
+document.querySelectorAll('main table').forEach(function(t){if(t.dataset.vb819qa)return;var th=[].map.call(t.querySelectorAll('thead th,th'),function(x){return x.textContent.trim().toLowerCase()});if(th[0]!=='question'||!(th[1]==='answer'||th[1]==='status'))return;t.dataset.vb819qa=1;var box=document.createElement('div');box.className='vb819-qa';t.querySelectorAll('tbody tr').forEach(function(tr){var td=tr.querySelectorAll('td');if(td.length<2)return;var d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');s.textContent=td[0].textContent.trim();p.innerHTML=td[1].innerHTML;d.append(s,p);box.append(d);});var wrap=t.closest('.vb-table-wrap,figure')||t;wrap.replaceWith(box);});}
+[400,1200,3000,6000].forEach(function(ms){setTimeout(run,ms)});})();
+/*819 Best Duo stray profile + Not-to-confuse cards*/
+(function(){function head(s){var h=s.querySelector('h2,.eyebrow');return h?h.textContent.trim().toLowerCase():''}
+function run(){if(!document.body.classList.contains('vb819-reality'))return;
+var secs=[].slice.call(document.querySelectorAll('main section'));
+var cont=secs.find(function(s){return /contenders|profiles/.test(head(s))});
+secs.forEach(function(s){var t=head(s);
+ if(/best duo/.test(t)){s.querySelectorAll('.bb-profile').forEach(function(p){if(cont&&cont!==s&&!cont.contains(p))cont.appendChild(p);else if(!cont)p.remove();});}
+ if(/not to confuse/.test(t)){s.querySelectorAll('table').forEach(function(tb){if(tb.dataset.vb819nc)return;tb.dataset.vb819nc=1;var cards=document.createElement('div');cards.className='vb819-nc-cards';tb.querySelectorAll('tbody tr').forEach(function(tr){var td=tr.querySelectorAll('td');if(td.length<2)return;var c=document.createElement('div');c.className='vb819-nc-card';c.innerHTML='<strong>'+td[0].innerHTML+'</strong><span>'+td[1].innerHTML+'</span>';cards.appendChild(c);});var wrap=tb.closest('.bb-table-wrap,.vb-table-wrap,figure')||tb;wrap.replaceWith(cards);});}
+});}
+[400,1200,3000,6000].forEach(function(ms){setTimeout(run,ms)});})();
+/* Pack819 Boston/directory: Highlights heading is H3 (not H4) on live
+   directory cards, so Pack810 H4-only code never ran. Robust A-Z:
+   Services/Best for/third point = BOLD heading + bullets in Highlights;
+   Location only Full Details (moved there if missing); Services/Best for
+   duplicates removed from Full Details. */
+(function(){function labelOf(li){var s=li.querySelector(':scope > strong,:scope > b');var t=s?s.textContent:li.textContent;var m=t.trim().replace(/^[^\w]+/,'').match(/^([^:]{2,40}):/);return m?m[1].trim():''}
+function nextList(h){var n=h.nextElementSibling;while(n&&!/^(UL|OL)$/.test(n.tagName)&&!/^H[2-4]$/.test(n.tagName))n=n.nextElementSibling;return n&&/^(UL|OL)$/.test(n.tagName)?n:null}
+function run(){document.querySelectorAll('main h2,main h3,main h4').forEach(function(h){
+if(!/good\s*[—-]?\s*highlights/i.test(h.textContent))return;
+var ul=nextList(h);if(!ul)return;ul.classList.add('vb810-highlights','vb819-highlights');
+/* Full Details list = first list after following Full details heading, before next listing H3 numbered */
+var fd=null,node=h.nextElementSibling;
+while(node&&!(node.tagName==='H3'&&/^\s*\d+[.)]/.test(node.textContent))){if(/^H[2-4]$/.test(node.tagName)&&/full details/i.test(node.textContent)){fd=nextList(node);break}node=node.nextElementSibling}
+var kept=0,locText='';
+[].slice.call(ul.querySelectorAll(':scope > li')).forEach(function(li){
+ var label=labelOf(li);
+ if(/^location$/i.test(label)){locText=li.textContent.replace(/^[^\w]*location\s*:\s*/i,'').trim();li.remove();return}
+ if(kept>=3){li.remove();return}
+ kept++;
+ if(li.dataset.vb819hl){var hd0=li.querySelector('.vb810-hl-heading,.vb819-hl-heading');if(hd0){hd0.style.fontWeight='800'}return}
+ if(!label)label='Highlight';
+ var txt=li.textContent.trim().replace(new RegExp('^[^\\w]*'+label.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\s*:\\s*','i'),'').trim()||label;
+ var items=txt.split(/\s*[,;•]\s*/).map(function(x){return x.trim()}).filter(Boolean);
+ li.dataset.vb819hl='1';li.classList.add('vb810-hl-block','vb819-hl-block');li.innerHTML='';
+ var hd=document.createElement('strong');hd.className='vb810-hl-heading vb819-hl-heading';hd.textContent=label;li.appendChild(hd);
+ var bl=document.createElement('ul');bl.className='vb810-hl-bullets vb819-hl-bullets';
+ items.forEach(function(it){var b=document.createElement('li');b.textContent=it;bl.appendChild(b)});li.appendChild(bl);});
+if(fd){
+ [].slice.call(fd.querySelectorAll(':scope > li')).forEach(function(li){var l=labelOf(li);if(/^(services|best for)$/i.test(l))li.remove()});
+ var hasLoc=[].slice.call(fd.querySelectorAll(':scope > li')).some(function(li){return /^(location|address)$/i.test(labelOf(li))});
+ if(locText&&!hasLoc){var li2=document.createElement('li');li2.innerHTML='<strong>Location:</strong> ';li2.appendChild(document.createTextNode(locText));fd.insertBefore(li2,fd.firstChild)}
+ fd.classList.add('vb819-full-details');
+}})}
+run();[400,1200,3000,6000,10000].forEach(function(t){setTimeout(run,t)})})();
+/* Pack819 Event India: overflow/poll images/card contacts/table containment */
+(function(){if(!location.pathname.includes('event-management-companies-in-india'))return;function run(){document.body.classList.add('vb819-event');
+document.querySelectorAll('main table').forEach(function(t){if(t.closest('.vb819-event-tablewrap'))return;var w=document.createElement('div');w.className='vb819-event-tablewrap';t.parentNode.insertBefore(w,t);w.appendChild(t);});
+document.querySelectorAll('.vb798-card').forEach(function(card){var txt=card.textContent||'';var ph=txt.match(/\+91[\s-]?\d[\d\s-]{7,}\d/)||txt.match(/\b0\d{2,4}[\s-]?\d{6,8}\b/);var mail=card.querySelector('a[href^="mailto:"]');var em=mail?decodeURIComponent(mail.getAttribute('href').slice(7).split('?')[0]):(txt.match(/[\w.+-]+@[\w-]+\.[\w.]+/)||[])[0];var chips=card.querySelector('.vb798-chips');if(!chips)return;chips.querySelectorAll('span').forEach(function(s){var x=s.textContent;if(/Phone: Not publicly listed/.test(x)){if(ph){var a=document.createElement('a');a.href='tel:'+ph[0].replace(/[\s-]/g,'');a.textContent='📞 '+ph[0];s.replaceWith(a)}else s.remove()}else if(/Email: Not publicly listed/.test(x)){if(em&&!/@visitbest\.in$/i.test(em)){var a2=document.createElement('a');a2.href='mailto:'+em;a2.textContent='✉️ '+em;s.replaceWith(a2)}else s.remove()}else if(/Not listed|photo not verified/i.test(x)&&card.querySelector('img'))s.remove();});});
+var poll=document.querySelector('.vb798-poll');if(poll){poll.querySelectorAll('button').forEach(function(b){if(b.querySelector('img'))return;var name=b.textContent.split(' — ')[0].trim();var card=[].slice.call(document.querySelectorAll('.vb798-card')).find(function(c){return c.textContent.includes(name)});var src=card&&card.querySelector('img');if(!src)return;var img=document.createElement('img');img.src=src.currentSrc||src.src;img.alt=name;img.loading='lazy';var span=document.createElement('span');span.textContent=b.textContent;b.textContent='';b.append(img,span);});}
+}[300,1200,3000,6000].forEach(function(t){setTimeout(run,t)});})();
+/*819 event logo + strength/context rows*/(function(){function run(){if(!/event|wedding/.test(location.pathname))return;document.body.classList.add('vb819-eventfamily');document.querySelectorAll('article p,main p,article li,main li').forEach(function(el){var t=el.textContent;if(/Key Strengths|Strength\s*\/\s*Trend|Operational Context/.test(t)){el.classList.add('vb819-fullrow');var p=el.parentElement;if(p)p.classList.add('vb819-stack')}});document.querySelectorAll('.vb798-card,article section,main section').forEach(function(card){var h=card.querySelector('h3');if(!h)return;var img=card.querySelector('img');if(img){img.classList.add('vb819-company-logo');var fig=img.closest('figure')||img;if(fig.parentElement!==card||fig.previousElementSibling!==h)h.after(fig)}else if(/event-management-companies-in-india/.test(location.pathname)&&!card.querySelector('.vb819-nameband')){var b=document.createElement('div');b.className='vb819-nameband';b.textContent=h.textContent.replace(/^#\d+ of 20/,'').trim();h.after(b)}})}[300,1200,3000].forEach(function(ms){setTimeout(run,ms)})})();
+/*819 event final template: poll + early listicle A-Z event/wedding*/
+(function(){function run(){if(!/(event-management|wedding-planners|wedding-venues|wedding-photographers)/.test(location.pathname))return;document.body.classList.add('vb819-eventfamily');
+var main=document.querySelector('article')||document.querySelector('main');if(!main)return;
+var h1=main.querySelector('h1');if(!h1)return;
+var heads=[].slice.call(main.querySelectorAll('h2,h3'));
+var firstList=heads.find(function(h){return /^(rank\s*)?#?\s*1[\.\)\s—-]/i.test(h.textContent.trim())||/detailed reviews|the list|top \d+ .*companies/i.test(h.textContent)&&h.tagName==='H2'});
+var poll=main.querySelector('.vb798-poll,.astro-poll,.vb-poll,[class*="poll"]');
+if(!poll||!/open poll/i.test(poll.textContent)){
+ var names=heads.filter(function(h){return h.tagName==='H3'}).map(function(h){return h.textContent.replace(/^#\d+ of \d+/,'').replace(/^\d+[\.\)]\s*/,'').trim()}).filter(Boolean).slice(0,6);
+ if(names.length>2){poll=document.createElement('section');poll.className='vb819-event-poll';poll.innerHTML='<h2>Open Poll: Which company would you book first?</h2><p>Audience sentiment only, not official votes.</p>'+names.map(function(n,i){return '<button type="button"><span>'+n+'</span></button>'}).join('');}
+}
+var quick=heads.find(function(h){return /quick answer|quick comparison|at a glance/i.test(h.textContent)});
+function block(h){return h?(h.closest('section')||h):null}
+var intro=[].slice.call(main.children).find(function(el){return el.tagName==='P'&&el.textContent.trim().length>60});
+var meta=[].slice.call(main.querySelectorAll('*')).find(function(el){return el.children.length<4&&/min read|updated/i.test(el.textContent)&&el.textContent.length<160});
+var crumb=main.querySelector('.breadcrumbs,.breadcrumb,nav[aria-label="breadcrumb"]');
+var guide=heads.find(function(h){return /in this guide/i.test(h.textContent)});
+var seq=[h1,intro,meta,crumb,block(guide),poll,block(quick),firstList].filter(Boolean);
+var anchor=main.firstElementChild;seq.forEach(function(el){if(el!==anchor)main.insertBefore(el,anchor);anchor=el.nextElementSibling});
+/* poll logo-size images from matching cards/headings */
+if(poll){poll.querySelectorAll('button').forEach(function(b){if(b.querySelector('img'))return;var name=b.textContent.split(' — ')[0].trim();var h=heads.find(function(x){return x.textContent.includes(name)});var scope=h&&(h.closest('section')||h.parentElement);var src=scope&&scope.querySelector('img');if(src){var img=document.createElement('img');img.src=src.currentSrc||src.src;img.alt=name;img.loading='lazy';b.prepend(img)}})}
+}[400,1500,3500,7000].forEach(function(t){setTimeout(run,t)})})();
+/*819 event restructure: FAQ accordion, one poll top, dedupe, images 20/20*/
+(function(){function run(){if(!/(event-management|wedding-planners|wedding-venues|wedding-photographers)/.test(location.pathname))return;document.body.classList.add('vb819-eventfamily');
+var main=document.querySelector('article')||document.querySelector('main');if(!main)return;
+/* FAQ table -> accordion (Question/Answer header or FAQ-context table) */
+main.querySelectorAll('table').forEach(function(t){if(t.dataset.vb819faq)return;var th=[].map.call(t.querySelectorAll('th'),function(x){return x.textContent.trim().toLowerCase()});var prev=t.previousElementSibling,ctx='';for(var i=0;i<4&&prev;i++){ctx+=' '+prev.textContent;prev=prev.previousElementSibling}var isFaq=(th[0]==='question'&&(th[1]==='answer'||th[1]==='status'))||/frequently asked|faqs?\b/i.test(ctx);if(!isFaq)return;t.dataset.vb819faq=1;var box=document.createElement('div');box.className='vb819-faq';t.querySelectorAll('tbody tr').forEach(function(tr){var td=tr.querySelectorAll('td');if(td.length<2)return;var d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('div');s.textContent=td[0].textContent.trim();p.innerHTML=td[1].innerHTML;d.append(s,p);box.append(d)});(t.closest('.vb819-event-tablewrap,.vb-table-wrap,figure')||t).replaceWith(box)});
+/* FAQ heading+pairs -> accordion */
+[].slice.call(main.querySelectorAll('h3')).forEach(function(h){if(h.dataset.vb819faq||!/^\d+[\.\)]\s+.*\?$/.test(h.textContent.trim()))return;var p=h.nextElementSibling;if(!p||p.tagName!=='P')return;h.dataset.vb819faq=1;var d=document.createElement('details');d.className='vb819-faq-item';var s=document.createElement('summary');s.textContent=h.textContent.trim();var body=document.createElement('div');body.innerHTML=p.innerHTML;d.append(s,body);h.replaceWith(d);p.remove()});
+/* one poll only, at top (after guide/breadcrumb/intro) */
+var polls=[].slice.call(main.querySelectorAll('.vb798-poll,.vb819-event-poll,.astro-poll,.vb-poll')).filter(function(p){return /open poll/i.test(p.textContent)});
+polls.slice(1).forEach(function(p){p.remove()});
+if(polls[0]){var h1=main.querySelector('h1');var guide=[].slice.call(main.querySelectorAll('h2,h3')).find(function(h){return /in this guide/i.test(h.textContent)});var anchor=(guide&&(guide.closest('section')||guide))||h1;if(anchor&&polls[0].previousElementSibling!==anchor)anchor.after(polls[0])}
+/* duplicacy: Additional Details contact-repeat block, duplicate H2 sections, duplicate tables/cards, note cards */
+[].slice.call(main.querySelectorAll('h2')).forEach(function(h){if(/^additional details$/i.test(h.textContent.trim())){var el=h;while(el){var nx=el.nextElementSibling;var stop=nx&&nx.tagName==='H2';el.remove();if(stop||!nx)break;el=nx}}});
+var seenH={};[].slice.call(main.querySelectorAll('h2')).forEach(function(h){var k=h.textContent.trim().toLowerCase().replace(/\s+/g,' ');if(!k)return;if(seenH[k]){var sec=h.closest('section');if(sec&&sec!==main)sec.remove();else h.remove()}else seenH[k]=1});
+var seenT={};main.querySelectorAll('table').forEach(function(t){var k=t.textContent.trim().replace(/\s+/g,' ').slice(0,400);if(seenT[k]){(t.closest('.vb819-event-tablewrap,.vb-table-wrap,figure')||t).remove()}else seenT[k]=1});
+var seenC={};main.querySelectorAll('.vb798-card').forEach(function(c){var h=c.querySelector('h3');if(!h)return;var k=h.textContent.trim().toLowerCase().replace(/^#\d+ of \d+/,'');if(seenC[k])c.remove();else seenC[k]=1});
+main.querySelectorAll('.vb798-notes,.vb-note,.vb-notes,[class*="did-you-know"],[class*="quick-tip"],[class*="watch-out"],[class*="editor-note"]').forEach(function(n){n.remove()});
+/* Event India images 20/20: 17 real official + 3 honest name-band; missing profiles inserted in rank order */
+if(/event-management-companies-in-india/.test(location.pathname)){
+var names=['Wizcraft International Entertainment','Percept Limited','70 EMG','Touchwood Entertainment','AUM Event','LSD Events','Inventum Events','Showhouse Events','Alchemist Live','Vibgyor','Shaadi Squad','Motwane','Showmakerz','Marry Me','Craftworld Events','ICE India','Pegasus Events','Wedding Design Company','Magic Lights','Platinum World'];
+function findH(n){return [].slice.call(main.querySelectorAll('h3')).find(function(h){return h.textContent.toLowerCase().includes(n.toLowerCase())})}
+names.forEach(function(n,i){var h=findH(n);if(!h){var card=document.createElement('section');card.className='vb798-card vb819-stub-card';card.innerHTML='<h3><span class="vb798-rank">#'+(i+1)+' of 20</span>'+n+'</h3><div class="vb819-nameband">'+n+'</div>';var next=null;for(var j=i+1;j<names.length;j++){next=findH(names[j]);if(next)break}if(next){var nc=next.closest('.vb798-card,section')||next;nc.parentNode.insertBefore(card,nc)}else main.appendChild(card);return}
+var scope=h.closest('.vb798-card,section')||h.parentElement;var hasImg=scope&&scope.querySelector('img');if(!hasImg&&!(scope&&scope.querySelector('.vb819-nameband'))){var b=document.createElement('div');b.className='vb819-nameband';b.textContent=n;h.after(b)}});
+}
+}[500,1800,4000,8000].forEach(function(t){setTimeout(run,t)})})();
+/*819 event fields image-first + uniform header/logo*/
+(function(){function header(){document.querySelectorAll('header.site-header,header').forEach(function(h){var b=h.querySelector('a.brand,a[href="/"]');if(!b||b.closest('nav'))return;b.classList.add('brand','vb819-brand');var img=b.querySelector('img');if(!img){img=document.createElement('img');b.prepend(img)}img.className='brand-logo';img.src='/logo-horizontal.svg';img.alt='VisitBest';img.width=172;img.height=48;var sp=b.querySelector('span');if(!sp){sp=document.createElement('span');b.append(sp)}sp.textContent='Explore best in India';[].slice.call(b.childNodes).forEach(function(n){if(n.nodeType===3&&n.textContent.trim())n.remove()})})}
+function eventFields(){if(!/(event-management|wedding-planners|wedding-venues|wedding-photographers)/.test(location.pathname))return;var main=document.querySelector('main')||document.body;
+ /* harvest contacts from Additional Details by address before dedupe removes it */
+ var contacts=[];var add=[].slice.call(main.querySelectorAll('h2,h3')).find(function(h){return /additional details/i.test(h.textContent)});if(add){var txt='';var el=add.nextElementSibling;while(el&&!/^H[12]$/.test(el.tagName)){txt+='\n'+el.textContent;el=el.nextElementSibling}txt.split(/Official Phone:/).slice(1).forEach(function(c){var ph=(c.match(/\+?\d[\d\s-]{8,}\d/)||[])[0]||'';var em=(c.match(/[\w.+-]+@[\w-]+\.[\w.]+/)||[])[0]||'';var ad=(c.split(/Published Address:/)[1]||'').trim().replace(/\s+/g,' ');contacts.push({ph:ph.trim(),em:em,ad:ad})})}
+ var labels=[['Best suited for',/best suited for/i],['Core services',/core services/i],['Pricing model',/pricing model/i],['Branch presence',/branch presence/i],['Official phone',/official phone/i],['Official email address',/official email/i],['Key strength points',/key strengths?|strength\s*\/\s*trend/i],['Operational context',/operational context/i]];
+ main.querySelectorAll('h3').forEach(function(h){if(h.dataset.vb819fields||/frequently|^\d+\./.test(h.textContent.trim()))return;var seg=[],el=h.nextElementSibling;while(el&&!/^H[23]$/.test(el.tagName)){seg.push(el);el=el.nextElementSibling}var has=labels.some(function(l){return seg.some(function(e){return l[1].test(e.textContent)})});if(!has)return;h.dataset.vb819fields=1;
+  var media=seg.find(function(e){return e.querySelector&&e.querySelector('img')})||seg.find(function(e){return e.classList&&e.classList.contains('vb819-nameband')});
+  var addrEl=seg.find(function(e){return /published address/i.test(e.textContent)});var addr=addrEl?addrEl.textContent.split(/Published Address:/i)[1].trim().replace(/\s+/g,' '):'';
+  var contact=contacts.find(function(c){return addr&&c.ad&&(c.ad.indexOf(addr.slice(0,28))>-1||addr.indexOf(c.ad.slice(0,28))>-1)});
+  var box=document.createElement('div');box.className='vb819-event-fields';
+  labels.forEach(function(l){var src=seg.find(function(e){return l[1].test(e.textContent)&&e!==media});var val='';if(src){val=src.textContent.replace(/^[^:]*:/,'').trim()}if(!val&&contact&&l[0]==='Official phone')val=contact.ph;if(!val&&contact&&l[0]==='Official email address')val=contact.em;if(!val)return;var row=document.createElement('div');row.className='vb819-field-row';var b=document.createElement('strong');b.textContent=l[0];var s=document.createElement('span');s.textContent=val;row.append(b,s);box.append(row);if(src&&!/published address/i.test(src.textContent))src.remove()});
+  if(media)h.after(media);(media||h).after(box)})}
+function run(){header();eventFields()}[10,400,1500,3500].forEach(function(ms){setTimeout(run,ms)})})();
+/* Pack819 content improvement traffic-first: generic/irrelevant content hatao, labels English, cat photos, dek complete */
+(function(){function run(){var main=document.querySelector('main')||document.body;var path=location.pathname;
+ /* dek ellipsis -> complete sentence from first prose para */
+ main.querySelectorAll('.article-dek,[class*="dek"]').forEach(function(d){if(/…|\.\.\./.test(d.textContent)){var p=[...main.querySelectorAll('p')].find(function(x){return x.textContent.trim().length>120&&!d.contains(x)});if(p){var s=p.textContent.trim().match(/[^.!?]+[.!?]/g);if(s)d.textContent=s.slice(0,2).join(' ').trim()}}});
+ /* generic How to choose price/location -> page-specific top3, move end */
+ main.querySelectorAll('h2').forEach(function(h){if(!/how to choose in 60 seconds/i.test(h.textContent))return;var seg=[h],el=h.nextElementSibling;while(el&&el.tagName!=='H2'){seg.push(el);el=el.nextElementSibling}
+  var names=[...main.querySelectorAll('h2,h3')].map(function(x){return x.textContent.replace(/^\d+\.\s*/,'').trim()}).filter(function(t){return t&&!/how to|quick|open poll|frequently|in this|the \d+|company profiles|brands in detail/i.test(t)}).slice(0,3);
+  seg.forEach(function(e){e.querySelectorAll&&e.querySelectorAll('p').forEach(function(p){if(/verify price|budget and location|budget, date or area/i.test(p.textContent))p.textContent='Compare the full profile below — what it is known for, where it is based, and the latest developments — before you decide.'})});
+  var wrap=document.createElement('section');wrap.className='vb819-choose-end';seg.forEach(function(e){wrap.append(e)});main.append(wrap)});
+ /* irrelevant business CTA on non-directory traffic pages */
+ if(/cat-breeds|pharma|anime|species|pets|actresses|actors/.test(path)){main.querySelectorAll('h2').forEach(function(h){if(/run a business in this list|do this|watch out for/i.test(h.textContent)){var el=h;while(el&&!(el!==h&&el.tagName==='H2')){var n=el.nextElementSibling;el.remove();el=n}}});
+  main.querySelectorAll('p').forEach(function(p){if(/skip the guesswork/i.test(p.textContent))p.remove()})}
+ /* Hinglish label map (cat/species) */
+ var map=[[/\bSwabhav\b/g,'Temperament'],[/\bLamba ghana\b/g,'Long, dense'],[/\bChhota ghana\b/g,'Short, dense'],[/\bChhota neela-grey\b/g,'Short, blue-grey'],[/\bChhota ticked\b/g,'Short, ticked'],[/\bChhota, chitkabra\b/g,'Short, spotted'],[/\bLamba\b/g,'Long'],[/\bChhota\b/g,'Short'],[/\bShant, godi-pasand\b/g,'Calm, lap-loving'],[/\bBaatuni, chipku\b/g,'Talkative, clingy'],[/\bShant, independent\b/g,'Calm, independent'],[/\bBohot active\b/g,'Very active'],[/\bChipku, garam-pasand\b/g,'Clingy, warmth-loving'],[/\bShant, mudhe kaan\b/g,'Calm, folded ears'],[/\bSharmili, wafadar\b/g,'Shy, loyal'],[/\bIndependent, mazboot\b/g,'Independent, sturdy'],[/\bNaram, samajhdar\b/g,'Gentle, intelligent'],[/\bSamajhdar, sehatmand\b/g,'Smart, hardy'],[/\bBahut kam\b/g,'Very low'],[/\bKam\b/g,'Low'],[/Top 13 Cat Breeds/g,'Top 14 Cat Breeds']];
+ if(/cat-breeds|species|pets/.test(path)){var w=document.createTreeWalker(main,NodeFilter.SHOW_TEXT);var nodes=[];while(w.nextNode())nodes.push(w.currentNode);nodes.forEach(function(n){var t=n.nodeValue;map.forEach(function(m){t=t.replace(m[0],m[1])});n.nodeValue=t})}
+ /* cat missing real photos 7/7 staged assets */
+ if(/cat-breeds/.test(path)){var cats={'Siamese':'siamese','British Shorthair':'british-shorthair','Bengal':'bengal','Russian Blue':'russian-blue','Abyssinian':'abyssinian','American Shorthair':'american-shorthair','Indian Indie':'indian-indie'};
+  Object.keys(cats).forEach(function(name){main.querySelectorAll('h2').forEach(function(h){if(h.textContent.replace(/^\d+\.\s*/,'').trim()!==name)return;var seg=[],el=h.nextElementSibling;while(el&&el.tagName!=='H2'){seg.push(el);el=el.nextElementSibling}
+   if(!seg.some(function(e){return e.querySelector&&e.querySelector('img')})){var img=document.createElement('img');img.src='/assets/cat-breeds/'+cats[name]+'.webp';img.alt=name+' cat';img.loading='lazy';img.className='vb819-cat-photo';h.after(img);
+    seg.forEach(function(e){if(e.textContent.trim().length<=name.length+3&&/^[A-Z]{1,2}/.test(e.textContent.trim()))e.remove()})}})})}
+}
+[10,500,1800].forEach(function(ms){setTimeout(run,ms)})})();
+/*819b Boston screenshot: Services ONLY Highlights; Full Details simple bullets, no pills (late, after chip transforms)*/
+(function(){function lab(el){var t=(el.textContent||'').trim().replace(/^[^A-Za-z]+/,'');var m=t.match(/^(services|best for|location|address|founded|phone|email|website|rating)\s*:/i);return m?m[1].toLowerCase():''}
+function run(){document.querySelectorAll('main h2,main h3,main h4').forEach(function(h){if(!/full details/i.test(h.textContent))return;
+var seg=[],n=h.nextElementSibling;while(n&&!/^H[2-4]$/.test(n.tagName)){seg.push(n);n=n.nextElementSibling}
+seg.forEach(function(el){el.classList&&el.classList.add('vb819-fd-simple');
+ /* remove Services/Best-for at any level: li, chip, pill, row */
+ el.querySelectorAll&&el.querySelectorAll('li,div,span,p').forEach(function(x){var l=lab(x);if((l==='services'||l==='best for')&&x.children.length<6&&!/founded\s*:|address\s*:|phone\s*:/i.test(x.textContent))x.remove()});
+ if(lab(el)==='services'||lab(el)==='best for')el.remove();
+ /* strip pill/chip classes so simple bullet CSS wins */
+ el.querySelectorAll&&el.querySelectorAll('*').forEach(function(x){if(x.className&&typeof x.className==='string')x.className=x.className.replace(/\b\w*(chip|pill|meta-tag|tag)\w*\b/gi,'').trim()});
+});});}
+[10,600,2000,5000,9000,14000].forEach(function(t){setTimeout(run,t)});document.addEventListener('DOMContentLoaded',run)})();
+/*819c ALL templates: duplicate labelled point one place only; simple bullets*/
+(function(){function norm(s){return s.toLowerCase().replace(/[^a-z ]/g,' ').replace(/\s+/g,' ').trim()}
+function labelOf(el){var t=el.textContent.trim();var m=t.match(/^([A-Za-z][A-Za-z /&-]{2,32})\s*[:\-–]/);return m?norm(m[1]):''}
+function run(){document.querySelectorAll('main h2,main h3').forEach(function(h){if(h.dataset.vb819all)return;var seg=[],el=h.nextElementSibling;while(el&&!/^H[23]$/.test(el.tagName)){seg.push(el);el=el.nextElementSibling}
+var seen={};seg.forEach(function(e){e.querySelectorAll&&e.querySelectorAll('li').forEach(function(li){li.classList.add('vb819-simple-li');li.querySelectorAll('[class*="chip"],[class*="pill"],[class*="tag"]').forEach(function(c){c.classList.add('vb819-simple-li')});
+var lab=labelOf(li);if(!lab)return;var key=lab+'|'+norm(li.textContent).slice(0,120);if(seen[key])li.remove();else seen[key]=1})})})}
+[600,2500,6000,12000].forEach(function(t){setTimeout(run,t)})})();
+/*819d content: generic Booking/Before duplicate -> company-specific info from existing profile data only; no invented facts*/
+(function(){function txt(el){return (el&&el.textContent||'').replace(/\s+/g,' ').trim()}
+function field(scope,labels){var out='';scope.querySelectorAll('li,p,div,span,td').forEach(function(e){if(out||e.children.length>4)return;var t=txt(e);labels.forEach(function(l){var m=t.match(new RegExp('^[^A-Za-z]*'+l+'\\s*[:\\-]\\s*(.{3,160})$','i'));if(m&&!out)out=m[1].replace(/\s+(Services|Best for|Location|Founded|Phone|Email|Website)\s*:.*$/i,'').trim()})});return out}
+function run(){var heads=[].slice.call(document.querySelectorAll('main h2,main h3,main h4,main h5'));
+heads.forEach(function(h){if(h.dataset.vb819d)return;var ht=txt(h);
+if(!/^(booking process|before booking|hiring process|before hiring|admission process|before admission|consultation process|engagement process|application process)/i.test(ht))return;
+h.dataset.vb819d=1;
+var seg=[],el=h.nextElementSibling;while(el&&!/^H[2-5]$/.test(el.tagName)){seg.push(el);el=el.nextElementSibling}
+/* listing scope: nearest section/article/li ancestor, else text between numbered headings */
+var scope=h.closest('section,article,li')||document.querySelector('main');if(!scope)return;
+var name='';var prev=heads.filter(function(x){return x.compareDocumentPosition(h)&Node.DOCUMENT_POSITION_FOLLOWING});
+for(var i=prev.length-1;i>=0;i--){var m=txt(prev[i]).match(/^(?:#?\d+[.)]?\s*)([A-Z][^:]{2,70})$/);if(m&&!/good|full details|quick|how to|booking|before/i.test(m[1])){name=m[1].trim();break}}
+var services=field(scope,['Services','Core services']),best=field(scope,['Best for','Best suited for']),loc=field(scope,['Location','Address','Headquarters','Branch presence']),founded=field(scope,['Founded','Established']),rating=field(scope,['Rating','Reviews']),price=field(scope,['Pricing model','Pricing','Price range','Fees']);
+var bits=[];if(services)bits.push('services listed for '+(name||'this provider')+' are '+services.replace(/\.$/,''));
+if(best)bits.push('it is positioned as best for '+best.replace(/\.$/,'').toLowerCase());
+if(loc)bits.push('its listed location is '+loc.replace(/\.$/,''));
+if(founded)bits.push('the profile lists it as founded in '+founded.replace(/\.$/,''));
+if(rating)bits.push('the listed rating is '+rating.replace(/\.$/,''));
+if(price)bits.push('its pricing model is listed as '+price.replace(/\.$/,'').toLowerCase());
+seg.forEach(function(e){e.remove()});
+if(!bits.length){h.remove();return}
+h.textContent=(name?name+' — what to know':'What to know');
+var p=document.createElement('p');p.className='vb819-company-info';
+p.textContent='Based on the verified profile information on this page, '+bits.join('; ')+'. Confirm current availability, scope and total cost directly with '+(name||'the provider')+' before you commit.';
+h.after(p)})}
+[300,1500,4000,9000].forEach(function(t){setTimeout(run,t)});document.addEventListener('DOMContentLoaded',run)})();
+/* Pack 825 delta — corrected replacement for 819d. Append AFTER the
+   819-824 union site.js; bump the asset version to ?v=825.
+   Fixes vs 819d:
+   - Scope is ONLY the segment between numbered listing headings
+     (never closest section/article/li, never whole <main>: segment
+     scoping stays correct even if a template stops wrapping each
+     listing in its own section, where 819d's scope would fall back
+     to a shared ancestor and read the FIRST listing's fields).
+   - Live process/before blocks are <p><strong>Label:</strong> ...</p>,
+     not headings, so 819d matched nothing. This handles the p-label
+     form, the heading form, and supersedes 819d output
+     ("Name — what to know" + p.vb819-company-info) by recomputing
+     from the listing's own segment and restoring the vertical label.
+   - Existing label wording is preserved verbatim (Booking/Before
+     booking, Hiring only where the page already says it, Admission,
+     Consultation, Engagement, Application). Nothing invented.
+   - Fields come only from the listing's own segment: Services/Core
+     services, Best for/Best suited for (Key point fallback), Location/
+     Address/HQ/Area, Founded, Rating, Pricing. "Not publicly listed"
+     values are dropped. No usable own data (or composed text would
+     duplicate another listing's) -> generic block removed, no filler.
+   - Dedupe: Services/Best-for removed from Full Details when they
+     already sit in Good Highlights; labelled Location/Area outside
+     Full Details removed when Full Details carries the address;
+     an Additional Details contact block duplicating Full Details
+     contacts is removed.
+   - Poll / Live Fan Debate elements are never touched.
+   Idempotent via data-vb825; also stamps data-vb819d on heading-form
+   blocks so a later 819d timer cannot re-transform them.
+   USA GUARD (coordination 2 Jan 2027): USA pages are Pack 826 scope
+   (USA chat, own card style, sequences after 825) — this delta
+   SKIPS them entirely. Guard = path matching any of:
+     - "-in-usa" / "-in-america" slug segment (digital/SEO/AI and
+       other -in-usa pages, e.g. best-digital-marketing-agency-in-usa)
+     - moving-companies / moving-company city pages
+       (e.g. best-moving-companies-in-boston)
+     - solar-companies / solar-installers city pages
+   Boston is bug-test evidence only, not an 825 fix target.
+   GUARD UPDATE (826 staged): run() also returns immediately if
+   document.querySelector('[data-vb826]') — 826 stamps its USA cards
+   server-side; without this, 825 rewrote/removed 826's unique
+   process blocks on USA city pages the path guard misses (20 -> 5).
+   Sequence: 822 -> 824 -> 825 (guard) -> 826 apply-826.py. */
+(function () {
+  var PROC = /^(booking process|before booking(?: your appointment| your consultation)?|hiring process|before hiring|admission process|before admission|consultation process|engagement process|before engaging|application process|before applying)\s*:/i;
+  var GENERIC_PHRASE = /in this category, a sound process/i;
+  var SECTION_HEAD = /quick comparison|by requirement|detailed .*profiles|pricing framework|how we (selected|chose)|hubs?$|faqs?$|frequently asked|comparison table|in this guide|quick answer|how to choose|related|more guides/i;
+
+  function txt(el) { return (el && el.textContent || '').replace(/\s+/g, ' ').trim(); }
+  function norm(s) { return s.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim(); }
+  function cap(s, n) {
+    s = s.replace(/\s+/g, ' ').trim().replace(/\.$/, '');
+    if (s.length <= n) return s;
+    var cut = s.slice(0, n), sp = cut.lastIndexOf(' ');
+    return (sp > 40 ? cut.slice(0, sp) : cut).replace(/[,;:]$/, '') + '…';
+  }
+  function usable(v) { return v && !/not publicly listed|not listed|^n\/?a$/i.test(v) ? v : ''; }
+  function inPoll(el) { return !!(el.closest && el.closest('.vb-poll,[class*="poll"],[id*="poll"],[class*="debate"],[id*="debate"]')); }
+  function after(a, b) { return !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING); } /* b after a */
+
+  function labelOf(el) {
+    var m = txt(el).match(/^[^A-Za-z]*([A-Za-z][A-Za-z /&-]{1,30}?)\s*[:\-–]\s*(.+)$/);
+    return m ? { label: m[1].trim().toLowerCase(), value: m[2].trim() } : null;
+  }
+
+  /* Listing segments: numbered heading -> next numbered heading or
+     next H2 / closing-section heading, whichever comes first. */
+  function segments(main) {
+    var heads = [].slice.call(main.querySelectorAll('h2,h3'));
+    var numbered = heads.filter(function (h) {
+      return /^\d+[.)]\s+\S/.test(txt(h)) && !SECTION_HEAD.test(txt(h)) && !inPoll(h);
+    });
+    return numbered.map(function (h) {
+      var name = txt(h).replace(/^\d+[.)]\s*/, '').trim();
+      var boundary = null;
+      heads.forEach(function (x) {
+        if (x === h || boundary || !after(h, x)) return;
+        if (numbered.indexOf(x) >= 0 || x.tagName === 'H2' || SECTION_HEAD.test(txt(x))) boundary = x;
+      });
+      function inside(el) {
+        return el !== h && after(h, el) && (!boundary || after(el, boundary)) && !inPoll(el) && !el.closest('table');
+      }
+      var els = [].slice.call(main.querySelectorAll('p,li,div,span,blockquote,h4,h5,ul'))
+        .filter(inside);
+      return { head: h, name: name, boundary: boundary, els: els, inside: inside };
+    }).filter(function (s) {
+      /* Act only on real listings: a process block, Good Highlights or
+         Full Details inside the segment. */
+      return s.els.some(function (e) {
+        return (e.className && /\bvb819-company-info\b/.test(e.className)) ||
+          PROC.test(txt(e)) && (e.tagName === 'P' || /^H[45]$/.test(e.tagName)) ||
+          (e.className && /\bvb-good\b/.test(e.className)) ||
+          (/^H[45]$/.test(e.tagName) && /^full details/i.test(txt(e)));
+      });
+    });
+  }
+
+  function field(seg, labels) {
+    var out = '';
+    seg.els.forEach(function (e) {
+      if (out || !/^(LI|P|SPAN|DIV)$/.test(e.tagName) || e.children.length > 4) return;
+      if (e.className && /\bvb-good\b/.test(e.className)) return;
+      var l = labelOf(e);
+      if (l && labels.indexOf(l.label) >= 0) out = usable(l.value);
+    });
+    return out;
+  }
+
+  function ownFields(seg) {
+    var services = field(seg, ['services', 'core services', 'services in detail']);
+    if (services) services = services.replace(new RegExp('^' + seg.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s+offers\\s+', 'i'), '');
+    var best = field(seg, ['best for', 'best suited for']);
+    var keyPoint = '';
+    if (!best) {
+      var bq = seg.els.filter(function (e) { return e.tagName === 'BLOCKQUOTE'; })[0];
+      if (bq) keyPoint = usable(txt(bq).replace(/^key point\s*:\s*/i, ''));
+    }
+    var loc = field(seg, ['location', 'hq', 'headquarters', 'area', 'locality', 'branch presence']) ||
+              field(seg, ['address']);
+    var founded = field(seg, ['founded', 'established']);
+    if (!founded) {
+      var m = seg.els.map(txt).join(' ').match(/\bfounded(?: in)?\s+((?:19|20)\d{2})\b/i);
+      if (m) founded = m[1];
+    }
+    var rating = field(seg, ['rating', 'reviews']);
+    var price = field(seg, ['price/fees', 'price / fees', 'price / min budget', 'pricing model', 'pricing', 'price range', 'fees']);
+    return { services: services, best: best, keyPoint: keyPoint, loc: loc, founded: founded, rating: rating, price: price };
+  }
+
+  function bitsFor(kind, f, bothKinds) {
+    var bits = [];
+    if (kind === 'process' || !bothKinds) {
+      if (f.services) bits.push('the listed services are ' + cap(f.services, 150));
+      if (f.best) bits.push('it is listed as best for ' + cap(f.best.replace(/\.$/, '').toLowerCase(), 130));
+      else if (f.keyPoint) bits.push('its key point on this page is ' + cap(f.keyPoint.replace(/\.$/, '').toLowerCase(), 130));
+    }
+    if (kind === 'before' || !bothKinds) {
+      if (f.founded) bits.push('it was founded in ' + cap(f.founded, 40));
+      if (f.rating) bits.push('the listed rating is ' + cap(f.rating, 60));
+      if (f.price) bits.push('listed pricing is ' + cap(f.price, 130));
+      if (f.loc && bits.length < 2) bits.push('its listed location is ' + cap(f.loc, 80));
+    }
+    return bits;
+  }
+
+  /* Vertical label to restore when 819d already replaced the heading
+     with "Name — what to know" (mirrors the Pack 771 slug mapping;
+     only used for that supersede case, never to rename live labels). */
+  function slugLabel() {
+    var s = location.pathname;
+    if (/astrolog/.test(s)) return 'Consultation process';
+    if (/coaching|ielts|schools|colleges|institutes|academy|tuition/.test(s)) return 'Admission process';
+    if (/immigration/.test(s)) return 'Application process';
+    if (/law-firms|advocates|lawyers|legal/.test(s)) return 'Engagement process';
+    if (/seo|digital-marketing|marketing-agenc|advertising|branding-agenc|app-development|software|web-development|website-development|it-staffing|staff-augmentation|chatbot|ar-vr|development-companies|technology-companies|it-companies|recruitment/.test(s)) return 'Hiring process';
+    return 'Booking process';
+  }
+
+  function dedupe(seg) {
+    var fullHead = seg.els.filter(function (e) {
+      return /^H[45]$/.test(e.tagName) && /^full details/i.test(txt(e));
+    })[0];
+    if (!fullHead) return;
+    var nextH4 = null;
+    seg.els.forEach(function (e) {
+      if (!nextH4 && /^H[45]$/.test(e.tagName) && e !== fullHead && after(fullHead, e)) nextH4 = e;
+    });
+    function inFull(e) { return after(fullHead, e) && (!nextH4 || after(e, nextH4)); }
+    var outsideLabels = {}, fullHasAddress = false;
+    seg.els.forEach(function (e) {
+      if (e.tagName !== 'LI') return;
+      var l = labelOf(e); if (!l) return;
+      if (inFull(e)) { if (/^(address|hq|headquarters|location|area)$/.test(l.label)) fullHasAddress = true; }
+      else outsideLabels[l.label] = 1;
+    });
+    seg.els.forEach(function (e) {
+      if (e.tagName !== 'LI' || inPoll(e)) return;
+      var l = labelOf(e); if (!l) return;
+      if (inFull(e) && /^(services|core services|best for|best suited for)$/.test(l.label) && outsideLabels[l.label]) e.remove();
+      else if (!inFull(e) && /^(location|area)$/.test(l.label) && fullHasAddress) e.remove();
+    });
+    /* Additional Details contact block duplicating Full Details. */
+    var addHead = seg.els.filter(function (e) {
+      return /^H[345]$/.test(e.tagName) && /^additional details/i.test(txt(e));
+    })[0];
+    if (addHead) {
+      var addNext = null;
+      seg.els.forEach(function (e) {
+        if (!addNext && /^H[345]$/.test(e.tagName) && e !== addHead && after(addHead, e)) addNext = e;
+      });
+      var block = seg.els.filter(function (e) { return after(addHead, e) && (!addNext || after(e, addNext)); });
+      var blockContacts = /(phone|email|website|whatsapp)\s*:/i.test(block.map(txt).join(' '));
+      var outsideContacts = /(phone|email|website|whatsapp)\s*:/i.test(
+        seg.els.filter(function (e) { return block.indexOf(e) < 0 && e !== addHead; }).map(txt).join(' '));
+      if (blockContacts && outsideContacts) {
+        block.forEach(function (e) { if (block.indexOf(e.parentElement) < 0) e.remove(); });
+        addHead.remove();
+      }
+    }
+  }
+
+  var USA_GUARD = /-in-(usa|america)(\/|-|$)|moving-compan|solar-(companies|installers)/i;
+  function run() {
+    if (USA_GUARD.test(location.pathname)) return; /* Pack 826 scope */
+    if (document.querySelector('[data-vb826]')) return; /* Pack 826 scope */
+    var main = document.querySelector('main');
+    if (!main) return;
+    var segs = segments(main);
+
+    /* Collect process/before blocks per segment first, so generic
+       (name-normalised duplicate) detection sees the whole page. */
+    var jobs = [];
+    segs.forEach(function (seg) {
+      seg.els.forEach(function (e) {
+        if (e.dataset && e.dataset.vb825) return;
+        var t = txt(e);
+        if (e.tagName === 'P' && e.className && /\bvb819-company-info\b/.test(e.className)) {
+          jobs.push({ seg: seg, el: e, form: '819d', label: slugLabel(), kind: 'process', text: t });
+        } else if (e.tagName === 'P' && PROC.test(t) && e.children.length < 6) {
+          var lab = t.match(PROC)[1];
+          jobs.push({ seg: seg, el: e, form: 'p', label: lab, kind: /^before/i.test(lab) ? 'before' : 'process', text: t });
+        } else if (/^H[45]$/.test(e.tagName) && PROC.test(t + ':')) {
+          jobs.push({ seg: seg, el: e, form: 'heading', label: t.replace(/:$/, ''), kind: /^before/i.test(t) ? 'before' : 'process', text: t });
+        }
+      });
+    });
+
+    var counts = {};
+    jobs.forEach(function (j) {
+      var key = norm(j.text.split(seg_name(j.seg)).join(' '));
+      j.key = key; counts[key] = (counts[key] || 0) + 1;
+    });
+    function seg_name(seg) { return seg.name; }
+
+    var seenBits = {};
+    segs.forEach(function (seg) {
+      var mine = jobs.filter(function (j) { return j.seg === seg; });
+      var bothKinds = mine.some(function (j) { return j.kind === 'process'; }) &&
+                      mine.some(function (j) { return j.kind === 'before'; });
+      var f = null;
+      mine.forEach(function (j) {
+        var generic = j.form !== 'p' || counts[j.key] >= 2 || GENERIC_PHRASE.test(j.text);
+        if (!generic) return; /* unique, listing-specific text: keep */
+        if (!f) f = ownFields(seg);
+        var bits = bitsFor(j.kind, f, bothKinds);
+        var thin = !bits.length || (bits.length === 1 && bits[0].length < 45);
+        var dupKey = norm(bits.join('; '));
+        if (thin || seenBits[dupKey]) {
+          /* No usable own data, or the composed text would repeat
+             another listing's: remove the generic block only. */
+          if (j.form === 'heading') {
+            removeHeadingBlock(seg, j.el);
+          } else {
+            if (j.form === '819d') remove819dHeading(seg, j.el);
+            j.el.remove();
+          }
+          return;
+        }
+        seenBits[dupKey] = 1;
+        var sentence = 'For ' + seg.name + ', ' + bits.join('; ') +
+          '. Confirm current details directly with ' + seg.name + ' before you commit.';
+        if (j.form === 'p') {
+          j.el.innerHTML = '';
+          var strong = document.createElement('strong');
+          strong.textContent = j.label + ':';
+          j.el.appendChild(strong);
+          j.el.appendChild(document.createTextNode(' ' + sentence));
+          j.el.className = (j.el.className + ' vb825-info').trim();
+          j.el.dataset.vb825 = '1';
+        } else if (j.form === '819d') {
+          var head = prevHeading(seg, j.el);
+          if (head) {
+            head.textContent = j.label;
+            head.dataset.vb825 = '1'; head.dataset.vb819d = '1';
+          }
+          j.el.textContent = sentence;
+          j.el.className = 'vb825-info';
+          j.el.dataset.vb825 = '1';
+        } else { /* heading form: keep heading wording, replace body */
+          j.el.dataset.vb825 = '1'; j.el.dataset.vb819d = '1';
+          var body = headingBody(seg, j.el);
+          body.forEach(function (e) { e.remove(); });
+          var p = document.createElement('p');
+          p.className = 'vb825-info'; p.dataset.vb825 = '1';
+          p.textContent = sentence;
+          j.el.after(p);
+        }
+      });
+      dedupe(seg);
+    });
+  }
+
+  function headingBody(seg, head) {
+    var out = [], n = head.nextElementSibling;
+    while (n && !/^H[2-5]$/.test(n.tagName) && seg.inside(n)) { out.push(n); n = n.nextElementSibling; }
+    return out;
+  }
+  function removeHeadingBlock(seg, head) {
+    headingBody(seg, head).forEach(function (e) { e.remove(); });
+    head.remove();
+  }
+  function prevHeading(seg, el) {
+    var prev = null;
+    seg.els.forEach(function (e) {
+      if (/^H[45]$/.test(e.tagName) && after(e, el)) prev = e;
+    });
+    return prev;
+  }
+  function remove819dHeading(seg, el) {
+    var head = prevHeading(seg, el);
+    if (head && /— what to know$/i.test(txt(head))) head.remove();
+  }
+
+  [500, 2000, 5000, 10000].forEach(function (t) { setTimeout(run, t); });
+  document.addEventListener('DOMContentLoaded', run);
+})();

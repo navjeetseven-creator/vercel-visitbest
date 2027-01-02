@@ -745,13 +745,13 @@ function renderPage({ title, description, canonical = "/", body, currentPath = "
   // outside renderArticle (homepage, business profiles, reality, education,
   // bus, list polls) receive them here, appended after the body content.
   const vbRich = body.includes("vb-verdict") ? {top:"",mid:"",bottom:""} : vbRichBoxes(body, "", canonical);
-  const vbBodyRich = vbInjectMid(vbPicturedCaptions(vbFaqAccordion(vbSplitParagraphs(body))), vbRich.mid);
+  const vbBodyRich = vbInjectEnd(vbPicturedCaptions(vbFaqAccordion(vbSplitParagraphs(body))), vbRich.mid);
   const vbNotesFallback = body.includes("vb-notes") ? "" : vbDesignNotes(body, "", canonical);
   const bodyWithNotes = `${vbRich.top ? `<div class="container">${vbRich.top}</div>` : ""}${vbBodyRich}${vbNotesFallback || vbRich.bottom ? `<div class="container">${vbNotesFallback}${vbRich.bottom}</div>` : ""}`;
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${googleTag}${adsenseTag}<title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(truncate(description, 160))}"><link rel="canonical" href="${canonicalUrl}"><meta name="robots" content="${escapeHtml(robots)}"><meta property="og:type" content="website"><meta property="og:site_name" content="VisitBest"><meta property="og:url" content="${canonicalUrl}"><meta property="og:title" content="${escapeHtml(title)}"><meta property="og:description" content="${escapeHtml(truncate(description, 160))}">${ogImageTags}<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"><link rel="stylesheet" href="/site.css?v=817">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=817" defer></script></body></html>`;
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#24334f"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"><link rel="stylesheet" href="/site.css?v=826">${schemaTag}</head><body>${renderHeader(currentPath)}<main id="content">${bodyWithNotes}</main>${renderFooter()}${adLazy}<script src="/site.js?v=826" defer></script></body></html>`;
 }
 
 function breadcrumbs(items) {
@@ -937,7 +937,7 @@ function vbRichBoxes(html,category="",slug=""){
   if(text.length<2500)return{top:"",mid:"",bottom:""};
   const isPoll=/Open Poll/i.test(text)&&/voting|contestants|eviction|bigg-boss|pinoy|tally|finale|winner-list|reality/i.test(path);
   const isEvent=/event/.test(path);const isGuest=/guest-post/.test(path);
-  const heads=[...text.matchAll(/<h[23][^>]*>\s*(?:<strong>)?\s*(\d+)[.)]\s*([^<]{3,70})/gi)].map(m=>m[2].replace(/<[^>]+>/g,"").trim());
+  const heads=[...text.matchAll(/<h[23][^>]*>(?:\s*<[^>]+>)*\s*(\d+)[.)](?:\s|&nbsp;)*(?:<[^>]+>\s*)*([^<]{3,90})/gi)].map(m=>m[2].replace(/<[^>]+>/g,"").replace(/&nbsp;/g," ").replace(/\s+/g," ").trim().split(/\s+—\s+/)[0].trim()).filter(Boolean);
   const options=Math.max(heads.length,[...text.matchAll(/class="brand-block"/gi)].length,[...text.matchAll(/VisitBest recommendation/gi)].length);
   const phones=[...text.matchAll(/href="tel:/gi)].length;
   const sites=[...text.matchAll(/href="https?:\/\/(?!visitbest\.in)/gi)].length;
@@ -948,7 +948,51 @@ function vbRichBoxes(html,category="",slug=""){
   const top3=heads.slice(0,3);
   const verdict=!isPoll&&top3.length>=2?`<section class="vb-verdict"><p class="eyebrow">Quick answer</p><h2>Start with these ${top3.length}</h2><p>Short on time? Begin with <strong>${escapeHtml(top3[0])}</strong>${top3[1]?`, then compare <strong>${escapeHtml(top3[1])}</strong>`:""}${top3[2]?` and <strong>${escapeHtml(top3[2])}</strong>`:""}.</p><p>Full details, contacts and honest notes for every option are in the cards below.</p>${chipRow}</section>`
     :chipRow?`<section class="vb-verdict"><p class="eyebrow">At a glance</p>${chipRow}</section>`:"";
-  const choose=!isPoll&&top3.length>=2?`<section class="vb-choose"><p class="eyebrow">Decision rules</p><h2>How to choose in 60 seconds</h2><div class="vb-choose-grid">${top3.map((n,i)=>`<article class="vb-choose-card"><span class="vb-rank">${i+1}</span><h3>${escapeHtml(n)}</h3><p>${i===0?"Our first pick to check — read its full card, then verify price and availability directly.":i===1?"The strongest alternative — compare it against the first pick on budget and location.":"Worth shortlisting if the first two do not fit your budget, date or area."}</p></article>`).join("")}</div></section>`:"";
+  // Pack 824 (owner Option A, 2 Jan 2027): generic copy hatao — card
+  // guidance har page ke apne data se: pehle quick-answer table row
+  // (Best for/Known for/Style/Price tier/Key fact...), phir listing
+  // segment ke bullets/first para, aakhir me honest minimal (rank+count).
+  // Invented fact nahi; data-vb824 attr proof counting ke liye hai.
+  const vbStrip=(x)=>String(x||"").replace(/<[^>]+>/g," ").replace(/&nbsp;/g," ").replace(/&amp;/g,"&").replace(/&#39;|&apos;/g,"'").replace(/&quot;/g,'"').replace(/\s+/g," ").trim();
+  const vbNorm=(x)=>vbStrip(x).toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+  const vbTables=[...text.matchAll(/<table[\s\S]*?<\/table>/gi)].map(t=>{
+    const heads=[...t[0].matchAll(/<th[^>]*>([\s\S]*?)<\/th>/gi)].map(m=>vbStrip(m[1]));
+    const rows=[...t[0].matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)].map(r=>[...r[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/gi)].map(m=>vbStrip(m[1]))).filter(r=>r.length>=2);
+    return{heads,rows};
+  }).filter(t=>t.heads.length>=2&&t.rows.length>=2);
+  const vbSkipHead=/^(#|rank|name|company|brand|agency|actress|actor|option|phone|email|website|contact|whatsapp|link)$/i;
+  const vbPrefer=/best for|known for|style|price|key fact|service|focus|special|strength|highlight|hq|headquarter|founded|area|base|location|debut|film|signature|type|category/i;
+  const vbCardData=(name,i)=>{
+    const nn=vbNorm(name);
+    for(const t of vbTables){
+      const row=t.rows.find(r=>r.some(c=>{const cn=vbNorm(c);return cn===nn||(nn.length>=4&&cn.startsWith(nn));}));
+      if(!row)continue;
+      const pts=[];
+      row.forEach((c,ci)=>{
+        const head=t.heads[ci]||"";
+        if(!c||vbSkipHead.test(head.trim())||vbNorm(c)===nn||/^\d+$/.test(c))return;
+        if(/not publicly listed|not listed|n\/a/i.test(c))return;
+        if(/^(https?:|www\.)/i.test(c)||/@/.test(c))return;
+        pts.push({head:head.trim(),val:c.length>150?c.slice(0,147).trim()+"…":c,pref:vbPrefer.test(head)?0:1,ci});
+      });
+      pts.sort((a,b)=>a.pref-b.pref||a.ci-b.ci);
+      const use=pts.slice(0,3);
+      if(use.length)return{kind:"table",html:use.map(p=>`<strong>${escapeHtml(p.head)}:</strong> ${escapeHtml(p.val)}`).join("<br>")};
+    }
+    const numHeads=[...text.matchAll(/<h[23][^>]*>(?:\s*<[^>]+>)*\s*\d+[.)](?:\s|&nbsp;)+[\s\S]*?<\/h[23]>/gi)];
+    const hi=numHeads.findIndex(m=>vbNorm(m[0]).includes(nn));
+    if(hi!==-1){
+      const segStart=numHeads[hi].index;
+      const segEnd=hi+1<numHeads.length?numHeads[hi+1].index:text.length;
+      const seg=text.slice(segStart,segEnd);
+      const lis=[...seg.matchAll(/<li[^>]*>([\s\S]*?)<\/li>/gi)].map(m=>vbStrip(m[1])).filter(x=>x.length>=12&&x.length<=170&&!/phone|email|website|whatsapp/i.test(x)).slice(0,2);
+      if(lis.length)return{kind:"segment",html:lis.map(x=>escapeHtml(x)).join("<br>")};
+      const para=[...seg.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)].map(m=>vbStrip(m[1])).find(x=>x.length>=40);
+      if(para)return{kind:"segment",html:escapeHtml(para.length>190?para.slice(0,187).trim()+"…":para)};
+    }
+    return{kind:"minimal",html:`#${i+1} of ${heads.length} in this guide — its full profile above lists the details to compare.`};
+  };
+  const choose=!isPoll&&top3.length>=2?`<section class="vb-choose"><p class="eyebrow">Decision rules</p><h2>How to choose in 60 seconds</h2><div class="vb-choose-grid">${top3.map((n,i)=>{const d=vbCardData(n,i);return `<article class="vb-choose-card" data-vb824="${d.kind}"><span class="vb-rank">${i+1}</span><h3>${escapeHtml(n)}</h3><p>${d.html}</p></article>`;}).join("")}</div></section>`:"";
   const rules=isPoll
     ?["Check the updated date first — standings change every episode","Open Poll is audience sentiment, never official voting","Verify results only on the broadcaster's own channels"]
     :isGuest
@@ -962,12 +1006,48 @@ function vbRichBoxes(html,category="",slug=""){
   const keep=links.length>=2?`<nav class="vb-keep" aria-label="Keep comparing"><p class="eyebrow">Keep comparing</p>${links.map(l=>`<a href="${l.href}">${escapeHtml(l.label)} →</a>`).join("")}</nav>`:"";
   return{top:verdict,mid:choose+keep,bottom};
 }
-function vbInjectMid(html,mid){
-  if(!mid)return html;
-  const heads=[...String(html).matchAll(/<h2[\s>]/gi)];
-  if(heads.length<3)return html+mid;
-  const at=heads[Math.floor(heads.length/2)].index;
-  return html.slice(0,at)+mid+html.slice(at);
+// Pack 824: How to Choose server-side listicle ke BAAD hi — JS mover par
+// nirbhar nahi. Numbered H2 aur H3 dono families cover. Authored
+// "How to choose..." checklist agar listicle se pehle hai to use bhi
+// end me move karo (31 pages delta).
+function vbInjectEnd(html,mid){
+  let out=String(html||"");
+  const numbered=()=>[...out.matchAll(/<h[23][^>]*>(?:\s*<[^>]+>)*\s*\d+[.)](?:\s|&nbsp;)+/gi)];
+  let nums=numbered();
+  if(nums.length<2)return out+(mid||"");
+  let authored="";
+  const ah=[...out.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/gi)].find(m=>{
+    const t=m[1].replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
+    return /^how to choose\b/i.test(t)&&!/60 seconds/i.test(t)&&m.index<nums[0].index;
+  });
+  if(ah){
+    let start=ah.index,end=-1;
+    const before=out.slice(0,ah.index);
+    const secOpen=before.lastIndexOf("<section");
+    if(secOpen!==-1&&before.lastIndexOf("</section>")<secOpen&&ah.index-secOpen<400){
+      let depth=0;const re=/<section\b[^>]*>|<\/section>/gi;re.lastIndex=secOpen;let m;
+      while((m=re.exec(out))){depth+=m[0].startsWith("</")?-1:1;if(depth===0){end=m.index+m[0].length;break;}}
+      if(end!==-1)start=secOpen;
+    }
+    if(end===-1){
+      const next=out.slice(ah.index+ah[0].length).search(/<h2[\s>]/i);
+      end=next===-1?out.length:ah.index+ah[0].length+next;
+    }
+    authored=out.slice(start,end);
+    out=out.slice(0,start)+out.slice(end);
+    nums=numbered();
+    if(nums.length<2)return out+authored+(mid||"");
+  }
+  const last=nums[nums.length-1];
+  const rest=out.slice(last.index+last[0].length);
+  const nextH2=rest.search(/<h2[\s>]/i);
+  let at=nextH2===-1?out.length:last.index+last[0].length+nextH2;
+  if(nextH2!==-1){
+    const before=out.slice(0,at);
+    const secOpen=before.lastIndexOf("<section");
+    if(secOpen!==-1&&before.lastIndexOf("</section>")<secOpen&&at-secOpen<400)at=secOpen;
+  }
+  return out.slice(0,at)+authored+(mid||"")+out.slice(at);
 }
 
 
@@ -1090,6 +1170,273 @@ function vbContentsPills(headings) {
 function vbClosingCta() {
   return `<section class="vb-closing-cta"><p class="eyebrow">VisitBest</p><h2>Run a business in this list?</h2><p>Get your listing updated, add photos and contact details, or feature in the top positions of guides like this one.</p><p><a class="button button-primary" href="/guest-post/">Get Listed on VisitBest</a> <a class="button button-quiet" href="/search/">Search more guides</a></p></section>`;
 }
+// Pack 826 (2 Jan 2027, owner Services USA chat): USA listing-card content
+// improve + new mobile style. Scope: exact 57 USA slugs only (Batch 1-3).
+// Server-side transform in build.mjs so duplicate copy leaves the HTML
+// source, not only the rendered DOM. Facts come only from each listing's
+// own fields (services, best-for, founded, address, published contacts).
+// Nothing invented: no prices, ratings, guarantees or response times.
+// Poll / Open Poll / Live Fan Debate / How to Choose untouched.
+const VB826_SLUGS = new Set(("best-moving-companies-in-usa best-moving-companies-in-new-york best-moving-companies-in-los-angeles best-moving-companies-in-chicago best-moving-companies-in-dallas best-moving-companies-in-atlanta best-moving-companies-in-seattle best-moving-companies-in-houston best-moving-companies-in-miami best-moving-companies-in-denver best-moving-companies-in-austin best-moving-companies-in-las-vegas best-moving-companies-in-san-diego best-moving-companies-in-boston best-moving-companies-in-philadelphia best-moving-companies-in-phoenix best-solar-companies-in-usa best-solar-companies-in-california best-solar-companies-in-florida best-solar-companies-in-texas best-solar-companies-in-arizona best-solar-companies-in-new-york best-digital-marketing-agency-in-new-york best-digital-marketing-agency-in-los-angeles best-digital-marketing-agency-in-chicago best-digital-marketing-agency-in-miami best-digital-marketing-agency-in-dallas best-digital-marketing-agency-in-atlanta best-digital-marketing-agency-in-austin best-digital-marketing-agency-in-seattle best-seo-company-in-new-york best-seo-company-in-los-angeles best-seo-company-in-chicago best-seo-company-in-miami best-seo-company-in-dallas best-seo-company-in-atlanta best-ai-automation-agencies best-ai-development-companies-in-usa best-ai-chatbot-development-companies best-cybersecurity-companies-in-usa best-software-development-companies-in-usa best-app-development-companies-in-usa best-web-development-companies-in-usa best-healthcare-app-development-companies-in-usa best-fintech-app-development-companies-in-usa best-web-development-companies-in-new-york best-shopify-development-companies-in-usa best-app-development-companies-in-new-york best-wordpress-development-companies-in-usa best-accounting-firms-in-new-york best-accounting-firms-in-los-angeles best-accounting-firms-in-chicago best-cpa-firms-in-new-york best-mortgage-brokers-in-new-york best-mortgage-brokers-in-los-angeles best-tax-consultants-in-new-york best-insurance-agents-in-new-york").split(" "));
+
+function vb826Kind(slug) {
+  if (/moving/.test(slug)) return "moving";
+  if (/solar/.test(slug)) return "solar";
+  if (/cybersecurity/.test(slug)) return "cyber";
+  if (/accounting|cpa-firms|tax-consultants/.test(slug)) return "finance";
+  if (/mortgage/.test(slug)) return "mortgage";
+  if (/insurance/.test(slug)) return "insurance";
+  if (/seo-company|digital-marketing/.test(slug)) return "agency";
+  return "dev"; // ai / app / web / software / shopify / wordpress / fintech / healthcare-app
+}
+
+function vb826Text(html) {
+  return String(html || "").replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&")
+    .replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, " ").trim();
+}
+function vb826Esc(t) {
+  return String(t || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+function vb826LowerFirst(t) { return t ? t.charAt(0).toLowerCase() + t.slice(1) : t; }
+function vb826SplitServices(s) {
+  // Split on commas that are not inside parentheses.
+  const out = []; let depth = 0, cur = "";
+  for (const ch of String(s || "")) {
+    if (ch === "(") depth++;
+    if (ch === ")") depth = Math.max(0, depth - 1);
+    if (ch === "," && depth === 0) { if (cur.trim()) out.push(cur.trim()); cur = ""; }
+    else cur += ch;
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out;
+}
+
+// Vertical process/check guidance. Each entry is combined with the
+// listing's own name, services, best-for, founded, address and published
+// contact channels, and rotated by listing index, so no two listings on
+// a page (or across the 57 pages) carry the same paragraph.
+const VB826_COPY = {
+  moving: {
+    proc: [
+      (L) => `Start with a home or video survey with ${L.name} so the crew size and truck are quoted on your actual inventory, not a guess. Ask how ${L.svc[0] ? vb826LowerFirst(L.svc[0]) : "the move"} and any packing or storage you need are split in the written estimate.`,
+      (L) => `Share your move date, both addresses and a room-by-room inventory with ${L.name} first. The written estimate should separate labour, transport, packing and extras before you pay any deposit.`,
+      (L) => `Book the survey before comparing prices: ${L.name} is listed for ${vb826LowerFirst(L.bestFor)}, so check that strength against your move type. Confirm the delivery window and valuation coverage in writing.`,
+      (L) => `Give ${L.name} your inventory, stairs or lift details and any heavy items up front. A clear quote names the crew, truck, packing material and what happens if the delivery date shifts.`,
+    ],
+    before: [
+      (L) => `For an interstate move, verify ${L.name}'s USDOT registration and whether it is the carrier or a broker. Photograph valuable items and keep documents and jewellery with you on moving day.`,
+      (L) => `Check recent reviews for ${L.name}, confirm the claim process for damage, and never accept a quote given without an inventory or survey.`,
+      (L) => `Confirm deposit terms, payment schedule and cancellation rules with ${L.name} in writing. ${L.founded ? `The company lists a founding year of ${L.founded}; ` : ""}still verify its current licence and insurance for your route.`,
+      (L) => `Ask ${L.name} what is not included — long carries, shuttle trucks, storage days and re-delivery can change the final bill. Get those rates before moving day, not after.`,
+    ],
+  },
+  solar: {
+    proc: [
+      (L) => `Begin with a roof and bill review: ${L.name} is listed for ${vb826LowerFirst(L.bestFor)}, so ask for a production estimate based on your roof, shading and usage. The proposal should split equipment, labour, permits and interconnection.`,
+      (L) => `Share a recent electricity bill and roof details with ${L.name}, then compare the written design — panel and inverter brands, system size and expected generation — against other quotes on the same basis.`,
+      (L) => `Ask ${L.name} who handles permits, utility interconnection and inspection, and in what order. ${L.svc[0] ? `Its listed services start with ${vb826LowerFirst(L.svc[0])}; ` : ""}confirm which parts are done in-house and which are subcontracted.`,
+      (L) => `Get the full design from ${L.name} in writing before signing: equipment models, warranty length, installation timeline and what happens if production falls short of the estimate.`,
+    ],
+    before: [
+      (L) => `Compare cash price against loan, lease and PPA totals over the full term with ${L.name} — the monthly payment alone does not show the real cost. Confirm who owns the system and the tax credits.`,
+      (L) => `Check ${L.name}'s licence, recent local installations and warranty terms for panels, inverter and workmanship separately. ${L.founded ? `It lists ${L.founded} as its founding year; ` : ""}verify current standing before a deposit.`,
+      (L) => `Confirm financing, lease or PPA terms, escalators and buyout options with ${L.name} in writing. Ask how the contract transfers if you sell the house.`,
+      (L) => `Ask ${L.name} about roof condition, panel removal costs for future roof work, and net-metering rules with your utility. Get the answers in the contract, not only in the sales visit.`,
+    ],
+  },
+  cyber: {
+    proc: [
+      (L) => `Start with a discovery call with ${L.name} covering your current stack, compliance needs and the gaps you want closed. ${L.svc[0] ? `Its listed coverage begins with ${vb826LowerFirst(L.svc[0])}; ` : ""}ask how that fits what you already run.`,
+      (L) => `Share your environment size, cloud and endpoint mix, and incident history with ${L.name}. The written proposal should name deliverables, the team involved and the escalation path during an incident.`,
+      (L) => `${L.name} is listed for ${vb826LowerFirst(L.bestFor)}. Ask for a scoped plan — assessment, deployment, tuning and reporting — with fees split by phase before you commit.`,
+      (L) => `Book a technical session with ${L.name}, not only a sales demo. Confirm integration with your identity, email and cloud tools, and how alerts reach your team day to day.`,
+    ],
+    before: [
+      (L) => `Check certifications and compliance frameworks ${L.name} actually covers — such as SOC 2, HIPAA or PCI DSS where relevant — and ask for client references in your industry.`,
+      (L) => `Confirm contract length, renewal and exit terms with ${L.name}, plus who owns your data and configurations if you leave. ${L.founded ? `Founded in ${L.founded} per this listing; ` : ""}still verify current support coverage for your time zone.`,
+      (L) => `Ask ${L.name} what is monitored around the clock and what is business-hours only. Get response and escalation commitments in writing, with named contacts.`,
+      (L) => `Verify ${L.name}'s real incident-response experience, not only product features. Ask how reporting shows coverage, detections and open risks to your leadership.`,
+    ],
+  },
+  finance: {
+    proc: [
+      (L) => `Start with a consultation with ${L.name} about your books, tax position and deadlines. ${L.svc[0] ? `Its listed services include ${vb826LowerFirst(L.svc[0])}; ` : ""}confirm exactly which filings and reports are included in the engagement.`,
+      (L) => `Share last year's return, current bookkeeping state and entity type with ${L.name}. The engagement letter should split monthly work, year-end work and one-off advice.`,
+      (L) => `${L.name} is listed for ${vb826LowerFirst(L.bestFor)}. Ask who will handle your account day to day, how documents are shared securely, and how deadlines are tracked.`,
+      (L) => `Book an introductory call with ${L.name} and bring your last filed return. A clear proposal names deliverables, meeting cadence and fees before any documents change hands.`,
+    ],
+    before: [
+      (L) => `Verify ${L.name}'s credentials and licence status for the work you need, and check recent client reviews. Confirm fee structure — fixed, hourly or monthly — in writing.`,
+      (L) => `Ask ${L.name} about experience with your industry and entity type, and who reviews the work before filing. ${L.founded ? `It lists a founding year of ${L.founded}; ` : ""}confirm the current team size for your workload.`,
+      (L) => `Confirm data security, document portal access and record ownership with ${L.name} before sharing financial records. Agree how you exit and retrieve your files if you switch.`,
+      (L) => `Check ${L.name}'s responsiveness during tax season and what happens if a notice arrives. Get response expectations and extra-charge triggers in the engagement letter.`,
+    ],
+  },
+  mortgage: {
+    proc: [
+      (L) => `Start with a pre-approval conversation with ${L.name}: income, debts, deposit and target price decide what you can borrow. ${L.svc[0] ? `Its listed services include ${vb826LowerFirst(L.svc[0])}; ` : ""}ask which lenders it can actually place you with.`,
+      (L) => `Share payslips, bank statements and credit details with ${L.name} for a written loan estimate. Compare rate, points, lender credits and closing costs together, not the rate alone.`,
+      (L) => `${L.name} is listed for ${vb826LowerFirst(L.bestFor)}. Ask how many lenders were checked for your profile and why the recommended loan fits your timeline.`,
+      (L) => `Book a call with ${L.name} before house-hunting so your budget and documents are ready. Confirm lock periods, appraisal steps and what could delay closing.`,
+    ],
+    before: [
+      (L) => `Verify ${L.name}'s licence (NMLS) and check recent borrower reviews. Confirm broker fees and lender credits in writing before you lock a rate.`,
+      (L) => `Ask ${L.name} about total cash to close, prepayment terms and whether the rate can change before closing. ${L.founded ? `Founded in ${L.founded} per this listing; ` : ""}verify current licence standing in your state.`,
+      (L) => `Confirm how ${L.name} is paid and whether lender choice affects your cost. Get the loan estimate in writing and compare it line by line with another broker.`,
+      (L) => `Check ${L.name}'s communication during processing — who updates you, how often, and who you call if underwriting asks for more documents near closing.`,
+    ],
+  },
+  insurance: {
+    proc: [
+      (L) => `Start with a coverage review with ${L.name}: what you own, who depends on your income, and what you already hold. ${L.svc[0] ? `Its listed services include ${vb826LowerFirst(L.svc[0])}; ` : ""}ask which carriers it can quote for you.`,
+      (L) => `Share your current policies and renewal dates with ${L.name}, then compare quotes on limits, deductibles and exclusions — not premium alone.`,
+      (L) => `${L.name} is listed for ${vb826LowerFirst(L.bestFor)}. Ask how claims are handled, who your day-to-day contact is, and how often coverage is reviewed.`,
+      (L) => `Book a call with ${L.name} and bring your existing declarations pages. A clear proposal shows gaps, options and total premium before you switch anything.`,
+    ],
+    before: [
+      (L) => `Verify ${L.name}'s licence in your state and check recent client reviews. Confirm whether it is captive to one carrier or independent across several.`,
+      (L) => `Ask ${L.name} about exclusions, deductibles and claim timelines in plain language. ${L.founded ? `It lists ${L.founded} as its founding year; ` : ""}confirm current carrier appointments before buying.`,
+      (L) => `Confirm premium, fees and renewal terms with ${L.name} in writing. Ask what events should trigger a coverage review during the year.`,
+      (L) => `Check how ${L.name} supports you at claim time — documentation help, carrier follow-up and after-hours contact — before price decides the choice.`,
+    ],
+  },
+  agency: {
+    proc: [
+      (L) => `Start with an audit and goal-setting session with ${L.name}: current traffic, revenue targets and the channels already running. ${L.svc[0] ? `Its listed services begin with ${vb826LowerFirst(L.svc[0])}; ` : ""}confirm which work is in-house and which is outsourced.`,
+      (L) => `Share analytics access, past campaigns and your sales cycle with ${L.name}. The written proposal should split strategy, execution and reporting with clear monthly deliverables.`,
+      (L) => `${L.name} is listed for ${vb826LowerFirst(L.bestFor)}. Ask for case studies in your industry and the exact team that would work on your account, not only the sales presentation.`,
+      (L) => `Book a working session with ${L.name} before a retainer: agree the first 90 days, reporting cadence and what success is measured on.`,
+    ],
+    before: [
+      (L) => `Make sure your business owns the ad accounts, analytics and website access from day one with ${L.name}. Confirm retainer, contract length and exit terms in writing.`,
+      (L) => `Check recent case studies and client reviews for ${L.name}, and whether reporting shows revenue metrics, not only impressions. ${L.founded ? `Founded in ${L.founded} per this listing; ` : ""}verify the current team behind the pitch.`,
+      (L) => `Ask ${L.name} who owns creative files, audiences and data if you leave. Get deliverables, meeting cadence and extra-charge triggers in the contract.`,
+      (L) => `Confirm pricing against scope with ${L.name}: pages, campaigns, content volume and link work should be countable, not vague monthly activity.`,
+    ],
+  },
+  dev: {
+    proc: [
+      (L) => `Start with discovery with ${L.name}: goals, users, must-have features and integrations. ${L.svc[0] ? `Its listed services include ${vb826LowerFirst(L.svc[0])}; ` : ""}the written scope should split design, build, testing and launch.`,
+      (L) => `Share your brief, timeline and existing systems with ${L.name}, then review a phased estimate. Confirm who owns the code, designs and accounts at every stage.`,
+      (L) => `${L.name} is listed for ${vb826LowerFirst(L.bestFor)}. Ask for live products it has shipped in your sector and the exact team proposed for your project.`,
+      (L) => `Book a scoping call with ${L.name} before comparing quotes. A clear proposal names milestones, acceptance criteria and post-launch support, not only a total price.`,
+    ],
+    before: [
+      (L) => `Check live work, client references and source-code ownership with ${L.name}. Confirm payment milestones are tied to delivered, tested work.`,
+      (L) => `Ask ${L.name} about data security, third-party integrations and support after launch. ${L.founded ? `It lists a founding year of ${L.founded}; ` : ""}verify the current team and recent releases.`,
+      (L) => `Confirm contract terms with ${L.name}: IP transfer, warranties, change-request pricing and exit handover. Get every module listed separately in the scope.`,
+      (L) => `Verify ${L.name}'s experience with your platform and compliance needs before signing. Ask what is excluded from the quote — design, testing and maintenance are common gaps.`,
+    ],
+  },
+};
+
+function vb826Listing(segment, slug, index) {
+  // Parse own fields from the existing card markup.
+  const nameM = segment.match(/<h3[^>]*>\s*\d+[.)]\s*([^<]+)<\/h3>/);
+  if (!nameM) return segment;
+  const name = vb826Text(nameM[1]);
+  const hlM = segment.match(/<div class="vb-good"><h3[^>]*>[\s\S]*?<\/h3><ul>([\s\S]*?)<\/ul><\/div>/);
+  const fdM = segment.match(/<h4>Full details<\/h4><ul>([\s\S]*?)<\/ul>/);
+  if (!hlM || !fdM) return segment;
+  const hl = {};
+  for (const li of hlM[1].matchAll(/<li>([\s\S]*?)<\/li>/g)) {
+    const t = vb826Text(li[1]);
+    const m = t.match(/^(Services|Location|Best for):\s*(.+)$/);
+    if (m) hl[m[1]] = m[2];
+  }
+  const fd = {};
+  for (const li of fdM[1].matchAll(/<li><strong>([^<]+):<\/strong>\s*([\s\S]*?)<\/li>/g)) {
+    fd[li[1].trim()] = li[2].trim();
+  }
+  const services = vb826SplitServices(hl["Services"] || vb826Text(fd["Services"] || ""));
+  const bestFor = hl["Best for"] || "";
+  const foundedRaw = vb826Text(fd["Founded"] || "");
+  const founded = /^\d{4}$/.test(foundedRaw) ? foundedRaw : "";
+  const address = vb826Text(fd["Address"] || "");
+  const real = (v) => v && !/not publicly listed/i.test(vb826Text(v)) ? v : "";
+  const phone = real(fd["Phone"]), email = real(fd["Email"]), website = real(fd["Website"]);
+  const contacts = [phone && "Phone", email && "Email", website && "Website"].filter(Boolean);
+  const L = { name, svc: services, bestFor, founded, address, contacts };
+  const kind = vb826Kind(slug);
+  const copy = VB826_COPY[kind];
+  const procLabel = /Hiring process/.test(segment) ? "Hiring process" : "Booking process";
+  const beforeLabel = procLabel === "Hiring process" ? "Before hiring" : "Before booking";
+
+  // Intro: one short listing-specific paragraph. The generic
+  // "Compare it on ..." and repeated advice paragraphs are dropped;
+  // that guidance lives once per page in How to Choose (Pack 824).
+  const cityBit = address ? ` Based in ${address}.` : "";
+  const foundedBit = founded ? ` Founded in ${founded}.` : "";
+  const contactBit = contacts.length
+    ? ` It publishes ${contacts.map((c) => c.toLowerCase()).join(", ")} contact${contacts.length > 1 ? "s" : ""} in the details below.`
+    : " No public phone or email is listed for it in this guide.";
+  const intro = `<p>${vb826Esc(name)} is listed here for ${vb826Esc(vb826LowerFirst(bestFor))}.${foundedBit}${cityBit}${contactBit}</p>`;
+
+  // Good Highlights: Services / Best for / Contact options, bold
+  // headings with bullets. No Location, no generic contacts line.
+  const svcBullets = services.map((s) => `<li>${vb826Esc(s)}</li>`).join("");
+  const contactBullets = contacts.length
+    ? contacts.map((c) => `<li>${c} listed below</li>`).join("")
+    : `<li>No public phone or email listed</li>`;
+  const highlights = `<div class="vb-good vb826-good" data-vb826="1"><h3>✓ Good — Highlights</h3>`
+    + `<div class="vb826-hl"><div class="vb826-hl-block"><h4>Services</h4><ul>${svcBullets}</ul></div>`
+    + `<div class="vb826-hl-block"><h4>Best for</h4><ul><li>${vb826Esc(bestFor)}</li></ul></div>`
+    + `<div class="vb826-hl-block"><h4>Contact options</h4><ul>${contactBullets}</ul></div></div></div>`;
+
+  // Full Details: clean label/value rows, no Services repeat, no oval
+  // pill, rows only where data exists.
+  const row = (label, valueHtml, cls) =>
+    `<div class="vb826-row${cls ? " " + cls : ""}"><span class="vb826-label">${label}</span><span class="vb826-value">${valueHtml}</span></div>`;
+  const rows = [
+    founded ? row("Founded", vb826Esc(founded)) : "",
+    address ? row("Address", vb826Esc(address)) : "",
+    phone ? row("Phone", phone, "vb826-phone") : "",
+    email ? row("Email", email, "vb826-email") : "",
+    website ? row("Website", website, "vb826-website") : "",
+  ].filter(Boolean).join("");
+  const details = `<h4>Full details</h4><div class="vb826-details" data-vb826="1">${rows}</div>`;
+
+  const proc = `<h4>In detail</h4>`
+    + `<p data-vb826="1"><strong>${procLabel}:</strong> ${vb826Esc(copy.proc[index % 4](L))}</p>`
+    + `<p data-vb826="1"><strong>${beforeLabel}:</strong> ${vb826Esc(copy.before[index % 4](L))}</p>`;
+
+  // Rebuild segment: heading + media kept, everything between media and
+  // end replaced (key-point blockquote duplicates Best for; dropped).
+  const headEnd = segment.indexOf("</h3>") + 5;
+  const mediaM = segment.match(/<div class='vb-listing-media'>[\s\S]*?<\/div>/);
+  const head = segment.slice(0, headEnd);
+  const media = mediaM ? mediaM[0] : "";
+  return `${head}${media}\n${intro}\n${highlights}\n${details}\n${proc}`;
+}
+
+function vbUsa826(html, slug) {
+  const s = String(slug || "").replace(/^\/|\/$/g, "");
+  if (!VB826_SLUGS.has(s)) return html;
+  let out = String(html || "");
+  // Listing segments: numbered h3 -> next numbered h3 or closing h2.
+  const headRe = /<h3[^>]*>\s*\d+[.)]\s*[^<]+<\/h3>/g;
+  const heads = [...out.matchAll(headRe)];
+  if (!heads.length) return out;
+  let result = out.slice(0, heads[0].index);
+  heads.forEach((h, i) => {
+    const start = h.index;
+    let end = i + 1 < heads.length ? heads[i + 1].index : out.length;
+    if (i + 1 === heads.length) {
+      const tail = out.slice(start);
+      const closeM = tail.match(/<h2[^>]*>\s*(How to choose|FAQs|Get [Ll]isted|Related)/);
+      if (closeM) end = start + closeM.index;
+    }
+    let segment = out.slice(start, end);
+    // Preserve trailing section wrappers after the card content.
+    const trailM = segment.match(/(<\/section>\s*<section[^>]*>)\s*$/);
+    const trail = trailM ? trailM[1] : "";
+    if (trail) segment = segment.slice(0, segment.length - trail.length);
+    result += vb826Listing(segment, s, i) + trail;
+    if (i + 1 === heads.length && end < out.length) result += out.slice(end);
+  });
+  return result;
+}
+
 function vbGoodWatch(html) {
   let out = String(html || "");
   out = out.replace(/<h([34])([^>]*)>\s*(Highlights|Pros|Advantages|What we like|Strengths)\s*<\/h\1>\s*<ul>([\s\S]*?)<\/ul>/gi,
@@ -1166,7 +1513,7 @@ function vb806EventOrder(html){
 function renderArticle({ slug, title, summary, html, datePublished, dateModified, category, image, ogImage = null, canonical = urlFor(slug), type = "article" }) {
   category = vb788Category(slug) || category; // Pack 788 breadcrumb/pill family category
   const rich = vbRichBoxes(html, category, slug);
-  const prepared = addHeadingIds(vbInjectMid(vbPicturedCaptions(vbFaqAccordion(vbSplitParagraphs(vbGoodWatch(placeBuyCtas(html, slug))))), rich.mid));
+  const prepared = addHeadingIds(vbInjectEnd(vbPicturedCaptions(vbFaqAccordion(vbSplitParagraphs(vbGoodWatch(vbUsa826(placeBuyCtas(html, slug), slug))))), rich.mid));
   const description = truncate(summary || prepared.html);
   const titleText = decodeEntities(title);
   const articleSchema = type === "page" ? { "@context": "https://schema.org", "@type": "WebPage", name: titleText, description, url: new URL(routePath(canonical), origin).href } : renderArticleSchema({ title: titleText, description, canonical, datePublished, dateModified, image });
@@ -2025,6 +2372,7 @@ function enhanceDirectoryPage(html, slug) {
   html = pack683Photos(html);
   html = pack674Expand(html, slug);
   html = vbWording771(html, slug);
+  html = vbUsa826(html, slug); // Pack 826 USA cards
   const decode = (t) => String(t || "")
     .replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"')
     .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
@@ -2070,10 +2418,15 @@ function enhanceDirectoryPage(html, slug) {
   out = out.replace(/(<h2[^>]*>Quick answer[\s\S]*?<\/h2>)\s*(?:<div class=['\"]vb-table-wrap['\"]>)?\s*<table>([\s\S]*?)<\/table>(?:\s*<\/div>)?/, (whole, head, inner) => {
     const headers = [...inner.matchAll(/<th[^>]*>([^<]*)<\/th>/g)].map((m) => m[1].trim().toLowerCase());
     const phoneIdx = headers.findIndex((h) => h.includes("phone"));
-    const widths = headers.length >= 6 ? [6, 20, 24, 12, 20, 18]
-      : headers.some((h) => h.includes("category")) ? [8, 28, 34, 12, 18]
-      : headers.length === 5 ? [8, 25, 26, 21, 20]
-      : headers.map(() => Math.floor(100 / Math.max(headers.length, 1)));
+    // Pack 822 (2 Jan 2027): 7-col directory table (# Name Best for Location
+    // Phone Email Website) par purana >=6 rule sirf 6 widths deta tha, Website
+    // col ko width mili hi nahi aur woh Email column ke andar mix/stack dikhta
+    // tha (owner Boston screenshot). Ab header naam se har column ko apni
+    // width, total 100, Email aur Website hamesha alag column.
+    const W822 = { "#": 4, "name": 16, "company": 16, "agency": 16, "clinic": 16, "best for": 19, "location": 10, "based in": 10, "city": 10, "hq": 10, "phone": 12, "mobile": 12, "email": 20, "website": 14, "web": 14, "category": 14, "rating": 8 };
+    let widths = headers.map((h) => W822[h] || 14);
+    const wsum = widths.reduce((a, b) => a + b, 0) || 100;
+    widths = widths.map((w) => Math.round((w / wsum) * 1000) / 10);
     const colgroup = `<colgroup>${widths.map((w) => `<col style="width:${w}%">`).join("")}</colgroup>`;
     // Pack 670: phone column ke har number ko alag nowrap line par rakho.
     const body = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (rowWhole, rowInner) => {
@@ -2475,7 +2828,7 @@ for (const slug of ["construction-companies-in-chandigarh","construction-compani
   const f = path.join(distDir, slug, "index.html");
   try {
     let h = await fs.readFile(f, "utf8");
-    h = h.replaceAll('href="/site.css"', 'href="/site.css?v=817"').replaceAll('src="/site.js"', 'src="/site.js?v=817"');
+    h = h.replaceAll('href="/site.css"', 'href="/site.css?v=826"').replaceAll('src="/site.js"', 'src="/site.js?v=826"');
     h = h.replace('<div class="article-layout">', '<div class="article-layout vb794-layout vb795-static">');
     h = h.replace('<aside class="article-sidebar">', '<aside id="vb-guide-rail" class="article-sidebar toc-card vb794-rail vb795-rail">');
     await fs.writeFile(f, h);
@@ -2575,6 +2928,10 @@ const vb788ModuleCards = [
   ...busRoutes.map((item) => ({ href: urlFor(item.slug), title: item.title, summary: item.metaDesc || item.title, category: "Bus Time Table" })),
   ...educationLists.map((item) => ({ href: urlFor(item.slug), title: item.title, summary: item.metaDesc || item.summary || item.title, category: "Education" })),
   ...calculatorPages.map((item) => ({ href: urlFor(item.slug), title: item.title, summary: item.meta || item.title, category: "Technology" })),
+  { title: "Gran Hermano 21 Voting", summary: "Gran Hermano 21 vote status and GH VIP 9 live vote.", href: "/gran-hermano-21-voting/", category: "Reality Shows" },
+  { title: "The 50 Contestants", summary: "The 50 Season 1 all 50 contestants profiles.", href: "/the-50-contestants/", category: "Reality Shows" },
+  { title: "The 50 Voting", summary: "How The 50 voting works - no public voting.", href: "/the-50-voting/", category: "Reality Shows" },
+  { title: "Best Liquor Brands in India", summary: "18 liquor brands in India compared.", href: "/best-liquor-brands-in-india/", category: "Brands" },
   ...(contentPackManifest.pages || []).map((p) => ({ href: p.path, title: p.title, summary: p.title, category: vb788Category(p.path) || "Education" })),
 ];
 const vb788Seen = new Set([...postCards, ...legacyCards].map((card) => card.href));
@@ -3069,6 +3426,7 @@ async function buildNewsSitemap() {
 await buildNewsSitemap();
 // ==== END fast-indexing patch: Google News sitemap ====
 
+for (const r of ["/gran-hermano-21-voting/","/the-50-contestants/","/the-50-voting/","/best-liquor-brands-in-india/"]) canonicalRoutes.add(r);
 const xml = [...canonicalRoutes].sort().map((route) => {
   const meta = routeMeta.get(route);
   const lastmod = meta?.dateModified || buildDate;
